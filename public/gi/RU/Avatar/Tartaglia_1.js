@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Дождь расставаний",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается энергией воды. Полностью заряженная водой стрела наносит <color style='color:#80C0FF;'>Гидро урон</color> и накладывает на противника статус <color style='color:#FFD780;'>Отлив</color>.<br><br>Отлив:<br>Некоторые атаки Тартальи по противникам со статусом Отлив наносят <color style='color:#80C0FF;'>Гидро урон по площади</color>. Этот урон считается нанесённым обычной атакой.<br> · Отлив-вспышка: Полностью заряженный прицельный выстрел по противнику со статусом Отлив наносит последовательный Гидро урон по площади. Возникает раз в 0,7 сек.<br> · Отлив-всплеск: Победа над противником со статусом Отлив вызывает Гидро всплеск, который накладывает на окружающих противника врагов статус Отлив.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.<br>Тарталья не может провести атаку в падении, находясь в ближней стойке Формы духа: Бушующие волны.",
+                        "Name": "Normal Attack: Cutting Torrent",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Hydro will accumulate on the arrowhead. An arrow fully charged with the torrent will deal <color style='color:#80C0FF;'>Hydro DMG</color> and apply the Riptide status.<br><br><color style='color:#FFD780;'>Riptide</color><br>Opponents affected by Riptide will suffer from <color style='color:#80C0FF;'>AoE Hydro DMG</color> effects when attacked by Tartaglia in various ways. DMG dealt in this way is considered Normal Attack DMG.<br> · Riptide Flash: A fully-charged Aimed Shot that hits an opponent affected by Riptide deals consecutive bouts of AoE DMG. Can occur once every 0.7s.<br> · Riptide Burst: Defeating an opponent affected by Riptide creates a Hydro burst that inflicts the Riptide status on nearby opponents hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.<br>When Tartaglia is in Foul Legacy: Raging Tide's Melee Stance, he cannot perform a plunging attack.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "41.28%",
                                     "44.64%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "46.268%",
                                     "50.034%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "55.384%",
                                     "59.892%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "57.018%",
                                     "61.659%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "60.888%",
                                     "65.844%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 6",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "72.756%",
                                     "78.678%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Заряженный выстрел",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Отлив-вспышка",
+                                "Desc": "Riptide Flash DMG",
                                 "ParamLevelList": [
                                     "12.4%×3",
                                     "13.33%×3",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Отлив-всплеск",
+                                "Desc": "Riptide Burst DMG",
                                 "ParamLevelList": [
                                     "62.0%",
                                     "66.65%",
@@ -222,27 +222,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Отлива",
+                                "Desc": "Riptide Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -262,7 +262,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -284,14 +284,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Форма духа: Бушующие волны",
-                        "Desc": "Тарталья обнажает клинки из чистой воды, которые наносят <color style='color:#80C0FF;'>Гидро урон</color> окружающим врагам и активируют ближнюю стойку.<br>В этой стойке обычные и заряженные атаки Тартальи наносят <color style='color:#80C0FF;'>Гидро урон</color>, который не может быть отменён какой-либо элементальной инфузией, и изменяются следующим образом:<br><br><color style='color:#FFD780;'>Обычная атака:</color><br>До шести ударов <color style='color:#80C0FF;'>Гидро</color> клинками.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Перекрёстный удар, который наносит <color style='color:#80C0FF;'>Гидро урон</color> и затрачивает определённое количество выносливости.<br><br><color style='color:#FFD780;'>Отлив-удар:</color><br>Атаки в ближней стойке по противникам со статусом Отлив вызывают Отлив-удар, который наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>. Этот урон считается уроном элементального навыка. Отлив-удар срабатывает не чаще чем один раз в 1,5 сек.<br><br>Тарталья возвращается в дальнюю стойку по истечении 30 сек. или при повторной активации навыка, а сам навык уходит в откат. Чем дольше Тарталья был в ближней стойке, тем дольше будет время отката навыка.<br>Время отката увеличивается, если возврат в дальнюю стойку произошёл по истечении 30 сек.<br><br><i>Он взял на вооружение лук для того, чтобы отточить мастерство стрельбы, но серьёзный бой может потребовать обнажить клинок...</i>",
+                        "Name": "Foul Legacy: Raging Tide",
+                        "Desc": "Unleashes a set of weaponry made of pure water, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and entering Melee Stance.<br>In this Stance, Tartaglia's Normal and Charged Attacks are converted to <color style='color:#80C0FF;'>Hydro DMG</color> that cannot be overridden by any other elemental infusion and change as follows:<br><br><color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive <color style='color:#80C0FF;'>Hydro</color> strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a cross slash, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Riptide Slash</color><br>Hitting an opponent affected by Riptide with a melee attack unleashes a Riptide Slash that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color>. DMG dealt in this way is considered Elemental Skill DMG, and can only occur once every 1.5s.<br><br>After 30s, or when the ability is unleashed again, this skill will end. Tartaglia will return to his Ranged Stance and this ability will enter CD. The longer Tartaglia stays in his Melee Stance, the longer the CD.<br>If the return to a ranged stance occurs automatically after 30s, the CD is even longer.<br><br><i>He chose the bow as his weapon precisely to overcome his weakness with it. But a serious fight demands that he gets serious...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Tartaglia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон от смены стойки",
+                                "Desc": "Stance Change DMG",
                                 "ParamLevelList": [
                                     "72.0%",
                                     "77.4%",
@@ -311,7 +311,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "38.872%",
                                     "42.036%",
@@ -331,7 +331,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.624%",
                                     "45.012%",
@@ -351,7 +351,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "56.33%",
                                     "60.915%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "59.942%",
                                     "64.821%",
@@ -391,7 +391,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "55.298%",
                                     "59.799%",
@@ -411,7 +411,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 6",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "35.432%+37.668%",
                                     "38.316%+40.734%",
@@ -431,7 +431,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "60.2%+71.982%",
                                     "65.1%+77.841%",
@@ -451,176 +451,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
-                                "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
-                                ]
-                            },
-                            {
-                                "Desc": "Урон Отлив-удар",
-                                "ParamLevelList": [
-                                    "60.2%",
-                                    "65.1%",
-                                    "70.0%",
-                                    "77.0%",
-                                    "81.9%",
-                                    "87.5%",
-                                    "95.2%",
-                                    "102.9%",
-                                    "110.6%",
-                                    "119.0%",
-                                    "127.4%",
-                                    "135.8%",
-                                    "144.2%",
-                                    "152.6%",
-                                    "161.0%"
-                                ]
-                            },
-                            {
-                                "Desc": "Макс. длительность",
-                                "ParamLevelList": [
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек.",
-                                    "30.0 сек."
-                                ]
-                            },
-                            {
-                                "Desc": "Время отката",
-                                "ParamLevelList": [
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек.",
-                                    "6.0-36.0 сек."
-                                ]
-                            },
-                            {
-                                "Desc": "Макс. время отката",
-                                "ParamLevelList": [
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек.",
-                                    "45.0 сек."
-                                ]
-                            }
-                        ]
-                    },
-                    {
-                        "Name": "Хаос: Опустошение",
-                        "Desc": "Совершаемая атака определяется стойкой, в которой находится Тарталья.<br><br><color style='color:#FFD780;'>Дальняя стойка - Вспышка хаоса:</color><br>Тарталья выпускает заряженную водной стихией стрелу, которая наносит <color style='color:#80C0FF;'>Гидро урон по площади</color> и накладывает на врагов статус Отлив.<br>После активации навык восстанавливает часть энергии.<br><br><color style='color:#FFD780;'>Ближняя стойка - Свет погибели:</color><br>Тарталья выполняет круговую атаку, которая наносит большой <color style='color:#80C0FF;'>Гидро урон</color> окружающим врагам и накладывает на них статус Отлив-взрыв.<br><br><color style='color:#FFD780;'>Отлив-взрыв:</color><br>Атака Свет погибели, попавшая по врагам со статусом Отлив, снимает с них этот статус, вызывая при этом Гидро взрывы, которые наносят <color style='color:#80C0FF;'>Гидро урон по площади</color>. Урон Отлив-взрыва считается уроном взрыва стихии.<br><br><i>В его заснеженной родине бурлящие потоки воды встречаются не часто. Возможно, способность Тартальи управлять водой объясняется пониманием того, насколько она драгоценна.</i>",
-                        "Num": 1,
-                        "Lock": 8.0,
-                        "Icon": "Skill_E_Tartaglia_01",
-                        "ParamDesc": [
-                            {
-                                "Desc": "Урон навыка: ближняя стойка",
-                                "ParamLevelList": [
-                                    "464.0%",
-                                    "498.8%",
-                                    "533.6%",
-                                    "580.0%",
-                                    "614.8%",
-                                    "649.6%",
-                                    "696.0%",
-                                    "742.4%",
-                                    "788.8%",
-                                    "835.2%",
-                                    "881.6%",
-                                    "928.0%",
-                                    "986.0%",
-                                    "1044.0%",
-                                    "1102.0%"
-                                ]
-                            },
-                            {
-                                "Desc": "Урон навыка: дальняя стойка",
-                                "ParamLevelList": [
-                                    "378.4%",
-                                    "406.78%",
-                                    "435.16%",
-                                    "473.0%",
-                                    "501.38%",
-                                    "529.76%",
-                                    "567.6%",
-                                    "605.44%",
-                                    "643.28%",
-                                    "681.12%",
-                                    "718.96%",
-                                    "756.8%",
-                                    "804.1%",
-                                    "851.4%",
-                                    "898.7%"
-                                ]
-                            },
-                            {
-                                "Desc": "Урон Отлив-взрыв",
-                                "ParamLevelList": [
-                                    "120.0%",
-                                    "129.0%",
-                                    "138.0%",
-                                    "150.0%",
-                                    "159.0%",
-                                    "168.0%",
-                                    "180.0%",
-                                    "192.0%",
-                                    "204.0%",
-                                    "216.0%",
-                                    "228.0%",
-                                    "240.0%",
-                                    "255.0%",
-                                    "270.0%",
-                                    "285.0%"
-                                ]
-                            },
-                            {
-                                "Desc": "Возврат энергии (дальняя стойка)",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -640,27 +471,196 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "Riptide Slash",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "60.2%",
+                                    "65.1%",
+                                    "70.0%",
+                                    "77.0%",
+                                    "81.9%",
+                                    "87.5%",
+                                    "95.2%",
+                                    "102.9%",
+                                    "110.6%",
+                                    "119.0%",
+                                    "127.4%",
+                                    "135.8%",
+                                    "144.2%",
+                                    "152.6%",
+                                    "161.0%"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Max Duration",
+                                "ParamLevelList": [
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Preemptive CD",
+                                "ParamLevelList": [
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s",
+                                    "6.0-36.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Max CD",
+                                "ParamLevelList": [
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s",
+                                    "45.0s"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Havoc: Obliteration",
+                        "Desc": "Performs different attacks based on what stance Tartaglia is in when casting.<br><br><color style='color:#FFD780;'>Ranged Stance: Flash of Havoc</color><br>Swiftly fires a Hydro-imbued magic arrow, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> and applying the Riptide status.<br>Returns a portion of its Energy Cost after use.<br><br><color style='color:#FFD780;'>Melee Stance: Light of Obliteration</color><br>Performs a slash with a large AoE, dealing massive <color style='color:#80C0FF;'>Hydro DMG</color> to all surrounding opponents, which triggers Riptide Blast.<br><br><color style='color:#FFD780;'>Riptide Blast</color><br>When the obliterating waters hit an opponent affected by Riptide, it clears their Riptide status and triggers a Hydro Explosion that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br>DMG dealt in this way is considered Elemental Burst DMG.<br><br><i>Rushing waters are rarely seen in his snowy homeland. Perhaps his ability to command water is due to his understanding of just how precious it is.</i>",
+                        "Num": 1,
+                        "Lock": 8.0,
+                        "Icon": "Skill_E_Tartaglia_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Skill DMG: Melee",
+                                "ParamLevelList": [
+                                    "464.0%",
+                                    "498.8%",
+                                    "533.6%",
+                                    "580.0%",
+                                    "614.8%",
+                                    "649.6%",
+                                    "696.0%",
+                                    "742.4%",
+                                    "788.8%",
+                                    "835.2%",
+                                    "881.6%",
+                                    "928.0%",
+                                    "986.0%",
+                                    "1044.0%",
+                                    "1102.0%"
+                                ]
+                            },
+                            {
+                                "Desc": "Skill DMG: Ranged",
+                                "ParamLevelList": [
+                                    "378.4%",
+                                    "406.78%",
+                                    "435.16%",
+                                    "473.0%",
+                                    "501.38%",
+                                    "529.76%",
+                                    "567.6%",
+                                    "605.44%",
+                                    "643.28%",
+                                    "681.12%",
+                                    "718.96%",
+                                    "756.8%",
+                                    "804.1%",
+                                    "851.4%",
+                                    "898.7%"
+                                ]
+                            },
+                            {
+                                "Desc": "Riptide Blast DMG",
+                                "ParamLevelList": [
+                                    "120.0%",
+                                    "129.0%",
+                                    "138.0%",
+                                    "150.0%",
+                                    "159.0%",
+                                    "168.0%",
+                                    "180.0%",
+                                    "192.0%",
+                                    "204.0%",
+                                    "216.0%",
+                                    "228.0%",
+                                    "240.0%",
+                                    "255.0%",
+                                    "270.0%",
+                                    "285.0%"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Return (Ranged)",
+                                "ParamLevelList": [
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -684,56 +684,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Не кончается пытка",
-                        "Desc": "Увеличивает длительность статуса Отлив на 8 сек.",
+                        "Name": "Never Ending",
+                        "Desc": "Extends Riptide duration by 8s.",
                         "Icon": "UI_Talent_S_Tartaglia_03"
                     },
                     {
-                        "Name": "Водяной меч",
-                        "Desc": "Когда Тарталья находится в рукопашной стойке навыка <color style='color:#FFD780;'>Форма духа: Бушующие волны</color>, крит. попадания обычными или заряженными атаками накладывают на противников статус Отлив.",
+                        "Name": "Sword of Torrents",
+                        "Desc": "When Tartaglia is in <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color>'s Melee Stance, on dealing a CRIT hit, Normal and Charged Attacks apply the Riptide status effect to opponents.",
                         "Icon": "UI_Talent_S_Tartaglia_06"
                     },
                     {
-                        "Name": "Мастерское владение оружием",
-                        "Desc": "Увеличивает уровень <color style='color:#FFD780;'>обычной атаки</color> персонажей вашего отряда на 1.",
+                        "Name": "Master of Weaponry",
+                        "Desc": "Increases your own party members' <color style='color:#FFD780;'>Normal Attack</color> Level by 1.",
                         "Icon": "UI_Talent_S_Tartaglia_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Форма духа: Останавливающий волну",
-                        "Desc": "Уменьшает время отката навыка <color style='color:#FFD780;'>Форма духа: Бушующие волны</color> на 20%.",
+                        "Name": "Foul Legacy: Tide Withholder",
+                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> by 20%",
                         "Icon": "UI_Talent_S_Tartaglia_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Форма духа: Скрытое течение",
-                        "Desc": "Когда враги со статусом Отлив побеждены, Тарталья восстанавливает 4 ед. элементальной энергии.",
+                        "Name": "Foul Legacy: Understream",
+                        "Desc": "When opponents affected by Riptide are defeated, Tartaglia regenerates 4 Elemental Energy.",
                         "Icon": "UI_Talent_S_Tartaglia_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Хаос бездны: Источник беспорядков",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Форма духа: Бушующие волны</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Abyssal Mayhem: Vortex of Turmoil",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Tartaglia_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Хаос бездны: Гидро излив",
-                        "Desc": "Когда Тарталья находится в стойке <color style='color:#FFD780;'>Форма духа: Бушующие волны</color>, враги со статусом Отлив получают урон от эффекта Отлив-удар каждые 4 сек. В противном случае срабатывает эффект Отлив-вспышка.<br>На эффекты Отлив-удар и Отлив-вспышка, вызванные этим уровнем созвездия, не действуют их обычные ограничения длительности, также они не имеют никаких эффектов в этих временных промежутках.",
+                        "Name": "Abyssal Mayhem: Hydrospout",
+                        "Desc": "If Tartaglia is in <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color>'s Melee Stance, triggers Riptide Slash against opponents on the field affected by Riptide every 4s, otherwise, triggers Riptide Flash.<br>Riptide Slashes and Riptide Flashes triggered by this Constellation effect are not subject to the time intervals that would typically apply to these two Riptide effects, nor do they have any effect on those time intervals.",
                         "Icon": "UI_Talent_S_Tartaglia_05"
                     },
                     {
                         "Level": 5,
-                        "Name": "Хаос: Бесформенный клинок",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Хаос: Опустошение</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Havoc: Formless Blade",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Havoc: Obliteration</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Tartaglia_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Хаос: Охота на ангелов",
-                        "Desc": "При активации навыка <color style='color:#FFD780;'>Хаос: Опустошение</color> обнуляется время отката навыка <color style='color:#FFD780;'>Форма духа: Бушующие волны</color>.<br>Этот эффект срабатывает, только когда Тарталья возвращается в дальнюю стойку.",
+                        "Name": "Havoc: Annihilation",
+                        "Desc": "When <color style='color:#FFD780;'>Havoc: Obliteration</color> is cast in Melee Stance, the CD of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> is reset.<br>This effect will only take place once Tartaglia returns to his Ranged Stance.",
                         "Icon": "UI_Talent_S_Tartaglia_04"
                     }
                 ]

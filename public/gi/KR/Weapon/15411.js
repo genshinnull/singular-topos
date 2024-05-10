@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "석양, 유하, 조휘 3가지 상태는 캐릭터가 주는 피해를 각각 <color style='color:#99FFFFFF'>6%/10%/14%</color> / <color style='color:#99FFFFFF'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFFFF'>9%/15%/21%</color> / <color style='color:#99FFFFFF'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFFFF'>12%/20%/28%</color>  증가시킨다. 캐릭터 공격이 적을 명중 시, 순서대로 상태를 전환한다. 7초마다 최대 1회 상태를 전환할 수 있으며 해당 무기를 장착한 캐릭터가 대기 상태일 때도 전환한다"
+                    " "
                 ]
             }
         }

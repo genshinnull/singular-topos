@@ -4,487 +4,487 @@ var _AvatarFetterConfig_ = {
     "46": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Эта молодая девушка - управляющая бюро в семьдесят седьмом поколении, и руководит всеми его делами. Но глядя на неё, этого и не скажешь.<br>Проделки её многочисленнее песчинок на отмели Яогуан, а голова забита поразительными идеями, которые повергают окружающих в шок.<br>Обычно Ху Тао ведёт себя, словно игривый ребёнок - каждую свободную минуту она тратит на развлечения, а за бюро будто вообще не следит.<br>Серьёзной и почтительной её можно увидеть, лишь когда она идёт во главе похоронной процессии по улице, залитой фонарями.",
+                "Title": "Character Details",
+                "Content": "The 77th Director of the Wangsheng Funeral Parlor, a young lady managing the parlor's operations. Despite her position, she's an amiable person who puts on no airs.<br>Her antics are as plentiful as the sand on Yaoguang Shoal. She never ceases to shock people with her countless bizarre ideas.<br>Hu Tao may seem like all play and no work, spending every free moment on leisure and being widely considered a laissez-faire business owner.<br>It is only during funeral ceremonies, when she personally leads her undertakers through lamp-lit alleys, that she shows her dignified and solemn side.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Похороны - это последняя почесть смертных.<br>А служителей ритуального бюро «Ваншэн» можно назвать мастерами последнего штриха в книге жизни человека.<br>Традиционные похороны состоят из многих частей: бдение пред гробом, захоронение, установка мемориальной доски ... Все эти области подчиняются строгим правилам.<br>Неважно, богат человек или беден, благороден или нет - всем должны быть устроены подобающие похороны. Это и есть сервис, который предоставляет своим клиентам бюро «Ваншэн».<br>Управляющий такого почтенного заведения обязан быть эрудированным и обстоятельным.<br>Но в семьдесят седьмом поколении эта обязанность легла на плечи молодой девушки - Ху Тао.<br>В Ли Юэ у неё есть определённая репутация, и когда о ней заходит речь - тут уж двумя словами не обходится.<br>Все хвалят её ум и сообразительность, но опасаются её чудачеств. Ведь иногда они переходят все границы.<br>В три года она, стоя на руках, прочла всю домашнюю библиотеку. В шесть лет прогуливала школу, чтобы забраться в гроб и безмятежно там поспать. В восемь лет она стала постоянно сидеть в бюро и изучать правила похорон.<br>Как ни крути, а Ху Тао и «сдержанность» - вещи несовместимые.<br>В тринадцать лет Ху Тао первый раз самостоятельно подготовила и провела похороны.<br>Все служители и консультанты бюро с замиранием сердца наблюдали за этим действом, будто они стоят над обрывом в Заоблачном пределе.",
+                "Title": "Character Story 1",
+                "Content": "Funeral ceremonies allow mortals to leave this world with dignity.<br>And Liyue's Wangsheng Funeral Parlor is said to be painting the last strokes on the scrolls of people's lives in the most respectful way.<br>Traditional funerals include multiple steps such as holding a wake, burial, putting up a memorial plaque... All of which are subject to strict rules.<br>Regardless of their social standing and level of wealth, all who depart deserve a ceremony that would do them honor. This is the Wangsheng Funeral Parlor's client service philosophy.<br>One would think that such a reputable organization ought to be led only by an individual of utmost learning and sagacity.<br>Yet the heavy mantle of the 77th Director has fallen on the shoulders of a young lady like Hu Tao.<br>She has got quite a reputation in Liyue. Whenever someone mentions Hu Tao, their neighbors find it extremely hard to navigate the conversation.<br>Although she is widely praised for her wit and shrewdness, her eccentric notions are not as welcome, as she often lets her imagination run wild.<br>As a three-year-old, she would read through volumes of classic texts while doing handstands. At six, she would cut classes and fall asleep in coffins. When she was eight, she started living in the parlor and learning the etiquette of funeral ceremonies...<br>One would never use the word \"measured\" to describe her behavior.<br>During her teenage years, Hu Tao was tasked with conducting a funeral ceremony for the first time.<br>The parlor's undertakers and consultants were anticipating her debut with their stomachs in knots as if they were suspended over the peaks of Jueyun Karst.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "К счастью, Ху Тао очень серьёзно относится к своему бизнесу.<br>«Мы в бюро получаем деньги живых, чтобы провожать мёртвых, а потому на нас лежит двойная ответственность - как перед этим миром, так и перед другим».<br>Что касается правил бюро, то здесь Ху Тао очень рассудительна.<br>Каждый день после закрытия она приглашает экспертов в разных областях, чтобы те читали лекции молодым служащим.<br>«Традиции похорон - это высокое искусство, и работать по наитию или привычке нельзя».<br>Самый уважаемый из лекторов - господин Чжун Ли. Его лекции неизменно пользуются успехом, а уровень служащих после них заметно повысился.<br>Хотя Ху Тао постоянно подшучивает над старомодными манерами Чжун Ли, она доверяет ему больше, чем кому бы то ни было.<br>Ху Тао всегда требует от подчинённых внимательно относиться к просьбам клиентов, и не навязывать им скрупулёзное следование установленным образцам.<br>«У всех клиентов есть свои пожелания. Кто-то хочет, чтобы усопший ушёл тихо и спокойно, кто-то желает устроить шумные проводы, а некоторым богачам - лишь бы пороскошнее. Что и как мы будем делать, зависит от их желания».<br>Когда Ху Тао возглавила бюро, его дела пошли намного лучше, а похороны стали проходить так достойно, что даже традиционно избегающие темы похорон жители Ли Юэ стали относиться к ним немного по-другому.<br>Как бы там ни было, как только служащие отвлекутся на лектора, сама Ху Тао тут же испаряется, как дым от благовоний.<br>Её увлечения такие же затейливые, как и она сама.<br>На залитом лунным светом причале, среди горных руин, на самой высокой скале - стоит силуэт и, заложив руки за спину, читает стихи. Это, конечно же, Ху Тао.<br>Она обожает бродить без дела по ночам, и неважно, где застанет её вдохновение, она, невольно начинает слагать стихи.<br>Бродячие торговцы, останавливаясь на привал у небольшой беседки в каменном лесу Хуагуан, нередко встречают загадочную девушку, которая сидит за столиком и веселится сама по себе.<br>Для партии в карты нужно четыре человека, а Ху Тао и сама с собой может играть до упаду.<br>Но какой в этом интерес, знает только она сама...",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "У дверей Департамента по делам граждан стоят, словно живые, два каменных льва - грозные символы власти.<br>Но проходившей мимо Ху Тао так не показалось. Она внимательно их рассмотрела, призадумалась - и от души захохотала, хлопая им по лапам.<br>Потом Ху Тао часто приходила их навестить, гладила их по голове, бормоча что-то себе под нос. Она не только с ними болтала, но даже дала им имена. Левого она назвала Кис-кис, а правого - Мяу-мяу.<br>Дошло до того, что она прихватила из бюро ведро и щётку и тщательно их помыла. Были статуи - стали домашние животные.<br>Недалеко от департамента, у шатра «Синьюэ» на подаяния жителей Ли Юэ живёт цветастый котик. Как-то раз поиграть с ним пришли местные дети - заметный контраст с Ху Тао!<br>Не обращая внимания на удивлённые взгляды прохожих, Ху Тао уверенно заявила: «Ваш кот, конечно, очень милый! А мои львы не милые что ли?! Шерсть у них жестковатая, но тоже пушистая! Главное, чтобы питомцы приносили людям радость. А по импозантности с Кис-кисом и Мяу-мяу никто не сравнится!»<br>Стоит ли говорить, что такое разъяснение изрядно озадачило людей.<br>А уж сколько от неё натерпелись стражники департамента. Кто бы мог подумать, что тихие полуночные шаги за дверью принадлежат не вору, а молодой девушке, которая пришла поиграть со своими львами.<br>Но только все с большим трудом привыкли к её проделкам, как Ху Тао внезапно пропала, и стражникам снова пришлось мыть статуи самим.<br>Долго они поджидали Ху Тао, и наконец на дороге показался знакомый силуэт. На свой вопрос о том, почему же она больше не приходит, они получили неожиданный ответ: «Кис-кис и Мяу-мяу совсем уже выросли и могут позаботиться о себе сами! Простите, но я тороплюсь на встречу со статуей Архонта!»",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Вскоре после знакомства Ху Тао в одностороннем порядке решила по-дружески похоронить Ци Ци.<br>Она долго составляла план и вычисляла благоприятствующий день. По задумке, Ци Ци надо было по всем правилам кремировать, а затем впихнуть в заранее приготовленный за городом курган.<br>Если бы не Бай Чжу, то так оно могло и случиться.<br>Каждый раз он успевал, когда Ци Ци уже была плотно укутана в саван так, что торчала только голова, которая с недоумением смотрела, как Ху Тао старательно копает яму для кремации.<br>После этого Ху Тао писала ей слезливые письма, где многократно извинялась, что слишком медленно копала, что опять не смогла предать тело Ци Ци земле, что так и не помогла ей обрести вечный покой.<br>Ху Тао очень жалела Ци Ци. По её мнению, она очень страдала, ведь скончавшись так и не смогла покинуть этот бренный мир.<br>Бай Чжу же, напротив, после встречи с Ци Ци стал с пущим рвением стремиться к секрету вечной жизни. С таким дерзким пренебрежением к законам жизни и смерти Ху Тао смириться никак не могла.<br>Она заботилась не только о благополучии своей подруги, но и о балансе жизни и смерти.<br>Но Ци Ци не соглашалась, она боялась смерти, она ненавидела Ху Тао.<br>Это противостояние длилось так долго, что однажды на Ци Ци снизошло озарение, и она смогла запомнить, куда можно спрятаться от Ху Тао, чтобы та её не нашла.<br>Похоже, что именно заметив это стремление к жизни, Ху Тао решила узнать побольше о прошлом Ци Ци.<br>Несчастный случай, тайна Адептов... все эти совпадения оставили Ху Тао в нерешительности.<br>Ци Ци так хочет жить, как же можно её закопать... Остаётся только принять её как уникальное исключение.<br>После этого отношение Ху Тао к Ци Ци полностью изменилось, и она стала по-настоящему заботиться о ней.<br>Но к сожалению, для Ци Ци Ху Тао уже стала символом несчастья. И на то, чтобы прошлые обиды забылись, могут уйти годы.",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Больше всего Ху Тао прославилась не как хозяйка бюро, а как поэтесса.<br>Она называет себя «поэтессой тёмных переулков». Каждый раз она бродит по улицам и стишки сами слетают с её губ. Даже если захочет - не может остановиться!<br>Её самое известное произведение - «Хилиада». Её любят не только в гавани - она добралась аж до деревни Цинцэ.<br>Потрясённые лёгкостью стиля и глубиной смысла «Хилиады» поклонники и рассказчики ломанулись в книжный магазин «Ваньвэнь» в поисках произведений этого великого поэта. Но к большому их огорчению сборники стихов Ху Тао «Пустяки Ли Юэ» и «О повседневной жизни» ещё не вышли.<br>Вечно торчащий в книжном магазине Син Цю тоже захотел взглянуть на талантливого чудака и всё выбирал подходящее время нанести визит.<br>Они сразу же нашли общий язык и стали импровизировать во внутреннем дворе бюро, обмениваясь опытом. Тщательно выстроенные традиционные строфы Син Цю Ху Тао парировала своими остроумными и причудливыми стихами.<br>В чепухе глубокий смысл есть, в нелепости найдётся рифма, легко понять - легко прочесть, намного лучше древних гимнов.<br>Син Цю то плакал, то смеялся - новичок, не зная правил, победителем остался.<br>Их состязание закончилось в самой дружеской обстановке и впредь, когда у них выдавалось свободное время, они частенько встречались, чтобы вместе посочинять стихи.<br>Часто в это дело в роли судьи втягивали Чун Юня, и тогда голоса и смех трёх друзей разлетались по всем переулкам, словно осенние листья.<br>Эти двуслойные стихи тоже были подхвачены случайными слушателями.<br>Если на улице вы услышите стих, будто слепленный из двух половин, одной - строгой и торжественной, другой - лукавой и остроумной, то, скорее всего, это плод игры Син Цю и Ху Тао.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Шляпа с гексаграммой гармонии",
-                "Content": "Ху Тао неизменно носит кепи из плотной ткани с гербом бюро.<br>Говорят, что она досталась ей в наследство от семьдесят пятого управляющего бюро, но тот был очень крупным человеком и голова его была чуть ли не в два раза больше, чем у Ху Тао.<br>Она потратила целый день, чтобы перешить кепи под себя, и теперь всем подряд рассказывает, что шапка эта волшебная, она отгоняет зло, притягивает добро и всё в таком духе.<br>Служители бюро слушают, да посмеиваются. Тем не менее любовь семьдесят седьмой управляющей к своей шляпе ни у кого не вызывает сомнений.<br>Даже возвращаясь поздней ночью домой сквозь ветер и дождь, вся покрытая грязью Ху Тао позаботится о том, чтобы на шляпе не было ни пятнышка.<br>Цветы сливы сбоку она собирает с деревьев, которые сама и разводит.<br>Сделать такие же очень просто: высушите свежие цветы, покрасьте, покройте лаком, прорисуйте контуры тонкой кистью, просушите на солнце три дня. Модный аксессуар готов. Цветы приятно пахнут, а на ощупь - как шёлк!",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Рассказ стоит начать с похорон дедушки Ху Тао. За десять дней до похорон старший Ху скончался от болезни. Грандиозные похороны семьдесят пятого управляющего бюро - согласно воле самого усопшего - провела его внучка, Ху Тао. Будущая хозяйка, тринадцатилетняя Ху Тао, сама выполнила все надлежащие приготовления, и, к величайшему удовлетворению служащих бюро, выполнила их безупречно. После похорон она взяла свою дорожную сумку и выскользнула в ночную тьму. С собой у неё было лишь немного сухарей, вода и огниво, но направлялась она к невиданному и загадочному рубежу. Идя прямо от склона Уван, можно дойти до «грани» - черты, которая отделяет жизнь от смерти. Управляющие бюро «Ваншэн» передают этот секрет из поколения в поколение. По легенде, там можно встретить души покойных родственников и духи тех, кого удерживают невоплощённые стремления. Ху Тао же стремилась сюда, чтобы в последний раз увидеть дедушку перед тем, как он навсегда покинет её. Через два дня непрерывного пути она наконец достигла грани, но найти деда не смогла. Вокруг неё кружились бесчисленные духи - некоторые торопились в мир иной, некоторые со злобными лицами рыскали кругом - но дедушки среди них не было. Она искала его весь день, пока не уснула от изнеможения. Проснулась она уже глубокой ночью, её одежда вся промокла от росы. Рядом было лишь несколько одиноких духов, которые, хлопая в ладоши, смеялись над ней: «Глупая девчонка, откуда бы ему здесь взяться? С чего ты решила, что сможешь найти его?» Ху Тао не поддавалась, она продолжала ждать день за днём... Еды оставалось всё меньше, вода была уже на исходе, а дедушка так и не появился. К ней подошла старая женщина, которую она прежде никогда не видела. Увидев изнурённую Ху Тао, она сказала с улыбкой: «Какая ты упрямая, совсем как старина Ху. Жаль только, ни один из управляющих «Ваншэн» не станет здесь блуждать. В вашем роду все отличались прямотой в словах и в поступках. Возвращайся... Возвращайся домой». Загадочная женщина поклонилась и, перейдя грань, пошла в даль. Глядя на её исчезающий силуэт, Ху Тао почувствовала, как среди остатков её сомнений зарождается ощущение покоя. Она наконец осознала: дедушка не появился, ведь он сразу же пересёк грань и направился в уготованное место. Всю жизнь он был честным человеком и после смерти не могло у него быть сожалений. Так зачем самой сожалеть о его уходе? С улыбкой Ху Тао отправилась домой. Сюда она шла под неверным светом луны, теперь же ярко сияло восходящее солнце. По дороге Ху Тао думала о словах, которые часто повторял дедушка: «Время жить - живи, пора умирать - умирай. Дело человека - следовать за сердцем». Когда Ху Тао вернулась домой, был полдень. Она перелезла через стену внутреннего сада, прокралась в свою спальню и распаковала дорожную сумку. Её припасы давно закончились, но в пустоте рюкзака что-то было - там безмолвно переливался Глаз Бога. Возможно, Ху Тао, одна из немногих живущих, осмелившихся задержаться на «грани», заинтересовала какого-то неведомого бога. Возможно, этот подарок небес - абсолютное признание её силы...",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Э-эй, а зачем ты меня ищешь? А? А ты не знал{F#а}! Управляющая бюро в семьдесят седьмом поколении - Ху Тао! То есть я! Но судя по твоему виду... Свежее лицо, ровная осанка... Ага, это явно не рабочий визит. Да?",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Ритуальное бюро «Ваншэн»",
-                "Content": "Зайдём ко мне на чай? Хе-хе...",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Клиенты",
-                "Content": "Раз клиент, два клиент, три клиент...",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Отдых",
-                "Content": "Вышло солнце - загорай на солнце. Вышла луна - нежься в лунном свете.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Э-эх... Гадство...",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "Гром гремит - пора бежать!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Ого! Снег!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует ветер...",
-                "Content": "Ах, как хорошо.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "А! Мою шляпу сейчас сдует!",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Будь здоров - вставай пораньше, ляжешь поздно - страдай дальше.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Эй! Добрый день! Обедал{F#а}?",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Хи-хи, вышла луна, и я вслед за ней.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "О, уже засыпаешь? Отдыхай - я пойду прогуляюсь ещё.",
-                "Tips": []
-            },
-            {
-                "Title": "О Ху Тао: Имя",
-                "Content": "Ху Тао значит «Хоронить Умерших Трупы Абсолютно Обязательно»! Хи-хи... А, не смешно?",
-                "Tips": []
-            },
-            {
-                "Title": "О Ху Тао: любимые трюки",
-                "Content": "Сейчас фокус покажу! Смотри... Огонь! А теперь... Вжух! Огненная бабочка! Лети, бабочка!",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Любопытство",
-                "Content": "Ты ведь много где побывал{F#а} и много видел{F#а}. Расскажешь как-нибудь, ага?",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Ночь",
-                "Content": "Днём делай что хочешь, а ночью давай поосторожнее. Не делай глупостей, пока меня нет.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "О нас: Ассистент",
-                "Content": "Нужна помощь? Помощь нужна? Вот и я! Если надо помочь, то я изо всех сил!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "О нас: Бой",
-                "Content": "Сражаться так утомительно. Для меня это не цель, а способ. Для достижения цели нужен способ, так что драка - это способ защитить то, что я не хочу уступать. В этом мы с тобой похожи.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "Глаз Бога... Глаз Бога? А, эта штука? Есть, и ладно.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся...",
-                "Content": "Начатое дело доводи до конца. Ритуальное бюро «Ваншэн» особенное, на наших плечах лежит двойная ответственность. Наше дело - сделать так, чтобы клиенты из обоих миров были довольны.",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Некоторые цветы растут только под лунным светом. Знаешь о таких? Нет? В следующий раз я тебе покажу.",
-                "Tips": []
-            },
-            {
-                "Title": "О Чжун Ли...",
-                "Content": "Чжун Ли выглядит молодым, а по характеру кажется таким древним. Всё знает, ко всему безразличен. А вдруг он... Хи-хи...<br>Ладно, забудь.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Ци Ци...",
-                "Content": "Где Ци Ци? Быстро признавайся! Мне нужно спрятать её, хе-хе!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Бай Чжу...",
-                "Content": "Бай Чжу? А, скользкий тип.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Нин Гуан...",
-                "Content": "Воля Небес Нин Гуан очень богата. Очи её сияют, а лик прекрасен. Она знает всё, и ничто не ускользнёт от её взора!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Бэй Доу...",
-                "Content": "В Ли Юэ все знают Бэй Доу. Она меня не знает, но это ничего, главное, что я знаю её. Эх, я так хочу с ней подружиться!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Син Цю...",
-                "Content": "Говорят, господин Син Цю пишет книгу? Обычную или мистическую? Думаю, стоит рассказать ему кое-что из того, с чем я сталкиваюсь каждый день. Хорошая получится книга!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Чун Юне...",
-                "Content": "Позитивные энергии - это единство Инь и Ян... Кто мог подумать, что такие люди существуют в этом мире.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Сяо...",
-                "Content": "Что я знаю об Адептах? Ой-ой, это большой секрет! Не спрашивай меня о таком!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кэ Цин...",
-                "Content": "Нефритовое Равновесие Кэ Цин... С ней тяжело общаться. Хи-хи, она такая серьёзная, что мне аж пошутить хочется. Она же не стукнет меня по голове своим мечом за это, да? Или стукнет?..",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Сян Лин...",
-                "Content": "Сян Лин такая забавная! Только скажешь «Бу-у», а она уже подпрыгивает от страха! Я, поскольку работаю в специфической отрасли, люблю таких людей. Но нужно знать меру, а то Гоба меня когда-нибудь поджарит.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Юнь Цзинь...",
-                "Content": "Юнь Цзинь всегда выглядит такой грациозной на официальных мероприятиях, но ты будешь {M#удивлён}{F#удивлена}, какой дружелюбной она бывает наедине! Однажды я заключила с ней пари, что проигравший должен будет петь песни, выбранные победителем, в своём собственном стиле. Ох, как бы я хотела, чтобы ты услышал{F#а} её оперную версию Хилиады!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Шэнь Хэ...",
-                "Content": "Она довольно интересная и не похожая ни на кого. Как думаешь, если я начну ежедневно есть божественные травы и пить горную росу, я смогу выглядеть такой же чистой и нетронутой, как она? Хе-хе...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Узнать больше о Ху Тао I",
-                "Content": "♪Хиличурл заболел, а второй на то смотрел, третий снадобье искал, а четвёртый помогал; пятый помер, но шестой его поднял!♪",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше о Ху Тао II",
-                "Content": "Поэтесса тёмных переулков. Это я!",
+                "Title": "Character Story 2",
+                "Content": "Fortunately, Hu Tao treats the parlor's operations with the utmost importance and is always looking to grow her business.<br>\"At the Wangsheng Funeral Parlor, the living give us Mora to see the dead on their way. We have a responsibility to both parties, so we gotta make sure both sides are happy.\"<br>When it comes to the parlor's rules, Hu Tao knows them all like the back of her hand.<br>Each day when the parlor closes its doors, Hu Tao invites consultants from different walks of life to pass their teachings on to the undertakers.<br>\"The funeral tradition is like science. It cannot be performed based on impressions and personal habits.\"<br>Of all the lecturers, Zhongli is the most revered one. As such, his lessons have proven to be the most effective in cultivating the competence of Wangsheng Funeral Parlor's undertakers.<br>Despite often being teased by Hu Tao due to his old-fashioned style, he is also the person that she trusts the most.<br>Apart from that, Hu Tao always instructs her undertakers to respect their clients' wishes and not insist on any particular form of funeral.<br>\"Some clients want nothing more than a peaceful ceremony, some opt for a more lively style of event. There are also wealthier clients who would request a funeral arrangement of the most pompous kind. The services we provide have to be tailor-made according to the clients' needs.\"<br>Ever since Hu Tao took over, the parlor's operations have been solid and reliable, with ceremonies conducted so tactfully that quite a few superstitious people in Liyue have changed their attitudes towards funerals.<br>Even so, Hu Tao still has a tendency to wander off, disappearing as soon as her undertakers are busy listening to lectures.<br>The hobbies and interests of this young director are just as eccentric as her personality, and yet it is difficult to say with certainty if those activities are of a purely leisurely nature.<br>Hu Tao's shadow can be seen in the moonlit docks or at the highest, most precarious viewpoints in the mountains, where she's likely to take in the scenery and shape her thoughts into beautiful poetry.<br>She loves to roam freely at night, looking for inspiration. When it strikes her, no matter where she is, she cannot help but compose a poem on the spot.<br>If they are particularly lucky, the traveling merchants taking respite around the Huaguang Stone Forest can spot a mysterious girl keeping herself amused in solitude.<br>Hu Tao can play a four-player card game accompanied by no one for hours on end.<br>That said, the joys of engaging in such activities remain a mystery to all but Hu Tao herself.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Ху Тао III",
-                "Content": "Я считаю, что в работе в ритуальном бюро «Ваншэн» нет ничего сложного или страшного. Только хлопотно бывает. Жаль, что другие этого не понимают, и, когда видят, как мы ночью выходим на работу, начинают бояться. Эх... Всё из-за непонимания!",
+                "Title": "Character Story 3",
+                "Content": "The Ministry of Civil Affairs is guarded by two life-like stone lions, a symbol of power and authority.<br>However, Hu Tao, who happened to be passing by the ministry building one day, saw them in a different light. At first, she examined the lions with a thoughtful look, but soon enough, her pensive face gave way to a wide smile, as she slapped them on the fore-paws.<br>From that moment on, Hu Tao often visited and petted the stone statues. Not only would she talk to them, but also give them pet names — Whiskers for the one on the left and Mittens for the one on the right.<br>On occasion, she would even bring a bucket of water and a big brush to bathe them, each move so careful and deliberate that one might think that they were her actual pets.<br>As it happened, another feline, a living and breathing calico cat, could be found enjoying the local delicacies in front of Xinyue Kiosk, not too far from the ministry building. One day, some city folk came to play with the restaurant's favorite, providing an interesting foil for Hu Tao's peculiarities. Met with befuddled gazes of the bystanders, Hu Tao showed unwavering confidence.<br>\"Sure, your kitty's cute, but the same can be said about my Whiskers and Mittens. Their fur might be harder, but they're still just as fluffy! Any animal that brings people joy may become a pet. And when it comes to majestic looks, your little fur-ball simply can't measure up to my lions!\"<br>Suffice to say that this explanation was met with even greater consternation from the onlookers.<br>Yet the group of people shocked the most and most often by Hu Tao's antics were the ministry guards. Soft footsteps could often be heard in front of the building at around midnight. Initially, the guards suspected that it had been a thief preparing to rob officials. To their unceasing surprise, it would turn out to just be a young lady playing with the stone lions.<br>The guards were faced with an even bigger conundrum when, once everyone had reluctantly got used to her presence, Hu Tao discontinued her visits.<br>That meant that the responsibility for cleaning the statues fell on the guards' shoulders once again.<br>Subsequently, they decided to keep guard by the lions for many days, anticipating Hu Tao's return. Once they finally had the opportunity to ask her why she would not visit anymore, they received the most absurd of answers.<br>\"Whiskers and Mittens are adults now and can take care of themselves! Excuse me, I'm running late for my heart-to-heart with a Statue of the Seven regarding the meaning of life!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Ху Тао IV",
-                "Content": "Я семьдесят седьмая хозяйка ритуального бюро «Ваншэн», а мой дед был семьдесят пятым. Моей первой работой стали похороны дедушки. Неожиданно, да? И вот так незаметно пролетело несколько лет. Да, время так быстро бежит.",
+                "Title": "Character Story 4",
+                "Content": "Not long after her initial meeting with the little zombie, Hu Tao decided that, as her self-proclaimed true friend, she should grant Qiqi eternal peace.<br>Hu Tao would go on to kidnap Qiqi several times following much deliberation in every instance, including calculating the most auspicious time for the ceremony, aiming to follow the standard procedure of cremation, after which she would place Qiqi in a tomb on the outskirts of the city.<br>In fact, she would have succeeded already if not for Baizhu's timely interventions.<br>Each time the Bubu Pharmacy's owner managed to catch up with them, Hu Tao had already had Qiqi packed in a bag, with only her head sticking out, staring in utter confusion as Hu Tao was vigorously digging a hole for the pyre.<br>Afterwards, Hu Tao sent Qiqi an apology letter, in which she expressed deep regret that she had not been able to lay Qiqi to rest fast enough.<br>In Hu Tao's eyes, Qiqi passed away a long time ago, but has been trapped in this world and cannot free herself of her eternal suffering.<br>Baizhu, for his part, had grown ever more relentless in his pursuit of eternal life after meeting Qiqi. This act of defiance against the cycle of life and death was unacceptable to Hu Tao.<br>She wanted to bury Qiqi not only out of consideration for her friend but also to restore the natural order.<br>But Qiqi could not disagree more, as she was afraid of death and disliked Hu Tao for her attempts.<br>Because the struggle between Hu Tao and her had been going on for so long, Qiqi has experienced a breakthrough. She has started to remember places where she might hide to avoid being captured by Hu Tao.<br>Perhaps it was due to those desperate survival efforts that Hu Tao decided to do something unusual and dig deeper into Qiqi's past.<br>The story of her accident and the mystery of the adepti... That series of coincidences filled Hu Tao's heart with hesitation.<br>Since Qiqi's will to live is so strong, she should not be forced to move on. Given the circumstances, she could only be treated as a rare exception that eludes the natural laws.<br>Ever since, Hu Tao's attitude towards Qiqi has changed drastically, to the point that she would pamper her.<br>Unfortunately, the damage has been done and Hu Tao has become Qiqi's bugbear. The little zombie may need several years more to let go of her grievances.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Ху Тао V",
-                "Content": "Во всём должен быть баланс, но следует помнить, что судьба изменчива. Нельзя предугадать смерть, но она действует по своим правилам. Запомни: никто, нигде и никогда не должен насмехаться над смертью. Только зная и уважая её ты можешь познать истинную ценность жизни.",
+                "Title": "Character Story 5",
+                "Content": "Hu Tao is not, in fact, best known for her role as Director, but for her other great accomplishment: the creation of poetry.<br>She dubs herself the \"versemonger of the darkest alleys,\" and free verse flows forth untamed from her mouth whenever she has free time to be out on the streets.<br>The \"Hilitune\" is Hu Tao's most famous work, well-loved not only by the people of the harbor, but ever on the lips of children as far as Qingce Village as well.<br>Hobbyists and critics alike were greatly surprised by the simple but profound originality of the \"Hilitune\" and its creation, and went to Wanwen Bookhouse in droves to search for the works of this great poet. Unfortunately, Hu Tao's anthologies, named \"Fiddlesticks\" and \"Of Common Lives\" respectively, have yet to be published.<br>Xingqiu, ever immersed in books, also wanted to meet this strange person, and so chose an auspicious date to visit, bringing a gift with him.<br>The two hit it off immediately, and they exchanged pointers and impromptu poetry in Wangsheng's main hall — and when faced with the poetry of Xingqiu's traditional, artistic bent, Hu Tao could always return in kind with some strange and marvelous verse.<br>And there was meaning in the chaos, indeed, a rhythm to the bizarre that anyone could perceive, and it was catchy, too.<br>Thus did she \"beat the old master with untrained fists,\" leaving Xingqiu at a loss for words.<br>At length, the poetic spar ended amiably, and they have been friends ever since, reading and composing poetry with one another when they have the time to meet.<br>Over time, Chongyun, too, was pulled in to serve as an umpire, their laughter filling the streets.<br>The poems born from these sessions would also be recorded by bystanders.<br>If ever you should hear a pair of matched verses, one strict and the other playful, you are most likely to have heard one created jointly by Hu Tao and Xingqiu.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Ху Тао...",
-                "Content": "Чистое небо над морем безбрежным, ярко сияет луна в вышине... В такие моменты так и хочется написать пару стихов.",
+                "Title": "Harmony Hexagram Hat",
+                "Content": "This hat is somewhat on the hard side, and the insignia of the Wangsheng Funeral Parlor adorns its front.<br>It is said that this hat was passed from the 75th Director to Hu Tao. However, that director was large, musclebound, and had a head at least two sizes larger than hers.<br>Ultimately, Hu Tao had to spend an entire day and night to modify the hat with her own hands such that its dimensions would fit hers. When she meets others, she tells them: this hat is magical, upholding good and repelling evil, and is a bringer of peace!<br>The undertakers laugh and leave it at that, but the 77th Director clearly does treasure that hat.<br>No matter the rain or storm, or if Hu Tao returns late covered in muck, that hat will remain spotless and clean.<br>The plum blossom that adorns the side of the hat is plucked from a plum tree that Hu Tao planted and grew herself.<br>Its creation process is as follows: pluck and air-dry, then paint, lacquer, and outline carefully before sun-drying for three days and voila — a beautiful accessory, soft to the touch and bearing a delicate fragrance.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "This tale should begin with the funeral of Hu Tao's grandfather.<br>Ten days before the funeral itself, Old Hu had passed away following a bout of illness. For its 75th Director, Wangsheng Funeral Parlor held a grand funeral, in accordance with the last wishes of the old man himself, to be conducted by Hu Tao.<br>Only thirteen at the time, Hu Tao, who would later go on to become the Director in turn, made all the arrangements herself to the highest standard, greatly impressing the undertakers.<br>After the funeral, the thirteen-year-old Hu Tao grabbed her traveler's bag and crept out alone in the dead of night. In her bag were only a few rations, some water, and a means to create some light. She was headed to a mysterious and seldom-seen frontier.<br>Heading straight from Wuwang Hill, one may arrive at the \"border.\" It is the line that separates life and death, the secrets of which have been managed by Wangsheng Funeral Parlor for generations. According to legend, it is a place where the souls of past relatives and the spirits of those with unfulfilled aspirations linger. For Hu Tao, this journey was a chance to see her grandfather once more before he departed forever.<br>For two days she journeyed unceasingly before finally arriving at her destination, yet was unable to locate her grandfather upon arrival. Between the innumerable spirits she walked, but not one of them resembled the old man.<br>She stayed there the whole day before falling asleep in exhaustion, awakening to a night sky and heavy dew. Around her were gathered a few lone spirits, clapping and laughing:<br>\"Silly girl, why would Old Hu be here of all places? What were you thinking, looking for your relatives here?\"<br>Not one to be swayed so easily, Hu Tao continued to wait, day after day. Her rations gradually disappeared and her water supplies drained away, but her grandfather did not appear. In the end, it was a little old woman who came to her.<br>She laid eyes on the exhausted Hu Tao and smiled as she spoke: \"Look at your stubbornness, you're exactly like Old Hu. It's a shame, but none of the Wangsheng Funeral Parlor Directors would ever linger here. You come from a family of plain speakers, so let me return the favor... Go back. Go back to where you came from.\"<br>The old woman bid farewell to Hu Tao, before passing over the border and into the distance. Hu Tao watched as the figure of the mysterious woman grew smaller and disappeared, as a sense of doubt tinged with relief manifested itself.<br>At last she came to the conclusion: her grandfather's absence was due to him having passed over the border as soon as he'd arrived, to the place where he was bound. He had been open and honest in life, leaving behind no regrets, so was it right for his departure to be framed in regretful terms?<br>With a smile, she set forth on the return journey.<br>The faraway moon had been casting a thin light on the way over but had now been replaced by the bright light of dawn. As she walked, Hu Tao thought of a saying that her grandfather had often quoted: \"Live in life, die in death. Follow your heart, do what you can.\"<br>It was noon when Hu Tao arrived home. She climbed over the wall into the rear courtyard, went straight to her room, and unpacked her travel bag.<br>With her food and water long gone, and the rest of her belongings unpacked, the bag she had taken for empty instead contained a colorful Vision. Just when had it arrived?<br>As one of the few living that had dared to visit the border, perhaps Hu Tao's actions had moved some unknown god.<br>Perhaps this then constituted a heavenly gift... the ultimate recognition of her strength.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Yoh, now why might you be looking for me, hm? Oh, you didn't know? I'm the 77th Director of the Wangsheng Funeral Parlor, Hu Tao. Though by the looks of you... Radiant glow, healthy posture... Yes, you're definitely here for something other than that which falls within my regular line of work, aren't you?",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Ху Тао...",
-                "Content": "Эх... Мне нужно найти весёлое занятие. Безделье хуже смерти.",
+                "Title": "Chat: Wangsheng Funeral Parlor",
+                "Content": "Wanna come over for tea?",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "♪Ля-ля-ля-ля~ Варёная рыбка и пельмешки с креветочками, ням~",
+                "Title": "Chat: Customers",
+                "Content": "One client, two clients, three clients!",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Слизь слайма, обжаренная с цветами цинсинь... Буэ... Это месть Сян Лин, да?",
+                "Title": "Chat: Taking a Break",
+                "Content": "When the sun's out, bathe in sunlight. But when the moon's out, bathe in moonlight~",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Замечательно! Замечательно! А теперь позволь мне сочинить стихотворение в память об этом блюде.",
+                "Title": "When It Rains",
+                "Content": "*sigh* What a bummer...",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Тебе точно не нужна моя помощь? Отличная ведь сделка! В два раза больше еды за то же время!",
+                "Title": "When Thunder Strikes",
+                "Content": "Lightning! Let's bolt!",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Фу... Объявляю это блюдо мёртвым. Да покоится оно с миром.",
+                "Title": "When It Snows",
+                "Content": "Snow!",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Сегодня звёзды ярко сверкают на ночном небе, фаза луны прекрасна, наверняка сегодня особенный день. Хм, но что же это за день... Ага, я знаю, знаю, это твой день рождения! Действительно особенный день.",
+                "Title": "When It's Windy",
+                "Content": "Ahhhh~ What a nice breeze~",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Ой-ой? Ой-ой-ой?",
+                "Title": "When the Wind Is Blowing",
+                "Content": "My hat's gonna get blown away!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Well are those who rise in the early morn, while those late to bed I shall forewarn~",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Yo! Afternoon! Had lunch?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Hee-hee, moon's out, and so am I!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Oh, you sleepy? Get some rest, I'm gonna take a walk by myself...",
+                "Tips": []
+            },
+            {
+                "Title": "About Hu Tao: Name",
+                "Content": "Hu as in \"Who put me in this coffin?\" and Tao as in \"I can't geT OUt!\" Hehe... No, not funny?",
+                "Tips": []
+            },
+            {
+                "Title": "About Hu Tao: Favorite Tricks",
+                "Content": "Lemme show you some fire tricks. First... Fire! And then... Whoosh! Fire butterfly! Be free!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Curiosity",
+                "Content": "You've been all over, so you must've seen a lot. When you've got the time, tell me your story, yea?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Night",
+                "Content": "Run around all you like during the day, but you should be careful during the night. When I'm not around, best keep your wits about you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Helper",
+                "Content": "Need a hand, need a hand? I'm here! If you need some assistance, I'm here to give it my all to the very end!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Battle",
+                "Content": "Fighting's a pain. For me, it's not an objective so much as a means to an end. Using the means to reach the end, to fight for that which I will not compromise on — it's in this way that you and I are the same.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Vision... Vision...? Oh, this thing? Yeah, whatever...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "We are entrusted by the people to loyally see out their wishes. Wangsheng Funeral Parlor is special, in that it carries a dual responsibility, to those both of this realm, and the next.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Some plants only grow in gloomier spots with ample moonlight. You ever seen any? Oh, no? Well, I'll have to show you next time.",
+                "Tips": []
+            },
+            {
+                "Title": "About Zhongli",
+                "Content": "Zhongli looks young, but his personality is a bit dusty. Knows everything, but doesn't fret over anything. Hmm... Couldn't be that he's a...<br>Hehe, forget it, whatever.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Qiqi",
+                "Content": "Have you seen Qiqi? Tell me where she is, quickly. I need to go seal her away, hee-hee!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Baizhu",
+                "Content": "Baizhu? Ugh, that guy...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Ningguang",
+                "Content": "Tianquan Ningguang... Well-off, a radiant gaze, exquisite face, in the know and capable of anything!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Beidou",
+                "Content": "Beidou is well-known in Liyue. She doesn't know me, but that's cool, me just knowing about her is enough. Aw man... I really do wanna make friends with her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xingqiu",
+                "Content": "I hear master Xingqiu is writing a book? Standard novella, or a ghost story? I think I should go tell him about all the things I run into — that'd make for a really good read!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Chongyun",
+                "Content": "All yang and no yin? Huh, who knew such people existed in this world?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiao",
+                "Content": "What would I know of the adepti? Ai-yai-yai, that kind of stuff is top-secret! Don't come asking me about it!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Keqing",
+                "Content": "The Yuheng, Keqing... she's quite hard to talk to. She's so uptight, hehe... Really makes me wanna mess with her. She wouldn't knock me in the head with her sword though, right? Or would she...?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiangling",
+                "Content": "Xiangling's a riot! Only a little \"boo\" and she jumps, she's so easy to scare! Being in the industry that I am, I just love these kinds of people the most. Gotta keep it in check though, in case Guoba ends up toasting me instead.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yun Jin",
+                "Content": "Yun Jin always appears so graceful on formal occasions, but you'd be surprised how friendly she is in private! I made a bet with her once, and the loser had to sing lyrics of the winner's choice in their own singing style. My my, I wish you could have heard her operatic version of the Hilitune!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Shenhe",
+                "Content": "She is quite the fascinating individual, completely different from anyone else I've encountered. Do you think if I started eating divine herbs and drinking the dew of the mountains every single day, I'd be able to look as pure and pristine as she does? Oh~!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Hu Tao: I",
+                "Content": "♪Silly-churl, billy-churl, silly-billy hilichurl. Frilly-churl, willy-churl, frilly-willy hilichurl♪ <br>Ah, hehe...",
+                "Tips": []
+            },
+            {
+                "Title": "More About Hu Tao: II",
+                "Content": "Versemonger of the darkest alleys — that's me!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Hu Tao: III",
+                "Content": "If you ask me, there's nothing hard or scary about working at Wangsheng Funeral Parlor, it's just a pain is all. It's a shame — others see us going out to work at night and just don't understand — and that's what scares them. *sigh* You all just don't understand!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Hu Tao: IV",
+                "Content": "I'm Wangsheng Funeral Parlor's 77th Funeral Director, my grandfather was the 75th. First thing I took over was funeral affairs. Haha, surprising huh? And just like that, it's already been a few years... Time really does go by so quickly.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Hu Tao: V",
+                "Content": "Balance must be maintained, and yet destinies remain variable. Death has its own rules, and yet is still hard to predict. Remember — no matter where, no matter when, no matter what the reason — one should never poke fun at death. Only once you know and respect death can you truly understand the value of life.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Hu Tao's Hobbies",
+                "Content": "A bright moon aloft amid the vast, clear skies... Moments like these are just perfect for writing poetry.",
+                "Tips": []
+            },
+            {
+                "Title": "Hu Tao's Troubles",
+                "Content": "*sigh* I gotta find something fun to do... Sitting around doing nothing is a fate worse than death.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "♪La~la~la~ Steamed fish with a side of prawn dumplings~",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Qingxin Slime Condensate... Bleugh... Surely this is Xiangling getting payback...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Splendid, splendid! Now, allow me to compose a poem in loving memory of this dish.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Sure you don't want my help? C'mon, it's a great deal: cook twice the amount in the same time!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Ugh, I declare this dish dead, rest in peace.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Tonight the stars are dazzling and the moon majestic, it must be a special day... But just what day could it be... Haha, I know, I know! It's your birthday! It really is a great day.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "O-ya? O-ya-ya-ya?",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Ух, это было здорово. Спасибо!",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Yeah, this is good, thanks!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Кто бы мог подумать, что я, Ху Тао, стану такой сильной? Энергия бьёт ключом, а сердце рвётся в небо! Как же здорово!",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I never imagined that I, Hu Tao, could ever be like this. Energy like a rushing torrent, a heart soaring like a gliding eagle! I feel great!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Если я достигну пика силы, то придёт пора подвергнуть испытанию душу. Только благодаря тебе я смогла ступить в эти неизведанные чертоги. Здесь сердце и душа будто сливаются в единое облако... Рождение и смерть, все явления земные и небесные - это есть мы.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "If I reach my full physical potential, then the next test is of the heart. It's largely thanks to you that I've been able to step foot into this uncharted territory. It is here that heart and soul are as one like clouds. Death is a constant for all among the multitudes that sit beneath the heavens.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Ух!",
+                "Title": "Elemental Skill: I",
+                "Content": "Huh!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Ци!",
+                "Title": "Elemental Skill: II",
+                "Content": "Chi!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Ха!",
+                "Title": "Elemental Skill: III",
+                "Content": "Suh!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Уже пора!",
+                "Title": "Elemental Burst: I",
+                "Content": "Time to go!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Пока!",
+                "Title": "Elemental Burst: II",
+                "Content": "Cross over!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Огня языки, полыхают портки!",
+                "Title": "Elemental Burst: III",
+                "Content": "Pyre, pyre, pants on fire!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Ух!",
+                "Title": "Sprint Start: I",
+                "Content": "Huyoh!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта II",
-                "Content": "Вперёд!",
+                "Title": "Sprint Start: II",
+                "Content": "Go~",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта: III",
-                "Content": "Яху...",
+                "Title": "Sprint Start: III",
+                "Content": "Hyu~",
                 "Tips": []
             },
             {
-                "Title": "Запуск планера I",
-                "Content": "На крыльях ветра...",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "With the wind~",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Джекпот!",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Jackpot!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Какой милый гробик с сокровищами!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Oh, what a cute treasure coffin!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Закопаем его в землю и подождём, пока вырастет много сундуков с сокровищами!",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "If we bury it, maybe it'll spring back to life!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Ой-ой!",
+                "Title": "Low HP: I",
+                "Content": "Ayaya!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Ииииии!",
+                "Title": "Low HP: II",
+                "Content": "Eeeeeee!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Что-то мне это не нравится!",
+                "Title": "Low HP: III",
+                "Content": "This isn't good!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Полегче!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Take it easy!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Дай мне попробовать!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Lemme have a go!",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Неужто... пришло моё время?",
+                "Title": "Fallen: I",
+                "Content": "Is it... my time?",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Я не забуду этого...",
+                "Title": "Fallen: II",
+                "Content": "I'll remember that...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Ах...",
+                "Title": "Fallen: III",
+                "Content": "Argh...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Прекрати!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Quit it!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Ну что, объединим усилия?",
+                "Title": "Joining Party: I",
+                "Content": "Oh? Is it time for me to join you?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "А глаз-то намётан!",
+                "Title": "Joining Party: II",
+                "Content": "Good eye!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Одного выдворим - все разбегутся!",
+                "Title": "Joining Party: III",
+                "Content": "Send one, send 'em all!",
                 "Tips": []
             }
         ]
@@ -496,8 +496,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Тягучий аромат",
-                "Desc": "Наряд Ху Тао. Повседневная рабочая одежда управляющей ритуального бюро «Ваншэн».",
+                "Name": "Plum Blossom Bouquet",
+                "Desc": "Hu Tao's outfit. The daily work clothes of the Wangsheng Funeral Parlor's director.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -505,17 +505,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108200,
             "JD": 108190,
-            "Name": "<b>«Призрачный марш»</b>",
-            "Eff": "Воскрешает персонажа и восстанавливает ему 15% от макс. HP + 550 HP.",
-            "Desc": "Особое блюдо Ху Тао. Круглолицые призраки, сваленные в кучу, довольно забавны и милы, но если любопытство вас пересилит, и вы всё-таки попробуете одного из них, то вы будете долго жалеть... Ведь внутри вас ждёт головокружительное, вкусопомрачающее... «понятия не имею, что это такое!!!»",
+            "Name": "<b></b>",
+            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
+            "Desc": "Hu Tao's specialty. The round-faced ghouls seem quite cute, squeezed into a pile as they are. But if you were to fall to temptation and try but one of them, you may yet come to regret it for a long while... After all, this plate is full of top-quality, taste-bud-blasting— Actually, what on earth is this stuff, anyway?",
             "Recipe": {
                 "100063": 2,
                 "100015": 2
             }
         },
         "Namecard": {
-            "Name": "<b>Упокоение духов</b>",
-            "Desc": "Именная карта.<br>Владелица ритуального бюро Ху Тао вовсе не мрачная... По большей части.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Director Hu Tao isn't scary at all. Probably.",
             "Pic": "UI_NameCardPic_Hutao_P"
         }
     }

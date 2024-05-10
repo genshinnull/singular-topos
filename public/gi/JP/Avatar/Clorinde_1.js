@@ -1063,6 +1063,532 @@ var _AvatarSkillPConfig_ = {
                         "Icon": "UI_Talent_S_Clorinde_04"
                     }
                 ]
+            },
+            "3": {
+                "BattleSkills": [
+                    {
+                        "Name": "Normal Attack: Oath of Hunting Shadows",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and fires Suppressing Shots in a fan pattern with her pistolet.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Num": 1,
+                        "Lock": 5.0,
+                        "Icon": "Skill_A_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "1-Hit DMG",
+                                "ParamLevelList": [
+                                    "54.06%",
+                                    "58.46%",
+                                    "62.86%",
+                                    "69.146%",
+                                    "73.546%",
+                                    "78.575%",
+                                    "85.49%",
+                                    "92.404%",
+                                    "99.319%",
+                                    "106.862%",
+                                    "114.405%",
+                                    "121.948%",
+                                    "129.492%",
+                                    "137.035%",
+                                    "144.578%"
+                                ]
+                            },
+                            {
+                                "Desc": "2-Hit DMG",
+                                "ParamLevelList": [
+                                    "51.628%",
+                                    "55.831%",
+                                    "60.033%",
+                                    "66.036%",
+                                    "70.239%",
+                                    "75.041%",
+                                    "81.645%",
+                                    "88.248%",
+                                    "94.852%",
+                                    "102.056%",
+                                    "109.26%",
+                                    "116.464%",
+                                    "123.668%",
+                                    "130.872%",
+                                    "138.076%"
+                                ]
+                            },
+                            {
+                                "Desc": "3-Hit DMG",
+                                "ParamLevelList": [
+                                    "34.185%+34.185%",
+                                    "36.968%+36.968%",
+                                    "39.75%+39.75%",
+                                    "43.725%+43.725%",
+                                    "46.507%+46.507%",
+                                    "49.687%+49.687%",
+                                    "54.06%+54.06%",
+                                    "58.433%+58.433%",
+                                    "62.805%+62.805%",
+                                    "67.575%+67.575%",
+                                    "72.345%+72.345%",
+                                    "77.115%+77.115%",
+                                    "81.885%+81.885%",
+                                    "86.655%+86.655%",
+                                    "91.425%+91.425%"
+                                ]
+                            },
+                            {
+                                "Desc": "4-Hit DMG",
+                                "ParamLevelList": [
+                                    "23.134%+23.134%+23.134%",
+                                    "25.017%+25.017%+25.017%",
+                                    "26.9%+26.9%+26.9%",
+                                    "29.59%+29.59%+29.59%",
+                                    "31.473%+31.473%+31.473%",
+                                    "33.625%+33.625%+33.625%",
+                                    "36.584%+36.584%+36.584%",
+                                    "39.543%+39.543%+39.543%",
+                                    "42.502%+42.502%+42.502%",
+                                    "45.73%+45.73%+45.73%",
+                                    "48.958%+48.958%+48.958%",
+                                    "52.186%+52.186%+52.186%",
+                                    "55.414%+55.414%+55.414%",
+                                    "58.642%+58.642%+58.642%",
+                                    "61.87%+61.87%+61.87%"
+                                ]
+                            },
+                            {
+                                "Desc": "5-Hit DMG",
+                                "ParamLevelList": [
+                                    "90.01%",
+                                    "97.337%",
+                                    "104.663%",
+                                    "115.129%",
+                                    "122.456%",
+                                    "130.829%",
+                                    "142.342%",
+                                    "153.855%",
+                                    "165.367%",
+                                    "177.927%",
+                                    "190.487%",
+                                    "203.046%",
+                                    "215.606%",
+                                    "228.165%",
+                                    "240.725%"
+                                ]
+                            },
+                            {
+                                "Desc": "Charged Attack DMG",
+                                "ParamLevelList": [
+                                    "128.14%",
+                                    "138.57%",
+                                    "149.0%",
+                                    "163.9%",
+                                    "174.33%",
+                                    "186.25%",
+                                    "202.64%",
+                                    "219.03%",
+                                    "235.42%",
+                                    "253.3%",
+                                    "271.18%",
+                                    "289.06%",
+                                    "306.94%",
+                                    "324.82%",
+                                    "342.7%"
+                                ]
+                            },
+                            {
+                                "Desc": "Charged Attack Stamina Cost",
+                                "ParamLevelList": [
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
+                                ]
+                            },
+                            {
+                                "Desc": "Plunge DMG",
+                                "ParamLevelList": [
+                                    "63.932%",
+                                    "69.136%",
+                                    "74.34%",
+                                    "81.774%",
+                                    "86.978%",
+                                    "92.925%",
+                                    "101.102%",
+                                    "109.28%",
+                                    "117.457%",
+                                    "126.378%",
+                                    "135.299%",
+                                    "144.22%",
+                                    "153.14%",
+                                    "162.061%",
+                                    "170.982%"
+                                ]
+                            },
+                            {
+                                "Desc": "Low/High Plunge DMG",
+                                "ParamLevelList": [
+                                    "127.838%/159.676%",
+                                    "138.243%/172.673%",
+                                    "148.649%/185.67%",
+                                    "163.513%/204.237%",
+                                    "173.919%/217.234%",
+                                    "185.811%/232.087%",
+                                    "202.162%/252.511%",
+                                    "218.513%/272.935%",
+                                    "234.865%/293.359%",
+                                    "252.702%/315.639%",
+                                    "270.54%/337.919%",
+                                    "288.378%/360.2%",
+                                    "306.216%/382.48%",
+                                    "324.054%/404.761%",
+                                    "341.892%/427.041%"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Hunter's Vigil",
+                        "Desc": "Preparing her pistolet, she enters the \"Night Vigil\" state, using steel and shot together. In this state, Clorinde's Normal Attacks will be transformed into \"Swift Hunt\" pistolet attacks, and the DMG dealt is converted into <color style='color:#FFACFF;'>Electro DMG</color> that cannot be overridden by infusions. Using her Elemental Skill will transform it into \"Impale the Night\": Perform a lunging attack, dealing <color style='color:#FFACFF;'>Electro DMG</color>. The DMG done through the aforementioned method is considered Normal Attack DMG.<br><br><color style='color:#FFD780;'>Swift Hunt</color><br> ·  When her Bond of Life is equal to or greater than 100% of her max HP: Performs a pistolet shot.<br> ·  When her Bond of Life is less than 100%, firing her pistolet will grant her Bond of Life, with the amount gained based on her max HP. The shots she fires can pierce opponents, and DMG dealt to opponents in their path is increased.<br><br><color style='color:#FFD780;'>Impale the Night</color><br>The current percentage value of Clorinde's Bond of Life determines its effect:<br> ·  When the Bond of Life value is 0%, perform a normal lunging strike;<br> ·  When the Bond of Life value is less than 100% of her max HP, Clorinde is healed based on the Bond of Life Value, and the AoE of the lunging attack and the DMG dealt is increased;<br> ·  When the value of the Bond of Life is equal to or greater than 100% of her max HP, use Impale the Night: Pact. The healing multiplier is increased, and the AoE and DMG dealt by the lunge is increased even further.<br><br>In addition, when Clorinde is in the Night Vigil state, healing effects other than Impale the Night will not take effect and will instead be converted into a Bond of Life that is a percentage of the healing that would have been received.<br><br>Clorinde will exit the \"Night Vigil\" state when she leaves the field.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, when Clorinde's Swift Hunt shots strike opponents, a Surging Blade will fall on their position, dealing Ousia-aligned <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><i>Though the evil that lurked in the shadows of the night had been purged across thousands of years, a shadow that the light could not reach clouded human hearts.<br>Even now, the warning left by the Golden Hunter is etched into her memory: Those of the Night Vigil, carrying aloft lit candles against the blackness, have greater need still to remain vigilant. Be not corrupted by the cold dark.</i>",
+                        "Num": 1,
+                        "Lock": 12.0,
+                        "Icon": "Skill_S_Clorinde_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Swift Hunt DMG",
+                                "ParamLevelList": [
+                                    "26.763%/38.786%",
+                                    "28.942%/41.943%",
+                                    "31.12%/45.1%",
+                                    "34.232%/49.61%",
+                                    "36.41%/52.767%",
+                                    "38.9%/56.375%",
+                                    "42.323%/61.336%",
+                                    "45.746%/66.297%",
+                                    "49.17%/71.258%",
+                                    "52.904%/76.67%",
+                                    "56.638%/82.082%",
+                                    "60.373%/87.494%",
+                                    "64.107%/92.906%",
+                                    "67.842%/98.318%",
+                                    "71.576%/103.73%"
+                                ]
+                            },
+                            {
+                                "Desc": "Swift Hunt Bond of Life Gain",
+                                "ParamLevelList": [
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP",
+                                    "35.0% Max HP"
+                                ]
+                            },
+                            {
+                                "Desc": "Impale the Night DMG",
+                                "ParamLevelList": [
+                                    "32.972%/43.963%/23.392%×3",
+                                    "35.656%/47.542%/25.296%×3",
+                                    "38.34%/51.12%/27.2%×3",
+                                    "42.174%/56.232%/29.92%×3",
+                                    "44.858%/59.81%/31.824%×3",
+                                    "47.925%/63.9%/34.0%×3",
+                                    "52.142%/69.523%/36.992%×3",
+                                    "56.36%/75.146%/39.984%×3",
+                                    "60.577%/80.77%/42.976%×3",
+                                    "65.178%/86.904%/46.24%×3",
+                                    "69.779%/93.038%/49.504%×3",
+                                    "74.38%/99.173%/52.768%×3",
+                                    "78.98%/105.307%/56.032%×3",
+                                    "83.581%/111.442%/59.296%×3",
+                                    "88.182%/117.576%/62.56%×3"
+                                ]
+                            },
+                            {
+                                "Desc": "Impale the Night Healing",
+                                "ParamLevelList": [
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life",
+                                    "0%/104.0%/110.0% Bond of Life"
+                                ]
+                            },
+                            {
+                                "Desc": "Bond of Life Conversion",
+                                "ParamLevelList": [
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing",
+                                    "80.0% Healing"
+                                ]
+                            },
+                            {
+                                "Desc": "Surging Blade DMG",
+                                "ParamLevelList": [
+                                    "43.2%",
+                                    "46.44%",
+                                    "49.68%",
+                                    "54.0%",
+                                    "57.24%",
+                                    "60.48%",
+                                    "64.8%",
+                                    "69.12%",
+                                    "73.44%",
+                                    "77.76%",
+                                    "82.08%",
+                                    "86.4%",
+                                    "91.8%",
+                                    "97.2%",
+                                    "102.6%"
+                                ]
+                            },
+                            {
+                                "Desc": "Surging Blade Interval",
+                                "ParamLevelList": [
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Night Vigil Duration",
+                                "ParamLevelList": [
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "Last Lightfall",
+                        "Desc": "Grants herself a Bond of Life based upon her own max HP before swiftly evading and striking with saber and sidearm as one, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>It is said the legacy of the ancient art of resisting non-human beings with but a mortal body can be traced back to the Lochknights who resisted the Remurian Empire.<br>Be that as it may, so long as one can find a way to control the level of force used, it's not as if it cannot be used in duels against ordinary opponents.</i>",
+                        "Num": 1,
+                        "Lock": 15.0,
+                        "Icon": "Skill_E_Clorinde_01",
+                        "ParamDesc": [
+                            {
+                                "Desc": "Skill DMG",
+                                "ParamLevelList": [
+                                    "126.88%×5",
+                                    "136.396%×5",
+                                    "145.912%×5",
+                                    "158.6%×5",
+                                    "168.116%×5",
+                                    "177.632%×5",
+                                    "190.32%×5",
+                                    "203.008%×5",
+                                    "215.696%×5",
+                                    "228.384%×5",
+                                    "241.072%×5",
+                                    "253.76%×5",
+                                    "269.62%×5",
+                                    "285.48%×5",
+                                    "301.34%×5"
+                                ]
+                            },
+                            {
+                                "Desc": "Bond of Life Gain",
+                                "ParamLevelList": [
+                                    "66.0% Max HP",
+                                    "72.0% Max HP",
+                                    "78.0% Max HP",
+                                    "84.0% Max HP",
+                                    "90.0% Max HP",
+                                    "96.0% Max HP",
+                                    "102.0% Max HP",
+                                    "108.0% Max HP",
+                                    "114.0% Max HP",
+                                    "120.0% Max HP",
+                                    "126.0% Max HP",
+                                    "132.0% Max HP",
+                                    "138.0% Max HP",
+                                    "144.0% Max HP",
+                                    "150.0% Max HP"
+                                ]
+                            },
+                            {
+                                "Desc": "CD",
+                                "ParamLevelList": [
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
+                                ]
+                            },
+                            {
+                                "Desc": "Energy Cost",
+                                "ParamLevelList": [
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0",
+                                    "60.0"
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "PassiveSkills": [
+                    {
+                        "Name": "Dark-Shattering Flame",
+                        "Desc": "After a nearby party member triggers a <color style='color:#FFACFF;'>Electro-related reaction</color> against an opponent, <color style='color:#FFACFF;'>Electro DMG</color> dealt by Clorinde's Normal Attacks and <color style='color:#FFD780;'>Last Lightfall</color> will be increased by 20% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. The Maximum DMG increase achievable this way for the above attacks is 1,800.",
+                        "Icon": "UI_Talent_S_Clorinde_05"
+                    },
+                    {
+                        "Name": "Lawful Remuneration",
+                        "Desc": "If Clorinde's Bond of Life is equal to or greater than 100% of her Max HP, her CRIT Rate will increase by 10% for 15s whenever her Bond of Life value increases or decreases. Max 2 stacks. Each stack is counted independently.<br>Additionally, <color style='color:#FFD780;'>Hunter's Vigil</color>'s Night Vigil state is buffed: While it is active, the percent of healing converted to Bond of Life increases to 100%.",
+                        "Icon": "UI_Talent_S_Clorinde_06"
+                    },
+                    {
+                        "Name": "Night Vigil's Harvest",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Fontaine</color> on the mini-map.",
+                        "Icon": "UI_Talent_S_Liney_07"
+                    }
+                ],
+                "Constellations": [
+                    {
+                        "Level": 1,
+                        "Name": "\"From This Day, I Pass the Candle's Shadow-Veil\"",
+                        "Desc": "While <color style='color:#FFD780;'>Hunter's Vigil</color>'s Night Vigil state is active, when <color style='color:#FFACFF;'>Electro DMG</color> from Clorinde's Normal Attacks hit opponents, they will trigger 2 coordinated attacks from a Nightvigil Shade summoned near the hit opponent, each dealing 30% of Clorinde's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.<br>This effect can occur once every 1.2s. DMG dealt this way is considered Normal Attack DMG.",
+                        "Icon": "UI_Talent_S_Clorinde_01"
+                    },
+                    {
+                        "Level": 2,
+                        "Name": "\"Now, As We Face the Perils of the Long Night\"",
+                        "Desc": "Enhance the Passive Talent \"Dark-Shattering Flame\": After a nearby party member triggers a <color style='color:#FFACFF;'>Electro-related reaction</color> against an opponent, <color style='color:#FFACFF;'>Electro DMG</color> dealt by Normal Attacks and <color style='color:#FFD780;'>Last Lightfall</color> will be increased by 30% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. When you have 3 stacks, Clorinde's interruption resistance will be increased. The Maximum DMG increase achievable this way for the above attacks is 2,700.<br>You must first unlock the Passive Talent \"Dark-Shattering Flame.\"",
+                        "Icon": "UI_Talent_S_Clorinde_02"
+                    },
+                    {
+                        "Level": 3,
+                        "Name": "\"I Pledge to Remember the Oath of Daylight\"",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hunter's Vigil</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Icon": "UI_Talent_U_Clorinde_02"
+                    },
+                    {
+                        "Level": 4,
+                        "Name": "\"To Enshrine Tears, Life, and Love\"",
+                        "Desc": "When <color style='color:#FFD780;'>Last Lightfall</color> deals DMG to opponent(s), DMG dealt is increased based on Clorinde's Bond of Life percentage. Every 1% of her current Bond of Life will increase <color style='color:#FFD780;'>Last Lightfall</color> DMG by 2%. The maximum <color style='color:#FFD780;'>Last Lightfall</color> DMG increase achievable this way is 200%.",
+                        "Icon": "UI_Talent_S_Clorinde_03"
+                    },
+                    {
+                        "Level": 5,
+                        "Name": "\"Holding Dawn's Coming as My Votive\"",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Last Lightfall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Icon": "UI_Talent_U_Clorinde_01"
+                    },
+                    {
+                        "Level": 6,
+                        "Name": "\"And So Shall I Never Despair\"",
+                        "Desc": "For 12s after <color style='color:#FFD780;'>Hunter's Vigil</color> is used, Clorinde's CRIT Rate will be increased by 10%, and her CRIT DMG by 70%.<br>Additionally, while Night Vigil is active, a Glimbright Shade will appear under specific circumstances, attacking opponents and dealing 200% of Clorinde's ATK as <color style='color:#FFACFF;'>Electro DMG</color>. DMG dealt this way is considered Normal Attack DMG.<br>The Glimbright Shade will appear under the following circumstances:<br> ·  When Clorinde is about to be attacked by an opponent.<br> ·  When Clorinde uses Impale the Night: Pact.<br>1 Glimbright Shade can be summoned in the aforementioned ways every 1s. 6 Shades can be summoned per single Night Vigil duration.<br>In addition, while Night Vigil is active, the DMG Clorinde receives is decreased by 80% and her interruption resistance is increased. This effect will disappear after the Night Vigil state ends or 1s after she summons 6 Glimbright Shades.",
+                        "Icon": "UI_Talent_S_Clorinde_04"
+                    }
+                ]
             }
         }
     }

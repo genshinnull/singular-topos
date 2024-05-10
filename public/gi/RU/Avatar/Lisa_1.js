@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Касание молнии",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов молнией, наносящих <color style='color:#FFACFF;'>Электро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#FFACFF;'>Электро урон по площади</color>, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию молнии, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#FFACFF;'>Электро урон по площади</color>.",
+                        "Name": "Normal Attack: Lightning Touch",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 lightning attacks that deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#FFACFF;'>AoE Electro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Electro, Lisa plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FFACFF;'>AoE Electro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "39.6%",
                                     "42.57%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "35.92%",
                                     "38.614%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "42.8%",
                                     "46.01%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "54.96%",
                                     "59.082%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "177.12%",
                                     "190.404%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Пурпурная дуга",
-                        "Desc": "Фокусирует силу молнии на вечно мешающих надоедливых существах.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Выпускает самонаводящийся шар молнии, который при попадании наносит <color style='color:#FFACFF;'>Электро урон</color> и накладывает на противников в небольшом радиусе статус Проводник (может складываться до 3 раз).<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Произносит заклинание, вызывающее с небес гром, который наносит <color style='color:#FFACFF;'>Электро урон</color> окружающим врагам. Также наносит дополнительный урон врагам со статусом Проводник, в зависимости от количества складываний, при этом снимая с них этот статус.<br><br><i>Цвет настроения - пурпурный Электро.</i>",
+                        "Name": "Violet Arc",
+                        "Desc": "Channels the power of lightning to sweep bothersome matters away.<br><br><color style='color:#FFD780;'>Press</color><br>Releases a homing Lightning Orb.<br>On hit, it deals <color style='color:#FFACFF;'>Electro DMG</color> and applies a stack of the Conductive status (max 3 stacks) to opponents in a small AoE.<br><br><color style='color:#FFD780;'>Hold</color><br>After an extended casting time, calls down lightning from the heavens, dealing massive <color style='color:#FFACFF;'>Electro DMG</color> to all nearby opponents.<br>Deals great amounts of extra damage to opponents based on the number of Conductive stacks applied to them, and clears their Conductive status.<br><br><i>Electro Purple is the raiment of the Witch of Purple Rose.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Lisa_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон быстрого нажатия",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -211,27 +211,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Откат быстрого нажатия",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек.",
-                                    "1.0 сек."
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия по непроводниковым целям",
+                                "Desc": "Non-Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "320.0%",
                                     "344.0%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия по целям с 1х проводником",
+                                "Desc": "Stack 1 Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "368.0%",
                                     "395.6%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия по целям с 2х проводником",
+                                "Desc": "Stack 2 Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "424.0%",
                                     "455.8%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия по целям с 3х проводником",
+                                "Desc": "Stack 3 Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "487.2%",
                                     "523.74%",
@@ -311,36 +311,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Откат долгого нажатия",
+                                "Desc": "Holding CD",
                                 "ParamLevelList": [
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек."
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Громовая роза",
-                        "Desc": "Призывает громовую розу, которая отталкивает окружающих врагов и наносит им <color style='color:#FFACFF;'>Электро урон</color>.<br>В течение продолжительного времени атакует окружающих врагов, нанося им <color style='color:#FFACFF;'>Электро урон</color>.<br><br><i>Красота этой розы находится за гранью нашего понимания, так же как и её бьющие током шипы.</i>",
+                        "Name": "Lightning Rose",
+                        "Desc": "Summons a Lightning Rose that unleashes powerful lightning bolts, launching surrounding opponents and dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br>The Lightning Rose will continuously emit lightning to knock back opponents and deal <color style='color:#FFACFF;'>Electro DMG</color> throughout the ability's duration.<br><br><i>This rose is beautiful, but beware its mortal thorns.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Lisa_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон от удара молнии",
+                                "Desc": "Discharge DMG",
                                 "ParamLevelList": [
                                     "36.56%",
                                     "39.302%",
@@ -360,47 +360,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Остаточная индукция",
-                        "Desc": "Попадания заряженной атакой накладывают на врагов статус Проводник навыка <color style='color:#FFD780;'>Пурпурная дуга</color>.",
+                        "Name": "Induced Aftershock",
+                        "Desc": "Hits by Charged Attacks apply <color style='color:#FFD780;'>Violet Arc</color>'s Conductive status to opponents.",
                         "Icon": "UI_Talent_S_Lisa_05"
                     },
                     {
-                        "Name": "Сила электрического поля",
-                        "Desc": "Попадание навыком <color style='color:#FFD780;'>Громовая роза</color> уменьшает защиту противника на 15% в течение 10 сек.",
+                        "Name": "Static Electricity Field",
+                        "Desc": "Opponents hit by <color style='color:#FFD780;'>Lightning Rose</color> have their DEF decreased by 15% for 10s.",
                         "Icon": "UI_Talent_S_Lisa_06"
                     },
                     {
-                        "Name": "Знаток зелий",
-                        "Desc": "При создании зелий имеет 20% шанс восстановить часть использованных материалов.",
+                        "Name": "General Pharmaceutics",
+                        "Desc": "When Lisa crafts a potion, she has a 20% chance to refund a portion of the crafting materials used.",
                         "Icon": "UI_Talent_Combine_Potion"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Замыкание цепи",
-                        "Desc": "За каждое попадание долгим нажатием навыка <color style='color:#FFD780;'>Пурпурная дуга</color> Лиза восстанавливает 2 ед. энергии.<br>Не более 10 ед. энергии за раз.",
+                        "Name": "Infinite Circuit",
+                        "Desc": "Lisa regenerates 2 Energy for every opponent hit while holding <color style='color:#FFD780;'>Violet Arc</color>.<br>A maximum of 10 Energy can be regenerated in this manner at any one time.",
                         "Icon": "UI_Talent_S_Lisa_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Электромагнитное поле",
-                        "Desc": "Долгое нажатие навыка <color style='color:#FFD780;'>Пурпурная дуга</color> даёт следующие эффекты:<br> ·  Увеличивает защиту на 25%.<br> ·  Повышает устойчивость Лизы к прерыванию.",
+                        "Name": "Electromagnetic Field",
+                        "Desc": "Holding <color style='color:#FFD780;'>Violet Arc</color> has the following effects:<br> · Increases DEF by 25%.<br> · Increases Lisa's resistance to interruption.",
                         "Icon": "UI_Talent_S_Lisa_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Резонанс цепи",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Громовая роза</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Resonant Thunder",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lightning Rose</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Lisa_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Извержение плазмы",
-                        "Desc": "Увеличивает количество ударов молнии навыка <color style='color:#FFD780;'>Громовая роза</color> до 1-3.",
+                        "Name": "Plasma Eruption",
+                        "Desc": "<color style='color:#FFD780;'>Lightning Rose</color> now unleashes 1-3 lightning bolts when it attacks.",
                         "Icon": "UI_Talent_S_Lisa_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Электро казнь",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Пурпурная дуга</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Electrocute",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Violet Arc</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Lisa_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Импульс ведьмы",
-                        "Desc": "При переключении на Лизу накладывает на окружающих врагов 3 статуса Проводник навыка <color style='color:#FFD780;'>Пурпурная дуга</color>.<br>Может возникнуть раз в 5 сек.",
+                        "Name": "Pulsating Witch",
+                        "Desc": "When Lisa takes the field, she applies 3 stacks of <color style='color:#FFD780;'>Violet Arc</color>'s Conductive status onto nearby opponents.<br>This effect can only occur once every 5s.",
                         "Icon": "UI_Talent_S_Lisa_04"
                     }
                 ]

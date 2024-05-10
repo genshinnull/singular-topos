@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "물 원소 또는 번개 원소의 영향을 받은 적에게 주는 피해가 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> / <color style='color:#99FFFFFF'>36%</color>  증가한다"
+                    " "
                 ]
             }
         }

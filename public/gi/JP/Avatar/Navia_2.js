@@ -4,481 +4,481 @@ var _AvatarFetterConfig_ = {
     "91": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "フォンテーヌの法律は非常に厳格だが、社会の気風は比較的自由だ。フォンテーヌに存在する大小の民間組織——マフィアとも云う——は、起源も、沿革も、目的も、スタイルも異にしている。<br>例えば、一時台頭していた「ボウシクラゲ団」は、水域の生態環境の保護を主張する団体だったが、実は爆弾愛好家たちによって設立された。<br>そういった組織に比べて、棘薔薇の会は若い会長がやや活発すぎるものの、基本的には法を遵守しており、信頼できる良い組織である。<br>対外的な公式説明によると、棘薔薇の会は「民衆の生活を第一に考え、各業界にまたがって人々のために全力で難題の解決に取り組み、必要があればフォンテーヌ政府とも連携する団体」である。<br>一方、ナヴィアに言わせれば、棘薔薇の会は「どんな人でも受け入れ、どんなことでも手伝い、適時適切に声をあげ、適切に発砲するビジネスパートナー」だそうだ。<br>どちらの説明もほぼ間違ってはいないため、好きなほうを採ればよい。ただ、後者を採った者は、ナヴィアと友達になれる可能性が高いだろう。",
+                "Title": "Character Details",
+                "Content": "Fontaine's laws are very strict, but its people are quite free-spirited. Fontainian society contains all manner of social organizations, clubs, or factions, all of which have their own origins, development, goals, and style.<br>For example, the short-lived Hat Jellyfish Association ostensibly promoted the protection of the waters and those living within, but was in truth founded by a band of explosives enthusiasts.<br>By comparison, the Spina di Rosula are a law-abiding, reliable lot, their overly rambunctious young President notwithstanding.<br>In official statements, the Spina proclaims itself to be a citizen-oriented society that involves many walks of life and focuses its efforts on solving difficult issues amongst the common folk, and that it will cooperate with the Fontainian authorities where needed.<br>If you ask Navia, she'd tell you that the Spina serves as a business partner with all sorts of people in it, that will help with any problem, using the velvet glove or the iron fist as appropriate.<br>Neither of these descriptions are mistaken, at least in broad strokes, so you may choose the one you prefer — though it is worth noting that those who choose the latter wording will find it easier to make friends with Navia.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "フォンテーヌで「劇を観て育った」と言う人がいれば、それは「水を飲んで育った」と言っているのと同じことで、取り立てて言うほどのことではない。<br>ナヴィアも例外ではなかった。幼い頃は舞台上で繰り広げられる物語に夢中になり、父親にねだってチケットを買ってもらった。ただ舞台下の観客席に座って、舞台上の役者と共に波瀾万丈の一幕一幕を経験するために。<br>しかしナヴィアが持っていた劇への感情は、棘薔薇の会の仕事に関わり始めてから変わり始めた。劇における「衝突」は、交渉のテーブルにおけるものほど頻繁ではないようだ。メイクで表現される傷痕は、サーンドル河の住民の体にいつでも見られるものだ…<br>次第に、彼女は歌劇場に足を運ばなくなり、周りの人の面倒を見ることに時間をかけるようになった。舞台上の悲劇は人目を引くが、ナヴィアはそんな悲劇が現実に演じられることはあってほしくなかった。<br>立場の違いから一緒になれない恋人が、抗争の泥沼から抜け出すにはどうすればいい？事故で仕事を失った壮年の者が、家族を養っていくにはどうすればいい？<br>——世の中にはこうした問題が山積みだ。それは棘薔薇の会の活動を支える主要なビジネスとは異なり、円満に解決させられたとしても何の収益も得られない。それでもナヴィアは力の限り手を差し伸べ続けた。<br>そんなお節介を拒絶する者がいれば、彼女は胸を張ってこう反論するだろう。<br>「それがどうして些細なことだなんて言えるの！」ナヴィアは相手が二の句を継げないように、あえて堂々と言った。「こうやってあたしは、小さな問題が大きなトラブルを引き起こすのを防いでるのよ。それに、歌劇場の舞台に立つ人が一人でも減れば、パレ · メルモニアを助けたことにもなるでしょ？」<br>そんな時、彼女はお嬢様やボス…そして他のあらゆる立派な肩書きの一切を名乗らない。ただの、「親切な市民ナヴィア」になるのだ。",
+                "Title": "Character Story 1",
+                "Content": "In Fontaine, to say that you grew up watching the theater is no different from claiming that you were raised drinking water: Simply so ordinary that it barely bears mentioning.<br>So it was with Navia. So enamored was she with the scenes on stage that as a little girl she would pester her father to buy her tickets so that she could experience each part of the tale alongside the characters.<br>These feelings would take on a different note after she became involved in the affairs of the Spina di Rosula. The staged conflicts seemed fewer than the twists and turns at the negotiating table, and she could see the cosmetic scars imagined by makeup artists permanently carved into the bodies of those dwelling in the Fleuve Cendre.<br>Gradually, her visits to the opera house became less and less frequent, and she instead spent more and more time on those around her. Tragedy onstage was captivating, of course, but Navia did not wish for such tales of misfortune to befall real people.<br>How might one mediate between separated lovers mired in the battlefields of differing perspectives? How might one in middle age robbed of their ability to work by an accident find a new way to be the breadwinner?<br>The world is filled with problems of this sort, and while they bring little profit when resolved, unlike the core businesses that sustain the Spina, Navia throws herself into solving them.<br>And if anyone should accuse her of being a busybody, she will counter thusly.<br>\"Such presumption, to call such matters trivial,\" she'd say, using lofty language to stymie the other party's reply. \"This is called 'a stitch in time saving nine.' And wouldn't you agree that we're doing the Palais Mermonia a favor by preventing someone from being hauled up onstage at the opera house?\"<br>At such times, Navia will not identify herself as the Demoiselle, President, or any fancy title, but as simply as Navia, an enthusiastically civic-minded citizen.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "今でこそ人々を助け、トラブルを解決してくれると名高いナヴィアだが、幼い頃は彼女自身が一番のトラブルメーカーだった。<br>多忙なカーレス会長は、よく棘薔薇の会の構成員に娘の世話を頼んだ。しかし彼らが世話を焼くべき相手はいつも、あっという間に姿を消してしまうのだ。ある時、残されたお目付役はあちこち探し回った末に、ようやく屋根の上にハットのはしっこを見つけた。しかし、慎重に屋根に登ってみると、それは本当にただの小さなハットであった。<br>その頃、ハットの持ち主はと言えば、モン · オトンヌキで楽しく遊んでいた。彼女は好奇心が旺盛で、遊び相手がいなくても自分で楽しみを見つけられる子供だった。例えば、小さな池があればそれを丸一日眺めていられた。浅瀬で羽をぱたぱたさせながら水浴びしている鳥を見たり、水の底から浮かび上がってきて背泳ぎをするラッコを見たりするだけで、随分長く楽しめたのだ。そんな日は、楽しませてくれたお礼にと、鳥に餌をやり、ラッコに貝殻をプレゼントしたものだった…<br>時には、自分から遊び相手を探すこともあった。サーンドル河の子供のほとんどはおもちゃを持っていなかったので、ナヴィアは彼らと一緒にかくれんぼをして遊んだ。シルクのスカートの裾を引きずってパイプの中に隠れるのである。勝っても負けても、ナヴィアはいつも他の子供より収穫が多かった。隠れ場所から出てくると、隅っこで拾った何かの部品や、誰かが落としたモラ、そして使い古しの工具箱を懐から出してみせ、仲間たちから感嘆の眼差しを向けられた。<br>ナヴィアはいつもあちこち駆け回っていたが、大人たちは彼女に特別寛容なようだった（ただし父親は除く）。棘薔薇の会の構成員は擦りむいた膝に包帯を巻いてくれ、サーンドル河のおばさんは破けた服の裾を繕ってくれた。こんなに沢山の人に愛されているんだ——ナヴィアはますます、嬉しい気持ちになった。<br>ある日、ナヴィアは近所のおばあさんが他の人にこんな話をしているのを耳にした。「…あの子には父親しかいないのに、父親は構ってやる暇もない…いつも一人で外をぶらついていて、見ていてかわいそうでね…」<br>それを聞いたナヴィアは一瞬、少し嫌な気持ちになった。自分は幸せだ。父親からも愛されているし、周りの大人や子供たちにも好かれていると思っているのに、どうしてそれをかわいそうなどと思う人がいるのだろう。<br>もしかして、自分がはっきり表現しないから、誤解を与えてしまったのだろうか？これはよくないことよ——ナヴィアは思った。<br>それ以来、小さなナヴィアは愛されていると感じるたびに、大声で相手にこう言うようになった。「あたしを愛してくれてありがとう、嬉しいわ！」",
+                "Title": "Character Story 2",
+                "Content": "Navia, presently the one helping people out of trouble, used to be the one getting into it as a child.<br>President Callas, busy as he was, had to rely on Spina di Rosula members to take care of her, which was no mean feat when their charge could disappear in the blink of an eye. After much searching, they would at most find the barest hint of a fancy hat's rim visible on some rooftop... only for them to find naught but the hat itself upon finally climbing up.<br>The hat's owner would at that time already be playing somewhere on Mont Automnequi. Her curiosity was so intense that she could easily enjoy and entertain herself even without any companions. Give her a pond, and she could stare at it the whole day, watching birds flapping about as they bathed in the shallows and otters rising from the bottom to do the backstroke. Just this alone could bring her great joy for quite some time, and she would give gifts in gratitude for those who brought her such happiness — millet for the birds to eat, and shells for the otters to play with.<br>Sometimes, she would also seek out playmates. The children of Fleuve Cendre owned no toys for the most part, so she would play hide-and-seek with them, dragging her silk skirts with her through the pipes. Win or lose, she would always gain a little extra compared to the other kids. She would emerge from her hiding place brandishing a component or two she found in some nook or cranny, a few lost Mora, or a fifty-percent new portable toolbox, and bask in the admiration of her companions.<br>Though she would often run off on her own, most of the adults were exceptionally tolerant of her behavior (her father being the exception). Spina members would help bandage her bruised knees, and the women of the Fleuve Cendre would help mend her torn clothes. Navia would think, Ah, I am loved by so many, and such thoughts would make her happier still.<br>At one point, Navia heard an elderly lady next door say gossipingly thusly with others: \"...That girl only has her father, and he's got no time to accompany her... Poor girl, always having to roam outside by herself...\"<br>Such words made Navia unhappy for a while. She thought herself quite fortunate. Her father loved her lots, and the adults and children around her also liked her. So why would someone regard her as one to be pitied? Perhaps, Navia thought, it was a matter of unclear communication leading to confusion. In which case, that wouldn't do, not at all.<br>From then on, whenever little Navia felt loved, she would loudly declare: \"Thanks for liking me so much. That makes me very happy!\"",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "ナヴィアが銃と傘を一体化させたそもそもの動機は、単純なものだった。他のことをするのに邪魔になるようなものを、あまり手に持っていたくなかったのだ。<br>フォンテーヌでは雨がよく降るうえ、雨あがりの日差しは決まって厳しくなるため、外出時には必ず傘を持って行かなければならない。また、銃も棘薔薇の会の「お嬢様」にとっては欠かせないものだ。ナヴィアが手にしている銃をただの飾りだと思う者はいないだろう。<br>彼女の射撃術は見よう見まねで学んだもので、ターゲットに命中させられるならば銃をプクプク獣に置いて構えても構わないと言わんばかりのものだ。<br>これに対して、きちんとした訓練を受けてファントムハンターの射撃術を受け継いだクロリンデはしきりに首を横に振りつつも、「これほどポジティブに戦場に向き合えるというのは、大したものだ」と評価する。<br>ナヴィアはこれを純粋に褒め言葉だと受け取っている。彼女は大人になった（と、自分としては思っていた）十数歳の頃からクロリンデとは知り合いであり、彼女の話し方には慣れているのだ。ナヴィアは、すごく的を射た褒め方！——と思った。<br>「ポジティブ」というのは確かに、得難い素質だ。意識してそうなろうとしても、生活上の困難に笑顔で向き合うのは多くの人にとってなかなか難しいことだ。しかしナヴィアは生まれつき、それができる。彼女からすれば、世の中の問題は二種類しかない。解決できるものと、解決できないものだ。解決できるトラブルに出会ったら直ちに行動し、どうしようもなければ、自分の気持ちを切り換えて受け入れるのである。<br>ポジティブだけでなく、寛容さも生活の質を改善するのに非常に役立つ長所だとナヴィアは感じている。この長所は、棘薔薇の会の精神を受け継いだものだ。なにしろ棘薔薇の会は手広く事業を営んでいるというだけでなく、構成員も多種多様で、どこから来たのか分からないテントガメまで存在するのだから。<br>このテントガメはカーレス氏の友人で、名をコンシリエーレという——「参謀」のような意味だそうだ。ナヴィアも何度か話しかけたことがある。忍耐強く、物静かで、長い時を生きてきた彼は、悩みをぶちまけるには絶好の相手だ。ところがある日、ナヴィアが彼に向かってぽつぽつ話しかけていると、通りかかったシャルロットがカメラを向け…その写真を見た多くの人がそのテントガメのもとに押し寄せる事態になってしまった。それ以来、ナヴィアはめったに彼に会いに行かなくなった。<br>「コンシリエーレさんとおしゃべりする機会を他の人にもあげないと」。ナヴィアは真剣な顔で言う。",
+                "Title": "Character Story 3",
+                "Content": "Navia's original intention behind combining a gun with an umbrella was quite simple: she just didn't want to carry too much around, as this would affect her ability to conduct other business.<br>It rains often in Fontaine, and the rain gives way to merciless sun, so umbrellas are a must when going outdoors. And it would not do for the Demoiselle of the Spina to go without a gun, for surely none would think it an ornament in her hands.<br>Her sharpshooting skills are born of much practice, with her principle being that any stance will do so long as you hit your shots — even propping your barrel atop a Blubberbeast is fine.<br>Clorinde, trained in the art of Marechaussee Hunter marksmanship, tends to shake her head at this, even as words of affirmation tumble out of her mouth. \"I find your optimism regarding battle is quite admirable.\"<br>Navia takes that as praise. She met Clorinde when she was a (self-proclaimed) big girl of something over ten years, and is thus quite used to the latter's mannerisms. Yes, those are accurate words of praise, indeed!<br>Optimism is indeed a rare psychological quality not to be undervalued. Many are those who intentionally seek to cultivate such a characteristic, yet prove unable to smile amidst life's struggles, while Navia appears to have been born with this ability. To her, there are only two types of trouble in this world: The solvable, and the unsolvable. Immediate action is the panacea to problems that can be eliminated, and as for those problems beyond one's power to change, then change yourself and learn acceptance.<br>Apart from optimism, Navia finds tolerance to be a value that brings real improvement to one's quality of life, and it is a virtue that extends to the Spina. Why, look at all the varied business ventures, and the people of all sorts — indeed, even a Tent Tortoise calls the place home!<br>It is said that this creature was a friend of Callas's named Consigliere, roughly meaning \"Counselor.\" Navia has also taken counsel with it in the past, finding it patient, quiet, and long-lived — just the sort of person you'd confide in. One day, Charlotte happened upon Navia babbling away to Consigliere, and out came her Kamera. The next thing anyone knew, many would come to speak to the Tent Tortoise on the picture's account. Navia herself would seek it out less from then on.<br>\"Others should have a chance to chat with Monsieur Consigliere too,\" she would say with a straight face.",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "キャラクターストーリー4",
-                "Content": "世の中というのは、そもそも矛盾だらけなものなのだろう。<br>例えばナヴィアの父、カーレスも矛盾だらけの人間だった。もし棘薔薇の会がもっと大きなアピール力を持っていれば、多くの仕事はもっとやりやすかったはずだ。しかしカーレスはアクアロードが完成した後、パレ · メルモニアが授けようとした栄誉称号を固辞した。<br>また、棘薔薇の会の様々な仕事についてカーレスは娘にあえて隠すことはせず、商売上のテクニックについても、知っていることは何でも話した。彼自ら、あるいは人を介して武器の使い方を教えたり、さらには交渉の現場に連れて行ったりと、カーレスは娘を棘薔薇の会の後継者として育てようとしているようだった。一方で、ナヴィアの母親の死因についてはひた隠しにし、ナヴィアに気持ちを吐露したことすらなかった。一時期、ナヴィアは父親と親しいのかそうでないのか分からなかった。<br>ナヴィアは考えに考えた末、とある結論にたどり着いた。父が自分にこのように接するのは、守るためなのかもしれない。たくさん勉強させ、知識を蓄えさせるのは、将来自分の力で、生活に押しつぶされずに生きていけるようになってほしいからだ。負担や悲しみについて話さず、クレメンタインの死にも触れないのは、悲しませたくないからだ。不必要な負い目を感じさせることを望まないからこそ、たとえどれだけ妻が恋しくとも、彼は娘にそのことを打ち明けないのだろう。<br>栄誉を捨てたのは、棘薔薇の会は一般市民と触れ合う機会が多いからかもしれない。カーレスは、もし人々が彼を恭しく「カーレス伯爵」と呼び始めれば、知らず知らずのうちに身分の垣根が築かれてしまい、棘薔薇の会が得てきた人々の信頼が失われる可能性があると考えたのではないだろうか…<br>これらは、あくまでナヴィアの勝手な推測にすぎない。<br>そして…ナヴィアもまた矛盾を抱えていたと言える。勇敢で、ビジネス以外では思ったことを率直に言ってのける彼女だが、こうした推測を父親に直接確かめることは一度もなかったのだ。<br>「——パパはあたしを守るためにそうしてるんでしょ？あたしを信じてくれてるはずなのに、あたしの感情コントロール力を甘くみてない？」<br>…そんな話を、彼女は父親にしたことがない。どうせ急ぐ話ではないし、頑固な父親が今ほど感情を隠さなくなり、自分ももう少し大人になって落ち着いた頃に、ゆっくり話をしても遅くないだろう…そう彼女は思っていたのだ。<br>結局、時間が答えを出した。それは、父親が彼女に教えてくれなかったことも教えてくれた。<br>たいていの物事は、同じようなものだ——備えることのできないことは、いざとなってから臨機応変に受け入れていくしかない。マルシラックがいなくなった後、ナヴィアが自分でメモを整理し始めたように。<br>最初はうっかりしてしまうこともあるだろうが…大丈夫だ。彼女ならすぐに覚えるだろう。",
+                "Title": "Character Story 4",
+                "Content": "This world was probably full of contradictions from the beginning.<br>Take Navia's father Callas for example. If the Spina di Rosula was more influential, a lot of things could get done more easily, but Callas stubbornly refused to accept the honorary title that the Palais Mermonia sought to grant him after the completion of the aquabus lines.<br>Again, Callas would never intentionally hide what the Spina did from his daughter, and would speak to her of all manner of business techniques, even personally or engaging others to teach her how to use weapons, as well as bringing her to the negotiating table, as if intending to groom her to be his successor. But at the same time, he never spoke of the cause of her mother's death, nor would he ever share his feelings with her. For a time, Navia was even confused as to whether she and her father were close or distant.<br>Later, Navia slowly came up with a theory: That her father may have treated her so to protect her. He let her learn and build up wisdom in the hopes that she would become independent and be able to survive the crushing stresses of life. As for why he would not speak of his own pressures or pain, or even Clementine's death, it was most likely to spare his daughter sorrow or unnecessary guilt. And so he remained silent, never having a heart-to-heart with his own daughter, no matter how much he missed his wife.<br>As for his rejection of the title, this was possibly because he felt that Spina di Rosula would often be working with the common folk and a title like \"Duke Callas\" might create the perception of a difference in status between them, causing the Spina in turn to lose the trust of the people.<br>Still, all of these are just Navia's own conclusions.<br>This is another area where Navia found herself conflicted. She was in all things valiant, and in business straightforward, but she never did seek her father out to confirm her conjectures.<br>—Did you make those choices to protect me, Papa? Did you underestimate my ability to sort out my feelings, even though you trusted me?<br>She never spoke these thoughts aloud to her father. After all, she thought, they had time. Could she not wait until her stubborn old man stopped being so closed off, or until she had found better footing of her own, for them to have that conversation?<br>It was time that would answer her question, and teach her that which her father could not.<br>Some things in life are like that, leaving only time for on-the-spot learning and no time for preparation, just as she would go on to organize her own memos after Melus's departure.<br>Well, everyone makes mistakes at first, right? But don't worry — Navia's a fast learner.",
                 "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「罪人の円舞曲」をクリア"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー5",
-                "Content": "水の国であるフォンテーヌには、古くから水に関する逸話が多く伝わっている。例えば、天から降る雨は水の龍王の涙であるという話や、地上大湖には人間の感情が含まれているといった話がある…<br>前者は子どもをあやす童謡の歌詞にすぎないと思われているが、後者は、殆どの一般人が証明できないことであるにもかかわらず、「予言」の件の影響もあって、次第に人々の心の拠り所となっていった。<br>厄災が過ぎ去ってからというもの、フォンテーヌの復興作業は着実に進んでいる。そして同時に、水辺に留まる者が増えていることにナヴィアは気づいた。特に、ポワソン町一帯で、である。<br>棘薔薇の会の会長を継いで以来、ナヴィアはずっと奔走し続けてきた。しかしある日、とある水辺を通りかかった時、水中に映っている自分の姿を見て、彼女はふと少し足を止めたいと思った。ただひたすらに池を眺めていた、幼い頃のように。<br>ナヴィアはかがみ込んで、手で水をすくった。水は彼女の指の隙間から少しずつこぼれていき、最後にはわずかに手のひらに残るのみであった。ナヴィアはこの水から、何も感じなかった。ただ雨で薄められた血の跡と、海水が引いた後に残された服だけを思い出した。<br>ナヴィアは物事の明るい面を見るのが好きだ。それに、悲しい気持ちが周りの仲間にうつるのも嫌なので、泣くことはめったになかった。しかし…彼女の流してこなかった涙は長い年月の間に溜まり続け、ついに出口を見つけたようだった。<br>それは風に吹かれて乾いたために、水中に落ちることはなかったが、時間とともに消えることはないだろうとナヴィアは思った。<br>彼女の流したわずかな一滴は、世に在る他の水と同じように、蒸発し、凝結し、そしてまた小雨となって降り注ぎ…雨季が訪れるたびに、彼女と再会するのだろう。",
+                "Title": "Character Story 5",
+                "Content": "Fontaine is the Nation of Hydro, and thus, from time immemorial, many tales about water have been flowing through it, such as the belief that the rain that falls is the Hydro Dragon Sovereign's tears and that the Great Terrestrial Lake holds the emotions of humanity...<br>The former is regarded as a ditty meant to pacify unruly children, while the latter is regarded by most to be unprovable, but as the matter of the \"prophecy\" progressed, people gradually turned to it for emotional sustenance.<br>As Fontaine's post-disaster reconstruction work steadily progressed, Navia found that more and more people began to stay a while and tarry by the water, especially around Poisson.<br>After her accession as President, Navia was never one for slowing down or taking breaks. But once, when she was walking by the waterfront, she glimpsed her reflection in the surface and was suddenly struck by the desire to stop and stare, just as she had gazed at ponds when she was little.<br>She stooped down and scooped up some water, and watched as it drained away through the gaps between her fingers, till there was but a little left in her palm. Navia felt little from the water cupped in her hand, remembering only the traces of blood washed out by the rain, and the clothes left behind when the waters had retreated.<br>She had always been one to see the bright side of things, and did not wish for her sorrow to spread to her companions, and so she seldom cried. But thus did the unshed tears swollen with the river of the years at last find their outlet.<br>Those tears were blown dry by the wind, and did not fall into the waters, but Navia believed that they would not fade with time.<br>Her tears were utterly insignificant, but a drop in the ocean, but just as all other waters in this world, they would evaporate, condense, and fall as light rain, and with the wetness of each rainy season that came, they would meet again.",
                 "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「罪人の円舞曲」をクリア"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "一番のタイミング",
-                "Content": "背伸びをしなくても棚の一番上に手が届くようになった頃、ナヴィアはカーレスから一冊のノートをもらった。中身に日付はなく、決まった書き方もなく、一部には句読点さえ打たれていない。そのノートは、母親のクレメンタインの手によるものだった。<br>初めは驚き喜んだナヴィアであったが、読んでいくうちに内心いらだちを覚えていった。<br>カーレスと共にルキナの泉を訪れた話から始まるそれは、母親の随筆だった。二人で子供を産み育てると決めた時から、母親はきっと常にナヴィアのことを想っていたのだろう。金色のヒマワリを見ては子供の髪の色を想像し、澄み切った湖を見ては子供の瞳の輝きに思いを馳せる。<br>母親はそうした期待や願いまでもを、そのノートにひとつひとつ書き記していた。自分たちの子供が素晴らしい美徳をたくさん育んで、世の中の食べ物や冒険を存分に味わって、色んな幸せと楽しみを手にできるようにと、願いを込めて。<br>ナヴィアが母親の残した記録を読んだのはこれが初めてのことではない。しかし彼女はこのノートを読んで、これまでで一番喜び、そして怒ったーーなぜ父は今までこれを渡してくれなかったのか？と。<br>しかしこの怒りは長くは続かなかった。薄いノートを、ナヴィアはすぐにすべて読み終えた。最後には、とても簡潔な一文が記されていた。<br>「子供のことばかり書いてしまったけれど…これはあくまで、私の願い。」<br>血の繋がりのなせる業だろうか？ナヴィアはすぐにこの言葉の意味を理解した。クレメンタインは、ナヴィアが成長する過程で、自分の願いが重荷になってしまうことは望んでいなかった。だからこそカーレスは、ナヴィアがナヴィア自身の思い描く大人になるのを待って、このノートを彼女に渡したのだ。<br>この日、ナヴィアは珍しく外出せず、自分の部屋に長いこと閉じこもっていた。そして珍しく、父親の独断専行を認めた。<br>きっと、本来なら母はこのノートを直接手渡したかったはずだ…大きくなったナヴィアに、一番いいタイミングで——",
+                "Title": "The Right Time",
+                "Content": "When Navia no longer needed to tiptoe to touch the shelf tops, Callas gave her a notebook. The book contained no dates and had no format, and even contained some text without punctuation — and was written by her mother, Clementine.<br>While it was initially a welcome surprise, frustration and gloom took root in her heart as she read on.<br>The short essays began from the time Clementine went with Callas to visit the Fountain of Lucine. It seemed that from the moment they became intent on having a child, her mother would often think about her. In the golden sunflowers, she would see her child's hair, and in the bright lakes, her child's eyes.<br>She wrote down every last one of these hopes and blessings: May our child brim with beautiful virtues, try the many adventures and lovely cuisines the world has to offer, and experience all manner of joy and happiness.<br>This was not the first time Navia had read things her mother had written, but this instance certainly made her the happiest and angriest all at once. Why had her father only chosen to give this to her now!?<br>But her fury was not to last. She soon finished reading all the thin book had to offer, and its ending was one of devastating simplicity.<br>\"Though I have written much about our child, I suppose these are, in the end, just my own wishes.\"<br>For some reason — their connection by blood, perhaps — Navia immediately understood the meaning of those words. Her mother had not wished for these hopes become a burden upon her growing child, and thus, her father had given this book into her keeping only after she had already grown into an adult by following her own path.<br>That day, Navia, did something quite rare, and did not go out, instead spending a long time in her room. Equally rare, also, was her acknowledgment of her father's arbitrary exercise of authority in this case.<br>Perhaps her mother had once intended to give her this notebook herself, once she was grown... when the time was right.",
                 "Tips": [
-                    "好感度Lv.4後に解放",
-                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "神の目",
-                "Content": "何年も前の誕生日パーティーで、ナヴィアは大好きなテーブルゲームを引っ張り出した。<br>その日は彼女がついに成人した記念すべき日だからか、ゲームに参加する人も格段に多かった。にぎやかな雰囲気の中で、誕生日の主役であるナヴィアがそのままシナリオの主役を演じたことを除けば、誰もが知恵を絞って自分とはかけ離れたキャラクターを作り上げた。<br>いつもは冷静沈着なマルシラックがそそっかしい依頼人となって、自分の一族にかけられている古い呪いを一緒に解いてほしいと——あるいは「受けてほしい」と言うべきか——皆に声をかける。いつもは身なりの整った礼儀正しい男であるソニィが変身したのは、言葉遣いの汚いコソ泥だ。彼はこのために大きな犠牲を払い、ほとんどずっと着ていた薄い色のコートを脱いだ。会場を通りかかったために卓に引きずり込まれてしまったシルヴァは当時、まだ棘薔薇の会に入ったばかりの、ほやほやの新人であった。皆は戦々恐々とする若者のために、神秘的で強大な力を持つ魔術師の役を作り上げた。<br>最も致命的だったのは、これまでゲームの進行役を務めるのみであったクロリンデが、この時ばかりは「お嬢様」のコードネームを冠する著名な冒険者と「グルになる」ことを選び、撃てば必ず外す銃使いの専属医として登場人物に転じたことだ。回復役はどうしても必要だろう、というのが彼女の述べた理由である。いなくなったゲームマスターの穴埋め役として、白羽の矢が立ったのは、カーレス氏であった。彼は手にしたソフトドリンクを置き、観客席（ベンチ）を離れてみんなの真ん中（ソファ）に座ることを余儀なくされた。<br>ナヴィアはこの始まりにとても満足だった。<br>ゲームは冒頭から思わぬアクシデントが続いた。お嬢様の誕生日パーティーに乱入してきた見知らぬ依頼人は、ドアを突き破って入ってきた挙句にひどい「判定」を出し、三段のケーキに頭を突っ込んで窒息しかけ、最初の五分で千年にも及ぶ一族の呪いの件を自己解決してしまうところだった。お嬢様は急いで、親切な医者に彼を助けさせた。「彼を助けることは敵を助けることにも繋がるでしょう」——医者はそう言いながらサイコロを振った。<br>ゲームマスターは顔色ひとつ変えず、低い声を響かせながら自分の役目を忠実に果たした。<br>『雨の中飛び込んできた若者は全身ずぶ濡れで、両手が震えていた。』<br>『彼は懸命に顔と体のクリームを拭い取ったが、まだそこかしこに残ってしまっていた。』<br>「この邪悪な呪いに立ち向かおうとしてくださるなんて…ありがとう、親切な皆さん！」<br>ゲームの中盤では、案外幸運が続いた。問題を解決するには、まず問題の根源を調査せねばならない。そこで魔術師は、依頼人の先祖が何らかの理由で悪魔と契約を結んだのではないかと推測した。「もっと運が良かったら原因がはっきり分かっただろうに…」と魔術師は悔しがった。「それじゃあ、そいつのバカな先祖は代償の大きい契約を交わしたってことか。子孫への裏切りだな！」とこそ泥は吐き捨てるように言った。「じゃあ、契約書を盗んで捨てちゃえばいいんじゃない？」とお嬢様は何の気なしに提案した。<br>経験不足のゲームマスターは、彼らの行動を許したことをきっと後悔したに違いない。しかし、コソ泥の運は並外れて良かった。<br>『…「お嬢様」は知略に長けており、「怪盗」もそういうことには造詣が深かった』。<br>『契約書がこうも簡単に手に入れるとは誰も思っていなかった。しかし、そこに書かれた文字は難解だった…』<br>そして、物語は思いのほか、円満に幕を降ろした——大変努力した、大変善良な（そして大変不慣れな）ゲームマスターのおかげで、ついにお嬢様は様々な能力値を持つ仲間たちを引き連れて太古の悪魔と相まみえることになった。戦闘は、例に洩れず大混乱だった。魔術師はいつも真っ先に正気度を失い、医者の弾丸は一発も命中しない。皆の命が尽きかける中、冒険者のお嬢様は危険を冒してでも行動するしかなかった。彼女は一回の行動で悪魔のそばに移動すると、辛うじて正面攻撃に耐えた。そして破れかぶれになって、「あんたの銃で撃たれたほうがまし！」と医者に言った。<br>ゲームマスターが口を開くのも待たずに、医者はサイコロを投げた——カーレスは黙って点数を数えると、三度に渡って深呼吸した。<br>『…弾丸は悪魔の弱点に風穴を開け、巨体は深淵に落ちていった。』<br>『それは闇に還り、深い眠りにつこうとしているのだった。そのでたらめな呪いと共に…』<br>『歓呼の声を上げるがいい！勇敢な冒険者のため…そして悪運に取り憑かれていた戦友のために！』<br>会長の言葉に応えたのか、それともただ抑えきれなかったのか——皆は歓声を上げた。その後…賑やかな声に満ちる中、道具を片付け始めたカーレス氏だけが、呆然としていた。彼はサイコロを入れる箱の中から、金色の宝石を取り出した。「ナヴィア…これはお前のものだと思うが。」<br>その場には多くの人がいたが、この神の目は確かにナヴィアのものだった。なぜなら彼女がちょっと念じただけで、岩元素の巨大な刃が誕生日ケーキを真っ二つにしたからだ…それも、テーブルごと。<br>夜が更ける頃には、パーティー会場の喧噪も彼女の興奮も収まっていた。ナヴィアはベッドに横たわっていたが、神の目を得た時に自分が何を考えていたか、どうにも思い出せないでいた。あの時自分は、さんざん苦労したシナリオがついに勝利で締めくくられたことにほっとしていたのだろうか。あるいはこれからも毎年、誕生日には家族や友人がそばにいてくれることを願ったのだろうか…<br>前者ではまるで、円満な結末を迎えるためには、これからも必ず数々の困難を乗り越えなければならないと言われているようだ…だから、やはり後者のほうがいい。<br>ナヴィアは半ば夢うつつでそう考えながら、神の目を握ったままゆっくりと眠りに包まれていった。",
+                "Title": "Vision",
+                "Content": "At a birthday party many years ago, Navia took her favorite tabletop game out.<br>Perhaps it was because this was also her coming of age, but the participants playing that day were especially numerous. Amid this lively atmosphere, everyone — apart from the birthday girl, the star of the show — racked their brains coming up with characters exceedingly ill-suited to themselves.<br>Melus, the steady hand, became the rash and careless commissioner, inviting all present to solve — or suffer under, more like — the ancient curse afflicting his family. Sonny, ever elegant in speech and etiquette, would play a potty-mouthed petty thief, even making the grand sacrifice of shedding his pale outer coat, which usually stuck to him like a second skin. The nervous rookie, Silver, having been dragged into this by dint of passing by, was made a mighty, mysterious mage.<br>The most lethal blow came when Clorinde, who usually took charge of proceedings, decided to \"band together\" with the famed adventurer known as \"Demoiselle\" as a private doctor who missed every shot she fired. Someone had to do the healing, she reasoned — but alas, this left the role of game master open, with Callas unfortunate enough to be the only one left to fill that post. Thus was he forced to put his soft drink aside, and leave the audience stands (the bench) for the crowd of players (the sofa).<br>Navia was most pleased with this start.<br>The game, however, got off to a bumpy beginning, with the strange commissioner bursting his way into Demoiselle's residence during her birthday party, only to misjudge and crash head first into a triple-layered cake, nearly drowning himself in dessert and ending the millennia-spanning family curse by his own hand within the first five minutes.<br>Demoiselle would quickly get the good-hearted doctor to save the man, with the doctor musing if letting him live on was tantamount to helping their enemies as she rolled the dice.<br>The game master's expression did not change as he went faithfully about his duty in a low voice:<br>\"The young man, having braved the rain, was soaked to the bone, and both his hands were set a-trembling.\"<br>\"He did his best to clean the cream off his face and body, though he missed a few spots.\"<br>\"'Thank you, kind souls, thank you, for joining in my battle against this curse most wicked!'\"<br>They were unusually lucky during the middle portion of the game. To solve a problem, one must investigate its source. According to the mage's hypothesis, the commissioner's ancestor must have made a contract with a demon for some reason. \"Ah, if I had only rolled higher, we would already know that reason...\" grumbled the mage. \"Bloody signed a high-interest contract without a care for his descendants, didn't 'e, the blithering idiot?\" The thief blurted out. \"Well then, can we steal the document and destroy it?\" Demoiselle asked offhandedly.<br>The inexperienced game master would regret allowing their actions for all time, for the thief's luck was truly ludicrous.<br>\"...Demoiselle was clever indeed, and the thief just as profoundly skilled.\"<br>\"No one thought that the contract would fall into their hands so easily, and yet the words written upon it were nigh indecipherable...\"<br>The ending, too, was unusually happy. Thanks to the hardworking and kind (and also sufficiently rusty) game master, Demoiselle would finally drag the rest of the party, riddled as they were with status effects, into a confrontation with the ancient demon. The battle was as chaotic as ever, with the mage losing his sanity first, and the doctor not landing a single shot. But just as everyone's hit points were about to bottom out, the adventurer Demoiselle would hazard a venture. Using up a turn to move beside the demon, and tanking a full round of its attacks head-on, she knowingly gave the doctor a desperate order, as everything was going to hell: \"Shoot me instead!\"<br>The doctor's dice were rolled before the game master could say anything. Callas counted the dice in silence, before taking three deep breaths.<br>\"...The bullet pierces the demon’s weak spot, and the giant creature collapses into the abyss.\"<br>\"It returns to the darkness, and into slumber, taking that absurd curse with it.\"<br>\"Rejoice, rejoice, for the adventurer's courage and for her ill-omened ally!\"<br>Perhaps it was to go with the President's flow or out of genuine emotion, but there was indeed much rejoicing. Amidst the din, only Callas, who had begun to sort out the various items used for play, was stunned. He retrieved a golden-yellow jewel from within the dice box.<br>\"Navia... I think this is yours.\"<br>There were many people present, but this Vision did indeed belong to Navia, for it was with a flash of her thought that a great blade of Geo would slice her birthday cake in two... along with the table.<br>Later at night, when the party and her excitement both had settled down, Navia would lie on her bed, unable to remember what she had been thinking when she had obtained the Vision. Had her mind lingered on the final victory, obtained only after much struggle and hardship? Or had she wished that her birthdays henceforth would be spent surrounded by friends, just like this one?<br>If it was the former, that seemed to obliquely indicate that a happy ending must be preceded by many tribulations... so best to go with the latter.<br>Thus were her thoughts as she lay at dreamland's door, still clutching the Vision.",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "初めまして…",
-                "Content": "かの有名な「棘薔薇の会」の現会長であり、リーダーで、司令塔で、取締役で、ボスのナヴィアよ。あんたに出会えたこと…本当に嬉しく思ってる！あんたって、才能も容姿も申し分ないうえに、オーラもあるでしょ。見てると、何だか予感がしてくるんだよね。あたしたちの縁は、さっきの肩書きくらい長くなりそうって予感がさ。",
+                "Title": "Hello",
+                "Content": "Nice to meet you! I am Navia, the esteemed president, leader, commander-in-chief, executive director, and Boss of Spina di Rosula. You strike me as somebody special — a person of character. Something tells me that this is the beginning of a long partnership between us... perhaps even as long as all the titles in front of my name.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 旅行",
-                "Content": "あ～、旅行に行きたい——！どこに行くかなんてどうでもよくて、ただ友達と遊びたいだけなんだけどね、えへへ。",
+                "Title": "Chat: Traveling",
+                "Content": "I really wanna go traveling! I don't mind where we go, as long as I have my friends with me, hehe.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 経験談",
-                "Content": "長年ギャングをやって来た経験から言わせてもらうと——使い慣れない武器を手元に置いとくのって、丸腰でいるより遥かに危険なの。",
+                "Title": "Chat: Speaking From Experience",
+                "Content": "My time with the Spina has taught me that carrying an unreliable weapon is worse than not carrying one at all.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · ロゴマーク",
-                "Content": "棘薔薇の会のロゴマークはママがデザインしたんだよ。あたし、すごく気に入ってるの。ほら、まるで心臓みたいな形でしょ。",
+                "Title": "Chat: Logo",
+                "Content": "I do love Spina di Rosula's logo. It was designed by my mother. Have you noticed how it's shaped like a heart?",
                 "Tips": []
             },
             {
-                "Title": "雨の日…",
-                "Content": "あ～あ…また雨か…",
+                "Title": "When It Rains",
+                "Content": "Ugh... It's raining again...",
                 "Tips": []
             },
             {
-                "Title": "雷の日…",
-                "Content": "ひゃっ…！さっき光るのが見えた瞬間、耳をふさげばよかった…！",
+                "Title": "When Thunder Strikes",
+                "Content": "Aaah! Ugh, I should have covered my ears when I saw the flash!",
                 "Tips": []
             },
             {
-                "Title": "雪の日…",
-                "Content": "帽子を外して、雪が頬に落ちてくる感触を感じたほうがいいかも？きっとさっぱりするでしょ。",
+                "Title": "When It Snows",
+                "Content": "Maybe I should take off my hat, and let the snowflakes fall onto my face... I feel like that would be really refreshing.",
                 "Tips": []
             },
             {
-                "Title": "晴れの日…",
-                "Content": "ねえねえほらほら！見て！上！空のお日様が、炎みたいに明るいでしょ！これが何を意味してるか分かる？<br>そう…今すぐ一緒に一番大きいサイズのウルトラアイスクリームを買ってきて、どっちが溶ける前に食べ切れるか勝負するの！",
+                "Title": "When the Sun Is Out",
+                "Content": "Quick, look! Up in the sky! Look at that scorching sun, it's like a blast furnace! You know what this means? It means we have to drop everything, right now, and make a run for the ice cream store! We need to get two of the biggest cones they sell, and then it's an all-out race to see who can finish before it melts!",
                 "Tips": []
             },
             {
-                "Title": "雨上がり…",
-                "Content": "やった！雨が止んだ！",
+                "Title": "After the Rain",
+                "Content": "Finally! The rain has stopped!",
                 "Tips": []
             },
             {
-                "Title": "暴風の日…",
-                "Content": "もう、帽子とスカート…どっちを抑えたらいいの！",
+                "Title": "When the Wind Is Blowing",
+                "Content": "*gasp* My hat! No, my skirt! Aah, don't make me choose!",
                 "Tips": []
             },
             {
-                "Title": "砂漠にいる時…",
-                "Content": "サングラスがあれば、砂粒が目に入るのを心配しなくて済む！でも、日が暮れると前が見えなくなるんだよね…",
+                "Title": "In the Desert",
+                "Content": "Sunglasses are great at keeping the sand out of your eyes so you can see your way! Except at night... then you can't see anything at all...",
                 "Tips": []
             },
             {
-                "Title": "おはよう…",
-                "Content": "おっはよー！今日の予定は決まった？まだなら、あたしと一緒にいない？",
+                "Title": "Good Morning",
+                "Content": "Morning! Any plans for the day yet? If not, why don't you hang out with me?",
                 "Tips": []
             },
             {
-                "Title": "こんにちは…",
-                "Content": "最近、新しい味のラザニアが売れてるみたいだけど、あんたは興味ある？まずいんじゃないかなって気もするけど、やっぱり試してみたくって！",
+                "Title": "Good Afternoon",
+                "Content": "I've heard about this weird new kind of lasagna that's just come out. You wanna try it together? Sounds like it'll taste pretty strange... but I still gotta try it!",
                 "Tips": []
             },
             {
-                "Title": "こんばんは…",
-                "Content": "夜のニュースをお伝えいたします。本日も、「棘薔薇の会」会長は相棒と最高の一日を過ごしました。——やったね！",
+                "Title": "Good Evening",
+                "Content": "In the headlines tonight, President of Spina di Rosula in \"awesome\" mood after spending another fantastic day with her favorite partner!",
                 "Tips": []
             },
             {
-                "Title": "おやすみ…",
-                "Content": "よし、じゃあ頭を空っぽにして…よく眠れますように！また明日ね～",
+                "Title": "Good Night",
+                "Content": "Come on now, time to empty your mind and get a good night's sleep! I'll see you tomorrow~",
                 "Tips": []
             },
             {
-                "Title": "ナヴィア自身について · 楽観的",
-                "Content": "盲目的な楽観はダメよ。幸せな人生は、自分の手で勝ち取るの！だからほら、あたしの両手を握って。そうそう、んで、左右に揺らしてみて——どう？楽しいでしょ？",
+                "Title": "About Navia: Optimism",
+                "Content": "I always say that blind optimism isn't the answer — if you want a bright future, you have to go out and seize it with your own two hands! So, come over here... Now, take my hands in yours and give them a good shake. There! See, doesn't that feel good?",
                 "Tips": []
             },
             {
-                "Title": "ナヴィア自身について · 運",
-                "Content": "過去を知ってる人からしたら、あたしって運が悪いって思われちゃうかもね。でも、あたしはそうは思ってないよ。<br>だって、あれほど沢山の愛をもらえたんだもん。それって人生で一番幸せなことに違いないよ。",
+                "Title": "About Navia: Luck",
+                "Content": "People who know about my past might think I've suffered a lot of misfortune, but I don't see it like that at all.<br>I count myself lucky to have received so much love in life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "相棒について…",
-                "Content": "ボスって呼ばれることもあれば、お嬢様って呼ばれることもある。あたしはどっちでも気にしないけどね。でも、一番嬉しいのはやっぱり、あんたが「相棒」って呼んでくれることよ。だからもっともっと呼んで、あたしの虚栄心を満たしてね？",
+                "Title": "About Us: Partners",
+                "Content": "Some people call me \"Boss,\" others \"Demoiselle,\" but none of that does anything for me. My favorite thing to be called is \"partner\" — but only by you, of course. So, just know that my vainer side would be over the moon if you could indulge me a little more often.",
                 "Tips": [
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "秘密保持について…",
-                "Content": "秘密は口に出してしまえば秘密じゃなくなるって言う人もいるけど、友達とシェアできる秘密のほうがもっと貴重だと思わない？<br>…いやいや、別に脅かしてるわけじゃないってば！棘薔薇の会の会長として、人に秘密を守ってもらう方法ならいっぱい知ってるけど…あんたに使ったりしないから安心して。",
+                "Title": "About Us: Keeping Secrets",
+                "Content": "People say that a secret shared is a secret no more, but I like to think that true friends keep each other's secrets. ...What? Veiled threat? No, of course not! Granted, as president of Spina di Rosula, I do have my ways of making people keep their mouths shut, but don't worry — I promise not to use those on you.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "ほら、これがあたしの神の目！キラキラしてて、この服にもぴったりでしょ？<br>でも、やっぱあんたのすごさには適わないわね。あんたって、神の目なしでも色んな元素力が使えるでしょ。あれって練習でどうにかなるもんじゃないよね？",
+                "Title": "About the Vision",
+                "Content": "Here, take a look at my Vision! I love how shiny it is. Doesn't it go great with my dress?<br>Still, it's nothing compared to using the elements without a Vision... And with no training or anything either, right? So cool.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "シェアしたいこと · ワンちゃん",
-                "Content": "全部の犬種の中だったら…あたしは栃栗ハウンドが一番好きかな。ほら、目の上にある模様が、眉毛に見えるでしょ？いつも大人しくて真面目そうな顔だなあって思うんだよね。<br>あ、でもこれについては内緒よ。他のワンちゃんには絶対に教えないでね！",
+                "Title": "Something to Share: Dogs",
+                "Content": "My favorite dog breed of all is the chestnut hunting hound. You know how they have the little spots above their eyes? They look just like eyebrows, don't they? That's why they look so innocent and earnest all the time. Please keep this a secret for me, though — I don't wanna hurt the other dogs' feelings!",
                 "Tips": []
             },
             {
-                "Title": "シェアしたいこと · 頼もしい棘薔薇の会",
-                "Content": "サーンドル河に行ったことがあるなら、フォンテーヌにはギャングが他にも色々いるって分かるはずよ。彼らの目的はそれぞれ違うし、みんながみんな棘薔薇の会みたいに親切なわけじゃないから、そこは気を付けてね。必要なら、バーテンダーのテトローさんに助けを求めて。もし友好的にお話ができないような相手に出会ったら…そうね、その時は頼もしい白手袋さんのお出ましよ。",
+                "Title": "Something to Share: The Dependable Spina di Rosula",
+                "Content": "If you've spent long enough in the Fleuve Cendre, you might have noticed that there are a lot of other groups in Fontaine besides the Spina di Rosula. Beware of them — they each have their own agenda, and they're not all friendly like us. If you ever find yourself in a tight spot, you can always ask Mr. Tetreaux at the bar for help. Unless you're dealing with someone who isn't in the mood to sit down and have a conversation, in which case... White Glove will sort things out. You can count on him.",
                 "Tips": []
             },
             {
-                "Title": "興味のあること…",
-                "Content": "プリュイロータスって色が綺麗だよね。しかもあの花が咲くのは、長い雨季がやっと終わったってサインなの。",
+                "Title": "Interesting Things",
+                "Content": "I really love the Pluie Lotus — it's such a beautiful color. Plus, when you see them in full bloom, it's a sure sign that the rainy season is finally over.",
                 "Tips": []
             },
             {
-                "Title": "クロリンデについて…",
-                "Content": "普段は無口で、表情も少ないけど、喜怒哀楽くらいは分かるのよ。前は、パパのこともあったし、その…わだかまりがちょっとあって。でもあの頃は、あのやけに気を遣ってる接し方が気に入らなかったんだよね…やっぱり、今のほうがいいと思う。",
+                "Title": "About Clorinde",
+                "Content": "She might not say much, or show a lot of emotion, but I can tell that she feels deeply. After my father's death, I... well, it caused quite a rift between us for a long time. But even then, I never did like having her constantly walking on eggshells around me... I much prefer how things are now.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "シャルロットについて…",
-                "Content": "ニュースを追いかけてるときの熱意とスピード感よりも感心しちゃうのが、シャルロットの撮影スキルよ。この前、他の用事のついでにポートレートを撮ってもらったんだけど、光の写り具合がまるで丹念に描かれた油絵みたいでね。思いがけない記事を書けるだけじゃなくて、パッと目を惹く最高の写真まで撮れるなんて、まさに記者をやるために生まれてきたって感じ。",
+                "Title": "About Charlotte",
+                "Content": "Charlotte's known for her fast-and-furious reporting, but it's her photography skills that really impress me. She once snapped a quick photo of me, a waist-up shot, and the result was absolutely stunning — it was like looking at an oil painting. She seems to have a knack for writing extraordinary news stories and taking the most eye-catching photos. Guess she was born to be a journalist.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "千織について…",
-                "Content": "彼女はフォンテーヌのファッション界に異国の風をもたらしたファッションデザイナーなんだけど、裏で棘薔薇の会のこともかなり助けてくれたの。あたしの斬新な発想にかなりのインスピレーションをもらった、って言ってくれたこともあるんだから。あたしの彼女への理解からすると、あれはお世辞なんかじゃなかったはず。でも、十メートルもあるシルクハットを作ってって頼んだときは、きっぱり断られちゃったんだよね。はぁ…お店の前に飾ったらすごく目立つ宣伝になると思ったのに！",
+                "Title": "About Chiori",
+                "Content": "Ah, the fashion designer who brought the coolest Inazuman trends to Fontaine? She's actually been a great help to the Spina behind the scenes. She says my unorthodox ideas always give her a lot of inspiration for her work, and from what I can tell, I think she means it. Still, she drew the line at my request for a ten-meter-tall top hat. *sigh* Missed opportunity, if you ask me... Imagine seeing one of those in front of the shop! It would be a great way to draw in customers.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "フリーナについて…",
-                "Content": "子供の頃、一度だけフリーナ様が出演したチャリティー公演の歌劇を観る機会に恵まれたの。ほんとに人気で、当時はチケットを手に入れるのがすごく大変だったのよ！あの時、他の人物を演じてるはずなのに、彼女の振る舞いはかえって、いつもの高いところからの演説よりも自然な感じがした…今思えば、あれは錯覚なんかじゃなかったのね。",
+                "Title": "About Furina",
+                "Content": "I was lucky enough to catch her in an opera when I was young. Even though it was a charity show, the tickets were nearly impossible to get! She was performing in character then, but I thought she seemed more in her element then than she ever did as an Archon, giving speeches up in the opera box... Looking back, I guess my intuition was right.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "ヌヴィレットについて…",
-                "Content": "ヌヴィレットさんね。複雑だけど簡単。何ていうか…海にある岩礁みたいに、一見通りにくい道なんだけど、パターンさえ把握できたら、まったく観測できないわけでもないって感じかな。",
+                "Title": "About Neuvillette",
+                "Content": "Ah, how to describe Monsieur Neuvillette... He's... complex, in some ways — but very straightforward in others. I guess a good analogy would be rocky reefs in the sea: Trying to navigate through obstacles you can't see makes for a bumpy ride, but if you can figure out how they work, you start to spot the signs.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "リオセスリについて…",
-                "Content": "あの人とまともに会話しようと思ったら、かなり大変よ。クロリンデが言うには、何らかの契約を結んでる前提なら安心して一緒に仕事してもいいけど、あの人の言葉は絶対に一言も信じちゃいけないんだって。確かに考えてみたら、パパも水の下のことには一度も関与しなかったもんね。念のため、やっぱ今まで通りで行きましょ。",
+                "Title": "About Wriothesley",
+                "Content": "Trying to discuss anything with that guy is an exhausting process. Clorinde says I needn't have any reservations about collaborating with him in the scope of our preexisting agreement, but I still shouldn't trust everything that comes out of his mouth. No wonder my father never tried to get involved with the affairs of the Fortress... I think I'll play it safe and keep things that way.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「召使」について…",
-                "Content": "彼女は威厳ある優しいリーダーよ。「一家の主」って風格を感じるよね。でも、ファデュイの執行官まで上り詰めた人なわけだから、きっとそれなりに非情な一面もあると思う…<br>だから安心して。ポワソン町を助けてくれたご恩は永遠に胸に刻んでおくけど、他の場面ではちゃんと用心しておくつもり。",
+                "Title": "About The Knave",
+                "Content": "She is a formidable but caring leader, and definitely comes across like a master of the house. But she's still a Fatui Harbinger, and that means she must have a more ruthless side. So don't worry — while I'll always appreciate what she did for Poisson, I'm not about to let my guard down around her completely.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "リネとリネットについて…",
-                "Content": "大魔術師の言葉遣いがちょっと大げさだってのは知ってるよ。でも、周りの親友たちに対して、リネが真摯な気持ちで接してるってことも分かるんだ。たまに、あの年齢に似合わないくらい強い責任感が表情から垣間見えるしね…<br>あっ、そうだ。この前、リネが無料でポワソン町の子供たちにマジックを見せてくれたの！今度機会があったら、マカロンを食べに来てってリネとリネットを誘ってみよっと。リネットってよくマジックでカップを出してお茶を飲んでるし、デザートだって嫌いなはずないよね？",
+                "Title": "About Lyney and Lynette",
+                "Content": "I know magicians can often be all bravado and razzmatazz, but I can tell that Lyney is a sincere guy who cares deeply about his friends and family. He's so mature for his age, it catches me off guard sometimes... Oh, and how could I forget — it was so kind of him to try and cheer up the children in Poisson with an impromptu free magic show during the flood! I'll have to invite him and Lynette over for some macarons at my place when I get the chance. I know Lynette's always conjuring teacups out of thin air, so surely at least she's a fan of a proper tea break?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "ナヴィアを知る · 1",
-                "Content": "棘薔薇の会の仕事？まあ、「何でもござれ」ってとこかな。でもどれも、みんなの面倒事を色々と解決するためにやってることなの。あっ、「面倒事」っていうのはトラブルそのものを指したんであって、解決が面倒だなんて思ってないからね。むしろ、みんなの力になれるのって気分爽快よ。",
+                "Title": "More about Navia: I",
+                "Content": "The Spina's work is basically... well, a little bit of everything, but the focus is always on solving other people's problems. ...That probably makes it sound worse than it is, though. Sure, I'm making other people's problems my own, but I always get a real boost out of being able to help people.",
                 "Tips": []
             },
             {
-                "Title": "ナヴィアを知る · 2",
-                "Content": "人間、やっぱロマンを解する心がないとね。春の花、夏の海、それに友達の笑顔。どれも見逃せない景色なんだから。",
+                "Title": "More about Navia: II",
+                "Content": "I've always thought that it's important to appreciate the beauty in the world. The blossoms in the spring, summers by the sea, the smiles on your friends' faces... You shouldn't take those things for granted.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ナヴィアを知る · 3",
-                "Content": "時々、誰もいない野外に行って、並べた物をターゲットに射撃練習したりするの。<br>すっごくストレス発散になるから、試してみない？手取り足取り教えてあげる。生徒一号ってことになるけど、あたし、いい先生になれる自信があるよ。だってパパとブラッカリおばあちゃんが教えてくれたこと、全部覚えてるもん！",
+                "Title": "More about Navia: III",
+                "Content": "Sometimes, I like to go out into the wild, find a quiet place with no one else around, and do some target practice.<br>It's a great way to destress! Wanna try? I can walk you through it step by step. You'd be my first student, but I feel like I'd be a great teacher. I still remember everything that my father and Nanny Bracari ever taught me!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ナヴィアを知る · 4",
-                "Content": "あたしはパパみたいにはならないよ。棘薔薇の会に昔からいる幹部の中には、あたしがますますパパに似てきてるって思ってる人もいるみたいだけど、それって単なるちょっとした傾向だと思うんだよね。だって一部の問題を解決するには、限られた方法の中から選ぶしかないから。棘薔薇の会は、もう昔とは違う。だから会長だっておんなじなはずないのよ。",
+                "Title": "More about Navia: IV",
+                "Content": "I won't become the same kind of person as my father was. Some veterans of the Spina think that I'm becoming more and more like him, but I think the trend they're referring to is a superficial one, born out of the simple fact that some problems only have so many solutions. Spina di Rosula has changed a lot since my father's day, and I intend to be the president for the Spina of today.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "ナヴィアを知る · 5",
-                "Content": "ママと同じような人になることもないと思う。性格が似てるってよく言われるし、ママが採った色んな選択の理由も大体思いつくけど、でもやっぱり…<br>はぁ、急にクレメンタイン線に乗りたくなっちゃった。今から行こうよ、付き合ってくれる？別にこれといった目的はないよ。フォンテーヌ廷の街を一緒にぶらぶらしようっていうお誘い…ってことならいい？",
+                "Title": "More about Navia: V",
+                "Content": "I also don't think I'm going to turn into my mother, either. People say we have similar personalities, and I can kind of understand her reasons for making the decisions she did back in the day, but even so...<br>Huh, I have a sudden urge to take a trip on the Clementine Line. Could you come with me? I don't have a particular goal in mind, but... maybe we could take a walk around the city afterwards?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "ナヴィアの趣味…",
-                "Content": "小さい頃からお菓子作りが好きだったの。バラバラの食材を決まった割合で混ぜて焼くと、少しずつ膨らんで形を成して、香ばしくなる…すごく不思議でしょ？<br>そうだ、機会があったら一緒にジンジャーブレッドを焼いてみない？どっちがより高さのある綺麗なヘクセンハウスを作れるか勝負しましょ！",
+                "Title": "Navia's Hobbies",
+                "Content": "I've loved baking ever since I was a child. Don't you think it's magical? You throw a bunch of random ingredients together in the right amounts, put the mixture in the oven, and then just watch as it slowly balloons up and transforms into a delicious treat...<br>Hey, do you wanna make gingerbread together sometime? We can make it into a fun little competition — see who can build the biggest, most beautiful gingerbread house!",
                 "Tips": []
             },
             {
-                "Title": "ナヴィアの悩み…",
-                "Content": "うぅ…ケーキを焼いた後、あちこちに散らばってる小麦粉を片付けるのって、すごく大変なんだよね。それに、容器の中にくっついてる卵白とクリームも…す、すぐ助っ人を呼んで来るから待ってて！",
+                "Title": "Navia's Troubles",
+                "Content": "Ugh, cleaning up after baking a cake is a nightmare. The flour just gets everywhere, and the leftover egg whites and cream go all sticky and gross... I'll, um... I'll just go find a helper!",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "サプライズをくれる食べ物が好きよ。あっ、でも味覚は疑わないでね。ただ、その中に込められてる創造的なアイデアが気に入ってるだけ。まあ、そういう食べ物の大半が不味いって事実は変わらないけどね。",
+                "Title": "Favorite Food",
+                "Content": "I like trying new things, for the surprise factor. But before you question my sense of taste, let me clarify that just because I can appreciate the novelty in a dish doesn't mean I'm claiming it tastes amazing.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "ずっと保存されてる食べ残しは苦手かな。何だか、新鮮な食材の一生を無駄にされた気分になるんだもん…",
+                "Title": "Least Favorite Food",
+                "Content": "I never enjoy leftovers that have been left too long. It just feels like sacrilege to neglect the poor food when it's fresh, then eat after it's gone stale...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "すっごい腕ね！あんたと一緒にお出かけするなら、食材とか調理器具を運ぶ係に徹するべきなのはあたしのほうかも。",
+                "Title": "Receiving a Gift: I",
+                "Content": "This is some incredible cooking! Next time we head out together, looks like I should carry the ingredients and cookware, and let you be the chef.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "なかなか美味しいじゃない。あたしの芸術的盛り付けセンスが加わったら、もっと完璧になるはずよ。",
+                "Title": "Receiving a Gift: II",
+                "Content": "Not bad! Next time, you cook the food and I'll plate it. Then, it'll look as good as it tastes.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "気を落とさないで。世界にはこういう、大胆に創造する精神だって必要なんだから。",
+                "Title": "Receiving a Gift: III",
+                "Content": "Don't feel discouraged! The world needs people who aren't afraid to innovate.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "願いの叶うおまじないって信じる？泉の中にモラを一枚投げて、好運が降りかかるのを待つってやつ。思うんだけどさ、あれって投げたモラの数さえ十分あれば、そのうちいくつかは実現できることなんじゃない？<br>だから、そんなランダムなイベントに運を任せるより、一袋のモラであんたの今日の願いを叶えてあげようと思うの。このナヴィアの力が及ぶ範囲でなら、何でも叶えてあげる！",
+                "Title": "Birthday",
+                "Content": "Do you believe that wishes can come true? You know, like when you toss a coin into a fountain for good luck? As long as you throw enough coins in, one of your wishes is sure to come true, right?<br>Well anyway, today's your birthday, so I'm not leaving anything to chance — I've got a whole bag of Mora here dedicated to making your birthday wish come true. Whatever you want, I'll do everything in my power to make it happen!",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "この気分…まるでレモンチーズケーキみたい！",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "This feeling, it's like... Like a lemon cheesecake!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "クリームが舌に溶けるのと一緒に、ストレスも消えてっちゃった。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "As the cream melts on the tip of my tongue, all my stress fades away.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "弾丸の形をしたチョコレートキャンディがあるって知ってる？全身から力がみなぎってくる甘さなの！あたしの今の気分とおんなじ！",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Do you know that chocolate candy that's made in the shape of a bullet? It's so sweet, it's like an instant shot of energy to your whole body. Well, that's what this feels like!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "仕上げにほっとするミルクティーを用意できたら、あたしとあんただけのティータイムを過ごせるね。でも、これだけやってくれたのに、感謝の気持ちがお茶とデザートだけっていうのは、やっぱ不十分だと思う。今後フォンテーヌで何か助けが必要になったら、遠慮なく棘薔薇の会に来て！",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "All I need now is a nice pot of soothing tea with a little milk, and our tea party can finally commence... But seriously, one tea party wouldn't begin to repay you after everything you've done for me. So if there's ever something you need in Fontaine, know that Spina di Rosula will always be happy to help you.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "気を付けなさい～！",
+                "Title": "Elemental Skill: I",
+                "Content": "Watch out~!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "堂々不意打ち！",
+                "Title": "Elemental Skill: II",
+                "Content": "Comin' at ya!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "やっほー！",
+                "Title": "Elemental Skill: III",
+                "Content": "Hey there!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "避けられる？",
+                "Title": "Elemental Skill: IV",
+                "Content": "Feelin' lucky?",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 5",
-                "Content": "あと何発でしょー？",
+                "Title": "Elemental Skill: V",
+                "Content": "This one's got your name on it!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 6",
-                "Content": "これって…「傘弾銃」？",
+                "Title": "Elemental Skill: VI",
+                "Content": "...Umbrella warfare, I guess?",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "ファイアー！ま、岩元素なんだけどね。",
+                "Title": "Elemental Burst: I",
+                "Content": "Fire!!! ...Well, with rocks.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "ローズクラッカー！「棘薔薇の会」特注版よ。",
+                "Title": "Elemental Burst: II",
+                "Content": "A proper sendoff! From the Spina, with love.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "撃ち続けて～！うんうん、イイ感じ！",
+                "Title": "Elemental Burst: III",
+                "Content": "Attack! Mm-hmm, that's the way.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "わーお！ラッキー！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Whoa! What a stroke of good luck!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "さ、早くしまって！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Quick! Let's pack it up!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "お宝探し、大成功～！",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I'm loving this treasure hunt~!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "も…もうちょっと踏ん張るから！",
+                "Title": "Low HP: I",
+                "Content": "Just... a little longer!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "…責任を果たさなくちゃ！",
+                "Title": "Low HP: II",
+                "Content": "...I must do my duty!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "集中集中！",
+                "Title": "Low HP: III",
+                "Content": "C'mon, Navia, focus!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "会長に任せなさい！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Leave it to the president!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "援軍のお出ましよ！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Reinforcements are here!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "家に…帰ったって思えば…",
+                "Title": "Fallen: I",
+                "Content": "Guess I'm... going home...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "あたしのせい、なのかな…",
+                "Title": "Fallen: II",
+                "Content": "Sorry, partner...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "あたしの番…なのね…",
+                "Title": "Fallen: III",
+                "Content": "No... not me, too...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "なになに？",
+                "Title": "Light Hit Taken: I",
+                "Content": "What's your problem?",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "い、いつの間に！？",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Where'd that come from!?",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "ッ…どうってことない！",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Ow... I'm fine!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "思い立ったが吉日。",
+                "Title": "Joining Party: I",
+                "Content": "Count me in.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "棘薔薇の会の出番よ！",
+                "Title": "Joining Party: II",
+                "Content": "The Spina's on the case!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "今日はあたしが案内してあげる！",
+                "Title": "Joining Party: III",
+                "Content": "I'll take the lead today!",
                 "Tips": []
             }
         ]
@@ -490,8 +490,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "イエローベルベットサロン",
-                "Desc": "ナヴィアの衣装。フォンテーヌの淑女のイメージにぴったりな優雅なスカート。しかし「冒険」と「笑顔」を好む、伝統的とは正反対の淑女が着ていると、また一風変わったスタイルとなる。",
+                "Name": "Yellow Velvet Salon",
+                "Desc": "Navia's outfit. An elegant dress that cleaves perfectly to the image of a Fontainian lady, lending this adventurous, far-from-traditional young woman a fresh look indeed.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -499,9 +499,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108620,
             "JD": 108618,
-            "Name": "<b>「どれでもどーぞ！」</b>",
-            "Eff": "チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "ナヴィアのオリジナル料理。「さあ、どれでもどーぞ！」といつもの陽気な声が響くと、目に飛び込んでくるのは美しく洗練された、二段の豪華なケーキスタンドと綺麗に並んだマカロン。その上に描かれた表情はそれぞれ違っており、どれも味わい深い…思わず考えてしまう——もし欲張って全部もらったら、ナヴィアはどんな顔をするだろうか？",
+            "Name": "<b></b>",
+            "Eff": "Decreases all party members' climbing and sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Navia's specialty. \"Come on, pick the one you like!\" Along with the familiar cries of joy, you see before your eyes the aesthetically pleasing double-layered dessert stand and the neat rows of macarons with different expressions painted onto them. One thought suddenly fascinates you... What expression would Navia make if you were to give in to greed and steal all of them for yourself?",
             "Recipe": {
                 "100062": 3,
                 "110006": 2,
@@ -510,8 +510,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>ナヴィア·棘薔薇</b>",
-            "Desc": "名刺の飾り紋。<br>薔薇は花開き、同様にナヴィアの傘も開く。しかし、薔薇の棘とナヴィアの傘から発射される強力な「傘弾」にはくれぐれも気をつけるように。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Roses shall bloom, and thus does Ms. Navia's umbrella flower. Yet beware, for roses have thorns, and Navia's booming brolly packs a powerful punch.",
             "Pic": "UI_NameCardPic_Navia_P"
         }
     }

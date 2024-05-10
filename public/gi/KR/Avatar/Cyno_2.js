@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "71": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "아카데미아 풍기관들의 수장으로 대풍기관 사이노의 「명성」을 모르는 이는 아무도 없다.<br>그의 직책은 교령을 어긴 이들을 체포하거나 불법 연구를 검거하고 아카데미아의 풍기를 유지하는 것이지만, 학자들의 입에서 이 대풍기관은 학문을 파괴하고 연구를 막으며 심지어는 「지식을 추구하는 길을 파괴하며」 지식을 좇는 아카데미아의 학자들을 「위협」하는 존재로 묘사된다…<br>그렇게 시간이 흘러 어느새 학자들은 사이노만 보면 행여나 그와 엮일까 슬금슬금 피하기 바쁜 지경까지 이르렀다.<br>하지만 대풍기관은 이런 상황을 개의치 않았다.<br>이렇듯 과장된 그의 「명성」이 학자들의 기를 누른다면 그것 역시 아카데미아의 풍기를 지키는 데 도움이 될 거라고 생각했기 때문이다.<br>게다가 숲의 순찰관인 친구의 말을 인용하자면——<br>「대부분의 학자들이 진행하는 연구는 풍기관의 입에 오르내릴 정도로 중요하지 않으니까」 말이다",
+                "Title": "Character Details",
+                "Content": "As the leader of all matra, General Mahamatra Cyno is well known to everyone in the Akademiya.<br>His duties are to arrest those who violate the Akademiya's rules and regulations, terminate illegal studies, and uphold discipline of the Akademiya. Nevertheless, researchers feel that this General Mahamatra does nothing but undermine academic progress and prohibit scientific research. Some even claim that he is \"cutting off the path to knowledge\" and can be seen as a dire threat to any researcher eager to seek knowledge...<br>Over time, researchers have come to shrink away from Cyno in silence whenever they so much as see him, wanting to have nothing to do with him.<br>But the General Mahamatra is hardly bothered by such things.<br>If this exaggerated public image can really deter some researchers, that will in no way be an inconvenience for his work.<br>Plus, in the words of that Forest Watcher friend of his,<br>\"The research conducted by most researchers is nowhere significant enough to result in a talk with a matra.\"",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "지혜는 인간에게 영감을 주지만 동시에 오만하게 만들기도 한다.<br>아카데미아의 역사에서 교령을 무시하고 자신의 「지혜」에 취해 범죄를 저지른 학자들이 얼마나 많았던가.<br>떠도는 정령을 극한으로 팽창시켜 보려 불법 촉매제로 거대한 떠도는 정령을 만들어냈다가 실험 중 폭발하면서 연구소를 평지로 만들어버린 아무르타 학부의 학자, 유적 가디언의 경작 능력을 테스트하기 위해 개조를 진행했다가 제어를 잃어 대량의 논밭을 파괴하고 부상자까지 만들어 낸 스판타마드 학부의 학자, 그리고 학술 연구 결과를 조작해 사익을 챙긴 사람까지…<br>이처럼 교령을 무시하고 타인을 해치는 학자들이 바로 사이노가 이끄는 「풍기관」들이 체포하고 심판해야 할 대상이다.<br>풍기관들에게 잡힌 학자들은 하나같이 변명을 읊어댔다. 연구 경비가 부족했다는 둥, 아카데미아가 자신의 연구 성과를 빼앗았다는 둥, 심지어 풍기관들이 자신의 재능을 질투해 연구를 방해하는 것이라는 둥 가지가지였다.<br>수없이 많은 궤변 속에서도 사이노의 대답은 언제나 침묵으로 일관하며, 끝없이 입을 털어대는 죄인들을 압송하는 것뿐이었다.<br>교령을 위반한 이들은 다양한 핑계로 자신을 변호하지만, 그들이 맞이할 결과는 항상 하나뿐이다",
+                "Title": "Character Story 1",
+                "Content": "Wisdom can bring enlightenment to scholars, but can also lead to utter arrogance.<br>In the history of the Akademiya, many researchers have used their \"wisdom\" to commit crimes.<br>For example, in order to test the limit of the Specters' body inflation, one Amurta researcher adopted an illegal catalyst and created a mega-sized Specter, which later exploded during the experiment and leveled the entire research center. Then, there was a researcher from Spantamad who had aimed to test a Ruin Guard's ability to cultivate fields, but lost control of the modified machine, resulting in the ruin of many farmlands and grave injuries for several farmers. There have also been numerous criminal cases concerning academic fraud and the abuse of intelligence for personal gain...<br>Such researchers, who do not abide by the law and pose dangers to others, will all be pursued and judged by the matra led by Cyno.<br>When they stand before the matra, these researchers will almost always spare no effort to justify themselves. Their reasons have included but are not limited to suddenly cut funds, the Akademiya's favoritism towards other researchers, the results of their work being stolen... Some may even accuse the matra of stopping them from completing their research out of jealousy of their talents.<br>Cyno's response to such sophistry is always to stay silent and press forward in subduing all those garrulous criminals and sending them to trial.<br>Those who violate the rules can always come up with a million excuses. However, only one ending awaits them.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "대풍기관 사이노의 명성은 아카데미아에서 그치지 않았다.<br>아비디야 숲의 순찰관은 대풍기관이 깊은 밤 밀림을 소리 없이 헤집고 다니는 걸 봤다고 했다. 수천삼림 외곽에 사는 어떤 사람은 백발의 소년이 그에게 물 한 사발을 얻어 마신 뒤 홀로 배낭을 메고 숲속 깊이 걸어갔다고 했다. 소베크 오아시스에서 쉬던 어느 모험가는 사이노에게 길을 알려줬는데, 그가 가려던 곳은 마물들이 득실거리는 곳이었다고 했다. 적색 모래바다에서 하늘 높은 줄 모르고 날뛰는 용병들과 보물 사냥단도 대풍기관 앞에선 꼼짝도 못 한다. 범죄를 저지른 학자들을 숨겨줬던 용병단이 사막에서 흔적도 없이 사라진 뒤 얻은 교훈 덕이었다.<br>하지만 사이노에게 잡힌 범죄자들이 대풍기관을 경외하는 데는 또 다른 이유가 있었다.<br>아카데미아에서 도망친 범인들은 도망치기 바쁘다 보니 목숨이 위급한 상황에 빠지는 경우도 비일비재했다. 그럴 때마다 사이노는 범죄자들이 자멸하는 걸 지켜보지 않고 망설임 없이 그들을 구조했다. 물론 범인들을 안전하게 아카데미아로 압송해 재판을 받게 하기 위해서였다.<br>그와 적색 모래바다를 넘었던 어느 범인은 재판을 받기 전 사이노에게 왜 이렇게까지 하냐고 물었는데, 사이노는 이렇게 대답했다고 한다.<br>「네 죄를 심판할 수 있는 건 오직 아카데미아뿐이다. 내 의무는 그런 널 아카데미아에서 심판받게 하는 것이지.」<br>바후마나 학부 출신이었던 그 학자는 출소 후 사이노와 함께 겪었던 경험을 바탕으로 《대악인》이라는 소설을 썼고, 지금까지도 아카데미아의 베스트셀러로 꼽히고 있다. 심지어 바후마나 학부는 이 학자를 초대하여 책에서 묘사한 「정의」에 대해 강연하게 하기도 했다.<br>하지만 사이노는 책 내용에 대해 묘사가 너무 과장되었다고 했다. 그는 적왕의 후예가 만든 마물을 마주친 적도 없고, 사막 밑에 숨겨진 살아있는 미궁에 빠진 적도 없으며, 거대한 벌레의 껍데기에 숨어 모래폭풍을 피한 적도 없다고 말했다.<br>하지만 자신이 쓴 책에 스스로의 죄를 정확하게 묘사한 것은 칭찬해야 할 일이며, 앞으로 이런 범죄를 저지르지 않길 바란다고 덧붙였다",
+                "Title": "Character Story 2",
+                "Content": "The name of the General Mahamatra has traveled well beyond the Akademiya's walls.<br>According to a Forest Watcher in the Avidya Forest, he once caught a glimpse of this General Mahamatra quietly traveling through the woods in the middle of the night. A person living on the outskirts of Apam Woods can still clearly remember how a white-haired teenager asked them for a bowl of water, before venturing deep into the forest alone with just a traveling pack on his back. Adventurers resting in Sobek Oasis claim to have given directions to Cyno, though the area he was heading to had been packed with monsters. Even the proudest mercenaries and Treasure Hoarders in the Great Red Sand dare not make things difficult for the General Mahamatra, having learned this lesson well from the example of a mercenary group that was annihilated in the desert for sheltering wanted researchers.<br>However, for those criminals who have fallen into the hands of Cyno, their reverence for the General Mahamatra usually comes from another aspect of his character.<br>When escaping from the Akademiya, criminals tend to flee in an extreme panic, and can sometimes stray into perilous places. Yet, instead of letting them suffer the consequences, Cyno will come to their rescue without hesitation, just so that he can bring them back to the Akademiya to face their proper punishment.<br>Once, a criminal who had crossed the Great Red Sand with Cyno asked him about the point of doing all this. Cyno replied,<br>\"Only the law can judge you, and my role here is to bring you to face the scales.\"<br>After being released from prison, the researcher, who had been a Vahumana graduate, turned their adventures returning to the Akademiya into a novel titled \"The Goon,\" which remains a bestseller in the Akademiya. The researcher was even invited by Vahumana to give a lecture, during which they went into great detail about the portrayal of \"justice\" in the book.<br>If you ask Cyno, however, he would say that certain parts of the book were heavily exaggerated. In truth, they did not encounter any monsters created by the descendants of King Deshret, nor did they stray into a living labyrinth at the bottom of the desert or survive a sandstorm in the folds of a humongous Wenut.<br>Nevertheless, Cyno did appreciate the candidness with which the author described their own crimes, and would like to remind them to not commit such crimes ever again.",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "아카데미아의 학자들은 풍기관 사무실 얘기만 나오면 낯빛이 변하곤 한다.<br>풍기관들의 「줄줄이 악행」보다 학자들을 더 불안하게 만드는 건 사이노가 사무실로 들어간 후 흘러나오는 소름끼치게 메마른 웃음소리 때문이었다…<br>학자들은 그것이 분명 사이노가 또 어느 학자에게 벌을 준 것을 기뻐하는 풍기관들의 웃음소리라고 확신했다.<br>오직 풍기관들만이 알리라. 그 웃음소리가 사이노 특유의 유머 때문이라는 걸.<br>「내가 담당했던 사건들 중에 이런 일이 있었어. 사건에 연루된 학자는 논문 심사에서 여러 차례 떨어지자 극심한 스트레스에 휩싸였고, 결국 논문 통과를 위해 심사위원을 매수하기에 이르렀지. 하지만 논문 데이터에 아주 심각한 오류가 있어 얼마지 않아 논문 조작으로 적발됐어. 결국 체포된 학자는 나한테 도대체 자기가 뭘 잘못했냐고 묻더군…」<br>잠시 침묵한 사이노가 말을 이어갔다. 「그래서 난 이렇게 대답했어. 자네의 논문이 잘못했다고.」<br>풍기관들이 침묵하자 사이노는 그들이 이 유머를 알아듣지 못했다고 생각했는지 다시 진지하게 해명하기 시작했다.<br>「이 이야기가 재밌는 건 학자가 말하는 『잘못』은 논문 통과를 위해 어쩔 수 없이 심사위원을 매수한 일을 말한 거고, 내가 말한 『잘못』은 그 학자의 논문에 오류가 있다는 뜻이었지. 이 농담의 포인트는 바로 언어유희인 거야…」<br>사이노가 설명을 마치자 풍기관들은 서로 눈치를 보다 약속이라도 한 듯 메마른 웃음을 내기 시작했다…<br>그 어색한 웃음소리에 엄숙했던 풍기관 사무실은 어쩐지 인간미가 감돌기 시작했다.<br>그 뒤로 이런 어색한 상황을 피하기 위해 풍기관들은 사이노가 유머를 던질 때면 그가 다시 유머를 설명하지 않도록 어색하게라도 웃어주는 불문율이 생겼다.<br>하지만 사이노의 썰렁한 유머를 따라 하는 풍기관이 나타나면 바로 식권을 빼앗는 등 따끔한 처벌로 제지하곤 했다.<br>이런 썰렁 개그를 하는 사람은 사이노 한 명으로 족하니까",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "사이노는 풍기관과 지식을 탐구하는 자가 결코 적이 아니라고 여겼다.<br>사이노를 가르쳤던 학자 키루스는 그에게 이렇게 말했다. 「지혜」가 규칙의 속박에서 벗어난다면 결국 「재앙」으로 바뀌게 된다고 말이다.<br>통제를 잃은 「지혜」는 무지의 바다 위를 떠다니는 미끼와 같아, 어리석은 학자를 심연으로 이끄고 만다.<br>통제를 잃은 「지혜」는 학자를 오만하고 두려움이 없게 만들며, 심지어 생명을 하찮게 여겨 세상에 지울 수 없는 상처를 남긴다.<br>현자들이 끊임없이 새로운 교령을 만드는 건 아카데미아의 학자들이 이런 「미끼」에 홀려 잘못된 길로 접어드는 걸 막기 위함이고, 교령을 위반한 자들을 붙잡아 재판에 넘기는 풍기관들은 바로 아카데미아 학자들의 「수호자」인 것이다.<br>하지만 학자들에게 풍기관이란 폭력적 수단으로 지식의 싹을 잘라버리는 「파괴자」에 불과했다.<br>「두뇌가 단순한 인간 버섯몬」, 「『안 돼요』 대왕」, 「논문 파쇄기」 등… 학자들은 풍기관들에게 여러 가지 별명을 지어주었다.<br>그중에서 가장 유명한 건 어느 하라바타트 학자가 지은 「교령 동물 짐꾼」이었다.<br>처음 이 별명을 들은 대다수의 풍기관은 분노를 감추지 못했다. 이는 풍기관에 대한 지대한 모욕이라고 생각했기 때문이다.<br>하지만 사이노는 오히려 이 별명이 마음에 든다며 웃었다.<br>「풍기관이 아카데미아의 교령을 짊어진 『동물 짐꾼』이긴 하지.」<br>「풍기 감찰권을 이행함에 있어 우리가 짊어진 교령의 무게를 잊지 말아야 해.」<br>잠깐 망설이던 대풍기관은 한 마디를 덧붙였다.<br>「…그리고 직무를 수행함에 있어 다른 학자들과 입씨름할 것 없어. 그저 동물 짐꾼이 짐을 끌 듯 할 일을 제대로 『끌어』 가기만 하면 되니까」",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "아카데미아가 설립된 지 얼마 되지 않았을 당시, 학자들은 아카데미아의 자원을 마음대로 사용하여 자신의 상상력과 창조력을 발휘했다.<br>그들은 지형을 바꾸고, 날씨를 조종하고, 고대의 유물을 재현해냈다. 그리고 지상의 지식이 더 이상 그들의 호기심을 충족시켜주지 못하게 되자 일부 학자들은 별하늘을 엿보려 했고, 또 어떤 학자들은 인간의 생사마저 관여하기 시작했다.<br>하지만 이러한 영역은 학자들이 결코 건드려서는 안 되는 것이었다.<br>학자들이 지식으로 인해 파멸하는 것을 막기 위해 현자들은 여섯 가지 「원죄」를 제정했다.<br>그들은 이 세상의 모든 죄악은 모두 이 여섯 가지 「원죄」로부터 시작된다고 여겼다.<br>첫째: 인류의 진화에 관여하는 것.<br>둘째: 삶과 죽음을 함부로 입에 올리는 것.<br>셋째: 우주 밖의 사물을 탐색하는 것.<br>넷째: 언어의 기원을 캐는 것.<br>다섯째: 신을 경외하되 섬기지 않는 것.<br>여섯째: 신비에 대한 두려움 없이 그것에 집착하는 것.<br>이 6대 죄악을 바탕으로 현자들은 아카데미아의 율법을 제정 및 수정하였고, 풍기관들은 그 율법을 집행했다. 그리고 학자들은 풍기관들의 감독하에 언제나 율법을 지켜왔다.<br>아카데미아의 모든 이들은 율법에 따라 자신의 역할을 수행했으며, 그렇게 아카데미아는 성장과 번영을 이루어내었다.<br>그러나 오랜 세월이 흘러 고대의 6대 죄악은 사람들의 마음속에서 잊혔고, 야심을 품은 학자들은 발톱을 드러내기 시작했다.<br>하지만 「대풍기관」 사이노는 자신이 해야 할 일이 전혀 바뀌지 않았다고 생각했다.<br>그는 「6대 죄악」에 따라 율법을 어긴 모든 자들을 공정하게 심판할 것이다.<br>그리고 그 대상에는 현자들도 포함되어 있다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "사이노의 「일곱 성인의 소환」 덱 홀더",
-                "Content": "「일곱 성인의 소환」 덱을 담고 있는 덱 홀더는 사이노가 가장 아끼는 물건이다.<br>이 덱 홀더는 고급 가죽으로 제작되었으며, 마감 하나하나에도 정성이 들어가 있다. 가죽에 달린 끈을 단단히 잠그면 덱 홀더는 완전히 밀폐되어 물 한 방울 들어갈 수 없게 된다. 또한 내부는 카드의 끝이 구겨지지 않도록 비단을 사용했다. 상점 주인의 말에 따르면 이 덱 홀더에는 리월에서 수입한, 예상꽃으로 만든 최고급 비단이 사용되었다고 한다. 여기에 덱 홀더를 몸 어디에든 고정시킬 수 있도록 튼튼한 가죽 벨트를 추가하였으며, 홀더 표면에는 「일곱 성인의 소환」의 휘장과 구매자의 이름이 새겨져 있다.<br>사이노는 자신이 가진 것 중 가장 강력한 덱을 이 홀더 안에 넣고 다닌다. 그는 이 덱 홀더와 함께라면 무조건 승리할 것이라는 굳은 믿음을 가지고 있다.<br>이제 남은 건 그와 대결할 상대를 찾는 것이다.<br>…하지만 카드게임을 할 정도로 여유가 있는 사람은 아마 숲의 순찰관들뿐이지 않을까?",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "사이노가 「신의 눈」을 획득한 방법에 대해서는 아카데미아 내부에서도 많은 설이 존재한다.<br>누군가는 사이노가 모조 「신의 눈」 제작법을 연구하던 학자를 쫓던 중, 그 학자들이 연구를 위해 구매했던 「신의 눈」을 슬쩍한 것이라 말했다. 또 누군가는 사실 사이노는 적왕의 후예로, 어릴 적부터 적색 모래바다의 사원에서 지내며 어떤 헤르마누비스 제사장의 손에 자랐는데, 사이노가 뛰어난 무예와 굳은 신념을 가질 수 있도록 키워준 그 제사장이 사막 너머의 아카데미아에서도 헤르마누비스의 의지를 이어가라고 하면서 그에게 「신의 눈」을 준 것이라고 말했다. 또 사이노가 「신의 눈」을 획득한 것은 아카데미아에서 금지한 기술과 어떤 연관이 있다고 말하는 사람도 있었다. 만약 그것이 아니라면 일개 사막 주민이 아카데미아의 고위직에 오를 수 있을 리가 없다면서 말이다.<br>하지만 이는 모두 떠도는 소문일 뿐, 그 누구도 사이노에게 직접 사실의 진위를 묻지 못했다. 그리고 사이노 본인 역시 이런 말도 안 되는 헛소문은 전혀 신경 쓰지 않았다.<br>사실 그가 「신의 눈」을 얻게 된 내력은 아주 간단했다.<br>그가 「대풍기관」으로 취임하기 하루 전, 그는 평소와 같이 풍기관의 업무를 처리한 뒤 도서관에서 율법 관련 책을 읽었다. 그날 그가 읽은 책은 현자들이 말했던 「6대 죄악」에 관한 것이었다. 현자들은 이 세상에 존재하는 모든 죄는 모두 「6대 죄악」에서 비롯되었다고 주장했고, 아카데미아의 율법 또한 이 「6대 죄악」을 기반으로 제정되었다. 「6대 죄악」 중 「신비에 대한 두려움 없이 그것에 집착하는 것」에 관한 챕터를 읽던 사이노는 내용이 이해가 가지 않자 두 눈을 감고 명상을 시작했다. 그리고 다시 눈을 뜬 사이노는 책상 위에 「신의 눈」이 놓여있는 걸 발견했다.<br>사이노는 갑자기 나타난 「신의 눈」을 보며 생각에 잠겼다. 일단 현재 율법 중 「신의 눈」을 소지하는 것을 금지한 조항은 없음을 확인한 뒤 「신의 눈」과 관련된 학술 사건 파일을 열람하여 이것이 누군가 일부러 설치한 함정이지 않을까라는 의혹을 해소했다. 그리고 그가 「대풍기관」직에 오른 뒤 마주하게 될 시련들에 대해 신중하게 고민했다. 이 「신의 눈」이 자신을 도울 수도 있다는 생각을 한 그는 신이 내린 선물을 경건하게 받아들였다.<br>그가 모든 고민을 끝냈을 때는 이미 날이 밝아 창밖으로 아침햇살이 새어들고 있었다. 사이노는 「신의 눈」과 채 읽지 못한 책을 가지고 도서관을 나와 「대풍기관」 임명 장소로 향했다.<br>모든 일이 문제 없이 진행될 경우, 30분 뒤면 그는 아카데미아의 신임 「대풍기관」으로 임명될 것이었다.<br>그는 곧 신성한 판결권을 부여받게 될 것이었으며, 사이노가 손에 넣은 「신의 눈」은 그가 이 신성한 권력을 보다 효율적으로 행사할 수 있도록 도와줄 것이 분명했다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남 · 과거",
-                "Content": "난 사이노. 한때 「대풍기관」이었고, 지금은 내 힘으로 죄악을 심판하고 있어. 너도 규칙과 정의를 위해 싸우고 있다면, 내 힘을 빌려줄게",
-                "Tips": []
-            },
-            {
-                "Title": "첫 만남 · 현재",
-                "Content": "난 아카데미아의 「대풍기관」 사이노야. 규칙을 수호하고 죄악을 심판하는 것이 내 의무지. 앞으로의 여행에서 내가 널 안전하게 지킬 거야",
-                "Tips": [
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
-                ]
-            },
-            {
-                "Title": "잡담 · 무게",
-                "Content": "선과 악은 결국 그 무게를 저울질하게 되어있어",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 운",
-                "Content": "운이 대결의 승패를 결정지을 수는 있지. 하지만 그 영향이 계속되진 않아",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 의문",
-                "Content": "나도 가끔은 분위기를 좀 풀어주고 싶은데, 어떤 농담을 해야 사람들을 웃길 수 있을지 영 감이 안 잡혀",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "또 비가 오는군…",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "번개는 신이 인간에게 내리는 심판이라는 전설이 있어",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "난 눈 내린 후의 세상이 좋아. 조용하지만 쥐 죽은 듯이 고요한 건 아니잖아",
-                "Tips": []
-            },
-            {
-                "Title": "햇살이 좋을 때…",
-                "Content": "햇빛은 결국 모든 곳을 비출 거야",
-                "Tips": []
-            },
-            {
-                "Title": "강풍이 불 때…",
-                "Content": "바람이 세니까… 조심해",
-                "Tips": []
-            },
-            {
-                "Title": "사막에 있을 때…",
-                "Content": "익숙한 풍경이야…",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "기운 내, 출발하자",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "점심 준비할까? 미리 말해두는데, 맛은 보장 못해",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "내가 했던 말 기억해? 밤에는 늘 위험이 도사리고 있으니 항상 경계해야 돼",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "좋은 밤이야. 근처에서 범죄자들이 활동하고 있으니 가서 처리해야겠어",
-                "Tips": []
-            },
-            {
-                "Title": "사이노 자신에 대해 · 하이개그",
-                "Content": "사막을 지나던 한 여행자가 있었는데, 너무 목이 말라서 물 슬라임을 만나게 해달라고 기도했어. 그런데 마침 배가 고팠던 물 슬라임도 혼자 다니는 여행자를 만나게 해달라고 기도하고 있었던 거야. 응? 표정이 왜 그래, 재미없어?",
-                "Tips": []
-            },
-            {
-                "Title": "사이노 자신에 대해 · 산책",
-                "Content": "가끔 밤에 사막을 산책하곤 해. 차갑고 메마른 바람이 머리를 맑게 해주거든",
+                "Title": "Character Story 3",
+                "Content": "In the Akademiya, the mere mention of the matra's office can make any researcher's heart seize up.<br>Apart from the renowned \"evil deeds\" of the matra, what disturbs them even more is how creepy, dry laughter can be heard from the office whenever Cyno walks in...<br>Researchers firmly believe that this must be the matra's way of expressing smug satisfaction at the sight of Cyno passing judgment on some hapless researcher.<br>But only the matra know that the laughter is a response to Cyno's unique sense of humor.<br>\"I once worked on a case where the researcher involved was under great pressure because his paper had been rejected multiple times at the review stage. He eventually rammed it through by successfully bribing the members of his review committee. However, the data in that paper was so wrong that it didn't even take long to be exposed as academic fraud. When I went to arrest this researcher, he asked me 'what have I done wrong?'...\"<br>After a pause, Cyno continued,<br>\"I answered, 'Your paper.'\"<br>Seeing the matra all sit there in silence, Cyno seemed to be worried that they did not get the joke, so he went on to explain it with a serious expression,<br>\"You see, the interesting part of this story lies in how, when he asked me what he had done wrong, he expected me to say that his fault lay with his bribing of the committee due to academic pressure, yet I told him that his error was in not reaching the correct conclusions in his paper. The clever part about this joke is that I changed the subject that was being discussed...\"<br>After he finished explaining, the matra all exchanged looks before letting out a few dry, strangled laughs in concert...<br>The awkward laughter lent a strange sense of human warmth then to the often somber and solemn matra office.<br>However, to prevent such an awkward situation from ever happening again, the matra gradually came to a consensus that after Cyno finishes telling a joke, everyone in the room must force out a laugh or two in response so that he will not start explaining it.<br>On the other hand, any matra who attempts to imitate Cyno's style will be harshly punished by the others through extreme means such as confiscating their canteen meal tickets.<br>After all, one Cyno is enough for the whole division.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "우리에 대해 · 결투",
-                "Content": "나랑 「일곱 성인의 소환」 한 판 할래? 이번에 새로 짠 덱을 보여줄게",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Cyno has always believed that the matra are not the enemies of those who seek knowledge.<br>Cyrus, a scholar who tutored Cyno before, once told him that without the Akademiya's laws, \"wisdom\" will soon turn into \"calamity.\"<br>These floating scraps of out-of-control \"wisdom\" are like bait on a sea of ignorance, luring innocent knowledge seekers into the abyss.<br>They will make researchers far too arrogant and reckless, to the point where they may even attempt to tamper with life and death due to their lack of respect for human life. Eventually, they shall cause irreparable damage to the world.<br>The sages keep introducing new rules and regulations precisely to ensure that the knowledge seekers of the Akademiya will not be misled and go astray because of such bait.<br>The matra who hunt down those who violate the law and judge them according to those same laws are in fact the \"guardians\" of all those who seek knowledge in the Akademiya.<br>However, in the eyes of researchers, they are but a bunch of \"demolishers\" who constantly, violently cut off their paths to knowledge.<br>\"Dumb humanoid Fungi,\" \"Mr. You-Can't-Do-This,\" \"Paper Shredders\"... These are all nicknames they have come up with for the matra.<br>Among them, the most notorious one is \"the Akademiya's Sumpter Beasts,\" a name coined by a Haravatat researcher.<br>When they first heard of this nickname, most of the matra were rather enraged, reckoning that the researchers thought too little of their hard work.<br>On the contrary, Cyno noted that he actually fancied it quite a bit.<br>\"We matra are indeed Sumpter Beasts who walk the Akademiya's halls, carrying the rules and regulations on our backs.\"<br>\"When exercising our rights, each of us must always keep that weight in mind.\"<br>After pondering the matter for a while, this General Mahamatra added,<br>\"Plus, we could stand to be more like Sumpter Beasts in avoiding pointless arguments and focusing on, ahem, getting to our desired destination.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "우리에 대해 · 지금 이 순간",
-                "Content": "과거는 돌이킬 수 없고 미래는 예측할 수 없으니, 난 이 순간을 소중히 여기고 있어",
+                "Title": "Character Story 5",
+                "Content": "When the Akademiya was first established, its researchers wielded their boundless imagination and innovation to the fullest with the abundant resources available at their beck and call.<br>They had reshaped terrain, controlled the weather, recreated ancient relics... But when the knowledge of the earth could no longer satisfy their insatiable curiosity, some researchers turned their focus to the starry skies, whereas some others attempted to tamper with life and death.<br>However, these kinds of knowledge were not things they should or could have touched upon.<br>To prevent researchers from being devastated by their own knowledge, the sages laid out six cardinal sins.<br>They held that all the crimes in this world derive from these six sins.<br>The first is to interfere with human evolution;<br>The second is to tamper with life and death;<br>The third is to delve beyond the universe;<br>The fourth is to investigate the origin of words;<br>The fifth is to revere gods without acts of devotion;<br>The sixth is to attempt the forbidden and fear none.<br>Since then, the sages have been introducing new rules and regulations according to these six deadly sins while amending and revising old ones. The matra enforce the laws, and the researchers perform their roles accordingly as well.<br>In this way, everything in the Akademiya functions in a desirable manner, and the Akademiya and its researchers have been marching forward with thriving clarity of wisdom ever since.<br>As time has passed, the six ancient sins seem to have been forgotten by most, and ambitious people have been on the move since...<br>However, for Cyno, the current General Mahamatra, what he ought to do has not changed.<br>He will, according to the six ancient deadly sins, justly judge all the lawbreakers.<br>Even sages shall not be exempt.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "내 몸에 깃들어 있는 사람이 아닌 존재와 나에게 향한 마신의 눈길은 모두 내가 신의 총애를 받고 있다는 걸 보여주지. 하지만 난 내 신념을 바꿀 생각은 없어. 그저 책임을 다해 내가 해야 할 일을 해나갈 거야",
+                "Title": "Cyno's Genius Invokation TCG Deck Box",
+                "Content": "This deck box, which contains Cyno's Genius Invokation TCG deck, is his favorite physical possession.<br>The exterior of this deck box is wrapped with multiple layers of high-quality leather, and every seam has been carefully handled. As long as the rope fixed on the leather remains tightly tied, the entire deck box will be completely sealed, and not even a drop of water can get through. The interior is padded with silk, which can minimize the bending of card corners. According to the shop owner, the silk used was all imported from Liyue and made from top-quality Silk Flowers. This deck box even comes with a tough leather strap, so the buyer can easily affix the box to any part of their body. The surface of the deck box is even engraved with the Genius Invokation TCG emblem and the name of one who purchased it.<br>Cyno has put his strongest deck in this box. He believes that as long as he gets to duel with this deck, he will be nothing short of invincible.<br>Of course, the next thing to do is to find a couple players who are willing to play against him.<br>Hmm... Would that Forest Watcher be available at the moment?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기 · 지식욕(知識欲)",
-                "Content": "「지나친 욕망은 재앙을 불러일으킨다」라는 말은 누구나 알고 있어. 하지만 「지식욕」에 대해선 다들 좋은 면만 논하려고 하지…. 난 그것도 일종의 욕망이니 반드시 통제해야 한다고 생각해",
+                "Title": "Vision",
+                "Content": "When it comes to how Cyno got his Vision, many versions of the story can be found circulating in the Akademiya.<br>Some say that he was once instructed to arrest a researcher who had been studying methods of making counterfeit Visions. The researcher had previously bought a masterless Vision for research, which then became Cyno's Vision. Some believe that Cyno is actually a descendant of King Deshret. They say that he grew up in a temple located in the Great Red Sand and was raised by a nameless Hermanubis priest who cultivated Cyno's will and strength before, when he was ready, bestowing upon him a Vision and requiring him to cross the desert all by himself to arrive at the Akademiya and enact Hermanubis' will. Of course, according to some conspiracy theories, Cyno's Vision is closely connected with certain forbidden technologies hidden within the Akademiya. Otherwise, how could this member of the desert ilk earn a spot in the Akademiya?<br>No one dares to check any of the stories' authenticity with Cyno in person, and Cyno himself cannot be bothered to waste energy on these ridiculous rumors.<br>The truth is that the way he obtained his Vision was rather simple.<br>It was the day before he was about to become the new General Mahamatra. As per usual, after finishing his work as a matra, Cyno went to the library to read books relating to the Akademiya's rules and regulations. He can still well remember that the book he was reading that day mainly talked about the six cardinal sins that the sages had decided on, which they held to be the origins of all crimes and thus served as the foundation for all the modern rules and regulations of the Akademiya. While he was reading the chapter on \"to attempt the forbidden and fear none,\" he failed to fathom some chunks of the content depicted in the book, so he closed his eyes and ruminated. The moment he opened his eyes, the first thing he saw was a Vision, laid nicely on the page.<br>Cyno looked at the Vision and fell into contemplation. He first confirmed that there was no existing rule that prohibited someone from being granted a Vision. Then he went over several academic cases with Visions involved and ensured that this Vision was not some malicious trap. He went on to ponder the challenges he might encounter after becoming the General Mahamatra and how this Vision might help in these future trials... After carefully weighing up the pros and cons, Cyno finally accepted this gift from the gods earnestly.<br>By then, the morning light was already shining through the windows. Cyno left the library with the Vision and his as-yet-unfinished read in hand before heading over to the location where he was to be inaugurated as the General Mahamatra.<br>If all went well, in half an hour, he would become the Akademiya's new General Mahamatra.<br>He was about to be entrusted with the sacred power to judge those who had erred, and this Vision would ensure that this sacred privilege could be exercised as intended.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello: The Past",
+                "Content": "I'm Cyno, the former General Mahamatra. Now I use my abilities to punish evil as I see fit. If you share my devotion to rules and justice, then I can lend you my strength.",
                 "Tips": []
             },
             {
-                "Title": "하고 싶은 이야기 · 경외심",
-                "Content": "임무를 수행할 땐 내가 내린 판단 하나가 다른 사람의 운명을 완전히 바꿔버릴 수도 있어. 그래서 「풍기관」이라는 이 직업에 대한 경외감을 유지하려고 노력 중이지. 내가 지식과 힘을 대할 때처럼…",
+                "Title": "Hello: The Present",
+                "Content": "I'm Cyno, General Mahamatra of the Akademiya. It's my duty to uphold the rules, and punish wrongdoing. I will protect you on your journey.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "난 사막에서 자라는 관목이 좋아. 사막은 죽음의 상징이고, 모든 문명은 모래바람에 덮여버리지. 하지만 이 황량한 땅에도 싹을 틔우고 살아가는 생명이 있어. 가끔은 이들의 강인함에 나도 놀라고는 해",
+                "Title": "Chat: Weighing the Heart",
+                "Content": "Good deeds and bad... In the end, all will be placed upon the scales.",
                 "Tips": []
             },
             {
-                "Title": "타이나리에 대해 · 지식",
-                "Content": "타이나리는 내가 봤던 다른 학자와는 달라. 그 역시 다른 학자들처럼 지식을 갈망하지만, 절대 선을 넘지 않지. 어떤 학자들은 자신을 「실험실의 신」이라고 생각하지만, 타이나리는 그렇지 않아. 그는 모든 생명을 똑같이 존중해. 그가 아카데미아의 초빙을 거절했다는 얘길 들었을 때 나도 그의 편에 섰어",
+                "Title": "Chat: Luck of the Draw",
+                "Content": "Luck can swing the results of a single game, but it's bound to run out sooner or later.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Doubt",
+                "Content": "I do try to lighten the mood sometimes, but... I'm not the best judge of other people's sense of humor.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Hm, it's raining again...",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "In some legends, thunderbolts are a form of judgment from the gods above.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "I love seeing everything covered in a fresh blanket of snow. There's a perfect stillness to it that's not lifeless, but calm and peaceful.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "The sunshine will eventually illuminate every hidden corner.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Careful, the wind is picking up.",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "A familiar sight...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Get ready. It's time to go.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Want me to prepare lunch today? It's fine with me, but I should warn you, I can't promise it'll be any good.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Remember what I told you? There's always danger lurking in the night, so whatever you do, keep your guard up.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Goodnight. Now, there's some criminal activity nearby that I'll go deal with.",
+                "Tips": []
+            },
+            {
+                "Title": "About Cyno: Unfunny Jokes",
+                "Content": "Hmm... a joke? Ah, I've got just the one. Ahem... There once was a traveler, stranded in the desert and dying of thirst, who in desperation prayed for a Hydro Slime to come their way. But the traveler didn't realize that at that very moment, a starving Hydro Slime was praying to meet a lone, stranded traveler... What, not funny? Tsk, I think it's hysterical.",
+                "Tips": []
+            },
+            {
+                "Title": "About Cyno: Desert Strolls",
+                "Content": "Sometimes I'll take a stroll through the desert at night... The cold, dry air out there helps me clear my mind.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "타이나리에 대해 · 농담",
-                "Content": "예전에 타이나리가 밥 먹을 땐 농담하지 말라고 한 적이 있어. 하나도 안 웃기다면서 말이야. 난 그 충고를 한 귀로 흘린 뒤, 꾹꾹 눌러 참았던 농담 세 개를 연거푸 했어. 이게 왜 웃긴 건지 설명까지 다 끝내고 나니까… 밥이 벌써 다 식었더라고…",
+                "Title": "About Us: TCG Duel",
+                "Content": "Up for a game of Genius Invokation TCG? I'll show you the new deck I built.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: The Present",
+                "Content": "The past cannot be changed, and the future cannot be foretold. As a result, I make sure to always cherish the here and now.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "You may say that I have received much divine favor, with the spirit that dwells within me, and the god that took heed of my ambition. But I have no intention of letting this affect my code of justice. I will simply continue to do whatever is required to fulfill my duty.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "콜레이에 대해…",
-                "Content": "전에 그 애 몸속에 있는 마신의 잔해를 봉인해줬는데, 봉인 과정이 엄청난 고통을 준 모양이야. 그때의 고통은 죽음보다 더 무서웠을지도 몰라. 하지만 콜레이는 그걸 견뎌냈지. 정말 대단해",
+                "Title": "Something to Share: Lust for Knowledge",
+                "Content": "I think most people understand that an excess of desire will lead to disaster, but people seldom admit that when it comes to the pursuit of knowledge, they're only willing to put it in a positive light. In my opinion, chasing after knowledge is still a form of desire, and must also be reined in.",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Solemn Respect",
+                "Content": "Any decision I make during a mission can have a profound effect on the fates of others. This is why I must always maintain a solemn respect for my position as a matra, the same way I respect knowledge and power.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "알하이탐에 대해…",
-                "Content": "난 너무 똑똑한 사람을 그리 좋아하지 않아. 이들은 자신이 뭐든 통제할 수 있다고 생각해서 종종 위험한 일을 벌이곤 하거든. 그래도 알하이탐은 상대적으로 안정적인 편이라 대부분의 상황을 통제하고 위험을 가라앉힐 능력이 있어",
+                "Title": "Interesting Things",
+                "Content": "I'm fond of the shrubs that grow in the desert. The desert is a symbol of repose and solitude, and all civilizations will eventually be buried by a sandstorm. But despite these desolate conditions, there are still signs of growth. Sometimes, I really find myself impressed by their tenacity.",
+                "Tips": []
+            },
+            {
+                "Title": "About Tighnari: Knowledge",
+                "Content": "Tighnari is different from other scholars I've met. He has the same wholehearted dedication to knowledge, but he will never cross the most important boundaries. Some scholars see themselves as gods within their own laboratories, but not Tighnari — he has always shown the same respect for every form of life. I've heard that he even declined a position in the Akademiya, and I support his decision.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Tighnari: Jokes",
+                "Content": "Tighnari once told me not to tell jokes at the dinner table, insisting that my jokes weren't funny at all. I did not share his opinion, so I told three of my best jokes in a row, and explained the premise of each in great detail. By the time I was done talking, my food was cold.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Collei",
+                "Content": "I once helped Collei seal away the god's remains in her body, but the process was an unthinkably painful one. To many, enduring that kind of pain would be a prospect more terrifying than death, so it was very admirable that she was able to persevere through it all.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Alhaitham",
+                "Content": "I don't really like people who are too smart. They think they can control everything, and constantly venture to the fringes of danger. But Alhaitham is one of the more reliable ones. In most cases, he is actually in control of things and has the ability to avert potential disaster.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"King Deshret and the Three Magi\""
                 ]
             },
             {
-                "Title": "카베에 대해…",
-                "Content": "타이나리와 콜레이가 직접 말한 건 아니지만, 그들이 교환한 눈빛이 모든 걸 설명했어. 카베의 경험담이 내가 준비한 농담보다 훨씬 재미있었다는 거겠지. 내 생각은 어떠냐고? 난 그런 이야기를 듣고 웃을 수 있다는 사실이 더 웃긴 것 같은데",
+                "Title": "About Kaveh",
+                "Content": "Tighnari and Collei never said it to my face, but they found Kaveh's personal anecdotes far more entertaining than the jokes I had prepared... I could see it on their faces. Hmm? What did I think about that? Well, I thought it was funny that they could laugh at such a situation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "나히다에 대해…",
-                "Content": "신을 평가한다는 건… 내 생각엔 좀 주제넘는 일이야. 하지만 함께하는 동안 그녀의 지혜와 용기, 그리고 결심을 직접 확인하기도 했지. 억측으로만 그녀를 손가락질하는 현자보다는 내가 이런 평가를 내릴 자격이 있을 것 같네. 그녀는 뛰어나고 존경할 만한 신이라고",
+                "Title": "About Nahida",
+                "Content": "Commenting on a god might be overstepping my position a little... But when I was working with her, I personally witnessed her wisdom, courage, and determination. Compared with those sages who constantly undermined and criticized her without a shred of evidence, I think I can provide a more reliable assessment: She is an exceptional deity who is worthy of everyone's respect.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "닐루에 대해…",
-                "Content": "그녀에게선 춤에 대한 열정과 의지가 느껴져. 워낙 굳은 의지라 쉽게 변하진 않을 거야. 앞으로도 자신이 사랑해 마다치 않는 춤으로 다른 사람들에게 기쁨을 가져다주었으면 해",
+                "Title": "About Nilou",
+                "Content": "I can sense her enthusiasm and passion for dancing — it has become an integral part of her being. I hope that she will always be able to use the art she loves to bring happiness to other people.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "파루잔에 대해…",
-                "Content": "전에 파루잔 선배의 실종을 기록한 문서를 봤어. 그땐 선배가 모종의 위험한 연구를 하는 건 아닐까 생각했는데… 직접 만나고 나니, 의심이 말끔히 사라졌지. 어울리기 쉬운 편은 아니지만, 타인을 위해 입에 잔소리를 달고 사는 선배였어. 선을 넘는 일은 하지 않을 거야",
+                "Title": "About Faruzan",
+                "Content": "I've carefully browsed through the case files regarding Faruzan's disappearance. At the time, I thought maybe she had been conducting some kind of dangerous research, but once I met her in person, I completely abandoned that idea. Though it might be a little hard for me to get along with her, she mostly reminds me of a kindly and chatty parent. She is considerate of others, and would never do anything imprudent.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "리사에 대해…",
-                "Content": "나와 리사는 같은 현자에게 가르침을 구한 적이 있어서 자연스럽게 그녀에 대해 알게 됐어. 대풍기관으로서 나 역시 과도한 지식욕(知識欲)으로 인해 비극적인 결말을 맞는 경우를 여러 차례 봤기 때문에, 그녀의 선택을 이해할 수 있었지",
+                "Title": "About Lisa",
+                "Content": "Of course I know about Lisa, we once both studied under the same sage. As General Mahamatra, I've seen many tragedies befall those seeking knowledge too assiduously, so it's easy for me to understand her decision.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "사이노에 대해 알기 · 첫 번째",
-                "Content": "나에 대해서 알려달라고? 하긴, 다른 사람들이 보기에 난 무시할 수 없는 「귀찮은 존재」니까…. 걱정 마, 네가 위험한 일을 하지 않는 이상, 널 귀찮게 굴 일은 없을 거야",
+                "Title": "More About Cyno: I",
+                "Content": "Huh? You want to know more about me? Hm, I suppose many people see me as a thorn in their side... But don't worry, as long as you don't do anything dangerous, you won't have any trouble with me.",
                 "Tips": []
             },
             {
-                "Title": "사이노에 대해 알기 · 두 번째",
-                "Content": "내 몸을 그릇으로 삼아 사람이 아닌 존재의 힘을 발현할 수 있어. 타고난 체질 덕이기도 하지만, 후천적인 거래 덕이기도 해. 내가 풍기관의 신분으로 세간의 죄악을 심판할 땐, 자연히 나 자신의 영혼 역시 심판의 저울에 오르게 되지",
+                "Title": "More About Cyno: II",
+                "Content": "With my body as a vessel, I can harness the power of the spirit that dwells within me. This is possible in part due to my natural constitution, but also due to a deal I willingly made in the past. There's no reason to shy away from the topic. If I am to weigh the souls of others in this world as a matra, then I must also place my own soul on the scales to be judged in the same manner.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "사이노에 대해 알기 · 세 번째",
-                "Content": "난 「왜」보다 「무엇」을 했느냐를 더 중요시해. 이 세상엔 수천만 가지의 이유가 존재하잖아. 그 이유를 들으면 잘못한 사람을 오히려 이해하게 되고, 다른 사람들이 너무하다는 생각까지 들 때도 있어. 측은지심은 약자 쪽으로 기울기 마련이지만, 심판자는 그런 마음을 버려야 해. 이유는 들어볼 수 있지만, 죄는 용서할 수 없어",
+                "Title": "More About Cyno: III",
+                "Content": "Rather than thinking about the \"why\" of things, I prefer to focus on \"what\" has been done. There are countless reasons why people do things in this world, and upon hearing some of those reasons, you can't help but start to feel that the wrongdoer had a point, or that the public is being too harsh on them. The disadvantaged side will always garner people's sympathy, but the judge must abandon all such feelings. We may empathize with the pain and motivations of the accused, but a crime, once committed, cannot be left unpunished.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "사이노에 대해 알기 · 네 번째",
-                "Content": "캄캄한 무지의 바다에서 이따금 희미한 빛이 떠올라 진실을 알지 못하는 자들을 유혹하곤 해. 그 아래, 칠흑 같은 바닷속에 거대한 위험이 도사리고 있는 것도 모르고 그걸 등대로 착각하는 사람들이 많지. 오랫동안 어둠 속에 있던 사람을 빛으로 이끄는 건 잔인한 일이지만, 우리가 바닷속에 숨은 적을 쓰러뜨릴 수 있을 때까지 난 멈출 수 없어",
+                "Title": "More About Cyno: IV",
+                "Content": "In the gloomy sea of ignorance, a faint glimmer of light will occasionally appear, luring those who do not understand the truth toward it. People will often see that glimmer as a beacon to guide their way, but in doing so overlook the great dangers still lurking in the pitch-black waters. Steering those who have long resided in darkness away from the light is a cruel thing in itself, but I must continue to do so until we can finally defeat the enemies that lay hidden beneath the water's surface.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "사이노에 대해 알기 · 다섯 번째",
-                "Content": "내가 가치 있다고 판단한 정보는 이미 다 알려줬는데, 내가 무슨 말을 더 하길 기대하는 거야? 하… 네 호기심도 정말 보통은 아니구나. 그럼 네가 직접 질문해 봐. 다른 사람을 심문해오던 내가 질문을 받는 느낌도… 신선할 것 같으니",
+                "Title": "More About Cyno: V",
+                "Content": "I've already told you everything that I think is worth sharing. What else could you possibly want to hear from me? Heh, your curiosity is remarkable... Alright, let's hear your questions. For someone who is used to interrogating others, the feeling of being questioned is... interesting.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "사이노의 취미…",
-                "Content": "시간 있을 땐 다른 사람들이랑 「일곱 성인의 소환」을 해. 규칙과 융통성이 공존하는 이런 게임은… 나에겐 일종의 예술이야",
+                "Title": "Cyno's Hobbies",
+                "Content": "In my free time, I like to play Genius Invokation TCG with other people. Being able to express so much creativity and variation within a working rule set makes it more than just a game — it's an art form.",
                 "Tips": []
             },
             {
-                "Title": "사이노의 고민…",
-                "Content": "얼마 전에 이나즈마의 한 라이트 노벨을 봤어. 「일곱 성인의 소환」을 주제로 한 이야기였는데, 주인공이 곤경에 처했을 때 갑자기 덱에 존재하지 않던 카드를 뽑더라고. 엄청 충격적이었던 동시에 이런 의문이 생겼지. 덱에 특수 조작을 했다면, 이는 규칙을 깨뜨린 걸까, 아니면 규칙의 일부인 걸까?",
+                "Title": "Cyno's Troubles",
+                "Content": "Just recently, I saw a light novel from Inazuma based on Genius Invokation TCG. When the main character found themselves in a rough spot, they somehow drew a card that wasn't even supposed to exist. This shook me to the core, and presented me with a great conundrum: Through directly manipulating the deck, they were able to pull off a miracle that nobody could have expected. The question is... should it be seen as breaking the rules, or is this, too, ultimately within the rules of the game?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "쌀, 고기, 말린 과일을 섞은 뒤 요거트를 넣고 구우면 다양한 맛이 골고루 섞여. 바삭한 껍데기를 벗기고 나면, 뜨거운 김과 함께 향긋한 냄새가 퍼져 나오지. 만드는 데 오래 걸리지도 않아서 내가 아주 좋아하는 음식이야",
+                "Title": "Favorite Food",
+                "Content": "Rice, meat, and dried nuts, mixed with some yogurt and roasted together... what a wonderful mix of flavors. You can feel the aroma seeping out with the steam as you cut into the crispy outside. It doesn't even take very long to make, definitely my favorite dish.",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "사막을 지날 때 가지고 다니는 식량은 보통 딱딱하고 아무 맛도 안 나서, 익숙해지면 거의 못 먹는 게 없을 정도야. 굳이 하나 꼽자면 벌레랑 관련된 음식은 좀 거부감이 있긴 해…",
+                "Title": "Least Favorite Food",
+                "Content": "The rations I take with me when traveling through the desert are usually completely tasteless. Once you've eaten enough of those, you'll be grateful for just about anything with some flavor. If I had to pick something, though... I wouldn't say I relish eating bugs or anything bug-related...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "정말 맛있어. 신경 써줘서 고마워",
+                "Title": "Receiving a Gift: I",
+                "Content": "Tastes great. You have my gratitude.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "잘 받을게. 고마워",
+                "Title": "Receiving a Gift: II",
+                "Content": "I accept. Thank you.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "나한테 주는 거라고? 뭔가 착각한 거 아니야?",
+                "Title": "Receiving a Gift: III",
+                "Content": "Agh... This is for me? ...Are you sure?",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "음… 우선 생일 축하해. 이런 걸 축하해 본 경험은 별로 없지만, 네 생일인 게 생각나서 미리 준비를 좀 했지. 먼저 내가 며칠간의 연구를 통해 짜낸 덱인데 스타일도 너랑 잘 맞을 거야. 그리고 요 며칠 동안의 스케줄을 정리해 봤어. 어디 가고 싶은 데 있으면 같이 갈게. 생일은 하루뿐이지만, 제대로 즐기는 게 중요하니 사흘 이내로 다녀오기만 하면 돼",
+                "Title": "Birthday",
+                "Content": "Ahem... I'd like to wish you a happy birthday. Though I don't have much experience with celebrations, once I realized your birthday was coming, I decided to make some preparations. First, I have this deck for you that I worked on for a few days, I think it'll really suit your style. Also, I adjusted my schedule to open up some time, so is there anywhere you'd like to go? I'd be happy to accompany you. A birthday only lasts a day, but you should take the chance to really enjoy it. Just make sure we can be back within three days.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "새로운 힘이 느껴져. 아마 강해졌다는 증거겠지",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "I can feel new power surging within me, a testament to my growth.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "악을 심판하고 규칙을 수호하리",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "I vow to uphold the rules and punish evil.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "좋은 성장이군. 정말 고마워",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Nice boost. Thanks a ton.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "힘은 이미 최고조에 달했지만, 무력만으로는 아직 해낼 수 없는 것투성이야. 인정과 규칙은 충돌할 때가 많아. 어떻게 해야 이 둘을 고려할 수 있을지에 대한 답은 앞으로의 여정에서 찾아낼 거야",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "My strength has reached its peak, but there are still many things I can never accomplish relying on my fighting power alone. There will still be many times when emotions and rules do not agree, but I think I'll find the key to striking the right balance in the journeys to come.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "순순히 항복해",
+                "Title": "Elemental Skill: I",
+                "Content": "Surrender!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "무의미한 반항이군",
+                "Title": "Elemental Skill: II",
+                "Content": "Futile.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "도망칠 곳은 없어!",
+                "Title": "Elemental Skill: III",
+                "Content": "Nowhere to run!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 네 번째",
-                "Content": "심판의 시간이다",
+                "Title": "Elemental Skill: IV",
+                "Content": "You stand condemned.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 다섯 번째",
-                "Content": "단죄하노라",
+                "Title": "Elemental Skill: V",
+                "Content": "Guilty!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 여섯 번째",
-                "Content": "죗값을 치르거라!",
+                "Title": "Elemental Skill: VI",
+                "Content": "Your penance is due!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "이 몸으로… 만물을 정화하리!",
+                "Title": "Elemental Burst: I",
+                "Content": "Through me, justice is served!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "판결을 내리겠다",
+                "Title": "Elemental Burst: II",
+                "Content": "Judgment is upon you.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "네 죄의 무게를 재주지",
+                "Title": "Elemental Burst: III",
+                "Content": "Your sins weigh upon your soul.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "마땅히 받아야 할 물건이다",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "A well-deserved find.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "중요한 건 끈기야",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Our perseverance has paid off.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "부의 축적은 문명의 초석이 되지",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wealth is the foundation on which civilization is built.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "위험 수준이… 예상보다 높군",
+                "Title": "Low HP: I",
+                "Content": "Stronger than I anticipated...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "곧 익숙해질 거야",
+                "Title": "Low HP: II",
+                "Content": "I'm used to it.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "큭… 다시!",
+                "Title": "Low HP: III",
+                "Content": "Ugh... come at me again!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "무리하지 말고 쉬도록 해",
+                "Title": "Ally at Low HP: I",
+                "Content": "Fall back. Don't try to act tough.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "여기서부턴 내가 맡지",
+                "Title": "Ally at Low HP: II",
+                "Content": "I'll take it from here.",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "내 차례인가…",
+                "Title": "Fallen: I",
+                "Content": "Has my... time come...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "멸망과 탄생은… 끊임없이 반복돼",
+                "Title": "Fallen: II",
+                "Content": "In death... a new cycle begins...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "심판, 실패…",
+                "Title": "Fallen: III",
+                "Content": "My judgment... has failed...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "헛수고다",
+                "Title": "Light Hit Taken: I",
+                "Content": "Pointless.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "까다로운 상대군",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "A tough crowd.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 두 번째",
-                "Content": "제법인데",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Well played.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "최선을 다하지",
+                "Title": "Joining Party: I",
+                "Content": "Ready to do my utmost.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "작전 시작",
+                "Title": "Joining Party: II",
+                "Content": "Our mission begins.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "이번 목표는 누구지?",
+                "Title": "Joining Party: III",
+                "Content": "Who's our next target?",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "판결의 심장",
-                "Desc": "사이노의 코스튬. 대풍기관의 위엄과 공정함을 나타내는 옷차림으로 머리 장식은 사이노의 요청에 따라 특별히 맞춤 제작하기 때문에 공정이 복잡하고 정기적인 유지 보수가 필요하다",
+                "Name": "Heart of the Scales",
+                "Desc": "Cyno's outfit. This garb displays the General Mahamatra's dignity and the just principles he sticks by. It was a rather complicated piece to commission due to Cyno's request for the custom-made head ornaments and requires regular maintenance.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108467,
             "JD": 108420,
-            "Name": "<b>결투의 혼</b>",
-            "Eff": "선택한 캐릭터 HP 최대치의 34%를 즉시 회복하고 30초 동안 5초마다 HP를 980pt씩 회복한다",
-            "Desc": "사이노의 특제 요리. 황금빛 쌀알이 불가사의한 언덕 모양으로 쌓여 있다. 한 숟가락을 입에 넣으면 고소한 고깃덩어리가 씹히는데, 이것은 말로 형용할 수가 없는 충격적 조합이다. 어쩐지 지금 당장 「일곱 성인의 소환」을 꺼내 통쾌한 결투를 벌이고 싶다!",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Cyno's specialty. The golden grains of rice have been piled up like a most remarkable hill. As you scoop out a chunk and place the fragrant meat into your mouth, an impulse you cannot name rises within your chest — a desire to whip out your Genius Invokation deck and duel!",
             "Recipe": {
                 "100092": 4,
                 "100064": 2,
@@ -512,8 +512,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>사이노·침묵</b>",
-            "Desc": "명함 스킨.<br>사이노의 표정이 어둡고 정중해 보이지만, 항상 엄숙한 재판만을 생각하는 것은 아닐 것이다. 어쩌면 웃음 포인트를 생각하고 있을지도 모른다",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Whenever Cyno falls into a profound silence, he must be considering some weighty judgment... Or perhaps he is simply considering something amusing.",
             "Pic": "UI_NameCardPic_Cyno_P"
         }
     }

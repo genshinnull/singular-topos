@@ -49,14 +49,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 귀추법",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Abductive Reasoning",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "49.526%",
                                     "53.557%",
@@ -76,7 +76,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "50.749%",
                                     "54.88%",
@@ -96,7 +96,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "34.179%+34.179%",
                                     "36.961%+36.961%",
@@ -116,7 +116,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "66.768%",
                                     "72.202%",
@@ -136,7 +136,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "83.851%",
                                     "90.676%",
@@ -156,7 +156,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "55.255%+55.255%",
                                     "59.752%+59.752%",
@@ -176,27 +176,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -216,7 +216,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -238,283 +238,283 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "보편성 · 이데아 모사",
-                        "Desc": "빠르게 돌진한 다음 주변의 적에게 <color style='color:#99FF88;'>풀 원소 피해</color>를 주고 「빛조각」을 생성한다.<br>홀드 시 다른 방식으로 발동한다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 상태로 돌입해 돌진할 방향을 결정한다.<br><br><color style='color:#FFD780;'>빛조각</color><br>스킬 발동 시, 알하이탐이 빛조각 1개를 생성한다. 만약 이때 빛조각이 하나도 없다면 추가로 1개를 더 생성한다. 빛조각의 효과는 다음과 같다:<br> · 빛조각을 보유한 경우 알하이탐의 일반 공격과 강공격 그리고 낙하 공격으로 주는 피해가 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#99FF88;'>풀 원소 피해</color>로 전환된다.<br> · 해당 공격이 적에게 명중 시 빛조각이 적에게 투사 공격을 가해서 빛조각 개수에 기반한 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br> · 빛조각은 최대 3개까지 보유할 수 있다.<br> · 빛조각은 시간이 지나면 차례대로 사라지며, 알하이탐이 퇴장하면 전부 사라진다.<br><br><i>「진리는 불확실성 속에 존재하기 때문에 아무리 위대한 학자일지라도 오류를 피할 수 없다」</i>",
+                        "Name": "Universality: An Elaboration on Form",
+                        "Desc": "Rushes forward, dealing <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents when the rush ends, causing a Chisel-Light Mirror to form.<br>Holding this skill will cause it to behave differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode to adjust the direction of Alhaitham's rush attack.<br><br><color style='color:#FFD780;'>Chisel-Light Mirror</color><br>When this skill is unleashed, Alhaitham will generate 1 Chisel-Light Mirror. If there are no Mirrors at this time, he will generate 1 additional Mirror. Chisel-Light Mirrors will have the following properties:<br> · When he possesses Chisel-Light Mirrors, Alhaitham's Normal, Charged, and Plunging Attacks will be converted to <color style='color:#99FF88;'>Dendro DMG</color>. This cannot be overridden.<br> · When attacks of the aforementioned kind hit opponents, the Chisel-Light Mirrors will unleash a Projection Attack that deals <color style='color:#99FF88;'>AoE Dendro DMG</color> based on the number of Mirrors on the field.<br> · A total of 3 Chisel-Light Mirrors can exist at once.<br> · The Chisel-Light Mirrors will disappear one after the other over time, and will all disappear when Alhaitham leaves the field.<br><br><i>\"Truth inherently exists amidst uncertainty. Even the greatest of scholars are not immune to error.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Alhatham_01",
                         "ParamDesc": [
                             {
-                                "Desc": "돌진 공격 피해",
+                                "Desc": "Rush Attack DMG",
                                 "ParamLevelList": [
-                                    "공격력의 193.6%+원소 마스터리의 154.88%",
-                                    "공격력의 208.12%+원소 마스터리의 166.496%",
-                                    "공격력의 222.64%+원소 마스터리의 178.112%",
-                                    "공격력의 242.0%+원소 마스터리의 193.6%",
-                                    "공격력의 256.52%+원소 마스터리의 205.216%",
-                                    "공격력의 271.04%+원소 마스터리의 216.832%",
-                                    "공격력의 290.4%+원소 마스터리의 232.32%",
-                                    "공격력의 309.76%+원소 마스터리의 247.808%",
-                                    "공격력의 329.12%+원소 마스터리의 263.296%",
-                                    "공격력의 348.48%+원소 마스터리의 278.784%",
-                                    "공격력의 367.84%+원소 마스터리의 294.272%",
-                                    "공격력의 387.2%+원소 마스터리의 309.76%",
-                                    "공격력의 411.4%+원소 마스터리의 329.12%",
-                                    "공격력의 435.6%+원소 마스터리의 348.48%",
-                                    "공격력의 459.8%+원소 마스터리의 367.84%"
+                                    "193.6% ATK+154.88% Elemental Mastery",
+                                    "208.12% ATK+166.496% Elemental Mastery",
+                                    "222.64% ATK+178.112% Elemental Mastery",
+                                    "242.0% ATK+193.6% Elemental Mastery",
+                                    "256.52% ATK+205.216% Elemental Mastery",
+                                    "271.04% ATK+216.832% Elemental Mastery",
+                                    "290.4% ATK+232.32% Elemental Mastery",
+                                    "309.76% ATK+247.808% Elemental Mastery",
+                                    "329.12% ATK+263.296% Elemental Mastery",
+                                    "348.48% ATK+278.784% Elemental Mastery",
+                                    "367.84% ATK+294.272% Elemental Mastery",
+                                    "387.2% ATK+309.76% Elemental Mastery",
+                                    "411.4% ATK+329.12% Elemental Mastery",
+                                    "435.6% ATK+348.48% Elemental Mastery",
+                                    "459.8% ATK+367.84% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "투사 공격 간격",
+                                "Desc": "Projection Attack Interval",
                                 "ParamLevelList": [
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초",
-                                    "1.6초"
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 1개 투사 공격 피해",
+                                "Desc": "1-Mirror Projection Attack DMG",
                                 "ParamLevelList": [
-                                    "공격력의 67.2%+원소 마스터리의 134.4%",
-                                    "공격력의 72.24%+원소 마스터리의 144.48%",
-                                    "공격력의 77.28%+원소 마스터리의 154.56%",
-                                    "공격력의 84.0%+원소 마스터리의 168.0%",
-                                    "공격력의 89.04%+원소 마스터리의 178.08%",
-                                    "공격력의 94.08%+원소 마스터리의 188.16%",
-                                    "공격력의 100.8%+원소 마스터리의 201.6%",
-                                    "공격력의 107.52%+원소 마스터리의 215.04%",
-                                    "공격력의 114.24%+원소 마스터리의 228.48%",
-                                    "공격력의 120.96%+원소 마스터리의 241.92%",
-                                    "공격력의 127.68%+원소 마스터리의 255.36%",
-                                    "공격력의 134.4%+원소 마스터리의 268.8%",
-                                    "공격력의 142.8%+원소 마스터리의 285.6%",
-                                    "공격력의 151.2%+원소 마스터리의 302.4%",
-                                    "공격력의 159.6%+원소 마스터리의 319.2%"
+                                    "67.2% ATK+134.4% Elemental Mastery",
+                                    "72.24% ATK+144.48% Elemental Mastery",
+                                    "77.28% ATK+154.56% Elemental Mastery",
+                                    "84.0% ATK+168.0% Elemental Mastery",
+                                    "89.04% ATK+178.08% Elemental Mastery",
+                                    "94.08% ATK+188.16% Elemental Mastery",
+                                    "100.8% ATK+201.6% Elemental Mastery",
+                                    "107.52% ATK+215.04% Elemental Mastery",
+                                    "114.24% ATK+228.48% Elemental Mastery",
+                                    "120.96% ATK+241.92% Elemental Mastery",
+                                    "127.68% ATK+255.36% Elemental Mastery",
+                                    "134.4% ATK+268.8% Elemental Mastery",
+                                    "142.8% ATK+285.6% Elemental Mastery",
+                                    "151.2% ATK+302.4% Elemental Mastery",
+                                    "159.6% ATK+319.2% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 2개 투사 공격 피해",
+                                "Desc": "2-Mirror Projection Attack DMG",
                                 "ParamLevelList": [
-                                    "(공격력의 67.2%+원소 마스터리의 134.4%)*2",
-                                    "(공격력의 72.24%+원소 마스터리의 144.48%)*2",
-                                    "(공격력의 77.28%+원소 마스터리의 154.56%)*2",
-                                    "(공격력의 84.0%+원소 마스터리의 168.0%)*2",
-                                    "(공격력의 89.04%+원소 마스터리의 178.08%)*2",
-                                    "(공격력의 94.08%+원소 마스터리의 188.16%)*2",
-                                    "(공격력의 100.8%+원소 마스터리의 201.6%)*2",
-                                    "(공격력의 107.52%+원소 마스터리의 215.04%)*2",
-                                    "(공격력의 114.24%+원소 마스터리의 228.48%)*2",
-                                    "(공격력의 120.96%+원소 마스터리의 241.92%)*2",
-                                    "(공격력의 127.68%+원소 마스터리의 255.36%)*2",
-                                    "(공격력의 134.4%+원소 마스터리의 268.8%)*2",
-                                    "(공격력의 142.8%+원소 마스터리의 285.6%)*2",
-                                    "(공격력의 151.2%+원소 마스터리의 302.4%)*2",
-                                    "(공격력의 159.6%+원소 마스터리의 319.2%)*2"
+                                    "(67.2% ATK+134.4% Elemental Mastery)×2",
+                                    "(72.24% ATK+144.48% Elemental Mastery)×2",
+                                    "(77.28% ATK+154.56% Elemental Mastery)×2",
+                                    "(84.0% ATK+168.0% Elemental Mastery)×2",
+                                    "(89.04% ATK+178.08% Elemental Mastery)×2",
+                                    "(94.08% ATK+188.16% Elemental Mastery)×2",
+                                    "(100.8% ATK+201.6% Elemental Mastery)×2",
+                                    "(107.52% ATK+215.04% Elemental Mastery)×2",
+                                    "(114.24% ATK+228.48% Elemental Mastery)×2",
+                                    "(120.96% ATK+241.92% Elemental Mastery)×2",
+                                    "(127.68% ATK+255.36% Elemental Mastery)×2",
+                                    "(134.4% ATK+268.8% Elemental Mastery)×2",
+                                    "(142.8% ATK+285.6% Elemental Mastery)×2",
+                                    "(151.2% ATK+302.4% Elemental Mastery)×2",
+                                    "(159.6% ATK+319.2% Elemental Mastery)×2"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 3개 투사 공격 피해",
+                                "Desc": "3-Mirror Projection Attack DMG",
                                 "ParamLevelList": [
-                                    "(공격력의 67.2%+원소 마스터리의 134.4%)*3",
-                                    "(공격력의 72.24%+원소 마스터리의 144.48%)*3",
-                                    "(공격력의 77.28%+원소 마스터리의 154.56%)*3",
-                                    "(공격력의 84.0%+원소 마스터리의 168.0%)*3",
-                                    "(공격력의 89.04%+원소 마스터리의 178.08%)*3",
-                                    "(공격력의 94.08%+원소 마스터리의 188.16%)*3",
-                                    "(공격력의 100.8%+원소 마스터리의 201.6%)*3",
-                                    "(공격력의 107.52%+원소 마스터리의 215.04%)*3",
-                                    "(공격력의 114.24%+원소 마스터리의 228.48%)*3",
-                                    "(공격력의 120.96%+원소 마스터리의 241.92%)*3",
-                                    "(공격력의 127.68%+원소 마스터리의 255.36%)*3",
-                                    "(공격력의 134.4%+원소 마스터리의 268.8%)*3",
-                                    "(공격력의 142.8%+원소 마스터리의 285.6%)*3",
-                                    "(공격력의 151.2%+원소 마스터리의 302.4%)*3",
-                                    "(공격력의 159.6%+원소 마스터리의 319.2%)*3"
+                                    "(67.2% ATK+134.4% Elemental Mastery)×3",
+                                    "(72.24% ATK+144.48% Elemental Mastery)×3",
+                                    "(77.28% ATK+154.56% Elemental Mastery)×3",
+                                    "(84.0% ATK+168.0% Elemental Mastery)×3",
+                                    "(89.04% ATK+178.08% Elemental Mastery)×3",
+                                    "(94.08% ATK+188.16% Elemental Mastery)×3",
+                                    "(100.8% ATK+201.6% Elemental Mastery)×3",
+                                    "(107.52% ATK+215.04% Elemental Mastery)×3",
+                                    "(114.24% ATK+228.48% Elemental Mastery)×3",
+                                    "(120.96% ATK+241.92% Elemental Mastery)×3",
+                                    "(127.68% ATK+255.36% Elemental Mastery)×3",
+                                    "(134.4% ATK+268.8% Elemental Mastery)×3",
+                                    "(142.8% ATK+285.6% Elemental Mastery)×3",
+                                    "(151.2% ATK+302.4% Elemental Mastery)×3",
+                                    "(159.6% ATK+319.2% Elemental Mastery)×3"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 소멸 간격",
+                                "Desc": "Chisel-Light Mirror Removal Interval",
                                 "ParamLevelList": [
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "특수 영역 · 현상의 족쇄",
-                        "Desc": "특수 구속 영역을 생성해서 여러 차례 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br>발동 시 빛조각을 보유한 경우, 모든 빛조각을 소모하여 주는 피해 횟수가 증가한다.<br>발동 완료 2초 후, 빛조각을 0/1/2/3개 소모했을 경우 알하이탐은 빛조각을 3/2/1/0개 생성한다.<br><br><i>「무릇 지혜 추구를 목표로 삼은 학자라면, 책의 모든 글자를 적으로 삼아야만 편견에 사로잡히지 않을 수 있다」</i>",
+                        "Name": "Particular Field: Fetters of Phenomena",
+                        "Desc": "Creates a Particular Binding Field and deals multiple instances of <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br>If Chisel-Light Mirrors exist when this ability is unleashed, all such Mirrors will be consumed and increase the number of DMG instances dealt.<br>2s after this ability is unleashed, if 0/1/2/3 Mirrors were consumed, Alhaitham will generate 3/2/1/0 new Mirrors in turn.<br><br><i>\"If a researcher makes wisdom their goal, then they should be prepared to make an enemy of every word they read. Only then can they avoid bias.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Alhatham_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1회 피해",
+                                "Desc": "Single-Instance DMG",
                                 "ParamLevelList": [
-                                    "공격력의 121.6%+원소 마스터리의 97.28%",
-                                    "공격력의 130.72%+원소 마스터리의 104.576%",
-                                    "공격력의 139.84%+원소 마스터리의 111.872%",
-                                    "공격력의 152.0%+원소 마스터리의 121.6%",
-                                    "공격력의 161.12%+원소 마스터리의 128.896%",
-                                    "공격력의 170.24%+원소 마스터리의 136.192%",
-                                    "공격력의 182.4%+원소 마스터리의 145.92%",
-                                    "공격력의 194.56%+원소 마스터리의 155.648%",
-                                    "공격력의 206.72%+원소 마스터리의 165.376%",
-                                    "공격력의 218.88%+원소 마스터리의 175.104%",
-                                    "공격력의 231.04%+원소 마스터리의 184.832%",
-                                    "공격력의 243.2%+원소 마스터리의 194.56%",
-                                    "공격력의 258.4%+원소 마스터리의 206.72%",
-                                    "공격력의 273.6%+원소 마스터리의 218.88%",
-                                    "공격력의 288.8%+원소 마스터리의 231.04%"
+                                    "121.6% ATK+97.28% Elemental Mastery",
+                                    "130.72% ATK+104.576% Elemental Mastery",
+                                    "139.84% ATK+111.872% Elemental Mastery",
+                                    "152.0% ATK+121.6% Elemental Mastery",
+                                    "161.12% ATK+128.896% Elemental Mastery",
+                                    "170.24% ATK+136.192% Elemental Mastery",
+                                    "182.4% ATK+145.92% Elemental Mastery",
+                                    "194.56% ATK+155.648% Elemental Mastery",
+                                    "206.72% ATK+165.376% Elemental Mastery",
+                                    "218.88% ATK+175.104% Elemental Mastery",
+                                    "231.04% ATK+184.832% Elemental Mastery",
+                                    "243.2% ATK+194.56% Elemental Mastery",
+                                    "258.4% ATK+206.72% Elemental Mastery",
+                                    "273.6% ATK+218.88% Elemental Mastery",
+                                    "288.8% ATK+231.04% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "기본 공격 횟수",
+                                "Desc": "Basic Attack Instances",
                                 "ParamLevelList": [
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회",
-                                    "4.0회"
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0",
+                                    "4.0"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 1개 공격 횟수",
+                                "Desc": "1-Mirror Attack Instances",
                                 "ParamLevelList": [
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회",
-                                    "6.0회"
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0",
+                                    "6.0"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 2개 공격 횟수",
+                                "Desc": "2-Mirror Attack Instances",
                                 "ParamLevelList": [
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회",
-                                    "8.0회"
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0",
+                                    "8.0"
                                 ]
                             },
                             {
-                                "Desc": "빛조각 3개 공격 횟수",
+                                "Desc": "3-Mirror Attack Instances",
                                 "ParamLevelList": [
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회",
-                                    "10.0회"
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0",
+                                    "10.0"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -538,56 +538,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "4원인 시정",
-                        "Desc": "알하이탐의 강공격 또는 낙하 공격이 적에게 명중 시, 빛조각 1개를 생성한다. 해당 효과는 12초마다 최대 1회 발동된다",
+                        "Name": "Four-Causal Correction",
+                        "Desc": "When Alhaitham's Charged or Plunging Attacks hit opponents, they will generate 1 Chisel-Light Mirror. This effect can be triggered once every 12s.",
                         "Icon": "UI_Talent_S_Alhatham_05"
                     },
                     {
-                        "Name": "밝혀진 비밀",
-                        "Desc": "알하이탐의 원소 마스터리 1pt당 투사 피해와 <color style='color:#FFD780;'>특수 영역 · 현상의 족쇄</color>가 주는 피해가 0.1% 증가한다.<br>해당 방식으로 투사와 특수 영역 · 현상의 족쇄 피해는 최대 100%까지 증가한다",
+                        "Name": "Mysteries Laid Bare",
+                        "Desc": "Each point of Alhaitham's Elemental Mastery will increase the DMG dealt by Projection Attacks and <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> by 0.1%.<br>The DMG of both aforementioned abilities can be increased by a maximum of 100% this way.",
                         "Icon": "UI_Talent_S_Alhatham_06"
                     },
                     {
-                        "Name": "과잉 결정 환원법",
-                        "Desc": "무기 돌파 소재 합성 시 10%의 확률로 생산량의 2배를 획득한다",
+                        "Name": "Law of Reductive Overdetermination",
+                        "Desc": "When Alhaitham crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_S_Alhatham_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "직관",
-                        "Desc": "투사 공격이 적에게 명중 시 <color style='color:#FFD780;'>보편성 · 이데아 모사</color>의 재사용 대기시간이 1.2초 감소한다. 해당 효과는 1초마다 최대 1회 발동된다",
+                        "Name": "Intuition",
+                        "Desc": "When a Projection Attack hits an opponent, <color style='color:#FFD780;'>Universality: An Elaboration on Form</color>'s CD is decreased by 1.2s. This effect can be triggered once every 1s.",
                         "Icon": "UI_Talent_S_Alhatham_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "논증",
-                        "Desc": "알하이탐이 빛조각을 생성 시, 1개당 알하이탐의 원소 마스터리가 50pt 증가한다. 지속 시간: 8초. 최대 중첩수: 4회. 스택마다 지속 시간은 독립적으로 계산된다. 빛조각 수량이 상한에 도달해도 해당 효과는 발동된다",
+                        "Name": "Debate",
+                        "Desc": "When Alhaitham generates a Chisel-Light Mirror, his Elemental Mastery will be increased by 50 for 8 seconds, max 4 stacks. Each stack's duration is counted independently. This effect can be triggered even when the maximum number of Chisel-Light Mirrors has been reached.",
                         "Icon": "UI_Talent_S_Alhatham_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "반례",
-                        "Desc": "<color style='color:#FFD780;'>보편성 · 이데아 모사</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Negation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Universality: An Elaboration on Form</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Alhatham_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "해명",
-                        "Desc": "<color style='color:#FFD780;'>특수 영역 · 현상의 족쇄</color> 발동 시, 이번에 소모 및 생성된 빛조각의 수에 따라 다음 효과가 발동한다:<br> · 소모된 빛조각 1개당 파티 내 주변 다른 캐릭터의 원소 마스터리가 30pt 증가한다. 지속 시간: 15초.<br> · 생성된 빛조각 1개당 알하이탐은 <color style='color:#99FF88;'>풀 원소 피해 보너스</color>를 10% 획득한다. 지속 시간: 15초.<br><br>해당 효과 지속 시간 동안 중복으로 특수 영역 · 현상의 족쇄 발동 시, 기존 효과가 먼저 사라진다",
+                        "Name": "Elucidation",
+                        "Desc": "When <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> is unleashed, the following effects will become active based on the number of Chisel-Light Mirrors consumed and created this time around:<br> · Each Mirror consumed will increase the Elemental Mastery of all other nearby party members by 30 for 15s.<br> · Each Mirror generated will grant Alhaitham a 10% <color style='color:#99FF88;'>Dendro DMG Bonus</color> for 15s.<br><br>The pre-existing duration of the aforementioned effects will be cleared if you use Particular Field: Fetters of Phenomena again while they are in effect.",
                         "Icon": "UI_Talent_S_Alhatham_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "현명",
-                        "Desc": "<color style='color:#FFD780;'>특수 영역 · 현상의 족쇄</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Sagacity",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Alhatham_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "정리",
-                        "Desc": "알하이탐이 아래의 효과를 획득한다:<br> · <color style='color:#FFD780;'>특수 영역 · 현상의 족쇄</color> 발동 2초 후, 소모한 빛조각의 개수는 무시하고, 고정으로 빛조각 3개를 생성한다.<br> · 알하이탐이 빛조각 생성 시, 빛조각의 수가 이미 상한에 도달했으면, 알하이탐의 치명타 확률이 10%, 치명타 피해가 70% 증가한다. 지속 시간: 6초. 지속 시간 동안 해당 효과가 중복 발동 시, 남은 지속 시간이 6초 증가한다",
+                        "Name": "Structuration",
+                        "Desc": "Alhaitham gains the following effects:<br> ·  2 seconds after <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> is unleashed, he will generate 3 Chisel-Light Mirrors regardless of the number of mirrors consumed.<br> ·  If Alhaitham generates Chisel-Light Mirrors when their numbers have already maxed out, his CRIT Rate and CRIT DMG will increase by 10% and 70% respectively for 6s. If this effect is triggered again during its initial duration, the duration remaining will be increased by 6s.",
                         "Icon": "UI_Talent_S_Alhatham_04"
                     }
                 ]

@@ -4,469 +4,469 @@ var _AvatarFetterConfig_ = {
     "83": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "フォンテーヌ廷で最も名高いマジシャンと言えば、観衆は間違いなく、ステージの上で生き生きと輝くリネを思い浮かべることだろう。<br>しかしフォンテーヌ廷で最も名高い「マジシャンのアシスタント」と言えば、皆まったく見当がつかないか、意見が一致しない。<br>拍手喝采は彼女のために鳴らされるものではない。アシスタントとして、彼女は必要なタイミングで観客の注意を引き付け、最も高まる瞬間を主役に返すのだ。<br>ステージの上であろうと下であろうと、リネットは自分という存在をリネの背後——小さな光も賞賛も届かない影の中に隠すことを習慣づけている。<br>マジシャンのアシスタントが目立たないでいられるのは、日頃のプロ意識の賜物だ。<br>そして、「家」の子どもたちにとってはなおのこと…影に隠れることこそ、生存の道となる。",
+                "Title": "Character Details",
+                "Content": "When asked who the most famous magician in the Court of Fontaine is, audiences will almost certainly think of the stylish, vibrant Lyney and his stage presence.<br>But if you were to ask after its most renowned magic assistant, people would scratch their heads and be at quite a loss to answer.<br>The adulation is not for her, after all, nor is the resounding applause directed at her skill and presence. As an assistant, she needs only misdirect the audience at opportune moments, ensuring the spotlight stays on the protagonist.<br>Whether on or offstage, Lynette habitually hides behind Lyney, in shadows that neither lights nor compliments can penetrate.<br>For an assistant, keeping a low profile is a professional matter.<br>And as for a child of the \"House\"... being cloaked in shadow is how one survives.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "リネットは不要な面倒を避けるため、よく「待機」や「省エネ」といった言葉を口にする。<br>やりたくない雑用が舞い込んできたときに、「ぼーっとしている」とでも答えてしまえば、十中八九「じゃあ暇ってことか！」と言われて雑用を押し付けられるに違いない。<br>しかし「待機モード」だから「エネルギー節約」の必要があると真剣に公言すれば、リネットの彫刻のような表情も手伝って、相手は一瞬言葉を失ってしまう。<br>その隙にリネットは真面目な表情のまま、平然とその場を立ち去れる。<br>彼女をよく知る人にはあまり効果的ではないが、そもそもリネットをよく知る人のほとんどは面倒事を避けようとする彼女の性格をよくわかっており…彼女に雑用を任せた場合の結果について、よく知っている。<br>機械に関する専門用語を並べ立てる彼女だが、リネットが持つ機械の知識は、残念ながらそれがすべてなのだろう。<br>リネットの家では、「リネットを一人で食洗機や掃除機などの機械がある部屋にいさせるな」という教えすらある。<br>さもなくば、第三者——大抵の場合はフレミネ——が駆けつけた時、機械が辿っている運命は次の二択だ。<br>1.よく分からない壊れ方をしている（食洗機は白い泡を吐き、掃除機は倒れてけいれんを起こし…リネットは我関せずの表情でめちゃくちゃになった部屋の中に立っている）。<br>2.機械は無事だが雑用はまったく進んでおらず、リネットは隅っこでサボって寝ている。<br>どちらの場合も扉を開くまでは予想ができず有害無益であることから、リネットは心安らかにすべての家事に別れを告げることとなった。<br>それにしても、どこからどう見ても単純明快な機械だったとしても操作方法がわからず、たちどころに壊してしまうとは本当に不思議である…<br>ただ、唯一マジックの仕掛けを操作する時だけは、リネよりも精一杯の集中力を傾けており、一度もミスしたことはない。",
+                "Title": "Character Story 1",
+                "Content": "Lynette often uses phrases like \"standby\" and \"power-saving\" to avoid unwanted trouble.<br>Now, if one were to use a term like \"idling\" to avoid work, one has an 80-90% chance of getting \"doesn't that mean you're free, then!?\" as a reply, followed by renewed haranguing.<br>But, say, if you were to very seriously proclaim yourself to be in \"standby mode\" to \"save energy,\" and combine that with a statue-like expression like Lynette's, you can stupefy the other party for a while.<br>It is through such momentary gaps that Lynette will calmly slip away, all the while wearing a most serious expression.<br>This method, of course, does not work on friends, but those who know Lynette well are more than aware of her dislike of work, and still more clear with regards to the... consequences of making her do errands.<br>Though she might spout machine-related lingo often, that is about as far as Lynette understands machines.<br>There is a saying in her home: No matter what you do, do not leave her unattended in a room with the dishwasher, the vacuum cleaner... or any machine, really.<br>Failing this, by the time a third party (usually Freminet) arrives on the scene, the machine will have suffered one of two fates:<br>One, it will have broken down, somehow — the dishwasher will foam at the mouth, the vacuum cleaner will suffer convulsions, all while Lynette stands amidst the disaster zone with an innocent expression.<br>Two, the machines are mercifully spared, but there has been no progress with the task, with Lynette cat-napping in a corner somewhere.<br>Considering that the result of any one incident is unpredictable, and neither result is desirable, Lynette has, to her relief, been relieved of all housework.<br>It is strange, however, that she is able to wreck even the simplest machines due to mishandling...<br>Yet, when onstage operating magical props, Lynette is even more focused than her brother, never having made a single mistake over the years.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "見方によっては、「マジシャンのアシスタント」とは矛盾した職業であると言える。<br>ステージ上の拍手喝采は主役であるマジシャンのものであり、ステージ下の花や名誉や利益も、アシスタントには関係のないものだ。<br>しかし、素晴らしいパフォーマンスにはアシスタントの協力が不可欠である。<br>ステージ上で最もマジシャンに近い存在として、アシスタントはマジシャンの秘密を知り尽くしている。また、危険なパフォーマンスをする際には、アシスタントの一挙手一投足がマジシャンの生死に直結する。<br>ステージ上のマジシャンとアシスタントは両面鏡のようなものであり、片面が光に向かって観客の注意を引き付けている間に、その後ろでもう片面が闇に向かって技を完成させる。そして両者の役割は交互に切り替わり、常に変化するのだ。<br>二人の息をぴったり合わせるためには、マジックへの造詣がアシスタントとマジシャンの間で大きな差があってはならない。<br>そのような技術を持っているならば、どうして他人の下で生きていくことを良しとできようか？——ゆえに、大多数の見習い出身のアシスタントは芸が完成すると独立するものであり、永遠にアシスタントの地位に留まる者はあまりない。<br>リネがデビューして有名になると、多くの著名な人物がリネットの潜在能力を評価し始めた。独立すればさらに輝くスターになれるだろうと、映影フィルムの主演女優のオファーをする人までいた。<br>猫耳、女の子、魔術師…これだけの要素が揃っていれば、注目を集めるのは間違いない！<br>しかし残念なことにリネット自身はその厚意にまったく応えず、すべてのオファーを断った。しかも断る時には…理由を並べ立てることさえ面倒に思って、すべての返事をリネに丸投げしたのだ。<br>しかし、そういった観衆の多くは地位の高い人々で、「お父様」からも軽視してはならないと言われていたため、リネはかなり頭を悩ませていた。<br>もし引き抜きの誘いの手紙に返事を書いたのが他でもないリネ本人だということが発覚すれば、今後かなり気まずくなってしまうだろう。<br>だから、彼はリネットの口調を真似て、礼儀の行き届いた丁重な文面でお断りの返事を書き上げるしかなかった。<br>いくらリネが雄弁だといっても、普段から口が重いリネットの喋り方で返事を書くのは相当骨が折れた。<br>返事を書くのに頭も腕もへとへとになったリネは、ソファでのんびり寝ているリネットを目にした瞬間——「だったら本当にやらせてみるか？僕がアシスタントになってもいい」と考えてしまった。<br>「…よしましょう。」そんなリネの一瞬の閃きを鋭く察知したのか、リネットはそう言うと、背伸びをしてリネのほうに向き直った。「私はお兄ちゃんのアシスタントでいるのが好きなの。」",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "お茶は、リネットの数少ない趣味の一つだ。<br>ティーカップから立ち籠める湯気を見ながら上品な香りを楽しめば、一日の疲れは消えていく。<br>賓客の来訪がある日は、たいていリネが応対し、リネットはお茶でもてなした。家でティーパーティーを開くときも、彼女がお茶を淹れ、他の人々はお喋りにいそしんでいることがほとんどだ。<br>他の人が弁舌を振るったり世間話をしたりしている間、リネットはいつもそばに座って両手でカップを持ち、フーフーと冷ましながら、黙ってお茶を飲んでいる。<br>彼女は猫舌なので、熱すぎるお茶は飲めないのだった。<br>しかし、ぬるま湯でお茶を淹れるのはもったいない。ましてやお茶に氷を入れたり、冷ますためにカップを二つ使って交互に注いだりするのは、リネットにとって邪道だと声をあげねばならない行為だ。<br>氷を入れればお茶の濃さに影響が出るし、何度も注げば飲み心地が失われてしまう…対して、少しずつ吹いて冷ませば、最適な温度で飲めるので火傷することもないし、風味を損なうこともない。<br>難なく飲める頃合いになっても、リネットは決して焦って飲み尽くしたりはしない。<br>終わりに近づくほど風味が濃くなるお茶もあり、ひと口飲めば数分間は後味を楽しみ続けることができるのだ。だから彼女はいつも、非常にのんびりとお茶を飲む。<br>ティーポットが空になる頃には、世間話も終わりに近づいていることだろう。<br>ただし、テーブルに残されたティーセットについては…食洗機を壊されないよう、他の人に任せたほうがいいだろう。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "あるフォンテーヌの役人が、「ブーフ · ド · エテの館」のここ数か月の資金の流れを調査しようとした。<br>しかし調査計画の草案が出されると、上司は慌てて調査を止めさせた。<br>その上司が、とある名家の女性と密会している写真が同封された一通の手紙を受け取り、それにより調査を中止に追い込んだなどとは、役人は想像もしなかった。<br>上司自身も、まさかマジックショーの最中に妻のものではないハンカチを取り出したことが、秘密露見のきっかけになるとは想像もしなかった。<br>あの時、ステージ上の素晴らしいパフォーマンスに感動していた彼は、暗がりから注がれる視線など、気にも留めていなかったのだ…<br>しかしリネットにとって、その一瞬の隙は、まったく気付かれないうちに情報をすべて「盗む」には十分だった。<br>人々は、服装、目線、仕草、さらには会話の中の沈黙などによって…無意識のうちに、自分をさらけ出しているものだ。<br>それらの情報は無数のディテールに覆い隠されているため、普通の人には何も読み取れないが、リネットは尋常ならざる観察力によってそこから「鍵」を見つけ出すことができる。<br>一見何でもないような無数の詳細情報を繋げていけば、館にとって有用な情報が導き出されていく。<br>一方は光の中に、もう一方は闇の中に。館の二つの「目」はフォンテーヌの著名人たちから数え切れないほどの秘密を盗み出すが、当人たちは盗まれたことにすら気づかない——さながら、マジックのようである。<br>鋭敏な感覚を保つためには精神の絶対的な集中が不可欠であるため、仕事モードのリネットは口数を減らして労力を節約している。<br>任務のない時でさえ、彼女は不要な情報をふるいに掛ける癖がついている。<br>…ただし、どの情報が有益か不要かの判断基準は、完全にリネットの好みによる。<br>例えば、様々な機械の操作や家事スキルについては、まったく関わらなければ正々堂々忘れ去ることができるのだ。<br>そして、お茶会でのお喋りやうわさ話も「なるほどね」「そうだったの」「それで？」と適切に相づちを打ってやれば…スムーズに話を進められる。<br>労力と手間を省くことができて、リネットは満足だ。",
-                "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "多くの人は、リネットの猫耳も衣装の一部だと思っている。彼女と同じ血が流れているはずの兄のリネは、常人と変わらぬ見た目だからだ。<br>しかし、リネットの頭から生えている耳や尻尾は飾りなどではなく、正真正銘の本物である。<br>この猫のような形質は遺伝によるものが多いが、後世になって祖先の血が薄れても、隔世遺伝によって現れることがあるという。<br>幼い頃のリネットは、ご先祖様からのこの「贈り物」があまり好きではなかった。<br>悪意の有無は定かではないが、いつもおせっかいな子が耳と尻尾を指さしてリネットに言うのだ。「どうしてみんなと違うの？」「リネとは本当の兄妹じゃないの？」<br>内向的なリネットにはどう答えていいかわからない。だが、いつもリネがそばにいてくれるわけではない。そんな時はただ、耳を押さえて尻尾を丸め、隅っこにうずくまっていつも独りで悲しむのだった。<br>街のあちこちにいる野良猫だけが、リネットを慰めるように寄ってきてくれて、足首に毛並みを擦りつけるのだった。<br>こんな顔のままじゃ、リネに会いにいけない。それはよく理解していた。ただでさえリネはたくさんの心配事を抱えているのだから、こんな幼稚なことで困らせてはいけない。<br>…しかし、何でもないふりを装っても、リネには必ず見抜かれてしまう。天才マジシャンを騙すなら、まずは自分からだ。<br>リネットは足元の子猫を抱き上げると、その背中をやさしく撫でた。子猫の息づかいを感じるうちに、リネットの気分は少しずつ和らいでいった。<br>子猫が彼女の腕から飛び出した頃には、リネットの表情はいつもの穏やかさを取り戻していた。<br>フォンテーヌの貴族の中には、珍しいものに楽しみを覚えるろくでなしもいる。パーティーで、とある「大物」がリネットの変わった外見に目をつけた。<br>すると、当時の養父は何のためらいもせず、彼女の反対も抵抗も無視して、まるでソファを引っ掻くペットの猫を送り出すように、彼女を「大物」の車に押し込んだ。<br>どうして私なの？どうして私には耳が生えてるの？<br>息が詰まるような孤独の中で、リネットはついに長年の鬱積に耐えられなくなり、苦痛に耳を塞いだ。<br>「もう隠れるのはやめたまえ。怯懦は何の役にも立ちはしない。」——その声は、月明りとともに差し込み、暗闇の中で反響した。「出てくるといい。君を傷つけようとした者はもう死んだ。」<br>冷たく厳粛な響きではあるが、どこか安心させるような魔力を持つ声だ。リネットは顔を上げ、今後自分の「お父様」となる人物を見た。<br>「いい耳だ、監視に役立つだろう。これからはそれの使い方を覚えるんだ。」<br>「お父様」がリネットの耳をなでる。手も言葉も、決して優しいものではなく、あの夜の月光と同じように冷たい。<br>しかし、それはあの月と同じく、世界の片隅にある暗闇を照らしてくれるものでもあった。<br>……<br>「猫が耳を後ろに反らせるのは、恐怖や警戒のサイン。逆に、前向きにして立てているときは、ご機嫌なことがほとんどなんだ…」<br>ブーフ · ド · エテの館の新入りに猫の習性について説明するとき、リネは毎回ついそばにいる妹にちらりと視線を向けてしまう。<br>リネットの耳はまっすぐ前を向いて立ち、たまに外側にぴくぴくと動いている。<br>もう随分長く、この耳は後ろを向いていない。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
-                ]
-            },
-            {
-                "Title": "「非自動」給餌器",
-                "Content": "フレミネがオーダーメイドで作った自動給餌装置。家の中で増え続ける小さな動物たちのために使われている。<br>ある日のショーが終わった後、リネットは劇場の裏口に捨て置かれた箱を見つけた。<br>蓋を開けると、生まれてから一ヶ月にも満たない子猫たちがびっくりしたように顔を上げたが、お腹が空いているのか逃げる元気すらなく、ただプルプルと震えながら彼女の目を見つめてくる。<br>リネットは何も言わず——手を伸ばして驚かせることもなく——ただじっと子猫たちを見つめ返した。<br>やがてリネットに悪意がないとわかったのか、子猫たちは見上げ続けて疲れてしまった小さな頭を戻し、項垂れた。<br>そこで、リネットは初めて箱を持ち上げた。箱の中に入った子猫たちは静かに横たわったまま、目の前の少女が新しい「家」へと連れて行ってくれるのを待っていた…<br>この小さな動物たちの面倒を見るかどうか、家族たちは小さな議論を交わしたが、いつもは口数が少ないリネットも、この時ばかりは珍しく「飼う」と言って譲らなかった。<br>そして、ついに事情は「お父様」の耳にまで届き、つまらない諍いはやめるようにと、鶴の一声があった。<br>「飼いたいならば自力でどうにかするがいい。ただし、しつけもすべて自分でやるんだ。他人に迷惑をかけないように。」<br>一瞬の沈黙の後、さらに彼女はこう付け加えた。「もし、この冬が終わるまでにルールを守ることを教えられなかったら、その時は自分でその子たちを処理することだ。」<br>「お父様」からそう言われてしまえば、もう双方とも、何も言えるはずがなかった。そうして、子猫たちを躾けて育てる任務はリネットに任されることとなった。<br>リネットがいつも面倒ごとを避けたがっていることをよく知っていたフレミネは、彼女のため、特別に自動給餌器をオーダーメイドした。<br>マシナリーの中にはタイマーと計量装置を組み込んだ上、湿気を防ぐルーレット式のエサ箱を備え、これを使えば、子猫に様々な種類のエサを決まった時間に決まった量で与えることができた。<br>これは、リネットの手に渡ってもなお無事だった、数少ない機械の一つでもある。長年役目を務めていながら一向に故障する気配はなく、内部構造も未だに新品同様の状態だが、給餌口の下にあるお皿だけは使い込まれた様子が見て取れる。<br>それは、リネットがこの機械の機能を活かしたことがないからだ。<br>各箱にどのエサを入れておくか、エサの時間や量はどうするか。それらを覚えておくよりも、毎日自分の手でキャットフードをお皿に盛り付けてあげるほうが便利だと思ったのだ。<br>それに、エサやりまでも機械任せにしてしまったら…<br>リネットは「非自動」給餌器の横にしゃがみ込み、エサを食べる猫の毛並みを整えてやりながら静かに考える。<br>——それでどうやって、この子たちを教育できると言うの？",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "小さい頃、リネはよくリネットに神の目の物語を話してくれた。<br>その物語の主人公に不可能なことは何もなく、少し指を動かすだけで嵐を巻き起こし、軽く息を吹くだけで霧を吹き飛ばすことができた。<br>それはあらかじめ準備されたマジックなどとは違う、本物の奇跡だった。<br>「私たちにも神の目があればいいのに…」当時、リネットはよくそう考えた。<br>神の目があれば、マジックを本物の魔法に変えることができる。帽子の中から、食べ物や暖を取るためのたき火を呼び出すのだ。そうすればリネが暮らしのために苦労する必要もない…<br>しかし、神が彼女の祈りに耳を傾けることはなかった。それからしばらくの間、彼女はリネとともに放浪し続け、街のあちこちや貴族の邸宅を転々とし、ついに「お父様」の庇護の下に定住の地を見つけた。<br>二人はこれを得難い機会だと理解し、厳しい訓練を乗り越えて、互いに助け合いながら数々の任務をこなした。<br>そんな現実は幼い頃の考えを早々に洗い流し、神の目に対するあこがれも遠い過去へ置き去りになった。<br>とある作戦において、二人は貴族の山荘でマジックを披露することになり、その書斎に隠された犯罪の証拠を盗み出す機会をうかがっていた。<br>任務そのものは至って平凡なものだ。作戦は順調に進んでいった。ショーの機会に乗じて二人は山荘の扉や窓に小細工を仕掛けた。ショーの後、こっそり山荘に戻って潜入すれば、誰にも気づかれずに罪の証拠を盗むことができる。<br>しかし、上手くいったと思った矢先、窓の外の深い森の中で三つの炎が灯った——見張り役として待機していた「家族」からのメッセージである。<br>三つの炎は最悪の事態を意味していた。なんと、執律庭もこのターゲットを注視しており、すでに人員を送り込んでいたのだ。<br>元のルートで退避すれば、執律庭と出くわす可能性が高い。二人がマジシャンの立場を利用して任務を遂行していることが露見すれば、自分たちの運命が終わるだけでなく背後にいる「家族」までを巻き込むことになる——<br>書斎の外から聞こえる声は、ますます大きくなってきていた。最も迅速に、目立たぬように撤退するためには、リスクを冒すしかない。<br>山荘は山を背にして建てられており、窓の外は崖になっている。そして、その下にあるのは急流の川だ。<br>リネットとリネは顔を見合わせると、何も言わずに手を握り合って窓から飛び降りた。<br>「ゴオォ——」怒涛の水流がリネの体を襲う。<br>水に落ちる瞬間、彼は自身の肩と背中で必死に衝撃を受け止め、またしてもリネットを守った。しかし、その激しい衝撃に意識を失ってしまったのだった。<br>リネットはパニックに陥りながらも何とかもがいて流木を掴み、意識を失ったリネを岸に引き上げると激しく咳き込んだ。<br>焼けつくような肺の痛みに必死に耐えながら、リネットはリネの状態を切迫した様子で確認した。顔は青白く、目は閉じており、いつもの彼の面影はない。<br>リネットはこれ以上リネの体温が下がらないようしっかりと抱きしめながら、周囲を注意深く観察した。一寸先も見えないような、深い森の中である。夜の闇に立つねじ曲がった木々は、余計に凶悪に見えた。<br>リネットは小さな声でリネの名前を呼び、いつものショーのように平然と立ち上がって冗談を言ってくれることを祈った。しかし返って来たのは、沈黙と彼の微弱な息遣いばかりであった。<br>もう何年も経っているというのに、「あの夜」の孤独と恐怖を再び思い出した。<br>長い時間が経ち、色んなことを経験したはずで…あの頃に比べて明らかに成長したはずなのに。<br>なのに、どうして自分はあの夜と同じように、守られながら暗闇の中で震えて待つことしかできないのだろうか？<br>そんなはずはない…私たちは協力して多くの奇跡を起こし、数々の困難を乗り越えてきたんだから。<br>…お兄ちゃんの後ろで背中を合わせ、肩を並べて立ちたいとずっと願ってきた。<br>執律庭の人間が近くを巡回しているかもしれない以上、大声で「家族」に助けを求めることもできないし、これ以上ここに留まるわけにもいかない。<br>今のリネットができることは、リネの手を握り、肩を支えてあげることだけだった。<br>——前が見えないならば、聞こえるものを利用しろ。<br>彼女は耳を高く立て、かすかな風の音さえ逃すまいとした。<br>風が木々の間を吹き抜ける音、低木を揺らす音、頬を掠める音…次第に彼女の目の中に、ぼんやりとした風景が描かれていった。<br>暗闇の中を手探りで往く。植物のトゲで怪我をして、衣服は赤く血に染まった。<br>そうして進むうち、次第に目の前の景色がより鮮明になってきた。耳が風の音に順応したのか、目が暗闇に慣れてきたのかはわからない。しかし彼女の足取りはますます速く、確かなものになった。<br>一切明かりのない舞台の上で、誰からの声援も得られないパフォーマンスの中で、リネットはついに主役になったのだ。<br>森に朝日が差し込む頃、リネットはリネを担いで「家族」との連絡地点である拠点にたどり着き、予想外の人物——昨晩こちらに駆けつけてきた、彼らの「お父様」に出会った。<br>リネットは力を振り絞って水で濡れた罪の証拠を懐から取り出そうとしたが、「お父様」に渡す前に体力が尽き、リネと一緒に倒れ込んでしまった。<br>「お父様」は、証拠品が地面に落ちて泥まみれになるのも構わず、二人を手で支えた。<br>「よく眠るといい。君たちは…もっと貴重な戦利品を持ち帰ってきてくれた。」<br>神の目が朝日と双子の寝顔を映し出し、リネットの腰でひっそりと輝いていた。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "初めまして、私はリネのマジックの助手。仕事に関することならリネに、公演の鑑賞が希望ならチケット売り場で尋ねて。え、私に用があるの？…じゃあ、手短にお願い。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 茶を飲む",
-                "Content": "お茶を淹れた、しばらくゆっくりできそう。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · お兄ちゃん",
-                "Content": "リネがまた何か変なことを言ってるみたい…はぁ、本当にほっとけない。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · ボーっとする",
-                "Content": "待機モードオン…邪魔が入らないといいけど。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "雨の日はぼーっとするのにピッタリ…",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "もう止んだの？残念。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "あぅ…耳が痛い。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "寒い…ハットの中に隠してあげる。",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "太陽の下に、新しいものなどない…本当にそう？",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "くんくん…風に乗って匂いが…ううん、何でもない。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよう…チャージ未完了、もう一度睡眠モードへ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "仕事の前にお茶を一杯飲むのが私の習慣。リフレッシュできるし、眠くならなくて済むから。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "日が暮れると、人の心に秘められた欲望は水面に浮かび上がる…私が言いたいのは、夜の公演はきっと素晴らしいものになるはず。チケット、取っとく？",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "先に寝てて、私はお昼にやり残したことを片付けるから…（あと、壊した掃除機を直さないと。）",
-                "Tips": []
-            },
-            {
-                "Title": "リネット自身について · マジック",
-                "Content": "公演では普段、リネの助手を務めてる。ずっと黙り込んで無表情なせいか、私をマジック用のマリオネットだと思う人もいた…ただ、こういう誤解は不要な付き合いを遠ざけてくれるから、別に悪くない。",
-                "Tips": []
-            },
-            {
-                "Title": "リネット自身について · 情報",
-                "Content": "沈黙は集中力を高めて、有益な情報を見つけるのに役立ってくれる。よく公演を見に来ていたある貴賓が、奥様のものではないハンカチを取り出した…この情報の具体的な用途については、うん…あの方のお考え次第。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "聞き手について…",
-                "Content": "自分から何かを表現するのは慣れてないけど、私は悪くない聞き手のはず。もし何か悩みがあったら、私のところに来て。二人だけの内緒にしておくから。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "好奇心について…",
-                "Content": "金色の「太陽」と夜の「暗い影」は、お互いに理解し合えないものだと思ってた。けど、あなたからは不思議な複雑さが伝わってきて、必要以上に好奇心をくすぐってくる…これからも、あなたを観察させて。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "力を振るうよりも、自分の目で現状を分析して適切な解決策を見出すほうが好き。でも、力があればより多くの切り札を持つことができるし、危機的状況の中で大切な人を守れるようにもなる。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "お茶を淹れるのは簡単そうに見えて、実際は気を使うことなの。茶葉の品質、お湯の温度、注ぐ回数…これらすべての変数を適切にコントロールすることで、最も味わい深いお茶を淹れられる。一杯どう？",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "小動物たちも感情を表現してて、それに耳を傾ければその子たちの気持ちが分かるの。子猫の「みゃ～」は「にゃにゃにゃ！」よりも気持ちがいいって意味で、この時はどんなにナデナデしても逃げない。",
-                "Tips": []
-            },
-            {
-                "Title": "リネについて · 阿吽の呼吸",
-                "Content": "私とリネはずっと一緒で、言葉を交わさなくても相手の考えが分かるの。だから二人きりになると、リネはいつもより静かになる。リネの言ってること、何が本当で何が嘘なのかって？実は私、全部知ってるの…けど、それは極秘事項だから。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リネについて · 心配",
-                "Content": "リネは普段からいつも自信満々で、物事をそつなくこなす。あるいは、すべての人に自分はそうであると思わせてる。だから、いざトラブルが起こると、よく一人で完璧に解決しようと思ってしまうの…そんなところを見かけたら、どうかリネのことをよろしくね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "フレミネについて…",
-                "Content": "繊細で優しい子だけど、自分を卑下するのが好きみたい…過去の経験と関係してるのかも。時々、彼から伝わる雰囲気がリネとはまるで正反対に感じることがある…どっちも私の家族だから、意見が分かれた時は私が責任を持って橋渡ししてるの。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「お父様」について…",
-                "Content": "「お父様」の愛情表現は…必ずしも万人に受け入れられるものじゃない。けど、「お父様」がいるからこそ、家は…家と呼ぶことができる。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"As Light Rain Falls Without Reason\""
-                ]
-            },
-            {
-                "Title": "ヌヴィレットについて…",
-                "Content": "最高審判官の言動は謙虚で穏やかなものなのに、いつも妙な疎外感を覚えるの…それとも、彼も人付き合いがあまり好きじゃないとか？でも、メリュジーヌたちと話す時はやたら親身だったけど。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "フリーナについて…",
-                "Content": "フリーナ様の行動について、その真意を知るのは難しいし、有益な情報も見出せない。何だか、あの一挙一動はまるで別人を演じてるような…さすがは神様、凡人の視点からじゃ到底測れない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ナヴィアについて…",
-                "Content": "「棘薔薇の会」の新しい会長だけど、近所にいる世話焼きなお姉さんみたいに振る舞うの。こんなお姉さんが「家」にもいたらいいのに…あっ、不適切な発言だったね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"As Light Rain Falls Without Reason\""
-                ]
-            },
-            {
-                "Title": "クロリンデについて…",
-                "Content": "昔、命を受けて彼女の決闘を観察したことがあるの。傍から見てただけなのに身の毛もよだつような寒さを感じた…もし決闘場で彼女と直接対峙したら、どんな感じなんだろう…うぅ…一生知らないままでいたい。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"As Light Rain Falls Without Reason\""
-                ]
-            },
-            {
-                "Title": "千織について…",
-                "Content": "私とリネが公演で着ているコスチュームは、彼女のオーダーメイド品なの。けど前にリネがナイフを使ったマジックを披露した時、うっかり袖口を切っちゃって、彼女にこっぴどく叱られたわ、それはもう長々とね…本当に怖かった。幸い、彼女の店に行く時はいつも、リネの背中に隠れることができるけど。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シャルロットについて…",
-                "Content": "えっと…私もあの一件で、何度か彼女に捕まってインタビューを受けたの。リネに何回も断られてたのに、ほんと大した根性…たくさん質問を用意してくれてたけど、残念ながら何一つ答えてあげなかったわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"As Light Rain Falls Without Reason\""
-                ]
-            },
-            {
-                "Title": "エミリエについて…",
-                "Content": "この調香師さんの作品は、朝早くから並ばないと手に入らないほど人気なの。でも私、香水の匂いにすごく敏感でね、くしゃみが出たら失礼だし…いつも回り道をしてるわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リネットを知る · 1",
-                "Content": "マジックのタネを紐解いてしまえば、ショーを観る楽しみがなくなってしまう。人間関係においても同じ。私のことを知りたいのなら、少しずつ情報を集めて、ピースを繋ぎ合わせてみて。",
-                "Tips": []
-            },
-            {
-                "Title": "リネットを知る · 2",
-                "Content": "人は複雑な生き物で、たとえ欺くつもりがなくても無意識に本当の姿を隠してしまう。私は「余計」な細部にいつも気づくことができるけど、必要でない限りは他人の変装をはがすことはしない。",
+                "Title": "Character Story 2",
+                "Content": "From a certain point of view, a \"magician's assistant\" is a contradictory sort of work.<br>The cheers and applause are for the magician, the protagonist, and similarly, the flowers and fame are not directed at the protagonist's sidekick.<br>Yet a brilliant performance cannot exist without an assistant's cooperation.<br>As the one closest to the magician onstage, the assistant knows all the magician's secrets, and in dangerous performances, the assistant's every move means life or death for the magician.<br>Onstage, the magician and assistant are like a double-sided mirror. One tends toward the light, absorbing the audience's attention. The other faces the darkness, pulling levers and strings in the rear to complete the trick — each side turns the other in endless permutations.<br>If they are to operate in harmony, the assistant's skills cannot be far behind those of the magician themselves.<br>But with such skill, how could one long be content to live in another's shadow? Thus do many assistants, once their skills are fully developed, strike out on their own — they will not forever remain the pupil.<br>When Lyney became famous, many notables took notice of Lynette's potential, believing that she could achieve greater stardom still should she become an independent act. Some even asked her to take up the role of a leading actress in their films.<br>Cat ears on young lady, who was also a magician... Even with those gimmicks alone, there was a fortune to be made!<br>Alas, these passionate entreaties fell on deaf ears, and not only would Lynette reject them... She could not even be bothered to come up with reasons for doing so, instead leaving the task of coming up with them to Lyney instead.<br>This was quite the conundrum indeed, for many of those making requests were distinguished members of society. \"Father\" had left clear instructions — they were not to be treated with contempt.<br>And if his authorship were to be discovered, any further meetings with them might turn awkward.<br>So Lyney had no choice but to write letter after letter of refusal in Lynette's manner of speech, filling each to the margins with polite and earnest words.<br>Even one as silver-tongued as Lyney found it exceeding difficult to mimic her laconic manner of speech.<br>Exhausted in hand and spirit, glancing at his sister lounging on the sofa, Lyney could not help but think — why not try it for real? He could play the assistant, no problem.<br>\"...Don't even think about it.\" Even that flicker of thought could not escape Lynette. She stretched, before flipping over to face him. \"I like being your assistant.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "リネットを知る · 3",
-                "Content": "マジックはかつて、私とリネが生計を立てるための手段だった。けど今は、ある種の便利な社会的身分っていう側面が強い。マジックショーの名義を使えば、私たちはこの街に溶け込み、ハウスの「目」になることができる。",
+                "Title": "Character Story 3",
+                "Content": "Brewing tea is one of Lynette's few hobbies.<br>Watching the steam swirl above the tea cup, getting a whiff of its elegant flavor, and the day's troubles all but melt away.<br>Whenever a guest comes to visit, Lyney is usually the one who receives them, while Lynette waits with tea in the back. When words are had over tea at home, she is also usually the one who makes it while others do the talking.<br>As others discuss all manner of things or engage in light and idle talk, Lynette can be found sitting at the side, holding her cup in two hands, blowing on it to cool it before drinking in small sips.<br>Her tongue is naturally sensitive, and she cannot drink tea that is too hot.<br>But to use merely warm water to make tea would be an abominable waste, and to add ice to tea, or pour the tea between two cups to cool it down... Lynette would consider such actions blasphemy.<br>Ice dilutes the thickness of the drink, and the pouring will affect its layered flavor... Only by blowing on it, puff by small puff of air at a time, may one achieve the ideal temperature, so as to neither scald nor be shorn of flavor.<br>And once this ideal temperature has been achieved, one should not also drink it all immediately.<br>Some teas have greater flavor as you near the bottom of the cup, and a wait of several minutes should be imposed after one mouthful before one may continue on and savor the next sip. That is why she always takes her time when drinking tea.<br>By the time the teapot is empty, the conversation is usually also just about over.<br>And as for the teaware on the table... That might be best left to someone else, lest she wreck the dishwasher again.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "リネットを知る · 4",
-                "Content": "新しい住処を得るまで、私とリネはあちこちを彷徨って、数多の困難と危険な状況を乗り越えてきた。それ以来、私は常に危険の兆候へと目を配ることに慣れて、他人の考えを読み取るすべを段々と身に付けていったの。幸いなことに、今の私たちには身を落ち着かせる場所ができた。",
+                "Title": "Character Story 4",
+                "Content": "There was once an official in Fontaine who wanted to investigate the cash flow of the Hotel Bouffes d'ete in the previous few months.<br>However, no sooner had he finished drawing up a draft than his superior hastily called the whole business to a halt.<br>This poor official could never have imagined how this was due to a letter his superior had received, complete with an attached set of photos featuring a tryst the latter had enjoyed with a famous socialite.<br>This superior, too, could never have imagined that this secret had been exposed thanks to his whipping out a handkerchief that did not belong to his wife during a magic show.<br>At that time, he had been all too absorbed in the exciting goings-on onstage, thus failing to notice the gaze directed his way from the shadows.<br>This momentary distraction allowed Lynette to \"steal\" intel from him, all but picking him clean.<br>People will unconsciously reveal themselves through their outfits, eyes, movements, and even the slight pauses and shifts in their tone...<br>While most will be unable to get much out of such signs, buried as they are under many confusing details, Lynette is able to use her uncanny powers of observation to catch all such critical details.<br>And after she connects all these seemingly trivial details, she can tease out intel useful to the Hotel.<br>These \"eyes\" of the Hotel, one in the light and the other in darkness, have stolen all manner of secrets from the famous in Fontaine. Nor have any of these people noticed the theft — to them, it may as well have been magic.<br>And because she must maintain this razor focus while working, Lynette speaks little to conserve her energy and not divide her attention.<br>Even in her daily life, or when she is at rest, she habitually filters out all kinds of useless information...<br>That said, what information counts as useful and what counts as useless is completely up to her.<br>For example, what about machine operating and housework-related skills? Why, if one never does them, one can safely and confidently tuck them away in the back of one's mind.<br>And when caught up in teatime gossip, one merely needs to occasionally append the conversation with \"I see,\" \"Is that so,\" and \"And then...\" to ensure a smooth-running chat.<br>Economy of energy — just the way she prefers it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "リネットを知る · 5",
-                "Content": "人間関係を築くのは一種の賭けで、どんなに情報を握ろうとも、人の心の変化を予測することは難しいの。今までは安全な距離感を保つようにしてたけど、あなたとなら…負けるリスクもいとわない。",
+                "Title": "Character Story 5",
+                "Content": "People often believe that Lynette's cat ears are a part of her performance attire, as the same blood flows in her and Lyney's veins, yet he appears no different from ordinary people.<br>However, Lynette's ears and tail do, in fact, grow on her body — they are real as real can be.<br>It is said that these cat-like features are inherited, but that even as such a bloodline grows thin across generations, instances of \"atavism\" can still occur from time to time.<br>When she was young, Lynette did not love this particular gift from her ancestors.<br>There would always be some curious kid who would, whether intentionally or inadvertently, point at them and ask her: Why are you different from everyone else? Are you and Lyney not real siblings?<br>The introverted Lynette did not know how to reply, nor could Lyney always be with her. Whenever such things would happen, she could only push her ears down, curl her tail up, and squat in a corner, by herself and beside herself with misery.<br>Only alley cats would come to comfort her, coiling around and rubbing against her ankles.<br>She could not let her brother see her like this, she knew. He already had a great many things to worry about — he did not need this kind of trivial matter on his mind as well.<br>But she could not simply pretend that nothing was wrong — to deceive the genius magician, she had to fool herself first.<br>So she hugged the cat tightly to herself, softly brushing the fur on its back. As she felt its light breath, calm slowly returned to her heart.<br>By the time the cat leapt from her arms, her face had regained its usual placid appearance.<br>Among Fontaine's nobility, there are also some novelty-seeking degenerates. During one party, a certain \"important person\" found themselves taken with Lynette's unusual appearance.<br>Over her protests, despite her struggling, the siblings' foster father stuffed her into that person's carriage without a second thought, almost as if giving away a sofa-scratching cat.<br>Why her? Why was she born with these ears?<br>In her suffocating solitude, Lynette once again covered her ears in pain, unable to hold back the bitterness repressed over long years.<br>\"Stop hiding. Cowering will get you nowhere.\" That voice shone through the darkness with the moonlight. \"Come out. The one who wished to harm you is dead.\"<br>That voice was cruel ice, and yet it had a spellbinding, comforting power also. Lynette lifted her eyes, and there she saw the person she would in later days call \"Father.\"<br>\"You have good ears. Learn to use them.\"<br>\"Father\" kneaded Lynette's ears. That touch was not gentle. Indeed, they were as cold as the moon's light.<br>And like that light, it illuminated a corner of the darkness.<br>...<br>\"When a cat's ears are folded backward, that often indicates fear or vigilance, and if they stand up and point forward, that usually indicates a good mood...\"<br>Whenever Lyney tells new members of Hotel Bouffes d'ete about the habits of ordinary cats, he will often steal a glance at his younger sister nearby.<br>Lynette's ears are straight, they face the front, and they occasionally flutter outward.<br>It has been a long time since she last folded them back.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "Non-Automated Feeding Machine",
+                "Content": "This is a made-to-order automated feeding machine that Freminet helped construct, intended to deal with the ever-increasing number of small animals at home.<br>After a certain performance ended, Lynette discovered an abandoned box at the theater's back door.<br>As she opened it, a few kittens, barely a month old, raised their heads in alarm. Yet they had not the strength to flee, and thus could only stare into her eyes anxiously.<br>Lynette said nothing, nor did she reach out to further startle them. Instead, she simply looked back at them in silence.<br>Slowly they seemed to come to the understanding that she meant them no harm, and eventually dipped their straining necks.<br>Only then did Lynette pick the box of cats up, and they laid down in silence, allowing this young lady to take them back to their new \"home.\"<br>There was some small debate amongst family members as to whether the animals should be taken in, but the usually reticent Lynette put her foot down, insisting that they stay.<br>The argument somehow managed to reach the ears of none other than \"Father,\" and she had the final word — which was that her children should cease the silly squabbling.<br>\"Those who wish to raise them, do so yourselves — but do it well. Don't make trouble for others.\"<br>After a short silence, she then added, \"And if you have not taught them how to follow the rules by the end of winter, get rid of them yourselves.\"<br>That statement put paid to the rest of the argument. As for the task of teaching the cats, it fell to Lynette.<br>Considering that Lynette was usually averse to busywork, Freminet had the automated feeding machine custom made.<br>The machine came with an internal clock and a weighing machine that could allow it to feed the kittens various foods at precise times and in fixed amounts.<br>This machine, in turn, became one of the few machines to survive Lynette's tender mercies, never breaking down across many years of service. Indeed, its inner components have remained spanking new, with only the plate beneath the food outlet showing much sign of use.<br>And this... is because Lynette has never used it properly.<br>The sort of food to add into each box, how to input feeding times and amounts... Rather than memorize that, she found it more convenient to personally prepare the cat food in a plate.<br>Moreover, if she had to leave even feeding to a machine...<br>Lynette squatted next to the Non-Automated Feeding Machine, stroking the satisfied cats' fur in silent thought.<br>...How would she be able to teach these children?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "When Lynette was young, she often heard stories about Visions from Lyney.<br>The protagonists of these tales seemed omnipotent, capable of summoning storms with a flick of the finger or dispelling dark haze with a puff of air.<br>Those were not meticulously prepared magic tricks, no — this was the realm of true miracles.<br>If only we had Visions too, Lynette often thought.<br>Then they could turn magic tricks into real magic. They could pull food to fill their stomachs or fire to keep themselves warm from a hat. Lyney wouldn't constantly be busy just keeping them both alive.<br>But the gods never answered her prayers. In the days that followed, she and Lyney would wander on, and after several twists and turns on the city streets and in noble mansions, they found a place to plant their feet, under the aegis of their \"Father.\"<br>Both of them knew how hard this chance was to come by, and so they endured the harsh training and supported each other through countless missions.<br>Reality had eroded their childish innocence all too early, and the dream of possessing a Vision, too, had fallen by the wayside, relegated to a long-gone past.<br>During one particular mission, they were dispatched to perform at a noble's mountain villa in order to steal incriminating evidence that their target had hidden in a study.<br>The mission itself was ordinary, and it went quite well. During their performance, the two tampered with a window in the villa. Once the show was over, they would be able to re-enter stealthily and make off with the evidence without a trace.<br>But just as they thought they had succeeded, three flares went up in the forest outside the window — a message from their \"family members\" keeping watch.<br>Three flares meant the worst-case scenario: that the Maison Gardiennage was also targeting this person, and indeed had already dispatched forces to the scene.<br>If they retreated the way they came, there was a high chance of encountering Maison personnel, and if they were exposed as having used their status as magicians to conduct their mission, not only would they be doomed, but their \"family members\" would be implicated as well.<br>The voices outside the study were growing louder — if they wished to escape as quickly and stealthily as possible, they would have to make a desperate gamble.<br>The villa retreat was built against the mountain, and outside the window was a cliff, beneath which flowed a swift river.<br>Lynette exchanged a glance with her brother, and without a word, they grasped each others' hands tightly, and leapt out the window together.<br>The rippling waves below slammed into Lyney with a terrible crash.<br>He had attempted to absorb the impact with his shoulder just as they hit, protecting his sister once again, but the shock of the collision with the water swallowed his consciousness.<br>Desperate, Lynette grabbed onto a floating piece of wood, and by sheer dint of will managed to drag her unconscious brother to shore, coughing up water as she struggled on.<br>Fighting the searing pain in her lungs, she checked his condition in a panic. He was deathly pale, his eyes squeezed shut — there was no trace of his usual vitality to be seen.<br>She hugged him tightly to prevent his temperature from dropping further, even as she surveyed her surroundings. The forest was dark and gloomy, and under cover of night the twisted trees seemed even more malevolent.<br>She called his name softly, hoping that he might stand up again with a grin, just as he would do in their prior performances. But this time, the only reply she received was his weak and fragile breathing.<br>The same loneliness and fear of that fateful night so many years ago seized her heart once again.<br>\"It's been so long, and we've been through so much — I thought I had grown beyond this!<br>Why, then, is it just like that night? Can I do nothing but wait under the protection of another? As I do nothing but tremble in the darkness?<br>No. No. It should be different. We made so many miracles by our own hands, conquered so many obstacles.<br>...I wished so dearly, so ardently, to stand behind you, supporting you, back to back, shoulder to shoulder.\"<br>The Maison personnel could be patrolling nearby. She dared not call out to their \"family members,\" nor could they stay here.<br>The only thing she could do now was grasp Lyney's hand tightly, and haul him onto her shoulders.<br>If she could not see the way forward, then she would hear it.<br>Extending her ears as much as she could, she listened intently for even the slightest wisp of wind.<br>And then, as the breeze sang through the branches and through the bushes, and brushed against her face... and it gradually painted her a blurry picture.<br>Lynette groped forward in the dark, the thorns along the path piercing her skin, staining her clothes red.<br>Slowly, the scene before her eyes became clearer. Perhaps her ears had grown used to listening to the wind, or her eyes accustomed to the darkness, but her steps grew more agile, more resolute.<br>On this stage without spotlights, in this performance without plaudits, Lynette had at last become the star.<br>As the rays of dawn lanced into the woods, Lynette carried her brother back to the rendezvous point of their \"family,\" only to encounter someone wholly unexpected — their \"Father\" had arrived, having especially made the trip in person the previous night.<br>Using the last of her strength, Lynette retrieved the sodden evidence from her bosom, but before she could hand it over, her legs gave out, taking Lyney down with her as she collapsed.<br>\"Father\" grabbed them both, allowing the incriminating information to fall to the earth and be soiled.<br>\"Sleep now. You've retrieved... a far more valuable prize.\"<br>A Vision, reflecting both the dawn sun and the twins' sleeping faces, hung at Lynette's waist, glowing silently.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Pleased to make your acquaintance. I am Lyney's magic assistant, and if you have work-related inquiries, please ask Lyney. If you have questions related to seeing a magic show, please ask the ticket office. You want to talk to me? ...Then get to the point.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Drinking Tea",
+                "Content": "Tea is ready, now it's time for a short rest.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Older Brother",
+                "Content": "Seems Lyney is saying some strange things again... it's really worrying.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Spacing Out",
+                "Content": "Entering Standby Mode... I hope nobody disturbs me.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Rainy days are perfect for spacing out...",
+                "Tips": []
+            },
+            {
+                "Title": "After the Rain",
+                "Content": "The skies have cleared? What a pity.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Ow... that hurts my ears.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "So cold... let's hide you in a hat!",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "There is nothing new under the sun... Is that really true?",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "*sniff* What's that on the breeze? ...Nope, it's nothing.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning... Not fully recharged. Now snoozing again.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "I usually drink a cup of tea before work. Not only does it change my mood, but also helps me stay alert.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "After the sun goes down, the desires hidden in people's hearts will rise to the surface... I mean, evening shows are spectacular. Should I reserve a ticket for you?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Go to sleep, I still have some loose ends to tie up from work today... (I still have to fix the vacuum cleaner I broke.)",
+                "Tips": []
+            },
+            {
+                "Title": "About Lynette: Magic",
+                "Content": "During our shows, I'm usually Lyney's assistant. Because I never speak or change expressions, people often mistake me for a puppet... this kind of misunderstanding can prevent unnecessary social interactions, so it's actually quite nice.",
+                "Tips": []
+            },
+            {
+                "Title": "About Lynette: Intelligence Reports",
+                "Content": "Staying silent is beneficial for maintaining focus and gathering intelligence. Once, a VIP audience member at our show took out a handkerchief that didn't belong to his wife... as for how such information is used, now... that depends on what \"Father\" wants.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Listening",
+                "Content": "I'm not accustomed to expressing myself, but I consider myself a good listener. If you have any troubles, come find me. I'll guard your secrets.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Interests",
+                "Content": "I used to think that the golden sun and dark shadows of the night could never understand one another. But in you, I see a kind of strange complexity that has needlessly piqued my curiosity... I'll have to keep a close eye on you.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "リネットの趣味…",
-                "Content": "人の精神は弓の弦と同じで、張りすぎると切れてしまう恐れがある。だから仕事以外の時間では、心をリラックスさせるの——お茶を淹れたり、猫に餌をやったり、ぼーっとしたり…普段の気持ちが落ち着けば落ち着くほど、将来のリスクに対処できるようになる。",
+                "Title": "About the Vision",
+                "Content": "I prefer to use my eyes to understand the situation and find an appropriate solution, as opposed to using martial prowess. But having brute force as an option greatly increases the potential cards at your disposal, and enables you to protect those most important to you in a crisis.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Making tea looks simple on the surface, but it is actually quite complex. The quality of the tea leaves, the temperature of the water, the number of times to add water... Only when every variable is properly controlled can tea of the purest taste be brewed. Would you like a cup?",
                 "Tips": []
             },
             {
-                "Title": "リネットの悩み…",
-                "Content": "機械を触るのにあまり慣れてないから、油断すると思いもよらない状況になるの。昔、雨の日に乾燥機を壊したこともあった…フレミネが物を直すのが得意で助かったわ。",
+                "Title": "Interesting Things",
+                "Content": "Animals can also express their feelings. If you listen carefully, you can tell what state they are in. For a kitty, \"Meow~\" means they are much happier than \"Meow meow meow!\", and in that situation, you can pet them as much as you want and they won't run away.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "貝殻をこじ開けて、新鮮なその身にレモン汁を搾る。盛り付けるためのお皿も要らないし、完璧だと思う。",
+                "Title": "About Lyney: Unspoken Understanding",
+                "Content": "I have always been together with Lyney, and we can tell what the other is thinking without speaking. Thus, he tends to be more quiet than normal when we are alone. Hmm? Can I tell when he's lying or telling the truth? Of course I can, but this matter is top secret.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lyney: Worries",
+                "Content": "Lyney is normally quite confident, and does everything with incredible ease... or at least, that's how he wants everyone else to see him. So when he runs into difficulties, he always wants to solve everything perfectly on his own... if this happens, please be sure to take good care of him.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Freminet",
+                "Content": "He is a delicate and gentle child, but also tends to belittle himself... perhaps due to his previous experiences. Sometimes he feels like the antithesis of Lyney... but since they're both family, when their opinions clash, I will bridge their differences.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About \"Father\"",
+                "Content": "Oh, how \"Father\" expresses love... well, not everyone can accept it. But it is only because of \"Father\" that home... can be called home.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "About Neuvillette",
+                "Content": "The Chief Justice always feels strangely aloof, though his words are always humble... or perhaps he just doesn't like dealing with humans? After all, when he speaks with Melusines, he's actually quite friendly.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Furina",
+                "Content": "Lady Furina's behavior is incredibly hard to explain, and I can't discern any useful intelligence from observing her. I always feel like her every move and action is an act, and she is playing different people... She truly is an Archon, one cannot apply the logic of ordinary humans to her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Navia",
+                "Content": "Though she's the new president of Spina di Rosula, her style is more like the nosy big sister next door. If we really had a sister like her in the \"House of the Hearth,\" that would be really great... I know I probably shouldn't be wishing for anyone to be an orphan, but...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "About Clorinde",
+                "Content": "I was once ordered to observe a duel of hers. Even just as a bystander, the coldness radiating from her was absolutely chilling... I don't know what it would be like to face her directly in a duel, and I hope I will never find out.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "About Chiori",
+                "Content": "The costumes Lyney and I wear for performances were specially tailored by Chiori. Once, Lyney was using a small knife for a magic trick, and accidentally cut the cuff of his sleeve a bit. She scolded us nonstop... it was scary. Luckily, I can hide behind Lyney whenever we go to her shop.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Charlotte",
+                "Content": "Uh... I was eventually cornered by her for interviews a few times. The way she persistently asked even after Lyney rejected her all those times, I really have to commend her perseverance. Too bad for her, though... despite preparing all those questions, I never answered a single one.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "About Emilie",
+                "Content": "Her perfume products are so popular that you have to get in line before the break of dawn to have a chance at snapping any up. However, I'm far too sensitive to the smell of perfume, and it's really rude to sneeze... so I have to take the long way around.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Lynette: I",
+                "Content": "If you explain a magic trick, then the allure of the performance is lost. Personal relationships are the same. If you want to understand me, why not learn a bit at a time, and gradually piece together a complete picture?",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "味付けの濃い料理はダメ。食材は本来の味を活かしたほうがいい。",
+                "Title": "More About Lynette: II",
+                "Content": "Humans are complicated creatures. Even when they are not doing so intentionally, they will still unconsciously hide their true selves. Though I can always notice a few \"redundant\" details, I won't expose their facades when it isn't necessary.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Lynette: III",
+                "Content": "Magic shows were once our livelihood, but now they are more of a convenient identity to present to society. In the name of magic performances, we can easily gain more access throughout the city, and be the \"eyes\" of our House.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "More About Lynette: IV",
+                "Content": "Before Lyney and I came to our new home, we were constantly adrift on the streets. We experienced many hardships and dangerous situations... It was then that I developed the habit of paying attention to any sign of danger, and also gradually learned to understand what others were thinking. Fortunately, we now have a safe place to live.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"As Light Rain Falls Without Reason\""
+                ]
+            },
+            {
+                "Title": "More About Lynette: V",
+                "Content": "Building a relationship with someone is like gambling. No matter how much information you have, it's hard to predict how other people might change. I've always had the habit of keeping a safe distance from others, but in your case... I'm willing to shoulder the risk of losing a bet.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Lynette's Hobbies",
+                "Content": "A person's mental state is like a bowstring. If it's constantly under high tension, it will be at risk of suddenly snapping. So outside of work, I prefer to do things that relax my brain, like making tea, feeding cats, and just zoning out. The calmer one normally is, the easier it is to deal with crises when they do pop up.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "美味しい。レシピはもうメモした。",
+                "Title": "Lynette's Troubles",
+                "Content": "I tend to have difficulties operating any kind of machinery. As soon as I stop paying attention, all kinds of things start to go wrong. Once, I even broke the dryer on a rainy day... At least Freminet is good at fixing things.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "ごちそうさま。",
+                "Title": "Favorite Food",
+                "Content": "Pry open the shells, squeeze a bit of lemon juice onto the fresh shellfish... no plate necessary. Perfection.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "調味料の割合、もう少し考えてみたらどう？",
+                "Title": "Least Favorite Food",
+                "Content": "Dishes should not be over-seasoned. Good food preserves the original taste of the ingredients.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう。カードをあげる…お祝いメッセージのカードじゃないから、もちろん何も書いてない。さあ、あなたの欲しいプレゼントを書いて、それを私のハットに入れて。そうすれば、どんなものでも用意してあげるから。",
+                "Title": "Receiving a Gift: I",
+                "Content": "Delicious. I've already memorized the recipe.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "感知力がより鋭くなった。",
+                "Title": "Receiving a Gift: II",
+                "Content": "Thank you for your generosity.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Perhaps you could reconsider the spice ratio a bit?",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Let me give you this card... it's not a greeting card, so of course nothing's written on it. Write down what kind of present you want, place it in my hat, and no matter what it might be, you'll get it.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "My perception has been heightened.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "思考スピードが…どんどん上がってる。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "My processing speed... has become even faster.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "見えた、勝利の条件。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I can see the conditions for victory now.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "私がこれほどの力を手に入れられるなんて…これで、私もあなたの前に立つことができる。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I never imagined I could become this powerful... looks like I won't need to hide behind you anymore.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "ちょっとしたトリック。",
+                "Title": "Elemental Skill: I",
+                "Content": "Step on up!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "ここよ。",
+                "Title": "Elemental Skill: II",
+                "Content": "Over here.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "サプライズ。",
+                "Title": "Elemental Skill: III",
+                "Content": "Surprise!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "マジックスタート。",
+                "Title": "Elemental Burst: I",
+                "Content": "Let the magic begin!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "ライトアップ。",
+                "Title": "Elemental Burst: II",
+                "Content": "Cue the spotlight!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "こちらに注目。",
+                "Title": "Elemental Burst: III",
+                "Content": "Be amazed!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "宝物の匂い。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "The scent of treasure.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "予定通り。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Just as I expected.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "楽々ゲット。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Piece of cake!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "冷静に。",
+                "Title": "Low HP: I",
+                "Content": "Stay calm.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "集中しないと。",
+                "Title": "Low HP: II",
+                "Content": "I need to focus.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "応戦モード、オン…",
+                "Title": "Low HP: III",
+                "Content": "Entering Combat Mode...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "後ろに下がって。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Take a bow!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "私が攻撃を引き付ける。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Let me take the heat!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "何か…見落としたかも…",
+                "Title": "Fallen: I",
+                "Content": "What detail... did I miss...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "マジック、しっぱい…",
+                "Title": "Fallen: II",
+                "Content": "Saw through... my trick...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "リネ…",
+                "Title": "Fallen: III",
+                "Content": "Lyney...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "平気。",
+                "Title": "Light Hit Taken: I",
+                "Content": "I'll live!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "あぅ、避けられなかった。",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Ah, didn't quite dodge it.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "マジックショーが始まるの？",
+                "Title": "Joining Party: I",
+                "Content": "Is it time for a magic show?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "アフタヌーンティーの時間。",
+                "Title": "Joining Party: II",
+                "Content": "Time for afternoon tea.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "案内してもらえる？",
+                "Title": "Joining Party: III",
+                "Content": "You lead the way.",
                 "Tips": []
             }
         ]
@@ -478,8 +478,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "魅惑の影猫",
-                "Desc": "リネットの衣装。猫は物陰に隠れ、姿を現したくなったときにだけ人の視線に入る。それはまるで、マジックアシスタントのようにつかみどころがない。",
+                "Name": "Phantomeow",
+                "Desc": "Lynette's outfit. A cat resides in the shadows until it wishes to show itself — inscrutable, just like a magician's assistant.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -487,9 +487,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108565,
             "JD": 108562,
-            "Name": "<b>アフタヌーンティー</b>",
-            "Eff": "チーム全員の与える治療効果+25%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "リネットのオリジナル料理。いつものアフタヌーンティーの時間、リネットはあなたのために特別に作った一皿をテーブルに置いてくれた。優雅に座ってお茶を飲む彼女の姿は、目の前にある可愛らしい猫の形と重なる。心が甘い感覚で満たされる一方、キッチンの調理道具がどんな状況になっているのか些か心配になってきた…",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Lynette's specialty. It was time for afternoon tea, and Lynette laid down a snack made especially for you. The image of the young lady who taking small sips from the cup and the image of the kitten-shaped dessert seemed to overlap. Your heart was filled with sweetness, but you were also a bit concerned about the state of the kitchenware...",
             "Recipe": {
                 "100062": 3,
                 "110001": 2,
@@ -498,8 +498,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>リネット·実現</b>",
-            "Desc": "名刺の飾り紋。<br>マジックの大きなカテゴリーのひとつである「出現マジック」。リネットは普段エネルギーを節約しているが、真面目な時はまるで不思議な帽子のハトのように突然出現する。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>One major type of magic revolves around \"appearing suddenly.\" Lynette is usually conserving her energy, but her serious side can \"appear\" as abruptly as pigeons from a hat.",
             "Pic": "UI_NameCardPic_Linette_P"
         }
     }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 인과 간파",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>물보라로 최대 4번 공격해 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해, 짧은 영창 후 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 물의 힘을 모은 후 지면을 강타해 경로상의 적을 공격하고 착지 시 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: Ripple of Fate",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 water splash attacks that deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Mona plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.6%",
                                     "40.42%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "44.8%",
                                     "48.16%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "56.16%",
                                     "60.372%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "149.72%",
                                     "160.949%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "수중 환원",
-                        "Desc": "물보라가 모여 만든 운명의 허영.<br><br><color style='color:#FFD780;'>허영</color><br>아래의 특성을 가진다:<br> · 주변의 적을 도발하여 공격을 유도한다.<br> · 주변의 적에게 지속해서 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br> · 지속 시간이 끝나면 허영이 파열되면서 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>물의 흐름을 이용해 빠르게 후퇴하며 허영을 소환한다.<br><br>필드 위에 수중 환원으로 만들어진 허영은 동시에 1개만 존재할 수 있다.<br><br><i>조예가 깊은 점성술사는 항상 자신의 허영에 다가올 액운을 전가하려 해왔다. 그러나 티바트 대륙에서 이토록 액운을 비웃는 자는 모나가 처음일지도 모른다</i>",
+                        "Name": "Mirror Reflection of Doom",
+                        "Desc": "Creates an illusory Phantom of Fate from coalesced waterspouts.<br><br><color style='color:#FFD780;'>Phantom</color><br>Has the following special properties:<br> · Continuously taunts nearby opponents, attracting their fire.<br> · Continuously deals <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents.<br> · When its duration expires, the Phantom explodes, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Utilizes water currents to move backwards swiftly before conjuring a Phantom.<br><br>Only one Phantom created by Mirror Reflection of Doom can exist at any time.<br><br><i>Skilled astrologers have always dreamed of using a phantom facsimile of themselves to ward off imminent ill fate, but Mona must be the first to make such a mockery of it in all of Teyvat.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Mona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "지속 피해",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "32.0%",
                                     "34.4%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "폭렬 피해",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "132.8%",
                                     "142.76%",
@@ -231,56 +231,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "별의 운명",
-                        "Desc": "맑고 청아한 물결에 환상의 별하늘을 비춰 넓은 범위 내의 적을 포영 상태로 만든다.<br><br><color style='color:#FFD780;'>포영</color><br>점성의 거품으로 적을 감싸고 <color style='color:#80C0FF;'>습기</color> 효과를 부여한다. 약한 적들은 거품 속에 갇혀 움직일 수 없다.<br>포영 상태의 적에게 피해를 주면 아래의 효과가 발생한다:<br> · 적에게 성이(星異) 피해 보너스를 부여하며 이번에 주는 피해가 증가한다.<br> · 포영 효과가 해제되고 추가로 <color style='color:#80C0FF;'>물 원소 피해</color>를 1번 준다. <br><br><color style='color:#FFD780;'>성이(星異)</color><br>지속 시간 동안 받는 피해가 증가한다.<br><br><i>신의 시선이 천공의 빛을 인도할 때부터 운명은 운명으로 불리게 됐다</i>",
+                        "Name": "Stellaris Phantasm",
+                        "Desc": "Mona summons the sparkling waves and creates a reflection of the starry sky, applying the Illusory Bubble status to opponents in a large AoE.<br><br><color style='color:#FFD780;'>Illusory Bubble</color><br>Traps opponents inside a pocket of destiny and also makes them <color style='color:#80C0FF;'>Wet</color>. Renders weaker opponents immobile.<br>When an opponent affected by Illusory Bubble sustains DMG, it has the following effects:<br> · Applies an Omen to the opponent, which gives a DMG Bonus, also increasing the DMG of the attack that causes it.<br> · Removes the Illusory Bubble, dealing <color style='color:#80C0FF;'>Hydro</color> DMG in the process.<br><br><color style='color:#FFD780;'>Omen</color><br>During its duration, increases DMG taken by opponents.<br><br><i>It was from the time that gods first traced the lights in the heavens with their eyes that the notion of \"fate\" was born.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Mona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "포영 지속 시간",
+                                "Desc": "Illusory Bubble Duration",
                                 "ParamLevelList": [
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "포영 파열 피해",
+                                "Desc": "Illusory Bubble Explosion DMG",
                                 "ParamLevelList": [
                                     "442.4%",
                                     "475.58%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "피해 강화",
+                                "Desc": "DMG Bonus",
                                 "ParamLevelList": [
                                     "42.0%",
                                     "44.0%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "성이 지속 시간",
+                                "Desc": "Omen Duration",
                                 "ParamLevelList": [
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.5초",
-                                    "4.5초",
-                                    "4.5초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.5s",
+                                    "4.5s",
+                                    "4.5s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -382,22 +382,22 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "흐르는 허와 실",
-                        "Desc": "<color style='color:#FFD780;'>대시를 대체한다.</color><br>흐르는 물에 몸을 숨긴 후 스태미나를 소모해 빠른 속도로 이동한다.<br><br>흐르는 허와 실 상태에서 모나는 수면 위를 빠르게 이동할 수 있다.<br>흐르는 허와 실 상태를 종료 후 몸을 드러내는 순간 주변의 적에게 <color style='color:#80C0FF;'>습기 상태</color>를 부여한다.<br><br><i>이건 물 원소 신의 눈과는 상관없다. 이건 모나만이 할 수 있는 일인데, 그녀의 스승은 모나와는 다르게 배움을 강요받지 않았기 때문이다</i>",
+                        "Name": "Illusory Torrent",
+                        "Desc": "<color style='color:#FFD780;'>Alternate Sprint</color><br>Mona cloaks herself within the water's flow, consuming Stamina to move rapidly.<br><br>When under the effect of Illusory Torrent, Mona can move at high speed on water.<br>Applies the <color style='color:#80C0FF;'>Wet</color> status to nearby opponents when she reappears.<br><br><i>This is something that Mona can do, but her teacher cannot. Well, but it's not as if her teacher would pursue any matter concerning Hydro Visions anyway...</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Mona_02",
                         "ParamDesc": [
                             {
-                                "Desc": "발동 시 소모 스태미나",
+                                "Desc": "Activation Stamina Consumption",
                                 "ParamLevelList": [
-                                    "10.0pt"
+                                    "10.0"
                                 ]
                             },
                             {
-                                "Desc": "지속 스태미나 소모",
+                                "Desc": "Stamina Drain",
                                 "ParamLevelList": [
-                                    "초당 15.0pt"
+                                    "15.0/s"
                                 ]
                             }
                         ]
@@ -405,56 +405,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "「할망구, 나 잡아 봐라!」",
-                        "Desc": "<color style='color:#FFD780;'>흐르는 허와 실</color> 상태에 진입 후 2초 동안 만약 주변에 적이 존재하면 자동으로 허영을 하나 만들어낸다.<br>이러한 방식으로 생성된 허영은 2초 동안 지속되며 터지면서 주는 피해는 <color style='color:#FFD780;'>수중 환원</color> 피해의 50%이다",
+                        "Name": "\"Come 'n' Get Me, Hag!\"",
+                        "Desc": "After she has used <color style='color:#FFD780;'>Illusory Torrent</color> for 2s, if there are any opponents nearby, Mona will automatically create a Phantom.<br>A Phantom created in this manner lasts for 2s, and its explosion DMG is equal to 50% of <color style='color:#FFD780;'>Mirror Reflection of Doom</color>.",
                         "Icon": "UI_Talent_S_Mona_05"
                     },
                     {
-                        "Name": "「운명에 맡겨!」",
-                        "Desc": "모나의 <color style='color:#80C0FF;'>물 원소 피해 보너스</color>가 추가로 모나 원소 충전 효율의 20%만큼 증가한다",
+                        "Name": "Waterborne Destiny",
+                        "Desc": "Increases Mona's <color style='color:#80C0FF;'>Hydro DMG Bonus</color> by a degree equivalent to 20% of her Energy Recharge rate.",
                         "Icon": "UI_Talent_S_Mona_06"
                     },
                     {
-                        "Name": "운행 원리",
-                        "Desc": "무기 돌파 소재 합성 시 25%의 확률로 일부 합성 재료를 반환한다",
+                        "Name": "Principium of Astrology",
+                        "Desc": "When Mona crafts Weapon Ascension Materials, she has a 25% chance to refund a portion of the crafting materials used.",
                         "Icon": "UI_Talent_Combine_Weapon"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "침몰한 예언",
-                        "Desc": "파티 내 자신의 캐릭터의 공격이 성이 상태의 적에게 명중 후 8초 동안 <color style='color:#80C0FF;'>물 원소 관련 반응</color>의 효과가 증가한다:<br> · 감전 반응으로 주는 피해+15%, 증발 반응으로 주는 피해+15%, 물 원소 확산 반응으로 주는 피해+15%<br> · 빙결 반응 지속 시간+15%",
+                        "Name": "Prophecy of Submersion",
+                        "Desc": "When any of your own party members hits an opponent affected by an Omen, the effects of <color style='color:#80C0FF;'>Hydro-related Elemental Reactions</color> are enhanced for 8s:<br> · Electro-Charged DMG increases by 15%.<br> · Vaporize DMG increases by 15%.<br> · Hydro Swirl DMG increases by 15%.<br> · Frozen duration is extended by 15%.",
                         "Icon": "UI_Talent_S_Mona_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "성월의 연주",
-                        "Desc": "일반 공격 명중 시 20%의 확률로 강공격을 1회 추가 발동한다.<br>해당 효과는 5초마다 1회만 발동한다",
+                        "Name": "Lunar Chain",
+                        "Desc": "When a Normal Attack hits, there is a 20% chance that it will be automatically followed by a Charged Attack.<br>This effect can only occur once every 5s.",
                         "Icon": "UI_Talent_S_Mona_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "멈추지 않는 천상",
-                        "Desc": "<color style='color:#FFD780;'>별의 운명</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Restless Revolution",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stellaris Phantasm</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mona_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "절멸의 예언",
-                        "Desc": "파티 내 모든 캐릭터가 성이 상태의 적을 공격 시 치명타 확률이 15% 증가한다",
+                        "Name": "Prophecy of Oblivion",
+                        "Desc": "When any party member attacks an opponent affected by an Omen, their CRIT Rate is increased by 15%.",
                         "Icon": "UI_Talent_S_Mona_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "운명의 우롱",
-                        "Desc": "<color style='color:#FFD780;'>수중 환원</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Mockery of Fortuna",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Mirror Reflection of Doom</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mona_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "악운의 수식",
-                        "Desc": "<color style='color:#FFD780;'>흐르는 허와 실</color> 상태에 진입 후 1초 이동할 때마다 모나의 다음 강공격 피해가 60% 증가한다.<br>이러한 방식으로 강공격 피해가 최대 180%까지 증가할 수 있다. 최대 지속 시간: 8초",
+                        "Name": "Rhetorics of Calamitas",
+                        "Desc": "Upon entering <color style='color:#FFD780;'>Illusory Torrent</color>, Mona gains a 60% increase to the DMG of her next Charged Attack per second of movement.<br>A maximum DMG Bonus of 180% can be achieved in this manner. The effect lasts for no more than 8s.",
                         "Icon": "UI_Talent_S_Mona_04"
                     }
                 ]

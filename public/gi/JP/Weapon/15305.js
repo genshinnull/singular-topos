@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "重撃が弱点に命中した場合、追加で攻撃力 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>175%</color> / <color style='color:#99FFFFFF'>200%</color> のダメージを与え、必ず会心ダメージとなる。10秒毎に1回のみ発動可能。"
+                    " "
                 ]
             }
         }

@@ -4,544 +4,544 @@ var _AvatarFetterConfig_ = {
     "75": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "자기소개는 필요 없다. 평범한 사람은 그를 만날 기회조차 없을 테니까.<br>사람들 사이에 섞일 필요도 없다. 쓸데없는 감정따윈 진작에 버렸으니까.<br>여러 차례의 기복을 겪은 그는 이제 자신만을 위해 살아가고 있다.<br>「방랑자」는 그가 자신의 입장을 나타내는 최고의 단어이다—— 돌아갈 곳도, 가족도, 목적지도 없는 그이기에.<br>그는 바람처럼 세상을 살아가며, 바람처럼 세상을 거닌다.",
+                "Title": "Character Details",
+                "Content": "He need not introduce himself, for ordinary folk will never get to know him.<br>Nor will he need to immerse himself in the sea of humanity, for he has long forsaken any worthless emotion.<br>Several times now he has risen and fallen, and now he lives only for himself.<br>\"Wanderer\" is how he believes he might be best described — he has no home, no kin, and no destination.<br>Like the breeze, he lives in this world, and he walks its length and breadth.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "먼 옛날, 방랑자는 방랑자라고 불리지 않았다. 그에게는 특정 시기마다 그의 특수한 신분을 나타내는 여러 가지 이름이 있었다. 다만 지금은 수많은 과거가 사람들에게 잊혔을 뿐이다.<br>인형, 가부키모노, 우인단 집행관 서열 6위 「스카라무슈」….<br>이 이름들은 운명의 실처럼 인형의 관절을 옭아맸다.<br>돌이켜보면 이미 수백 년 전 일이었다. 태어나자마자 눈물을 흘리던 인형이 끝내 이름을 받지 못하고, 작은 금색 깃털만을 증표로서 지니게 된 것도 말이다.<br>그는 차경의 저택에 안치된 채 공허하고 아름다운 풍경을 그저 멍하니 바라봤다. 붉은 단풍, 꽃무늬가 정교하게 조각된 창살… 이 아름다운 감옥 속에서, 그는 감각을 잃어갔다.<br>그러던 어느 날 카츠라기라는 마음씨 좋은 무사가 실수로 차경의 저택에 발을 들이게 되었고, 인형은 그렇게 구원받았다. 카츠라기는 그를 타타라스나로 데려가 그곳의 주민들에게 소개했다.<br>그 시절의 그는 갓 태어난 아이와 같아 순진무구했고, 타인에게 무한한 호감과 감사한 마음을 가지고 있었다. 카츠라기는 평범한 사람이라면 지닐 리 없는 금색 깃털을 보고 그에게 말하지 못할 사정이 있으리라 짐작해, 차경의 저택 일은 숨기고 주변 이들에겐 나즈치 해안을 순찰하다 아이를 발견했다고 설명했다. 그리고 인형에게도 입을 맞추라고 당부했다.<br>번잡하고 시끌벅적했던 타타라스나에는 그의 가장 행복한 기억이 담겨있다. 그곳에서 그는 잠시나마 평범한 사람, 인간이 될 수 있었다.<br>카츠라기, 미코시 나가마사, 니와, 미야자키… 그 외에도 지금은 잊어버린 수많은 타타라스나 주민들이 그에게 글을 쓰고 읽는 법과 요리하는 법을 알려주고, 단조 기술을 전수해주며 친구가 되어줬다.<br>그에게는 이런 질문을 하는 이도 있었다. 「이름이 없어도 괜찮겠어? 다들 너를 가부키모노라고 불러댄다고.」<br>하지만 그는 그 호칭이 싫지 않았다.<br>가부키모노, 화려한 의복을 입고 행동이 특이한 자를 일컫는 말. 평범함과는 아무리 거리가 멀어도, 그 이름은 그가 인간임을, 그리고 타타라스나의 일원임을 나타냈기 때문이다.<br>하지만 안타깝게도, 그가 그토록 좋아하던 이름도 결국은 버려지고 말았다. 그가 더는 인간이 되고 싶지 않게 된 순간, 그 이름도 의미를 잃었다.<br>먼 곳으로 향한 그는 스네즈나야의 집행관이 되어, 노력 끝에 여섯 번째 서열을 쟁취했다.<br>여왕은 그에게 「스카라무슈」라는 새로운 이름을 내렸다. 힘, 권력, 쟁취하고자 하는 욕망까지, 그는 모든 것을 가지고 있었다.<br>전장의 말들은 파란을 일으키고, 무대 위의 살육자는 질서를 무너뜨렸다. 그 순간 그는 확신했다. 스카라무슈야말로 그의 진정한 이름임을",
+                "Title": "Character Story 1",
+                "Content": "Many years ago, the Wanderer was not called by that title. Indeed, he has had many, all of which corresponded to a special status he possessed at that time. Today, many of these past affairs have been forgotten.<br>The puppet, the eccentric Kabukimono, the 6th seat of the Fatui Harbingers, The Balladeer...<br>Each of these was a thread of fate tying the puppet's joints down.<br>Any recollection must begin several hundred years ago, when the puppet that shed tears upon being born would not be given a name, but was instead only given a small golden feather as proof of his personage.<br>He would be laid to rest within the Shakkei Pavilion, staring blankly at the beauteous scenery within. The flaming maple leaves, the exquisite window lattices... Within that lovely prison, he lost all perception.<br>It was by accident that a kind-hearted samurai named Katsuragi would enter the pavilion and rescue him. It was Katsuragi who brought him to live in Tatarasuna and meet the people who lived there.<br>Then, the puppet was as naive as a newborn, filled with goodwill and gratitude towards humans. Katsuragi, upon seeing the golden pinion on his person, knew that this puppet must not have been of ordinary stock, yet have his reasons not to mention his place of origin. Thus, he omitted all mention of Shakkei Pavilion, instead claiming falsely that he had found the young man while patroling Nazuchi Beach, and he bade the puppet play along so as to not expose the lie.<br>Busy, bustling Tatarasuna was a place of many happy memories for the puppet. There, he was briefly human. There, he was briefly normal.<br>Katsuragi, Mikoshi Nagamasa, Niwa, Miyazaki, and many other now-forgotten people from Tatarasuna would teach him to read and write, to start fires and make meals, to forge — yes, they accepted him as their friend.<br>They even asked him: \"Don't you want a name? Or are you going to let everyone out there call you the Kabukimono?\"<br>Yet he had no dislike for this name.<br>\"Kabukimono\" referred mostly to those who wore vibrant colors and behaved in a peculiar manner. Yes, they made him different, but such was proof of his humanity — proof that he belonged in Tatarasuna.<br>Pity, then, that though he loved this name so, he would be forced to forsake it. For when he no longer wished to become human, it lost its meaning.<br>He would depart, and after arriving in the distant north, would join the wild banquet of the Harbingers, working to win the sixth seat among them.<br>It was the Tsaritsa who would grant him his new title — \"The Balladeer.\" Strength, power, and the desire for conflict — these he already possessed.<br>The chess pieces raised tides of madness amidst battle, and the slaughterers on the stage upended order.<br>In that moment, he was sure that The Balladeer was his true name.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 2",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "타타라스나가 아직 번성하던 시절, 방랑자는 「가부키모노」라는 이름으로 그곳의 주민들과 함께 살아갔다.<br>그의 평온하던 삶을 끝낸 것은, 이나즈마 역사 전체에서 보면 그다지 중요하지 않은 사건이었다.<br>타타라스나의 변화는 아카메 가문과 폰타인의 엔지니어 에셔로부터 시작되었다. 단조 기술의 발전을 위해 아카메는 폰타인의 신기술을 가져온 에셔와 깊은 대화를 나눴고, 에셔를 같은 「잇신 3장인」인 니와에게 소개했다.<br>에셔의 등장으로 타타라스나엔 새로운 바람이 불었다. 그가 전한 기술로 수정 골수를 정제하자 작업 효율과 생산량이 모두 향상되었다.<br>하지만 시간이 흐르면서 타타라스나 정중앙에 있는 거대 용광로에 이상이 생기기 시작했다. 용광로 안에 대량의 검은 연기가 쌓이더니, 그 이상한 연기가 조금씩 장인들의 몸에도 영향을 미치기 시작한 것이다. 타타라스나의 주 생업이었던 제련과 단조는 결국 목숨을 앗아가는 재난으로 변모했다.<br>사망자는 점점 늘어났고, 거대한 용광로를 제어하기도 더욱 어려워졌다. 핵심 구역에 다가갈 수 없었기 때문에 당장 용광로의 가동을 멈추는 것마저 어려웠다.<br>타타라스나의 최고 책임자인 니와는 이 사실을 잠시 비밀에 부친 채 이나즈마성으로 사람을 보내 천수각에 도움을 요청했다.<br>하지만 배를 타고 나간 자들 중 돌아온 이는 없었다. 타타라스나 주민들의 마음에 점차 공포가 퍼져나갔다.<br>가부키모노는 니와가 라이덴 쇼군의 도움을 필요로 한다는 것을 알았지만, 번개의 신이 이미 자신을 재료로 완벽한 인형을 만들어 그에게 「영원의 수호자」 역할을 넘겼다는 사실은 모르고 있었다. 그는 작은 나룻배를 타고 바다의 천둥 번개와 폭풍우를 헤치며 천수각으로 향해, 라이덴 쇼군을 알현하기를 청했다.<br>그러나 그때 진짜 라이덴 쇼군은 이미 일심정토에 들어간 상태였다. 잇따른 거부로 마음이 조급해진 가부키모노는 결국 모두의 앞에서 금색 깃털을 꺼내 든 뒤 야에 미코를 만나게 해달라고 요청했다.<br>영원의 수호자를 보좌하느라 분주하던 야에 미코가 그 소식을 접하자마자 급하게 달려왔지만, 가부키모노는 이미 불같이 화가 나 있었다. 그녀는 당장 사람을 보내겠다 약속했지만, 인내심이 바닥난 가부키모노는 들은 체 만 체하며 막부가 타타라스나를 버렸다는 절망만을 안고 돌아갔다.<br>약속한 지원병이 바다를 건너 타타라스나에 도착했을 때, 그곳엔 그들이 예상했던 참혹한 광경 따위는 펼쳐져 있지 않았다. 오히려 대부분의 사람들은 무슨 일이 있었는지조차 모르는 듯했다. 엔지니어 에셔는 최고 책임자인 니와가 자신의 죄가 두려워 가족을 데리고 도주했으며, 가부키모노가 그 대신 용광로 안에 들어가 그것의 작동을 멈췄다고 말했다.<br>가부키모노가 도망자 니와와 절친한 친구였다는 것을 알게 된 야에는 그 마음을 헤아려 말없이 사람을 보내 깃털을 돌려주었다.<br>그 후, 가부키모노는 타타라스나에서 자취를 감췄다. 사람들은 과거를 회상할 때면 미코시 나가마사가 성공적으로 검을 만든 그날 모두와 함께 즐겁게 춤추던 가부키모노를 떠올렸다.<br>그의 춤사위는 마치 바람에 흩날리는 깃털처럼 가벼웠는데… 결국 그 자신도 깃털처럼 어딘가로 날아가 버렸다",
+                "Title": "Character Story 2",
+                "Content": "In the early days when Tatarasuna was still a prosperous place, the Wanderer walked amongst its people, going by the name \"Kabukimono.\"<br>And the thing that ended his peaceful life was not all that important in the grand scale of Inazuma's history.<br>Change came to the place in the form of the Akame Clan and a mechanic from Fontaine named Escher. The two cooperated very closely to further improve forging quality, and in the process, Akame introduced Escher to Niwa, who was also from the three Isshin traditions.<br>Escher's arrival caused quite the stir for a time, for it was through his revolutionary new techniques that they were able to process Crystal Marrow in such a way that their forging efficacy and production were both increased.<br>But as time passed, anomalies emerged within the great central furnace in Tatarasuna. Black gas gathered within the furnace, and it would gradually affect the bodies of the craftspeople there. Forging and smelting were the foundations of life in Tatarasuna, but now they had become death itself.<br>And as the toll mounted, the great furnace further went out of control. None could get close to its core, and even stopping it became nigh impossible.<br>As the highest authority at Tatarasuna, Niwa was forced to enact an information blackout while sending people to Inazuma City to beg aid from Tenshukaku.<br>For some reason, however, those who took to the sea in ships never returned. Horror began seeping into the hearts of Tatarasuna's people.<br>The Kabukimono knew that Niwa needed the Raiden Shogun's aid, but did not know that this was the very year when she had successfully built the perfect puppet using parts of herself as material, thus handing over management of the nation to the Guardian of Eternity. He thus boarded a small boat and braved storm and rain to arrive at Tenshukaku, seeking an audience with the Shogun.<br>But she now dwelled in the Plane of Euthymia, and he was repeatedly refused. In desperation, he displayed the golden feather on his person and asked to see Yae Miko instead.<br>At this time, Miko was busy assisting the Guardian, and though she rushed down as soon as she heard this news, she could only meet the distressed Kabukimono briefly. Yet he had no ears for her promises to send people to their aid immediately, and returned in despair, convinced that the Shogunate had forsaken Tatarasuna.<br>Still, the dispatch was sent, the people were mobilized, and they crossed by sea. Yet they arrived to no great disaster. Indeed, most people knew nothing of what had happened. It was the mechanic, Escher, who explained that Niwa had fled with his family for fear of punishment for his malfeasance, and that the Kabukimono had gone into the core zone in his place, shutting the furnace down.<br>Receiving word that the Kabukimono had been friends with the fleeing Niwa, Yae guessed at the heaviness in his heart and did not wish to further disturb him, merely sending someone to return the feather to him.<br>Later still, he would disappear without a trace from Tatarasuna. But as people reminisced, they could never forget the celebratory dance he had performed together with them on the day that Mikoshi Nagamasa successfully forged his great blade.<br>His steps fluttered lightly like a feather in the wind then, and they could not have known that he, like a feather, would depart from them and journey to places unknown.",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
+                    "Unlocks at Friendship Lv. 3",
+                    "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "타타라스나를 떠난 후, 가부키모노는 이나즈마의 바닷가에 있는 오두막에서 한 아이를 만났다.<br>병약하고 어린 남자아이가 바람이 새는 허름한 집에 홀로 살고 있었다. 낡은 문틈 사이로 먼지투성이인 아이의 얼굴을 발견하자, 가부키모노는 옛 감정이 되살아나는 것처럼 왠지 가슴이 아팠다. 그래서 가부키모노는 오두막에 남아 병든 아이를 돌보기 시작했다. 그는 아이를 위해 과일과 마실 물을 구하고, 아이의 더러운 얼굴을 닦아주었다.<br>며칠이 지나도 아이의 부모는 돌아오지 않았다. 가부키모노는 나중에야 비로소 이 집에 살던 부부가 타타라스나의 장인들이었다는 것을 알게 됐다. 평범하게 행복한 삶을 보낼 수 있었던 그들은 일하던 도중 이상한 병에 걸리고 말았고, 시시때때로 피를 토했던 것이다. 돌아오지 않는다는 것은, 어딘가에서 소리소문없이 죽었을지도 모른다는 이야기였다.<br>아이의 이름은 중요치 않았다. 이 아이에게는 이미 가부키모노의 친구이자 가족이라는 새로운 신분이 생겼으니까 말이다. 그들은 서로 출생에 대한 이야기를 나누며, 앞으로 이 집에서 함께 살아가자고 약속했다. 우정의 증거로서, 가부키모노도 아이를 차경의 저택에 데려가 자신이 예전에 살던 방을 보여주었다.<br>붉은 단풍과 낡은 창살… 모든 것이 예전 그대로였다.<br>그는 이곳에 돌아오는 일도 없으리라 생각했지만, 설마 아이가 단 하룻밤 사이에 병으로 목숨을 잃으리라고는 더더욱 예상하지 못했다. 그에게 있어 하룻밤이라는 시간은 나가서 음식을 구하고, 남이 버린 가구 따위를 주워올 정도의 시간밖에 되지 않았다.<br>그간 많은 일을 겪어왔다지만, 그때의 그에게 인간의 죽음은 그렇게 순식간에 받아들일 수 있는 일이 아니었다. 「순간」이 그에게 주는 것은 오직 고통뿐이었다.<br>충격도 잠시, 그는 끝없는 분노를 느꼈다—— 또다시 외톨이가 되었다. 또 버려진 것이 아닌가?<br>또, 이번에도, 결국!<br>한데 모인 꽃잎처럼 바닥에 웅크린 작은 몸 한구석이 피에 의해 붉게 물들여져 있었다. 그 새빨간 피는 단풍잎을… 그리고 불꽃을 닮아있었다.<br>그날 밤, 바닷가에 불길이 활활 타올랐다. 오두막을 불태운 가부키모노는 집안에서 찾은 삿갓을 쓰곤 기나긴 여정에 올랐다.<br>그는 정처 없이 떠돌았다. 그 길에서 수많은 이를 만났으나, 더는 그 누구에게도 마음을 내어주지 않았다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "스네즈나야의 우인단 집행관 서열 6위, 「스카라무슈」.<br>이 이름은 결코 처음부터 그에게 내려진 것이 아니다. 그가 이 이름을 사용하기까지는 백여 년의 시간이 걸렸다.<br>이나즈마를 떠난 후, 그는 「가부키모노」라는 이름을 버리고 이름이 없는 상태로 돌아갔다. 「피에로」가 그를 찾아오기 전까진, 그는 이름을 가지고 싶다고 생각하지 않았다.<br>어차피 인형도 가부키모노도 남들이 그를 부르는 호칭일 뿐, 사람들과 엮이지 않는다면 더는 그런 허상을 좇을 필요도 없었으니까 말이다.<br>하지만 피에로는 그런 그를 설득해, 광기 어린 연회에 매료되어 스네즈나야에서 우인단을 위해 일하게 만들었다.<br>스네즈나야에 도착하자 어떤 낯선 사람이 그를 맞았다. 「도토레」라고 자칭한 그자는 그를 열렬히 환영하며, 자신의 중요한 연구 대상이 되어 위대한 연구에 참여해 달라고 요청했다.<br>「인형」 기술은 켄리아에서 시작되었는데, 번개 신의 창조물인 그는 그중에서도 아주 특별한 케이스였다. 이 분야에 매우 흥미가 많았던 「도토레」는 그를 샘플로 수십 년간 연구한 끝에 훗날 「조각」을 제작하는 데 사용하는 기술의 기반을 만들어냈다.<br>그 보답으로 「도토레」는 그의 몸에 숨겨진 봉인을 풀어주었고, 덕분에 그는 서열이 낮은 집행관과 맞붙을 수 있을 정도로 강해졌다.<br>그러나 그때까지도 그는 이름을 필요로 하지 않았다. 동료들은 여전히 그를 인형이라 불렀으며, 그조차 자신을 그렇게 정의했다. 그는 자신이 죽음을 두려워하지 않고, 소모되어 사라지지도 않는 인형이라고 굳게 믿었다.<br>그러던 어느 날, 그는 여왕의 명령으로 부대를 이끌고 심연으로 탐사를 떠나 그곳에서 긴 시간을 보내게 되었다. 이 기간 동안 그는 여러 차례 다치고, 다시 「도토레」에게 복원되었다. 그는 고통 속에서 강해졌다가, 더 강한 적을 만나면 또다시 다치기를 반복했다.<br>이후 그는 심연 탐사의 성과를 가지고 스네즈나야에 복귀했고, 서열 6위의 자리를 차지하게 되었다. 그의 임무도 심연 탐사에서 우인단이 각국에서 펼치는 비밀 작전을 지원하는 것으로 바뀌었다.<br>그제서야 그는 자신이 새로운 이름인 「스카라무슈」에 어울리는 자가 되었다고 느꼈다",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "그 후 세상을 뒤흔들만한 이야기도 여럿 일어났지만, 오늘날 그것을 기억하는 이는 거의 남아있지 않다.<br>단지 목격한 자들의 마음에 전설처럼 남아, 세간에 떠도는 오래된 노래처럼 남아있을 뿐이다.<br>세계수의 중심에서 스카라무슈는 작은 쿠사나리 화신이 정보의 흐름에 둔 「진실」을 마주하게 되었다. 비밀은 「도토레」의 마음들 중 하나에 숨겨져 있었고, 작은 쿠사나리 화신이 말한 그의 얼마 남지 않은 정직함을 담고 있었다.<br>「스카라무슈」는 진실 속에서 진짜 과거를 보았다. 그를 인간처럼 살 수 있게 가르치고 평범한 사람처럼 대해줬던 니와는 에셔의 말처럼 죄를 피해 도망친 게 아니었다. 오히려 그 모든 일의 진범이 바로 에셔, 즉 「도토레」였다. 게다가 장치에 담겨 「스카라무슈」의 가슴에 넣어진 심장은 바로 니와의 따뜻한 가슴에서 도려낸 것이었다.<br>니와의 죽음은 타타라스나의 사고로 포장됐고, 에셔는 그 뱀 같은 혀로 이 모든 일이 단지 책임자의 실책일 뿐이라고 사람들을 믿게 했다.<br>미코시 나가마사는 그다음 책임자인 만큼 죽음으로 죗값을 치러야 했으나, 그의 충성스러운 무사 카츠라기가 그를 대신해 모든 죄를 짊어지겠다고 나섰다.<br>그 후 벌어진 비극은 설명할 필요도 없으리라. 나가마사가 얼마나 비통하든, 그는 가문의 오명을 씻을 막중한 책임을 짊어졌기에 자신의 목숨을 내놓을 수는 없었다.<br>결국 그날 밤, 나가마사는 자신이 가장 아끼는 보도 「타타라 나가마사」를 꺼내 카츠라기를 일격에 베었다. 칼이 몸속 깊이 파고들어 마치 죽은 자의 몸을 일도양단할 듯했다….<br>…그들은 신을 믿는 자들이 아니었던가? 만약 아니라면 어째서 이런 고통을 겪어야 하지?<br>세상에 처음부터 신비한 인형 가부키모노라는 존재가 없었다면, 에셔의 행동도 달라지지 않았을까?<br>아주 작은 가능성이라도 타타라스나의 비극을 만회할 기회는 없을까?<br>이 세상의 다른 사람들은 전부 방법이 없겠지만, 「스카라무슈」는 달랐다. 그 순간 그는 깨달았다. 오직 그만이 시도할 수 있는 일이 있다는 걸.<br>그는 자신이 죽음을 두려워하지 않으니 용감하다 생각했다. 죽음은 인형에겐 사소한 위협에 불과했고, 심장이 있는 인간이나 두려워하는 것이었다.<br>동시에 그는 자신이 겁이 많다는 것도 알았고, 그래서 후회했다. 만약 지금처럼 사람을 조금만 덜 믿었다면… 그가 친구라 여겼던 자들도 이런 비참한 결말을 맞이하진 않지 않았을까?<br>배신자 또는 영웅, 신 또는 버려진 자. 그 모든 신분이 흐름에 빨려드는 순간 무로 돌아갔다.<br>정보의 흐름은 지독하게 고요했지만, 그는 귓속에서 피가 끓어오르고 뇌리에 굉음이 울리는 것만 같았다.<br>끌어안자, 파멸시키자!<br>인형은 버려진 겁쟁이였고, 가부키모노는 남에게 보호만 받는 쓸모없는 자였으며, 스카라무슈는 음모를 꾸미는 자였다. 그는 결국 신의 뜻을 등지고 세상의 격류를 거슬렀다.<br>하지만 그게 뭐 어쨌다고?<br>인간이 아닌 자의 손은 한때 열 손가락이 다 타버리는 것도 개의치 않고 뜨겁게 타오르는 용광로를 닫으려 했다.<br>그리고 이제 그 손은 미세한 가능성을 붙잡고, 오직 자신의 염원을 위해 진실을 비틀려 한다.<br>끌어안자, 머지않아 무로 돌아가버릴 몸으로!<br>파멸시키자, 꽃처럼, 깃털처럼, 아침 이슬처럼 무의미한 인생을!<br>안녕, 세상이여. 미래가 어떻게 되든, 나는 너와 작별을 고하리라",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
-                ]
-            },
-            {
-                "Title": "작은 인형",
-                "Content": "수메르에 머무르기로 한 후, 방랑자는 인형 만드는 방법을 들으러 귀금속 거리의 상인을 찾았다.<br>번화한 거리의 구석에서 온화한 백발의 노인이 그에게 옆에 앉으라며 손을 흔들었다. 그리고 그에게 천을 사용하는 방법과 원하는 모습으로 꿰매는 방법을 처음부터 천천히 알려주었다.<br>방랑자는 꽤 오랜 시간을 들여 그의 성격과는 전혀 맞지 않는 일에 매진했다. 조금 이상한 기분이 들었지만, 그는 그 느낌이 싫지 않았다.<br>아주 먼 옛날에도 그는 이런 식으로 많은 것을 배웠었다. 식기를 사용하는 법, 옷을 입는 법, 머리를 빗는 법….<br>작은 것부터 배워나가며 조금씩 「인간」이 되어 갔었다.<br>며칠 뒤, 그의 작품이 완성되었다. 그것은 흰옷을 입은 검은 머리의 인형으로, 허리춤엔 작은 리본이 달려있고, 눈가엔 우스꽝스러운 둥근 눈물방울이 달려있었다.<br>먼 옛날, 한 어린 친구가 방랑자의 옛 모습을 본떠 이 작은 인형을 만들어 준 적이 있다. 아쉽게도 방랑자가 이나즈마를 떠날 때 인형과 집을 함께 불태워버렸지만 말이다.<br>그로부터 오랜 세월이 지난 지금, 인형을 직접 만들어 손에 쥐자 더없이 익숙한 느낌이 번졌다.<br>인형은 아주 작고 부드러워서 마치 무방비한 어린아이 같았다. 소매에 넣어도 별로 자리를 차지하지 않았고, 모자에 넣으면 마치 여행의 길동무가 늘어나는 듯했다.<br>「이제부터 나와 함께 떠돌아다니는 거야.」<br>그는 작게 말하며 주머니에 소중히 인형을 넣었다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "순간, 방랑자는 바람의 소리를 들었다. 어디서 온 바람인지는 모르겠으나, 기이하게 방향을 꺾어 그를 맞이하고 있었다.<br>바람 속에서 그리운 옛 내음이 느껴졌다. 쇠망치, 금속, 화로, 그리고 흙먼지…<br>머나먼 꿈, 떠나간 행복, 생각할수록 불가사의했다. '그'라는 존재에게도 이렇게나 단순한 삶이 있었다니.<br>순간, 방랑자는 자신의 그림자를 엿보았다. 그것들은 전부 선명했고, 모두 진실된 자신이었다.<br>겁쟁이처럼 비겁했던, 낭패롭고 고통스럽고, 오만하면서도 가소로운… 그 모든 것들은 결국 하나로 연결됐다.<br>과거를 인정하는 건 실패를 인정하는 것. 그저 자신이 이룬 것도 가진 것도 없는 겁쟁이라는 걸 인정하는 것이었다.<br>하지만 그래야만 그는 족쇄를 벗어던지고 그 가련한 자신으로 돌아갈 수 있었다.<br>그때 비로소 깨달았다. 평화라는 아름다운 껍데기는 모두 헛것에 불과하단 걸. 진정한 자신은 줄곧 가슴 깊은 곳에 죽지 않고 살아있었다. 자신에게 선택권이 있는 한, 몇 번이라도 같은 길에 오를 것이었다.<br>그가 번개처럼 움직였던 찰나, 눈부신 빛이 칠엽 적조의 비밀주의 공격을 막아냈다. 그의 의지와 선택이 신의 눈길을 끈 것이다.<br>「신의 눈」이 강림했다. 빛과 어둠 사이로, 그 빛나는 물건은 미소를 담은 눈처럼 그에게 물었다. 그렇게 강렬한 염원을 가진 네가, 심장이 없다고 할 수 있을까?",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방",
-                    "「뒤집힌 기원」 스토리 클리어"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "내 이름? 세간에서 나는 여러 이름으로 불리지. 모두 다 일반인이 평생을 노력해도 얻을 수 없는 명성을 가진 이름이지만, 이제는 과거일 뿐이야.<br>네가 부르고 싶은 대로 불러도 좋아. 이 기회에 네 품격을 확인해보고 싶으니까, 실망시키지 마",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 바람",
-                "Content": "바람도 언젠간 막다른 곳에 막히듯이 세상에 순수한 자유란 없어",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 대화방식",
-                "Content": "내가 너무 쌀쌀맞다고? 난 사실을 있는 그대로 말할 뿐이야. 받아들이지 못하는 사람이 문제겠지",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 인사말",
-                "Content": "겉치레는 됐어. 억지로 대화를 이어 나가는 것도 우스꽝스러우니까",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "내 삿갓으로 비를 막고 싶다고? 뻔뻔하긴",
-                "Tips": []
-            },
-            {
-                "Title": "비가 그친 후…",
-                "Content": "햇빛 좀 봤다고 신나기는, 어린아이도 아니고",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "칫… 짜증 나네",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "비나 눈이나 다를 것도 없는데, 사람들은 눈을 더 좋아하는 걸 보면… 다 자기 팔자라는 게 있나 봐",
-                "Tips": []
-            },
-            {
-                "Title": "강풍이 불 때…",
-                "Content": "이 정도 바람은 너도 일으킬 수 있겠지?",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "「얼른 일어나. 해가 중천이야」… 라고 말하며 깨워줄 거라고 기대하는 건 아니겠지?",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "난 식사가 필요 없으니, 너랑 옆에 있는 쪼그만 것이나 같이 잘 챙겨 먹어. 내가 신경 쓰지 않게 말이야",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "드디어 시시한 하루가 끝나가네",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "내가 옆에 있으니까 잠이 안 오는 거야?",
-                "Tips": []
-            },
-            {
-                "Title": "{REALNAME[ID(1)]} 자신에 대해 · 인형",
-                "Content": "불살라진 인형은 재를 남기지. 그럼 잿더미에선 뭐가 태어날까…",
-                "Tips": []
-            },
-            {
-                "Title": "{REALNAME[ID(1)]} 자신에 대해 · 심장",
-                "Content": "그건 아무래도 상관없어. 내 것이 될 수 없는 것에 집착해봤자 시간 낭비일 뿐이니까. 지금 난 더 중요한 할 일이 있어",
+                "Title": "Character Story 3",
+                "Content": "After leaving Tatarasuna, the Kabukimono met a young child in a small house by the seaside somewhere in Inazuma.<br>The young boy was weak and sickly, and he lived in a rickety old place into which the rain leaked. Seeing his constantly mud-caked face through the gaps in the decrepit wooden door, the Kabukimono felt something twist in his heart, as if some ancient feeling was being re-awakened. And so, he stayed within that wooden house to care for that sick boy, bringing him melons, fruits, and water to drink, helping him to wipe the filth from his face.<br>Many days passed, and the child's parents did not return. It was only later that the Kabukimono learned that the parents were also workers from Tatarasuna, and they might have lived normal and happy lives, if not for husband and wife contracting some strange illness during their work, often coughing up blood as a result. That they had not returned indicated that they may have passed without any fanfare in some place out there.<br>The child's name was unimportant, for he had another identity: he was the Kabukimono's friend, and family besides. They talked about how they had been born and promised to continue to live together in that ramshackle hut. As proof of their friendship, the Kabukimono took the boy to Shakkei Pavilion to see the place where he had once lived.<br>The flaming maple leaves, the ancient latticed windows... All was as it had once been.<br>At that time, he believed that he would never return here... but he did not realize that the child could die in only one night. One night, barely enough time for the Kabukimono to go out and find some food or swipe some furniture that others no longer had any use for.<br>Though he had already witnessed much change, he never knew that another person's passing was something that could occur in such a brief moment, or that this moment could grant him nothing but pain.<br>After the shock, he felt incomparable fury. He was alone. Again. Was he not once more abandoned?<br>Again! Again! Again!<br>The boy's small body on the ground was curled up like a jumble of flower petals, a corner of it stained red with blood — red like the maple leaves... red like a blazing fire.<br>That night, a great flaming glow lit the seaside. The Kabukimono burned the wooden house, and finding himself an old straw hat from within it, left to begin his long journey.<br>He wandered everywhere, not knowing where to go, and though he would meet many more people along the way, he would never again regard any of them as his companions.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "우리에 대해 · 적수",
-                "Content": "우리가 서로 적대하던 시절을 아직도 마음에 담아두고 있다고? 오, 그래서 어쩔 건데? 천천히 생각해 봐. 난 급할 거 없으니까",
-                "Tips": []
-            },
-            {
-                "Title": "우리에 대해 · 동료",
-                "Content": "난 「정의」에 귀의하지는 않겠지만 은혜를 갚겠다는 약속은 꼭 지킬 거야.<br>그나저나 나와 함께한다면 곤란해질 텐데 괜찮겠어? 다른 사람들이 너를 죄인과 「결탁」하는 악당 취급해도 난 책임 안 진다",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Inversion of Genesis\""
-                ]
-            },
-            {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "「신의 주시」라는 건 상당히 불쾌하지만 쓸 수 있는 힘을 굳이 따지고 거를 필요는 없지. 넌 「바람 원소」에 깊은 의미가 담겨 있다고 생각한다고? 훗, 어째서 그렇게 생각하지? 신이란 제멋대로인 존재야. 내가 보여줬잖아",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
-                ]
-            },
-            {
-                "Title": "하고 싶은 이야기…",
-                "Content": "없어. 궁금한 게 있으면 물어봐도 좋아. 기분이 좋으면 알려줄게",
-                "Tips": []
-            },
-            {
-                "Title": "흥미있는 일…",
-                "Content": "저기 봐. 새는 깃털을 뽐내고 다람쥐는 도토리를 모으며 인간은 먹고살기 위해 온종일 일하지. 생각이 단순한 생물일수록 살기 편하다니까",
-                "Tips": []
-            },
-            {
-                "Title": "작은 쿠사나리 화신에 대해…",
-                "Content": "그녀는 이용 가치가 있다는 이유만으로 날 살려둔 건 아닐 거야. 현명하고 자비로운 마음 때문일 수도 있고, 아니면 내 고독한 그림자를 보고… 내가 악의적인 추측을 하고 있다고? 하, 당연하잖아! 난 착한 사람이 아니니까",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
-                ]
-            },
-            {
-                "Title": "라이덴 쇼군에 대해…",
-                "Content": "자신의 창조물을 나 몰라라 했으면서, 차마 간섭할 수 없었다고 미화했지…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「여왕」에 대해…",
-                "Content": "사람들은 그녀의 자애를 찬양하지만, 「사랑」도 「죄」가 될 수 있단 건 모르지. 보상 심리에 빠진다고 할까나?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「피에로」에 대해…",
-                "Content": "「피에로」가 켄리아의 유민이란 사실을 제외하면 나도 딱히 아는 게 없어. 제대로 된 대화를 해봤어야 알지. 하지만 나한테 바라는 건 있는지, 꽤 중요한 임무를 여러 번 맡기더라고. 「심연」으로 향하는 것도 그중 하나였어",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「카피타노」에 대해…",
-                "Content": "「강직하고 청렴한 『카피타노』」, 「정직하고 과감한 『카피타노』」, 「수많은 공을 세운 『카피타노』」…. 우인단에서 도는 말들을 얼마나 많이 들었는지 귀에 딱지가 앉을 지경이야. 하지만 절대적인 「올곧음」만큼 위험한 게 있을까? 더구나 「카피타노」는 절대적인 실력까지 갖추고 있지",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「도토레」에 대해…",
-                "Content": "안타깝게도 「도토레」가 작은 쿠사나리 화신의 말에 따라 수많은 조각을 소멸시키는 바람에, 그 자식을 한 조각씩 없애는 즐거움이 사라졌어",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
-                ]
-            },
-            {
-                "Title": "「콜롬비나」에 대해…",
-                "Content": "너라면 「언제나」 멍하며, 「뭘 하든」 무덤덤한 「콜롬비나」를 만나면 어떻게 할 거야? 난 일단 한번 싸워볼 거고, 넌… 착한 게 탈이니까 피하는 게 좋을 거야",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「아를레키노」에 대해…",
-                "Content": "「아를레키노」는 위선자야. 「우아」하고 「친절」하게 사람을 대하는 건 그들을 더 쉽게 「통제」하기 위함이지. 그녀의 광기를 마주한 사람들은 이미 다… 후~",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「풀치넬라」에 대해…",
-                "Content": "「풀치넬라」가 진심으로 아무런 대가 없이 자기 가족을 돌봐주고 있다고 생각하는 건 「타르탈리아」밖에 없어. 실제로 「풀치넬라」가 많이 도와주긴 했지만 그건 「네 가족은 내 손에 있다」는 경고나 다름없겠지?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「산드로네」에 대해…",
-                "Content": "「산드로네」는 연구에만 몰두하는 괴짜야. 하지만 그런 극단적인 행보에도 불구하고 만들어내는 건 쓰레기뿐이지. 집행관 서열도 나보다 한 단계 낮았고 말이야. 정말 불쌍한걸",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「판탈로네」에 대해…",
-                "Content": "그 서열 9위 말하는 거구나. 「판탈로네」는 「공정 거래」에 너무 집착한 나머지 신과 인간의 타고 난 불평등까지 뒤집어엎을 생각을 하고 있어. 뭐 평범한 인간이 과분한 망상을 하는 건 특이한 게 아니지. 「판탈로네」는 능력만큼이나 안목도 평범해서 「도토레」와 손잡고 있어. 흥, 결과는 안 봐도 뻔해",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「타르탈리아」에 대해…",
-                "Content": "머리가 나쁘면 몸이라도 좋아야 하는데 「타르탈리아」는 둘 다 엉망이야. 집행관 말석조차 과분해서 우인단의 수준을 떨어뜨리고 있지. 우인단을 나와서 정말 다행이야",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "「시뇨라」에 대해…",
-                "Content": "「시뇨라」의 재에는 아무것도 없지. 난 미래를 잃은 사람에게는 관심 없어",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "야에 미코에 대해…",
-                "Content": "입만 산 요괴야. 신의 총애를 등에 업고 인간을 위하는 척하면서 자신의 즐거움만을 좇고 있지",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "카에데하라 카즈하에 대해…",
-                "Content": "네가 말하는 카에데하라 가문의 후손은 혹시…. 뭐? 그 녀석도 바람 원소의 「신의 눈」을 가지고 있으며, 라이덴 쇼군의 검을 막아냈다고? 후후후… 하하하하하하하하!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
-                ]
-            },
-            {
-                "Title": "{REALNAME[ID(1)]}에 대해 알기 · 첫 번째",
-                "Content": "나에 대해 알고 싶어 할 줄이야. 하지만 알게 되면 귀찮은 일이 생길걸?",
-                "Tips": []
-            },
-            {
-                "Title": "{REALNAME[ID(1)]}에 대해 알기 · 두 번째",
-                "Content": "아, 과거를 청산하려고 날 찾아오는 사람이 많을 거야. 난 오는 사람 막지 않는 주의라 상관없어. 오히려 기대되는걸",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 3"
-                ]
-            },
-            {
-                "Title": "{REALNAME[ID(1)]}에 대해 알기 · 세 번째",
-                "Content": "신이 되면 쓸데없는 감정은 다 버릴 수 있을 줄 알았는데, 지금은 생각이 바뀌었어. 적어도 「분노」만큼은 참 편리한 도구인 것 같아. 어디서 비롯됐든 말이야.<br>세상에 화 한 번 안 낸 인간이 있다고? 놀랍군, 정말 성깔이 하나도 없는 걸까?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
-                ]
-            },
-            {
-                "Title": "{REALNAME[ID(1)]}에 대해 알기 · 네 번째",
-                "Content": "세계수에 들어간 순간, 난 차라리 내가 이 세상에 존재하지 않았으면 좋겠다는 생각을 했어.<br>그리고 세계수는 내 소원을 들어주었지. 하지만 내가 원하는 결과를 주진 않았어. 이 땅의 운명은 앞으로도 계속 이 땅을 밟고 살아가는 죄인을 농락할 거야",
+                "Title": "Character Story 4",
+                "Content": "The sixth of Snezhnaya's Fatui Harbingers is known as The Balladeer.<br>And yet this name was not his to own from the start. Indeed, they were yet separated by over a hundred years.<br>After leaving Inazuma, he forsook the name Kabukimono, reverting to his nameless state, and did not even consider taking another until The Jester found him.<br>In the end, such titles as \"puppet\" or \"Kabukimono\" were all given to him by mortals. And since he would no longer have them as companions, there was no point in using the names they gave him.<br>But The Jester proved most persuasive, and the puppet was intrigued by the frenzied banquet he spoke of, and so accompanied the man to Snezhnaya to serve in the Fatui.<br>A stranger named The Doctor would welcome him warmly in this frigid northern land, inviting the Wanderer to be the key reference material in his experiments — his grand research project.<br>Puppet-making techniques had their roots in Khaenri'ah, and his nature as a creation of the Electro Archon made him all the more special. The Doctor was fascinated by this field of study, and, using the Wanderer as a foundational blueprint, would perform research and experiments for several decades before finally attaining the techniques that would go on to form the basis for his Segments.<br>In return, The Doctor would unlock the seal on his body, causing his abilities to greatly increase, to the point where he was a match for the lower-ranked Harbingers.<br>But even so, he did not choose another name. His colleagues called him the \"puppet,\" and so he saw himself also — a puppet, unafraid of death and inexhaustible.<br>On the Tsaritsa's orders, he would lead a company to explore the Abyss, and there he spent much time. More than once he was wounded, then repaired by The Doctor, and thus he grew stronger, surviving to be wounded again by ever mightier foes.<br>Much later, he would bring the results of his exploration back to Snezhnaya, gaining the sixth seat in the process. His orders were also changed. Instead of exploring the Abyss, he was now to constantly be on standby, assisting the clandestine activities of the Fatui across the world.<br>And it was only then that he felt that that new name, \"The Balladeer,\" fit him.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "{REALNAME[ID(1)]}에 대해 알기 · 다섯 번째",
-                "Content": "너와 나 사이에 접점이 있는 건 사실이지만 언젠가는 다른 길을 걷게 될 거야. 그때 무슨 일이 생길지는, 때가 되면 알 수 있겠지?",
+                "Title": "Character Story 5",
+                "Content": "The many things that happened after that might even be called soul-stirring, but for the fact that few now remember them.<br>Only those who witnessed those events would keep them as legends in their hearts, and so they continue to quietly exist, as ancient songs lost to the world.<br>Within Irminsul, The Balladeer came into contact with the \"truth\" that Lesser Lord Kusanali had placed within the flow of information. This secret had been hidden within one of The Doctor's many hearts, and just as she claimed, this truth in first person contained all his remaining honesty.<br>And thus did The Balladeer come to know of past truths: Niwa, who had taught him how to live like an ordinary human and treated him like one, had not fled Tatarasuna to escape punishment as Escher had claimed. In fact, the true culprit had been Escher — no, The Doctor — all along. And as for the heart that had been placed within The Balladeer, it had been cut, still warm, from Niwa's breast.<br>This death had been nicely packaged within an incident at the forge, and such was Escher's silvered tongue that he all too quickly convinced everyone that this was due to the failings of the local overseer.<br>As the next person in charge, Mikoshi Nagamasa would have faced capital punishment if not for the intervention of his loyal samurai retainer, Katsuragi, who willingly took the burden of wrongdoing upon himself.<br>The tragedy that followed need not be elaborated upon. Nagamasa, unwilling as he was, had to wash the stain from the Mikoshi name, and could not allow himself to die here.<br>And so he brought forth his beloved blade, the Daitatara Nagamasa, and struck Katsuragi down in a single blow, the blade cutting so deep that it nearly split the slain man in twain...<br>...And had they not all believed in their god?<br>Why then, did they have to face such a calamity?<br>If the enigmatic puppet they called the Kabukimono had never existed, would Escher have done the same thing there?<br>Even if the chance were infinitesimal, could the tragedy of Tatarasuna have been salvaged?<br>Anyone anywhere else in this world would be able to do nothing about this, but not The Balladeer. He knew that he alone could attempt this one thing, here and now.<br>He believed himself bold, for he feared not death. Death was but a tiny threat to a puppet, and only humans with hearts knew horror.<br>He also knew himself to be craven, and for that he had remorse. If he had been then more like he was at present... if he had learned to be less trusting... Would those he had viewed as friends have met such a ruinous end?<br>Traitor, hero, god, discarded detritus — all these identities would cease to matter to one who leaped into the flux.<br>The information flow was a place of incomparable silence, and yet his blood roiled in his ears, and his mind roared.<br>Embrace oblivion!<br>The puppet was a discarded milksop, the Kabukimono unaccomplished and sheltered, and Scaramouche was a schemer — one who eventually went against divine decree, seeking to go against the tides of the world.<br>But what of it?<br>Once upon a time, these inhuman hands had shut a great blazing furnace without caring if his ten fingers were burned to a crisp.<br>Now, these hands grasped at the tiniest possibility, twisting the truth to fulfill his wish.<br>Yes, embrace it, embrace it with this form that shall be obliterated!<br>To ruin with this life, as worthless as flowers and feathers and the dawn dew!<br>Farewell, world! The future shall be what it will. Farewell nonetheless!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "{REALNAME[ID(1)]}의 취미…",
-                "Content": "취미? 그런 건 한가한 사람들한테나 있는 거잖아. 내가 그리 한가한 것 같아?",
+                "Title": "Tiny Doll",
+                "Content": "Having decided to stop by Sumeru, the Wanderer took some time off to visit Treasures Street and learn how to make toys from some of the merchants there.<br>In a corner of the bustling street, a kind-hearted old fellow with hair as white as snow invited him to sit by his side, teaching him how to use cloth and thread to sew that which he wanted to make step by step.<br>The Wanderer spent much time practicing, doing this thing that did not agree with his personality. Strange, perhaps, but he did not hate it.<br>He had done such things with great patience in times past, after all, learning things such as holding cutlery, wearing clothes, combing his hair...<br>Yes, he had learned to be a \"human\" from the little things up.<br>A few days later, his great work was complete — a little man with white clothes and black hair, a waistband tied using a butterfly knot, and a clear, round tear at the corner of his eye.<br>Indeed, back then, there was a young fellow who had made this doll in imitation of the Wanderer's past appearance. Shame, then, that he had burned both the doll and his old home to ashes when he left Inazuma.<br>Many years later, he would make one as well, and oh, how familiar that felt!<br>Small and soft as it was, it was akin to a defenseless babe. It took up little space in his sleeves, and if he kept it in his hat, it felt like having a travel companion.<br>\"From today, you shall wander together with me.\"<br>He said softly, placing it in his pocket.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "In that instant, the Wanderer could hear the wind's voice. He knew not whence it had come, only that it changed direction as if to greet him.<br>On it were scents old and nostalgic — the iron hammer, metals, the furnace, the dust of the earth...<br>Distant dreams, a prosperous past... Incredible though it might seem, even he once led such a simple life.<br>In that instant, he beheld his own reflections, each one vivid, each one real, each one him.<br>Cowering in fear, pathetic in his agony, arrogant yet laughable... And they all coalesced into one body.<br>To accept the past is to acknowledge its failings, to recognize that one is naught but a coward who has achieved nothing — who has nothing.<br>But only by doing so could he break free of his shackles and become, once again, that tragic person.<br>In that moment, he knew this: that the appearances of peace and beauty were but an illusion. The real him had never died, no, it lived on deep within his heart. As long as he still had a choice, he would tread the same course no matter how many times he did this over.<br>As he moved like lightning itself, a blazing light came between him and the Everlasting Lord of Arcane Wisdom, blocking its attack. His will and his choice had gained him the eye of the gods.<br>The Vision descended, and caught between bright light and darkness, the glittering ornament seemed almost like an eye on a smiling face, questioning him from afar: Can you, who have desires of such intensity, still be considered a being without a heart?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "You want me to introduce myself? I've gone by many names and titles during my journey. Although each one is more eminent than any ordinary mortal could imagine, they're all just water under the bridge to me now.<br>Call me whatever you like. Go ahead, let me see what you can come up with. Don't disappoint me.",
                 "Tips": []
             },
             {
-                "Title": "{REALNAME[ID(1)]}의 고민…",
-                "Content": "어떻게 해야 널 따돌리고 한바탕 날뛸 수 있을까…. 농담이야. 그걸 정말 믿냐?",
+                "Title": "Chat: The Wind",
+                "Content": "There's no such thing as pure freedom in this world. Even the wind cannot blow on forever.",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "차 있어? 쓸수록 좋아. 그래야 끝맛이 깊거든",
+                "Title": "Chat: Manner of Speech",
+                "Content": "You think I've got a sharp tongue? I just tell it like it is. If someone can't handle it, maybe that's their problem.",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "달짝지근한 음식은 이에 달라붙어서 싫어. 그런 건 너나 먹어",
+                "Title": "Chat: Exchanging Pleasantries",
+                "Content": "There's no need to exchange pleasantries. It's rather pathetic to force a conversation just to occupy silence.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "굼벵이도 구르는 재주는 있다더니 괜찮네",
+                "Title": "When It Rains",
+                "Content": "You want to use my hat as an umbrella? Hmph, the audacity to even make that request...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "나쁘지 않네. 적어도 먹을 순 있으니",
+                "Title": "After the Rain",
+                "Content": "You're so happy just to see the sun again? How childish.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "날 독살할 생각이야? 멍청하긴, 내가 어떤 존재인지 잊은 건 아니겠지?",
+                "Title": "When Thunder Strikes",
+                "Content": "Huh. How irritating.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "손 내밀어봐. …훗, 왜 긴장하는 거야. 높은 곳에서 공기나 쐬러 가자.<br>어때? 대단한 경치지? 감사는 귀찮으니까 됐어",
+                "Title": "When It Snows",
+                "Content": "Fundamentally speaking, there's little difference between snow and rain, yet people lavish praise only upon the former... Fate can be truly arbitrary.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "…애쓴 게 보이네",
+                "Title": "When the Wind Is Blowing",
+                "Content": "A simple breeze like this... Even you can conjure it, right?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "\"Rise and shine, sleepyhead, the sun's already in your eyes!\" ...Haha, don't tell me you actually thought I'd wake you up like that?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "I have no need for food. Save me the trouble and take care of yourself and that small thing floating next to you.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Finally, another boring day is drawing to a close.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "What, can't fall asleep with me around? Hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "About {REALNAME[ID(1)]}: Puppet",
+                "Content": "A puppet consumed by a raging fire will leave behind ashes. As for what will emerge from them...",
+                "Tips": []
+            },
+            {
+                "Title": "About {REALNAME[ID(1)]}: Heart",
+                "Content": "I'll leave that kind of thing to fate. Obsessing over something that's destined to be ever out of one's reach is just a waste of time. I have more important things to attend to at the moment.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "About Us: Rivals",
+                "Content": "So, you're still stewing over our run-ins from before? Huh. Well, what are you going to do about it? Take your time. I'm in no hurry.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Collaborators",
+                "Content": "I'll never be one of the good guys. I'm just here to pay my dues after what you've done for me.<br>But what about you? Shouldn't you come up with some excuse for our meetings? If one of your friends mistakes you for collaborating with the enemy, you're on your own.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Although the idea of \"divine favor\" makes me a little ill, I'm not going to be picky about a new source of power. You think there's some kind of meaning behind the element of Anemo? Hah, why did that thought even occur to you? The gods aren't guided by any kind of rationality or moral compass. Haven't I shown that to you already?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "I've got nothing. Ask me anything if you want. If a question is interesting enough, I may give you an answer.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Look. The birds are showing off their plumage, the squirrels are busy hoarding food, and humans are laboring for their livelihoods. Truly, simple animals don't need anything complicated to be fulfilled.",
+                "Tips": []
+            },
+            {
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "While I still had value as a pawn, she might have had other reasons to keep me alive. It's certainly possible that it was because she's wise or benevolent, or happened to see a hint of loneliness within me... You think I'm trying to think the worst of her? Hah, did you really expect anything else? In case you've forgotten, I'm no saint.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "She completely neglected her own creation, and to add insult to injury, she said it was because she \"couldn't bring herself to intervene\" in my fate...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Tsaritsa",
+                "Content": "Everyone praises her for her kindness and benevolence, but they forget that love is also a form of sin. What if she's just trying to compensate for something?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About The Jester",
+                "Content": "The Jester is a survivor of Khaenri'ah. Besides that singular fact, I know very little about him, and never had any kind of close association with him. He seems to want something from me, though. In the past, he assigned to me many important tasks, including a number of trips to the Abyss.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About The Captain",
+                "Content": "\"The ever-righteous Captain,\" \"the brave and fearless Captain,\" \"the nigh-invincible Captain\"... Even my mechanical ears demand maintenance after listening to so many compliments from the members of the Fatui. Don't you think that possessing absolute righteousness is actually a latent danger? And that's without taking his great personal strength into account.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About The Doctor",
+                "Content": "It's a pity that Lesser Lord Kusanali already forced him to erase so many of his segments. The joy I would have derived from slicing them apart one by one...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "About Damselette",
+                "Content": "Let me ask: what should you do if you were to encounter a \"damsel\" who is oblivious and innocent at any given time, and unconcerned and unfeeling in any given situation? If it were me, I could at least challenge her to a fight. But if it were you... with your conscience, I would stay away from her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About The Knave",
+                "Content": "A wolf in sheep's clothing. To exert a higher level of control over people, she puts on a graceful and cordial front. Most of those who have seen her true, crazy self... have gone poof.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About The Rooster",
+                "Content": "Only someone as dense as Childe would think The Rooster is looking after him and his family out of the goodness of his heart. Although the mayor has indeed done a number of things for their benefit, anyone with a brain would be able to tell that the underlying meaning is \"your entire family is in my hands.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Marionette",
+                "Content": "She has a terrible personality and cares for nothing outside of her own research. But even with that amount of dedication, she still produced a copious amount of garbage, and could only secure a ranking that's still one whole place beneath my own. How pitiful.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Regrator",
+                "Content": "Oh, the ninth-ranked guy. He's obsessed with the idea of \"fair exchange,\" to the point of wanting to overthrow the natural imbalance between gods and humans. But, I guess it's just how ordinary mortals are like — it's easy for them to come up with pointless delusions. Honestly, it's nothing worth writing home about, just like how there's also nothing impressive about his abilities or choice of partner. Hmph. Anyone who chooses to work closely with The Doctor is sure to meet a nasty end.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Childe",
+                "Content": "He's simple of mind and not that strong of body. Naming him to the lowest-ranked seat lowered the Harbingers' collective prestige. Thankfully, I'm no longer part of that group.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About The Fair Lady",
+                "Content": "Nothing remained in her ashes. I have no interest in those who have lost their future.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About Yae Miko",
+                "Content": "A smooth-talking youkai. Though she pretends to care about humans to gain the favor of her god, all she seeks are entertaining ways to pass her time.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About Kaedehara Kazuha",
+                "Content": "You speak of the descendant of the Kaedehara clan? Then isn't he... Wait, he also possesses an Anemo Vision? ...And even managed to take on the Raiden Shogun's Musou no Hitotachi? Hehe... Ahahahaha!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "More About {REALNAME[ID(1)]}: I",
+                "Content": "You want to learn more about me? How ridiculous. Don't you know that's only asking for trouble?",
+                "Tips": []
+            },
+            {
+                "Title": "More About {REALNAME[ID(1)]}: II",
+                "Content": "Oh, I'm well aware that many, many people will want to seek me out and settle the grudges they've built against me in my past life. Fine by me — come one, come all, I say. As a matter of fact, I'm somewhat looking forward to it.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About {REALNAME[ID(1)]}: III",
+                "Content": "I once thought that deification would allow me to get rid of all of my pointless emotions, but I've since abandoned that view. Anger, whether it be from others or myself, is too convenient and useful as a tool.<br>How can some people just never become angry? I find that impossible to even imagine. Do they just not have a single mean bone in their bodies?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "More About {REALNAME[ID(1)]}: IV",
+                "Content": "When I entered Irminsul, there was only one thought in my mind: I wish I'd never been born at all.<br>Irminsul responded to my wish, but didn't bring me the outcome I desired. The fate of this world hasn't changed a single bit when it comes to playing cruel tricks on its prisoners.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "More About {REALNAME[ID(1)]}: V",
+                "Content": "You and I have crossed paths in the past, but our journeys will eventually diverge. Who knows what will happen next? Let's just wait and see.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Inversion of Genesis\""
+                ]
+            },
+            {
+                "Title": "{REALNAME[ID(1)]}'s Hobbies",
+                "Content": "Hobbies? Those are for idle bodies who have the free time to think about such things. Do I look like I have any interest in distractions?",
+                "Tips": []
+            },
+            {
+                "Title": "{REALNAME[ID(1)]}'s Troubles",
+                "Content": "I'm trying to figure out a way to get rid of you so I can go commit atrocities. ...Wait, did you think I was being serious?",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "Do you have some tea? The more bitter, the better. It leaves the most fascinating aftertaste.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I'm no fan of Dango, or any other sticky sweets that make me feel like my teeth are fusing together. Keep them to yourself.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "It's okay. Guess this is one of the few things you're good at.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Not bad. You actually made something edible.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "You wanna poison me? Are you so dumb as to have forgotten that I'm not human?",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Give me your hand. Heh, there's no need to be nervous. I'm just taking you to a vantage point.<br>How is it? The scenery here should be quite breathtaking. There's no need to thank me — I see little point in it.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "...I can see the great deal of effort you put forth.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "바람이 불어오잖아…. 너 무슨 짓을 한 거야?",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "The wind is blowing this way... What did you do?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "나한테 힘을 주다니, 뒷감당할 자신은 있어? …알았어",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "You aren't worried about making me more powerful? ...Alright.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "네 힘이 되어줄 순 있지만 날 동료로 여기는 건 위험한 생각이야. 네가 마주하고 있는 게 무엇인지 다시 생각해 봐. 그래도 두렵지 않으면 내 뒤에 서도 좋아",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Although I can be of help to you, seeing me as an ally is still a dangerous endeavor. I hope you understand what you're doing. If you still insist on continuing down this path, then let me lead the way.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "바람이여!",
+                "Title": "Elemental Skill: I",
+                "Content": "The wind rises!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "속세를 내려볼지니!",
+                "Title": "Elemental Skill: II",
+                "Content": "Behold!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "분노의 바람!",
+                "Title": "Elemental Skill: III",
+                "Content": "Squall and fury!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "벌레 주제에 무엄하구나!",
+                "Title": "Elemental Burst: I",
+                "Content": "Unsightly insects!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "비천한 것!",
+                "Title": "Elemental Burst: II",
+                "Content": "Wretched vermin!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "더 크게 울부짖어라!",
+                "Title": "Elemental Burst: III",
+                "Content": "Cry louder!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 네 번째",
-                "Content": "고개를 숙여라!",
+                "Title": "Elemental Burst: IV",
+                "Content": "Bow your head!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 다섯 번째",
-                "Content": "네 주제를 파악하도록!",
+                "Title": "Elemental Burst: V",
+                "Content": "Know your place!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 여섯 번째",
-                "Content": "감히 나랑 눈을 마주쳐?",
+                "Title": "Elemental Burst: VI",
+                "Content": "You dare to gaze upon me!?",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 첫 번째",
-                "Content": "바람 질주!",
+                "Title": "Sprint Start: I",
+                "Content": "Surge forth!",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 두 번째",
-                "Content": "질풍을 따라!",
+                "Title": "Sprint Start: II",
+                "Content": "Upon the gale!",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 세 번째",
-                "Content": "…느려",
+                "Title": "Sprint Start: III",
+                "Content": "...Too slow.",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 네 번째",
-                "Content": "따라오라고 한 적 없어",
+                "Title": "Sprint Start: IV",
+                "Content": "Quit following me!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "쓸모없군",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Unnecessary.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "뭐? 이딴 게 좋다고?",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Hah, you even want this?",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "이딴 건 너나 갖고 놀아",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Take it and have fun.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "이 정도는 익숙해",
+                "Title": "Low HP: I",
+                "Content": "I'm used to this.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "형편없군",
+                "Title": "Low HP: II",
+                "Content": "Nothing worth mentioning.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "쓸모없기는!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Why are you even here?",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "애초에 너한테 기대도 안 했어",
+                "Title": "Ally at Low HP: II",
+                "Content": "Worthless as expected.",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "심연으로… 떨어지는구나…",
+                "Title": "Fallen: I",
+                "Content": "Falling... into the abyss...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "모든 게… 부질없군…",
+                "Title": "Fallen: II",
+                "Content": "Everything... was futile...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "죄업의 업보인가…",
+                "Title": "Fallen: III",
+                "Content": "The price... for my sins...",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "하찮군",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "That's far enough.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 두 번째",
-                "Content": "…시시하긴",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "...How amusing.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 세 번째",
-                "Content": "…죽고 싶어 환장했군",
+                "Title": "Heavy Hit Taken: III",
+                "Content": "...You're dead.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 네 번째",
-                "Content": "살려달라고 빌어봐라",
+                "Title": "Heavy Hit Taken: IV",
+                "Content": "I'll have you beg for mercy.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 다섯 번째",
-                "Content": "대가를 치르게 해주마",
+                "Title": "Heavy Hit Taken: V",
+                "Content": "Prepare yourself for punishment.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "날 부를 줄이야… 뭘 해줄까?",
+                "Title": "Joining Party: I",
+                "Content": "Huh... What do you want from me?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "제대로 된 용건이 있는 게 좋을 거야",
+                "Title": "Joining Party: II",
+                "Content": "This had better be important.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "내가 아니면 안 된다고? …그럼 뭐 어쩔 수 없지",
+                "Title": "Joining Party: III",
+                "Content": "Are you sure it has to be me? ...Fine, let's get this over with.",
                 "Tips": []
             }
         ]
@@ -553,8 +553,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "공허한 정적과 분노",
-                "Desc": "{REALNAME[ID(1)]}의 코스튬. 수행자의 일상복으로 삿갓은 방랑자에게 잠시 비를 피할 공간이 되어주지만, 마음속에 휘몰아치는 번개 폭풍 앞에서는 아무 소용이 없다",
+                "Name": "A Wrathful Void",
+                "Desc": "{REALNAME[ID(1)]}'s outfit. An ascetic's garb and hat can provide the wanderer some shelter from the rain, but they can do nothing to quell the winds and storms raging within.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -562,9 +562,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108479,
             "JD": 108357,
-            "Name": "<b>진미 오차즈케</b>",
-            "Eff": "파티 내 모든 캐릭터의 치유 보너스가 25% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "방랑자의 특제 요리. 씁쓸한 차향과 달콤한 쌀알이 혼연일체가 되어 한 번 먹으면 멈출 수 없는 맛을 탄생시켰다. 이런 엄청난 요리를 대체 어떻게 만들었을까? 그 생각을 읽었는지 방랑자는 낯빛을 흐렸다. 「뭘 봐? 다 먹었으면 가서 설거지나 해」",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Wanderer's specialty. The mildly bitter fragrance of tea and the refreshingly sweet aroma of rice are perfectly blended together, leaving you to wolf it down insatiably. How did he manage to cook something so extraordinary? Ah, your expression must have betrayed this thought to him, for his face suddenly turns grim: \"Have you finished yet? Stop gawking and go wash the dishes now.\"",
             "Recipe": {
                 "100095": 4,
                 "100092": 3,
@@ -573,8 +573,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>방랑자·떠도는 자의 노래</b>",
-            "Desc": "명함 스킨.<br>덧없는 세상은 과거를 숨기고, 싸락눈은 꽃과 함께 흐르네",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>In a world most transient does the past hide, and in the whims of flowing flowers does thin snow abide.",
             "Pic": "UI_NameCardPic_Wanderer_P"
         }
     }

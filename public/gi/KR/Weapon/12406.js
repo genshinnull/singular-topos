@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "일반 공격과 강공격 명중 후 50%의 확률로 작은 범위 내의 적에게 공격력 <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>420%</color> / <color style='color:#99FFFFFF'>480%</color> 의 추가 피해를 준다. 해당 효과는 15초마다 1번 발동한다"
+                    " "
                 ]
             }
         }

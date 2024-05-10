@@ -2064,14 +2064,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Прямое неприятие",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Выполняет до четырёх ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Blunt Refusal",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "93.519%",
                                     "101.131%",
@@ -2091,7 +2091,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "86.506%",
                                     "93.548%",
@@ -2111,7 +2111,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "34.886%×3",
                                     "37.725%×3",
@@ -2131,7 +2131,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "133.432%",
                                     "144.292%",
@@ -2151,7 +2151,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -2171,7 +2171,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Финальный урон заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -2191,47 +2191,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек."
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -2251,7 +2251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -2273,14 +2273,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Церемониальный залп кристалла",
-                        "Desc": "Когда персонаж отряда подбирает элементальный осколок, созданный реакцией Кристалл, Навия получает 1 уровень Кристальной шрапнели. Всего можно получить до 6 уровней. При каждом получении длительность уже имеющихся уровней Кристальной шрапнели сбрасывается.<br>Во время выстрела Навия расходует все уровни Кристальной шрапнели и раскрывает свой элегантный, но смертоносный зонт-пушку, выстреливая множеством Кристальных пуль Росулы, которые способны пронзать врагов, и наносит поражённым противникам <color style='color:#FFE699;'>Гео урон</color>.<br>При расходе 0/1/2/3 и более уровней Кристальной шрапнели выстреливается 5/7/9/11 Кристальных пуль Росулы соответственно. Чем больше Кристальных пуль Росулы попадут в одного и того же врага, тем больше урона будет нанесено. Если попадут все 11 пуль, будет нанесено 200% от изначального урона.<br>Кроме того, если расходуется более 3 уровней Кристальной шрапнели, каждый уровень после третьего дополнительно увеличивает урон этой атаки зонта-пушки на 15%.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания, непрерывно собирая элементальные осколки, созданные реакцией Кристалл. Когда долгое нажатие прекращается, выпускаются те же Кристальные пули Росулы, что и при быстром нажатии.<br><br>Исходное количество применений: 2.<br><br><color style='color:#FFD780;'>Архэ: Усия</color><br>Когда Навия ведёт стрельбу из зонта-пушки, периодически призывается Клинок бурных вод, который наносит <color style='color:#FFE699;'>Гео урон</color> усии.<br><br><i>«Держаться на должном расстоянии от тех, кого следует держать на расстоянии, означает следовать правилам этикета. Тем не менее способов делать это тоже немало...»</i>",
+                        "Name": "Ceremonial Crystalshot",
+                        "Desc": "When a character in the party obtains an Elemental Shard created from the Crystallize reaction, Navia will gain 1 Crystal Shrapnel stack. Navia can have up to 6 stacks of Crystal Shrapnel at once. Each time Crystal Shrapnel gain is triggered, the duration of the Crystal Shrapnel stacks you already have will be reset.<br>When she fires, Navia will consume all Crystal Shrapnel stacks and open her elegant yet lethal Gunbrella, firing multiple Rosula Shardshots that can penetrate opponents, dealing <color style='color:#FFE699;'>Geo DMG</color> to opponents hit.<br>When 0/1/2/3 or more stacks of Crystal Shrapnel are consumed, 5/7/9/11 Rosula Shardshots will be fired respectively. The more Rosula Shardshots that strike a single opponent, the greater the DMG dealt to them. When all 11 Rosula Shardshots strike, 200% of the original amount of DMG is dealt.<br>In addition, when more than 3 stacks of Crystal Shrapnel are consumed, every stack consumed beyond those 3 will increase the DMG dealt by this Gunbrella attack by an additional 15%.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode, continually collecting nearby Elemental Shards created by Crystallize reactions. When released, fire Rosula Shardshots with the same effect as when the skill is Tapped.<br><br>Two initial charges.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, when Navia fires her Gunbrella, a Surging Blade will be summoned, dealing Ousia-aligned <color style='color:#FFE699;'>Geo DMG</color>.<br><br><i>\"Maintaining the appropriate distance with those whom distance should be maintained is an essential part of etiquette. Naturally, there are also many ways to do this...\"</i>",
                         "Num": 2,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Navia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Базовый урон Кристальной пули Росулы",
+                                "Desc": "Rosula Shardshot Base DMG",
                                 "ParamLevelList": [
                                     "394.8%",
                                     "424.41%",
@@ -2300,27 +2300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Кристальной шрапнели",
+                                "Desc": "Crystal Shrapnel Duration",
                                 "ParamLevelList": [
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек.",
-                                    "300.0 сек."
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон Клинка бурных вод",
+                                "Desc": "Surging Blade DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -2340,56 +2340,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Интервал Клинка бурных вод",
+                                "Desc": "Surging Blade Interval",
                                 "ParamLevelList": [
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек."
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек."
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Словно приветствие чистого неба",
-                        "Desc": "По приказу главы Спина-ди-Росула призывается великолепный Салют золотой розы, который подвергает врагов впереди массированному пушечному обстрелу, наносит <color style='color:#FFE699;'>Гео урон по площади</color> и в течение некоторого времени после этого оказывает Огневую поддержку пушек, периодически нанося <color style='color:#FFE699;'>Гео урон</color> врагам поблизости.<br>Пушечные атаки, попадая по врагам, наделяют Навию 1 уровнем Кристальной шрапнели. Этот эффект может возникнуть один раз в 2,4 сек.<br><br><i>«Салют Спина-ди-Росула - предварительное празднование успешных переговоров, и производится он до их начала. Не поймите неправильно, это никакая не угроза».</i>",
+                        "Name": "As the Sunlit Sky's Singing Salute",
+                        "Desc": "On the orders of the President of the Spina di Rosula, call for a magnificent Rosula Dorata Salute. Unleashes a massive cannon bombardment on opponents in front of her, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> and providing Cannon Fire Support for a duration afterward, periodically dealing <color style='color:#FFE699;'>Geo DMG</color> to nearby opponents.<br>When cannon attacks hit opponents, Navia will gain 1 stack of Crystal Shrapnel. This effect can be triggered up to once every 2.4s.<br><br><i>\"The Spina di Rosula's salute is a preemptive celebration of the successful conclusion of our negotiations and is fired just before talks begin. Don't misunderstand, it isn't in any way, shape, or form some kind of threat.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Navia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "75.2%",
                                     "80.84%",
@@ -2409,7 +2409,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Огневой поддержки пушек",
+                                "Desc": "Cannon Fire Support DMG",
                                 "ParamLevelList": [
                                     "43.15%",
                                     "46.386%",
@@ -2429,47 +2429,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Огневой поддержки пушек",
+                                "Desc": "Cannon Fire Support Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2493,56 +2493,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Неизвестные каналы обращения",
-                        "Desc": "В течение 4 сек. после применения навыка <color style='color:#FFD780;'>Церемониальный залп кристалла</color> урон обычных атак, заряженных атак и атак в падении Навии конвертируется в <color style='color:#FFE699;'>Гео урон</color>, который не может быть отменён другими инфузиями. Кроме того, урон обычных атак, заряженных атак и атак в падении Навии повышается на 40%.",
+                        "Name": "Undisclosed Distribution Channels",
+                        "Desc": "For 4s after using <color style='color:#FFD780;'>Ceremonial Crystalshot</color>, the DMG dealt by Navia's Normal Attacks, Charged Attacks, and Plunging Attacks will be converted into <color style='color:#FFE699;'>Geo DMG</color> which cannot be overridden by other Elemental infusions, and the DMG dealt by Navia's Normal Attacks, Charged Attacks, and Plunging Attacks will be increased by 40%.",
                         "Icon": "UI_Talent_S_Navia_05"
                     },
                     {
-                        "Name": "Сеть взаимопомощи",
-                        "Desc": "За каждого персонажа <color style='color:#FF9999;'>Пиро</color>/<color style='color:#FFACFF;'>Электро</color>/<color style='color:#99FFFF;'>Крио</color>/<color style='color:#80C0FF;'>Гидро</color> в отряде сила атаки Навии увеличивается на 20%. Эффект складывается до 2 раз.",
+                        "Name": "Mutual Assistance Network",
+                        "Desc": "For each <color style='color:#FF9999;'>Pyro</color>/<color style='color:#FFACFF;'>Electro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#80C0FF;'>Hydro</color> party member, Navia gains 20% increased ATK. This effect can stack up to 2 times.",
                         "Icon": "UI_Talent_S_Navia_06"
                     },
                     {
-                        "Name": "Тщательно выполненная сделка",
-                        "Desc": "На 25% увеличивает награду экспедиций в Фонтейне длительностью 20 ч.",
+                        "Name": "Painstaking Transaction",
+                        "Desc": "Gains 25% more rewards when dispatched on a Fontaine Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Navia_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Правило расстояния для леди",
-                        "Desc": "При использовании навыка <color style='color:#FFD780;'>Церемониальный залп кристалла</color> за каждый израсходованный уровень Кристальной шрапнели Навия восстанавливает 3 ед. энергии и сокращает откат навыка <color style='color:#FFD780;'>Словно приветствие чистого неба</color> на 1 сек. Таким способом можно восстановить не более 9 ед. энергии и сократить откат навыка Словно приветствие чистого неба максимум на 3 сек.",
+                        "Name": "A Lady's Rules for Keeping a Courteous Distance",
+                        "Desc": "Each stack of Crystal Shrapnel consumed when Navia uses <color style='color:#FFD780;'>Ceremonial Crystalshot</color> will restore 3 Energy to her and decrease the CD of <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> by 1s. Up to 9 Energy can be gained this way, and the CD of \"As the Sunlit Sky's Singing Salute\" can be decreased by up to 3s.",
                         "Icon": "UI_Talent_S_Navia_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Стремление главнокомандующей к победе",
-                        "Desc": "Каждый израсходованный уровень Кристальной шрапнели увеличивает шанс крит. попадания активируемого <color style='color:#FFD780;'>Церемониального залпа кристалла</color> на 12%. Шанс крит. попадания таким способом можно повысить максимум на 36%.<br>Кроме того, при попадании навыка Церемониальный залп кристалла рядом с позицией поражённого врага нисходит 1 Огневая поддержка пушек навыка <color style='color:#FFD780;'>Словно приветствие чистого неба</color>. Каждое использование навыка Церемониальный залп кристалла может вызвать не более 1 Огневой поддержки пушек. Урон Огневой поддержки пушек, наносимый таким способом, считается уроном взрыва стихии.",
+                        "Name": "The President's Pursuit of Victory",
+                        "Desc": "Each stack of Crystal Shrapnel consumed will increase the CRIT Rate of this <color style='color:#FFD780;'>Ceremonial Crystalshot</color> instance by 12%. CRIT Rate can be increased by up to 36% in this way.<br>In addition, when Ceremonial Crystalshot hits an opponent, one Cannon Fire Support shot from <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> will strike near the location of the hit. Up to one instance of Cannon Fire Support can be triggered each time Ceremonial Crystalshot is used, and DMG dealt by said Cannon Fire Support this way is considered Elemental Burst DMG.",
                         "Icon": "UI_Talent_S_Navia_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Широкий кругозор управляющей",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Церемониальный залп кристалла</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Businesswoman's Broad Vision",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ceremonial Crystalshot</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Navia_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Поклявшиеся не сдаются",
-                        "Desc": "При попадании навыка <color style='color:#FFD780;'>Словно приветствие чистого неба</color> <color style='color:#FFE699;'>Гео сопротивление</color> поражённого противника снижается на 20% на 8 сек.",
+                        "Name": "The Oathsworn Never Capitulate",
+                        "Desc": "When <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> hits an opponent, that opponent's <color style='color:#FFE699;'>Geo RES</color> will be decreased by 20% for 8s.",
                         "Icon": "UI_Talent_S_Navia_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Непреклонность переговорщика",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Словно приветствие чистого неба</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Negotiator's Resolute Negotiations",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Navia_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Изящество ухищрений главы Спина-ди-Росула",
-                        "Desc": "Если при использовании навыка <color style='color:#FFD780;'>Церемониальный залп кристалла</color> расходуется более 3 уровней Кристальной шрапнели, то каждый уровень, расходуемый после первых трёх, повышает крит. урон текущего навыка Церемониальный залп кристалла на 45%. При этом все уровни, израсходованные после третьего, после использования навыка возвращаются Навии.",
+                        "Name": "The Flexible Finesse of the Spina's President",
+                        "Desc": "If more than 3 stacks of Crystal Shrapnel are consumed when using <color style='color:#FFD780;'>Ceremonial Crystalshot</color>, each stack consumed beyond the first 3 increases the CRIT DMG of that Ceremonial Crystalshot by 45%, and any stacks consumed beyond the first 3 are returned to Navia.",
                         "Icon": "UI_Talent_S_Navia_04"
                     }
                 ]

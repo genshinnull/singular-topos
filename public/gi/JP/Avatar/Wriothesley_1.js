@@ -36,14 +36,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · フロストコンビネーション",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>堅氷を拳に纏い、迅く強烈な<color style='color:#FFD780;'>リペルブロー</color>を繰り出す。最大5段の連続攻撃を行い、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>元素スキル「アイスファング · ラッシュ」を発動、またはダッシュした後の一定時間、通常攻撃の連撃段数がリセットされない。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、跳び上がりながら<color style='color:#FFD780;'>ヴォールティングアッパー</color>を繰り出して<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。",
+                        "Name": "Normal Attack: Forceful Fists of Frost",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Coalescing frost about his fist, Wriothesley will unleash powerful <color style='color:#FFD780;'>Repelling Fists</color>, performing up to 5 rapid attacks that deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br>Apart from this, Normal Attack combo count will not reset for a short time after using Icefang Rush or sprinting.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina to leap and unleash a <color style='color:#FFD780;'>Vaulting Fist</color>, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "53.36%",
                                     "57.703%",
@@ -63,7 +63,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "51.799%",
                                     "56.015%",
@@ -83,7 +83,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "67.223%",
                                     "72.694%",
@@ -103,7 +103,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "37.904%+37.904%",
                                     "40.989%+40.989%",
@@ -123,7 +123,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "90.742%",
                                     "98.128%",
@@ -143,7 +143,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "152.96%",
                                     "164.432%",
@@ -163,7 +163,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -183,7 +183,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -203,7 +203,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -225,103 +225,103 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "アイスファング · ラッシュ",
-                        "Desc": "呼吸、リズム、ステップを素早く整え、前方へと短距離のダッシュを行う。<color style='color:#FFD780;'>烈霜の懲戒</color>状態に入り、より激しい攻勢を仕掛ける。<br><br><color style='color:#FFD780;'>烈霜の懲戒</color><br> · リオセスリの中断耐性がアップする。<br> · HPが50%を超えている場合、<color style='color:#FFD780;'>「通常攻撃 · フロストコンビネーション」</color>のリペルブローが強化され、与えるダメージをアップする。リペルブローが命中すると、リオセスリは一定のHPを消費する。この効果は0.1秒毎に最大1回のみ発動。<br>この効果はリオセスリが退場する時に解除される。<br><br><i>「過去の懲罰には、もう決着がついている。未来の選択肢はまだこの手中に…」<br>「己の運命を一時の罪に呑まれたくなければ、今この瞬間を大事にしろ。」</i>",
+                        "Name": "Icefang Rush",
+                        "Desc": "Adjusting his breathing, rhythm, and pace, Wriothesley sprints forward a short distance, entering the <color style='color:#FFD780;'>Chilling Penalty</color> state and unleashing more powerful attacks than before.<br><br><color style='color:#FFD780;'>Chilling Penalty</color><br> · Increases Wriothesley's interruption resistance<br> · When his HP is above 50%, it will enhance the Repelling Fists of <color style='color:#FFD780;'>Normal Attack: Forceful Fists of Frost</color> and increase its DMG. When such an attack hits, it will consume a fixed amount of Wriothesley's HP. HP can be lost this way once every 0.1s.<br>This effect will be canceled should Wriothesley leave the field.<br><br><i>\"Past convictions are past. It is our future choices that we must grasp.\"<br>\"Defy your fate, or else this glutton be, to pay your fate's due, by the crime and thee.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Wriothesley_01",
                         "ParamDesc": [
                             {
-                                "Desc": "強化リペルブローのダメージ",
+                                "Desc": "Enhanced Repelling Fist DMG",
                                 "ParamLevelList": [
-                                    "143.169%通常攻撃ダメージ",
-                                    "145.755%通常攻撃ダメージ",
-                                    "148.339%通常攻撃ダメージ",
-                                    "151.7%通常攻撃ダメージ",
-                                    "154.285%通常攻撃ダメージ",
-                                    "156.87%通常攻撃ダメージ",
-                                    "160.231%通常攻撃ダメージ",
-                                    "163.591%通常攻撃ダメージ",
-                                    "166.952%通常攻撃ダメージ",
-                                    "170.312%通常攻撃ダメージ",
-                                    "173.672%通常攻撃ダメージ",
-                                    "177.033%通常攻撃ダメージ",
-                                    "180.394%通常攻撃ダメージ",
-                                    "183.754%通常攻撃ダメージ",
-                                    "187.115%通常攻撃ダメージ"
+                                    "143.169% Normal Attack DMG",
+                                    "145.755% Normal Attack DMG",
+                                    "148.339% Normal Attack DMG",
+                                    "151.7% Normal Attack DMG",
+                                    "154.285% Normal Attack DMG",
+                                    "156.87% Normal Attack DMG",
+                                    "160.231% Normal Attack DMG",
+                                    "163.591% Normal Attack DMG",
+                                    "166.952% Normal Attack DMG",
+                                    "170.312% Normal Attack DMG",
+                                    "173.672% Normal Attack DMG",
+                                    "177.033% Normal Attack DMG",
+                                    "180.394% Normal Attack DMG",
+                                    "183.754% Normal Attack DMG",
+                                    "187.115% Normal Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "HP消費",
+                                "Desc": "HP Cost",
                                 "ParamLevelList": [
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限",
-                                    "4.5%HP上限"
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒"
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "ガンメタル · ウルフバイト",
-                        "Desc": "ナックルを駆動させ、凍てつくストレートパンチを繰り出す。氷柱で前方の敵に攻撃を与え続け、複数回の<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>アルケー：ウーシア</color><br>氷柱による攻撃が終了した後、敵の位置に迸発の刃を召喚し、ウーシアを帯びた<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>メロピデ要塞の公爵でさえ、どうしようもないことがある——煩わしい文書の仕事、細かい管理の責務、あるいは…どうしても自分のナックルに、剥がしにくく可愛らしいステッカーを貼ろうとする小さな友人たちの執着心だ。</i>",
+                        "Name": "Darkgold Wolfbite",
+                        "Desc": "Activating his boxing gloves, Wriothesley strikes out with an icy straight, then uses Icicle Impact to cause multiple instances of <color style='color:#99FFFF;'>AoE Cryo DMG</color> in a frontal area.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>After Icicle Impact ends, a Surging Blade will descend upon the opponent's position, dealing Ousia-aligned <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>There are some things that even the Duke of the Fortress of Meropide can do little about — for example, complicated paperwork, the trivialities of a supervisor, or even... little kids pasting a whole host of cute but difficult-to-remove stickers on his boxing gloves.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Wriothesley_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "127.2%×5",
                                     "136.74%×5",
@@ -341,7 +341,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "迸発の刃のダメージ",
+                                "Desc": "Surging Blade DMG",
                                 "ParamLevelList": [
                                     "42.4%",
                                     "45.58%",
@@ -361,47 +361,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "迸発の刃のクールタイム",
+                                "Desc": "Surging Blade CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -425,56 +425,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "やがて公義は弁ぜらる",
-                        "Desc": "リオセスリのHPが60%未満の場合、「恩典の戒め」を獲得し、次の<color style='color:#FFD780;'>通常攻撃 · フロストコンビネーション</color>の重撃が誅罰 · ヴォールティングアッパーに強化される。誅罰 · ヴォールティングアッパー：スタミナを消費せず、与えるダメージ+50%。また、命中後にリオセスリのHPをHP上限の30%分回復する。<br>この方法で獲得できる「恩典の戒め」は、5秒毎に1回のみ。",
+                        "Name": "There Shall Be a Plea for Justice",
+                        "Desc": "When Wriothesley's HP is less than 60%, he will obtain a Gracious Rebuke. The next Charged Attack of his <color style='color:#FFD780;'>Normal Attack: Forceful Fists of Frost</color> will be enhanced to become Rebuke: Vaulting Fist. It will not consume Stamina, will deal 50% increased DMG, and after hitting will restore HP for Wriothesley equal to 30% of his Max HP.<br>You can gain a Gracious Rebuke this way once every 5s.",
                         "Icon": "UI_Talent_S_Wriothesley_05"
                     },
                     {
-                        "Name": "いずれ罪業は贖わる",
-                        "Desc": "リオセスリの現在HPが増減する時、リオセスリが<color style='color:#FFD780;'>アイスファング · ラッシュ</color>による烈霜の懲戒状態にある場合、「抵罪の赦免」効果を1層獲得する。この効果は最大5層まで重ね掛けでき、1層につきリオセスリの攻撃力+6%。",
+                        "Name": "There Shall Be a Reckoning for Sin",
+                        "Desc": "When Wriothesley's current HP increases or decreases, if he is in the Chilling Penalty state conferred by <color style='color:#FFD780;'>Icefang Rush</color>, Chilling Penalty will gain one stack of Prosecution Edict. Max 5 stacks. Each stack will increase Wriothesley's ATK by 6%.",
                         "Icon": "UI_Talent_S_Wriothesley_06"
                     },
                     {
-                        "Name": "公爵の恩赦",
-                        "Desc": "武器突破素材を合成する時、10%の確率でアイテムを2倍獲得する。",
+                        "Name": "The Duke's Grace",
+                        "Desc": "When Wriothesley crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "悪を為す者に恐れを",
-                        "Desc": "固有天賦「やがて公義は弁ぜらる」の「恩典の戒め」は以下のように変化する。<br>リオセスリのHPが60%未満、または<color style='color:#FFD780;'>アイスファング · ラッシュ</color>による烈霜の懲戒状態を継続中に、リペルブローの5段目が命中すると「恩典の戒め」を獲得する。「恩典の戒め」は2.5秒毎に1回のみ獲得可能。<br><br>また、誅罰 · ヴォールティングアッパーは以下のように強化される。<br> · ダメージアップ効果が200%になる。<br> · 命中した時に烈霜の懲戒状態だった場合、烈霜の懲戒状態が4秒延長される。烈霜の懲戒状態中、この方法による継続時間の延長は1回のみ。<br><br>固有天賦「やがて公義は弁ぜらる」を解放する必要がある。",
+                        "Name": "Terror for the Evildoers",
+                        "Desc": "The Gracious Rebuke from the Passive Talent \"There Shall Be a Plea for Justice\" is changed to this:<br>When Wriothesley's HP is less than 60% or while he is in the Chilling Penalty state caused by <color style='color:#FFD780;'>Icefang Rush</color>, when the fifth attack of Repelling Fists hits, it will create a Gracious Rebuke. 1 Gracious Rebuke effect can be obtained every 2.5s.<br><br>Additionally, Rebuke: Vaulting Fist will obtain the following enhancement:<br> · The DMG Bonus gained will be further increased to 200%.<br> · When it hits while Wriothesley is in the Chilling Penalty state, that state's duration is extended by 4s. 1 such extension can occur per 1 Chilling Penalty duration.<br><br>You must first unlock the Passive Talent \"There Shall Be a Plea for Justice.\"",
                         "Icon": "UI_Talent_S_Wriothesley_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "力に驕る者に鎖を",
-                        "Desc": "<color style='color:#FFD780;'>ガンメタル · ウルフバイト</color>の発動時、固有天賦「いずれ罪業は贖わる」による「抵罪の赦免」1層につき、与えるダメージ+40%。<br>固有天賦「いずれ罪業は贖わる」を解放する必要がある。",
+                        "Name": "Shackles for the Arrogant",
+                        "Desc": "When using <color style='color:#FFD780;'>Darkgold Wolfbite</color>, each Prosecution Edict stack from the Passive Talent \"There Shall Be a Reckoning for Sin\" will increase said ability's DMG dealt by 40%.<br>You must first unlock the Passive Talent \"There Shall Be a Reckoning for Sin.\"",
                         "Icon": "UI_Talent_S_Wriothesley_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "騙し盗る者に罰を",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃 · フロストコンビネーション</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Punishment for the Frauds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Forceful Fists of Frost</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wriothesley_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "苦に喘ぐ者に救いを",
-                        "Desc": "誅罰 · ヴォールティングアッパーの回復量が、リオセスリのHP上限の50%までアップする。固有天賦「やがて公義は弁ぜらる」を解放する必要がある。<br>さらに、リオセスリが治療効果を受けた時、それがHP上限を超える回復だった場合、リオセスリがフィールド上にいるかによって異なる効果を発動する。リオセスリがフィールド上にいる場合、リオセスリの攻撃速度+20%、継続時間4秒。待機中の場合、チーム内の自身キャラクター全員の攻撃速度+10%、継続時間6秒。この2種類の攻撃速度アップ効果は重ね掛けできない。",
+                        "Name": "Redemption for the Suffering",
+                        "Desc": "The HP restored to Wriothesley through Rebuke: Vaulting Fist will be increased to 50% of his Max HP. You must first unlock the Passive Talent \"There Shall Be a Plea for Justice.\"<br>Additionally, when Wriothesley is healed, if the amount of healing overflows, the following effects will occur depending on whether he is on the field or not. If he is on the field, his ATK SPD will be increased by 20% for 4s. If he is off-field, all of your own party members' ATK SPD will be increased by 10% for 6s. These two methods of increasing ATK SPD cannot stack.",
                         "Icon": "UI_Talent_S_Wriothesley_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "冤を蒙る者に赦しを",
-                        "Desc": "<color style='color:#FFD780;'>ガンメタル · ウルフバイト</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Mercy for the Wronged",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Darkgold Wolfbite</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wriothesley_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "罪の無い者に慰めを",
-                        "Desc": "誅罰 · ヴォールティングアッパーの会心率+10%、会心ダメージ+80%。また、発動時に氷柱を生成し、誅罰 · ヴォールティングアッパー100%分の<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。このダメージは重撃ダメージと見なされる。<br>固有天賦「やがて公義は弁ぜらる」を解放する必要がある。",
+                        "Name": "Esteem for the Innocent",
+                        "Desc": "The CRIT Rate of Rebuke: Vaulting Fist will be increased by 10%, and its CRIT DMG by 80%. When unleashed, it will also create an additional icicle that deals 100% of Rebuke: Vaulting Fist's Base DMG as <color style='color:#99FFFF;'>Cryo DMG</color>. DMG dealt this way is regarded as Charged Attack DMG.<br>You must first unlock the Passive Talent \"There Shall Be a Plea for Justice.\"",
                         "Icon": "UI_Talent_S_Wriothesley_04"
                     }
                 ]

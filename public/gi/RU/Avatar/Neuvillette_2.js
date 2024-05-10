@@ -4,497 +4,497 @@ var _AvatarFetterConfig_ = {
     "87": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Нёвиллет очень одинок. Среди пытавшихся с ним сблизиться жителей Фонтейна все без исключения получали вежливый отказ. По сей день никто не знает даже его имени, поскольку он всегда и всем рекомендует обращаться к нему по фамилии. Он считает, что тесные личные связи могут вызвать сомнения в справедливости его суждений, а он должен быть символом абсолютной беспристрастности. Конечно, некоторых так просто не отвадишь. Они могут сказать: «Да ладно, месье Нёвиллет, не все ведь предстают перед судом, да и вы не вечно будете сидеть в кресле юдекса». Так ли это на самом деле? Если Нёвиллет и знает ответ, он его не раскроет. Может пройти бессчётное время, но однажды речные потоки выйдут из берегов. Все фонтейнцы до единого виновны, и однажды на них обрушатся возмездие и погибель - это не метафора и не фигура речи. Но об этом Нёвиллет никому не может рассказать. Он и в самом деле очень одинок.",
+                "Title": "Character Details",
+                "Content": "Neuvillette is a solitary person.<br>Fontainians who have tried to get close to him have, without exception, been politely rejected. To this day, no one even knows his first name, since he has always asked that he be referred to by his last name.<br>He believes that close personal ties will lead to suspicions about the justness of one's judgments, while he must remain a symbol of absolute justice.<br>Of course, there will always be people who just won't give up. They will say, \"Come now, Monsieur Neuvillette. Not everyone will stand trial, nor will you always have to remain in the judge's seat.\"<br>But is that really the case? If there is an answer in his heart, Neuvillette will not reveal it.<br>Given enough time, every river will overflow and flood. Every last Fontainian is guilty, with judgment and doom certain to one day fall upon them — this is neither metaphor nor rhetoric.<br>Yet, Neuvillette can share this fact with no one.<br>Truly, he is a lonesome person.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "У Нёвиллета нет личных пристрастий. Любопытствующие представители общественности и журналисты любят разыскивать его в разных уголках Фонтейна, когда он спускается со своего кресла верховного судьи, - появляется ли он в качестве особого гостя на разных представлениях, стоит ли омываемый дождями на берегу под тёмным небом, или прячется в тени от послеполуденного солнца. Одно время люди считали его демоном, существующим лишь для того, чтобы судить других. Нёвиллет был вынужден дать пояснения, суть которых сводилась к следующему: «Я горжусь своими обязанностями судьи и свидетеля, но не являюсь таким уж поклонником судебных процессов. Юдекс - это всего лишь одна из сторон моей личности и один из этапов моей жизни». После этого объяснения часть слухов поутихла, зато появились новые: «Шокирующие новости! Нёвиллет заявляет: должность юдекса для него только трамплин. Идёт ли речь о карьере, или его амбиции простираются ещё дальше?» В этот раз Нёвиллет не стал обращать на слухи внимания... Может, они были истинны, и он не стал исправлять их из принципа? Кто знает? Нёвиллет не большой любитель вина и Фонты, более того, ни одно изысканное блюдо ни разу не заслужило его похвалы. Из-за этого люди стали подозревать, что он попросту не различает вкусы. В ответ Нёвиллет организовал салонную дегустацию воды, на которой ошеломил всех разнообразием вкусов воды из разных регионов и собственной взыскательностью. Конечно, никто не знает, насколько он при этом был искренним. Всё-таки Нёвиллет славится отсутствием личных пристрастий.",
+                "Title": "Character Story 1",
+                "Content": "Neuvillette is not known for his personal desires.<br>Curious members of the public and journalists are wont to seek high and low for him all across Fontaine when he is not sitting in the Chief Justice's seat of judgment. He may sit at a seat for specially invited guests during performances, appear by the shore when the skies are just on the cusp of weeping, or be standing within the shadows cast by the afternoon sun.<br>There was once a time when all believed that he was some kind of demon who existed solely to preside over trials and judge, forcing him to clarify that... Well, the gist of it was \"to bear witness and judge is my great honor, but I am not a trial aficionado. Iudex is simply one of the hats I wear, and my time as a judge is but one phase of my life.\"<br>This successful clarification led him out of the frying pan, and into the fire, as they say, with still more troublesome rumors emerging — \"Shocking News! Neuvillette Claims 'Iudex' to be 'Springboard' Post! Unspeakable Plans Next; Where Will His Ambition End?\"<br>As for the new rumors, Neuvillette paid them no heed. Perhaps they were, in fact, right on the Mora, and he simply did not correct them out of principle? No one knows.<br>Neuvillette is also not much of a drinker, nor does he like Fonta — indeed, he has never even been known to have given any sincere praise to the local chefs' most renowned dishes. This has led people to suspect that his lack of consumptive desire might come down to him simply not having a sense of taste.<br>His response was to organize a water-tasting salon party, at which all were gobsmacked by the wide variety of flavors water from different regions could possess and floored by the Iudex's most refined tastes. Of course, the amount of authenticity present in such interactions cannot be known.<br>But whatever the case, Neuvillette really is devoid of selfish want.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Нёвиллет справедлив. Если бы не это, он никогда бы не занял пост юдекса. Детям может показаться, что вся работа человека в судейском кресле сводится к тому, чтобы, надев парик, поддерживать порядок во время слушаний и озвучивать решения Оратрис. На самом же деле юдекс должен в частном порядке решать множество административных дел, чтобы система правосудия работала, как должно. По традиции, юдекс в Фонтейне также может лично исполнять закон и инициировать расследования. Когда-то это было сделано, чтобы облегчить исполнение закона во времена беспорядков. После развития правовой системы это установление, скорее отражающее дух первопроходцев, чем верность духу законности, сохраняется лишь символически. Если юдекс лично ведёт расследование или выступает в роли обвинителя, он должен взять самоотвод как судья и попросить кого-то другого занять его место. В тех немногих случаях, когда Нёвиллет лично расследовал дела, он неукоснительно следовал этому правилу. Однако следует отметить, что уже очень долгое время Нёвиллет является единственным юдексом Фонтейна - люди даже предполагают, что своим долголетием он обязан благосклонности богов. Хорошо, что он так справедлив, иначе этот большой срок исполнения обязанностей непременно создал бы проблемы. Что же до того, что именно он собой представляет - чьего-то фамильяра или загадочное порождение Гидро - люди строят немало догадок, но Нёвиллет никогда не комментирует ни одну из них и ни одной не отдаёт предпочтения. Всё же он непревзойдённо справедлив.",
+                "Title": "Character Story 2",
+                "Content": "Neuvillette is a just person.<br>If not for that quality, he probably would not have been qualified to serve as the Iudex in the first place.<br>To the children, the job of the man in the judge's seat is nothing more than wearing a wig, maintaining order in the court, and being the Oratrice's messenger pigeon. In truth, however, there are many administrative affairs that he must handle in private to keep the justice system up and running.<br>Due to certain historical and traditional legacies in Fontaine, the Iudex also has the right to prosecute, as well as the power to enforce the law in person. This was originally intended to make it easier to maintain law and order during chaotic times, but as the system became further refined, this rule, which represented the spirit of the pioneer far more than that of the law, became maintained only symbolically. When the Iudex investigates a case or serves as the prosecutor, they must recuse themselves as judge, and have someone else take the seat. And in the few instances where he has personally investigated cases, Neuvillette has unerringly followed this rule.<br>One thing to note is that he has been the only Iudex in the land for a very long time, so much so that people often speculate that he must have been given an unimaginably long life due to divine favor. As such, it is well that he is nothing if not fair-minded, or such an extensive term would surely lead to problems someday.<br>As to what he is precisely — a familiar of the Hydro Archon, or a mysterious Hydro elemental creature, perhaps — there are a great many opinions, though Neuvillette has never once commented on such talk.<br>Indeed, he is a person most impartial.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "В силу разных причин в законах Фонтейна есть немало странных пунктов. Нёвиллет не остался в стороне, включив в их число следующую статью: «по отношению к мелюзинам следует использовать местоимение \"она\", а не \"оно\"». На первый взгляд закон кажется странным, но если вдуматься, в нём есть смысл. Мелюзины сейчас украшают собой самые разные области жизни в Фонтейне, и в борьбе за их права указание использовать правильные местоимения даёт ясный сигнал. Фонтейнцы заметили, что Нёвиллет относится к мелюзинам куда мягче, чем к людям. Они решили, что подавляемая им доброта нашла выход в форме отцовской любви к этим созданиям. Это предположение может показаться разумным на первый взгляд, но для тех, кто хорошо знает Нёвиллета, оно выглядит довольно странным. Нёвиллет - Дракон воды. Он определённо считает мелюзин своими фамильярами и сородичами - новым, более совершенным видом вишапов. Но ведь в то же время он - сотрясатель нынешнего мирового порядка, несущий кару богам, враг человечества. Зачем же ему бороться за обретение мелюзинами равных прав с людьми? Подобный вопрос могли задать ему только вы. И он ответил: «Просто мелюзинам больше нравится жить с людьми. Тут уж ничего не поделать».",
+                "Title": "Character Story 3",
+                "Content": "Due to a variety of reasons, Fontaine's legal codices retain all manner of odd articles from days past. Neuvillette himself contributed this clause: \"A Melusine shall be addressed as 'she,' rather than 'it,' for they are people too.\"<br>This might look strange on its face, but the more one considers it, the more it makes sense. After all, Melusines have been found all over Fontaine since near-modern times, and fighting for equal rights for them beginning with terms of address sent a powerful signal.<br>Indeed, Fontainians have noticed that Neuvillette displays different amounts of warmth toward Melusines and humans. Most regard this as the understated goodness in his heart having found an outlet, becoming the love of a father.<br>Oddly enough, this one only gets stranger the more one knows about Neuvillette.<br>For he is the Hydro Dragon, and in this capacity, he regards Melusines as dependents and successors, and also as the finest example of a new sort of Hydro Vishap species. Yet he is also the destroyer of the present order, the one who shall judge all gods, and the foe of humanity. So why, then, did he secure human rights for the Melusines?<br>You alone could ask him this question, and this was his reply: \"It wasn't up to me. Melusines simply prefer being around humans, that's all.\"",
                 "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Маскарад виновных»"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "История персонажа 4",
-                "Content": "Нёвиллет больше любит дождливую погоду, чем солнечную. Влажный воздух даёт ему вдохнуть полной грудью. Но он долго не мок как следует под дождём. Словно бы с тех пор, как он решил соединить судьбу с Фонтейном, Нёвиллет выбрал для себя маску обычного человека, скрупулёзно следующего правилам. А обычные люди не выходят под дождь без зонта, давая дождевым струям вольно сбегать по мокрым волосам. Стоит заметить, что юдекс - его естественная роль, Дракон воды - истинная природа, и только «обычный человек» всего лишь маска. Из-за одиночества и стыда люди создали карающих божеств, из-за жадности и стыда - божеств-спасителей. В отсутствие божества эти ожидания легли на Нёвиллета. После вынесения человечеству оправдательного приговора он вернулся к своим естественным манерам. Теперь он наконец-то мог выйти под дождь и как следует промокнуть. И Нёвиллет и правда воплотил это в жизнь. Стоя под дождём, он спокойно глядел вдаль, вспоминая давний день, когда он получил письмо. Простое письмо. Неизвестно как оно было отправлено прямо Нёвиллету в руки. Строка получателя была оставлена пустой, в тексте же автор прямо обращался «к тебе». Тебе особенному, тебе, ни на кого не похожему. Нёвиллет не был против этого, но и не соглашался. Ему смутно казалось, что власти предержащие этого мира не вправе выносить о нём подобные суждения. Он знал, что письмо пришло от Архонта Фокалорс. Она приглашала его посмотреть Фонтейн и утверждала: «В зрительном зале величайшего театра я оставлю для тебя место с наилучшим обзором». Позднее Нёвиллет и правда получил это место. В переднем ряду оперного театра «Эпиклез» на острове Эриний. Оттуда он смог полюбоваться на самые разные представления. Как и обещала Фокалорс, у него был отличный обзор. Дальнейшие события не получили широкой огласки, и люди, кажется, толком не поняли, что именно обозначает крушение трона Архонта и возвращение силы Гидро её изначальному владельцу. А уж помилование - и почему оно вообще понадобилось - история ещё более грандиозная и ещё более запутанная. Как бы то ни было, занавес пал. Закончилась величайшая в истории Фонтейна пьеса. Закончилась ли? К этому моменту Нёвиллету стало ясно, что в письме Фокалорс речь шла не просто о кресле в театре. Фокалорс, или же Фурина, уступив ему место среди зрителей, в одиночку вышла на сцену, став главным персонажем пьесы. Но число мест предустановлено заранее, и если кто-то занимает место, другой должен его покинуть. То письмо оказалось приглашением на сотни лет вперёд. Как ты чувствуешь себя среди зрителей-людей, о Дракон воды? Нравятся ли тебе человеческие драмы?",
+                "Title": "Character Story 4",
+                "Content": "Neuvillette has always favored rainy days over sunny ones, as the moisture-laden air helps him relax. However, it has been a long time since he last delighted in standing under the rain.<br>It seems that from the time he chose to walk alongside Fontaine, he began to play the role of a strictly law-abiding normal person. Of course, normal people would not walk through the rain without an umbrella, allowing the rain to drench their hair.<br>It is worth mentioning that the role of Chief Justice is as much his true self as the Hydro Dragon is his essence. Only the role of \"normal human\" is one he must play.<br>It was in their solitude and guilt that humans invented a god to judge them, and in their greed and guilt that they created a god to save them. And with that god no longer present, it falls to Neuvillette to fulfill such expectations.<br>He has pardoned humanity, and has regained his original form.<br>Now, he can finally walk in the rain and enjoy it.<br>Indeed, he did do exactly this, and standing in the rain, he gazed into the distance, reminiscing about that day, so long ago, when he had received that letter.<br>Yes, a letter had found its way to him by some unknown means. The name of the recipient had been left blank, with the text only addressing him bluntly as \"you.\"<br>A special you. A unique you. Neuvillette was not opposed to such a manner, but neither did he approve of it. He felt, vaguely, that the powers-that-be of the present world had no real right to judge him so.<br>He knew that this letter had been written by the Archon Focalors, who was inviting him to come and see Fontaine, claiming \"I shall leave you a seat with the best view in the greatest theater.\"<br>Later, he would indeed come to receive that very seat — in the middle of the front row of the Opera Epiclese on the island known as Erinnyes. He would watch all manner of performances there, and the view was indeed excellent, just as Focalors had claimed.<br>What happened later was not made public knowledge. In all likelihood, the people had no way of understanding what it meant that the throne was shattered, or how the power of water was fully restored to its original owner. As to their being pardoned, and why they had to be forgiven in the first place, that was an even broader and more complex tale.<br>And thus did the curtain fall — Fontaine witnessed a happy ending to the greatest drama in history.<br>Or was it? A happy ending, that is. It was then that Neuvillette understood that the \"seat\" mentioned in the letter was not merely a chair in an opera house.<br>Focalors — or Furina, he should say — had given up her seat in the audience, come onstage alone, and become the heroine of the drama.<br>There were only ever a fixed number of seats, and for one to sit down, was for another to depart. That letter had been an invitation, issued several centuries in advance.<br>Well, Hydro Dragon? How do you feel about becoming a member of the human audience?<br>Are you enjoying this human drama?",
                 "Tips": [
-                    "Уровень дружбы 5",
-                    "Завершите главу «Маскарад виновных»"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "История персонажа 5",
-                "Content": "Столь великому созданию, как он, не требовалось сияние освещающего его «созвездия судьбы». Ведь «судьба» - это всего лишь игра, в которую управители мира играют с живыми существами. Он же вернул себе одну седьмую часть власти над миром, трон и титул совершенного дракона. Он стал независим от мира людей, и с точки зрения здравого смысла ему больше не требовалось участвовать в играх «судьбы». Он видел, как на небосводе «судьбы» светила переплетаются, образуя сложный и хрупкий мир. Изначально его не волновало, что приукрашенные словесами о божественном порядке нити, на которых подвешены эти марионетки, однажды поглотит пламя. Вот только, как выяснилось, цветистые слова способны убедить и его. «Просто понаблюдай за жителями Фонтейна. Они ведь тоже родились из вод Первозданного моря, а значит, относятся к исконным жителям этой планеты, о которых ты должен заботиться». Он ни за что бы не признал этого, но его заворожили картины людских печалей и радостей. В оправдание он сказал бы, что и людей завораживает зрелище ряби, расходящейся по поверхности воды от капель дождя. Он пояснил бы: владыка Нибелунг был неправ - только объединившись, живое может дать отпор беспросветному небытию. В конце концов он стал частью узора «судьбы». Небо отвело ему особое почётное место на своём своде - предназначенное лишь для управителей и равных соперников мира, его собственное отражение. Вот только почему его созвездие - огромный дракон-левиафан, ведь он с рождения имеет облик человека? Возможно, дело тут совсем не в судьбах мира: в роли Нёвиллета мелюзины (особенно Сиджвин) нередко атакуют его, открыв колонку гороскопов в «Паровой птице» или сумерские астрологические справочники. Не может ведь Нёвиллет сказать им, что у него нет созвездия или же что его созвездие называется «Нёвиллет»?",
+                "Title": "Character Story 5",
+                "Content": "One as great as he should have no need for a constellation to shine over him. After all, \"fate\" is merely the manner in which the present ruler of this world plays with living beings.<br>Now that he has obtained one part of seven of the authority over the mortal realm, and reforged the throne and title of a \"Fully Fledged Dragon,\" he is one strong enough to equal and rival \"the human realm,\" and logic would dictate that he need not subscribe to this system known as \"fate.\"<br>He can see, in the skies of destiny, how many stars contend with one another, creating a complicated, fragile world. He did not initially care much about such, for the puppet strings glossed as \"divine rules\" would one day be burned away by the fires of judgment. But he too was taken in by certain pleasing rhetoric.<br>\"In that case, why don't you just watch over the Fontainians? They were born from the Primordial Sea, after all. That makes them part of this planet's native life, too, and a form of life that requires your care.\"<br>He would never admit that he himself had become quite fascinated with the joys and sorrows of humanity. Was it not so, he would argue, that humans find their gaze stolen by the ripples from falling raindrops in puddles? And could it not be, he would explain, that King Nibelung had been wrong, and that the black void could only be opposed if all life were to band together as one?<br>Thus did he, in the end, come into his own \"fate.\" The skies had left a special, ennobled place for him, one reserved for the overseers and those who could defy the world itself — that of his own reflection.<br>—Of course, he was born in the form of a human. But why, then, is his constellation the image of the great leviathan? Well, this leads us to a more mundane explanation for the situation, one quite separate from grave matters of the world's fate:<br>As the one named \"Neuvillette,\" he would often be roped by Melusines (especially Sigewinne) into a bit of astrology via The Steambird's constellation columns or astrology guides from Sumeru. Would it really do, at that point, to tell them that he \"didn't have a constellation\" or that his own constellation was just \"Neuvillette\"?",
                 "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Маскарад виновных»"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "Фонтейнская присказка",
-                "Content": "«Гидро дракон, Гидро дракон, не плачь!» Никто не знает, кто и когда придумал эту детскую кричалку, но она легко распространилась по всему Фонтейну. Нёвиллет и сам был весьма этим озадачен. Хотя он провёл немало времени с фонтейнцами, он всё ещё не мог понять, как люди относятся к нему настоящему - Дракону воды. Гидро дракон не только властвовал над водной стихией, когда-то он был властелином изначального моря. До появления пришедших извне форм жизни всё живое на планете брало начало из этого моря. Последующие поколения людей не зря назвали эту сокровенную акваторию «Первозданным морем». Гидро дракон же был фактически первым «богом жизни» на планете. Разумеется, Нёвиллету это известно так же достоверно, как то, что все реки рано или поздно впадают в море. Может, для людей вода Первозданного моря и не имеет особого значения, но Нёвиллет в состоянии различить каждую каплю содержащихся в ней мельчайших воспоминаний. Он всё ещё помнит, как явившийся извне узурпатор назначил собственное божество жизни управлять всем живым. Он помнит, как тиран создал «её», чтобы подавить изначальную жизненную силу планеты. И конечно, Нёвиллет знает, как «она» совершила тот первородный грех... Дойдя до этой мысли в своих размышлениях, Нёвиллет решил, что автор кричалки и фонтейнцы в целом ничего не понимают про Дракона воды, раз полагают, будто бы он способен плакать. За кого они принимают Гидро дракона - за добряка, скорбящего равно о людях и небесах?",
+                "Title": "A Fontainian Nursery Rhyme",
+                "Content": "\"Hydro Dragon, Hydro Dragon, don't cry.\"<br>No one knows who composed this children's song, or when, but it has organically spread throughout Fontaine all the same. Neuvillette has been somewhat perplexed by this. No matter how much time he has spent with Fontainians or how much they've been through together, he still cannot quite put a finger on how people view the real him — or that is to say, the Hydro Dragon.<br>In addition to commanding the power of Hydro, the Hydro Dragon also had mastery over the sea that was the source of life. Before any outside life forms were ever created, all life on this planet traced its origins to the Primordial Sea. Indeed, those placid waters were worthy of the title of \"birthing waters\" or \"amniotic fluid\" given by those who came after. And the Hydro Dragon could, in turn, be regarded as this planet's original \"God of Life.\"<br>Neuvillette knows all this, of course, just like he knows that all rivers meet again in the great ocean. These birthing waters might not be of any special importance to humans, but for Neuvillette, he can differentiate every drop, every minute memory. He still remembers the foreign usurper appointing their own \"God of Life\" to order the living. He still remembers how the usurper had made \"her\" to suppress the original vital force of this planet. And of course, he also knows how \"she\" came to commit the original sin...<br>Having considered all this, Neuvillette decided, then, that whoever had penned that rhyme, as well as the Fontainians who came to believe in it, must not have known the Hydro Dragon all that well, considering that they thought the Hydro Dragon could cry. What did they take said Dragon for, some sort of bleeding heart who grieved for humans and the heavens alike?",
                 "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Маскарад виновных»"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "Глаз Бога",
-                "Content": "Чтобы управлять силой стихии, Нёвиллету не нужен Глаз Бога. Но кое-что он узнал только тогда, когда обрёл совершенную форму: из-за полученных в войне возмездия ран узурпатор утратил часть функций и уже не мог подавить мировой порядок на основе одной лишь собственной абсолютной власти. Чтобы усмирить непокорный и разгневанный мир, тиран вместе с ещё одним пришельцем извне создал Сердца Бога. Таким стал установленный в мире порядок, и людям остались лишь эти семь воспоминаний, а все разрозненные части изначального целого были приведены в движение, чтобы поглотить друг друга. С того дня, когда страстное желание человека достигало небес, семь управителей материального мира должны были вручить ему дар. Хотя им и неизвестно было, чьё и какое именно желание достигло божественных пределов, семь божеств всё равно должны были отдать этому человеку фрагмент своего господства. А после того как одаренный человек исполнял миссию... божества получали взамен куда более щедрый дар. Хотя Нёвиллет вовсе не собирался подчиняться божественным установлениям, он признавал волю людей. Он тоже предназначил в дар часть себя, словно легендарное сокровище драконов, и ждал, когда какой-нибудь смельчак попробует его получить.",
+                "Title": "Vision",
+                "Content": "Neuvillette does not need a Vision to manipulate the elements. However, there were some things he learned only after regaining his complete form:<br>Severely wounded in the great war of vengeance, the usurper had their functions ruined, and could no longer use their absolute authority to suppress the original order of this world. To continue to subdue and control the resentments and loathing of the world, the usurper and one who came after created the Gnoses together. So it came to be that an order was made to be upheld, and thus did humans come to only possess these seven remembrances, and all fragments of the primordial were driven to devour each other.<br>From that day on, whenever a person's wishes reached the heavens, the seven overseers of the material realm were duty-bound to grant them a gift. Though they might know nothing of who or what wish had stepped into the threshold of the sacred, the Seven Archons still had to impart a shattered shard of their mastery to that person. And when one so gifted completed their duty... the gift the gods would receive in return would be more abundant still.<br>Neuvillette obeys no edict from the heavens, but he does acknowledge human will. So he too set aside parts of himself, as like unto the dragon-treasure hoards of old, awaiting valiant humans to come and claim them.",
                 "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Маскарад виновных»"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Masquerade of the Guilty\""
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Привет...",
-                "Content": "Приветствую. Я верховный судья или «юдекс» Фонтейна, но можете называть меня просто по фамилии - Нёвиллет. Я не пытаюсь держаться от вас на расстоянии... Нет, я просто сознаю, что излишняя сердечность может поставить под сомнение беспристрастность судебной власти в глазах некоторых людей. Если у вас есть какой-либо запрос - разумеется, согласующийся с рамками закона - мы можем присесть и обсудить его за стаканчиком воды из деревни Цяоин.",
+                "Title": "Hello",
+                "Content": "Greetings. I am the Chief Justice, or \"Iudex\" of Fontaine, but you may simply address me by using my surname, \"Neuvillette.\" Not because I wish to keep my distance from you... No, I am merely conscious that being overly familiar may bring the impartiality of the judiciary into question in some people's eyes.<br>If you have any requests or concerns, then — to the extent permissible by law, at least — we can sit down and discuss them together as we partake of some imported water from Qiaoying Village.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Судебные процессы",
-                "Content": "Я вижу ценность не только в своей работе, но и во всех начинаниях жителей Фонтейна. Думаю, что могу гордиться своими обязанностями.",
+                "Title": "Chat: Trials",
+                "Content": "I see the value in my own work, but I also see the meaning in all the endeavors of the people of Fontaine. I believe I will continue to take pride in fulfilling my duties.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Вкус воды",
-                "Content": "Вода из разных мест имеет разный вкус. Вода из Мондштадта студёная и кристально чистая, у воды из Ли Юэ есть стойкое послевкусие, в Инадзуме вода обладает несравнимой глубиной вкуса, а у воды Сумеру сложный букет, который можно оценить в полной мере, только если набраться терпения.",
+                "Title": "Chat: Water Tasting",
+                "Content": "Water comes in many flavors to the discerning palate. Mondstadt's water is crisp and pure, while water from Liyue has an enduring aftertaste. In Inazuma, the water possesses a depth of flavor unlike any other. Sumeru's water, meanwhile, has a rich and complex flavor profile, but it must be savored patiently to fully appreciate it.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Мелюзины",
-                "Content": "Мелюзины - прекрасные существа, настоящая гордость Фонтейна. К ним следует относиться по-дружески, и им ни в коем случае не стоит причинять вреда.",
+                "Title": "Chat: Melusines",
+                "Content": "Melusines are beautiful creatures. They are the pride of Fontaine. Be sure to befriend them, and cause them no harm.",
                 "Tips": []
             },
             {
-                "Title": "Когда идёт дождь...",
-                "Content": "Ах, прошу прощения. Этот дождь, должно быть, доставляет тебе неудобства...",
+                "Title": "When It Rains",
+                "Content": "Ah, my apologies. This heavy rain must be quite an inconvenience for you.",
                 "Tips": []
             },
             {
-                "Title": "После дождя...",
-                "Content": "Вот и всё...",
+                "Title": "After the Rain",
+                "Content": "It's over...",
                 "Tips": []
             },
             {
-                "Title": "Когда гремит гром...",
-                "Content": "Как там говорится? «Гром среди ясного неба»? Да, думаю, именно это я и чувствую.",
+                "Title": "When Thunder Strikes",
+                "Content": "What's that saying again... \"A bolt from the blue\"? Yes, yes, I believe that captures how it feels to me.",
                 "Tips": [
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "Когда идёт снег...",
-                "Content": "Изначально снег для воды являлся средством самоочищения. Но из-за деятельности людей снег уже не так чист, так что лучше не ешь его.",
+                "Title": "When It Snows",
+                "Content": "Snow is in fact one of water's natural self-cleansing mechanisms. But human activity tends to reduce snow's purity, so do not consume it.",
                 "Tips": []
             },
             {
-                "Title": "Когда светит солнце...",
-                "Content": "В такую погоду хорошо сидеть где-нибудь у окна и, хм, любоваться солнечным светом.",
+                "Title": "When the Sun Is Out",
+                "Content": "I find that the, um... beauty of bright sunlight is best appreciated from the indoors through a window.",
                 "Tips": []
             },
             {
-                "Title": "В пустыне...",
-                "Content": "Это покушение на моё убийство?",
+                "Title": "In the Desert",
+                "Content": "I cannot help but feel that you bringing me here is some sort of an assassination attempt...",
                 "Tips": []
             },
             {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро. Надеюсь, у тебя будет хороший день.",
+                "Title": "Good Morning",
+                "Content": "Good morning. I hope you have a wonderful day.",
                 "Tips": []
             },
             {
-                "Title": "Добрый день...",
-                "Content": "А, уже полдень. Ты, наверное, с нетерпением ждёшь послеобеденной чашки чая или кофе? Я так вот точно жду.",
+                "Title": "Good Afternoon",
+                "Content": "Ah, it's past noon. You must be looking forward to your afternoon tea or coffee break? I certainly am.",
                 "Tips": []
             },
             {
-                "Title": "Добрый вечер...",
-                "Content": "Добрый вечер. Надеюсь, сегодня тебе не пришлось столкнуться с неприятностями.",
+                "Title": "Good Evening",
+                "Content": "Good evening. I hope you have not encountered any unpleasantness today.",
                 "Tips": []
             },
             {
-                "Title": "Спокойной ночи...",
-                "Content": "Спокойной ночи. Я нахожу прекрасным зрелище недвижной глади воды, а потому желаю тебе спокойного, ничем не омрачённого сна. Пусть простор твоих сновидений не тронут волны и зыбь потрясений.",
+                "Title": "Good Night",
+                "Content": "Good night. I am quite fond of the image of a perfectly still body of water, and it is on this note that I would like to wish you a peaceful, undisturbed sleep. May no waves of emotional distress ripple through your dreams tonight.",
                 "Tips": []
             },
             {
-                "Title": "О Нёвиллете: Судебные процессы",
-                "Content": "Я не являюсь ярым поклонником судебных процессов. Я председательствую на них только по долгу службы, из-за порученной мне миссии.",
+                "Title": "About Neuvillette: Trials",
+                "Content": "I am no rabid fan of trials. I preside over them only out of duty, for this is the task that has been entrusted to me.",
                 "Tips": []
             },
             {
-                "Title": "О Нёвиллете: Плачущий Гидро дракон",
-                "Content": "Так ты уже слышал{F#а} эту местную легенду? Ох, и кто же её тебе рассказал? И кто вообще пустил этот слух?.. Впрочем, неважно. Не думаю, что Гидро дракон действительно умеет плакать. Думаю, он лишь пробует на вкус слёзы, пролитые на этой земле, и эмоции, что в них содержатся, и оттого бывает взволнован.",
+                "Title": "About Neuvillette: The Weeping Hydro Dragon",
+                "Content": "So you have heard of that local legend as well? *sigh* Who told you about that? Or more pertinently, who was responsible for spreading it in the first place... Well, never mind. I don't think that the Hydro Dragon would \"weep,\" per se. I think he just finds himself a little stirred when he gets a taste of the tears that have been shed on this land, on account of all the emotions they contain.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Нёвиллете: Значение судебных процессов",
-                "Content": "Обсуждения этой темы давно набили оскомину... Я не лучший знаток человечества, но для меня очевидно, что понятия справедливости, честности, равенства и законности в обществе не равнозначны и никогда таковыми не станут. Вода по своей природе всегда стремится обрести единый уровень по всей поверхности. Прошлый Гидро Архонт Эгерия надеялась достичь всеобщего равенства, соединив всё живое любовью. Её преемница предпочла путь законности, но в итоге это вылилось в проведение судов ради самих судов. Но у всего есть свои причины, а потому мне стоит воздержаться от критики.",
+                "Title": "About Neuvillette: The Meaning of Trials",
+                "Content": "This is a topic that has been discussed ad nauseum... I don't mean to condescend to humanity, but it is quite clear to me that society's concepts of justice, fairness, equality, and rule of law are not equivalent, and never can be. Now of course, water always seeks its own level, and it was in this spirit that the previous Hydro Archon, Egeria, hoped to achieve universal equality by connecting all things with love. Her successor chose instead to seek equality by means of the law. Ultimately, due to various external factors, this unfortunately manifested itself in the distorted form of trials for the sake of trials. Nevertheless, there are reasons for everything. I suppose I should refrain from criticizing her.",
                 "Tips": [
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "О нас: Свидетели",
-                "Content": "Хочу пригласить тебя, гостя из-за звёзд, стать свидетелем того, как я буду судить этот искажённый мир. «На троне страны героев, которой прежде правил сам Небесный отец, теперь утвердилась кучка грязных перьев. Век полон беспорядка, но я рождён, чтоб всё исправить».",
+                "Title": "About Us: Witness",
+                "Content": "Since you hail from beyond the stars, I invite you to be my witness as I judge this upended world. \"This realm dismantled was of the Formidable Father himself, but what now reigns here is a cluster of filthy feathers. Though we live in a world of disarray, I shall undertake to restore all that has been broken.\"",
                 "Tips": [
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "О нас: Мир людей",
-                "Content": "Время, проведённое среди жителей Фонтейна и в путешествии с тобой, изменило мои взгляды. Кроме того, я давно простил грехи человечества, поэтому могу обещать, что мои будущие суждения не причинят вреда простым людям. А вот мои претензии к узурпаторам ещё не исчерпаны... Их кровный долг не будет забыт.",
+                "Title": "About Us: The Human World",
+                "Content": "The time that I have spent living among the citizens of Fontaine, and traveling with you, has transformed my views. Even though before this I had pardoned the sins of humanity long ago, I can promise you that my future judgments will not cause any harm to the common folk. That being said, my grievances with the usurpers have yet to be settled... They owe a debt of blood that shall not be forgotten.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "Глаз Бога I",
-                "Content": "Мне как-то посоветовали носить фальшивый Глаз Бога, чтобы легче было вмешиваться в момент опасности. Честно говоря, я был не в восторге от предложения маскировать собственную силу. Но, проведя немало времени рядом с обладателями Глаз Бога, я научился ценить человеческие стремления и волю.",
+                "Title": "About the Vision: I",
+                "Content": "I was once advised to wear a counterfeit Vision, so that I might more easily intervene during moments of crisis. To be quite frank, I was not enamored by this suggestion, nor the implication that one must only exercise the power that is rightfully theirs under false pretenses. With that said, however, I have developed a newfound appreciation for the value of human yearning and determination having spent considerable time around Vision-bearing humans.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "Глаз Бога II",
-                "Content": "Что? Ты говоришь, что даже некоторые из Семи богов среди людей носят поддельные Глаза Бога? Ха... Прошу прощения, на миг утратил контроль над собой, настолько это абсурдно.",
+                "Title": "About the Vision: II",
+                "Content": "Excuse me? You're saying even some members of The Seven don a counterfeit Vision before mingling with their people? Ha... My apologies — I was just caught off guard by the absurdity of the situation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "Давай поделимся: Законы",
-                "Content": "В Фонтейне много диковинных законов, например, «третьего числа каждого месяца запрещено запускать летающие объекты», «все двустворчатые моллюски, выброшенные на берег в сезон малой воды, принадлежат Гидро Архонту, а спиралевидные - гражданам», «запрещено давать животным имя Фурина», «томатный соус запрещено употреблять в ресторанах и столовых как самостоятельное блюдо», «по отношению к мелюзинам следует использовать местоимение \"она\", а не \"оно\"»... Последнее правило - моего авторства.",
+                "Title": "Something to Share: Laws",
+                "Content": "Fontaine does have some rather intriguing laws on its books. For instance, \"it is forbidden to release any flying objects during the first three days of each month,\" \"during the dry season, all bivalves that wash ashore belong to the Hydro Archon, while other mollusks belong to the people,\" \"no domestic pets shall be named after Furina,\" \"tomato ketchup is to be consumed in restaurants only as a condiment, never on its own,\" and, finally, \"Melusines are to be addressed using she/her pronouns, never the impersonal it/its\"... That last one was my personal contribution.",
                 "Tips": []
             },
             {
-                "Title": "Давай поделимся: Дождливые дни",
-                "Content": "Порой я мечтаю о том, чтобы иметь возможность в любое время выйти под дождь. Ох, не думай, дело вовсе не в чрезмерной нагрузке.",
+                "Title": "Something to Share: Rainy Days",
+                "Content": "Some days, my mind wanders, and I fantasize about walking into the rain... *sigh* Ah, but don't worry, my flights of fancy don't distract me from my work.",
                 "Tips": []
             },
             {
-                "Title": "Интересные вещи: Вишапы",
-                "Content": "Родословная вишапов восходит к Фонтмеру, поэтому они так искусны в эволюции. Мне вспоминается старый обычай драконов: если кто-то из наших собратьев умирал до срока, мы делали глоток его крови. И каждый раз, когда движение луны и звёзд вздымает в море приливы, вода в наших телах, порождённых Гидро, тоже поднимается, и мы знаем, что в этот момент воскресают наши ушедшие сородичи.",
+                "Title": "Interesting Things: Vishaps",
+                "Content": "The Vishaps' ancestry can be traced directly back to the Fontemer, which is why they are so adept at evolution. I am reminded of an old custom that the dragons once observed: We would take a sip of our perished young brethren's blood. Whenever the tides are disrupted by the motion of the moon and stars, the water within the bodies of us Hydro organisms surges up towards our heads, reminding us that our deceased kin will soon be revived.",
                 "Tips": [
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "Интересные вещи: Люди",
-                "Content": "По моим наблюдениям, люди привыкли противостоять природе. Сейчас наконец начали звучать отдельные голоса о том, что человек - такая же часть природы, как другие существа. Как тот, кто немного разбирается в этом вопросе, я сказал бы, что человеческой цивилизации и природе этой планеты нужно начать искать пути сосуществования друг с другом.",
+                "Title": "Interesting Things: Humans",
+                "Content": "From my observations, humans have a tendency to view themselves as being in opposition with nature. And whenever this point is raised, someone is always quick to respond by declaring that humans are in fact a part of nature, like any other organism. To someone like me, however, who knows an inkling of the truth, what would be most beneficial is if human civilization and the natural world of this planet could seek ways to co-exist with one another.",
                 "Tips": []
             },
             {
-                "Title": "О Гео Архонте...",
-                "Content": "Ничто не помешает мне вынести приговор каждому из Семи. Золотой бог узурпировал власть Гео, а значит, должен быть призван к суду. Но тем, кто не хочет видеть нас по разные стороны конфликта, не стоит беспокоиться: я намерен оставаться в Фонтейне в обозримом будущем, что может означать ещё четыре сотни лет. К тому же, даже когда суд состоится, он не обязательно должен закончиться битвой.",
+                "Title": "About the Geo Archon",
+                "Content": "Nothing will stop me from rendering judgment on each of The Seven. As the Archon who won the Authority of Geo, Deus Auri must be called to trial. If one does not wish to see us on opposite sides of a conflict, they need not worry, for I intend to stay in Fontaine for the foreseeable future, which could well mean another four hundred years. As another point of consolation, even when the trial eventually takes place, it is still not a given that the judgment will lead to a physical confrontation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "Об Анемо Архонте...",
-                "Content": "Я исполню свою клятву судить всех Семерых по очереди, даже если небо рухнет и земля перевернётся. Как захватчик власти Анемо, бог ветра и надежды также должен предстать перед судом. ...Хм? Ты говоришь, он проводит большую часть своего времени в безобидном пьянстве? Что ж, даже если так, я должен сам встретиться с ним, чтобы понять, как действовать дальше.",
+                "Title": "About the Anemo Archon",
+                "Content": "I shall fulfill my vow to judge all of The Seven in turn, even if the sky should fall and the ground give way. As the recipient of the Authority of Anemo, the God of Breeze and Hope must also stand trial. ...Hmm? He spends most of his time being a harmless drunkard? Well, even so, I must meet him for myself and proceed from there.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "Об Электро Архонте...",
-                "Content": "Как выживший представитель расы драконов, вновь обрётший полную силу, я должен выполнить свою клятву и обязательства, даже если для этого понадобится вернуть всю воду в океане в небеса. Приняв власть Электро, Наруками включила себя в список узурпаторов. О, так она уединилась в Царстве эвтюмии и теперь редко появляется на публике? Тогда я нанесу ей визит через несколько веков.",
+                "Title": "About the Electro Archon",
+                "Content": "As a survivor of the dragon race who has regained my full dragonhood, I must fulfill my oaths and obligations even if it means returning all the water in the oceans back to the heavens. In taking the Authority of Electro, the Narukami placed herself on the list of the usurpers, she will... Oh, you say she has isolated herself in the Plane of Euthymia, and now rarely appears in public? Then I shall pay her a visit in another few centuries.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "О Дендро Архонте...",
-                "Content": "Хотя однажды она предстанет пред моим судом, но я должен отдать должное богине трав и деревьев. Никто не идеален, но её преданность и добрая воля свидетельствуют о неустанном стремлении к развитию. Мне очень жаль, что с ней так плохо обращались на протяжении последних пятисот лет.",
+                "Title": "About the Dendro Archon",
+                "Content": "Though the day will come when I put her on trial, I must commend the God of Verdure on her sense of responsibility. Few things are without flaws in this world, but the devotion and benevolence she displays are a testament to her commitment to continued progress. I felt enormous regret when I learned of the mistreatment she has endured over the past five hundred years.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "О Ризли",
-                "Content": "Ризли - человек, заслуживающий доверия. Мне пришлось побороться за его титул и репутацию. Думаешь, меня подкупили его лесть и преданный вид? В Инадзуме есть пословица: «Невысказанное слово - цветок», что означает, что порой лучше помолчать.",
+                "Title": "About Wriothesley",
+                "Content": "Wriothesley is a trustworthy man. I fought hard for the title and reputation he now has. I expect you to think that I've simply been duped by his flattery and appearance of loyalty... But to that, I would quote the Inazuman proverb: \"The words unspoken are the flower.\" Which means, some things are best left unsaid.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Клоринде...",
-                "Content": "Непревзойденное мастерство Клоринды сделало её самым влиятельным судебным дуэлянтом нашей страны. Будучи преемницей былых Охотников Сумеречного двора, она играет важную роль в обеспечении справедливости и беспристрастности судебного процесса. А ещё она куда человечнее, чем кажется.",
+                "Title": "About Clorinde",
+                "Content": "Clorinde's peerless skills have made her the most powerful Champion Duelist in our nation. As a successor to the Marechaussee Hunters of old, she plays a vital role in ensuring the fairness and impartiality of the courtroom. Also, she's actually not as stoic as she might appear.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Лини и Линетт...",
-                "Content": "Они устраивают просто потрясающие выступления, не правда ли? Вовлекают вас в собственный волшебный мир, где, с одной стороны, всё происходящее не более, чем ловкий обман, а с другой - возможны любые чудеса, если только вы готовы в них поверить.",
+                "Title": "About Lyney and Lynette",
+                "Content": "Their performances are just fascinating, don't you think? They draw you into a magical world where, on one hand, everything that takes place is part of an elaborate deception — but on the other, all manner of miracles are possible if you are only willing to believe.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Сиджвин...",
-                "Content": "Не знаю, как Сиджвин сейчас поживает. Но если я только узнаю, что её хоть в чём-то обижают, я сразу призову к себе Ризли и потребую объяснений. Она так добра, её легко ранить... В свой прошлый визит она привезла мне несколько плёнок со снимками и попросила рассказать больше о том, как мне понравилась вода Натлана... Когда уже там её следующий отпуск?",
+                "Title": "About Sigewinne",
+                "Content": "I don't know how Sigewinne is faring these days. But if I hear so much as the whiff of a rumor that she's being bullied, I shall summon Wriothesley here and demand an explanation. She's so kind and vulnerable... She brought me some Kamera film the last time she visited, and asked to listen to more of my commentary on the water of Natlan... How long is it until her next vacation?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Фурине...",
-                "Content": "Наконец-то занавес её представления опустился. Театр - это всего лишь игра воображения, но Фурина смогла воспользоваться ей, чтобы исполнить свой долг. Чтобы наполниться решимостью, слабые должны опираться на заложенное в них безумие, и Фурина испила эту чашу сполна. Если будет возможность, надо будет воздать ей должное аплодисментами. Да, как только представится случай.",
+                "Title": "About Furina",
+                "Content": "Now, the curtain has finally fallen on her \"performance\"... The character she portrayed was an imaginary one, yet in playing that role she fulfilled her duties... Though she is meek and full of doubt by nature, she was able to use madness to stiffen her resolve and see her duty through to its conclusion. The work that she has done over the centuries is truly immense. If she were to ever make a return to the stage, I should personally attend the performance and give her my heartfelt applause... Yes, I must do so when the opportunity arises.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "О Навии...",
-                "Content": "Мне жаль так говорить, но после всех наших столкновений - когда я нечаянно разгневал её и когда принял её извинения - да даже сейчас, несмотря на чувство вины за произошедшее с её отцом, я чувствую себя... очень далёким от нее, как будто я наблюдаю за звездным небом со дна глубокого озера. Это ни в коем случае не намеренно, но и исправить это не так легко. Волны эмоций не так легко успокаиваются, как гладь воды.",
+                "Title": "About Navia",
+                "Content": "I regret to say that after my various interactions with her — such as when I inadvertently angered her, and when I accepted her apology — and even now, in spite of the guilt I continue to feel over what happened to her father, I feel... very distant from her, as if I'm observing the starry sky from the bottom of a deep lake. It is by no means intentional, and I also know it is not something that I can easily make up for. Unlike water, emotion does not settle quickly once agitated, nor is it naturally inclined towards equilibrium.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "Узнать больше о Нёвиллете I",
-                "Content": "Обычно я стараюсь не устанавливать личных отношений с другими людьми и даже не сотрудничать с ними вне установленных процедур. Но вы показали себя надёжным человеком, кроме того, вы не замешаны ни в каких запутанных отношениях с различными влиятельными силами Фонтейна. Поэтому я с удовольствием отправлюсь с вами в путешествие.",
+                "Title": "More about Neuvillette: I",
+                "Content": "I usually do my best to avoid forming personal relationships, or even collaborating with others outside of established procedures. But you have shown yourself to be trustworthy, and you have no problematic entanglements with Fontaine's local factions. Therefore, I would be pleased to journey with you.",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Нёвиллете II",
-                "Content": "Об этом я могу сказать только в приватной беседе - публично я никогда не смогу поделиться своим мнением: мне совершенно непонятно, как Фонта смогла стать таким популярным напитком. Хотя, наверное, её привлекательность для людей небезынтересна. Одним глотком можно и восстановить водный баланс, и восполнить уровень сахара в крови, и всё это совсем недорого.",
+                "Title": "More about Neuvillette: II",
+                "Content": "This is something that I can only say in private — I could never publicly share my views on this matter: It positively baffles me that Fonta has managed to become such a popular drink. Though, I suppose its appeal to humans is not beyond comprehension. One can both rehydrate and replenish blood sugar in one gulp, and at an exceptionally cheap price.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Нёвиллете III",
-                "Content": "Недавно я ходил на спектакль. Речь в нём шла о даме, чьё личное обаяние и злонамеренные интриги позволили ей, подобно призраку, не поддающемуся изгнанию, властвовать над делами грандиозного особняка, в котором она жила. Игра актеров была безупречной, а сюжет - исключительным. Он также напомнил мне о сегодняшнем положении дел в реальном мире.",
+                "Title": "More about Neuvillette: III",
+                "Content": "I went to see an opera recently. It was about a lady whose personal charm and manipulative schemes allowed her to continue to dominate the affairs of the grand mansion where she lived even after her death, like a ghost that refused to be exorcised. The acting was impeccable, and the story exceptional. It also reminded me of the current state of affairs in the real world.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Нёвиллете IV",
-                "Content": "По ряду причин я редко покидаю Фонтейн. Поэтому, хотя я с удовольствием пробую родниковую воду со всего мира, но сам я не предпринимаю путешествий за ней, эту воду мне доставляют сюда. И да, какими бы тонкими ни были вкусовые различия между образцами из разных регионов, я прекрасно умею их различать. Вы сомневаетесь в моих словах? Я - юдекс. Я не лгу.",
+                "Title": "More about Neuvillette: IV",
+                "Content": "For a number of reasons, I rarely leave Fontaine. As a result, though I enjoy tasting spring water from all over the world, I always have it delivered to me here, rather than collecting it myself. And yes, subtle as the flavor differences between samples of different regions may be, I am perfectly capable of distinguishing between them. Do you still doubt me? I am the Iudex. I do not lie.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Нёвиллете V",
-                "Content": "Должен сказать, что моя повседневная жизнь не лишена неудобств. Например, я часто наступаю на полы своего одеяния, когда сажусь, или сминаю свою прическу о кресло. А если слишком откидываю голову назад, то волосы порой цепляются за украшение. Тем не менее я должен носить эту одежду и терпеть все связанные с этим неудобства, поскольку это помогает сохранить достоинство верховного судьи. Кажется, по такому же принципу работает и весь мир в целом. Получив определённый статус, человек должен принять его, понять и научиться с ним сосуществовать. Именно этим я и занимаюсь.",
+                "Title": "More about Neuvillette: V",
+                "Content": "I have to say, my daily life is not without its inconveniences. For instance, I often find myself stepping on my robes as I sit down, or squashing my coiffure against the chair. And if I lean my head too far back, sometimes my hair even gets caught in the ornamentation. Nevertheless, I must wear these garments to maintain the dignity of a Chief Justice, and endure whatever inconveniences this entails. Incidentally, the world at large appears to operate on this general principle, too. Everyone is faced with an identity that they must accept, endure, understand, and eventually learn to co-exist with. This has been my experience all along.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Нёвиллета...",
-                "Content": "Пробовать воду на вкус - целая наука. Если согреть воду элементом Пиро, у неё будет стандартный природный вкус, а вот если вскипятить на углях, то во вкусе появятся буколические нотки. Точно так же вода, охлаждённая Крио, довольно заурядна, совсем другое дело - вода из многолетних льдов Снежной.",
+                "Title": "Neuvillette's Hobbies",
+                "Content": "Water tasting is a rather sophisticated discipline. Pyro-heated water has the standard \"au naturel\" flavor found ubiquitously in the natural world, while water boiled using charcoal has distinctly rustic notes. Similarly, while Cryo-chilled water is cold but otherwise unremarkable, the frozen rivers of Snezhnaya, when melted, produce a water with an entirely different flavor profile altogether.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Нёвиллета...",
-                "Content": "Не выгляжу ли я в дождливые дни странно без зонта?..",
+                "Title": "Neuvillette's Troubles",
+                "Content": "People seem to respond to the sight of a man in the rain without an umbrella as if it were some sort of strange spectacle.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Животные могут довольно долго жить без пищи, но без воды они погибнут за пару дней. Ни один деликатес не сравнится с чистой водой. На втором месте - еда, в которой содержится много воды.",
+                "Title": "Favorite Food",
+                "Content": "Animals can survive for weeks without food, but merely a few days without water. There is no dish that could ever compare to pure, unadulterated water. With that in mind, food items that contain plenty of liquid are the next best thing.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Как люди могут есть жареную или запечённую на огне пищу без соуса? Отдельно хочу критически отметить угольные лепёшки аджиленах, - с таким же успехом можно просто закинуть себе в желудок осушитель.",
+                "Title": "Least Favorite Food",
+                "Content": "How can people bring themselves to consume deep-fried foods? Or grilled food with no sauce? The worst culprits in my view are those Charcoal-Baked Ajilenakh Cakes. Surely, even eating a dehumidifying agent would be kinder on the stomach?",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Очень вкусно. Так сочно, и все ингредиенты приготовлены идеально.",
+                "Title": "Receiving a Gift: I",
+                "Content": "Delicious. An abundance of juices, and the ingredients have been cooked to perfection.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Неплохая попытка. Правда я бы посоветовал увеличить количество жидкости и уменьшить количество жира.",
+                "Title": "Receiving a Gift: II",
+                "Content": "A fine effort indeed. My only advice would be to increase the liquid content and reduce the amount of fat.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Слишком сухо. Блюдо, лишенное влаги, не может передать чувства повара.",
+                "Title": "Receiving a Gift: III",
+                "Content": "Too dry. A dish devoid of moisture has no way to convey the intentions of the chef.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "А, так сегодня у тебя день рождения. Не знаю, планируется ли сегодня дождь, но я посмотрю, что можно сделать.",
+                "Title": "Birthday",
+                "Content": "Ah, so it's your birthday. Happy birthday. I do not know if rain is in the forecast today, but let me see what I can do.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Теперь я знаю тебя немного лучше, мы можем согласовывать действия.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "I'm a little more familiar with you now. I can match your movements.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Видимо, мне придётся раскрыть тебе чуть больше моих истинных способностей. Не думал, что ты так часто попадаешь в опасные ситуации.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Apparently, I'll have to show a little more of my true capabilities. I did not realize that you had such a penchant for getting into dangerous situations.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Так вот что ты на самом деле можешь? Тогда мне придётся серьёзно взяться за дело, если я хочу тебя догнать.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "So this is what you're truly capable of? Then I shall have to get serious if I wish to catch up with you.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Сейчас, когда я вернул из рук узурпаторов часть власти семерых, я вновь обрёл свой истинный облик. Теперь я достигший полной формы дракон, достаточно могущественный, чтобы судить остальных богов. Моя судьба - свершить суд над королём-узурпатором в небесах. Но пока это время не настало, я не против использовать свою силу, чтобы помочь тебе.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Now that I have reclaimed one of the Seven Authorities from the hands of the usurpers, I have regained my true form. I am now a fully fledged dragon, powerful enough to judge the rest of the gods. My final destiny is to judge the Usurper-King in the heavens above. But until that time comes, I will lend my power to you.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Требую тишины!",
+                "Title": "Elemental Skill: I",
+                "Content": "Silence!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Склоните голову.",
+                "Title": "Elemental Skill: II",
+                "Content": "Bow your head.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Прекратите шум.",
+                "Title": "Elemental Skill: III",
+                "Content": "Settle down.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "О волны, я возвратился.",
+                "Title": "Elemental Burst: I",
+                "Content": "The tides beckon.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Прими очищение.",
+                "Title": "Elemental Burst: II",
+                "Content": "Be sanctified.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Да смирятся сильные мира сего.",
+                "Title": "Elemental Burst: III",
+                "Content": "Let the mighty be humbled.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Брошенное имущество принадлежит тому, кто первым его найдет. Так что по закону это теперь твоё.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Abandoned property belongs to whoever finds it first. So it's legally yours now.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Это то, что ты искал{F#а}? Надеюсь, что как минимум ты испытал{F#а} приятное чувство предвкушения.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Is it what you wished to find? Hopefully, the excitement of opening a treasure chest has at least made it a worthwhile experience.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Я в устной форме даю согласие на передачу этих предметов в твоё распоряжение.",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Let the record show that I verbally consent to relinquishing these items into your possession.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Волноваться не о чем. Я практически невредим.",
+                "Title": "Low HP: I",
+                "Content": "Be not perturbed. I am unscathed.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Риск нарастает, но для меня это не представляет угрозы.",
+                "Title": "Low HP: II",
+                "Content": "The risk is growing, but it poses no threat to me.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Хм... Кажется, в моей одежде появилась прореха.",
+                "Title": "Low HP: III",
+                "Content": "Hmph... There's a tear in my robe.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Позволь мне вмешаться.",
+                "Title": "Ally at Low HP: I",
+                "Content": "Allow me to intervene.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Тебе следует отдохнуть.",
+                "Title": "Ally at Low HP: II",
+                "Content": "Take a moment to rest.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Я вернусь с приливом...",
+                "Title": "Fallen: I",
+                "Content": "When the tide comes in, I shall return...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Я вижу тёплые воды прежних эпох...",
+                "Title": "Fallen: II",
+                "Content": "I see the temperate waters of eons past...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Кругом всё наполнилось тишиной...",
+                "Title": "Fallen: III",
+                "Content": "A silence fills the air...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Правосудие застигнуто врасплох...",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Justice is blindsided...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Это мой недосмотр.",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "An oversight on my part.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Спасибо за разрешение... прости, приглашение присоединиться.",
+                "Title": "Joining Party: I",
+                "Content": "Thank you for permitting— No, inviting me to join you.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Безмерно рад.",
+                "Title": "Joining Party: II",
+                "Content": "The pleasure is all mine.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Возможно, мы могли бы прогуляться по берегу реки или в другом подобном месте.",
+                "Title": "Joining Party: III",
+                "Content": "Perhaps we could take a walk by a riverbank or somewhere similarly fluvial.",
                 "Tips": []
             }
         ]
@@ -506,8 +506,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Чистое суждение",
-                "Desc": "Наряд Нёвиллета. Величественное и элегантное облачение юдекса. Сложность костюма несколько сковывает движения, но для его владельца важнее соответствовать своему положению.",
+                "Name": "Clear Adjudication",
+                "Desc": "Neuvillette's outfit. The solemn, elegant garb of the Iudex. The complexity in its design does, in fact, cause some inconveniences in movement, but to its wearer, that it matches his standing is a more important matter.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -515,9 +515,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108603,
             "JD": 108593,
-            "Name": "<b>Пелена дождя</b>",
-            "Eff": "Увеличивает шанс крит. попадания и крит. урон всех членов отряда на 20% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
-            "Desc": "Особое блюдо Нёвиллета. По его словам, для создания этого изысканного и непревзойдённого сокровища используется самая чистая и свежая горная вода. На вкус это действительно освежающее и ароматное блюдо, но в целом оно ничем не отличается от обычного супа. Но об этом лучше промолчать...",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Neuvillette's specialty. He claims he specifically selected the purest, chilliest waters from the highest mountains to create this exquisite and matchless treasure. Though it does have a refreshing quality, as for how the overall flavor of the soup is no different from ordinary soups... It's probably best not to mention it.",
             "Recipe": {
                 "100064": 3,
                 "100062": 3,
@@ -526,8 +526,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Наплыв</b>",
-            "Desc": "Именная карта.<br>Поверхность воды может казаться спокойной, как нетронутая жемчужина. Но, возможно, вода лишь ждёт момента выплеснуться наружу.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>The water's surface may seem placid as a pristine gem, but it may yet be lying in wait for an opportune moment to gush forth.",
             "Pic": "UI_NameCardPic_Neuvillette_P"
         }
     }

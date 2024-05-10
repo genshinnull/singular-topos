@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 포스 트릭 샷",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 화염의 힘을 화살에 모아 발사한다. 차지 시간에 따라 각각 다른 효과를 준다:<br> · 1단 차지: 불 원소가 부착된 화살을 발사해 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br> · 2단 차지: 트릭 화살을 발사해 <color style='color:#FF9999;'>불 원소 피해</color>를 준다. 또한 명중 후 「웃는 고양이 모자」를 1개 소환한다.<br>트릭 화살 발사 시 리니의 HP가 60%를 초과한 경우, 리니는 일부 HP를 소모해 「잔여 트릭」을 1스택 획득한다. 해당 효과는 전투 이탈 30초 후 사라진다. 최대 중첩수: 5스택<br>해당 방식으로 리니의 HP는 최대 60%까지만 감소한다.<br><br><color style='color:#FFD780;'>웃는 고양이 모자</color><br> · 주변 적을 도발해 적의 공격을 유도한다. 각 적은 웃는 고양이 모자에게 5초마다 1번만 도발당한다.<br> · 내구도는 리니의 HP 최대치를 일정 비율로 계승한다.<br> · 파괴되거나 지속 시간 종료 시 주변의 적 1명에게 <color style='color:#FFD780;'>축포탄</color>을 발사해 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br>웃는 고양이 모자는 동시에 최대 1개까지 존재할 수 있다.<br><br><color style='color:#FFD780;'>아르케의 힘: 프뉴마</color><br>일정 시간마다 트릭 화살이 명중한 위치에 영혼의 쐐기를 내려 프뉴마 성질의 <color style='color:#FF9999;'>불 원소 피해</color>를 준다",
+                        "Name": "Normal Attack: Card Force Translocation",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will run across the arrowhead before being fired. Different effects will occur based on the time spent charging.<br> · Charge Level 1: Fires off a Pyro-infused arrow, dealing <color style='color:#FF9999;'>Pyro DMG</color>.<br> · Charge Level 2: Fires off a Prop Arrow that deals <color style='color:#FF9999;'>Pyro DMG</color>, and upon hit, it will summon a Grin-Malkin Hat.<br>When firing the Prop Arrow, and when Lyney has more than 60% HP, he will consume a portion of his HP to obtain 1 Prop Surplus stack. Max 5 stacks. The effect will be removed after the character spends 30s out of combat.<br>The lowest Lyney can drop to through this method is 60% of his Max HP.<br><br><color style='color:#FFD780;'>Grin-Malkin Hat</color><br> · Can taunt nearby opponents and attract their attacks. Each opponent can only be taunted by the Hat once every 5s.<br> · The Hat will inherit a percentage of Lyney's Max HP.<br> · If destroyed, or if its duration expires, it will fire off a <color style='color:#FFD780;'>Pyrotechnic Strike</color> at 1 nearby opponent, dealing <color style='color:#FF9999;'>Pyro DMG</color>.<br>Only 1 Hat can exist at any given time.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, the Prop Arrow will cause a Spiritbreath Thorn to descend upon its hit location, dealing Pneuma-aligned <color style='color:#FF9999;'>Pyro DMG</color>.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "38.786%",
                                     "41.943%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.012%",
                                     "41.106%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "27.262%+27.262%",
                                     "29.481%+29.481%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "56.932%",
                                     "61.566%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1단 차지 조준 사격",
+                                "Desc": "Aimed Shot Charge Level 1",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "트릭 화살 피해",
+                                "Desc": "Prop Arrow DMG",
                                 "ParamLevelList": [
                                     "172.8%",
                                     "185.76%",
@@ -202,27 +202,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP 소모",
+                                "Desc": "HP Cost",
                                 "ParamLevelList": [
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%",
-                                    "HP 최대치의 20.0%"
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "웃는 고양이 모자 HP 계승",
+                                "Desc": "Grin-Malkin Hat Inherited HP",
                                 "ParamLevelList": [
                                     "64.0%",
                                     "68.8%",
@@ -242,27 +242,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "웃는 고양이 모자 지속 시간",
+                                "Desc": "Grin-Malkin Hat Duration",
                                 "ParamLevelList": [
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "축포탄 피해",
+                                "Desc": "Pyrotechnic Strike DMG",
                                 "ParamLevelList": [
                                     "212.0%",
                                     "227.9%",
@@ -282,7 +282,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영혼의 쐐기 피해",
+                                "Desc": "Spiritbreath Thorn DMG",
                                 "ParamLevelList": [
                                     "27.552%",
                                     "29.618%",
@@ -302,36 +302,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영혼의 쐐기 간격",
+                                "Desc": "Spiritbreath Thorn Interval",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "눈부신 트릭",
-                        "Desc": "리니가 모자를 흔들어 축포를 터뜨린다.<br>발동 시 보유한 「잔여 트릭」을 모두 제거하고 전방의 적에게 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 제거된 스택 수에 따라 주는 피해가 증가하고, 리니의 HP 최대치에 기반해 리니의 HP가 회복된다.<br><br>필드 위에 리니 자신이 생성한 웃는 고양이 모자가 존재할 경우 축포는 웃는 고양이 모자를 폭파시키고 축포탄 피해와 동일한 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>해당 방식으로 웃는 고양이 모자를 폭파해 준 피해는 강공격 피해로 간주한다.<br><br><i>「다들 알다시피 마술사가 가장 자주 사용하는 트릭은 관객들의 시선을 유도하는 거야…. 그래, 네가 이쪽을 볼 때 저쪽에 있던 모자와 조수는 이미 사라졌어. 어때? 흥미롭지?」</i>",
+                        "Name": "Bewildering Lights",
+                        "Desc": "Lyney does a flourish with his hat, unleashing a firework surprise!<br>When used, he will clear all current Prop Surplus stacks and deal <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents in front of him. DMG will be increased according to the stacks cleared, and this will also regenerate Lyney's HP based on his Max HP.<br><br>When a Grin-Malkin Hat created by Lyney is on the field, the fireworks will cause it to explode, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> equal to that of a Pyrotechnic Strike.<br>The DMG dealt through the Grin-Malkin Hat in this way is considered Charged Attack DMG.<br><br><i>\"Everyone knows that magicians will intentionally misdirect the audience... Ah, yes, while you were looking my way, the hat and assistant over there have both disappeared... Fascinating, is it not?\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Liney_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "167.2%",
                                     "179.74%",
@@ -351,76 +351,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "스킬 피해 보너스",
+                                "Desc": "Skill DMG Bonus",
                                 "ParamLevelList": [
-                                    "공격력의 53.2%/스택",
-                                    "공격력의 57.19%/스택",
-                                    "공격력의 61.18%/스택",
-                                    "공격력의 66.5%/스택",
-                                    "공격력의 70.49%/스택",
-                                    "공격력의 74.48%/스택",
-                                    "공격력의 79.8%/스택",
-                                    "공격력의 85.12%/스택",
-                                    "공격력의 90.44%/스택",
-                                    "공격력의 95.76%/스택",
-                                    "공격력의 101.08%/스택",
-                                    "공격력의 106.4%/스택",
-                                    "공격력의 113.05%/스택",
-                                    "공격력의 119.7%/스택",
-                                    "공격력의 126.35%/스택"
+                                    "53.2% ATK/Stack",
+                                    "57.19% ATK/Stack",
+                                    "61.18% ATK/Stack",
+                                    "66.5% ATK/Stack",
+                                    "70.49% ATK/Stack",
+                                    "74.48% ATK/Stack",
+                                    "79.8% ATK/Stack",
+                                    "85.12% ATK/Stack",
+                                    "90.44% ATK/Stack",
+                                    "95.76% ATK/Stack",
+                                    "101.08% ATK/Stack",
+                                    "106.4% ATK/Stack",
+                                    "113.05% ATK/Stack",
+                                    "119.7% ATK/Stack",
+                                    "126.35% ATK/Stack"
                                 ]
                             },
                             {
-                                "Desc": "HP 회복",
+                                "Desc": "HP Regeneration",
                                 "ParamLevelList": [
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택",
-                                    "20.0%/스택"
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "대마술 · 기적의 행진",
-                        "Desc": "리니가 마술을 발동해 빠르게 이동하는 「웃는 모자 고양이」로 변신한다. (「웃는 고양이 모자」가 아니다. 이 둘은 각각 다른 연출 도구다!)<br>웃는 모자 고양이는 적과 가까워지면 근처의 적에게 뜨거운 화염을 내려 각각의 적에게 <color style='color:#FF9999;'>불 원소 피해</color>를 최대 1회 준다. 지속 시간 종료 시, 리니는 웃는 모자 고양이를 해제하고 화려한 축포를 터뜨려 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 또한 웃는 고양이 모자를 1개 소환하고 「잔여 트릭」을 1스택 획득한다.<br><br>웃는 모자 고양이는 직접 해제할 수 있다.<br><br><i>「그럼 너희한테 살짝 보여줄 테니 똑바로 봐둬. 이건 우리만의 유일무이한 기적의 순간이니까!」</i>",
+                        "Name": "Wondrous Trick: Miracle Parade",
+                        "Desc": "Unleashing his magic, Lyney turns himself into a Grin-Malkin Cat that can move around quickly. (Not to be mistaken for the Grin-Malkin Hat. They're two different props!)<br>When the Grin-Malkin Cat gets close to opponents, it will send flames falling down on them, dealing at most 1 instance of <color style='color:#FF9999;'>Pyro DMG</color> to each opponent. When the duration ends, he will dismiss the Grin-Malkin Cat and ignite fireworks that deal <color style='color:#FF9999;'>AoE Pyro DMG</color>, summon 1 Grin-Malkin Hat, and grant himself 1 Prop Surplus stack.<br><br>Grin-Malkin Cat can be actively canceled.<br><br><i>\"Watch closely now. This is a time for miracles, and it belongs to just the two of us!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Liney_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "154.0%",
                                     "165.55%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "축포 폭발 피해",
+                                "Desc": "Explosive Firework DMG",
                                 "ParamLevelList": [
                                     "414.0%",
                                     "445.05%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초"
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "위험한 공연",
-                        "Desc": "리니가 <color style='color:#FFD780;'>트릭 화살</color> 발사를 통해 HP를 소모했을 경우, 해당 트릭 화살로 소환된 웃는 고양이 모자가 적에게 명중 시, 리니의 원소 에너지가 3pt 회복되고 주는 피해가 공격력의 80%만큼 증가한다",
+                        "Name": "Perilous Performance",
+                        "Desc": "If Lyney consumes HP when firing off a <color style='color:#FFD780;'>Prop Arrow</color>, the Grin-Malkin hat summoned by the arrow will, upon hitting an opponent, restore 3 Energy to Lyney and increase DMG dealt by 80% of his ATK.",
                         "Icon": "UI_Talent_S_Liney_05"
                     },
                     {
-                        "Name": "갈채 속 마무리",
-                        "Desc": "리니가 <color style='color:#FF9999;'>불 원소</color>의 영향을 받는 적에게 주는 피해가 아래와 같이 증가한다:<br> · 기본 증가량 60%<br> · 파티 내에 리니를 제외한 <color style='color:#FF9999;'>불 원소</color> 타입의 캐릭터가 1명 존재할 때마다 해당 효과가 추가로 20% 증가한다.<br>상술한 방식으로 리니가 <color style='color:#FF9999;'>불 원소</color>의 영향을 받는 적에게 주는 피해는 최대 100% 증가한다",
+                        "Name": "Conclusive Ovation",
+                        "Desc": "The DMG Lyney deals to opponents affected by <color style='color:#FF9999;'>Pyro</color> will receive the following buffs:<br> · Increases the DMG dealt by 60%.<br> · Each <color style='color:#FF9999;'>Pyro</color> party member other than Lyney will cause the DMG dealt to increase by an additional 20%.<br>Lyney can deal up to 100% increased DMG to opponents affected by <color style='color:#FF9999;'>Pyro</color> in this way.",
                         "Icon": "UI_Talent_S_Liney_06"
                     },
                     {
-                        "Name": "세심한 관찰력",
-                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>폰타인 지역 특산물</color> 위치가 나타난다",
+                        "Name": "Trivial Observations",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Fontaine</color> on the mini-map.",
                         "Icon": "UI_Talent_S_Liney_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "기발한 손재주",
-                        "Desc": "<color style='color:#FFD780;'>웃는 고양이 모자</color>는 동시에 최대 2개 존재할 수 있다.<br>또한 트릭 화살은 명중 시, 웃는 고양이 모자를 2개 소환하고 추가로 「잔여 트릭」을 1스택 누적한다. 해당 효과는 15초마다 최대 1회 발동된다",
+                        "Name": "Whimsical Wonders",
+                        "Desc": "Lyney can have 2 <color style='color:#FFD780;'>Grin-Malkin Hats</color> present at once.<br>Additionally, Prop Arrows will summon 2 Grin-Malkin Hats and grant Lyney 1 extra stack of Prop Surplus. This effect can occur once every 15s.",
                         "Icon": "UI_Talent_S_Liney_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "교묘한 화술",
-                        "Desc": "리니가 필드 위에 있을 시, 리니의 치명타 피해가 20% 증가하는 「정신 집중」 효과를 2초마다 1스택 획득한다. 최대 중첩수: 3스택. 해당 효과는 리니가 퇴장 시 사라진다",
+                        "Name": "Loquacious Cajoling",
+                        "Desc": "When Lyney is on the field, he will gain a stack of Crisp Focus every 2s. Each stack will increase his CRIT DMG by 20%. Max 3 stacks. This effect will be canceled when Lyney leaves the field.",
                         "Icon": "UI_Talent_S_Liney_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "현란한 손놀림",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격 · 포스 트릭 샷</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Prestidigitation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Card Force Translocation</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liney_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "연습을 거듭한 계획",
-                        "Desc": "리니의 <color style='color:#FF9999;'>불 원소</color> 타입의 강공격이 적에게 명중 후, 해당 적의 <color style='color:#FF9999;'>불 원소 내성</color>이 20% 감소한다. 지속 시간: 6초",
+                        "Name": "Well-Versed, Well-Rehearsed",
+                        "Desc": "After an opponent is hit by Lyney's <color style='color:#FF9999;'>Pyro</color> Charged Attack, this opponent's <color style='color:#FF9999;'>Pyro RES</color> will be decreased by 20% for 6s.",
                         "Icon": "UI_Talent_S_Liney_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "법칙 뛰어넘기",
-                        "Desc": "<color style='color:#FFD780;'>대마술 · 기적의 행진</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "To Pierce Enigmas",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wondrous Trick: Miracle Parade</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liney_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "거짓 미소",
-                        "Desc": "리니가 <color style='color:#FFD780;'>트릭 화살</color> 발사 시, 축포탄 · 중주 1개를 발사해 축포탄의 80%만큼 피해를 준다. 해당 피해는 강공격 피해로 간주한다",
+                        "Name": "Guarded Smile",
+                        "Desc": "When Lyney fires a <color style='color:#FFD780;'>Prop Arrow</color>, he will fire a Pyrotechnic Strike: Reprised that will deal 80% of a Pyrotechnic Strike's DMG. This DMG is considered Charged Attack DMG.",
                         "Icon": "UI_Talent_S_Liney_04"
                     }
                 ]

@@ -4,462 +4,462 @@ var _AvatarFetterConfig_ = {
     "32": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "«Приключенческий отряд Бенни» - это особый случай в Мондштадтской ветви Гильдии искателей приключений.<br>«Командный» механизм Гильдии подразумевает отряды из не менее 3-4 человек для взаимной помощи и сокращения несчастных случаев, однако в «Приключенческом отряде Бенни» его постоянным членом является только сам Беннет.<br>Недостаток людей в отряде напрямую связан с «невезением» Беннета.<br>Однако будучи страстным искателем приключений, Беннет никогда не чувствует себя одиноким...<br>Ну, не больше двух раз в неделю...",
+                "Title": "Character Details",
+                "Content": "Benny's Adventure Team is an exception to the norm in the Adventurers' Guild, Mondstadt Branch.<br>Initially, the team mechanism requiring at least 3 or 4 regulars in each team was set up to promote mutual support and prevent accidents.<br>As for Benny's Adventure Team, however, its only regular member has been Bennett himself.<br>The lack of team members essentially has everything to do with Bennett's infamous bad luck.<br>However, being the passionate adventurer he is, Bennett never feels lonely.<br>Well, maybe once or twice, sometimes...",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Искатель приключений Джек пал первой жертвой невезения «Приключенческого отряда Бенни».<br>Всего лишь за несколько метров до сокровища случилась чрезвычайно редкая Гео турбулентность. Каменный пол разверзся и перед взором путешественников открылась бездонная пропасть.<br>«Так близко, но так далеко... прямо как любовь».<br>Джек отделался лишь мелкими царапинами, но этот инцидент плохо сказался на его карьере искателя приключений, превратив его словно в страдающего от безответной любви человека.<br>Последним, что услышал другой член Гильдии, Ройс, перед тем как потерять сознание от мощного взрыва, было задорное: «Юху!» Виновная Кли была отправлена в камеру на 7 дней за то, что при помощи взрывчатки устроила обвал в пещере с приключенцами.<br>Ещё один член Гильдии, Хеклер, страдал от диареи с момента вступления в отряд Беннета. Это было всего лишь пищевым отравлением, но Хеклер утверждал, что во всём виновато невезение Беннета.<br>«Они вернутся! Они просто... ушли в отпуск. Пожалуйста, не вычёркивайте мой отряд из списков Гильдии...»<br>Слушая мольбы Беннета, Катерина решила не рассказывать ему правду, что все его друзья уже давно покинули этот корабль.",
+                "Title": "Character Story 1",
+                "Content": "The adventurer Jack was the first victim of Benny's Adventure Team.<br>Just a few feet away from the treasure, an extremely rare Geo Turbulence occurred, tearing the ground apart and opening a bottomless chasm right before everyone's eyes.<br>\"So close, yet so far... like love.\"<br>Jack only suffered minor injuries, but he was never the same as an adventurer thereafter. The event seemed to have left him with a broken heart.<br>Another member, Royce, heard someone shout \"Heyo!\" before losing consciousness in a huge explosion. The culprit, Klee, was sent to the confinement room for seven days for mistaking the cave the adventurers were still exploring in for a giant rabbit hole and blowing it up.<br>Heckler suffered from a severe bout of diarrhea for a week after joining the team. Although it turned out to be food poisoning, he insisted it was because of Bennett's bad luck.<br>\"They'll be back! They're just... on leave. Please don't invalidate my team's registration with the Guild...\"<br>Seeing Bennett beg and plead before her eyes, Katheryne sighed and decided to spare him the truth that his \"teammates\" had long jumped ship.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Однажды путь одного старого искателя приключений привёл его в подземелье, полное опасностей.<br>Пламя из стен обжигало его кожу, оглушительные раскаты грома разрывали его барабанные перепонки, а завывающий ветер пытался забрать его душу...<br>В конце этого адского испытания его ждал... младенец.<br>Старый искатель приключений думал, что он был первым, кому покорился этот земной ад, он не мог понять, что было перед ним.<br>И тут его осенило: «Должно быть, этого ребёнка оставил тут... сам мир! Истинно!»<br>В подземелье не оказалось никаких древних артефактов, драгоценностей или золота, но старик ни капли не расстроился, ибо посчитал младенца своим сокровищем.<br>«Было предопределено, чтобы в конце своего путешествия я нашёл этого мальчика», сказал он, беря младенца на руки.<br>Ему было всё равно, противоречило ли это воле мира.",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "Старый искатель приключений умер от тяжёлых ран, прежде чем смог поведать кому-то свою историю, оставив после себя только спасённого младенца.<br>Перед смертью он смог произнести только три слова: «воля», «приключения» и «сокровище».<br>Несколько старых холостых членов Гильдии вместе вырастили ребёнка и назвали его Беннет.<br>Мальчик называл всех в Гильдии папами.<br>«Папа, твоя вставная челюсть упала в сортир!»<br>«Папа, перестань носить эту кожаную броню, я же купил тебе нормальную рубаху!»<br>«Папа, лучше не стой рядом со мной в такой дождь, а то в тебя ударит молния!»<br>По сей день большую часть его приключений составляет забота о своих нескольких престарелых отцах.<br>«Ха-ха, папы, должно быть, и вправду нашли сокровище!», посмеивался Сайрус, магистр Гильдии, похлопывая юного Беннета по плечу.<br>Хоть он и не был любимчиком леди Фортуны, Беннет всё же пытался поделиться удачей с теми, о ком он заботился. По крайней мере, так это чувствовал он сам.<br>Сквозь все невзгоды, Невезучий Беннет до сих пор пытается найти свою удачу, своё настоящее сокровище.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Ворон Оз, фамильяр Фишль, как-то сказал, что Беннет - «самый упорный юноша на свете».<br>И это не далеко от истины. О неудачах Беннета можно судить по его многочисленным шрамам.<br>Окружённый чудовищами... Оказавшийся под обрушившимся подземельем... Упавший со скалы...<br>Обилие «неудач» Беннета научило его преодолевать их в будущем.<br>Барбара, пастор собора Барбатоса, была крайне удивлена тем, как Беннет мастерски лечил вывихнутые суставы.<br>Ещё одним приобретённым качеством было то, как он ведёт бои. Наблюдавший его в бою магистр Ордо Фавониус Варка заметил: «Посмотри на то, как он терпит удары. Разве это не больно?»<br>Беннет чувствует боль, как и любой другой человек. Он просто к ней привык.<br>Его органы приспособились к боли, как нос приспосабливается к резкому запаху, или глаза - к яркому свету.<br>Поэтому то, как Беннет бросается в бой сломя голову, стало его отличительной особенностью.",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Что же такое «смерть»? Пройдя столько раз по тонкой грани между жизнью и смертью, Беннет начал задаваться этим вопросом.<br>Он знает, что старый искатель приключений, который вынес его из подземелья, оставил после своей смерти множество историй и легенд.<br>Он понимает, что на похоронах его отцов, старых искателей приключений, не имеющих своих семей, не будет слёз, только тосты в честь их имён.<br>Он в курсе, что по мнению мондштадтских искателей приключений, если ты отдал свою жизнь в погоне за сокровищами и тайнами мироздания, сам Барбатос принесёт твою душу в родные места. Это они называют «достойной смертью».<br>Когда-то Беннет боялся смерти, но после долгих размышлений он понял, что смерть в походе - это большая удача для искателя приключений... Вот только ему всё никак не везёт.<br>«Вперёд, за сокровищами!», снова кричит он, откинув все свои мысли.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Лейкопластырь",
-                "Content": "Испытав перелом либо потеряв изрядное количество крови, Беннет всегда первым делом бежит в собор Барбатоса за помощью к пастору Барбаре.<br>«Извините, но к вам опять я...» - почёсывая затылок, бормотал Беннет.<br>Барбара лишь качала головой, и со словами «эти ссадины мы тоже вылечим» передавала ему пластырь.<br>От заботы Барбары сквозило небрежностью, но Беннет страстно ею дорожил. Он клеил пластыри на раны так заботливо, будто надевал медали, а затем сердечно её благодарил.<br>Перед приключением Беннет всегда набивает подсумок пластырями - от отцов, от Барбары, от Катерины... А иногда и от путешественников, встретившихся ему после того, как он поранился.<br>Эти маленькие знаки доброй воли говорят об особой удаче, какой обладает только Беннет.<br>«Не так уж я и неудачлив, раз меня поддерживает столько людей».",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Страсть к приключениям Беннета не остановит ничто.<br>Он желает непрерывно исследовать, дерзать, проливать кровь и на пути искателя приключений встретить старость, как «отцы».<br>Но на этот раз Беннет чуть не лишился жизни.<br>Он оказался в крайне отчаянном положении, совсем как тот старый искатель приключений много лет назад.<br>«Потерял столько крови... Плохо дело».<br>Но Беннет продолжал идти вперёд. «Какой смысл возвращаться?» - думал он.<br>По какой-то причине он знал, что все пережитые им невзгоды готовили его именно к этой трудной минуте.<br>Но, пройдя сей адский путь, Беннет обнаружил, что в конце не было ничего.<br>«Возвращаюсь с пустыми руками... Приключения могут кончаться и так... Не страшно...»<br>Наконец тугой клубок чувств лопнул, и боль от ран лишила его сознания.<br>Когда он пришёл в себя, то обнаружил, что чудесный огонь, охвативший его раны, залечил их, остановил кровотечение и унял боль.<br>В ладони пульсировал тёплый шар, вторя сердцу, которое билось в груди - сердцу искателя приключений.<br>Была то не милость судьбы, ни снисхождение мира, а награда под стать человеку с огненной страстью Беннета.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Это твой отряд? Здорово... Очень душевная атмосфера. Я Беннет, командир отряда Бенни. Можно с вами посотрудничать? Пожалуйста?",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Сокровища",
-                "Content": "Пойдём искать сокровища!",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Приключения",
-                "Content": "Давно я не путешествовал с кем-нибудь вместе. Пойдём скорее!",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Насмешки",
-                "Content": "Как говорят, под лежачий камень вода не течёт! Хотя с моим везением под меня всегда что-то течёт.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Когда я путешествую, всегда такая погода.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "Не стой рядом со мной, а то тебя тоже молния ударит.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Хорошая сегодня погода... О нет, сглазил. Теперь, скорее всего, дождь пойдёт.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Осторожно! При таком ветре в голову может камень прилететь!",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро! Куда сегодня отправимся за приключениями?",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Я взял бутерброд. Хочешь? Отломлю тебе половинку... Мммм, вкусно! Кха-кха... Извини, подавился.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Не хочешь пойти поболтать с папами? Старые искатели приключений рассказывают интереснейшие истории!",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Уже уходишь? Было очень весело искать с тобой приключения. Не забудь позвать в следующий раз!",
-                "Tips": []
-            },
-            {
-                "Title": "О Беннете: Приключенческий отряд",
-                "Content": "Я командир «Приключенческого отряда Бенни» - восходящей звезды Гильдии искателей приключений Мондштадта! ...Где остальные члены? Ээээм... Они отпросились ненадолго, ха-ха.",
-                "Tips": []
-            },
-            {
-                "Title": "О Беннете: Неудачи",
-                "Content": "Слухи сильно преувеличены, конечно. Бывает, идёшь по дороге, и вдруг упал в волчью яму, или там ветка на голову упадёт. Обычное дело, правда?",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Товарищи",
-                "Content": "Ха-ха, нет, в отряде Бенни давно уже нет свободных мест... Да и у тебя огромный выбор, наверное. Зачем вступать в самый несчастливый отряд?",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Разделение обязанностей",
-                "Content": "Теперь я буду отвлекать монстров и активировать ловушки, а ты будешь собирать сокровища. А? Не пойдёт? Да ладно, не волнуйся, я в этом деле мастер! Да и ради тебя, я готов на всё!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "О нас: Опасные места",
-                "Content": "Я понял, почему ты взял{F#а} меня в команду. Мы с тобой очень похожи, и оба обожаем это чувство, когда подвергаешь себя опасности. Именно поэтому приключения так затягивают!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "Вот уж не думал, что такой неудачливый человек, как я, может получить признание богов. Раз боги не бросили меня, то как же я могу себя бросить?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся...",
-                "Content": "Хочешь вместе со мной посмотреть с высоты на ночной Мондштадт? Блеск огней города, отражение лунного света в Сидровом озере... Откуда я смотрел? Ха-ха, как-то раз меня засосал смерч и занёс на очень высокую гору... Что? Не хочешь? Ну ладно тогда...",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Я очень люблю капусту. Вроде совсем обычный овощ, но без неё дома никак не обойдёшься. Растёт она почти везде, почти со всем сочетается и не перебивает другие вкусы. В её обычности есть что-то замечательное.",
-                "Tips": []
-            },
-            {
-                "Title": "О Барбаре...",
-                "Content": "Она прекрасно поёт и танцует! После неудачного приключения я всегда иду смотреть её выступление. Покричу «браво!» с другими зрителями и настроение становится лучше. Это чудесно! Неудивительно, что она так популярна. Ах, если бы я был хоть в половину таким популярным в качестве командира.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кли...",
-                "Content": "Она очень милая девочка, но мне стоит держаться от неё подальше. Когда мы с ней играем, её бомбы начинают взрываться сами по себе. За себя-то я не волнуюсь, но если с Кли что-то случится, рыцари Ордо Фавониус меня никогда не простят.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Фишль...",
-                "Content": "Принцесса осуждения из потустороннего мира, она очень крутая. Я много раз предлагал ей вместе отправиться в её родной мир на поиски приключений, но она постоянно отнекивается... Наверное, просто беспокоится о моей безопасности. Там, похоже, довольно-таки опасно.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Джинн...",
-                "Content": "Я всё хочу поговорить с Джинн о помощи с мондштадтской Гильдией искателей приключений, но не знаю, как бы к этому подойти. В Гильдии нет всех этих правил, как в Ордо Фавониус, а нам с папами лишь бы погыгыкать. Но такое отношение с Джинн не пройдёт... Придётся, наверное, освоить этикет Ордо Фавониус?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Варке...",
-                "Content": "Я его очень уважаю, вот уж настоящий магистр! Насколько нужно быть крутым, чтобы быть лидером всего Ордо Фавониус. Хотя я тут подумал, что слишком большой отряд - это тоже не очень хорошо. Если бы я был таким занятым, то некому было бы присматривать за папами. Ха-ха, в общем, и сейчас всё неплохо.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Рэйзоре...",
-                "Content": "Ты о парне из Вольфендома. Выглядит диковатым и почти не разговаривает... но он очень интересный! Мы с ним оба очень любим мясо. Я ему готовлю, а он учит меня разговаривать на волчьем. Ха-ха, хочешь с нами?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Об Эмбер...",
-                "Content": "А, я понял, ты об этой девушке, которая постоянно носится как сумасшедшая. Она, как и я, постоянно ищет приключения! Но... если она подойдёт к котелку, то скоро из него повалит чёрный дым и запахнет горелым.... Хм, а может она тоже неудачливая?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Ноэлль...",
-                "Content": "А я давно за ней слежу. Она очень талантливая и работящая. Очень жаль, что она до сих пор горничная Ордо Фавониус, а не рыцарь. Как ты думаешь? Если бы она вступила в Гильдию искателей приключений, то стала бы одной из лучших.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Узнать больше о Беннете I",
-                "Content": "А? Хочешь узнать обо мне больше? Ха-ха, я всего лишь обычный искатель приключений. Может, чуть менее удачливый. По сравнению с твоими легендарными похождениями, не о чем и говорить.",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше о Беннете II",
-                "Content": "«Папы»... Так я называю старых искателей приключений из мондштадтской Гильдии. Говорят, что, когда я был сиротой, они спасли меня из самой наиопаснейшей ситуации. Невероятно, правда? Я такой неудачливый, а они меня всё-таки спасли, и я дожил до сегодняшнего дня. Это просто чудо.",
+                "Title": "Character Story 2",
+                "Content": "There was once a predicament of incomparable despair.<br>A predicament that had all but swallowed an old adventurer.<br>The scorching flames scalded his skin, the deafening thunder almost ruptured his eardrums, and the hollering winds threatened to rip his soul from him.<br>At the end of his hellish journey, what awaited him was... a baby.<br>The old adventurer thought he was the first living thing to pass through this arduous ordeal. But how could he explain that which lay before him?<br>In that moment, it hit him, and he believed it to be true.<br>\"This baby must be... a child abandoned by the world itself.\"<br>Though there were no mighty artifacts, jewelry, or gold, the old man's face did not seem disappointed in the slightest, for he regarded this baby, whose life hung by a mere thread, to be his treasure.<br>\"This child is what I was meant to find on this journey,\" he thought as he took the baby into his arms.<br>Even if what he was about to do opposed the will of the world itself, he was unafraid.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Беннете III",
-                "Content": "Ты всё-таки заметил{F#а}... Хех. Да, в Отряде Бенни уже давно никого кроме меня нет. Из-за того, что я такой неудачливый, любое самое безопасное приключение становится смертельно опасным, и никто не хочет следовать за таким командиром... Ты тоже так думаешь?",
+                "Title": "Character Story 3",
+                "Content": "The old adventurer died from severe injuries before being able to tell this story, leaving only the child he had saved.<br>On his deathbed, he only managed four final words: \"will,\" \"adventure,\" and \"final treasure.\"<br>Several single, childless, old adventurers in the Adventurers' Guild in Mondstadt raised the child as their own and named him Bennett.<br>Being raised by the Guild, Bennett referred to everyone as \"Dad.\"<br>\"Dad, your dentures fell into the bowl!\" \"Dad, you should stop wearing that old leather armor. Where are the undergarments I bought you?\" \"Dad, it's raining, better keep your distance from me so you don't get struck by lightning!\"<br>Taking care of all his aging dads who have no family has taken up most of his time outside of adventuring.<br>\"The dads certainly have found a treasure, haha!\"<br>Cyrus, the current Guild Master, laughed, giving Bennett a pat on the back.<br>Though he is unlucky himself, he can at least try to bring luck to those he cares about. At least, that's how Bennett feels.<br>Bennett the Unlucky still strives to find his own lucky treasure through his series of unfortunate events.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Беннете IV",
-                "Content": "Я родился неудачливым. Всю жизнь так было, и я уже привык. Но знаешь что? Если на это посмотреть с другой стороны, то на самом деле моя неудача - это даже хорошо. Рано или поздно она меня всё-таки прикончит, и поэтому я стараюсь жить на полную, больше путешествовать и встречать разных людей. А иначе, может быть, никогда бы тебя и не встретил! Ты можешь такое вообразить?",
+                "Title": "Character Story 4",
+                "Content": "Oz the Raven, Fischl's familiar, said Bennett is \"the most tenacious young man in the world.\"<br>Indeed, Bennett's share of bad luck throughout his life can be seen from his scars, old and new.<br>Attacked by monsters, buried in collapsed ruins, falling from cliffs... A wealth of \"unfortunate events\" has taught Bennett how to deal with more of them in the future.<br>Barbara, the Deaconess at the Church of Favonius, was once surprised by how skilled Bennett is at treating dislocated joints.<br>Another gift from his ordeals is his jaw-dropping talent for combat.<br>\"Look at his moves... Doesn't that hurt?\" Grand Master Varka of the Knights was extremely intrigued after seeing Bennett in combat.<br>It's not that Bennett doesn't feel pain — he has simply gotten used to it. He adapted to the pain as others would to pungent smells or blinding light.<br>Therefore, the way Bennett dives into battles head-on without reservation has become a signature of his.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Беннете V",
-                "Content": "Вот время летит, мы уже так долго путешествуем вместе. Вообще, у меня одна мечта. Когда мондштадтская Гильдия искателей приключений станет самой большой Гильдией семи королевств, я хочу объездить весь Тейват! Отряд Бенни станет самым великим отрядом, а мы с тобой - самыми великими искателями приключений! ...Спрашиваешь, когда ты успел{F#а} вступить в отряд? Ой, я точно уже не помню, но это ведь мелочи, да?",
+                "Title": "Character Story 5",
+                "Content": "What does death mean, exactly? Always walking the thin line between life and death, Bennett can't help but wonder.<br>Bennett knows that the old adventurer who saved him has left many praiseworthy stories and legends after his death.<br>He knows that adventurers will not have weeping at their funerals, only toasts made in their names by old comrades.<br>He knows, to the adventurers of Mondstadt, a \"good death\" comes at the end of a life given to the pursuit of treasure and the secrets of the world. Once over, their souls are brought back to their homeland by Barbatos.<br>He once feared death.<br>However, after pondering on this matter some more, he now feels death may be something fortunate for an adventurer...<br>Not that fortune has anything to do with him.<br>\"Onto the next treasure!\" And with that, Bennett puts this thinking business behind him.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Беннета...",
-                "Content": "Мне всё нравится, но больше всего мне нравятся приключения! Когда-нибудь я найду самое драгоценное в мире сокровище, и тогда папы заживут припеваючи, а мондштадтская Гильдия станет самой популярной!",
+                "Title": "Adhesive Bandage",
+                "Content": "Whenever he suffers severe injuries such as fractures or excessive loss of blood, Bennett will go to the Cathedral to seek treatment from Deaconess Barbara.<br>\"Sorry, it's me again...\" Bennett will say, scratching the back of his head.<br>Barbara, however, will just shake her head, and with a \"let's deal with those scratches as well,\" she will toss him some adhesive bandages.<br>Such displays of concern may be inadvertent, but they have a special place in Bennett's heart. He sticks those bandages on his wounds with the care of one pinning a medal to their chest, before thanking her wholeheartedly.<br>Bennett keeps many such bandages in his utility pouch when he goes on adventures. Ones he gets from his dads, from Barbara, from Katheryne... and from adventurers he sometimes meets by chance after getting injured.<br>These tiny tokens of goodwill form a tangible collection of fair fortune unique to Bennett.<br>\"Well, since everyone's by my side, I guess I'm not that unlucky after all.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Bennett's passion for adventure is unstoppable.<br>He wants to constantly explore, challenge, sweat it out, and eventually grow old on the adventurer's path.<br>But there was once when he met with a true crisis.<br>Just as that old adventurer had so long ago, Bennett was in a predicament that would cause any other person to despair.<br>\"Losing this much blood... Not good.\"<br>But Bennett did not stop. \"There's no reason to turn back,\" he thought.<br>Somehow, he just knew that all the agonizing misfortune he had suffered up till this point was for the sake of overcoming this precarious position.<br>But at the end of his hellish journey, what he found at the end was — nothing at all.<br>\"Ha, returning empty-handed is... part of an adventure. I... don't mind...\"<br>At last, his tightly-wound emotions came loose, allowing his many injuries to rob him of his consciousness, and he collapsed.<br>When he reawakened, he found that his wounds had been cauterized by a mysterious flame, stopping both the bleeding and the pain.<br>A jewel pulsed warmly in the palm of his hand, its rhythm in time with the heartbeat in his chest — the beating heart of an adventurer.<br>This was not the mercy of the world, or that fate took pity on him. Rather, this was his \"final reward,\" one befitting a person with Bennett's burning passion.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "This is your team? Cool... I like the vibe. I'm Bennett, leader of Benny's Adventure Team. Any chance we can team up? Please?",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Беннета...",
-                "Content": "Ну, если настаиваешь... В особенно неудачные дни у меня портится настроение. Например, когда возвращаешься из приключения с пустыми руками, или когда у папы обостряется старая болезнь. Но это не беспокойство, поспишь и всё пройдёт. Новый день - новое начало.",
+                "Title": "Chat: Treasures",
+                "Content": "Let's go find some treasure!",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Мясо! Мясо лучше всего наполняет человека энергией! Куриный шашлычок с грибами, мясной стейк, цыплёнок в медовом соусе - это всё мои коронные блюда. Будешь со мной путешествовать - никогда не проголодаешься.",
+                "Title": "Chat: Adventures",
+                "Content": "No one's joined me on an adventure in ages. C'mon, let's go!",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Хотя искатель приключений не может привередничать, но я не очень люблю острое, например, заоблачный перчик. Как съем, так сразу дыхание перехватывает, как будто острота прямо в лёгкие попадает, а потом ещё из туалета не вылезешь. Откуда только такие дьявольские овощи берутся...",
+                "Title": "Chat: Self-Deprecation",
+                "Content": "\"Good things come to those who don't wait around!\" That's what they say, anyway. Knowing my luck, the opposite is probably true for me...",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Ого, вот это повезло! Ха-ха... Постой! Неужели это значит, что я израсходовал всю свою удачу на сегодня?..",
+                "Title": "When It Rains",
+                "Content": "It always rains when I go on an adventure.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Всё, что ты готовишь, невероятно вкусно! Ты просто {F#потрясающая}{M#потрясающий}!",
+                "Title": "When Thunder Strikes",
+                "Content": "Don't stand too close to me, or you might get hit by lightning too.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "О нет... Живот болит...",
+                "Title": "When the Sun Is Out",
+                "Content": "Weather's not bad today... Oh crud, I jinxed it! Now it's bound to rain.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днём рождения! Желаю тебе удачи в этом году! Не волнуйся, невезение не заразно, все неприятности идут ко мне, ты им не нуж{M#ен}{F#на}.",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Careful! In this kind of wind, it's easy to get hit in the head by flying rocks.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Все мои способности улучшились! Кроме удачи, ха-ха.",
+                "Title": "Good Morning",
+                "Content": "Morning! Where's the adventure at today?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "I brought a sandwich. You want some? I'll give you hal- *choking* *spluttering* ...Phew. Sorry, nearly choked to death there!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Hey, wanna go talk to my dads for a bit? They tell the best adventure stories!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "You're headed off? Cool. It was awesome adventuring with you. We should totally do it again!",
+                "Tips": []
+            },
+            {
+                "Title": "About Bennett: Adventure Team",
+                "Content": "I'm the leader of Benny's Adventure Team — a rising star in the Mondstadt Adventurers' Guild! ...Where are the others? Ah, haha, they're all on leave right now.",
+                "Tips": []
+            },
+            {
+                "Title": "About Bennett: Bad Luck",
+                "Content": "Eh, it's not as bad as you've heard! Everyone falls into a trapper's pit or gets hit on the head by a falling tree now and then, right?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Teammates",
+                "Content": "Hahaha, you wish! Benny's Adventure Team has had no vacancies in ages... I mean, you must be spoiled for choice, right? Why'd you wanna join the unluckiest adventurer alive, anyway?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Division of Labor",
+                "Content": "From now on, I'll distract the monsters and set off the traps while you grab the treasure. Sound good? ...You don't like it? Oh — don't worry about me getting injured! It's what I'm best at... And for you, it would be my pleasure!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Dangerous Places",
+                "Content": "I think I get why you teamed up with me now. It's 'cause we're the same, you and I — we both like that adrenaline rush you get from being in dangerous situations. That's what makes adventuring so addictive!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Getting recognized by the gods was the last thing I expected, seeing as how I'm so unlucky all the time. But if the gods haven't given up on me, I guess that means I shouldn't give up on me either.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Do you wanna come and see the view of Mondstadt from above some time? It's real pretty at night, when the city's all lit up and you can see the moon reflected on Cider Lake... Huh? From where? Haha, well, there was this one time when I got picked up by a tornado and ended up on this cliff way up high— Not interested? Oh, okay then, never mind.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "I actually quite like cabbage. It's not much to look at, but you can't imagine a world without it. You can grow it anywhere, it goes with everything, and the flavor never gets in the way. I dunno, there's something... nice about being ordinary.",
+                "Tips": []
+            },
+            {
+                "Title": "About Barbara",
+                "Content": "She's the best singer and dancer out there! I always go to watch her in concert after an adventure goes south — it really lifts my mood, chanting along with all the other fans, cheering her on. It's really kinda magical! It's no wonder she's so popular... Boy, if I had even half her popularity as leader of my adventure team...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Klee",
+                "Content": "She's a cute kid... but I have to keep my distance. Whenever she plays with me, her bombs always end up going off... It's not so much me I'm worried about, it would just be awful if something happened to Klee. The Knights of Favonius would never forgive me, that's for sure.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Fischl",
+                "Content": "Oh yeah, the Prinzessin der Verurteilung from the world beyond! She's amazing. I keep asking her if we can go adventuring in her home world together, but each time I bring it up she sort of avoids the topic... She's probably just worried about my safety. Her home world sounds like a dangerous place, for sure.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "I keep meaning to ask Master Jean for some help with the Mondstadt Adventurers' Guild, but I don't know how to go about it. The Guild doesn't have as many rules and regulations as the Knights of Favonius, the dads and I are pretty laid back about everything. Pretty sure that attitude wouldn't fly with Jean though... I guess I should read up on the Knights' etiquette or something?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Varka",
+                "Content": "He's my role model! Talk about team leaders — he's the Grand Master! Leads the whole darn Knights of Favonius! How incredible do you have to be to do that!? Recently, though, I've been thinking that having a smaller Adventure Team isn't such a bad thing after all. I mean, if things got too busy in the team, I'd have no time to look after all my dads in the guild, would I? Yeah... Yeah, things are fine the way they are.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Razor",
+                "Content": "Wolvendom guy! Looks a little on the feral side... doesn't talk much... but he's alright! We both love eating meat, so we got that in common. I sometimes cook some meat for him, and he teaches me how wolves communicate in return. Haha! You should join us next time!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Amber",
+                "Content": "Oh, I know who you mean. The girl who's always charging around all over the place. She's always off adventuring in the wild, just like me... But if you ever see her near a cooking pot, you'll soon find a cloud of thick black smoke blowing in your direction, followed by the smell of burnt steak... Huh, maybe she was born unlucky too?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Noelle",
+                "Content": "Noelle's someone I've been watching for a while. She's really talented, and extremely hardworking. But somehow she's still a maid — the Knights of Favonius still haven't made her a knight. It's a shame, don't you think? Boy, if she switched to the Adventurers' Guild, she'd easily be one of the best there is.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Bennett: I",
+                "Content": "Oh... you wanna know about me? Haha, I'm just your average adventurer. 'Cept I'm more unlucky than average. Anyway, I'm nothing compared to you — you're the star of all those legendary tales. What do I got to show for myself?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Bennett: II",
+                "Content": "\"The dads...\" That's how I refer to all the older adventurers in Mondstadt. Apparently, I was an orphan kid that they rescued from the most perilous situation ever. How cool is that? I have such terrible luck all the time, and yet I was rescued against the odds and survived all this time. It's a miracle if you ask me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Bennett: III",
+                "Content": "You've, uh, noticed then... Heh. Yeah, Benny's Adventure Team has been me on my own for a long time now. Reason is, I have such bad luck that even the most benign of adventures end up turning into the adventure from hell, and no one wants to come with me... Do you feel the same way?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Bennett: IV",
+                "Content": "I was born unlucky. That's just the way it is, and I've lived with it so long now that I'm just used to it. But you know what? Maybe it's a good thing. It means I know that whatever luck I do have left is gonna run out sooner rather than later... so I'd better make the most of my life while it lasts. You know, go on plenty of adventures, meet loads of people... I mean, if I didn't live like that, I may never have even met you! Can you imagine? Haha!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Bennett: V",
+                "Content": "Time flies! We've been a team for a while now, haven't we? Anyway, I have a dream I wanna tell you about. Once the Mondstadt Adventurers' Guild becomes the biggest branch in Teyvat, I wanna go adventuring all over the whole world! Benny's Adventure Team will be the greatest adventure team there ever was, because you and me are the greatest adventurers! ...\"Since when?\" Uh... I don't remember exactly when you signed onto Benny's Adventure Team. But whatever, it's just details, right?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Bennett's Hobbies",
+                "Content": "I like all kinds of things, but most of all, I like adventures! One day, I'm gonna find the most valuable treasure in the whole world, and then my dads can have a better life... and the Mondstadt Adventurers' Guild will be back in business!",
+                "Tips": []
+            },
+            {
+                "Title": "Bennett's Troubles",
+                "Content": "Hmm... Well, if you really wanna know... When I have a bad day, I feel a bit glum. Like, it sucks when I come back empty-handed from an adventure, or when one of my dads' old injuries starts acting up. But... they're just small things, really. After a good night's sleep, I forget all about them. New day, new start! Haha!",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "Meat! Meat is the best sustenance there is. Chicken-Mushroom Skewers, Steaks, and Sweet Madames are all my specialties. You won't go hungry if you come adventuring with me, that's for sure!",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "You can't really afford to be picky as an adventurer. That said, I can't really handle spicy food. I find it hard to breathe after eating Jueyun Chilis, like the spice went right into my lungs. And there's no avoiding the diarrhea afterward... It's the devil's fruit, I say. Who knows where it came from?",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Whoa, lucky me! Haha... Oh wait! Does that mean I just used all of my good luck for today...?",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Literally everything you cook ends up tasting amazing. Hehe, you're awesome!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Oh no... my stomach hurts...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy birthday! Best of luck in the year ahead. Don't worry, bad luck isn't contagious! As long as I'm around, it'll be drawn to me and not you, so you're safe.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "I feel stronger in every sense! Just as unlucky as ever, though. Hehe.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "А я тебя уже догоняю, путешественни{F#ца}{M#к}! Шаг за шагом!",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "I'm catching up with you, Traveler! One step at a time.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Я стал таким сильным! Как мне тебя отблагодарить? А, точно! Я знаю одно подземелье, где спрятано бесценное сокровище. Пойдём поищем?",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Wow, check out all this power! How can I repay you, though? Hmm... Oh yeah! I know this Domain where there's a priceless treasure hidden somewhere inside! Let's go hit it up!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Благодаря тебе я достаточно сильный, чтобы защищать других людей. Теперь их мнение обо мне будет понемногу меняться. Раньше я был неудачливый Беннет без живого места на теле, а теперь я надёжный искатель приключений! Хе-хе, хорошо бы.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Thanks to your help, I should finally be able to keep everyone safe now. Hopefully, people's opinions of me will start to change. Once the unluckiest guy alive, with a million cuts and bruises to show it. Now, a dependable adventurer at long last! ...Heh, well, I—I can hope.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Хэх!",
+                "Title": "Elemental Skill: I",
+                "Content": "Hah!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Зажжём здесь всё!",
+                "Title": "Elemental Skill: II",
+                "Content": "Let's light it up!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Проваливай!",
+                "Title": "Elemental Skill: III",
+                "Content": "Get outta here!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык IV",
-                "Content": "Ха-а!",
+                "Title": "Elemental Skill: IV",
+                "Content": "Haah!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык V",
-                "Content": "В укрытие!",
+                "Title": "Elemental Skill: V",
+                "Content": "Take cover!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык VI",
-                "Content": "С дороги!",
+                "Title": "Elemental Skill: VI",
+                "Content": "Outta the way!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Всем назад!",
+                "Title": "Elemental Burst: I",
+                "Content": "Everybody stand back!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Иду в наступление!",
+                "Title": "Elemental Burst: II",
+                "Content": "I'm going in!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Команда мечты!",
+                "Title": "Elemental Burst: III",
+                "Content": "Teamwork is dreamwork!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Время приключений!",
+                "Title": "Sprint Start: I",
+                "Content": "Adventure time!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта II",
-                "Content": "Поехали!",
+                "Title": "Sprint Start: II",
+                "Content": "Off we go!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Вот это я и называю сокровищем!",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Now that's what I call treasure!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Даже ещё лучше! Какой удачный день!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Even better than I imagined! It's my lucky day!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Это чудо!",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "*chuckle* It's a miracle!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Проклятье, бинты закончились...",
+                "Title": "Low HP: I",
+                "Content": "Shoot, I can't afford any more bandages...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Не беспокойся, я справлюсь.",
+                "Title": "Low HP: II",
+                "Content": "Don't worry. I got this.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Я всегда встаю на ноги, смотрите...",
+                "Title": "Low HP: III",
+                "Content": "I always bounce back, just watch me...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "У тебя проблемы! Я этим займусь!",
+                "Title": "Ally at Low HP: I",
+                "Content": "You're in over your head! Lemme try!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Эй, выбери кого-нибудь своего размера!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Hey, pick on someone your own size!",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Отряд Бенни... Зря вы на меня положились...",
+                "Title": "Fallen: I",
+                "Content": "Benny's Adventure Team... I have failed you...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Мне просто не повезло...",
+                "Title": "Fallen: II",
+                "Content": "This is just my luck...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Проклятие... нельзя снять...",
+                "Title": "Fallen: III",
+                "Content": "Couldn't break... the curse...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Вот уж не ожидал.",
+                "Title": "Light Hit Taken: I",
+                "Content": "Didn't see that coming.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Утром будет больно...",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "That's gonna hurt in the morning...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Почему они никогда не промахиваются?",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Why do they never miss?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Ты... приглашаешь меня в отряд?",
+                "Title": "Joining Party: I",
+                "Content": "Y—You want me on your team?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Я не задержу вас!.. Почти.",
+                "Title": "Joining Party: II",
+                "Content": "I won't hold you back! ...Much.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Круто!",
+                "Title": "Joining Party: III",
+                "Content": "Gonna be epic!",
                 "Tips": []
             }
         ]
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Обход злоключений",
-                "Desc": "Наряд Беннета. Старая форма искателя приключений с многочисленными швами и латками.",
+                "Name": "Fortune's Favor",
+                "Desc": "Bennett's outfit. An old adventurer's uniform that has been patched and sewn up in various places.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -480,16 +480,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108116,
             "JD": 108006,
-            "Name": "<b>Тейватская хрустящая яичница</b>",
-            "Eff": "Воскрешает персонажа и восстанавливает ему 10% от макс. HP + 150 HP.",
-            "Desc": "Особое блюдо Беннета. По какой-то неизвестной причине края яйца слегка подгорели. Но стоит признать, что хруст подгоревших краёв дарит любителям яичницы новые ощущения.",
+            "Name": "<b></b>",
+            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
+            "Desc": "Bennett's specialty. For some reason, every single fried egg is a little burnt around the edges. That said, the burnt crisp does lend a whole new flavor to the dish.",
             "Recipe": {
                 "100062": 1
             }
         },
         "Namecard": {
-            "Name": "<b>Одобрение</b>",
-            "Desc": "Именная карта.<br>Признание печально известного отряда Бенни.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>A sign of recognition from Benny's Adventure Team.",
             "Pic": "UI_NameCardPic_Bennett_P"
         }
     }

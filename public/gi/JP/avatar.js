@@ -4,12 +4,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Keqing",
         "_id": 42,
-        "Name": "刻晴",
-        "Desc": "「璃月七星」の一人、「玉衡」。「帝君の一言で決まる璃月」に不満を持っている——だが実のところ、神は彼女のような者を高く評価している。",
-        "Title": "疾雷快雨",
-        "Constellation": "紫金錘重座",
+        "Name": "Keqing",
+        "Desc": "The Yuheng of the Liyue Qixing. Keqing has much to say about Rex Lapis's unilateral approach to policymaking in Liyue — but in truth, gods admire skeptics such as her quite a lot.",
+        "Title": "Driving Thunder",
+        "Constellation": "Trulla Cementarii",
         "Nation": "Liyue",
-        "Belong": "璃月七星",
+        "Belong": "Liyue Qixing",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -51,12 +51,12 @@ var __AvatarInfoConfig = [
             "_CH": "谢莹",
             "_EN": "喜多村英梨",
             "_JP": "Kayli Mills",
-            "_KR": "이보희"
+            "_KR": "Lee Bo-hee"
         },
         "NA": [
             "Sethos",
-            "Clorinde",
-            "Sigewinne"
+            "Sigewinne",
+            "Clorinde"
         ],
         "NW": [
             15513,
@@ -66,19 +66,20 @@ var __AvatarInfoConfig = [
         "NR": [],
         "VS": [
             "1",
-            "2"
+            "2",
+            "3"
         ],
-        "Note": "4.7v2"
+        "Note": "4.7v3"
     },
     {
         "_name": "Clorinde",
         "_id": 98,
-        "Name": "クロリンデ",
-        "Desc": "その手に握る剣でフォンテーヌ廷の「正義」を守る、無敗の決闘代理人。JP0B",
-        "Title": "？？？",
-        "Constellation": "レイピア座",
+        "Name": "Clorinde",
+        "Desc": "An undefeated Champion Duelist. Sword in hand, she defends justice in the Court of Fontaine.",
+        "Title": "Candlebearer, Shadowhunter",
+        "Constellation": "Rapperia",
         "Nation": "Fontaine",
-        "Belong": "法廷",
+        "Belong": "Trial Court",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Sword",
@@ -114,24 +115,24 @@ var __AvatarInfoConfig = [
             "Custom": 0.192,
             "Norm": 26191
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 98,
         "_CV": {
-            "_CH": "？？？",
-            "_EN": "？？？",
-            "_JP": "？？？",
-            "_KR": "？？？"
+            "_CH": "???",
+            "_EN": "???",
+            "_JP": "???",
+            "_KR": "???"
         }
     },
     {
         "_name": "Sethos",
         "_id": 97,
-        "Name": "セトス",
+        "Name": "Sethos",
         "Desc": "",
-        "Title": "？？？",
-        "Constellation": "バシレウス · デルタ座",
+        "Title": "Wisdom's Measure",
+        "Constellation": "Basileos Delta",
         "Nation": "Sumeru",
-        "Belong": "？？？",
+        "Belong": "???",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -167,24 +168,24 @@ var __AvatarInfoConfig = [
             "Custom": 96.0,
             "Norm": 19020
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 97,
         "_CV": {
-            "_CH": "？？？",
-            "_EN": "？？？",
-            "_JP": "？？？",
-            "_KR": "？？？"
+            "_CH": "???",
+            "_EN": "???",
+            "_JP": "???",
+            "_KR": "???"
         }
     },
     {
         "_name": "Sigewinne",
         "_id": 95,
-        "Name": "シグウィン",
+        "Name": "Sigewinne",
         "Desc": "",
-        "Title": "？？？",
-        "Constellation": "ネレイス座",
+        "Title": "Wondrous Dragonheir",
+        "Constellation": "Nereides",
         "Nation": "Fontaine",
-        "Belong": "？？？",
+        "Belong": "???",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Bow",
@@ -220,24 +221,24 @@ var __AvatarInfoConfig = [
             "Custom": 0.288,
             "Norm": 21424
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 95,
         "_CV": {
-            "_CH": "？？？",
-            "_EN": "？？？",
-            "_JP": "？？？",
-            "_KR": "？？？"
+            "_CH": "???",
+            "_EN": "???",
+            "_JP": "???",
+            "_KR": "???"
         }
     },
     {
         "_name": "Arlecchino",
         "_id": 96,
-        "Name": "アルレッキーノ",
-        "Desc": "ファデュイ執行官第四位「召使」。冷静かつ冷徹な外交官。「壁炉の家」の子供たちがみな畏れ、頼りにする「お父様」。",
-        "Title": "暝天の凶月",
-        "Constellation": "浄煉の炎座",
+        "Name": "Arlecchino",
+        "Desc": "\"The Knave,\" Fourth of the Fatui Harbingers. A poised, ruthless diplomat. To the children in the House of the Hearth, she is their feared yet dependable \"Father.\"",
+        "Title": "Dire Balemoon",
+        "Constellation": "Ignis Purgatorius",
         "Nation": "Fatui",
-        "Belong": "ファデュイ",
+        "Belong": "Fatui",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -276,21 +277,21 @@ var __AvatarInfoConfig = [
         "Version": "4.6",
         "Fetter": 96,
         "_CV": {
-            "_CH": "???",
-            "_EN": "???",
-            "_JP": "???",
-            "_KR": "???"
+            "_CH": "黄莺",
+            "_EN": "森なな子",
+            "_JP": "Erin Yvette",
+            "_KR": "Lee Myung-hi"
         }
     },
     {
         "_name": "Chiori",
         "_id": 94,
-        "Name": "千織",
-        "Desc": "「千織屋」店主。フォンテーヌの有名なファッションデザイナー。",
-        "Title": "雷鳴の裁錦師",
-        "Constellation": "糸切鋏座",
+        "Name": "Chiori",
+        "Desc": "The owner of Chioriya Boutique. A tailor renowned throughout Fontaine.",
+        "Title": "The Thundering Seamstress",
+        "Constellation": "Cisoria",
         "Nation": "Inazuma",
-        "Belong": "フォンテーヌ廷",
+        "Belong": "Court of Fontaine",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -332,18 +333,18 @@ var __AvatarInfoConfig = [
             "_CH": "陈阳",
             "_EN": "竹達彩奈",
             "_JP": "Brittany Lauda",
-            "_KR": "이다은"
+            "_KR": "Lee Da-eun"
         }
     },
     {
         "_name": "Liuyun",
         "_id": 93,
-        "Name": "閑雲",
-        "Desc": "絶雲仙衆「三眼五顕仙人」の一人。尊称は「留雲借風真君」。仕掛けの術に長けており、俗世の人の営みに思いを寄せている。現在は「閑雲」という名で人の世を渡り歩いている。",
-        "Title": "仙鶴の告げる佳音",
-        "Constellation": "閑鶴座",
+        "Name": "Xianyun",
+        "Desc": "One of the Mighty and Illuminated Adepti of Jueyun, known as \"Cloud Retainer.\" Expert in all kinds of mechanical contraptions, her heart now turns towards the affairs of the mortal world, through which she walks under the name \"Xianyun.\"",
+        "Title": "Passerine Herald",
+        "Constellation": "Grus Serena",
         "Nation": "Liyue",
-        "Belong": "奥蔵山",
+        "Belong": "Mt. Aocang",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -385,18 +386,18 @@ var __AvatarInfoConfig = [
             "_CH": "秦紫翼",
             "_EN": "中臣真菜",
             "_JP": "Stephanie Panisello",
-            "_KR": "강시현"
+            "_KR": "Kang Si-hyun"
         }
     },
     {
         "_name": "Gaming",
         "_id": 92,
-        "Name": "嘉明",
-        "Desc": "剣鞘鏢局の鏢師であり、威水獣舞隊の責任者。",
-        "Title": "頭角を現す駿猊",
-        "Constellation": "醒獅座",
+        "Name": "Gaming",
+        "Desc": "Guard of the Sword and Strongbox Secure Transport Agency, and the head of the \"Mighty Mythical Beasts\" Wushou troupe.",
+        "Title": "Leonine Vanguard",
+        "Constellation": "Leo Expergiscens",
         "Nation": "Liyue",
-        "Belong": "剣鞘鏢局",
+        "Belong": "Sword and Strongbox Secure Transport Agency",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -438,18 +439,18 @@ var __AvatarInfoConfig = [
             "_CH": "谢莹",
             "_EN": "小松昌平",
             "_JP": "Caleb Yen",
-            "_KR": "김윤기"
+            "_KR": "Kim Yoon-gi"
         }
     },
     {
         "_name": "Navia",
         "_id": 91,
-        "Name": "ナヴィア",
-        "Desc": "棘薔薇の会の現会長。愛らしく、強い責任感を持った素晴らしいボス。",
-        "Title": "舵を這うラディアントローズ",
-        "Constellation": "野薔薇座",
+        "Name": "Navia",
+        "Desc": "The current President of Spina di Rosula, who is lovely, dutiful, and a great boss.",
+        "Title": "Helm of the Radiant Rose",
+        "Constellation": "Rosa Multiflora",
         "Nation": "Fontaine",
-        "Belong": "棘薔薇の会",
+        "Belong": "Spina di Rosula",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -491,18 +492,18 @@ var __AvatarInfoConfig = [
             "_CH": "小敢",
             "_EN": "豊崎愛生",
             "_JP": "Brenna Larsen",
-            "_KR": "정해은"
+            "_KR": "Jeong Hae-eun"
         }
     },
     {
         "_name": "Chevreuse",
         "_id": 90,
-        "Name": "シュヴルーズ",
-        "Desc": "心の中にある「正義」を常に遵守する特巡隊隊長。その手にある銃は罪人だけに向けられる。",
-        "Title": "厳罰を与える法の通暁者",
-        "Constellation": "刀銃座",
+        "Name": "Chevreuse",
+        "Desc": "The captain of the Special Security and Surveillance Patrol, who wears justice as an ever-present seal upon her heart. Her musket shall only ever point at the guilty.",
+        "Title": "Executor of Justice",
+        "Constellation": "Sclopetum Ensiferum",
         "Nation": "Fontaine",
-        "Belong": "特巡隊",
+        "Belong": "Special Security and Surveillance Patrol",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -544,18 +545,18 @@ var __AvatarInfoConfig = [
             "_CH": "潘丹妮",
             "_EN": "下地紫野",
             "_JP": "Erica Lindbeck",
-            "_KR": "채민지"
+            "_KR": "Chae Min-ji"
         }
     },
     {
         "_name": "Furina",
         "_id": 89,
-        "Name": "フリーナ",
-        "Desc": "審判の舞台で、誰よりもスポットライトを浴びる存在——拍手が鳴り響き、その幕が閉じられるまで。",
-        "Title": "不休のソリスト",
-        "Constellation": "頌歌者座",
+        "Name": "Furina",
+        "Desc": "The absolute focus of the stage of judgment, until the final applause sounds.",
+        "Title": "Endless Solo of Solitude",
+        "Constellation": "Animula Choragi",
         "Nation": "Fontaine",
-        "Belong": "フォンテーヌ廷",
+        "Belong": "Court of Fontaine",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -597,18 +598,18 @@ var __AvatarInfoConfig = [
             "_CH": "钱琛",
             "_EN": "水瀬いのり",
             "_JP": "Amber Lee Connors",
-            "_KR": "김하영"
+            "_KR": "Kim Ha-young"
         }
     },
     {
         "_name": "Charlotte",
         "_id": 88,
-        "Name": "シャルロット",
-        "Desc": "元気に満ち溢れるスチームバード新聞の記者。いつも「真相」を求めて駆け回っている。",
-        "Title": "真実を求める曇りなきモノクル",
-        "Constellation": "真実明鏡座",
+        "Name": "Charlotte",
+        "Desc": "Indefatigable reporter of The Steambird, constantly on the hunt for the \"truth.\"",
+        "Title": "Lens of Verity",
+        "Constellation": "Hualina Veritas",
         "Nation": "Fontaine",
-        "Belong": "スチームバード新聞社",
+        "Belong": "The Steambird",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -650,18 +651,18 @@ var __AvatarInfoConfig = [
             "_CH": "阮从青",
             "_EN": "和氣あず未",
             "_JP": "Maya Aoki Tuttle",
-            "_KR": "신온유"
+            "_KR": "Shin On-yu"
         }
     },
     {
         "_name": "Neuvillette",
         "_id": 87,
-        "Name": "ヌヴィレット",
-        "Desc": "フォンテーヌの最高審判官。一分の隙もない「公正無私」な振る舞いで名高い。",
-        "Title": "告諭の潮騒",
-        "Constellation": "？？？ / 原海リヴァイアサン座",
+        "Name": "Neuvillette",
+        "Desc": "The Chief Justice of Fontaine, known as the Iudex, is renowned for his unassailable impartiality.",
+        "Title": "Ordainer of Inexorable Judgment",
+        "Constellation": "??? / Leviathan Judicator",
         "Nation": "Fontaine",
-        "Belong": "フォンテーヌ廷",
+        "Belong": "Court of Fontaine",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Catalyst",
@@ -703,18 +704,18 @@ var __AvatarInfoConfig = [
             "_CH": "桑毓泽",
             "_EN": "神谷浩史",
             "_JP": "Ray Chase",
-            "_KR": "곽윤상"
+            "_KR": "Kwak Yoon-sang"
         }
     },
     {
         "_name": "Wriothesley",
         "_id": 86,
-        "Name": "リオセスリ",
-        "Desc": "メロピデ要塞の公爵。漆黒の海底に潜む領主。",
-        "Title": "寂罪の密使",
-        "Constellation": "獄守犬座",
+        "Name": "Wriothesley",
+        "Desc": "Duke of the Fortress of Meropide, Lord Incognito of the murky depths.",
+        "Title": "Emissary of Solitary Iniquity",
+        "Constellation": "Cerberus",
         "Nation": "Fontaine",
-        "Belong": "メロピデ要塞",
+        "Belong": "Fortress of Meropide",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Catalyst",
@@ -756,18 +757,18 @@ var __AvatarInfoConfig = [
             "_CH": "刘北辰",
             "_EN": "小野大輔",
             "_JP": "Joe Zieja",
-            "_KR": "권창욱"
+            "_KR": "Kwon Chang-wook"
         }
     },
     {
         "_name": "Freminet",
         "_id": 85,
-        "Name": "フレミネ",
-        "Desc": "潜水の道を極めた寡黙な少年。氷のように近づきがたい外見の下に、一点の瑕もない純粋な心を秘めている。",
-        "Title": "夢想の海を沈んで",
-        "Constellation": "オートマタ座",
+        "Name": "Freminet",
+        "Desc": "A reserved young man who is well-versed in diving. Beneath his distant, icy demeanor lies a pure heart bereft of all flaws.",
+        "Title": "Yearning for Unseen Depths",
+        "Constellation": "Automaton",
         "Nation": "Fontaine",
-        "Belong": "ブーフ · ド · エテの館",
+        "Belong": "Hotel Bouffes d'ete",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -809,18 +810,18 @@ var __AvatarInfoConfig = [
             "_CH": "锦鲤",
             "_EN": "土岐隼一",
             "_JP": "Paul Castro Jr.",
-            "_KR": "이주승"
+            "_KR": "Lee Ju-seung"
         }
     },
     {
         "_name": "Liney",
         "_id": 84,
-        "Name": "リネ",
-        "Desc": "話術に長け、優れた表現力を持つフォンテーヌの名高い魔術師。巧妙な手品と言葉で観客たちの心を動かす。",
-        "Title": "幻光で惑わすトリック",
-        "Constellation": "黒斑猫座",
+        "Name": "Lyney",
+        "Desc": "A famed Fontainian magician who possesses great stage presence as well as gift of the gab. Audiences are enthralled by his exquisite skills, and they hang on to his every clever word.",
+        "Title": "Spectacle of Phantasmagoria",
+        "Constellation": "Felis Fuscus",
         "Nation": "Fontaine",
-        "Belong": "ブーフ · ド · エテの館",
+        "Belong": "Hotel Bouffes d'ete",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -862,18 +863,18 @@ var __AvatarInfoConfig = [
             "_CH": "锦鲤",
             "_EN": "下野紘",
             "_JP": "Daman Mills",
-            "_KR": "박성영"
+            "_KR": "Park Seong-yeong"
         }
     },
     {
         "_name": "Linette",
         "_id": 83,
-        "Name": "リネット",
-        "Desc": "口数が少なく、表情に乏しいマジックアシスタント。その性格は猫のようにつかみどころがない。",
-        "Title": "綺影で魅せるエレガンス",
-        "Constellation": "白尾猫座",
+        "Name": "Lynette",
+        "Desc": "A magic assistant of few words, her emotions are as inscrutable as any cat's.",
+        "Title": "Elegance in the Shadows",
+        "Constellation": "Felis Alba",
         "Nation": "Fontaine",
-        "Belong": "ブーフ · ド · エテの館",
+        "Belong": "Hotel Bouffes d'ete",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -915,7 +916,7 @@ var __AvatarInfoConfig = [
             "_CH": "可可味",
             "_EN": "篠原侑",
             "_JP": "Anairis Quiñones",
-            "_KR": "이세레나"
+            "_KR": "Lee Serena"
         }
     },
     {
@@ -1005,12 +1006,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Momoka",
         "_id": 61,
-        "Name": "綺良々",
-        "Desc": "稲妻の配達会社「狛荷屋」の配達員。仕事を愛し、人間社会に憧れている「猫又」。",
-        "Title": "檐宇遊猫",
-        "Constellation": "箱筥座",
+        "Name": "Kirara",
+        "Desc": "A courier for Komaniya Express, a delivery company in Inazuma. A nekomata who loves her job and human society.",
+        "Title": "Cat Upon the Eaves",
+        "Constellation": "Arcella",
         "Nation": "Inazuma",
-        "Belong": "狛荷屋",
+        "Belong": "Komaniya Express",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1052,18 +1053,18 @@ var __AvatarInfoConfig = [
             "_CH": "孙艳琦",
             "_EN": "鈴代紗弓",
             "_JP": "Julia Gu",
-            "_KR": "강은애"
+            "_KR": "Kang Eun-ae"
         }
     },
     {
         "_name": "Baizhuer",
         "_id": 82,
-        "Name": "白朮",
-        "Desc": "薬舗「不卜廬」の店主。「長生」という名の白蛇を体に乗せている。薬に精通しており、いつも深く考えを巡らせているが、他人が彼の思考を読み取ることは難しい。",
-        "Title": "遵生合和",
-        "Constellation": "懸壺座",
+        "Name": "Baizhu",
+        "Desc": "The owner of Bubu Pharmacy, who is rarely seen without the white snake named Changsheng. His medicinal knowledge is encyclopedic, and his personal intrigues subtle.",
+        "Title": "Beyond Mortality",
+        "Constellation": "Lagenaria",
         "Nation": "Liyue",
-        "Belong": "不卜廬",
+        "Belong": "Bubu Pharmacy",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Catalyst",
@@ -1102,21 +1103,21 @@ var __AvatarInfoConfig = [
         "Version": "3.6",
         "Fetter": 82,
         "_CV": {
-            "_CH": "秦且歌&王晓彤",
-            "_EN": "遊佐浩二&庄子裕衣",
-            "_JP": "Sean Durrie&Xanthe Huynh",
-            "_KR": "이호산&장미"
+            "_CH": "秦且歌 & 王晓彤",
+            "_EN": "遊佐浩二 & 庄子裕衣",
+            "_JP": "Sean Durrie & Xanthe Huynh",
+            "_KR": "Yi Ho-san & Jang Mi"
         }
     },
     {
         "_name": "Kaveh",
         "_id": 81,
-        "Name": "カーヴェ",
-        "Desc": "スメールの著名建築デザイナー。多くの物事に対し、行き過ぎた思いやりの心を持つ。唯美主義者だが、現実に悩まされている。",
-        "Title": "天穹の鏡",
-        "Constellation": "極楽鳥座",
+        "Name": "Kaveh",
+        "Desc": "A renowned architect from Sumeru who perhaps cares a bit too much about too many things. He is an aesthete troubled by reality.",
+        "Title": "Empyrean Reflection",
+        "Constellation": "Paradisaea",
         "Nation": "Sumeru",
-        "Belong": "個人デザインアトリエ",
+        "Belong": "Independent Design Studio",
         "Grade": 4,
         "Type": "Male",
         "Weapon": "Claymore",
@@ -1158,18 +1159,18 @@ var __AvatarInfoConfig = [
             "_CH": "刘三木",
             "_EN": "内田雄馬",
             "_JP": "Ben Balmaceda",
-            "_KR": "이정민"
+            "_KR": "Lee Jeong-min"
         }
     },
     {
         "_name": "Mika",
         "_id": 80,
-        "Name": "ミカ",
-        "Desc": "平凡な家庭に生まれた若い騎士。小隊では「前進測量士」を担当している。控えめで慎重な性格の持ち主。",
-        "Title": "霜晴の測量",
-        "Constellation": "森鳩座",
+        "Name": "Mika",
+        "Desc": "A young knight born to an ordinary family. He serves as a Front-Line Surveyor in his Company. He is a low-key and cautious character.",
+        "Title": "Coordinates of Clear Frost",
+        "Constellation": "Palumbus",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Pole",
@@ -1211,18 +1212,18 @@ var __AvatarInfoConfig = [
             "_CH": "邓宥希",
             "_EN": "三瓶由布子",
             "_JP": "Robb Moreira",
-            "_KR": "윤은서"
+            "_KR": "Yoon Eun-seo"
         }
     },
     {
         "_name": "Dehya",
         "_id": 79,
-        "Name": "ディシア",
-        "Desc": "スメールの砂漠を気の赴くままに渡り歩く傭兵集団「エルマイト旅団」のメンバー。屈強で勇敢な戦士。「エルマイト旅団」ではかなり名が通っている。",
-        "Title": "熾鬣の獅子",
-        "Constellation": "マンティコア座",
+        "Name": "Dehya",
+        "Desc": "A member of the Eremites, a mercenary organization that roams the sands of Sumeru. Valiant and powerful, she enjoys great fame amongst her fellow Eremites.",
+        "Title": "Flame-Mane",
+        "Constellation": "Mantichora",
         "Nation": "Sumeru",
-        "Belong": "エルマイト旅団",
+        "Belong": "The Eremites",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -1264,18 +1265,18 @@ var __AvatarInfoConfig = [
             "_CH": "陈雨",
             "_EN": "福原綾香",
             "_JP": "Amber May",
-            "_KR": "김현심"
+            "_KR": "Kim Hyeon-sim"
         }
     },
     {
         "_name": "Alhatham",
         "_id": 78,
-        "Name": "アルハイゼン",
-        "Desc": "スメール教令院の現書記官。並外れた知恵と才能の持ち主。悠々自適の生活を送っており、人に行方を知られることは滅多にない。",
-        "Title": "権謀教戒",
-        "Constellation": "隼座",
+        "Name": "Alhaitham",
+        "Desc": "The current scribe of the Sumeru Akademiya, a man endowed with extraordinary intelligence and talent. He lives free — free from the searching eyes of ordinary people, anyway.",
+        "Title": "Admonishing Instruction",
+        "Constellation": "Vultur Volans",
         "Nation": "Sumeru",
-        "Belong": "スメール教令院",
+        "Belong": "Sumeru Akademiya",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Sword",
@@ -1317,18 +1318,18 @@ var __AvatarInfoConfig = [
             "_CH": "杨超然",
             "_EN": "梅原裕一郎",
             "_JP": "Nazeeh Tarsha",
-            "_KR": "전승화"
+            "_KR": "Jun Seung-hwa"
         }
     },
     {
         "_name": "Yaoyao",
         "_id": 77,
-        "Name": "ヨォーヨ",
-        "Desc": "歌塵浪市真君のもっとも幼い弟子。優しくて思いやりのある「おませさん」。",
-        "Title": "仙蕊玲瓏",
-        "Constellation": "木犀座",
+        "Name": "Yaoyao",
+        "Desc": "Streetward Rambler's youngest disciple. A gentle and caring \"little adult.\"",
+        "Title": "Burgeoning Grace",
+        "Constellation": "Osmanthus",
         "Nation": "Liyue",
-        "Belong": "歌塵浪市真君洞天",
+        "Belong": "Streetward Rambler's Abode",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Pole",
@@ -1370,18 +1371,18 @@ var __AvatarInfoConfig = [
             "_CH": "刘颐诺",
             "_EN": "門脇舞以",
             "_JP": "Kelsey Jaffer",
-            "_KR": "유혜지"
+            "_KR": "Yu Hye-ji"
         }
     },
     {
         "_name": "Faruzan",
         "_id": 76,
-        "Name": "ファルザン",
-        "Desc": "「百年前」から訪れた学者。自ら好んで先輩と名乗り、各種古代文字や古典ギミックに精通している。",
-        "Title": "機求封秘",
-        "Constellation": "藤蔓の花飾座",
+        "Name": "Faruzan",
+        "Desc": "A researcher from \"one hundred years ago.\" She enjoys self-identifying as everyone's senior, and has significant knowledge of ancient scripts and machines of all kinds.",
+        "Title": "Enigmatic Machinist",
+        "Constellation": "Flosculi Implexi",
         "Nation": "Sumeru",
-        "Belong": "ハルヴァタット学院",
+        "Belong": "Haravatat",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -1423,18 +1424,18 @@ var __AvatarInfoConfig = [
             "_CH": "阎萌萌",
             "_EN": "堀江由衣",
             "_JP": "Chandni Parekh",
-            "_KR": "김유림"
+            "_KR": "Kim Yu-rim"
         }
     },
     {
         "_name": "Wanderer",
         "_id": 75,
-        "Name": "放浪者",
-        "Desc": "正体が謎に包まれた放浪者。修験者のような身なりをしているが、それらしき言動は見られない。",
-        "Title": "久世浮傾",
-        "Constellation": "浪客座",
+        "Name": "Wanderer",
+        "Desc": "A wayfaring figure whose identity is a mystery. He dresses like a mountain ascetic, but he certainly does not act the part.",
+        "Title": "Eons Adrift",
+        "Constellation": "Peregrinus",
         "Nation": "Sumeru",
-        "Belong": "なし",
+        "Belong": "None",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Catalyst",
@@ -1476,18 +1477,18 @@ var __AvatarInfoConfig = [
             "_CH": "鹿喑",
             "_EN": "柿原徹也",
             "_JP": "Patrick Pedraza",
-            "_KR": "민승우"
+            "_KR": "Min Seung-woo"
         }
     },
     {
         "_name": "Layla",
         "_id": 74,
-        "Name": "レイラ",
-        "Desc": "理論占星学を専攻するルタワヒスト学院の学生。時々夢遊状態になる。寝不足が長期にわたり続いており、睡眠障害に悩まされている。",
-        "Title": "綺思と夜星",
-        "Constellation": "夜鶯座",
+        "Name": "Layla",
+        "Desc": "A Rtawahist student who specializes in Theoretical Astrology. Heavily prone to somnambulism and locked in a grinding war with sleep deprivation, the problem of restful slumber is a most troubling one to her.",
+        "Title": "Fantastical Evening Star",
+        "Constellation": "Luscinia",
         "Nation": "Sumeru",
-        "Belong": "ルタワヒスト学院",
+        "Belong": "Rtawahist",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1529,18 +1530,18 @@ var __AvatarInfoConfig = [
             "_CH": "侯小菲",
             "_EN": "富田美憂",
             "_JP": "Ashely Biski",
-            "_KR": "강새봄"
+            "_KR": "Kang Sae-bom"
         }
     },
     {
         "_name": "Nahida",
         "_id": 73,
-        "Name": "ナヒーダ",
-        "Desc": "スラサタンナ聖処に幽棲する籠の中の鳥。夢の中でしか世界を眺めることができない。",
-        "Title": "白草浄華",
-        "Constellation": "知恵の主座",
+        "Name": "Nahida",
+        "Desc": "A caged bird secluded within the confines of the Sanctuary of Surasthana who can only see the world in her dreams.",
+        "Title": "Physic of Purity",
+        "Constellation": "Sapientia Oromasdis",
         "Nation": "Sumeru",
-        "Belong": "スメールシティ",
+        "Belong": "Sumeru City",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Catalyst",
@@ -1582,18 +1583,18 @@ var __AvatarInfoConfig = [
             "_CH": "花玲",
             "_EN": "田村ゆかり",
             "_JP": "Kimberley Anne Campbell",
-            "_KR": "박시윤"
+            "_KR": "Park Shi-yoon"
         }
     },
     {
         "_name": "Candace",
         "_id": 72,
-        "Name": "キャンディス",
-        "Desc": "琥珀色の左目を持つ、キングデシェレトの末裔。アアル村のガーディアンをしている。",
-        "Title": "浮金の誓願",
-        "Constellation": "矢盾座",
+        "Name": "Candace",
+        "Desc": "A descendant of King Deshret with an amber left eye. The defender of Aaru Village.",
+        "Title": "Golden Vow",
+        "Constellation": "Sagitta Scutum",
         "Nation": "Sumeru",
-        "Belong": "アアル村",
+        "Belong": "Aaru Village",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -1635,18 +1636,18 @@ var __AvatarInfoConfig = [
             "_CH": "张琦",
             "_EN": "柚木涼香",
             "_JP": "Shara Kirby",
-            "_KR": "전영수"
+            "_KR": "Jun Young-soo"
         }
     },
     {
         "_name": "Cyno",
         "_id": 71,
-        "Name": "セノ",
-        "Desc": "教令院の学者たちを監督する「大マハマトラ」。クシャレワー学院が作った『大マッハマシン』よりも効率よく仕事をこなす。",
-        "Title": "緘秘の裁き",
-        "Constellation": "金狼座",
+        "Name": "Cyno",
+        "Desc": "The General Mahamatra in charge of supervising the researchers of the Akademiya. It is said that when he gets down to work, the General Mahamatra is even more efficient than the \"Great Vayuvyastra\" made by the Kshahrewar.",
+        "Title": "Judicator of Secrets",
+        "Constellation": "Lupus Aureus",
         "Nation": "Sumeru",
-        "Belong": "沈黙の殿",
+        "Belong": "Temple of Silence",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Pole",
@@ -1688,18 +1689,18 @@ var __AvatarInfoConfig = [
             "_CH": "李轻扬",
             "_EN": "入野自由",
             "_JP": "Alejandro Saab",
-            "_KR": "이우리"
+            "_KR": "Lee Woo-ri"
         }
     },
     {
         "_name": "Nilou",
         "_id": 70,
-        "Name": "ニィロウ",
-        "Desc": "「ズバイルシアター」の噂に名高い踊り子。そのダンスはしなやかで美しく、彼女自身も優しく純粋な心で人と接する。",
-        "Title": "絨毯に舞い落ちる蓮光",
-        "Constellation": "睡蓮座",
+        "Name": "Nilou",
+        "Desc": "The star of the Zubayr Theater. She is full of warmth and innocence, and her dances are lively and elegant.",
+        "Title": "Dance of Lotuslight",
+        "Constellation": "Lotos Somno",
         "Nation": "Sumeru",
-        "Belong": "ズバイルシアター",
+        "Belong": "Zubayr Theater",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1741,18 +1742,18 @@ var __AvatarInfoConfig = [
             "_CH": "紫苏九月",
             "_EN": "金元寿子",
             "_JP": "Dani Chambers",
-            "_KR": "채림"
+            "_KR": "Chae Rim"
         }
     },
     {
         "_name": "Tighnari",
         "_id": 69,
-        "Name": "ティナリ",
-        "Desc": "植物学に精通している若き学者、アビディアの森のレンジャー長を務めている。まっすぐな性格で熱意があり、考えなしに行動してしまう者を指導するのが得意。",
-        "Title": "緑土逍遥",
-        "Constellation": "フェネック座",
+        "Name": "Tighnari",
+        "Desc": "A young researcher well-versed in botany who currently serves as a Forest Watcher in Avidya Forest. He is a straight shooter with a warm heart — and a dab hand at guiding even the dullest of pupils.",
+        "Title": "Verdant Strider",
+        "Constellation": "Vulpes Zerda",
         "Nation": "Sumeru",
-        "Belong": "ガンダルヴァー村",
+        "Belong": "Gandharva Ville",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -1794,18 +1795,18 @@ var __AvatarInfoConfig = [
             "_CH": "莫然",
             "_EN": "小林沙苗",
             "_JP": "Zachary Gordon",
-            "_KR": "정의택"
+            "_KR": "Jung Ui-taek"
         }
     },
     {
         "_name": "Dori",
         "_id": 68,
-        "Name": "ドリー",
-        "Desc": "神出鬼没の旅商人。一番好きなものは、キラキラと輝くモラ。",
-        "Title": "夢の庭に隠せし財宝",
-        "Constellation": "ランプ座",
+        "Name": "Dori",
+        "Desc": "An elusive merchant who has a fondness for glittering Mora.",
+        "Title": "Treasure of Dream Garden",
+        "Constellation": "Magicae Lucerna",
         "Nation": "Sumeru",
-        "Belong": "アルカサルザライパレス",
+        "Belong": "The Palace of Alcazarzaray",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Claymore",
@@ -1847,18 +1848,18 @@ var __AvatarInfoConfig = [
             "_CH": "王晓彤",
             "_EN": "金田朋子",
             "_JP": "Anjali Kunapaneni",
-            "_KR": "이명호"
+            "_KR": "Lee Myeong-ho"
         }
     },
     {
         "_name": "Collei",
         "_id": 67,
-        "Name": "コレイ",
-        "Desc": "アビディアの森で活躍する見習いレンジャー。親切な言動の裏には、少し内向的な性格が隠されている。",
-        "Title": "純真を抱く萌蘖",
-        "Constellation": "サーバル座",
+        "Name": "Collei",
+        "Desc": "A trainee ranger active in Avidya Forest. Behind her enthusiastic words and actions hides a slightly introverted personality.",
+        "Title": "Sprout of Rebirth",
+        "Constellation": "Leptailurus Cervarius",
         "Nation": "Sumeru",
-        "Belong": "ガンダルヴァー村",
+        "Belong": "Gandharva Ville",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -1900,7 +1901,7 @@ var __AvatarInfoConfig = [
             "_CH": "秦文静",
             "_EN": "前川涼子",
             "_JP": "Christina Costello",
-            "_KR": "방시우"
+            "_KR": "Bang Siu"
         }
     },
     {
@@ -1990,12 +1991,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Heizo",
         "_id": 59,
-        "Name": "鹿野院平蔵",
-        "Desc": "天領奉行の天才少年探偵。直感が鋭く、洞察力に優れている。",
-        "Title": "乂安を願う者",
-        "Constellation": "子鹿座",
+        "Name": "Shikanoin Heizou",
+        "Desc": "A young prodigy detective from the Tenryou Commission. His senses are sharp and his thoughts are clear.",
+        "Title": "Analytical Harmony",
+        "Constellation": "Cervus Minor",
         "Nation": "Inazuma",
-        "Belong": "天領奉行",
+        "Belong": "Tenryou Commission",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Catalyst",
@@ -2037,18 +2038,18 @@ var __AvatarInfoConfig = [
             "_CH": "林景",
             "_EN": "井口祐一",
             "_JP": "Kieran Regan",
-            "_KR": "정의진"
+            "_KR": "Jung Eui-jin"
         }
     },
     {
         "_name": "Shinobu",
         "_id": 65,
-        "Name": "久岐忍",
-        "Desc": "有能で信頼できる「荒瀧派」の二番手——注：「有能」と「信頼できる」は「荒瀧派」ではなく、二番手のことを表している。",
-        "Title": "煩悩刈除",
-        "Constellation": "煩悩刈座",
+        "Name": "Kuki Shinobu",
+        "Desc": "The capable and reliable Arataki Gang deputy leader. Please note: capable and reliable are not appellations for the \"Arataki Gang,\" but for their deputy leader in specific.",
+        "Title": "Mender of Tribulations",
+        "Constellation": "Tribulatio Demptio",
         "Nation": "Inazuma",
-        "Belong": "荒瀧派",
+        "Belong": "Arataki Gang",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -2090,18 +2091,18 @@ var __AvatarInfoConfig = [
             "_CH": "杨凝",
             "_EN": "水橋かおり",
             "_JP": "Kira Buckland",
-            "_KR": "김율"
+            "_KR": "Kim Yool"
         }
     },
     {
         "_name": "Yelan",
         "_id": 60,
-        "Name": "夜蘭",
-        "Desc": "総務司所属を称する謎の人物。しかし、総務司の名簿上では「存在しない人」となっている。",
-        "Title": "幽谷に咲く蘭",
-        "Constellation": "幽客座",
+        "Name": "Yelan",
+        "Desc": "A mysterious person who claims to work for the Ministry of Civil Affairs, but is a \"non-entity\" on the Ministry of Civil Affairs' list.",
+        "Title": "Valley Orchid",
+        "Constellation": "Umbrabilis Orchis",
         "Nation": "Liyue",
-        "Belong": "岩上茶室",
+        "Belong": "Yanshang Teahouse",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Bow",
@@ -2143,18 +2144,18 @@ var __AvatarInfoConfig = [
             "_CH": "徐慧",
             "_EN": "遠藤綾",
             "_JP": "Laura Post",
-            "_KR": "민아"
+            "_KR": "Min Ah"
         }
     },
     {
         "_name": "Ayato",
         "_id": 66,
-        "Name": "神里綾人",
-        "Desc": "若く有能な社奉行神里家の現当主。穏やかで礼儀正しく、物事をそつなく処理する。",
-        "Title": "磐祭葉守",
-        "Constellation": "神守柏座",
+        "Name": "Kamisato Ayato",
+        "Desc": "The young but highly accomplished head of the Yashiro Commission's Kamisato Clan. Cultured and polite, he is a man of many ways and means.",
+        "Title": "Pillar of Fortitude",
+        "Constellation": "Cypressus Custos",
         "Nation": "Inazuma",
-        "Belong": "社奉行",
+        "Belong": "Yashiro Commission",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Sword",
@@ -2196,18 +2197,18 @@ var __AvatarInfoConfig = [
             "_CH": "赵路",
             "_EN": "石田彰",
             "_JP": "Chris Hackney",
-            "_KR": "장민혁"
+            "_KR": "Jang Min-hyeok"
         }
     },
     {
         "_name": "Yae",
         "_id": 58,
-        "Name": "八重神子",
-        "Desc": "鳴神大社の宮司様であり、「八重堂」の編集長。華やかな見た目の裏には、思いもよらぬ知性と奸智が隠されている。",
-        "Title": "浮世笑百姿",
-        "Constellation": "仙狐座",
+        "Name": "Yae Miko",
+        "Desc": "Lady Guuji of the Grand Narukami Shrine. Also serves as the editor-in-chief of Yae Publishing House. Unimaginable intelligence and cunning are hidden under her beautiful appearance.",
+        "Title": "Astute Amusement",
+        "Constellation": "Divina Vulpes",
         "Nation": "Inazuma",
-        "Belong": "鳴神大社",
+        "Belong": "Grand Narukami Shrine",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -2249,18 +2250,18 @@ var __AvatarInfoConfig = [
             "_CH": "杜冥鸦",
             "_EN": "佐倉綾音",
             "_JP": "Ratana",
-            "_KR": "문유정"
+            "_KR": "Moon Yoo-jung"
         }
     },
     {
         "_name": "Yunjin",
         "_id": 64,
-        "Name": "雲菫",
-        "Desc": "演技と創作の二つの才を持つ璃月劇の看板役者。雲菫の演じる姿は優雅でたおやかであり、まるで彼女の風格を表しているかのようである。",
-        "Title": "紅絨毯に舞う麗姿",
-        "Constellation": "虹章座",
+        "Name": "Yun Jin",
+        "Desc": "A renowned Liyue opera singer who is skilled in both playwriting and singing. Her style is one-of-a-kind, exquisite and delicate, much like the person herself.",
+        "Title": "Stage Lucida",
+        "Constellation": "Opera Grandis",
         "Nation": "Liyue",
-        "Belong": "雲翰社",
+        "Belong": "Yun-Han Opera Troupe",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -2300,20 +2301,20 @@ var __AvatarInfoConfig = [
         "Fetter": 64,
         "_CV": {
             "_CH": "贺文潇&杨扬",
-            "_EN": "小岩井ことり&杨扬",
-            "_JP": "Judy Alice Lee&杨扬",
-            "_KR": "사문영&杨扬"
+            "_EN": "小岩井ことり & Yang Yang",
+            "_JP": "Judy Alice Lee & Yang Yang",
+            "_KR": "Sah Moon-young & Yang Yang"
         }
     },
     {
         "_name": "Shenhe",
         "_id": 63,
-        "Name": "申鶴",
-        "Desc": "仙人の弟子であり、気品溢れる女性。璃月の山奥にひっそりと住み、その気質は仙人のように孤独で淡々としている。",
-        "Title": "孤辰悲哀",
-        "Constellation": "愁疏座",
+        "Name": "Shenhe",
+        "Desc": "An adepti disciple with a most unusual air about her. Having spent much time cultivating in isolation in Liyue's mountains, she has become every bit as cool and distant as the adepti themselves.",
+        "Title": "Lonesome Transcendence",
+        "Constellation": "Crista Doloris",
         "Nation": "Liyue",
-        "Belong": "留雲借風真君洞天",
+        "Belong": "Cloud Retainer's Abode",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -2355,18 +2356,18 @@ var __AvatarInfoConfig = [
             "_CH": "秦紫翼",
             "_EN": "川澄綾子",
             "_JP": "Chelsea Kwoka",
-            "_KR": "이현진"
+            "_KR": "Lee Hyeon-jin"
         }
     },
     {
         "_name": "Itto",
         "_id": 57,
-        "Name": "荒瀧一斗",
-        "Desc": "稲妻城の花見坂で活動する「荒瀧派」の初代親分。なにっ！？荒瀧派なんて聞いたこともないだと？喧嘩売ってんのか、コラァ！？",
-        "Title": "花坂豪快",
-        "Constellation": "天ノ牛座",
+        "Name": "Arataki Itto",
+        "Desc": "The first and greatest head of the Arataki Gang, famed throughout Inazuma City's Hanamizaka... Wait, what? You've never heard of them? Are you trying to be funny here?",
+        "Title": "Hanamizaka Heroics",
+        "Constellation": "Taurus Iracundus",
         "Nation": "Inazuma",
-        "Belong": "荒瀧派",
+        "Belong": "Arataki Gang",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Claymore",
@@ -2408,18 +2409,18 @@ var __AvatarInfoConfig = [
             "_CH": "刘照坤",
             "_EN": "西川貴教",
             "_JP": "Max Mittelman",
-            "_KR": "송준석"
+            "_KR": "Song Jun-seok"
         }
     },
     {
         "_name": "Gorou",
         "_id": 55,
-        "Name": "ゴロー",
-        "Desc": "海祇島軍隊の大将で、部下から厚く信頼されている。",
-        "Title": "雄々しき戎犬",
-        "Constellation": "柴犬座",
+        "Name": "Gorou",
+        "Desc": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
+        "Title": "Canine Warrior",
+        "Constellation": "Canis Bellatoris",
         "Nation": "Inazuma",
-        "Belong": "海祇島",
+        "Belong": "Watatsumi Island",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -2461,18 +2462,18 @@ var __AvatarInfoConfig = [
             "_CH": "杨昕燃",
             "_EN": "畠中祐",
             "_JP": "Cory Yee",
-            "_KR": "이새벽"
+            "_KR": "Lee Sae-byeok"
         }
     },
     {
         "_name": "Tohma",
         "_id": 50,
-        "Name": "トーマ",
-        "Desc": "神里家の家司。稲妻で活躍する「顔役」でもある。",
-        "Title": "渡来介者",
-        "Constellation": "赤楯座",
+        "Name": "Thoma",
+        "Desc": "The Kamisato Clan's housekeeper. A well-known \"fixer\" in Inazuma.",
+        "Title": "Protector From Afar",
+        "Constellation": "Rubeum Scutum",
         "Nation": "Inazuma",
-        "Belong": "社奉行",
+        "Belong": "Yashiro Commission",
         "Grade": 4,
         "Type": "Male",
         "Weapon": "Pole",
@@ -2514,18 +2515,18 @@ var __AvatarInfoConfig = [
             "_CH": "张沛",
             "_EN": "森田成一",
             "_JP": "Christian Banas",
-            "_KR": "류승곤"
+            "_KR": "Ryu Seung-kon"
         }
     },
     {
         "_name": "Aloy",
         "_id": 62,
-        "Name": "アーロイ",
-        "Desc": "かつては異端者であったが、今は機敏で腕の立つ狩人。いついかなる時も、正確無比な矢を放つことができる。",
-        "Title": "「異世界の救世主」",
-        "Constellation": "ノラの義勇兵座",
+        "Name": "Aloy",
+        "Desc": "Formerly an outcast, now a hunter of unparalleled skill. Ready to do the right thing at any time.",
+        "Title": "Savior From Another World",
+        "Constellation": "Nora Fortis",
         "Nation": "OtherRealm",
-        "Belong": "さすらいの女傑",
+        "Belong": "Wandering Heroine",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -2566,19 +2567,19 @@ var __AvatarInfoConfig = [
         "_CV": {
             "_CH": "沐霏",
             "_EN": "高垣彩陽",
-            "_JP": "——",
-            "_KR": "조현정"
+            "_JP": "—",
+            "_KR": "Jo Hyeon-jung"
         }
     },
     {
         "_name": "Sara",
         "_id": 56,
-        "Name": "九条裟羅",
-        "Desc": "「天領奉行」の大将。果敢かつ勇猛である。",
-        "Title": "黒羽鳴鏑",
-        "Constellation": "羽団扇座",
+        "Name": "Kujou Sara",
+        "Desc": "A general of the Tenryou Commission. Bold, decisive, and skilled in battle.",
+        "Title": "Crowfeather Kaburaya",
+        "Constellation": "Flabellum",
         "Nation": "Inazuma",
-        "Belong": "天領奉行",
+        "Belong": "Tenryou Commission",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Bow",
@@ -2620,18 +2621,18 @@ var __AvatarInfoConfig = [
             "_CH": "杨梦露",
             "_EN": "瀬戸麻沙美",
             "_JP": "Jeannie Tirado",
-            "_KR": "문지영"
+            "_KR": "Moon Ji-young"
         }
     },
     {
         "_name": "Kokomi",
         "_id": 54,
-        "Name": "珊瑚宮心海",
-        "Desc": "海祇島の「現人神の巫女」、海祇島すべての事務を担当している少女。",
-        "Title": "真珠の智",
-        "Constellation": "睡竜座",
+        "Name": "Sangonomiya Kokomi",
+        "Desc": "The Divine Priestess of Watatsumi Island. All of the island's affairs are at this young lady's fingertips.",
+        "Title": "Pearl of Wisdom",
+        "Constellation": "Dracaena Somnolenta",
         "Nation": "Inazuma",
-        "Belong": "海祇島",
+        "Belong": "Watatsumi Island",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -2673,18 +2674,18 @@ var __AvatarInfoConfig = [
             "_CH": "龟娘",
             "_EN": "三森すずこ",
             "_JP": "Risa Mei",
-            "_KR": "여윤미"
+            "_KR": "Yeo Yoon-mi"
         }
     },
     {
         "_name": "Shougun",
         "_id": 52,
-        "Name": "雷電将軍",
-        "Desc": "御建鳴神主尊大御所様。永劫不変の「永遠」を稲妻の民に約束する。",
-        "Title": "一心浄土",
-        "Constellation": "天下人座",
+        "Name": "Raiden Shogun",
+        "Desc": "Her Excellency, the Almighty Narukami Ogosho, who promised the people of Inazuma an unchanging Eternity.",
+        "Title": "Plane of Euthymia",
+        "Constellation": "Imperatrix Umbrosa",
         "Nation": "Inazuma",
-        "Belong": "稲妻城",
+        "Belong": "Inazuma City",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -2726,18 +2727,18 @@ var __AvatarInfoConfig = [
             "_CH": "菊花花",
             "_EN": "沢城みゆき",
             "_JP": "Anne Yatco",
-            "_KR": "박지윤"
+            "_KR": "Park Ji-yoon"
         }
     },
     {
         "_name": "Sayu",
         "_id": 53,
-        "Name": "早柚",
-        "Desc": "「終末番」に所属する忍。小柄で、いつも眠たそうにしている。",
-        "Title": "忍びの里の貉",
-        "Constellation": "子貉座",
+        "Name": "Sayu",
+        "Desc": "A pint-sized ninja attached to the Shuumatsuban, who always seems sleep-deprived.",
+        "Title": "Mujina Ninja",
+        "Constellation": "Nyctereutes Minor",
         "Nation": "Inazuma",
-        "Belong": "終末番",
+        "Belong": "Shuumatsuban",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Claymore",
@@ -2779,18 +2780,18 @@ var __AvatarInfoConfig = [
             "_CH": "Sakula小舞",
             "_EN": "洲崎綾",
             "_JP": "Lilypichu (Lily Ki)",
-            "_KR": "이지현"
+            "_KR": "Lee Ji-hyeon"
         }
     },
     {
         "_name": "Yoimiya",
         "_id": 49,
-        "Name": "宵宮",
-        "Desc": "「長野原花火屋」の店主。才ある花火職人で、人々の願いを花火へと託す。「夏祭りの女王」と呼ばれている。",
-        "Title": "琉焔に舞う大輪",
-        "Constellation": "琉金座",
+        "Name": "Yoimiya",
+        "Desc": "Owner of Naganohara Fireworks. Known as the \"Queen of the Summer Festival,\" she excels in her craft of creating fireworks that symbolize people's hopes and dreams.",
+        "Title": "Frolicking Flames",
+        "Constellation": "Carassius Auratus",
         "Nation": "Inazuma",
-        "Belong": "長野原花火屋",
+        "Belong": "Naganohara Fireworks",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -2832,18 +2833,18 @@ var __AvatarInfoConfig = [
             "_CH": "金娜",
             "_EN": "植田佳奈",
             "_JP": "Jenny Yokobori",
-            "_KR": "박신희"
+            "_KR": "Park Shin-hee"
         }
     },
     {
         "_name": "Ayaka",
         "_id": 2,
-        "Name": "神里綾華",
-        "Desc": "稲妻「社奉行」神里家の令嬢。容姿端麗で品行方正な人物。",
-        "Title": "白鷺氷華",
-        "Constellation": "雪鶴座",
+        "Name": "Kamisato Ayaka",
+        "Desc": "Daughter of the Yashiro Commission's Kamisato Clan. Dignified and elegant, as well as wise and strong.",
+        "Title": "Frostflake Heron",
+        "Constellation": "Grus Nivis",
         "Nation": "Inazuma",
-        "Belong": "社奉行",
+        "Belong": "Yashiro Commission",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -2885,7 +2886,7 @@ var __AvatarInfoConfig = [
             "_CH": "小N",
             "_EN": "早見沙織",
             "_JP": "Erica Mendez",
-            "_KR": "이유리"
+            "_KR": "Lee Yoo-ri"
         }
     },
     {
@@ -2975,12 +2976,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Kazuha",
         "_id": 47,
-        "Name": "楓原万葉",
-        "Desc": "稲妻より訪れし浪人。今は璃月の「南十字」武装船隊と行動を共にしている。穏やかで浮世離れした性格だが、過去に経験した様々な出来事を心の内に秘めている。",
-        "Title": "風波流浪の紅葉",
-        "Constellation": "紅葉座",
+        "Name": "Kaedehara Kazuha",
+        "Desc": "A wandering samurai from Inazuma who is currently with Liyue's Crux Fleet. A gentle and carefree soul whose heart hides a great many burdens from the past.",
+        "Title": "Scarlet Leaves Pursue Wild Waves",
+        "Constellation": "Acer Palmatum",
         "Nation": "Inazuma",
-        "Belong": "南十字船隊",
+        "Belong": "The Crux",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -3022,18 +3023,18 @@ var __AvatarInfoConfig = [
             "_CH": "斑马",
             "_EN": "島﨑信長",
             "_JP": "Mark Whitten",
-            "_KR": "김신우"
+            "_KR": "Kim Shin-woo"
         }
     },
     {
         "_name": "Eula",
         "_id": 51,
-        "Name": "エウルア",
-        "Desc": "古き一族出身の「波花騎士」。同時に西風騎士団の遊撃小隊隊長でもある。旧貴族の末裔でありながら、敵対関係にある西風騎士団に入団した理由は、未だ謎に包まれている。",
-        "Title": "波沫のワルツ",
-        "Constellation": "波沫座",
+        "Name": "Eula",
+        "Desc": "The Spindrift Knight, a scion of the old aristocracy, and the Captain of the Knights of Favonius Reconnaissance Company. The reason for which a descendant of the ancient nobles might join the Knights remains a great mystery in Mondstadt to this very day.",
+        "Title": "Dance of the Shimmering Wave",
+        "Constellation": "Aphros Delos",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -3074,19 +3075,19 @@ var __AvatarInfoConfig = [
         "_CV": {
             "_CH": "子音",
             "_EN": "佐藤利奈",
-            "_JP": "Susie Yang",
-            "_KR": "김현지"
+            "_JP": "Suzie Yeung",
+            "_KR": "Kim Hyeon-ji"
         }
     },
     {
         "_name": "Feiyan",
         "_id": 48,
-        "Name": "煙緋",
-        "Desc": "仙獣の血が流れる聡明な少女。璃月港で有名な法律家として活躍している。",
-        "Title": "無邪気な知恵",
-        "Constellation": "法獣座",
+        "Name": "Yanfei",
+        "Desc": "A well-known legal adviser active in Liyue Harbor. A brilliant young lady in whose veins runs the blood of an illuminated beast.",
+        "Title": "Wise Innocence",
+        "Constellation": "Bestia Iustitia",
         "Nation": "Liyue",
-        "Belong": "煙緋法律事務所",
+        "Belong": "Yanfei Legal Consultancy",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -3128,18 +3129,18 @@ var __AvatarInfoConfig = [
             "_CH": "苏子芜",
             "_EN": "花守ゆみり",
             "_JP": "Lizzie Freeman",
-            "_KR": "조경이"
+            "_KR": "Jo Kyeong-lee"
         }
     },
     {
         "_name": "Rosaria",
         "_id": 45,
-        "Name": "ロサリア",
-        "Desc": "身にまとう服装以外、何ひとつとして聖職者とは思えないシスター。冷たい言動の中には、相手を見透かす鋭さが隠されている。また、いつも一人で行動をしている。",
-        "Title": "荊冠の恩典",
-        "Constellation": "荊冠座",
+        "Name": "Rosaria",
+        "Desc": "A sister of the church, though you wouldn't know it if it weren't for her attire. Known for her sharp, cold words and manner, she often works alone.",
+        "Title": "Thorny Benevolence",
+        "Constellation": "Spinea Corona",
         "Nation": "Mondstadt",
-        "Belong": "西風教会",
+        "Belong": "Church of Favonius",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -3181,18 +3182,18 @@ var __AvatarInfoConfig = [
             "_CH": "张安琪",
             "_EN": "加隈亜衣",
             "_JP": "Elizabeth Maxwell",
-            "_KR": "김보나"
+            "_KR": "Kim Bo-na"
         }
     },
     {
         "_name": "Hutao",
         "_id": 46,
-        "Name": "胡桃",
-        "Desc": "「往生堂」七十七代目堂主。若くして璃月の葬儀を仕切り、責任を持ってそれを執り行っている。",
-        "Title": "雪晴梅香",
-        "Constellation": "彼岸蝶座",
+        "Name": "Hu Tao",
+        "Desc": "The 77th Director of the Wangsheng Funeral Parlor. She took over the business at a rather young age.",
+        "Title": "Fragrance in Thaw",
+        "Constellation": "Papilio Charontis",
         "Nation": "Liyue",
-        "Belong": "往生堂",
+        "Belong": "Wangsheng Funeral Parlor",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -3234,18 +3235,18 @@ var __AvatarInfoConfig = [
             "_CH": "陶典",
             "_EN": "高橋李依",
             "_JP": "Brianna Knickerbocker",
-            "_KR": "김하루"
+            "_KR": "Kim Ha-ru"
         }
     },
     {
         "_name": "Xiao",
         "_id": 26,
-        "Name": "魈",
-        "Desc": "璃月を守る仙人 · 「夜叉」。またの名を「降魔大聖」、「護法夜叉大将」。",
-        "Title": "護法夜叉",
-        "Constellation": "金翼鵬王座",
+        "Name": "Xiao",
+        "Desc": "A yaksha adeptus who defends Liyue. Also heralded as the \"Conqueror of Demons\" and \"Vigilant Yaksha.\"",
+        "Title": "Vigilant Yaksha",
+        "Constellation": "Alatus Nemeseos",
         "Nation": "Liyue",
-        "Belong": "璃月仙人",
+        "Belong": "Liyue Adeptus",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Pole",
@@ -3287,18 +3288,18 @@ var __AvatarInfoConfig = [
             "_CH": "kinsen",
             "_EN": "松岡禎丞",
             "_JP": "Laila Berzins",
-            "_KR": "심규혁"
+            "_KR": "Shim Kyu-hyeok"
         }
     },
     {
         "_name": "Albedo",
         "_id": 38,
-        "Name": "アルベド",
-        "Desc": "西風騎士団の首席錬金術師兼調査小隊隊長。「白亜の申し子」と呼ばれる天才。",
-        "Title": "白亜の申し子",
-        "Constellation": "白亜の申し子座",
+        "Name": "Albedo",
+        "Desc": "A genius known as the Kreideprinz, he is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius.",
+        "Title": "Kreideprinz",
+        "Constellation": "Princeps Cretaceus",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -3340,18 +3341,18 @@ var __AvatarInfoConfig = [
             "_CH": "Mace",
             "_EN": "野島健児",
             "_JP": "Khoi Dao",
-            "_KR": "김명준"
+            "_KR": "Kim Myeong-joon"
         }
     },
     {
         "_name": "Ganyu",
         "_id": 37,
-        "Name": "甘雨",
-        "Desc": "月海亭の秘書。その身には仙獣「麒麟」の血が流れている。",
-        "Title": "循々守月",
-        "Constellation": "仙麟座",
+        "Name": "Ganyu",
+        "Desc": "The secretary at Yuehai Pavilion. The blood of the qilin, an illuminated beast, flows within her veins.",
+        "Title": "Plenilune Gaze",
+        "Constellation": "Sinae Unicornis",
         "Nation": "Liyue",
-        "Belong": "月海亭",
+        "Belong": "Yuehai Pavilion",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -3393,18 +3394,18 @@ var __AvatarInfoConfig = [
             "_CH": "林簌",
             "_EN": "上田麗奈",
             "_JP": "Jennifer Losi",
-            "_KR": "김선혜"
+            "_KR": "Kim Seon-hye"
         }
     },
     {
         "_name": "Xinyan",
         "_id": 44,
-        "Name": "辛炎",
-        "Desc": "璃月港唯一のロックミュージシャン。音楽と情熱で「先入観」への反抗を歌う。",
-        "Title": "爆熱リズム",
-        "Constellation": "紅檀四弦座",
+        "Name": "Xinyan",
+        "Desc": "Liyue's sole rock 'n' roll musician. She rebels against ossified prejudices using her music and passionate singing.",
+        "Title": "Blazing Riff",
+        "Constellation": "Fila Ignium",
         "Nation": "Liyue",
-        "Belong": "「赤弦」",
+        "Belong": "\"The Red Strings\"",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Claymore",
@@ -3446,18 +3447,18 @@ var __AvatarInfoConfig = [
             "_CH": "王雅欣",
             "_EN": "たかはし智秋",
             "_JP": "Laura Stahl",
-            "_KR": "김채하"
+            "_KR": "Kim Chae-ha"
         }
     },
     {
         "_name": "Diona",
         "_id": 39,
-        "Name": "ディオナ",
-        "Desc": "稀な「非人類」の血統を引いている少女、「キャッツテール」の超人気バーテンダー。",
-        "Title": "キャッツテールスペシャル",
-        "Constellation": "子猫座",
+        "Name": "Diona",
+        "Desc": "A young lady who has inherited trace amounts of non-human blood. She is the incredibly popular bartender of the Cat's Tail tavern.",
+        "Title": "Kätzlein Cocktail",
+        "Constellation": "Feles",
         "Nation": "Mondstadt",
-        "Belong": "キャッツテール",
+        "Belong": "The Cat's Tail",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Bow",
@@ -3499,18 +3500,18 @@ var __AvatarInfoConfig = [
             "_CH": "诺亚",
             "_EN": "井澤詩織",
             "_JP": "Dina Sherman",
-            "_KR": "우정신"
+            "_KR": "Woo Jeong-shin"
         }
     },
     {
         "_name": "Tartaglia",
         "_id": 33,
-        "Name": "タルタリヤ",
-        "Desc": "ファトゥス第十一位、「公子」。その戦績や名前は広く知られている。",
-        "Title": "「公子」",
-        "Constellation": "空鯨座",
+        "Name": "Tartaglia",
+        "Desc": "No. 11 of The Harbingers, also known as \"Childe.\" His name is highly feared on the battlefield.",
+        "Title": "Childe",
+        "Constellation": "Monoceros Caeli",
         "Nation": "Fatui",
-        "Belong": "ファデュイ",
+        "Belong": "Fatui",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Bow",
@@ -3552,18 +3553,18 @@ var __AvatarInfoConfig = [
             "_CH": "鱼冻",
             "_EN": "木村良平",
             "_JP": "Griffin Burns",
-            "_KR": "남도형"
+            "_KR": "Nam Do-hyeong"
         }
     },
     {
         "_name": "Zhongli",
         "_id": 30,
-        "Name": "鍾離",
-        "Desc": "「往生堂」に招かれた謎の客卿。博識であり、あらゆることに精通している。",
-        "Title": "浮世閑歩",
-        "Constellation": "？？？ / 岩王帝君座",
+        "Name": "Zhongli",
+        "Desc": "A mysterious expert contracted by the Wangsheng Funeral Parlor. Extremely knowledgeable in all things.",
+        "Title": "Vago Mundo",
+        "Constellation": "??? / Lapis Dei",
         "Nation": "Liyue",
-        "Belong": "璃月港",
+        "Belong": "Liyue Harbor",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Pole",
@@ -3605,18 +3606,18 @@ var __AvatarInfoConfig = [
             "_CH": "彭博",
             "_EN": "前野智昭",
             "_JP": "Keith Silverstein",
-            "_KR": "표영재"
+            "_KR": "Pyo Young-jae"
         }
     },
     {
         "_name": "Sucrose",
         "_id": 43,
-        "Name": "スクロース",
-        "Desc": "この世界のありとあらゆるものに強い好奇心を抱く錬金術師。研究分野は「生物錬金」。",
-        "Title": "無害の甘味",
-        "Constellation": "フラスコ座",
+        "Name": "Sucrose",
+        "Desc": "An alchemist filled with curiosity about all things. She researches bio-alchemy.",
+        "Title": "Harmless Sweetie",
+        "Constellation": "Ampulla",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -3658,18 +3659,18 @@ var __AvatarInfoConfig = [
             "_CH": "小敢",
             "_EN": "藤田茜",
             "_JP": "Valeria Rodriguez",
-            "_KR": "김하영"
+            "_KR": "Kim Ha-young"
         }
     },
     {
         "_name": "Mona",
         "_id": 41,
-        "Name": "モナ",
-        "Desc": "謎の占星術師の少女。自分のことを「偉大なる占星術師モナ」と自称するが、その肩書きに相応しい実力を持っている。博学で、高慢。",
-        "Title": "星天水鏡",
-        "Constellation": "映天座",
+        "Name": "Mona",
+        "Desc": "A mysterious young astrologer who proclaims herself to be \"Astrologist Mona Megistus,\" and who possesses abilities to match the title. Erudite, but prideful.",
+        "Title": "Astral Reflection",
+        "Constellation": "Astrolabos",
         "Nation": "Mondstadt",
-        "Belong": "モンド城",
+        "Belong": "Mondstadt",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -3711,18 +3712,18 @@ var __AvatarInfoConfig = [
             "_CH": "陈婷婷",
             "_EN": "小原好美",
             "_JP": "Felecia Angelle",
-            "_KR": "우정신"
+            "_KR": "Woo Jeong-shin"
         }
     },
     {
         "_name": "Chongyun",
         "_id": 36,
-        "Name": "重雲",
-        "Desc": "妖魔退治一族の少年方士。自身の「純陽の体」を抑えるために色々と苦労している。",
-        "Title": "雪消の跡",
-        "Constellation": "乾坤鋒座",
+        "Name": "Chongyun",
+        "Desc": "A young exorcist from a family of exorcists. He does everything he can to suppress his abundance of yang energy.",
+        "Title": "Frozen Ardor",
+        "Constellation": "Nubis Caesor",
         "Nation": "Liyue",
-        "Belong": "天衡方士",
+        "Belong": "Tianheng Thaumaturges",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -3764,18 +3765,18 @@ var __AvatarInfoConfig = [
             "_CH": "kinsen",
             "_EN": "斉藤壮馬",
             "_JP": "Beau Bridgland",
-            "_KR": "양정화"
+            "_KR": "Yang Jeong-hwa"
         }
     },
     {
         "_name": "Qiqi",
         "_id": 35,
-        "Name": "七七",
-        "Desc": "薬舗「不卜廬」の薬採り兼弟子、紙のように白い顔色で不死身。口数が少なく、あまり表情がない。",
-        "Title": "冷たき黄泉帰り",
-        "Constellation": "法鈴座",
+        "Name": "Qiqi",
+        "Desc": "An apprentice and herb gatherer at Bubu Pharmacy. An undead with a bone-white complexion, she seldom has much in the way of words or emotion.",
+        "Title": "Icy Resurrection",
+        "Constellation": "Pristina Nola",
         "Nation": "Liyue",
-        "Belong": "不卜廬",
+        "Belong": "Bubu Pharmacy",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Sword",
@@ -3817,18 +3818,18 @@ var __AvatarInfoConfig = [
             "_CH": "宴宁",
             "_EN": "田村ゆかり",
             "_JP": "Christie Cate",
-            "_KR": "이슬"
+            "_KR": "Lee Seul"
         }
     },
     {
         "_name": "Noel",
         "_id": 34,
-        "Name": "ノエル",
-        "Desc": "「西風騎士団」の頼もしいメイド。いつか本当の騎士になることを夢見ている。",
-        "Title": "騎士道の花咲",
-        "Constellation": "心護座",
+        "Name": "Noelle",
+        "Desc": "A maid who faithfully serves the Knights of Favonius. She dreams of joining their ranks someday.",
+        "Title": "Chivalric Blossom",
+        "Constellation": "Parma Cordis",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Claymore",
@@ -3870,18 +3871,18 @@ var __AvatarInfoConfig = [
             "_CH": "宴宁",
             "_EN": "高尾奏音",
             "_JP": "Laura Faye Smith",
-            "_KR": "이보희"
+            "_KR": "Lee Bo-hee"
         }
     },
     {
         "_name": "Bennett",
         "_id": 32,
-        "Name": "ベネット",
-        "Desc": "モンドの少年冒険者。その優しさにそぐわない不運の持ち主。",
-        "Title": "運命の試金石",
-        "Constellation": "岐路座",
+        "Name": "Bennett",
+        "Desc": "A good-natured adventurer from Mondstadt who's unfortunately extremely unlucky.",
+        "Title": "Trial by Fire",
+        "Constellation": "Rota Calamitas",
         "Nation": "Mondstadt",
-        "Belong": "冒険者協会",
+        "Belong": "Adventurers' Guild",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -3923,18 +3924,18 @@ var __AvatarInfoConfig = [
             "_CH": "穆雪婷",
             "_EN": "逢坂良太",
             "_JP": "Cristina Vee Valenzuela",
-            "_KR": "송하림"
+            "_KR": "Song Ha-rim"
         }
     },
     {
         "_name": "Fischl",
         "_id": 31,
-        "Name": "フィッシュル",
-        "Desc": "自称「断罪の皇女」。オズという漆黒の鴉とともに行動する謎の少女。",
-        "Title": "断罪の皇女！！",
-        "Constellation": "幻ノ鴉座",
+        "Name": "Fischl",
+        "Desc": "A mysterious girl who calls herself \"Prinzessin der Verurteilung\" and travels with a night raven named Oz.",
+        "Title": "Prinzessin der Verurteilung!",
+        "Constellation": "Corvus",
         "Nation": "Mondstadt",
-        "Belong": "冒険者協会",
+        "Belong": "Adventurers' Guild",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -3973,21 +3974,21 @@ var __AvatarInfoConfig = [
         "Version": "1.0",
         "Fetter": 31,
         "_CV": {
-            "_CH": "Mace&赵悦程",
-            "_EN": "内田真礼&増谷康紀",
+            "_CH": "Mace & 赵悦程",
+            "_EN": "内田真礼 & 増谷康紀",
             "_JP": "Brittany Cox & Ben Pronsky",
-            "_KR": "박고운&이현"
+            "_KR": "Park Go-woon & Lee Hyeon"
         }
     },
     {
         "_name": "Klee",
         "_id": 29,
-        "Name": "クレー",
-        "Desc": "西風騎士団反省室の常連で、モンドの爆破スペシャリスト。人呼んで「逃げ回る太陽」。",
-        "Title": "逃げ回る太陽",
-        "Constellation": "四つ葉座",
+        "Name": "Klee",
+        "Desc": "An explosives expert and a regular at the Knights of Favonius's confinement room. Also known as Fleeing Sunlight.",
+        "Title": "Fleeing Sunlight",
+        "Constellation": "Trifolium",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Catalyst",
@@ -4029,18 +4030,18 @@ var __AvatarInfoConfig = [
             "_CH": "花玲",
             "_EN": "久野美咲",
             "_JP": "Poonam Basu",
-            "_KR": "방연지"
+            "_KR": "Bang Yeon-ji"
         }
     },
     {
         "_name": "Ningguang",
         "_id": 27,
-        "Name": "凝光",
-        "Desc": "「璃月七星」の一人、「天権」。富の多さで有名であり、全大陸で彼女に匹敵する者はまずいない。",
-        "Title": "月を覆う天権",
-        "Constellation": "璣衡儀座",
+        "Name": "Ningguang",
+        "Desc": "The Tianquan of the Liyue Qixing. Her wealth is unsurpassed in all of Teyvat.",
+        "Title": "Eclipsing Star",
+        "Constellation": "Opus Aequilibrium",
         "Nation": "Liyue",
-        "Belong": "璃月七星",
+        "Belong": "Liyue Qixing",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -4082,18 +4083,18 @@ var __AvatarInfoConfig = [
             "_CH": "杜冥鸦",
             "_EN": "大原さやか",
             "_JP": "Erin Ebers",
-            "_KR": "곽규미"
+            "_KR": "Kwak Kyu-mi"
         }
     },
     {
         "_name": "Xingqiu",
         "_id": 25,
-        "Name": "行秋",
-        "Desc": "よく本売り場で見かける少年。手には剣を、胸の中には義侠心を。",
-        "Title": "少壮気鋭",
-        "Constellation": "錦織座",
+        "Name": "Xingqiu",
+        "Desc": "A young man carrying a longsword who is frequently seen at book booths. He has a chivalrous heart and yearns for justice and fairness for all.",
+        "Title": "Juvenile Galant",
+        "Constellation": "Fabulae Textile",
         "Nation": "Liyue",
-        "Belong": "飛雲商会",
+        "Belong": "Feiyun Commerce Guild",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -4135,18 +4136,18 @@ var __AvatarInfoConfig = [
             "_CH": "唐雅菁",
             "_EN": "皆川純子",
             "_JP": "Cristina Vee Valenzuela",
-            "_KR": "곽규미"
+            "_KR": "Kwak Kyu-mi"
         }
     },
     {
         "_name": "Beidou",
         "_id": 24,
-        "Name": "北斗",
-        "Desc": "武装船隊「南十字」の頭領。豪快な姉貴。",
-        "Title": "無冠の龍王",
-        "Constellation": "南天海山座",
+        "Name": "Beidou",
+        "Desc": "Captain of her crew, The Crux. She's quite an unbound and forthright woman.",
+        "Title": "Uncrowned Lord of the Ocean",
+        "Constellation": "Victor Mare",
         "Nation": "Liyue",
-        "Belong": "南十字船隊",
+        "Belong": "The Crux",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -4188,18 +4189,18 @@ var __AvatarInfoConfig = [
             "_CH": "唐雅菁",
             "_EN": "小清水亜美",
             "_JP": "Allegra Clark",
-            "_KR": "정유미"
+            "_KR": "Jung Yoo-mi"
         }
     },
     {
         "_name": "Xiangling",
         "_id": 23,
-        "Name": "香菱",
-        "Desc": "璃月出身で、ちょっと有名な料理人。料理に対する情熱を持っており、激辛料理が大の得意。",
-        "Title": "万民百味",
-        "Constellation": "長杓座",
+        "Name": "Xiangling",
+        "Desc": "A renowned chef from Liyue. She's extremely passionate about cooking and excels at making her signature hot and spicy dishes.",
+        "Title": "Exquisite Delicacy",
+        "Constellation": "Trulla",
         "Nation": "Liyue",
-        "Belong": "万民堂",
+        "Belong": "Wanmin Restaurant",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -4241,18 +4242,18 @@ var __AvatarInfoConfig = [
             "_CH": "小N",
             "_EN": "小澤亜李",
             "_JP": "Jackie Lastra",
-            "_KR": "윤아영"
+            "_KR": "Yoon Ah-young"
         }
     },
     {
         "_name": "Venti",
         "_id": 22,
-        "Name": "ウェンティ",
-        "Desc": "モンドの街にいる、数多くの自由な吟遊詩人の一人。",
-        "Title": "風色の詩人",
-        "Constellation": "歌仙座",
+        "Name": "Venti",
+        "Desc": "One of the many bards of Mondstadt, who freely wanders the city's streets and alleys.",
+        "Title": "Windborne Bard",
+        "Constellation": "Carmen Dei",
         "Nation": "Mondstadt",
-        "Belong": "モンド城",
+        "Belong": "Mondstadt",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -4294,18 +4295,18 @@ var __AvatarInfoConfig = [
             "_CH": "喵酱",
             "_EN": "村瀬歩",
             "_JP": "Erika Harlacher",
-            "_KR": "정유정"
+            "_KR": "Jung Yoo-jung"
         }
     },
     {
         "_name": "Ambor",
         "_id": 21,
-        "Name": "アンバー",
-        "Desc": "元気満々な女の子、騎士団で最も優秀で、最後の偵察騎士である。",
-        "Title": "飛行チャンピオン",
-        "Constellation": "小兎座",
+        "Name": "Amber",
+        "Desc": "Always energetic and full of life, Amber's the best — albeit only — Outrider of the Knights of Favonius.",
+        "Title": "Gliding Champion",
+        "Constellation": "Lepus",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -4347,18 +4348,18 @@ var __AvatarInfoConfig = [
             "_CH": "蔡书瑾",
             "_EN": "石見舞菜香",
             "_JP": "Kelly Baskin",
-            "_KR": "김연우"
+            "_KR": "Kim Yeon-woo"
         }
     },
     {
         "_name": "Razor",
         "_id": 20,
-        "Name": "レザー",
-        "Desc": "人間の町から離れた、モンド地域の奔狼領で狼と暮らす少年。勘が鋭く、動きが俊敏。",
-        "Title": "狼少年",
-        "Constellation": "狼座",
+        "Name": "Razor",
+        "Desc": "A boy who lives among the wolves in Wolvendom of Mondstadt, away from human civilization. As agile as lightning.",
+        "Title": "Wolf Boy",
+        "Constellation": "Lupus Minor",
         "Nation": "Mondstadt",
-        "Belong": "奔狼領",
+        "Belong": "Wolvendom",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -4400,18 +4401,18 @@ var __AvatarInfoConfig = [
             "_CH": "周帅",
             "_EN": "内山昂輝",
             "_JP": "Todd Haberkorn",
-            "_KR": "김서영"
+            "_KR": "Kim Seo-young"
         }
     },
     {
         "_name": "Diluc",
         "_id": 16,
-        "Name": "ディルック",
-        "Desc": "モンドの大半の酒造を掌握する貴公子。財力も人望も実力も、見くびってはならない。",
-        "Title": "アカツキの裏面",
-        "Constellation": "夜梟座",
+        "Name": "Diluc",
+        "Desc": "The tycoon of a winery empire in Mondstadt, unmatched in every possible way.",
+        "Title": "Dark Side of Dawn",
+        "Constellation": "Noctua",
         "Nation": "Mondstadt",
-        "Belong": "アカツキワイナリー",
+        "Belong": "Dawn Winery",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Claymore",
@@ -4453,18 +4454,18 @@ var __AvatarInfoConfig = [
             "_CH": "马洋",
             "_EN": "小野賢章",
             "_JP": "Sean Chiplock",
-            "_KR": "최승훈"
+            "_KR": "Choi Seung-hoon"
         }
     },
     {
         "_name": "Kaeya",
         "_id": 15,
-        "Name": "ガイア",
-        "Desc": "異国の顔を持つ剣士。西風騎士団の頭脳派である。",
-        "Title": "寒風の剣士",
-        "Constellation": "孔雀羽座",
+        "Name": "Kaeya",
+        "Desc": "An accomplished swordsman and a strategic thinker in the Knights of Favonius, rumored to hail from beyond Mondstadt.",
+        "Title": "Frostwind Swordsman",
+        "Constellation": "Pavo Ocellus",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 4,
         "Type": "Male",
         "Weapon": "Sword",
@@ -4506,18 +4507,18 @@ var __AvatarInfoConfig = [
             "_CH": "孙晔",
             "_EN": "鳥海浩輔",
             "_JP": "Josey Montana McCoy",
-            "_KR": "정주원"
+            "_KR": "Jung Joo-won"
         }
     },
     {
         "_name": "Barbara",
         "_id": 14,
-        "Name": "バーバラ",
-        "Desc": "モンド城のみんなはバーバラが大好き。ちなみに「アイドル」という言葉は彼女が雑誌で見たものらしい。",
-        "Title": "キラキラアイドル",
-        "Constellation": "金杯座",
+        "Name": "Barbara",
+        "Desc": "Every citizen of Mondstadt adores Barbara. She learned the word \"idol\" from a magazine.",
+        "Title": "Shining Idol",
+        "Constellation": "Crater",
         "Nation": "Mondstadt",
-        "Belong": "西風教会",
+        "Belong": "Church of Favonius",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -4559,18 +4560,18 @@ var __AvatarInfoConfig = [
             "_CH": "宋媛媛",
             "_EN": "鬼頭明里",
             "_JP": "Laura Stahl",
-            "_KR": "윤아영"
+            "_KR": "Yoon Ah-young"
         }
     },
     {
         "_name": "Lisa",
         "_id": 6,
-        "Name": "リサ",
-        "Desc": "無気力だが博学な図書館司書。スメール教令院「200年に1人」の天才卒業生。",
-        "Title": "薔薇の魔女",
-        "Constellation": "砂時計座",
+        "Name": "Lisa",
+        "Desc": "The languid but knowledgeable Librarian of the Knights of Favonius, deemed by Sumeru Akademiya to be their most distinguished graduate in the past two centuries.",
+        "Title": "Witch of Purple Rose",
+        "Constellation": "Tempus Fugit",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -4612,18 +4613,18 @@ var __AvatarInfoConfig = [
             "_CH": "钟可",
             "_EN": "田中理恵",
             "_JP": "Mara Junot",
-            "_KR": "박고운"
+            "_KR": "Park Go-woon"
         }
     },
     {
         "_name": "Qin",
         "_id": 3,
-        "Name": "ジン",
-        "Desc": "正直で真面目な蒲公英騎士。モンド西風騎士団の代理団長。",
-        "Title": "蒲公英騎士",
-        "Constellation": "仔獅子座",
+        "Name": "Jean",
+        "Desc": "The righteous and rigorous Dandelion Knight, and Acting Grand Master of Mondstadt's Knights of Favonius.",
+        "Title": "Dandelion Knight",
+        "Constellation": "Leo Minor",
         "Nation": "Mondstadt",
-        "Belong": "西風騎士団",
+        "Belong": "Knights of Favonius",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Sword",
@@ -4665,7 +4666,7 @@ var __AvatarInfoConfig = [
             "_CH": "林簌",
             "_EN": "斎藤千和",
             "_JP": "Stephanie Southerland",
-            "_KR": "안영미"
+            "_KR": "Ahn Young-mi"
         }
     },
     {
@@ -4866,8 +4867,8 @@ var _changelog = {
 var _WeaponConfig = [
     {
         "_id": "15513",
-        "Name": "白雨に心弦JP0B",
-        "Desc": "",
+        "Name": "Silvershower Heartstrings",
+        "Desc": "Legendary bow of the fairies. Whether on the stage or the battlefield, it can easily touch the hearts of the listener.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4890,17 +4891,17 @@ var _WeaponConfig = [
             112097,
             112082
         ],
-        "EquipAffixName": "ドリュアスの夜想曲JP0B",
+        "EquipAffixName": "Dryas's Nocturne",
         "EquipAffixID": 115513,
         "Extra": [],
         "Story": 195513,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "15512",
-        "Name": "始まりの大魔術",
-        "Desc": "かつての「大魔術師」が使用していた公演用の道具。最後に明らかとなった秘密は、実はこれがなかなか凄い武器であるということ。",
+        "Name": "The First Great Magic",
+        "Desc": "A stage prop once used by a past \"Great Magician.\" Its final secret was that it was also a weapon beyond the pale.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4923,7 +4924,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "偉大なる者·パルジファル",
+        "EquipAffixName": "Parsifal the Great",
         "EquipAffixID": 115512,
         "Extra": [],
         "Story": 195512,
@@ -4932,8 +4933,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15511",
-        "Name": "狩人の道",
-        "Desc": "貴重な白き枝で作られた金メッキの弓。森に侵入する無数の悪しき獣を倒してきた。",
+        "Name": "Hunter's Path",
+        "Desc": "This gilded bow was made using precious white branches. It has felled countless wicked beasts attempting to infiltrate the woods.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4956,7 +4957,7 @@ var _WeaponConfig = [
             112064,
             112067
         ],
-        "EquipAffixName": "獣道の終着点",
+        "EquipAffixName": "At the End of the Beast-Paths",
         "EquipAffixID": 115511,
         "Extra": [],
         "Story": 195511,
@@ -4965,8 +4966,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15509",
-        "Name": "飛雷の鳴弦",
-        "Desc": "将軍から賜わった長弓。消えぬ雷光が輝いている。",
+        "Name": "Thundering Pulse",
+        "Desc": "A longbow that was a gift from the Shogun. Eternal lightning crackles all around it.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4989,7 +4990,7 @@ var _WeaponConfig = [
             112052,
             112013
         ],
-        "EquipAffixName": "飛雷の御執",
+        "EquipAffixName": "Rule by Thunder",
         "EquipAffixID": 115509,
         "Extra": [],
         "Story": 195509,
@@ -4998,8 +4999,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15508",
-        "Name": "若水",
-        "Desc": "色の流れが予測不能な長弓。光りの下では、水のような藍の輝きを見せる。",
+        "Name": "Aqua Simulacra",
+        "Desc": "This longbow's color is unpredictable. Under the light, it takes on a lustrous, watery blue.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5022,7 +5023,7 @@ var _WeaponConfig = [
             112019,
             112055
         ],
-        "EquipAffixName": "濯ぎし諸般の形",
+        "EquipAffixName": "The Cleansing Form",
         "EquipAffixID": 115508,
         "Extra": [],
         "Story": 195508,
@@ -5031,8 +5032,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15507",
-        "Name": "冬極の白星",
-        "Desc": "真冬の堅氷の如く、鋭き無垢なる弓。",
+        "Name": "Polar Star",
+        "Desc": "A pristine bow that is as sharp as the glaciers of the far north.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5055,7 +5056,7 @@ var _WeaponConfig = [
             112058,
             112055
         ],
-        "EquipAffixName": "白夜の前兆者",
+        "EquipAffixName": "Daylight's Augury",
         "EquipAffixID": 115507,
         "Extra": [],
         "Story": 195507,
@@ -5064,8 +5065,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15503",
-        "Name": "終焉を嘆く詩",
-        "Desc": "詩人の楽器のような美しい弓。放った矢は嘆き声のように心に響く。",
+        "Name": "Elegy for the End",
+        "Desc": "A bow as lovely as any bard's lyre, its arrows pierce the heart like a lamenting sigh.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5088,7 +5089,7 @@ var _WeaponConfig = [
             112016,
             112034
         ],
-        "EquipAffixName": "追憶と別れの歌",
+        "EquipAffixName": "The Parting Refrain",
         "EquipAffixID": 115503,
         "Extra": [],
         "Story": 195503,
@@ -5097,8 +5098,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15502",
-        "Name": "アモスの弓",
-        "Desc": "極めて古い弓。元の主がいなくても、その力は変わらない。それは万物の中にある力であり、欲するものから遠くなるほど、その力は強くなる。",
+        "Name": "Amos' Bow",
+        "Desc": "An extremely ancient bow that has retained its power despite its original master being long gone. It draws power from everyone and everything in the world, and the further away you are from that which your heart desires, the more powerful it is.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5121,7 +5122,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "一心不乱",
+        "EquipAffixName": "Strong-Willed",
         "EquipAffixID": 115502,
         "Extra": [],
         "Story": 195502,
@@ -5130,8 +5131,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15501",
-        "Name": "天空の翼",
-        "Desc": "風龍が風の神の眷属であることを象徴する大弓。矢を放つ音は風の神の偏愛であり、蒼空と長風の力が秘められている。",
+        "Name": "Skyward Harp",
+        "Desc": "A greatbow that symbolizes Dvalin's affiliation with the Anemo Archon. The sound of the bow firing is music to the Anemo Archon's ears. It contains the power of the sky and wind within.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5154,7 +5155,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "天に響く詩",
+        "EquipAffixName": "Echoing Ballad",
         "EquipAffixID": 115501,
         "Extra": [],
         "Story": 195501,
@@ -5163,8 +5164,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15427",
-        "Name": "レンジゲージ",
-        "Desc": "今では、ほとんど見かけなくなった測量ツール。矢を放つ機能を持っている。",
+        "Name": "Range Gauge",
+        "Desc": "A measuring instrument that you can rarely find nowadays. It is capable of firing arrows.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5187,7 +5188,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "石工の唄",
+        "EquipAffixName": "Masons' Ditty",
         "EquipAffixID": 115427,
         "Extra": [],
         "Story": 195427,
@@ -5196,8 +5197,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15426",
-        "Name": "築雲JP0B",
-        "Desc": "",
+        "Name": "Cloudforged",
+        "Desc": "A prototype for a standard-issue weapon the Yuheng commissioned from Blackcliff Forge after having analyzed the ancient mechanisms that protected the adeptal abode upon Tianheng.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5220,17 +5221,17 @@ var _WeaponConfig = [
             112100,
             112034
         ],
-        "EquipAffixName": "岩を彫りて台となすJP0B",
+        "EquipAffixName": "Crag-Chiseled Forge",
         "EquipAffixID": 115426,
         "Extra": [],
         "Story": 195426,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "15425",
-        "Name": "静寂の唄",
-        "Desc": "海中の生き物のように不思議な形をした長弓。弦を打っても音がしないらしい。",
+        "Name": "Song of Stillness",
+        "Desc": "A strange longbow that resembles a sea creature. Its string makes no sound at all.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5253,7 +5254,7 @@ var _WeaponConfig = [
             112088,
             112013
         ],
-        "EquipAffixName": "深海の鳴弦",
+        "EquipAffixName": "Benthic Pulse",
         "EquipAffixID": 115425,
         "Extra": [],
         "Story": 195425,
@@ -5262,8 +5263,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15424",
-        "Name": "烈日の後嗣",
-        "Desc": "キングデシェレトの国、その古い時代に残された古代の長弓。解読不能な古代文字や荘厳な図案が刻まれている。",
+        "Name": "Scion of the Blazing Sun",
+        "Desc": "An ancient longbow that is a remnant of King Deshret's ancient era. An indecipherable ancient text and solemn patterns have been carved into it.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5286,7 +5287,7 @@ var _WeaponConfig = [
             112079,
             112061
         ],
-        "EquipAffixName": "陽炎古道",
+        "EquipAffixName": "The Way of Sunfire",
         "EquipAffixID": 115424,
         "Extra": [],
         "Story": 195424,
@@ -5295,8 +5296,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15419",
-        "Name": "トキの嘴",
-        "Desc": "物語の描写になぞらえて鍛え上げられた黄金の弓。これを普通の武器として扱えば、紙に描かれた物語の一角を、その外の世界に具現化したと言えるだろう。",
+        "Name": "Ibis Piercer",
+        "Desc": "A golden bow forged from the description in the story. If you use it as a normal weapon, you can also view it as a part of a fictional world that has made it off the pages.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5319,7 +5320,7 @@ var _WeaponConfig = [
             112079,
             112067
         ],
-        "EquipAffixName": "秘智の青眼",
+        "EquipAffixName": "Secret Wisdom's Favor",
         "EquipAffixID": 115419,
         "Extra": [],
         "Story": 195419,
@@ -5328,8 +5329,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15418",
-        "Name": "竭沢",
-        "Desc": "すでに絶滅してしまった魚なのかもしれない。身には弾力があり、紐をつければ弓として使えそうだ。",
+        "Name": "End of the Line",
+        "Desc": "This seems to be a now-extinct fish. Its body is sufficiently elastic that a string may be attached to it to let it serve as a bow.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5352,7 +5353,7 @@ var _WeaponConfig = [
             112064,
             112061
         ],
-        "EquipAffixName": "ネットブレーカー",
+        "EquipAffixName": "Net Snapper",
         "EquipAffixID": 115418,
         "Extra": [],
         "Story": 195418,
@@ -5361,8 +5362,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15417",
-        "Name": "王の近侍",
-        "Desc": "アランナラの物語で手に入る武器。弓のような形をしており、森に出没する敵を撃ち落とせる。",
+        "Name": "King's Squire",
+        "Desc": "A weapon you obtained from an Aranara tale. It has taken on the shape of a bow that can shoot the enemies of the forest down.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5385,7 +5386,7 @@ var _WeaponConfig = [
             112064,
             112013
         ],
-        "EquipAffixName": "迷宮の王の教え",
+        "EquipAffixName": "Labyrinth Lord's Instruction",
         "EquipAffixID": 115417,
         "Extra": [],
         "Story": 195417,
@@ -5394,8 +5395,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15416",
-        "Name": "曚雲の月",
-        "Desc": "螺鈿と珊瑚でできた精巧な弓。月色の弓幹には凄然たる光沢を放っている。",
+        "Name": "Mouun's Moon",
+        "Desc": "A lovely warbow made from seashells and coral. A mournful brilliance flows along its moonlight-colored arms.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5418,7 +5419,7 @@ var _WeaponConfig = [
             112052,
             112055
         ],
-        "EquipAffixName": "波を統べる海祇の民",
+        "EquipAffixName": "Watatsumi Wavewalker",
         "EquipAffixID": 115416,
         "Extra": [],
         "Story": 195416,
@@ -5427,8 +5428,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15415",
-        "Name": "プレデター",
-        "Desc": "ユニークなデザインの弓。恐らくこの世界のものではない。",
+        "Name": "Predator",
+        "Desc": "A uniquely-designed bow. This should not belong in this world.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5451,7 +5452,7 @@ var _WeaponConfig = [
             112052,
             112013
         ],
-        "EquipAffixName": "強打",
+        "EquipAffixName": "Strong Strike",
         "EquipAffixID": 115415,
         "Extra": [],
         "Story": 195415,
@@ -5460,8 +5461,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15414",
-        "Name": "破魔の弓",
-        "Desc": "ある巫女の所有物だった戦弓。優れた技術で作られ、精巧で強靭である。",
+        "Name": "Hamayumi",
+        "Desc": "A certain shrine maiden once owned this warbow. It was made with surpassing skill, and is both intricate and sturdy.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5484,7 +5485,7 @@ var _WeaponConfig = [
             112052,
             112013
         ],
-        "EquipAffixName": "浅瀨の弭",
+        "EquipAffixName": "Full Draw",
         "EquipAffixID": 115414,
         "Extra": [],
         "Story": 195414,
@@ -5493,8 +5494,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15413",
-        "Name": "風花の頌歌",
-        "Desc": "名も無き花で飾られた弓、名も無き者の強き希望を宿している。",
+        "Name": "Windblume Ode",
+        "Desc": "A bow adorned with nameless flowers that bears the earnest hopes of an equally nameless person.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5517,7 +5518,7 @@ var _WeaponConfig = [
             112022,
             112040
         ],
-        "EquipAffixName": "風花の願い",
+        "EquipAffixName": "Windblume Wish",
         "EquipAffixID": 115413,
         "Extra": [],
         "Story": 195413,
@@ -5526,8 +5527,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15412",
-        "Name": "幽夜のワルツ",
-        "Desc": "罪と幻想の夜を想起させる色をした弓。",
+        "Name": "Mitternachts Waltz",
+        "Desc": "A bow painted the color of transgression and nights of illusion.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5550,7 +5551,7 @@ var _WeaponConfig = [
             112016,
             112037
         ],
-        "EquipAffixName": "極夜のデュエット",
+        "EquipAffixName": "Evernight Duet",
         "EquipAffixID": 115412,
         "Extra": [],
         "Story": 195412,
@@ -5559,8 +5560,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15411",
-        "Name": "落霞",
-        "Desc": "白金から作られた無二の弓。輝く霞光を放つ宝珠が嵌め込まれている。",
+        "Name": "Fading Twilight",
+        "Desc": "A precious bow made of platinum, inlaid with an orb that shimmers with the light of eventide.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5583,7 +5584,7 @@ var _WeaponConfig = [
             112031,
             112010
         ],
-        "EquipAffixName": "淵中霞彩",
+        "EquipAffixName": "Radiance of the Deeps",
         "EquipAffixID": 115411,
         "Extra": [],
         "Story": 195411,
@@ -5592,8 +5593,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15410",
-        "Name": "ダークアレイの狩人",
-        "Desc": "豪華な装飾が施された長弓。一度も捕らえられたことのない義賊が所持していた。",
+        "Name": "Alley Hunter",
+        "Desc": "An intricate, opulent longbow. It once belonged to a gentleman thief who was never caught.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5616,7 +5617,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "路地奇襲",
+        "EquipAffixName": "Oppidan Ambush",
         "EquipAffixID": 115410,
         "Extra": [],
         "Story": 195410,
@@ -5625,8 +5626,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15409",
-        "Name": "蒼翠の狩猟弓",
-        "Desc": "青緑色をした高潔な狩猟弓。かつて森を行き交う狩人が所持していた。",
+        "Name": "The Viridescent Hunt",
+        "Desc": "A pure green hunting bow. This once belonged to a certain hunter whose home was the forest.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5649,7 +5650,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "蒼翠の風",
+        "EquipAffixName": "Verdant Wind",
         "EquipAffixID": 115409,
         "Extra": [],
         "Story": 195409,
@@ -5658,8 +5659,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15408",
-        "Name": "黒岩の戦弓",
-        "Desc": "黒岩でできた弓。かなり硬いため、腕に自信のある射手だけが思うままに使いこなせられる。",
+        "Name": "Blackcliff Warbow",
+        "Desc": "A bow made of blackcliff that features extremely sturdy bow limbs. It requires an archer with a strong bow arm to use.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5682,7 +5683,7 @@ var _WeaponConfig = [
             112031,
             112040
         ],
-        "EquipAffixName": "勝ちに乗じる",
+        "EquipAffixName": "Press the Advantage",
         "EquipAffixID": 115408,
         "Extra": [],
         "Story": 195408,
@@ -5691,8 +5692,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15407",
-        "Name": "リングボウ",
-        "Desc": "金属で作られた、滑車で弦を引く複合弓。異国から来たものである。手入れが難しいが、楽に矢を放つことができ、威力もかなり強い。",
+        "Name": "Compound Bow",
+        "Desc": "An exotic metallic bow from a distant land. Though extremely difficult to maintain, it is easy to nock and fires with tremendous force.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5715,7 +5716,7 @@ var _WeaponConfig = [
             112043,
             112034
         ],
-        "EquipAffixName": "注入の矢",
+        "EquipAffixName": "Infusion Arrow",
         "EquipAffixID": 115407,
         "Extra": [],
         "Story": 195407,
@@ -5724,8 +5725,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15406",
-        "Name": "澹月·試作",
-        "Desc": "黒岩場の中に隠されていた長弓の原形。矢を放つ時の姿は夕方の月と似ている。",
+        "Name": "Prototype Crescent",
+        "Desc": "A prototype longbow discovered in the Blackcliff Forge. The arrow fired from this bow glimmers like a ray of moonlight.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5748,7 +5749,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "帰らない",
+        "EquipAffixName": "Unreturning",
         "EquipAffixID": 115406,
         "Extra": [],
         "Story": 195406,
@@ -5757,8 +5758,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15405",
-        "Name": "弓蔵",
-        "Desc": "錆だらけの鉄の弓。かなり重いため、矢を射るどころか、持ち上げることも困難である。",
+        "Name": "Rust",
+        "Desc": "A completely rusted iron greatbow. The average person would lack the strength to even lift it, let alone fire it.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5781,7 +5782,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "速射の弓",
+        "EquipAffixName": "Rapid Firing",
         "EquipAffixID": 115405,
         "Extra": [],
         "Story": 195405,
@@ -5790,8 +5791,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15404",
-        "Name": "旧貴族長弓",
-        "Desc": "かつてモンドを支配していた旧貴族の長弓。無数の世代を経たが、弦はまだ鈍っておらず、素早く弓を射ることができる。",
+        "Name": "Royal Bow",
+        "Desc": "An old longbow that belonged to the erstwhile aristocratic rulers of Mondstadt. Countless generations later, the bowstring is still tight and can still fire arrows with great force.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5814,7 +5815,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "集中",
+        "EquipAffixName": "Focus",
         "EquipAffixID": 115404,
         "Extra": [],
         "Story": 195404,
@@ -5823,8 +5824,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15403",
-        "Name": "祭礼の弓",
-        "Desc": "長い年月の中で石化した道具弓、表面の装飾はまだ綺麗に残っている。時の風の侵食に耐えうる祝福の力を持つ。",
+        "Name": "Sacrificial Bow",
+        "Desc": "A ceremonial hunting bow that has become petrified over time. The trinkets on it are still visible. It grants the wielder the power to withstand the winds of time.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5847,7 +5848,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "落ち着き",
+        "EquipAffixName": "Composed",
         "EquipAffixID": 115403,
         "Extra": [],
         "Story": 195403,
@@ -5856,8 +5857,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15402",
-        "Name": "絶弦",
-        "Desc": "かつて楽器として有名だった弓。今はもう踊りに使われることはない。",
+        "Name": "The Stringless",
+        "Desc": "A bow that once served as an extraordinary instrument. It is no longer capable of getting people up and dancing.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5880,7 +5881,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "矢なしの詩",
+        "EquipAffixName": "Arrowless Song",
         "EquipAffixID": 115402,
         "Extra": [],
         "Story": 195402,
@@ -5889,8 +5890,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15401",
-        "Name": "西風猟弓",
-        "Desc": "西風騎士団でよく使われる弓。優れた弓使いだけがその優れた性能を発揮できる。",
+        "Name": "Favonius Warbow",
+        "Desc": "A standard-issue recurve bow of the Knights of Favonius. Only the best archers can unleash its full potential.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5913,7 +5914,7 @@ var _WeaponConfig = [
             112025,
             112040
         ],
-        "EquipAffixName": "追い風が吹く",
+        "EquipAffixName": "Windfall",
         "EquipAffixID": 115401,
         "Extra": [],
         "Story": 195401,
@@ -5922,8 +5923,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15306",
-        "Name": "黒檀の弓",
-        "Desc": "黒檀の木材で作られた長弓。通常の木材より硬いため、その分威力も強い。",
+        "Name": "Ebony Bow",
+        "Desc": "A longbow made of ebony wood with stiffer limbs than ordinary bows. It is also a far more powerful weapon.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -5946,7 +5947,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "頑丈壊し",
+        "EquipAffixName": "Decimate",
         "EquipAffixID": 115306,
         "Extra": [],
         "Story": 195306,
@@ -5955,8 +5956,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15305",
-        "Name": "文使い",
-        "Desc": "デザインがシンプルな木弓。かつて遠隔通信の道具として使われていたらしい。",
+        "Name": "Messenger",
+        "Desc": "A basic wooden bow. It is said to have once been used as a tool for long-distance communication.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -5979,7 +5980,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "矢文",
+        "EquipAffixName": "Archer's Message",
         "EquipAffixID": 115305,
         "Extra": [],
         "Story": 195305,
@@ -5988,8 +5989,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15304",
-        "Name": "弾弓",
-        "Desc": "弾弓ではなく弓である。無数の改良と実験を経て、最後にできたのは弓であることに製作者自身も気付いた。",
+        "Name": "Slingshot",
+        "Desc": "A bow, despite the name. After countless experiments and improvements to the design, the creator of the ultimate slingshot found himself to have made what was actually a bow.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6012,7 +6013,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "弾弓",
+        "EquipAffixName": "Slingshot",
         "EquipAffixID": 115304,
         "Extra": [],
         "Story": 195304,
@@ -6021,8 +6022,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15303",
-        "Name": "リカーブボウ",
-        "Desc": "蒼鷹を射る狩弓だが、本当に射られるかどうかは弓使いの腕次第である。",
+        "Name": "Recurve Bow",
+        "Desc": "It is said that this bow can shoot down eagles in flight, but ultimately how true that is depends on the skill of the archer.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6045,7 +6046,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "刈り取る",
+        "EquipAffixName": "Cull the Weak",
         "EquipAffixID": 115303,
         "Extra": [],
         "Story": 195303,
@@ -6054,8 +6055,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15302",
-        "Name": "シャープシューターの誓い",
-        "Desc": "ある優れた射手が使っていた極上の弓。強いオーラを放つため、狩りには向いていない。",
+        "Name": "Sharpshooter's Oath",
+        "Desc": "This superior bow once belonged to a master archer. However, it gives off a strong scent, thus making it unsuitable for hunting.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6078,7 +6079,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "精密射撃",
+        "EquipAffixName": "Precise",
         "EquipAffixID": 115302,
         "Extra": [],
         "Story": 195302,
@@ -6087,8 +6088,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15301",
-        "Name": "鴉羽の弓",
-        "Desc": "鴉は死の使者だと言われている。鴉の羽の弓は獲物に終末を告げる。",
+        "Name": "Raven Bow",
+        "Desc": "Ravens are known to be the ferrymen of the dead. This bow's limb is decorated with raven feathers, which forebode the imminent death of its target.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6111,7 +6112,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "炎と水の破滅",
+        "EquipAffixName": "Bane of Flame and Water",
         "EquipAffixID": 115301,
         "Extra": [],
         "Story": 195301,
@@ -6120,8 +6121,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14515",
-        "Name": "鶴鳴の余韻",
-        "Desc": "純粋な翡翠で作られた扇子。古の仙力の気配を感じる。",
+        "Name": "Crane's Echoing Call",
+        "Desc": "A fan carved from pure jade, around which swirls an ancient aura of adeptal energy.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6144,7 +6145,7 @@ var _WeaponConfig = [
             112097,
             112010
         ],
-        "EquipAffixName": "雲笈降仙の奥義",
+        "EquipAffixName": "Cloudfall Axiom",
         "EquipAffixID": 114515,
         "Extra": [],
         "Story": 194515,
@@ -6153,8 +6154,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14514",
-        "Name": "久遠流転の大典",
-        "Desc": "かつて、水中の隠修会に代々伝わっていた教諭書。今やその存在を存じる者は誰もいない。",
+        "Name": "Tome of the Eternal Flow",
+        "Desc": "A manual that was once passed down from generation to generation within an underwater priory. Today, none know of its existence.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6177,7 +6178,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "万世の激浪",
+        "EquipAffixName": "Aeon Wave",
         "EquipAffixID": 114514,
         "Extra": [],
         "Story": 194514,
@@ -6186,8 +6187,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14513",
-        "Name": "凛流の監視者",
-        "Desc": "特定の現象を監視できる浮遊装置。廃棄された後、拾った者が他の用途に改造した。",
+        "Name": "Cashflow Supervision",
+        "Desc": "A floating device that can monitor certain phenomena. It was picked up and modified to serve other purposes following its abandonment.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6210,7 +6211,7 @@ var _WeaponConfig = [
             112094,
             112082
         ],
-        "EquipAffixName": "黄金の血潮",
+        "EquipAffixName": "Golden Blood-Tide",
         "EquipAffixID": 114513,
         "Extra": [],
         "Story": 194513,
@@ -6219,8 +6220,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14512",
-        "Name": "トゥライトゥーラの記憶",
-        "Desc": "ダークサファイアと純銀から彫られたベル。澄んだ音を遠くまで響き渡らせる。",
+        "Name": "Tulaytullah's Remembrance",
+        "Desc": "A bell crafted of deep sapphire and sterling silver. Its echoes are as crisp as they are distant.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6243,7 +6244,7 @@ var _WeaponConfig = [
             112064,
             112061
         ],
-        "EquipAffixName": "埋もれしサファイアの涙",
+        "EquipAffixName": "Bygone Azure Teardrop",
         "EquipAffixID": 114512,
         "Extra": [],
         "Story": 194512,
@@ -6252,8 +6253,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14511",
-        "Name": "千夜に浮かぶ夢",
-        "Desc": "千夜の夢を映して浮かぶランプ。蒼翠の光から遥かなる世の歌が溢れ出す。",
+        "Name": "A Thousand Floating Dreams",
+        "Desc": "This lamp illuminates the dreams that float up over a thousand nights, and in its emerald-green light flows a song of ancient days.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6276,7 +6277,7 @@ var _WeaponConfig = [
             112073,
             112061
         ],
-        "EquipAffixName": "千夜の暁歌",
+        "EquipAffixName": "A Thousand Nights' Dawnsong",
         "EquipAffixID": 114511,
         "Extra": [],
         "Story": 194511,
@@ -6285,8 +6286,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14509",
-        "Name": "神楽の真意",
-        "Desc": "神楽舞を披露する際に使われ、宮司の祝福を受けた神鈴。神櫻の香りが漂っている。",
+        "Name": "Kagura's Verity",
+        "Desc": "The bells used when performing the Kagura Dance, blessed by the Guuji herself. The scent of the Sacred Sakura tree lingers on it.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6309,7 +6310,7 @@ var _WeaponConfig = [
             112058,
             112055
         ],
-        "EquipAffixName": "神櫻神遊神楽舞",
+        "EquipAffixName": "Kagura Dance of the Sacred Sakura",
         "EquipAffixID": 114509,
         "Extra": [],
         "Story": 194509,
@@ -6318,8 +6319,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14506",
-        "Name": "不滅の月華",
-        "Desc": "深海から訪れし玉石の輪。今でも遠い過去と変わらぬ、月のように純粋な輝きを見せる。",
+        "Name": "Everlasting Moonglow",
+        "Desc": "A string of lovely jasper from the deep sea. It shines with a pure radiance like that of the moon, and just as ever-distant.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6342,7 +6343,7 @@ var _WeaponConfig = [
             112052,
             112055
         ],
-        "EquipAffixName": "白夜皓月",
+        "EquipAffixName": "Byakuya Kougetsu",
         "EquipAffixID": 114506,
         "Extra": [],
         "Story": 194506,
@@ -6351,8 +6352,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14505",
-        "Name": "碧落の瓏",
-        "Desc": "緑色の玉でできた礼器。空と水の輝きを放っている。",
+        "Name": "Jadefall's Splendor",
+        "Desc": "A ritual vessel carved from jade that reflects the luster of the skies and the clear waters.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6375,7 +6376,7 @@ var _WeaponConfig = [
             112079,
             112061
         ],
-        "EquipAffixName": "定土玉圭",
+        "EquipAffixName": "Primordial Jade Regalia",
         "EquipAffixID": 114505,
         "Extra": [],
         "Story": 194505,
@@ -6384,8 +6385,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14504",
-        "Name": "浮世の錠",
-        "Desc": "ある遠い昔の記憶が秘められている石の錠。窮まりない変化の中からその力が伺える。",
+        "Name": "Memory of Dust",
+        "Desc": "A stone dumbbell containing distant memories. Its endless transformations reveal the power within.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6408,7 +6409,7 @@ var _WeaponConfig = [
             112043,
             112007
         ],
-        "EquipAffixName": "金璋君臨",
+        "EquipAffixName": "Golden Majesty",
         "EquipAffixID": 114504,
         "Extra": [],
         "Story": 194504,
@@ -6417,8 +6418,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14502",
-        "Name": "四風原典",
-        "Desc": "風を信仰する先民たちが書いた教典。数千年の歴史を経た信仰は風に恵まれ、祝福の力に満ちている。",
+        "Name": "Lost Prayer to the Sacred Winds",
+        "Desc": "An educational tome written by anonymous early inhabitants who worshiped the wind. It has been blessed by the wind for its faithfulness and influence over the millennia.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6441,7 +6442,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "果てしない恵み",
+        "EquipAffixName": "Boundless Blessing",
         "EquipAffixID": 114502,
         "Extra": [],
         "Story": 194502,
@@ -6450,8 +6451,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14501",
-        "Name": "天空の巻",
-        "Desc": "風龍とその主である風の神を象徴した図表集。北の風と雲が詳しく記載されており、蒼空と長風の力が秘められている。",
+        "Name": "Skyward Atlas",
+        "Desc": "A cloud atlas symbolizing Dvalin and his former master, the Anemo Archon. It details the winds and clouds of the northern regions and contains the powers of the sky and wind.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6474,7 +6475,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "四方浮遊する霊雲",
+        "EquipAffixName": "Wandering Clouds",
         "EquipAffixID": 114501,
         "Extra": [],
         "Story": 194501,
@@ -6483,8 +6484,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14426",
-        "Name": "果てなき紺碧の唄",
-        "Desc": "美しい装丁の詩歌集。空や蒲公英など、モンド人好みの詩歌が収録されている。",
+        "Name": "Ballad of the Boundless Blue",
+        "Desc": "An anthology of exquisite poetry. It contains quite a few poems beloved by Mondstadters, concerning the skies, dandelions, and other such topics.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6507,7 +6508,7 @@ var _WeaponConfig = [
             112043,
             112037
         ],
-        "EquipAffixName": "紺碧の空",
+        "EquipAffixName": "Azure Skies",
         "EquipAffixID": 114426,
         "Extra": [],
         "Story": 194426,
@@ -6516,8 +6517,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14425",
-        "Name": "純水流華",
-        "Desc": "変わった形をした台本集。コペリウスが創作したすべての台本が記録されている。",
+        "Name": "Flowing Purity",
+        "Desc": "A strangely-shaped anthology of scripts. All the scripts written by Coppelius are recorded within.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6540,7 +6541,7 @@ var _WeaponConfig = [
             112091,
             112082
         ],
-        "EquipAffixName": "未完成の傑作",
+        "EquipAffixName": "Unfinished Masterpiece",
         "EquipAffixID": 114425,
         "Extra": [],
         "Story": 194425,
@@ -6549,8 +6550,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14424",
-        "Name": "古祠の瓏",
-        "Desc": "清水のような光沢を放つ古い瓏。古代の祭祀に使う道具らしい。",
+        "Name": "Sacrificial Jade",
+        "Desc": "An ancient jade pendant that gleams like clear water. It seems to have been used in ancient ceremonies.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6573,7 +6574,7 @@ var _WeaponConfig = [
             112028,
             112010
         ],
-        "EquipAffixName": "碧玉流転",
+        "EquipAffixName": "Jade Circulation",
         "EquipAffixID": 114424,
         "Extra": [],
         "Story": 194424,
@@ -6582,8 +6583,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14417",
-        "Name": "満悦の実",
-        "Desc": "アランナラの物語で手に入る果実。どんな危機も克服できる可能性を秘めている。",
+        "Name": "Fruit of Fulfillment",
+        "Desc": "A fruit you obtained from an Aranara tale. It holds the potential to conquer any crisis.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6606,7 +6607,7 @@ var _WeaponConfig = [
             112019,
             112061
         ],
-        "EquipAffixName": "正円の相",
+        "EquipAffixName": "Full Circle",
         "EquipAffixID": 114417,
         "Extra": [],
         "Story": 194417,
@@ -6615,8 +6616,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14416",
-        "Name": "彷徨える星",
-        "Desc": "元々は、学者が天象を観測し、計算するために使用していた古い装置。力を伝導でき、法器としても機能する。",
+        "Name": "Wandering Evenstar",
+        "Desc": "This was originally a device used by researchers to observe and perform calculations on celestial phenomena. It serves as a conduit and catalyst.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6639,7 +6640,7 @@ var _WeaponConfig = [
             112064,
             112061
         ],
-        "EquipAffixName": "林野の星",
+        "EquipAffixName": "Wildling Nightstar",
         "EquipAffixID": 114416,
         "Extra": [],
         "Story": 194416,
@@ -6648,8 +6649,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14415",
-        "Name": "誓いの明瞳",
-        "Desc": "大日御輿に収蔵されている白夜国の宝。蛇神が訪れた後、淵下宮の大いなる誓いと願いの公証として使われていた。",
+        "Name": "Oathsworn Eye",
+        "Desc": "A national treasure of Byakuyakoku stored in the Dainichi Mikoshi. With the coming of the Serpent God, this item was used to notarize great oaths and wishes.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6672,7 +6673,7 @@ var _WeaponConfig = [
             112058,
             112055
         ],
-        "EquipAffixName": "淡く光りし海淵の民",
+        "EquipAffixName": "People of the Faltering Light",
         "EquipAffixID": 114415,
         "Extra": [],
         "Story": 194415,
@@ -6681,8 +6682,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14414",
-        "Name": "白辰の輪",
-        "Desc": "過去の「狐斎宮」の想いが込められた法器。しかし、彼女の想いの大きさでは、この小さな器に入りきらない。",
+        "Name": "Hakushin Ring",
+        "Desc": "A catalyst that carries the memory of the Kitsune Saiguu of ancient times. However, this device is but an impoverished vessel for the full breadth of her thought.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6705,7 +6706,7 @@ var _WeaponConfig = [
             112052,
             112010
         ],
-        "EquipAffixName": "櫻の斎宮",
+        "EquipAffixName": "Sakura Saiguu",
         "EquipAffixID": 114414,
         "Extra": [],
         "Story": 194414,
@@ -6714,8 +6715,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14413",
-        "Name": "ドドコの物語",
-        "Desc": "豪華な表紙の児童書、子供向けの短いストーリーで構成されている。読むと心がリラックスできるものばかり。<br>その無邪気な冒険物語を読めば、たとえ大人でも夢中になるだろう。",
+        "Name": "Dodoco Tales",
+        "Desc": "A children's book filled with childish short stories at which one cannot help but laugh.<br>Even those readers who have long reached adulthood cannot help but be absorbed by the innocent, naive little adventures portrayed within.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6738,7 +6739,7 @@ var _WeaponConfig = [
             112022,
             112007
         ],
-        "EquipAffixName": "ドドベンチャー！",
+        "EquipAffixName": "Dodoventure!",
         "EquipAffixID": 114413,
         "Extra": [],
         "Story": 194413,
@@ -6747,8 +6748,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14412",
-        "Name": "冬忍びの実",
-        "Desc": "冷徹な意志がこもった奇妙な果実。微かな苦渋を醸し出している。",
+        "Name": "Frostbearer",
+        "Desc": "A fruit that possesses a strange, frosty will. A faint sense of agony emanates from it.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6771,7 +6772,7 @@ var _WeaponConfig = [
             112025,
             112040
         ],
-        "EquipAffixName": "霜の埋葬",
+        "EquipAffixName": "Frost Burial",
         "EquipAffixID": 114412,
         "Extra": [],
         "Story": 194412,
@@ -6780,8 +6781,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14410",
-        "Name": "ダークアレイの酒と詩",
-        "Desc": "貴族時代に流行った楽譜、作曲家は不明。とある義賊のことを描いた物語である。",
+        "Name": "Wine and Song",
+        "Desc": "A songbook from the bygone aristocratic era, whose composer has become forgotten. It chronicles the tale of a certain heroic outlaw.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6804,7 +6805,7 @@ var _WeaponConfig = [
             112022,
             112037
         ],
-        "EquipAffixName": "千変万化",
+        "EquipAffixName": "Ever-Changing",
         "EquipAffixID": 114410,
         "Extra": [],
         "Story": 194410,
@@ -6813,8 +6814,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14409",
-        "Name": "昭心",
-        "Desc": "幽闇な琉璃宝玉。伝説によると、人の心を読める力を持っているらしい。",
+        "Name": "Eye of Perception",
+        "Desc": "A dim black glaze pearl that is said to have the power to read the purity of one's heart.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6837,7 +6838,7 @@ var _WeaponConfig = [
             112028,
             112007
         ],
-        "EquipAffixName": "響き",
+        "EquipAffixName": "Echo",
         "EquipAffixID": 114409,
         "Extra": [],
         "Story": 194409,
@@ -6846,8 +6847,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14408",
-        "Name": "黒岩の緋玉",
-        "Desc": "黒岩でできた不思議な法器。赤い光はまるで大地の奥にある動きと同調しているみたいだ。",
+        "Name": "Blackcliff Agate",
+        "Desc": "A mysterious catalyst made of a material known as \"blackcliff.\" It has an ominous crimson glow that seems to pulse in synchronization with the tremors from deep within the earth.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6870,7 +6871,7 @@ var _WeaponConfig = [
             112031,
             112010
         ],
-        "EquipAffixName": "勝ちに乗じる",
+        "EquipAffixName": "Press the Advantage",
         "EquipAffixID": 114408,
         "Extra": [],
         "Story": 194408,
@@ -6879,8 +6880,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14407",
-        "Name": "万国諸海の図譜",
-        "Desc": "大陸周辺の海流気候を詳しく記載した海図、貿易ルートを経て異国から璃月に渡った。",
+        "Name": "Mappa Mare",
+        "Desc": "A nautical chart featuring nearby currents and climates that somehow found its way into Liyue via foreign traders.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6903,7 +6904,7 @@ var _WeaponConfig = [
             112043,
             112004
         ],
-        "EquipAffixName": "注入の巻",
+        "EquipAffixName": "Infusion Scroll",
         "EquipAffixID": 114407,
         "Extra": [],
         "Story": 194407,
@@ -6912,8 +6913,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14406",
-        "Name": "金珀·試作",
-        "Desc": "黒岩場の中に隠されていた金珀法器。微かに太陽と月と星の光を放っている。",
+        "Name": "Prototype Amber",
+        "Desc": "A dully gilded catalyst secretly guarded in the Blackcliff Forge. It seems to glow with the very light from the sky.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6936,7 +6937,7 @@ var _WeaponConfig = [
             112028,
             112013
         ],
-        "EquipAffixName": "炊金",
+        "EquipAffixName": "Gilding",
         "EquipAffixID": 114406,
         "Extra": [],
         "Story": 194406,
@@ -6945,8 +6946,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14405",
-        "Name": "匣中日月",
-        "Desc": "素材の解析が難しい宝珠。太陽と月の光に満ちており、暖かい力が秘められている。",
+        "Name": "Solar Pearl",
+        "Desc": "A dull, golden pearl made of an unknown substance that harbors the light of the sun and the moon and pulses with a warm strength.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6969,7 +6970,7 @@ var _WeaponConfig = [
             112031,
             112040
         ],
-        "EquipAffixName": "日月の輝き",
+        "EquipAffixName": "Solar Shine",
         "EquipAffixID": 114405,
         "Extra": [],
         "Story": 194405,
@@ -6978,8 +6979,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14404",
-        "Name": "旧貴族秘法録",
-        "Desc": "かつてモンドを支配していた旧貴族配下の魔導師が持っていたもの。中には法術書と同等に詳しい史話が記録されている。",
+        "Name": "Royal Grimoire",
+        "Desc": "A book that once belonged to a court mage of Mondstadt who served the nobility. It contains faithful and comprehensive historical accounts as well as magic spells.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7002,7 +7003,7 @@ var _WeaponConfig = [
             112016,
             112034
         ],
-        "EquipAffixName": "集中",
+        "EquipAffixName": "Focus",
         "EquipAffixID": 114404,
         "Extra": [],
         "Story": 194404,
@@ -7011,8 +7012,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14403",
-        "Name": "祭礼の断片",
-        "Desc": "長い年月を経た台本。書かれた台詞はもう読めない。時の風により侵食される呪いにかかっている。",
+        "Name": "Sacrificial Fragments",
+        "Desc": "A weathered script, the text of which is no longer legible. A cursed item eroded by the winds of time.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7035,7 +7036,7 @@ var _WeaponConfig = [
             112025,
             112037
         ],
-        "EquipAffixName": "落ち着き",
+        "EquipAffixName": "Composed",
         "EquipAffixID": 114403,
         "Extra": [],
         "Story": 194403,
@@ -7044,8 +7045,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14402",
-        "Name": "流浪楽章",
-        "Desc": "楽譜が記されているノート。風化と虫の侵食はあるが、それでも筆跡から力を感じられる。",
+        "Name": "The Widsith",
+        "Desc": "A heavy notebook filled with musical scores. Though suffering from moth damage and heavy wear-and-tear, there is still much power to be found among the hand-written words within.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7068,7 +7069,7 @@ var _WeaponConfig = [
             112022,
             112007
         ],
-        "EquipAffixName": "序曲",
+        "EquipAffixName": "Debut",
         "EquipAffixID": 114402,
         "Extra": [],
         "Story": 194402,
@@ -7077,8 +7078,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14401",
-        "Name": "西風秘典",
-        "Desc": "西風騎士団の錬金学者の間に伝わる秘典。元素と物質の理論と力が記されている。",
+        "Name": "Favonius Codex",
+        "Desc": "A secret tome that belonged to the scholars of the Knights of Favonius. It describes the logic and power of elements and matter.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7101,7 +7102,7 @@ var _WeaponConfig = [
             112016,
             112010
         ],
-        "EquipAffixName": "追い風が吹く",
+        "EquipAffixName": "Windfall",
         "EquipAffixID": 114401,
         "Extra": [],
         "Story": 194401,
@@ -7110,8 +7111,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14306",
-        "Name": "琥珀の玥",
-        "Desc": "琥珀で作られた法器。日差しの下に置くと暖かい光の輪が出現する。",
+        "Name": "Amber Bead",
+        "Desc": "A catalyst carved out of amber that gains a warm halo under the sun.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7134,7 +7135,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "元素熟達",
+        "EquipAffixName": "Elemental Mastery",
         "EquipAffixID": 114306,
         "Extra": [],
         "Story": 194306,
@@ -7143,8 +7144,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14305",
-        "Name": "特級の宝玉",
-        "Desc": "二つの玉石でできた精巧な玉佩。",
+        "Name": "Twin Nephrite",
+        "Desc": "A jade pendant formed by piecing together two jade stones.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7167,7 +7168,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "襲撃戦術",
+        "EquipAffixName": "Guerilla Tactics",
         "EquipAffixID": 114305,
         "Extra": [],
         "Story": 194305,
@@ -7176,8 +7177,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14304",
-        "Name": "翡玉法珠",
-        "Desc": "璃月北部にある絶雲の間の硬玉で出来た法器。小さくて軽い上、かなり長持ちする。",
+        "Name": "Emerald Orb",
+        "Desc": "A catalyst carved out of the hard jade from Jueyun Karst north of Liyue. Small, light, and durable, it is known more colloquially as the \"jade ball.\"",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7200,7 +7201,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "激流",
+        "EquipAffixName": "Rapids",
         "EquipAffixID": 114304,
         "Extra": [],
         "Story": 194304,
@@ -7209,8 +7210,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14303",
-        "Name": "異世界旅行記",
-        "Desc": "ファンタジー小説。参考の価値はない。法器としての力ももちろん幻想から来ている。",
+        "Name": "Otherworldly Story",
+        "Desc": "A cheap fantasy novel with no value whatsoever. Any claim that it possesses the power of catalysis is also pure fantasy.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7233,7 +7234,7 @@ var _WeaponConfig = [
             112025,
             112007
         ],
-        "EquipAffixName": "エネルギーシャワー",
+        "EquipAffixName": "Energy Shower",
         "EquipAffixID": 114303,
         "Extra": [],
         "Story": 194303,
@@ -7242,8 +7243,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14302",
-        "Name": "龍殺しの英傑譚",
-        "Desc": "5人の英雄がドラゴン討伐の旅に出るフィクション。文章は悪く、作りもかなり雑。失敗の教訓だけがこの本が持つ偉大な力。",
+        "Name": "Thrilling Tales of Dragon Slayers",
+        "Desc": "A fictional story of a band of five heroes who go off on a dragon hunt. It is poorly written and structurally incoherent. Its value lies in the many lessons that can be learned from failure.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7266,7 +7267,7 @@ var _WeaponConfig = [
             112022,
             112010
         ],
-        "EquipAffixName": "伝承",
+        "EquipAffixName": "Heritage",
         "EquipAffixID": 114302,
         "Extra": [],
         "Story": 194302,
@@ -7275,8 +7276,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14301",
-        "Name": "魔導緒論",
-        "Desc": "Ver.12。時代発展などの内容が追加され、Ver.11の誤字を修正したもの。",
+        "Name": "Magic Guide",
+        "Desc": "Version 12. A reprint featuring corrections to Version 11 and brand-new additions based on recent developments.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7299,7 +7300,7 @@ var _WeaponConfig = [
             112016,
             112004
         ],
-        "EquipAffixName": "水と雷の破滅",
+        "EquipAffixName": "Bane of Storm and Tide",
         "EquipAffixID": 114301,
         "Extra": [],
         "Story": 194301,
@@ -7308,8 +7309,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13512",
-        "Name": "赤月のシルエット",
-        "Desc": "赤月のような眩い色をした鋭利な武器。古代の王朝では二つの世界を繋ぐ儀式用の武器とされていたそうだが、当時の信仰や儀式を覚えている者はもういない。JP0G",
+        "Name": "Crimson Moon's Semblance",
+        "Desc": "A keen-edged weapon, luster dazzling as the crimson moon. It is said that an ancient dynasty once regarded it as a ritual object that could bridge two worlds, but none still remember the beliefs and ceremonies of that bygone age.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7332,7 +7333,7 @@ var _WeaponConfig = [
             112100,
             112085
         ],
-        "EquipAffixName": "燃え尽きる日の影",
+        "EquipAffixName": "Ashen Sun's Shadow",
         "EquipAffixID": 113512,
         "Extra": [],
         "Story": 193512,
@@ -7341,8 +7342,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13511",
-        "Name": "赤砂の杖",
-        "Desc": "黒曜石で形作られた一対の杖の片方。伝説によると、砂の民を率いることができる権威を持っていた。しかし、現在はこの王器を見分けられる臣下はいない。",
+        "Name": "Staff of the Scarlet Sands",
+        "Desc": "One of a paired set of scepters fashioned from obsidian. Legend has it that these staves grant the right to lead the people of the desert, but no retainer now lives who can verify the proper appearance of these regalia.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7365,7 +7366,7 @@ var _WeaponConfig = [
             112070,
             112061
         ],
-        "EquipAffixName": "蜃気楼の果ての熱夢",
+        "EquipAffixName": "Heat Haze at Horizon's End",
         "EquipAffixID": 113511,
         "Extra": [],
         "Story": 193511,
@@ -7374,8 +7375,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13509",
-        "Name": "草薙の稲光",
-        "Desc": "「草斬り」に使われる薙刀。この武器の前に立ちはだかる軍隊は、草のように刈られるだろう…",
+        "Name": "Engulfing Lightning",
+        "Desc": "A naginata used to \"cut grass.\" Any army that stands before this weapon will probably be likewise cut down...",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7398,7 +7399,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "非時の夢·常世竈食",
+        "EquipAffixName": "Timeless Dream: Eternal Stove",
         "EquipAffixID": 113509,
         "Extra": [],
         "Story": 193509,
@@ -7407,8 +7408,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13507",
-        "Name": "息災",
-        "Desc": "奇妙な晶鉱から作られた鋭利な武器。幽幽たる青白い光は、果てしない過去を語っているかのようだ。",
+        "Name": "Calamity Queller",
+        "Desc": "A keenly honed weapon forged from some strange crystal. Its faint blue light seems to whisper of countless matters now past.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7431,7 +7432,7 @@ var _WeaponConfig = [
             112028,
             112040
         ],
-        "EquipAffixName": "滅却の戒法",
+        "EquipAffixName": "Extinguishing Precept",
         "EquipAffixID": 113507,
         "Extra": [],
         "Story": 193507,
@@ -7440,8 +7441,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13505",
-        "Name": "和璞鳶",
-        "Desc": "魔神の美玉で作った長槍、遠昔の海獣を倒せる重さと鋭さがある。",
+        "Name": "Primordial Jade Winged-Spear",
+        "Desc": "A jade polearm made by the archons, capable of slaying ancient beasts.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7464,7 +7465,7 @@ var _WeaponConfig = [
             112031,
             112034
         ],
-        "EquipAffixName": "正義を貫く鳶の槍",
+        "EquipAffixName": "Eagle Spear of Justice",
         "EquipAffixID": 113505,
         "Extra": [],
         "Story": 193505,
@@ -7473,8 +7474,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13504",
-        "Name": "破天の槍",
-        "Desc": "あらゆるものを貫く鋭い長槍。空気に裂け目を開けるほど、その一振りは凄まじい。",
+        "Name": "Vortex Vanquisher",
+        "Desc": "This sharp polearm can seemingly pierce through anything. When swung, one can almost see the rift it tears in the air.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7497,7 +7498,7 @@ var _WeaponConfig = [
             112043,
             112037
         ],
-        "EquipAffixName": "金璋君臨",
+        "EquipAffixName": "Golden Majesty",
         "EquipAffixID": 113504,
         "Extra": [],
         "Story": 193504,
@@ -7506,8 +7507,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13502",
-        "Name": "天空の脊",
-        "Desc": "風龍の堅い決心を象徴する長槍。真っ直ぐに空を指し、蒼空と長風の力が秘められている。",
+        "Name": "Skyward Spine",
+        "Desc": "A polearm that symbolizes Dvalin's firm resolve. The upright shaft of this weapon points towards the heavens, clad in the might of sky and wind.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7530,7 +7531,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "黒翼を切り裂く鋭牙",
+        "EquipAffixName": "Black Wing",
         "EquipAffixID": 113502,
         "Extra": [],
         "Story": 193502,
@@ -7539,8 +7540,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13501",
-        "Name": "護摩の杖",
-        "Desc": "既に廃れた過去の祭儀で使われていた朱色の杖。",
+        "Name": "Staff of Homa",
+        "Desc": "A \"firewood staff\" that was once used in ancient and long-lost rituals.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7563,7 +7564,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "縛り無き朱色の蝶",
+        "EquipAffixName": "Reckless Cinnabar",
         "EquipAffixID": 113501,
         "Extra": [],
         "Story": 193501,
@@ -7572,8 +7573,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13427",
-        "Name": "プロスペクタードリル",
-        "Desc": "今では、ほとんど見かけなくなった長柄のドリル。探査や石材の切断、彫刻作業によく用いられる。",
+        "Name": "Prospector's Drill",
+        "Desc": "A long-handled drill that you can rarely find nowadays. It was often used in delving and in carving stones.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7596,7 +7597,7 @@ var _WeaponConfig = [
             112094,
             112085
         ],
-        "EquipAffixName": "石工の唄",
+        "EquipAffixName": "Masons' Ditty",
         "EquipAffixID": 113427,
         "Extra": [],
         "Story": 193427,
@@ -7605,8 +7606,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13426",
-        "Name": "砂中の賢者達の問答",
-        "Desc": "錬金術の栄光を象徴するケーリュケイオン。その特殊な位置づけから特別な合金が使われている。非常に剛性が高く重いため、これを使って人を殴ったらかなり痛そうだ。",
+        "Name": "Dialogues of the Desert Sages",
+        "Desc": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7629,7 +7630,7 @@ var _WeaponConfig = [
             112097,
             112055
         ],
-        "EquipAffixName": "均衡の原理",
+        "EquipAffixName": "Principle of Equilibrium",
         "EquipAffixID": 113426,
         "Extra": [],
         "Story": 193426,
@@ -7638,8 +7639,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13425",
-        "Name": "正義の報酬",
-        "Desc": "鋭利な長槍。槍先には血塗られた痕跡が残っている。",
+        "Name": "Rightful Reward",
+        "Desc": "A sharp spear. Only its tip remains freshly bloodstained.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7662,7 +7663,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "槍の穂先",
+        "EquipAffixName": "Tip of the Spear",
         "EquipAffixID": 113425,
         "Extra": [],
         "Story": 193425,
@@ -7671,8 +7672,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13424",
-        "Name": "フィヨルドの歌",
-        "Desc": "氷原で魚を捕る人が使用する長槍。これまでに獲物を逃がしたことは決してない。",
+        "Name": "Ballad of the Fjords",
+        "Desc": "A polearm used by those seeking to catch fish in the tundra. It lets none escape.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7695,7 +7696,7 @@ var _WeaponConfig = [
             112079,
             112040
         ],
-        "EquipAffixName": "氷原にある数々の物語",
+        "EquipAffixName": "Tales of the Tundra",
         "EquipAffixID": 113424,
         "Extra": [],
         "Story": 193424,
@@ -7704,8 +7705,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13419",
-        "Name": "風信の矛",
-        "Desc": "長風を導くことができる「しるべ」。風の牧歌すべてが最初のように優しいものとは限らない…",
+        "Name": "Missive Windspear",
+        "Desc": "A beacon that shows the direction of the wind. Not every idyll carried on the breeze remains a gentle thing...",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7728,7 +7729,7 @@ var _WeaponConfig = [
             112019,
             112004
         ],
-        "EquipAffixName": "訪れぬ風",
+        "EquipAffixName": "The Wind Unattained",
         "EquipAffixID": 113419,
         "Extra": [],
         "Story": 193419,
@@ -7737,8 +7738,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13417",
-        "Name": "ムーンピアサー",
-        "Desc": "アランナラの物語で手に入る武器。巨大な矢のような形をしており、槍として使える。",
+        "Name": "Moonpiercer",
+        "Desc": "A weapon you obtained from an Aranara tale. It is shaped like a giant arrow and can be used as a spear.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7761,7 +7762,7 @@ var _WeaponConfig = [
             112070,
             112034
         ],
-        "EquipAffixName": "幽林の月影",
+        "EquipAffixName": "Stillwood Moonshadow",
         "EquipAffixID": 113417,
         "Extra": [],
         "Story": 193417,
@@ -7770,8 +7771,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13416",
-        "Name": "斬波のひれ長",
-        "Desc": "海淵の底にある光り輝く素材によって作り上げられた薙刀。かつては天狗一族が所有していた。",
+        "Name": "Wavebreaker's Fin",
+        "Desc": "A naginata forged from luminescent material deep in the ocean depths. It was once the possession of the tengu race.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7794,7 +7795,7 @@ var _WeaponConfig = [
             112058,
             112046
         ],
-        "EquipAffixName": "波を統べる海祇の民",
+        "EquipAffixName": "Watatsumi Wavewalker",
         "EquipAffixID": 113416,
         "Extra": [],
         "Story": 193416,
@@ -7803,8 +7804,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13415",
-        "Name": "「漁獲」",
-        "Desc": "遠い昔、稲妻に名を轟かせた大泥棒が愛用していた槍。",
+        "Name": "\"The Catch\"",
+        "Desc": "In the distant past, this was the beloved spear of a famed Inazuman bandit.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7827,7 +7828,7 @@ var _WeaponConfig = [
             112049,
             112055
         ],
-        "EquipAffixName": "舟歌",
+        "EquipAffixName": "Shanty",
         "EquipAffixID": 113415,
         "Extra": [],
         "Story": 193415,
@@ -7836,8 +7837,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13414",
-        "Name": "喜多院十文字槍",
-        "Desc": "ヤシオリ島で「祟り神」を見守る槍術の名士が使っていた特殊な長槍。",
+        "Name": "Kitain Cross Spear",
+        "Desc": "A special lance that was once used by a famed warrior who guarded the Tatarigami on Yashiori Island.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7860,7 +7861,7 @@ var _WeaponConfig = [
             112049,
             112037
         ],
-        "EquipAffixName": "名士の振舞",
+        "EquipAffixName": "Samurai Conduct",
         "EquipAffixID": 113414,
         "Extra": [],
         "Story": 193414,
@@ -7869,8 +7870,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13409",
-        "Name": "ドラゴンスピア",
-        "Desc": "龍の牙で作られた長槍。妙に暖かさを感じる。",
+        "Name": "Dragonspine Spear",
+        "Desc": "A spear created from the fang of a dragon. It is oddly warm to the touch.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7893,7 +7894,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "霜の埋葬",
+        "EquipAffixName": "Frost Burial",
         "EquipAffixID": 113409,
         "Extra": [],
         "Story": 193409,
@@ -7902,8 +7903,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13408",
-        "Name": "旧貴族猟槍",
-        "Desc": "かつてモンドを支配していた旧貴族が愛用していた長槍。長く封印されていたが、槍先は未だ鋭い。",
+        "Name": "Royal Spear",
+        "Desc": "This polearm was once cherished by a member of the old nobility that governed Mondstadt long ago. Although it has never seen the light of day, it is still incomparably sharp.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7926,7 +7927,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "集中",
+        "EquipAffixName": "Focus",
         "EquipAffixID": 113408,
         "Extra": [],
         "Story": 193408,
@@ -7935,8 +7936,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13407",
-        "Name": "西風長槍",
-        "Desc": "西風騎士団でよく使われる長槍。身が真っ直ぐで、槍先からそよ風が溢れている。",
+        "Name": "Favonius Lance",
+        "Desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7959,7 +7960,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "追い風が吹く",
+        "EquipAffixName": "Windfall",
         "EquipAffixID": 113407,
         "Extra": [],
         "Story": 193407,
@@ -7968,8 +7969,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13406",
-        "Name": "千岩長槍",
-        "Desc": "孤雲閣の岩の欠片を使って丹念に仕上げた長槍。槍先は非常に鋭い。",
+        "Name": "Lithic Spear",
+        "Desc": "A spear forged from the rocks of the Guyun Stone Forest. Its hardness knows no equal.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7992,7 +7993,7 @@ var _WeaponConfig = [
             112043,
             112013
         ],
-        "EquipAffixName": "千岩訣·同心",
+        "EquipAffixName": "Lithic Axiom: Unity",
         "EquipAffixID": 113406,
         "Extra": [],
         "Story": 193406,
@@ -8001,8 +8002,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13405",
-        "Name": "死闘の槍",
-        "Desc": "血のように赤くて鋭い長槍。かつてはある剣闘士が重宝したものである。槍先は無数の野獣と人の血で染められていた。",
+        "Name": "Deathmatch",
+        "Desc": "A sharp crimson polearm that was once a gladiator's priceless treasure. Its awl has been stained by the blood of countless beasts and men.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8025,7 +8026,7 @@ var _WeaponConfig = [
             112022,
             112040
         ],
-        "EquipAffixName": "剣闘士",
+        "EquipAffixName": "Gladiator",
         "EquipAffixID": 113405,
         "Extra": [],
         "Story": 193405,
@@ -8034,8 +8035,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13404",
-        "Name": "黒岩の突槍",
-        "Desc": "黒岩と隕石でできた兵器。黒い剣先にある輝きの中で微かに血の色が見える。",
+        "Name": "Blackcliff Pole",
+        "Desc": "A weapon made of blackcliff and aerosiderite. There is a dark crimson glow on its cold black sheen.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8058,7 +8059,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "勝ちに乗じる",
+        "EquipAffixName": "Press the Advantage",
         "EquipAffixID": 113404,
         "Extra": [],
         "Story": 193404,
@@ -8067,8 +8068,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13403",
-        "Name": "流月の針",
-        "Desc": "槍の先端は細く、根元には半月の形をした刃がある異国の兵器。貿易ルートを経て異国から璃月に渡った。少し練習すれば、かなりの破壊力を出せる優れもの。",
+        "Name": "Crescent Pike",
+        "Desc": "An exotic weapon with an extremely long blade on the top and a crescent blade at the bottom. It found its way into Liyue through foreign traders. With practice, it can deal heavy damage.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8091,7 +8092,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "注入の針",
+        "EquipAffixName": "Infusion Needle",
         "EquipAffixID": 113403,
         "Extra": [],
         "Story": 193403,
@@ -8100,8 +8101,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13402",
-        "Name": "星鎌·試作",
-        "Desc": "黒岩場の中に隠されていた古い鉤槍。槍先の輝きはまるで夜空の星のようだ。",
+        "Name": "Prototype Starglitter",
+        "Desc": "A hooked spear discovered hidden away in the Blackcliff Forge. The glimmers along the sharp edge are like stars in the night.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8124,7 +8125,7 @@ var _WeaponConfig = [
             112043,
             112007
         ],
-        "EquipAffixName": "魔力親和",
+        "EquipAffixName": "Magic Affinity",
         "EquipAffixID": 113402,
         "Extra": [],
         "Story": 193402,
@@ -8133,8 +8134,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13401",
-        "Name": "匣中滅龍",
-        "Desc": "金の龍の装飾を施した長槍。軽くて鋭い。龍が相手でも楽勝である。",
+        "Name": "Dragon's Bane",
+        "Desc": "A polearm decorated with an entwining golden dragon. Light and sharp, this weapon may very well kill dragons with ease.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8157,7 +8158,7 @@ var _WeaponConfig = [
             112028,
             112010
         ],
-        "EquipAffixName": "炎と水の破滅",
+        "EquipAffixName": "Bane of Flame and Water",
         "EquipAffixID": 113401,
         "Extra": [],
         "Story": 193401,
@@ -8166,8 +8167,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13304",
-        "Name": "「旗竿」",
-        "Desc": "予備用",
+        "Name": "The Flagstaff",
+        "Desc": "Reserve",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8190,7 +8191,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "未定",
+        "EquipAffixName": "TBD",
         "EquipAffixID": 113304,
         "Extra": [],
         "Story": 193304,
@@ -8199,8 +8200,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13303",
-        "Name": "黒纓槍",
-        "Desc": "白紐の汚れやすい問題を解決した絶世の良槍。",
+        "Name": "Black Tassel",
+        "Desc": "An exceptionally powerful polearm that also offers a simple but elegant solution to the issue of the easily stained white tassel.",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8223,7 +8224,7 @@ var _WeaponConfig = [
             112043,
             112013
         ],
-        "EquipAffixName": "スライム殺し",
+        "EquipAffixName": "Bane of the Soft",
         "EquipAffixID": 113303,
         "Extra": [],
         "Story": 193303,
@@ -8232,8 +8233,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13302",
-        "Name": "鉾槍",
-        "Desc": "矛の先に斧の刃を追加した兵器。悪くない破壊力を持つ。千岩軍兵士にも愛された武器である。",
+        "Name": "Halberd",
+        "Desc": "A polearm with an axe blade mounted on top that can deal quite a lot of damage. It's favored by the Millelith officers.",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8256,7 +8257,7 @@ var _WeaponConfig = [
             112028,
             112040
         ],
-        "EquipAffixName": "過重",
+        "EquipAffixName": "Heavy",
         "EquipAffixID": 113302,
         "Extra": [],
         "Story": 193302,
@@ -8265,8 +8266,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13301",
-        "Name": "白纓槍",
-        "Desc": "千岩軍兵士の制式装備。槍身は丈夫で槍先が鋭い頼もしい武器。",
+        "Name": "White Tassel",
+        "Desc": "A standard-issue weapon of the Millelith soldiers. It has a sturdy shaft and sharp spearhead. It's a reliable weapon.",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8289,7 +8290,7 @@ var _WeaponConfig = [
             112031,
             112034
         ],
-        "EquipAffixName": "鋭利",
+        "EquipAffixName": "Sharp",
         "EquipAffixID": 113301,
         "Extra": [],
         "Story": 193301,
@@ -8298,8 +8299,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12512",
-        "Name": "裁断",
-        "Desc": "家名を捨てた貴族の少女がかつて使っていた武器。敵と愛する者の血で染まったことがある。",
+        "Name": "Verdict",
+        "Desc": "A weapon once used by a young maiden who forsook her family name, stained with the blood of enemies and loved ones both.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8322,7 +8323,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "千の黄昏と暁の誓約",
+        "EquipAffixName": "Many Oaths of Dawn and Dusk",
         "EquipAffixID": 112512,
         "Extra": [],
         "Story": 192512,
@@ -8331,8 +8332,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12511",
-        "Name": "葦海の標",
-        "Desc": "古い形をした四角い剣。かつては王器、または儀式用の武器として使われていたようだ。",
+        "Name": "Beacon of the Reed Sea",
+        "Desc": "A large, flat-tipped sword designed in to fit as the weapon of an ancient king or some ceremonial instrument.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8355,7 +8356,7 @@ var _WeaponConfig = [
             112076,
             112067
         ],
-        "EquipAffixName": "砂海の守護",
+        "EquipAffixName": "Desert Watch",
         "EquipAffixID": 112511,
         "Extra": [],
         "Story": 192511,
@@ -8364,8 +8365,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12510",
-        "Name": "赤角石塵滅砕",
-        "Desc": "かつての持ち主によると、これはあらゆる魑魅魍魎を打ち払うことのできる金剛杵——「赤角石塵滅砕金塗金嚼獅子」だそうだ。",
+        "Name": "Redhorn Stonethresher",
+        "Desc": "According to its previous owner, this weapon is the \"Mighty Redhorn Stoic Stonethreshing Gilded Goldcrushing Lion Lord\" that can send any monster packing with its tail between its legs.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8388,7 +8389,7 @@ var _WeaponConfig = [
             112058,
             112046
         ],
-        "EquipAffixName": "御伽大王の御伽話",
+        "EquipAffixName": "Gokadaiou Otogibanashi",
         "EquipAffixID": 112510,
         "Extra": [],
         "Story": 192510,
@@ -8397,8 +8398,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12504",
-        "Name": "無工の剣",
-        "Desc": "悪人を討ち、妖魔を退治する大剣。刃はないが、その力は神を彷彿させる。",
+        "Name": "The Unforged",
+        "Desc": "Capable of driving away evil spirits and wicked people alike, this edgeless claymore seems to possess divine might.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8421,7 +8422,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "金璋君臨",
+        "EquipAffixName": "Golden Majesty",
         "EquipAffixID": 112504,
         "Extra": [],
         "Story": 192504,
@@ -8430,8 +8431,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12503",
-        "Name": "松韻の響く頃",
-        "Desc": "草木を撫でる風のように軽い大剣だが、その破壊力は木々を吹き飛ばす竜巻を想起させるほど強大なものである。",
+        "Name": "Song of Broken Pines",
+        "Desc": "A greatsword as light as the sigh of grass in the breeze, yet as merciless to the corrupt as a typhoon.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8454,7 +8455,7 @@ var _WeaponConfig = [
             112016,
             112007
         ],
-        "EquipAffixName": "反抗と旗掲げの歌",
+        "EquipAffixName": "Rebel's Banner-Hymn",
         "EquipAffixID": 112503,
         "Extra": [],
         "Story": 192503,
@@ -8463,8 +8464,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12502",
-        "Name": "狼の末路",
-        "Desc": "狼の騎士が使っていた大剣。本来は鉄工房の職人に贈られた鉄の塊だったが、狼との絆によって神話のような力を得た。",
+        "Name": "Wolf's Gravestone",
+        "Desc": "A longsword used by the Wolf Knight. Originally just a heavy sheet of iron given to the knight by a blacksmith from the city, it became endowed with legendary power owing to his friendship with the wolves.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8487,7 +8488,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "狼のような狩人",
+        "EquipAffixName": "Wolfish Tracker",
         "EquipAffixID": 112502,
         "Extra": [],
         "Story": 192502,
@@ -8496,8 +8497,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12501",
-        "Name": "天空の傲",
-        "Desc": "風龍の傲りを象徴する両手剣。振り回す時に風龍の勢いを感じられ、蒼空と長風の力が秘められている。",
+        "Name": "Skyward Pride",
+        "Desc": "A claymore that symbolizes the pride of Dvalin soaring through the skies. When swung, it emits a deep hum as the full force of Dvalin's command of the sky and the wind is unleashed.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8520,7 +8521,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "晴れ空を裂く龍の骨",
+        "EquipAffixName": "Sky-ripping Dragon Spine",
         "EquipAffixID": 112501,
         "Extra": [],
         "Story": 192501,
@@ -8529,8 +8530,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12427",
-        "Name": "携帯型チェーンソー",
-        "Desc": "今では、ほとんど見かけなくなった旧式のチェーンソー。かつては職人たちから深く信頼された切断ツールだった。",
+        "Name": "Portable Power Saw",
+        "Desc": "An old-school power saw that you can rarely find nowadays. It was once a cutting tool trusted by workers all around.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8553,7 +8554,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "船工の唄",
+        "EquipAffixName": "Sea Shanty",
         "EquipAffixID": 112427,
         "Extra": [],
         "Story": 192427,
@@ -8562,8 +8563,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12426",
-        "Name": "「スーパーアルティメット覇王魔剣」",
-        "Desc": "海原を統治するアルティメット覇王にしか扱えないスーパー魔剣。特殊な防水素材を使っているため、水に濡れても壊れない。ほぼ無敵と言える！",
+        "Name": "\"Ultimate Overlord's Mega Magic Sword\"",
+        "Desc": "A magical sword that can only be wielded by the ultimate overlord who rules the seas. As it has been made with special water-resistant materials, it will not get ruined by water damage even after being immersed. Why, one might even call it invincible!",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8586,7 +8587,7 @@ var _WeaponConfig = [
             112094,
             112085
         ],
-        "EquipAffixName": "がんばって！",
+        "EquipAffixName": "Melussistance!",
         "EquipAffixID": 112426,
         "Extra": [],
         "Story": 192426,
@@ -8595,8 +8596,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12425",
-        "Name": "タイダル·シャドー",
-        "Desc": "美しい造形を持ったフォンテーヌ旧海軍の制式剣。ジェネラルと旗艦艦長のためだけに仕立てたもの。",
+        "Name": "Tidal Shadow",
+        "Desc": "An exquisitely-crafted, standard-model sword forged for the high-ranking officers and flagship captains of Fontaine's old navy.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8619,7 +8620,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "巡航の白波",
+        "EquipAffixName": "White Cruising Wave",
         "EquipAffixID": 112425,
         "Extra": [],
         "Story": 192425,
@@ -8628,8 +8629,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12424",
-        "Name": "話死合い棒",
-        "Desc": "黒曜石の嵌め込まれた重い棍棒。物凄い説得力を持っている。",
+        "Name": "Talking Stick",
+        "Desc": "Most people will find this obsidian-inlaid club quite convincing indeed.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8652,7 +8653,7 @@ var _WeaponConfig = [
             112076,
             112004
         ],
-        "EquipAffixName": "「口八丁」",
+        "EquipAffixName": "\"The Silver Tongue\"",
         "EquipAffixID": 112424,
         "Extra": [],
         "Story": 192424,
@@ -8661,8 +8662,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12418",
-        "Name": "鉄彩の花",
-        "Desc": "優雅で洗練されたフォルムの大剣。祭典の花やリボンが飾られている。",
+        "Name": "Mailed Flower",
+        "Desc": "A graceful and elegant greatsword that is decorated with flowers and ribbons.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8685,7 +8686,7 @@ var _WeaponConfig = [
             112076,
             112055
         ],
-        "EquipAffixName": "風と花の合言葉",
+        "EquipAffixName": "Whispers of Wind and Flower",
         "EquipAffixID": 112418,
         "Extra": [],
         "Story": 192418,
@@ -8694,8 +8695,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12417",
-        "Name": "森林のレガリア",
-        "Desc": "アランナラの物語で手に入る武器。大剣のような形をしており、森に出没する敵を粉砕できる。",
+        "Name": "Forest Regalia",
+        "Desc": "A weapon you obtained from an Aranara tale. It has taken on the shape of a greatsword that shall cut down the foes of the forest.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8718,7 +8719,7 @@ var _WeaponConfig = [
             112070,
             112067
         ],
-        "EquipAffixName": "フォレストサンクチュアリ",
+        "EquipAffixName": "Forest Sanctuary",
         "EquipAffixID": 112417,
         "Extra": [],
         "Story": 192417,
@@ -8727,8 +8728,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12416",
-        "Name": "惡王丸",
-        "Desc": "伝説の「惡王」がかつて愛用していた刀。刀身が大きく威厳があるが、振るうと驚くほど軽い。",
+        "Name": "Akuoumaru",
+        "Desc": "The beloved sword of the legendary \"Akuou.\" The blade is huge and majestic, but is surprisingly easy to wield.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8751,7 +8752,7 @@ var _WeaponConfig = [
             112058,
             112046
         ],
-        "EquipAffixName": "波を統べる海祇の民",
+        "EquipAffixName": "Watatsumi Wavewalker",
         "EquipAffixID": 112416,
         "Extra": [],
         "Story": 192416,
@@ -8760,8 +8761,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12415",
-        "Name": "マカイラの水色",
-        "Desc": "水のような艶やかさを持つ古い大剣。流砂により磨き上げられ、千年ほど経った今も切れ味は鋭いままである。",
+        "Name": "Makhaira Aquamarine",
+        "Desc": "An ancient greatsword that gleams like the waters themselves. A thousand years of sand erosion has not dulled its unnaturally sharp edge one bit.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8784,7 +8785,7 @@ var _WeaponConfig = [
             112070,
             112037
         ],
-        "EquipAffixName": "砂上の楼閣",
+        "EquipAffixName": "Desert Pavilion",
         "EquipAffixID": 112415,
         "Extra": [],
         "Story": 192415,
@@ -8793,8 +8794,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12414",
-        "Name": "桂木斬長正",
-        "Desc": "たたら砂で鍛えられた刀。重くて強靭である。",
+        "Name": "Katsuragikiri Nagamasa",
+        "Desc": "A blade that was once made in Tatarasuna. Heavy and tough.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8817,7 +8818,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "名士の振舞",
+        "EquipAffixName": "Samurai Conduct",
         "EquipAffixID": 112414,
         "Extra": [],
         "Story": 192414,
@@ -8826,8 +8827,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12412",
-        "Name": "銜玉の海皇",
-        "Desc": "海の王様。風乾を経た今、武器としてはもちろん、非常食としても使える。",
+        "Name": "Luxurious Sea-Lord",
+        "Desc": "The great king of the ocean. Having been air-dried, it makes for a fine weapon as well as emergency sustenance.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8850,7 +8851,7 @@ var _WeaponConfig = [
             112043,
             112004
         ],
-        "EquipAffixName": "海の勝利",
+        "EquipAffixName": "Oceanic Victory",
         "EquipAffixID": 112412,
         "Extra": [],
         "Story": 192412,
@@ -8859,8 +8860,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12411",
-        "Name": "雪葬の星銀",
-        "Desc": "壁画の間に保存されていた太古の大剣。星銀で鍛錬された刀身は、氷雪をも切り裂く力がある。",
+        "Name": "Snow-Tombed Starsilver",
+        "Desc": "An ancient greatsword that was stored between frescoes. Forged from Starsilver, it has the power to cleave through ice and snow.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8883,7 +8884,7 @@ var _WeaponConfig = [
             112016,
             112004
         ],
-        "EquipAffixName": "霜の埋葬",
+        "EquipAffixName": "Frost Burial",
         "EquipAffixID": 112411,
         "Extra": [],
         "Story": 192411,
@@ -8892,8 +8893,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12410",
-        "Name": "千岩古剣",
-        "Desc": "璃月の基盤岩を原材料として作った重厚な大剣。",
+        "Name": "Lithic Blade",
+        "Desc": "A greatsword carved and chiseled from the very bedrock of Liyue.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8916,7 +8917,7 @@ var _WeaponConfig = [
             112031,
             112013
         ],
-        "EquipAffixName": "千岩訣·同心",
+        "EquipAffixName": "Lithic Axiom: Unity",
         "EquipAffixID": 112410,
         "Extra": [],
         "Story": 192410,
@@ -8925,8 +8926,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12409",
-        "Name": "螭龍の剣",
-        "Desc": "古代の海から発見された希少な武器。剣を振るうと、太古の波音が響く。",
+        "Name": "Serpent Spine",
+        "Desc": "A rare weapon whose origin is the ancient ocean. One can hear the sound of the ageless waves as one swings it.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8949,7 +8950,7 @@ var _WeaponConfig = [
             112043,
             112040
         ],
-        "EquipAffixName": "波乗り",
+        "EquipAffixName": "Wavesplitter",
         "EquipAffixID": 112409,
         "Extra": [],
         "Story": 192409,
@@ -8958,8 +8959,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12408",
-        "Name": "黒岩の斬刀",
-        "Desc": "とても丈夫な黒岩大刀、刀身は暗赤色。",
+        "Name": "Blackcliff Slasher",
+        "Desc": "An extremely sturdy greatsword from the Blackcliff Forge. It has a dark crimson color from the blade to pommel.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8982,7 +8983,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "勝ちに乗じる",
+        "EquipAffixName": "Press the Advantage",
         "EquipAffixID": 112408,
         "Extra": [],
         "Story": 192408,
@@ -8991,8 +8992,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12407",
-        "Name": "白影の剣",
-        "Desc": "剣身に鈍い刃がある異国の大剣。貿易ルートを経て璃月に渡った。剣を理解する者が使うと、その破壊力は凄まじい。",
+        "Name": "Whiteblind",
+        "Desc": "An exotic sword with one section of the blade left blunt. It made its way into Liyue via the hands of foreign traders. Incredibly powerful in the hands of someone who knows how to use it.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9015,7 +9016,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "注入の刃",
+        "EquipAffixName": "Infusion Blade",
         "EquipAffixID": 112407,
         "Extra": [],
         "Story": 192407,
@@ -9024,8 +9025,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12406",
-        "Name": "古華·試作",
-        "Desc": "黒岩場の中に隠されていた古い大剣、振り回す時の圧は空間さえも切り裂くようだ。",
+        "Name": "Prototype Archaic",
+        "Desc": "An ancient greatsword discovered in the Blackcliff Forge. It swings with such an immense force that one feels it could cut straight through reality itself.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9048,7 +9049,7 @@ var _WeaponConfig = [
             112043,
             112007
         ],
-        "EquipAffixName": "粉砕",
+        "EquipAffixName": "Crush",
         "EquipAffixID": 112406,
         "Extra": [],
         "Story": 192406,
@@ -9057,8 +9058,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12405",
-        "Name": "雨裁",
-        "Desc": "ホタルの光を放つ大剣、その勢いと力で敵を捻りつぶす。",
+        "Name": "Rainslasher",
+        "Desc": "A fluorescent greatsword with no sharp edge that crushes enemies with brute force and raw power.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9081,7 +9082,7 @@ var _WeaponConfig = [
             112028,
             112010
         ],
-        "EquipAffixName": "水と雷の破滅",
+        "EquipAffixName": "Bane of Storm and Tide",
         "EquipAffixID": 112405,
         "Extra": [],
         "Story": 192405,
@@ -9090,8 +9091,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12404",
-        "Name": "旧貴族大剣",
-        "Desc": "かつてモンドを支配した旧貴族の大剣。高級素材が使われているため、長い年月が経っても新しいまま。貴族が戦闘時に使う武器である。",
+        "Name": "Royal Greatsword",
+        "Desc": "An old greatsword that belonged to the erstwhile rulers of Mondstadt. It is made from the finest-quality materials and has stood the test of time. A weapon for use by the nobility only.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9114,7 +9115,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "集中",
+        "EquipAffixName": "Focus",
         "EquipAffixID": 112404,
         "Extra": [],
         "Story": 192404,
@@ -9123,8 +9124,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12403",
-        "Name": "祭礼の大剣",
-        "Desc": "長い年月の中で石化した道具大剣、表面の装飾はまだ綺麗に残っている。時の風の侵食に耐えうる祝福の力を持つ。",
+        "Name": "Sacrificial Greatsword",
+        "Desc": "A ceremonial greatsword that has become petrified over time. The trinkets on it are still visible. It grants the wielder the power to withstand the winds of time.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9147,7 +9148,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "落ち着き",
+        "EquipAffixName": "Composed",
         "EquipAffixID": 112403,
         "Extra": [],
         "Story": 192403,
@@ -9156,8 +9157,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12402",
-        "Name": "鐘の剣",
-        "Desc": "時計が飾られた大剣、その中の時計はすでに壊れている。",
+        "Name": "The Bell",
+        "Desc": "A heavy greatsword. A clock is embedded within it, though its internal mechanisms have long been damaged.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9180,7 +9181,7 @@ var _WeaponConfig = [
             112016,
             112040
         ],
-        "EquipAffixName": "反逆の守護者",
+        "EquipAffixName": "Rebellious Guardian",
         "EquipAffixID": 112402,
         "Extra": [],
         "Story": 192402,
@@ -9189,8 +9190,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12401",
-        "Name": "西風大剣",
-        "Desc": "西風騎士団でよく使われる重剣。元素の力を簡単に引き出すことができ、優れた破壊力を持つ。",
+        "Name": "Favonius Greatsword",
+        "Desc": "A heavy ceremonial sword of the Knights of Favonius. It channels elemental power easily and is highly destructive.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9213,7 +9214,7 @@ var _WeaponConfig = [
             112025,
             112034
         ],
-        "EquipAffixName": "追い風が吹く",
+        "EquipAffixName": "Windfall",
         "EquipAffixID": 112401,
         "Extra": [],
         "Story": 192401,
@@ -9222,8 +9223,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12306",
-        "Name": "飛天大御剣",
-        "Desc": "頼もしい鋼の剣、伝説の中で「御剣公子」はこれの力を借りて二度目の飛天を試したらしい。",
+        "Name": "Skyrider Greatsword",
+        "Desc": "A reliable steel sword. The legendary Skyrider once tried to ride it as a flying sword... for the second time.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9246,7 +9247,7 @@ var _WeaponConfig = [
             112043,
             112037
         ],
-        "EquipAffixName": "勇気",
+        "EquipAffixName": "Courage",
         "EquipAffixID": 112306,
         "Extra": [],
         "Story": 192306,
@@ -9255,8 +9256,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12305",
-        "Name": "理屈責め",
-        "Desc": "精密な鋼鉄で作った棒、最高な理屈となるだろう。",
+        "Name": "Debate Club",
+        "Desc": "A handy club made of fine steel. The most persuasive line of reasoning in any debater's arsenal.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9279,7 +9280,7 @@ var _WeaponConfig = [
             112028,
             112007
         ],
-        "EquipAffixName": "率直に話を言え",
+        "EquipAffixName": "Blunt Conclusion",
         "EquipAffixID": 112305,
         "Extra": [],
         "Story": 192305,
@@ -9288,8 +9289,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12304",
-        "Name": "石英大剣",
-        "Desc": "素朴で厚重な大剣、黒い石英で作られた。上には金の模様があり、優雅で厳然としている。",
+        "Name": "Quartz",
+        "Desc": "A simple but heavy greatsword made of polished black quartz with a golden gilt. It has an air of elegance and dignity about it.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9312,7 +9313,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "余熱",
+        "EquipAffixName": "Residual Heat",
         "EquipAffixID": 112304,
         "Extra": [],
         "Story": 192304,
@@ -9321,8 +9322,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12303",
-        "Name": "白鉄の大剣",
-        "Desc": "白鉄でできた両手剣、重量と強度を兼ね備えている。普通の腕力でも簡単に振ることができ、力の強い人が持つと威力が更に倍増する。",
+        "Name": "White Iron Greatsword",
+        "Desc": "A claymore made from white iron. Lightweight without compromising on power. Effective even when wielded by one of average strength, it is extremely deadly in the hands of a physically stronger wielder.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9345,7 +9346,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "刈り取る",
+        "EquipAffixName": "Cull the Weak",
         "EquipAffixID": 112303,
         "Extra": [],
         "Story": 192303,
@@ -9354,8 +9355,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12302",
-        "Name": "龍血を浴びた剣",
-        "Desc": "噂によると、北方の英雄がこの剣を龍血に浸してから、どんなダメージを受けても壊れなくなった……ただ、この加護は使用者には共有されない。",
+        "Name": "Bloodtainted Greatsword",
+        "Desc": "A steel sword that is said to have been coated with dragon blood, rendering it invulnerable to damage. This effect is not extended to its wielder, however.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9378,7 +9379,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "炎と雷の破滅",
+        "EquipAffixName": "Bane of Fire and Thunder",
         "EquipAffixID": 112302,
         "Extra": [],
         "Story": 192302,
@@ -9387,8 +9388,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12301",
-        "Name": "鉄影段平",
-        "Desc": "この剣は、かの「光の獅子」エレンドリンが腰に下げていた剣の模造品だ。これを握って、伝説の英雄の力を感じよう！注意：空想ほどほどに！",
+        "Name": "Ferrous Shadow",
+        "Desc": "A replica of the famed sword of Arundolyn, the Lion of Light. Feel the power of a legendary hero as you hold this sword in your hand! Imagine yourself as the great warrior himself! Note: Daydreaming not recommended in live combat.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9411,7 +9412,7 @@ var _WeaponConfig = [
             112016,
             112040
         ],
-        "EquipAffixName": "不屈",
+        "EquipAffixName": "Unbending",
         "EquipAffixID": 112301,
         "Extra": [],
         "Story": 192301,
@@ -9420,8 +9421,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11515",
-        "Name": "アブソリューションJP0B",
-        "Desc": "",
+        "Name": "Absolution",
+        "Desc": "A rapier once wielded by a deceiver who had forsaken everything. In the past, it was primarily used as a tool when he had to disguise his identity.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9444,17 +9445,17 @@ var _WeaponConfig = [
             112094,
             112085
         ],
-        "EquipAffixName": "死の契約JP0B",
+        "EquipAffixName": "Deathly Pact",
         "EquipAffixID": 111515,
         "Extra": [],
         "Story": 191515,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "11514",
-        "Name": "有楽御簾切",
-        "Desc": "かつて、風雅の名士である有楽斎が直々に監製した名剣。伝説によれば、数百年もの間、一度も生き物を斬ったことがないという。",
+        "Name": "Uraku Misugiri",
+        "Desc": "This famous blade was once created by the hand of Urakusai, the renowned literatus. Legend has it that it has never cut any living creature in all these hundreds of years.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9477,7 +9478,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "錦の花と小祠の刀",
+        "EquipAffixName": "Brocade Bloom, Shrine Sword",
         "EquipAffixID": 111514,
         "Extra": [],
         "Story": 191514,
@@ -9486,8 +9487,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11513",
-        "Name": "静水流転の輝き",
-        "Desc": "至純の水をまとう杖。遥か昔、海原の上の至高なる権威を象徴していた。",
+        "Name": "Splendor of Tranquil Waters",
+        "Desc": "A scepter around which swirls pure water. In days long past, it once symbolized the highest authority over the seas.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9510,7 +9511,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "湖光の朝夕",
+        "EquipAffixName": "Dawn and Dusk by the Lake",
         "EquipAffixID": 111513,
         "Extra": [],
         "Story": 191513,
@@ -9519,8 +9520,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11512",
-        "Name": "萃光の裁葉",
-        "Desc": "貴重な白き枝で作られた金メッキの刃。かつては、森を浸す無数の黒い毒を切り裂いていた。",
+        "Name": "Light of Foliar Incision",
+        "Desc": "This gilded blade was made using precious white branches. It was once used to destroy countless poisons that infested the forest.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9543,7 +9544,7 @@ var _WeaponConfig = [
             112076,
             112067
         ],
-        "EquipAffixName": "白月に輝く枝",
+        "EquipAffixName": "Whitemoon Bristle",
         "EquipAffixID": 111512,
         "Extra": [],
         "Story": 191512,
@@ -9552,8 +9553,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11511",
-        "Name": "聖顕の鍵",
-        "Desc": "黒曜石で形作られた一対の杖の片方。伝説によると、砂海の果てに隠された楽園への扉がこの秘密の鍵によって開かれたという。",
+        "Name": "Key of Khaj-Nisut",
+        "Desc": "One of a paired set of scepters fashioned from obsidian. They say that this can be used as a key to open the gate to a paradise that lies at the end of the ocean of sand.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9576,7 +9577,7 @@ var _WeaponConfig = [
             112073,
             112067
         ],
-        "EquipAffixName": "砂海に沈みし叙事詩",
+        "EquipAffixName": "Sunken Song of the Sands",
         "EquipAffixID": 111511,
         "Extra": [],
         "Story": 191511,
@@ -9585,8 +9586,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11510",
-        "Name": "波乱月白経津",
-        "Desc": "経津伝が命を受けて鍛造した名刀。その波濤を彷彿させる佇まいから、「波乱」と名付けられた。",
+        "Name": "Haran Geppaku Futsu",
+        "Desc": "A famed work by the Futsu line of smiths. The name \"Haran\" comes from the manner in which it resembles the violent, roiling waves.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9609,7 +9610,7 @@ var _WeaponConfig = [
             112019,
             112046
         ],
-        "EquipAffixName": "白刃流転",
+        "EquipAffixName": "Honed Flow",
         "EquipAffixID": 111510,
         "Extra": [],
         "Story": 191510,
@@ -9618,8 +9619,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11509",
-        "Name": "霧切の廻光",
-        "Desc": "烈々たる紫の光に輝く太刀。「廻光」という名は、かつて砕かれた過去に由来している。",
+        "Name": "Mistsplitter Reforged",
+        "Desc": "A sword that blazes with a fierce violet light. The name \"Reforged\" comes from it having been broken once before.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9642,7 +9643,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "霧切の御腰物",
+        "EquipAffixName": "Mistsplitter's Edge",
         "EquipAffixID": 111509,
         "Extra": [],
         "Story": 191509,
@@ -9651,8 +9652,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11505",
-        "Name": "磐岩結緑",
-        "Desc": "穢れの無い翠玉によって彫られた宝剣。振るうと、嘆息が漏れ出るかのような風音が聞こえる。",
+        "Name": "Primordial Jade Cutter",
+        "Desc": "A ceremonial sword masterfully carved from pure jade. There almost seems to be an audible sigh in the wind as it is swung.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9675,7 +9676,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "護国の無垢なる心",
+        "EquipAffixName": "Protector's Virtue",
         "EquipAffixID": 111505,
         "Extra": [],
         "Story": 191505,
@@ -9684,8 +9685,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11504",
-        "Name": "斬山の刃",
-        "Desc": "とある特別な契約を象徴する剣、昔この剣は山頂を削り平らにしたらしい。",
+        "Name": "Summit Shaper",
+        "Desc": "A symbol of a legendary pact, this sharp blade once cut off the peak of a mountain.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9708,7 +9709,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "金璋君臨",
+        "EquipAffixName": "Golden Majesty",
         "EquipAffixID": 111504,
         "Extra": [],
         "Story": 191504,
@@ -9717,8 +9718,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11503",
-        "Name": "蒼古なる自由への誓い",
-        "Desc": "悠久なる歌声のように青く、真っすぐな直剣。風の国を代表する自由の誓いのように、その切っ先は鋭い。",
+        "Name": "Freedom-Sworn",
+        "Desc": "A straight sword, azure as antediluvian song, and as keen as the oaths of freedom taken in the Land of Wind.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9741,7 +9742,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "執行と抗争の歌",
+        "EquipAffixName": "Revolutionary Chorale",
         "EquipAffixID": 111503,
         "Extra": [],
         "Story": 191503,
@@ -9750,8 +9751,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11502",
-        "Name": "天空の刃",
-        "Desc": "風龍の栄誉を象徴する騎士剣。風神の祝福を受けた剣身に、蒼空と長風の力が秘められている。",
+        "Name": "Skyward Blade",
+        "Desc": "The sword of a knight that symbolizes the restored honor of Dvalin. The blessings of the Anemo Archon rest on the fuller of the blade, imbuing the sword with the powers of the sky and the wind.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9774,7 +9775,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "高天を貫く牙",
+        "EquipAffixName": "Sky-Piercing Fang",
         "EquipAffixID": 111502,
         "Extra": [],
         "Story": 191502,
@@ -9783,8 +9784,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11501",
-        "Name": "風鷹剣",
-        "Desc": "西風騎士団の魂。この剣を振り回していた女傑と同じように、千年経っても未だ正義の風を巻き起こし、悪を排除しようとする。",
+        "Name": "Aquila Favonia",
+        "Desc": "The soul of the Knights of Favonius. Millennia later, it still calls on the winds of swift justice to vanquish all evil — just like the last heroine who wielded it.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9807,7 +9808,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "西風の鷹の抗い",
+        "EquipAffixName": "Falcon's Defiance",
         "EquipAffixID": 111501,
         "Extra": [],
         "Story": 191501,
@@ -9816,8 +9817,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11429",
-        "Name": "水仙十字の剣",
-        "Desc": "強い理性と意志が宿る聖剣。一つの宇宙、あるいは一つの夢を創造し破壊するのに十分である。",
+        "Name": "Sword of Narzissenkreuz",
+        "Desc": "A sacred blade indwelt with great enough reason and will to create and destroy a universe, or a dream.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9840,7 +9841,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "「聖剣」",
+        "EquipAffixName": "\"Holy Sword\"",
         "EquipAffixID": 111429,
         "Extra": [],
         "Story": 0,
@@ -9849,8 +9850,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11428",
-        "Name": "水仙十字の剣",
-        "Desc": "物語の終わりとともに意志と力が衰えてしまった長剣は、再び新たな旅に出ることになる。中に残されたわずかな力が、壮大な夢を記念している。",
+        "Name": "Sword of Narzissenkreuz",
+        "Desc": "A sword whose power faded when the story ended. It will now embark upon a new journey with the power that remains within it, which commemorates a certain great dream.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9873,7 +9874,7 @@ var _WeaponConfig = [
             112094,
             112082
         ],
-        "EquipAffixName": "勇者の剣",
+        "EquipAffixName": "Hero's Blade",
         "EquipAffixID": 111428,
         "Extra": [],
         "Story": 191428,
@@ -9882,8 +9883,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11427",
-        "Name": "船渠剣",
-        "Desc": "今では、ほとんど見かけなくなった便利な切断ツール。使い込むことで切れ味が鈍くなると、自然と刃が置き換わる。",
+        "Name": "The Dockhand's Assistant",
+        "Desc": "A convenient cutting tool that you can rarely find nowadays. You can replace the blades as they are dulled by usage.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9906,7 +9907,7 @@ var _WeaponConfig = [
             112094,
             112082
         ],
-        "EquipAffixName": "船工の唄",
+        "EquipAffixName": "Sea Shanty",
         "EquipAffixID": 111427,
         "Extra": [],
         "Story": 191427,
@@ -9915,8 +9916,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11426",
-        "Name": "サーンドルの渡し守",
-        "Desc": "かつて武器として使われていた、使い勝手の良い廃棄された銅のパイプ。一部の人のあいだでは有名だったり、悪名高かったりする。",
+        "Name": "Fleuve Cendre Ferryman",
+        "Desc": "A handy length of abandoned copper pipe that was once used as a weapon. It was famous — or infamous, depending — in some circles.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9939,7 +9940,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "鉄のような気骨",
+        "EquipAffixName": "Ironbone",
         "EquipAffixID": 111426,
         "Extra": [],
         "Story": 191426,
@@ -9948,8 +9949,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11425",
-        "Name": "海淵のフィナーレ",
-        "Desc": "謎めいた海淵のように沈黙する長剣。それが属する年代は見た目よりも古い。",
+        "Name": "Finale of the Deep",
+        "Desc": "This longsword is as silent as the mysterious ocean depths. It is even more ancient than its stylings might imply.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9972,7 +9973,7 @@ var _WeaponConfig = [
             112088,
             112046
         ],
-        "EquipAffixName": "最後の崇高",
+        "EquipAffixName": "An End Sublime",
         "EquipAffixID": 111425,
         "Extra": [],
         "Story": 191425,
@@ -9981,8 +9982,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11424",
-        "Name": "狼牙",
-        "Desc": "伝説によると、遥か昔の流浪騎士が使っていた長剣。",
+        "Name": "Wolf-Fang",
+        "Desc": "Legend has it that this longsword was once used by a wandering knight in the distant past.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10005,7 +10006,7 @@ var _WeaponConfig = [
             112025,
             112007
         ],
-        "EquipAffixName": "蒼き狼の北風",
+        "EquipAffixName": "Northwind Wolf",
         "EquipAffixID": 111424,
         "Extra": [],
         "Story": 191424,
@@ -10014,8 +10015,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11422",
-        "Name": "東花坊時雨",
-        "Desc": "些か特別な油紙傘。長旅の中で風雨とはとうに慣れ親しんできたが、この傘と共に雨景を静かに楽しむのは風情があるものだろう。",
+        "Name": "Toukabou Shigure",
+        "Desc": "A rather special oil-paper umbrella. While long wanderings may make one used to the wind and the rain, there might be some fun in admiring a rainy scene beneath this parasol.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10038,7 +10039,7 @@ var _WeaponConfig = [
             112073,
             112046
         ],
-        "EquipAffixName": "怪譚·時雨心地一本足",
+        "EquipAffixName": "Kaidan: Rainfall Earthbinder",
         "EquipAffixID": 111422,
         "Extra": [],
         "Story": 191422,
@@ -10047,8 +10048,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11421",
-        "Name": "「一心伝」名刀",
-        "Desc": "不吉な紫の気配を纏う不気味な妖刀。中に秘められた邪悪な力は弱まり、凶暴さも減った。",
+        "Name": "Prized Isshin Blade",
+        "Desc": "An ominous purple aura clings to this bizarre blade. Its wicked aura and hostility have both decreased greatly.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10071,7 +10072,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "徊·切捨刀",
+        "EquipAffixName": "Wandering Striker",
         "EquipAffixID": 111421,
         "Extra": [],
         "Story": 0,
@@ -10080,8 +10081,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11420",
-        "Name": "「一心伝」名刀",
-        "Desc": "ボロボロになった妖刀は真実の姿を露わにする。生まれ持っての才能も長旅の間に擦り減り、尽きてしまった。",
+        "Name": "Prized Isshin Blade",
+        "Desc": "The battered cursed blade shows its true form. Yet any innate endowment it might have had has been ground to dust during its journey.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10104,7 +10105,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "徊·切捨刀",
+        "EquipAffixName": "Wandering Striker",
         "EquipAffixID": 111420,
         "Extra": [],
         "Story": 0,
@@ -10113,8 +10114,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11419",
-        "Name": "「一心伝」名刀",
-        "Desc": "不吉な紫の気配を纏う不気味な妖刀。使用者の力を操る強い力を持っている。",
+        "Name": "Prized Isshin Blade",
+        "Desc": "An ominous purple aura clings to this bizarre blade. It has the power to control its wielder's heart and mind.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10137,7 +10138,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "徊·切捨刀",
+        "EquipAffixName": "Wandering Striker",
         "EquipAffixID": 111419,
         "Extra": [],
         "Story": 0,
@@ -10146,8 +10147,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11418",
-        "Name": "サイフォスの月明かり",
-        "Desc": "月色の光に輝く古い両刃の剣。その中には、今は沈黙を保つジンニーが宿っているらしい。",
+        "Name": "Xiphos' Moonlight",
+        "Desc": "This ancient double-edged sword glimmers with moonlight. It is said that a now-silent Jinni dwells within it.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10170,7 +10171,7 @@ var _WeaponConfig = [
             112073,
             112067
         ],
-        "EquipAffixName": "ジンニーの囁き",
+        "EquipAffixName": "Jinni's Whisper",
         "EquipAffixID": 111418,
         "Extra": [],
         "Story": 191418,
@@ -10179,8 +10180,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11417",
-        "Name": "原木刀",
-        "Desc": "アランナラの物語で手に入る武器。刀のような形をしており、森に出没する敵を切り伏せられる。",
+        "Name": "Sapwood Blade",
+        "Desc": "A weapon you obtained from an Aranara tale. It has taken on the shape of a blade that can cut down the foes of the forest.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10203,7 +10204,7 @@ var _WeaponConfig = [
             112070,
             112067
         ],
-        "EquipAffixName": "フォレストサンクチュアリ",
+        "EquipAffixName": "Forest Sanctuary",
         "EquipAffixID": 111417,
         "Extra": [],
         "Story": 191417,
@@ -10212,8 +10213,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11416",
-        "Name": "籠釣瓶一心",
-        "Desc": "遠い北国で造られた名刀。かつて「一心」という言葉のために、帰郷の途上、無数の罪に染まった。",
+        "Name": "Kagotsurube Isshin",
+        "Desc": "This famed blade was born in a nation to the far north. But in the name of \"Isshin,\" it was stained with many a dark deed on its home-bound journey.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10236,7 +10237,7 @@ var _WeaponConfig = [
             112019,
             112055
         ],
-        "EquipAffixName": "澄·一心伝",
+        "EquipAffixName": "Isshin Art Clarity",
         "EquipAffixID": 111416,
         "Extra": [],
         "Story": 191416,
@@ -10245,8 +10246,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11415",
-        "Name": "シナバースピンドル",
-        "Desc": "この世のものとは思えない物質で作られた剣。これに宿る力は、龍さえも侵食する腐植の毒にも対抗できるだろう。",
+        "Name": "Cinnabar Spindle",
+        "Desc": "A sword made from materials that do not belong in this world. The power within might even be able to withstand the corruption of a venom that could corrode a mighty dragon.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10269,7 +10270,7 @@ var _WeaponConfig = [
             112025,
             112007
         ],
-        "EquipAffixName": "無垢な心",
+        "EquipAffixName": "Spotless Heart",
         "EquipAffixID": 111415,
         "Extra": [],
         "Story": 191415,
@@ -10278,8 +10279,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11414",
-        "Name": "天目影打",
-        "Desc": "神速で名を馳せる天狗をも斬り墜とすという伝説を持つ、名士が発注した刀。",
+        "Name": "Amenoma Kageuchi",
+        "Desc": "A blade custom made for a famed samurai who could strike down a tengu warrior, known for their incredible agility, in midair.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10302,7 +10303,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "岩蔵の胤",
+        "EquipAffixName": "Iwakura Succession",
         "EquipAffixID": 111414,
         "Extra": [],
         "Story": 191414,
@@ -10311,8 +10312,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11413",
-        "Name": "腐植の剣",
-        "Desc": "命に飢える不気味な直剣。龍さえも侵食する腐植の毒を持っている。",
+        "Name": "Festering Desire",
+        "Desc": "A creepy straight sword that almost seems to yearn for life. It drips with a shriveling venom that could even corrupt a mighty dragon.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10335,7 +10336,7 @@ var _WeaponConfig = [
             112016,
             112034
         ],
-        "EquipAffixName": "底なしの渇望",
+        "EquipAffixName": "Undying Admiration",
         "EquipAffixID": 111413,
         "Extra": [],
         "Story": 191413,
@@ -10344,8 +10345,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11412",
-        "Name": "降臨の剣",
-        "Desc": "独特な形をした剣。この世界の物ではないようだ。",
+        "Name": "Sword of Descension",
+        "Desc": "A sword of unique craftsmanship. It does not appear to belong to this world.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10368,7 +10369,7 @@ var _WeaponConfig = [
             112022,
             112037
         ],
-        "EquipAffixName": "降世",
+        "EquipAffixName": "Descension",
         "EquipAffixID": 111412,
         "Extra": [],
         "Story": 191412,
@@ -10377,8 +10378,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11410",
-        "Name": "ダークアレイの閃光",
-        "Desc": "夜の色をした真っ直ぐな長剣。かつては町に潜む盗賊が所持していた。",
+        "Name": "The Alley Flash",
+        "Desc": "A straight sword as black as the night. It once belonged to a thief who roamed the benighted streets.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10401,7 +10402,7 @@ var _WeaponConfig = [
             112016,
             112010
         ],
-        "EquipAffixName": "路地遊侠",
+        "EquipAffixName": "Itinerant Hero",
         "EquipAffixID": 111410,
         "Extra": [],
         "Story": 191410,
@@ -10410,8 +10411,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11409",
-        "Name": "黒剣",
-        "Desc": "紛争と殺戮を渇望する漆黒の剣。手にした人は殺戮の悦びに溺れてしまうらしい。",
+        "Name": "The Black Sword",
+        "Desc": "A pitch-black longsword that thirsts for violence and conflict. It is said that this weapon can cause its user to become drunk on the red wine of slaughter.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10434,7 +10435,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "「正義」",
+        "EquipAffixName": "Justice",
         "EquipAffixID": 111409,
         "Extra": [],
         "Story": 191409,
@@ -10443,8 +10444,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11408",
-        "Name": "黒岩の長剣",
-        "Desc": "黒岩でできた長剣。黒い剣身には微かに血の光が見える。",
+        "Name": "Blackcliff Longsword",
+        "Desc": "A sword made of a material known as \"blackcliff.\" It has a dark crimson glow on its black blade.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10467,7 +10468,7 @@ var _WeaponConfig = [
             112031,
             112013
         ],
-        "EquipAffixName": "勝ちに乗じる",
+        "EquipAffixName": "Press the Advantage",
         "EquipAffixID": 111408,
         "Extra": [],
         "Story": 191408,
@@ -10476,8 +10477,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11407",
-        "Name": "鉄蜂の刺し",
-        "Desc": "外形が細長い剣、異国から貿易ルートを経て璃月に渡った変わった兵器。とても軽く、刃先が鋭い。",
+        "Name": "Iron Sting",
+        "Desc": "An exotic long-bladed rapier that somehow found its way into Liyue via foreign traders. It is light, agile, and sharp.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10500,7 +10501,7 @@ var _WeaponConfig = [
             112043,
             112040
         ],
-        "EquipAffixName": "注入の棘",
+        "EquipAffixName": "Infusion Stinger",
         "EquipAffixID": 111407,
         "Extra": [],
         "Story": 191407,
@@ -10509,8 +10510,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11406",
-        "Name": "斬岩·試作",
-        "Desc": "黒岩場の中に隠されていた古い長剣、岩を斬っても傷つかない。",
+        "Name": "Prototype Rancour",
+        "Desc": "An ancient longsword discovered in the Blackcliff Forge that cuts through rocks like a hot knife through butter.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10533,7 +10534,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "岩砕き",
+        "EquipAffixName": "Smashed Stone",
         "EquipAffixID": 111406,
         "Extra": [],
         "Story": 191406,
@@ -10542,8 +10543,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11405",
-        "Name": "匣中龍吟",
-        "Desc": "華やかな模様が、その鋭さを損なうことはない。空を裂く時の音はまるで龍の咆哮のようだ。",
+        "Name": "Lion's Roar",
+        "Desc": "A sharp blade with extravagant carvings that somehow does not compromise on durability and sharpness. It roars like a lion as it cuts through the air.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10566,7 +10567,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "炎と雷の破滅",
+        "EquipAffixName": "Bane of Fire and Thunder",
         "EquipAffixID": 111405,
         "Extra": [],
         "Story": 191405,
@@ -10575,8 +10576,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11404",
-        "Name": "旧貴族長剣",
-        "Desc": "かつてモンドを支配した旧貴族の佩剣。精巧に作られており、装飾や花の彫刻が持ち主の身分を表している。",
+        "Name": "Royal Longsword",
+        "Desc": "An old longsword that belonged to the erstwhile rulers of Mondstadt. Exquisitely crafted, the carvings and embellishments testify to the stature of its owner.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10599,7 +10600,7 @@ var _WeaponConfig = [
             112016,
             112007
         ],
-        "EquipAffixName": "集中",
+        "EquipAffixName": "Focus",
         "EquipAffixID": 111404,
         "Extra": [],
         "Story": 191404,
@@ -10608,8 +10609,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11403",
-        "Name": "祭礼の剣",
-        "Desc": "長い年月の中で石化した道具剣、表面の装飾はまだ綺麗に残っている。時の風の侵食に耐えうる祝福の力を持つ。",
+        "Name": "Sacrificial Sword",
+        "Desc": "A ceremonial sword that has become petrified over time. The trinkets on it are still visible. It grants the wielder the power to withstand the winds of time.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10632,7 +10633,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "落ち着き",
+        "EquipAffixName": "Composed",
         "EquipAffixID": 111403,
         "Extra": [],
         "Story": 191403,
@@ -10641,8 +10642,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11402",
-        "Name": "笛の剣",
-        "Desc": "剣の錆跡から本来の華やかな装飾が透けて見える。風のように軽い。",
+        "Name": "The Flute",
+        "Desc": "Beneath its rusty exterior is a lavishly decorated thin blade. It swings as swiftly as the wind.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10665,7 +10666,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "和音",
+        "EquipAffixName": "Chord",
         "EquipAffixID": 111402,
         "Extra": [],
         "Story": 191402,
@@ -10674,8 +10675,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11401",
-        "Name": "西風剣",
-        "Desc": "西風騎士団でよく使われる長剣。軽くて鋭い上、元素の力が集まりやすい。",
+        "Name": "Favonius Sword",
+        "Desc": "A standard-issue longsword of the Knights of Favonius. When you're armed with this agile and sharp weapon, channeling the power of the elements has never been so easy!",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10698,7 +10699,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "追い風が吹く",
+        "EquipAffixName": "Windfall",
         "EquipAffixID": 111401,
         "Extra": [],
         "Story": 191401,
@@ -10707,8 +10708,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11306",
-        "Name": "飛天御剣",
-        "Desc": "頼もしい鋼の剣、伝説の中で「御剣公子」はこれの力を借りて飛天しようとしたらしい。",
+        "Name": "Skyrider Sword",
+        "Desc": "A reliable steel sword. The legendary Skyrider once tried to ride it as a flying sword...",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10731,7 +10732,7 @@ var _WeaponConfig = [
             112043,
             112034
         ],
-        "EquipAffixName": "決心",
+        "EquipAffixName": "Determination",
         "EquipAffixID": 111306,
         "Extra": [],
         "Story": 191306,
@@ -10740,8 +10741,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11305",
-        "Name": "チ虎魚の刀",
-        "Desc": "魚を捌く鉄刀。刀身は細く、非常に鋭い。",
+        "Name": "Fillet Blade",
+        "Desc": "A sharp filleting knife. The blade is long, thin, and incredibly sharp.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10764,7 +10765,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "切り捨て",
+        "EquipAffixName": "Gash",
         "EquipAffixID": 111305,
         "Extra": [],
         "Story": 191305,
@@ -10773,8 +10774,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11304",
-        "Name": "暗鉄剣",
-        "Desc": "実はただちょっと黒いだけの鉄剣。",
+        "Name": "Dark Iron Sword",
+        "Desc": "A perfectly ordinary iron sword, just slightly darker than most.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10797,7 +10798,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "オーバーロード",
+        "EquipAffixName": "Overloaded",
         "EquipAffixID": 111304,
         "Extra": [],
         "Story": 191304,
@@ -10806,8 +10807,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11303",
-        "Name": "旅道の剣",
-        "Desc": "使いやすい鋼剣。柄にはハサミ、虫眼鏡、点火具など旅の必須品が隠されている。",
+        "Name": "Traveler's Handy Sword",
+        "Desc": "A handy steel sword which contains scissors, a magnifying glass, tinder, and other useful items in its sheath.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10830,7 +10831,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "旅路",
+        "EquipAffixName": "Journey",
         "EquipAffixID": 111303,
         "Extra": [],
         "Story": 191303,
@@ -10839,8 +10840,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11302",
-        "Name": "黎明の神剣",
-        "Desc": "かつて朝日のように輝いていた宝剣。手にした人は「自己悦楽」の力を身に宿す。剣身にあった発光素材は既に失われている。",
+        "Name": "Harbinger of Dawn",
+        "Desc": "A sword that once shone like the sun. The wielder of this sword will be blessed with a \"feel-good\" buff. The reflective material on the blade has long worn off.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10863,7 +10864,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "奮い立てる",
+        "EquipAffixName": "Vigorous",
         "EquipAffixID": 111302,
         "Extra": [],
         "Story": 191302,
@@ -10872,8 +10873,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11301",
-        "Name": "冷刃",
-        "Desc": "精巧な鋼を折り返し鍛錬により仕上げた心強い武器。かつての持ち主の冒険を見守ってきた。",
+        "Name": "Cool Steel",
+        "Desc": "A reliable steel-forged weapon that serves as a testament to the great adventures of its old master.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10896,7 +10897,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "水と氷の破滅",
+        "EquipAffixName": "Bane of Water and Ice",
         "EquipAffixID": 111301,
         "Extra": [],
         "Story": 191301,
@@ -10909,92 +10910,92 @@ var _RelicConfig = [
     {
         "ID": 15036,
         "Icon": "UI_RelicIcon_15036",
-        "Name": "遂げられなかった想い",
+        "Name": "Unfinished Reverie",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "戦闘状態が解除されてから3秒経過すると、与えるダメージ+50%。戦闘状態にある時、近くに燃焼状態の敵が存在しないまま6秒以上経過すると、上記強化効果の効果量は0%になるまで1秒毎に10%減少する。一方、燃焼状態の敵が存在する場合、50%になるまで1秒毎に10%増加する。この聖遺物セットを装備したキャラクターが待機している場合にも、効果を発動できる。"
+                "Skill": "After leaving combat for 3s, DMG dealt increased by 50%. In combat, if no Burning opponents are nearby for more than 6s, this DMG Bonus will decrease by 10% per second until it reaches 0%. When a Burning opponent exists, it will increase by 10% instead until it reaches 50%. This effect still triggers if the equipping character is off-field."
             }
         ],
         "Parts": [
-            "陰に咲く光の花",
-            "光褪せた翠尾",
-            "大業を成す刻",
-            "計略の盃",
-            "主なき冠"
+            "Dark Fruit of Bright Flowers",
+            "Faded Emerald Tail",
+            "Moment of Attainment",
+            "The Wine-Flask Over Which the Plan Was Hatched",
+            "Crownless Crown"
         ],
         "Extra": []
     },
     {
         "ID": 15035,
         "Icon": "UI_RelicIcon_15035",
-        "Name": "諧律奇想の断章",
+        "Name": "Fragment of Harmonic Whimsy",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "命の契約の数値が増減する時、キャラクターの与えるダメージ+18%、継続時間6秒、最大3層まで重ね掛け可能。"
+                "Skill": "When the value of a Bond of Life increases or decreases, this character deals 18% increased DMG for 6s. Max 3 stacks."
             }
         ],
         "Parts": [
-            "響き合う諧律の前奏",
-            "古海の幽深なる夜想",
-            "運命と輪廻の諧謔",
-            "降り注ぐイコルの狂詩",
-            "異想が枯れ落ちる円舞"
+            "Harmonious Symphony Prelude",
+            "Ancient Sea's Nocturnal Musing",
+            "The Grand Jape of the Turning of Fate",
+            "Ichor Shower Rhapsody",
+            "Whimsical Dance of the Withered"
         ],
         "Extra": []
     },
     {
         "ID": 15034,
         "Icon": "UI_RelicIcon_15034",
-        "Name": "残響の森で囁かれる夜話",
+        "Name": "Nighttime Whispers in the Echoing Woods",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルを発動した後の10秒間、岩元素ダメージ+20%。結晶反応で生成されたシールド状態にある時、上記強化効果の効果量+150%。追加された効果量は、結晶反応で生成されたシールド状態の効果が終了した1秒後にクリアされる。"
+                "Skill": "After using an Elemental Skill, gain a 20% Geo DMG Bonus for 10s. While under a shield granted by the Crystallize reaction, the above effect will be increased by 150%, and this additional increase disappears 1s after that shield is lost."
             }
         ],
         "Parts": [
-            "無私の花飾り",
-            "誠実なつけペン",
-            "忠実な砂時計",
-            "寛容なインク壺",
-            "慈愛の淑女ハット"
+            "Selfless Floral Accessory",
+            "Honest Quill",
+            "Faithful Hourglass",
+            "Magnanimous Ink Bottle",
+            "Compassionate Ladies' Hat"
         ],
         "Extra": []
     },
     {
         "ID": 15033,
         "Icon": "UI_RelicIcon_15033",
-        "Name": "在りし日の歌",
+        "Name": "Song of Days Past",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "与える治療効果+15%。"
+                "Skill": "Healing Bonus +15%."
             },
             {
                 "Num": 4,
-                "Skill": "装備者がチームにいるキャラクターのHPを回復した時、継続時間6秒の「渇望」効果が発動し、HP回復量（HP上限を超えた回復量も含む）を記録する。継続時間終了時、「渇望」効果は「かの時の潮」効果に変化する。「かの時の潮」効果発動中、フィールド上にいるチーム内の自身キャラクターの通常攻撃、重撃、落下攻撃、元素スキル、元素爆発が敵に命中すると、「渇望」効果で記録した回復量の8%分を基に与えるダメージをアップする。「かの時の潮」効果は、5回発動、または10秒後にクリアされる。1回の「渇望」効果が記録する回復量は最大15000ポイントまで。なお、「渇望」は同時に最大1つまで存在でき、複数の装備者の与える回復量を記録可能。装備したキャラクターが待機している場合にも効果を発動できる。"
+                "Skill": "When the equipping character heals a party member, the Yearning effect will be created for 6s, which records the total amount of healing provided (including overflow healing). When the duration expires, the Yearning effect will be transformed into the \"Waves of Days Past\" effect: When your active party member hits an opponent with a Normal Attack, Charged Attack, Plunging Attack, Elemental Skill, or Elemental Burst, the DMG dealt will be increased by 8% of the total healing amount recorded by the Yearning effect. The \"Waves of Days Past\" effect is removed after it has taken effect 5 times or after 10s. A single instance of the Yearning effect can record up to 15,000 healing, and only a single instance can exist at once, but it can record the healing from multiple equipping characters. Equipping characters on standby can still trigger this effect."
             }
         ],
         "Parts": [
-            "在りし日の遺失の契",
-            "在りし日の空想の念",
-            "在りし日の余韻の音",
-            "在りし日の約束の夢",
-            "在りし日の伝奏の詩"
+            "Forgotten Oath of Days Past",
+            "Recollection of Days Past",
+            "Echoing Sound From Days Past",
+            "Promised Dream of Days Past",
+            "Poetry of Days Past"
         ],
         "Extra": [
             "- The entire team shares the number of instances of DMG increase. When an instance of DMG hits multiple enemies, the remaining number of instances will be consumed according to the number of enemies hit.<br>- After <b>Healing Recording</b> ends and transforms into <b>DMG Increase</b>, the next wave of <b>Healing Recording</b> can be triggered immediately after 0.5s.<br>- The DMG increase is added to the <b>Base Multiplier</b>, i.e. the (ATK * Multiplier + DMG Increase + Spread/Aggravate DMG) multiplier."
@@ -11003,467 +11004,467 @@ var _RelicConfig = [
     {
         "ID": 15032,
         "Icon": "UI_RelicIcon_15032",
-        "Name": "黄金の劇団",
+        "Name": "Golden Troupe",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素スキルのダメージ+20%。"
+                "Skill": "Increases Elemental Skill DMG by 20%."
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルのダメージ+25%。また、装備者が待機中の時、元素スキルのダメージがさらに+25%。この効果は装備キャラクターが登場してから2秒後に解除される。"
+                "Skill": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
             }
         ],
         "Parts": [
-            "黄金の旋律の変奏",
-            "黄金の飛鳥の落羽",
-            "黄金の時代の前兆",
-            "黄金の夜の喧騒",
-            "黄金の劇団の褒賞"
+            "Golden Song's Variation",
+            "Golden Bird's Shedding",
+            "Golden Era's Prelude",
+            "Golden Night's Bustle",
+            "Golden Troupe's Reward"
         ],
         "Extra": []
     },
     {
         "ID": 15031,
         "Icon": "UI_RelicIcon_15031",
-        "Name": "ファントムハンター",
+        "Name": "Marechaussee Hunter",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "通常攻撃と重擊ダメージ+15%。"
+                "Skill": "Normal and Charged Attack DMG +15%"
             },
             {
                 "Num": 4,
-                "Skill": "現在HPが増減する時、会心率+12%、継続時間5秒、最大3層まで重ね掛け可能。"
+                "Skill": "When current HP increases or decreases, CRIT Rate will be increased by 12% for 5s. Max 3 stacks."
             }
         ],
         "Parts": [
-            "狩人の胸花",
-            "傑作の序曲",
-            "審判の刻",
-            "忘却の容器",
-            "老兵の容貌"
+            "Hunter's Brooch",
+            "Masterpiece's Overture",
+            "Moment of Judgment",
+            "Forgotten Vessel",
+            "Veteran's Visage"
         ],
         "Extra": []
     },
     {
         "ID": 15030,
         "Icon": "UI_RelicIcon_15030",
-        "Name": "花海甘露の光",
+        "Name": "Vourukasha's Glow",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "HP+20%。"
+                "Skill": "HP +20%"
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルと元素爆発のダメージ+10%。装備者がダメージを受けた後の5秒間、上記強化効果の効果量+80%、最大5層まで重ね掛け可能。継続時間は層ごとに独立してカウントされる。装備したキャラクターが待機している場合にも効果を発動できる。"
+                "Skill": "Elemental Skill and Elemental Burst DMG will be increased by 10%. After the equipping character takes DMG, the aforementioned DMG Bonus is increased by 80% for 5s. This effect increase can have 5 stacks. The duration of each stack is counted independently. These effects can be triggered even when the equipping character is not on the field."
             }
         ],
         "Parts": [
-            "霊光起源の蕊",
-            "霊彩奇麗の羽",
-            "久遠落花の時",
-            "喜楽無限の宴",
-            "霊光明滅の心"
+            "Stamen of Khvarena's Origin",
+            "Vibrant Pinion",
+            "Ancient Abscission",
+            "Feast of Boundless Joy",
+            "Heart of Khvarena's Brilliance"
         ],
         "Extra": []
     },
     {
         "ID": 15029,
         "Icon": "UI_RelicIcon_15029",
-        "Name": "水仙の夢",
+        "Name": "Nymph's Dream",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "水元素ダメージ+15%。"
+                "Skill": "Hydro DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "通常攻撃、重撃、落下攻撃、元素スキル、または元素爆発が敵に命中すると、8秒間継続する「鏡中の水仙」効果を1層獲得する。1/2/3層以上の「鏡中の水仙」効果を持つ時、それぞれ攻撃力+7%/16%/25%、水元素ダメージ+4%/9%/15%。通常攻撃、重撃、落下攻撃、元素スキル、元素爆発による「鏡中の水仙」効果はそれぞれ独立してカウントされる。"
+                "Skill": "After Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts hit opponents, 1 stack of Mirrored Nymph will be triggered, lasting 8s. When under the effect of 1, 2, or 3 or more Mirrored Nymph stacks, ATK will be increased by 7%/16%/25%, and Hydro DMG Bonus will be increased by 4%/9%/15%. Mirrored Nymph stacks created by Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts exist independently."
             }
         ],
         "Parts": [
-            "旅中の花",
-            "悪しき魔法使いの羽杖",
-            "水仙の一瞬一瞬",
-            "勇者たちのお茶会",
-            "悪龍の片眼鏡"
+            "Odyssean Flower",
+            "Wicked Mage's Plumule",
+            "Nymph's Constancy",
+            "Heroes' Tea Party",
+            "Fell Dragon's Monocle"
         ],
         "Extra": []
     },
     {
         "ID": 15028,
         "Icon": "UI_RelicIcon_15028",
-        "Name": "楽園の絶花",
+        "Name": "Flower of Paradise Lost",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素熟知+80。"
+                "Skill": "Increases Elemental Mastery by 80."
             },
             {
                 "Num": 4,
-                "Skill": "開花、超開花、烈開花反応によるダメージ+40%。また、装備者自身が開花、超開花、烈開花を起こした後、上記強化効果の効果量+25%、継続時間10秒、最大4層まで重ねられ、1秒毎に最大1回のみ発動可能。装備したキャラクターが待機している場合にも効果を発動できる。"
+                "Skill": "The equipping character's Bloom, Hyperbloom, and Burgeon reaction DMG are increased by 40%. Additionally, after the equipping character triggers Bloom, Hyperbloom, or Burgeon, they will gain another 25% bonus to the effect mentioned prior. Each stack of this lasts 10s. Max 4 stacks simultaneously. This effect can only be triggered once per second. The character who equips this can still trigger its effects when not on the field."
             }
         ],
         "Parts": [
-            "月娘の華彩",
-            "落謝の宴席",
-            "凝結の刹那",
-            "守秘の魔瓶",
-            "紫晶の花冠"
+            "Ay-Khanoum's Myriad",
+            "Wilting Feast",
+            "A Moment Congealed",
+            "Secret-Keeper's Magic Bottle",
+            "Amethyst Crown"
         ],
         "Extra": []
     },
     {
         "ID": 15027,
         "Icon": "UI_RelicIcon_15027",
-        "Name": "砂上の楼閣の史話",
+        "Name": "Desert Pavilion Chronicle",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "風元素ダメージ+15%。"
+                "Skill": "Anemo DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "重撃が敵に命中すると、該当キャラクターの通常攻撃の攻撃速度+10%、通常攻撃、重撃および落下攻撃ダメージ+40%、継続時間15秒。"
+                "Skill": "When Charged Attacks hit opponents, the equipping character's Normal Attack SPD will increase by 10% while Normal, Charged, and Plunging Attack DMG will increase by 40% for 15s."
             }
         ],
         "Parts": [
-            "諸王の都の始まり",
-            "黄金の邦国の結末",
-            "没落迷途のコア",
-            "迷酔の長夢の守護",
-            "流砂の嗣君の遺宝"
+            "The First Days of the City of Kings",
+            "End of the Golden Realm",
+            "Timepiece of the Lost Path",
+            "Defender of the Enchanting Dream",
+            "Legacy of the Desert High-Born"
         ],
         "Extra": []
     },
     {
         "ID": 15026,
         "Icon": "UI_RelicIcon_15026",
-        "Name": "金メッキの夢",
+        "Name": "Gilded Dreams",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素熟知+80。"
+                "Skill": "Increases Elemental Mastery by 80."
             },
             {
                 "Num": 4,
-                "Skill": "元素反応を起こした後の8秒間、装備キャラクターは、チーム内自身以外のキャラクターの元素タイプに応じて強化効果を獲得する。チームに装備キャラクターと同じ元素タイプのキャラクターが1名存在する毎に攻撃力+14%、異なる元素タイプのキャラクターが1名存在する毎に元素熟知+50。上記効果は、それぞれ最大でキャラクター3名までカウントされる。この効果は8秒毎に1回のみ発動可能。装備したキャラクターが待機している場合にも効果を発動できる。"
+                "Skill": "Within 8s of triggering an Elemental Reaction, the character equipping this will obtain buffs based on the Elemental Type of the other party members. ATK is increased by 14% for each party member whose Elemental Type is the same as the equipping character, and Elemental Mastery is increased by 50 for every party member with a different Elemental Type. Each of the aforementioned buffs will count up to 3 characters. This effect can be triggered once every 8s. The character who equips this can still trigger its effects when not on the field."
             }
         ],
         "Parts": [
-            "夢境の鉄花",
-            "裁断の羽根",
-            "深金の歳月",
-            "甘露の終宴",
-            "砂王の投影"
+            "Dreaming Steelbloom",
+            "Feather of Judgment",
+            "The Sunken Years",
+            "Honeyed Final Feast",
+            "Shadow of the Sand King"
         ],
         "Extra": []
     },
     {
         "ID": 15025,
         "Icon": "UI_RelicIcon_15025",
-        "Name": "深林の記憶",
+        "Name": "Deepwood Memories",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "草元素ダメージ+15%。"
+                "Skill": "Dendro DMG Bonus +15%."
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルまたは元素爆発が敵に命中すると、その敵の草元素耐性-30%、継続時間8秒。装備したキャラクターが待機している場合にも効果を発動できる。"
+                "Skill": "After Elemental Skills or Bursts hit opponents, the targets' Dendro RES will be decreased by 30% for 8s. This effect can be triggered even if the equipping character is not on the field."
             }
         ],
         "Parts": [
-            "迷宮の遊客",
-            "翠蔓の知者",
-            "賢知の定期",
-            "迷い人の灯",
-            "月桂の宝冠"
+            "Labyrinth Wayfarer",
+            "Scholar of Vines",
+            "A Time of Insight",
+            "Lamp of the Lost",
+            "Laurel Coronet"
         ],
         "Extra": []
     },
     {
         "ID": 15024,
         "Icon": "UI_RelicIcon_15024",
-        "Name": "来歆の余響",
+        "Name": "Echoes of an Offering",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "通常攻撃が敵に命中すると、36%の確率で「幽谷祭祀」が発動する。「幽谷祭祀」：通常攻撃ダメージが攻撃力70%分アップする。この効果は通常攻撃でダメージを与えた0.05秒後にクリアされる。通常攻撃後に「幽谷祭祀」が発動しなかった場合、次回の発動確率+20%。発動判定は0.2秒毎に1回のみ行われる。"
+                "Skill": "When Normal Attacks hit opponents, there is a 36% chance that it will trigger Valley Rite, which will increase Normal Attack DMG by 70% of ATK. This effect will be dispelled 0.05s after a Normal Attack deals DMG. If a Normal Attack fails to trigger Valley Rite, the odds of it triggering the next time will increase by 20%. This trigger can occur once every 0.2s."
             }
         ],
         "Parts": [
-            "魂香の花",
-            "垂玉の葉",
-            "祭祀の証",
-            "湧水の杯",
-            "浮流の対玉"
+            "Soulscent Bloom",
+            "Jade Leaf",
+            "Symbol of Felicitation",
+            "Chalice of the Font",
+            "Flowing Rings"
         ],
         "Extra": []
     },
     {
         "ID": 15023,
         "Icon": "UI_RelicIcon_15023",
-        "Name": "辰砂往生録",
+        "Name": "Vermillion Hereafter",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "元素爆発を発動すると、継続時間16秒の「潜光」効果が発動する。「潜光」：攻撃力+8%、キャラクターがHPを失うたびに攻撃力がさらに10%アップする。HPの損失による攻撃力アップ効果は0.8秒毎に1回のみ発動でき、最大4回重ね掛けできる。「潜光」効果はキャラクターが戦闘不能、または退場する時に解除される。「潜光」効果の継続時間中に再び元素爆発を発動すると、既存の「潜光」効果が先にクリアされる。"
+                "Skill": "After using an Elemental Burst, this character will gain the Nascent Light effect, increasing their ATK by 8% for 16s. When the character's HP decreases, their ATK will further increase by 10%. This further increase can occur this way a maximum of 4 times. This effect can be triggered once every 0.8s. Nascent Light will be dispelled when the character leaves the field. If an Elemental Burst is used again during the duration of Nascent Light, the original Nascent Light will be dispelled."
             }
         ],
         "Parts": [
-            "生霊の華",
-            "潜光の羽",
-            "陽轡の遺品",
-            "契約の時",
-            "虺雷の姿"
+            "Flowering Life",
+            "Feather of Nascent Light",
+            "Solar Relic",
+            "Moment of the Pact",
+            "Thundering Poise"
         ],
         "Extra": []
     },
     {
         "ID": 15022,
         "Icon": "UI_RelicIcon_15022",
-        "Name": "海染硨磲",
+        "Name": "Ocean-Hued Clam",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "与える治療効果+15%。"
+                "Skill": "Healing Bonus +15%."
             },
             {
                 "Num": 4,
-                "Skill": "この聖遺物セットを装備したキャラクターがチーム内のキャラクターに治療を行うと、治療によるHP回復量（HP上限を超えた回復量も含む）を記録する海染の泡を生成する。海染の泡は3秒継続する。継続時間終了時、海染の泡は破裂し、周囲の敵に記録した回復量の90%分のダメージを与える（このダメージは感電や超電導などの元素反応と同じように計算されるが、元素熟知、キャラクターLv、または元素反応のダメージアップ効果の影響は受けない）。海染の泡は3.5秒毎に1回のみ生成可能。海染の泡が記録できる回復量は最大30000までとなり、HP上限超過分の回復量を含む。チーム内で、海染の泡は同時に最大1つまで存在できる。この聖遺物セットを装備したキャラクターは待機中でも、この効果を発動できる。"
+                "Skill": "When the character equipping this artifact set heals a character in the party, a Sea-Dyed Foam will appear for 3 seconds, accumulating the amount of HP recovered from healing (including overflow healing). At the end of the duration, the Sea-Dyed Foam will explode, dealing DMG to nearby opponents based on 90% of the accumulated healing. (This DMG is calculated similarly to Reactions such as Electro-Charged, and Superconduct, but is not affected by Elemental Mastery, Character Levels, or Reaction DMG Bonuses). Only one Sea-Dyed Foam can be produced every 3.5 seconds. Each Sea-Dyed Foam can accumulate up to 30,000 HP (including overflow healing). There can be no more than one Sea-Dyed Foam active at any given time. This effect can still be triggered even when the character who is using this artifact set is not on the field."
             }
         ],
         "Parts": [
-            "海染の花",
-            "淵宮の羽",
-            "別れの貝",
-            "真珠の籠",
-            "海祇の冠"
+            "Sea-Dyed Blossom",
+            "Deep Palace's Plume",
+            "Cowry of Parting",
+            "Pearl Cage",
+            "Crown of Watatsumi"
         ],
         "Extra": []
     },
     {
         "ID": 15021,
         "Icon": "UI_RelicIcon_15021",
-        "Name": "華館夢醒形骸記",
+        "Name": "Husk of Opulent Dreams",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "防御力+30%。"
+                "Skill": "DEF +30%"
             },
             {
                 "Num": 4,
-                "Skill": "この聖遺物セットを装備したキャラクターは、以下の状況において「問答」効果を獲得する。「問答」効果：フィールド上で岩元素攻撃を敵に命中した後に1層獲得、0.3秒毎に1層のみ獲得できる。待機中の時は、3秒毎に自動で1層獲得する。重ね掛けできる「問答」は最大4層までとなり、1層につき防御力+6%、岩元素ダメージ+6%。6秒毎に「問答」効果を獲得していない場合は、1層失う。"
+                "Skill": "A character equipped with this Artifact set will obtain the Curiosity effect in the following conditions: When on the field, the character gains 1 stack after hitting an opponent with a Geo attack, triggering a maximum of once every 0.3s. When off the field, the character gains 1 stack every 3s. Curiosity can stack up to 4 times, each providing 6% DEF and a 6% Geo DMG Bonus. When 6 seconds pass without gaining a Curiosity stack, 1 stack is lost."
             }
         ],
         "Parts": [
-            "栄花の期",
-            "華館の羽",
-            "衆生の歌",
-            "夢醒の瓢箪",
-            "形骸の笠"
+            "Bloom Times",
+            "Plume of Luxury",
+            "Song of Life",
+            "Calabash of Awakening",
+            "Skeletal Hat"
         ],
         "Extra": []
     },
     {
         "ID": 15020,
         "Icon": "UI_RelicIcon_15020",
-        "Name": "絶縁の旗印",
+        "Name": "Emblem of Severed Fate",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素チャージ効率+20%。"
+                "Skill": "Energy Recharge +20%"
             },
             {
                 "Num": 4,
-                "Skill": "元素チャージ効率の25%を基準に、元素爆発ダメージがアップする。この方法でアップできるダメージは最大75%まで。"
+                "Skill": "Increases Elemental Burst DMG by 25% of Energy Recharge. A maximum of 75% bonus DMG can be obtained in this way."
             }
         ],
         "Parts": [
-            "威厳の鍔",
-            "切落の羽",
-            "雷雲の印籠",
-            "緋花の壺",
-            "華飾の兜"
+            "Magnificent Tsuba",
+            "Sundered Feather",
+            "Storm Cage",
+            "Scarlet Vessel",
+            "Ornate Kabuto"
         ],
         "Extra": []
     },
     {
         "ID": 15019,
         "Icon": "UI_RelicIcon_15019",
-        "Name": "追憶のしめ縄",
+        "Name": "Shimenawa's Reminiscence",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルを発動した時、キャラクターの元素エネルギーが15以上の場合、元素エネルギーを15消費し、次の10秒間通常攻撃、重撃、落下攻撃ダメージ+50%。継続時間中この効果は再発動できない。"
+                "Skill": "When casting an Elemental Skill, if the character has 15 or more Energy, they lose 15 Energy and Normal/Charged/Plunging Attack DMG is increased by 50% for 10s. This effect will not trigger again during that duration."
             }
         ],
         "Parts": [
-            "羈絆の花",
-            "憶念の矢",
-            "朝露の時",
-            "祈望の心",
-            "無常の面"
+            "Entangling Bloom",
+            "Shaft of Remembrance",
+            "Morning Dew's Moment",
+            "Hopeful Heart",
+            "Capricious Visage"
         ],
         "Extra": []
     },
     {
         "ID": 15018,
         "Icon": "UI_RelicIcon_15018",
-        "Name": "蒼白の炎",
+        "Name": "Pale Flame",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "物理ダメージ+25%。"
+                "Skill": "Physical DMG is increased by 25%."
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルが敵に命中すると、攻撃力+9%。持続時間7秒、最大2重まで、0.3秒毎に1回のみ発動可能。2重まで重ねると、2セットの効果が2倍になる。"
+                "Skill": "When an Elemental Skill hits an opponent, ATK is increased by 9% for 7s. This effect stacks up to 2 times and can be triggered once every 0.3s. Once 2 stacks are reached, the 2-set effect is increased by 100%."
             }
         ],
         "Parts": [
-            "無垢の花",
-            "良医の羽",
-            "停頓の時",
-            "超越の盃",
-            "嗤笑の面"
+            "Stainless Bloom",
+            "Wise Doctor's Pinion",
+            "Moment of Cessation",
+            "Surpassing Cup",
+            "Mocking Mask"
         ],
         "Extra": []
     },
     {
         "ID": 15017,
         "Icon": "UI_RelicIcon_15017",
-        "Name": "千岩牢固",
+        "Name": "Tenacity of the Millelith",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "HP+20%。"
+                "Skill": "HP +20%"
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルが敵に命中すると、周囲のチーム全員の攻撃力+20%、シールド強化+30%、持続時間3秒。この効果は0.5秒毎に1回のみ発動可能。この聖遺物セットを装備したキャラクターが待機している場合にも効果を発動できる。"
+                "Skill": "When an Elemental Skill hits an opponent, the ATK of all nearby party members is increased by 20% and their Shield Strength is increased by 30% for 3s. This effect can be triggered once every 0.5s. This effect can still be triggered even when the character who is using this artifact set is not on the field."
             }
         ],
         "Parts": [
-            "偉勲の花",
-            "昭武の羽根",
-            "金銅の日時計",
-            "誓いの金杯",
-            "将帥の兜"
+            "Flower of Accolades",
+            "Ceremonial War-Plume",
+            "Orichalceous Time-Dial",
+            "Noble's Pledging Vessel",
+            "General's Ancient Helm"
         ],
         "Extra": []
     },
     {
         "ID": 15016,
         "Icon": "UI_RelicIcon_15016",
-        "Name": "沈淪の心",
+        "Name": "Heart of Depth",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "水元素ダメージ+15%。"
+                "Skill": "Hydro DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルを発動した後の15秒間、通常攻撃と重撃のダメージ+30%。"
+                "Skill": "After using Elemental Skill, increases Normal Attack and Charged Attack DMG by 30% for 15s."
             }
         ],
         "Parts": [
-            "金メッキのコサージュ",
-            "追憶の風",
-            "堅い銅のコンパス",
-            "浮沈の杯",
-            "酒に漬けた帽子"
+            "Gilded Corsage",
+            "Gust of Nostalgia",
+            "Copper Compass",
+            "Goblet of Thundering Deep",
+            "Wine-Stained Tricorne"
         ],
         "Extra": []
     },
     {
         "ID": 15015,
         "Icon": "UI_RelicIcon_15015",
-        "Name": "逆飛びの流星",
+        "Name": "Retracing Bolide",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "シールド強化+35%"
+                "Skill": "Increases Shield Strength by 35%."
             },
             {
                 "Num": 4,
-                "Skill": "シールド状態の時、通常攻撃と重撃ダメージ+40%。"
+                "Skill": "While protected by a shield, gain an additional 40% Normal and Charged Attack DMG."
             }
         ],
         "Parts": [
-            "夏祭りの花",
-            "夏祭りの終わり",
-            "夏祭りの刻",
-            "夏祭りの水風船",
-            "夏祭りの仮面"
+            "Summer Night's Bloom",
+            "Summer Night's Finale",
+            "Summer Night's Moment",
+            "Summer Night's Waterballoon",
+            "Summer Night's Mask"
         ],
         "Extra": []
     },
     {
         "ID": 15014,
         "Icon": "UI_RelicIcon_15014",
-        "Name": "悠久の磐岩",
+        "Name": "Archaic Petra",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "岩元素ダメージ+15%。"
+                "Skill": "Gain a 15% Geo DMG Bonus."
             },
             {
                 "Num": 4,
-                "Skill": "結晶反応で形成された欠片を獲得すると、チーム全員の該当元素ダメージ+35%、継続時間10秒。元素ダメージアップは同時に1種類のみ獲得可能。"
+                "Skill": "Upon obtaining an Elemental Shard created through a Crystallize Reaction, all party members gain a 35% DMG Bonus for that particular element for 10s. Only one form of Elemental DMG Bonus can be gained in this manner at any one time."
             }
         ],
         "Parts": [
-            "盤石芽生の花",
-            "嵯峨連山の翼",
-            "星羅圭玉の日時計",
-            "危岩磐石の杯",
-            "不動玄石の相"
+            "Flower of Creviced Cliff",
+            "Feather of Jagged Peaks",
+            "Sundial of Enduring Jade",
+            "Goblet of Chiseled Crag",
+            "Mask of Solitude Basalt"
         ],
         "Extra": []
     },
     {
         "ID": 15013,
         "Icon": "UI_RelicIcon_15013",
-        "Name": "氷祭りの人",
+        "Name": "Prayers to Springtime",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "受けた氷元素付着の効果継続時間-40%。"
+                "Skill": "Affected by Cryo for 40% less time."
             }
         ],
         "Parts": [
-            "氷祭りの冠"
+            "Tiara of Frost"
         ],
         "Extra": []
     },
     {
         "ID": 15012,
         "Icon": "UI_RelicIcon_15012",
-        "Name": "風祭りの人",
+        "Name": "Prayers to the Firmament",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "受けた風元素付着の効果継続時間-40%。"
+                "Skill": "Affected by Anemo for 40% less time."
             }
         ],
         "Parts": [
-            "風祭りの冠"
+            "Tiara of Gales"
         ],
         "Extra": [
             "Obsolete"
@@ -11472,160 +11473,160 @@ var _RelicConfig = [
     {
         "ID": 15011,
         "Icon": "UI_RelicIcon_15011",
-        "Name": "雷祭りの人",
+        "Name": "Prayers for Wisdom",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "受けた雷元素付着の効果継続時間-40%。"
+                "Skill": "Affected by Electro for 40% less time."
             }
         ],
         "Parts": [
-            "雷祭りの冠"
+            "Tiara of Thunder"
         ],
         "Extra": []
     },
     {
         "ID": 15010,
         "Icon": "UI_RelicIcon_15010",
-        "Name": "水祭りの人",
+        "Name": "Prayers for Destiny",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "受けた水元素付着の効果継続時間-40%。"
+                "Skill": "Affected by Hydro for 40% less time."
             }
         ],
         "Parts": [
-            "水祭りの冠"
+            "Tiara of Torrents"
         ],
         "Extra": []
     },
     {
         "ID": 15009,
         "Icon": "UI_RelicIcon_15009",
-        "Name": "火祭りの人",
+        "Name": "Prayers for Illumination",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "受けた炎元素付着の効果継続時間-40%。"
+                "Skill": "Affected by Pyro for 40% less time."
             }
         ],
         "Parts": [
-            "火祭りの冠"
+            "Tiara of Flame"
         ],
         "Extra": []
     },
     {
         "ID": 15008,
         "Icon": "UI_RelicIcon_15008",
-        "Name": "血染めの騎士道",
+        "Name": "Bloodstained Chivalry",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "物理ダメージ+25%。"
+                "Skill": "Physical DMG +25%"
             },
             {
                 "Num": 4,
-                "Skill": "敵を倒した後の10秒間、重撃の際にスタミナを消費しない。また、重撃のダメージ+50%。"
+                "Skill": "After defeating an opponent, increases Charged Attack DMG by 50%, and reduces its Stamina cost to 0 for 10s."
             }
         ],
         "Parts": [
-            "血染めの鉄の心",
-            "血染めの黒羽",
-            "騎士が血に染めた時",
-            "血染めの騎士のコップ",
-            "血染めの鉄仮面"
+            "Bloodstained Flower of Iron",
+            "Bloodstained Black Plume",
+            "Bloodstained Final Hour",
+            "Bloodstained Chevalier's Goblet",
+            "Bloodstained Iron Mask"
         ],
         "Extra": []
     },
     {
         "ID": 15007,
         "Icon": "UI_RelicIcon_15007",
-        "Name": "旧貴族のしつけ",
+        "Name": "Noblesse Oblige",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素爆発のダメージ+20%。"
+                "Skill": "Elemental Burst DMG +20%"
             },
             {
                 "Num": 4,
-                "Skill": "元素爆発を発動すると、チーム全員の攻撃力+20%、継続時間12秒、重ねがけ不可。"
+                "Skill": "Using an Elemental Burst increases all party members' ATK by 20% for 12s. This effect cannot stack."
             }
         ],
         "Parts": [
-            "旧貴族の花",
-            "旧貴族の羽根",
-            "旧貴族の時計",
-            "旧貴族の銀瓶",
-            "旧貴族の仮面"
+            "Royal Flora",
+            "Royal Plume",
+            "Royal Pocket Watch",
+            "Royal Silver Urn",
+            "Royal Masque"
         ],
         "Extra": []
     },
     {
         "ID": 15006,
         "Icon": "UI_RelicIcon_15006",
-        "Name": "燃え盛る炎の魔女",
+        "Name": "Crimson Witch of Flames",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "炎元素ダメージ+15%。"
+                "Skill": "Pyro DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "過負荷、燃焼、烈開花反応によるダメージ+40%。蒸発、溶解反応による加算効果+15%。元素スキルを発動した10秒間、2セットの効果+50%、最大3重まで。"
+                "Skill": "Increases Overloaded, Burning, and Burgeon DMG by 40%. Increases Vaporize and Melt DMG by 15%. Using Elemental Skill increases the 2-Piece Set Bonus by 50% of its starting value for 10s. Max 3 stacks."
             }
         ],
         "Parts": [
-            "魔女の炎の花",
-            "魔女の炎の羽根",
-            "魔女の破滅の時",
-            "魔女の心の炎",
-            "焦げた魔女の帽子"
+            "Witch's Flower of Blaze",
+            "Witch's Ever-Burning Plume",
+            "Witch's End Time",
+            "Witch's Heart Flames",
+            "Witch's Scorching Hat"
         ],
         "Extra": []
     },
     {
         "ID": 15005,
         "Icon": "UI_RelicIcon_15005",
-        "Name": "雷のような怒り",
+        "Name": "Thundering Fury",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "雷元素ダメージ+15%。"
+                "Skill": "Electro DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "過負荷、感電、超電導、超開花反応によるダメージ+40%、超激化反応によるダメージアップ効果+20%。上記元素反応または原激化反応を起こすと、元素スキルのクールタイム-1秒。0.8秒毎に最大1回のみ発動可能。"
+                "Skill": "Increases DMG caused by Overloaded, Electro-Charged, Superconduct, and Hyperbloom by 40%, and the DMG Bonus conferred by Aggravate is increased by 20%. When Quicken or the aforementioned Elemental Reactions are triggered, Elemental Skill CD is decreased by 1s. Can only occur once every 0.8s."
             }
         ],
         "Parts": [
-            "雷鳥の憐み",
-            "雷災の生存者",
-            "雷霆の時計",
-            "落雷の前兆",
-            "雷を呼ぶ冠"
+            "Thunderbird's Mercy",
+            "Survivor of Catastrophe",
+            "Hourglass of Thunder",
+            "Omen of Thunderstorm",
+            "Thunder Summoner's Crown"
         ],
         "Extra": []
     },
     {
         "ID": 15004,
         "Icon": "UI_RelicIcon_15004",
-        "Name": "氷の川と雪の砂",
+        "Name": "Glacier and Snowfield",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "氷元素ダメージ+15%。"
+                "Skill": "Cryo DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "超電導反応ダメージ+100%、溶解反応の加算効果+15%。元素爆発を発動した10秒間、氷元素ダメージ+30%。"
+                "Skill": "Increases Superconduct DMG by 100%. Increases Melt DMG by 15%. Using an Elemental Burst increases Cryo DMG Bonus by 30% for 10s."
             }
         ],
         "Parts": [
-            "氷霜の心",
-            "雪の飾り羽",
-            "氷の砂",
-            "北風のコップ",
-            "氷河の冠"
+            "Heart of Frost",
+            "Plume of Snow",
+            "Glacial Sand",
+            "Goblet of Aquilo",
+            "Crown of Glacier"
         ],
         "Extra": [
             "Obsolete"
@@ -11634,460 +11635,460 @@ var _RelicConfig = [
     {
         "ID": 15003,
         "Icon": "UI_RelicIcon_15003",
-        "Name": "大地を流浪する楽団",
+        "Name": "Wanderer's Troupe",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素熟知+80。"
+                "Skill": "Increases Elemental Mastery by 80."
             },
             {
                 "Num": 4,
-                "Skill": "該当聖遺物セットを装備したキャラが法器、弓キャラの場合、キャラの重撃ダメージ+35%。"
+                "Skill": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
             }
         ],
         "Parts": [
-            "楽団の朝の光",
-            "琴師の矢羽",
-            "フィナーレの時計",
-            "吟遊者の水筒",
-            "指揮者のハット"
+            "Troupe's Dawnlight",
+            "Bard's Arrow Feather",
+            "Concert's Final Hour",
+            "Wanderer's String-Kettle",
+            "Conductor's Top Hat"
         ],
         "Extra": []
     },
     {
         "ID": 15002,
         "Icon": "UI_RelicIcon_15002",
-        "Name": "翠緑の影",
+        "Name": "Viridescent Venerer",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "風元素ダメージ+15%。"
+                "Skill": "Anemo DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "拡散反応によるダメージ+60%。拡散された元素タイプを基準に、影響を受けた敵の元素耐性-40%、継続時間10秒。"
+                "Skill": "Increases Swirl DMG by 60%. Decreases opponent's Elemental RES to the element infused in the Swirl by 40% for 10s."
             }
         ],
         "Parts": [
-            "野花の記憶の草原",
-            "狩人の青緑色の矢羽",
-            "緑の狩人の決心",
-            "緑の狩人の容器",
-            "緑の狩人の冠"
+            "In Remembrance of Viridescent Fields",
+            "Viridescent Arrow Feather",
+            "Viridescent Venerer's Determination",
+            "Viridescent Venerer's Vessel",
+            "Viridescent Venerer's Diadem"
         ],
         "Extra": []
     },
     {
         "ID": 15001,
         "Icon": "UI_RelicIcon_15001",
-        "Name": "剣闘士のフィナーレ",
+        "Name": "Gladiator's Finale",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "該当聖遺物セットを装備したキャラが片手剣、両手剣、長柄武器キャラの場合、通常攻撃ダメージ+35%。"
+                "Skill": "If the wielder of this artifact set uses a Sword, Claymore or Polearm, increases their Normal Attack DMG by 35%."
             }
         ],
         "Parts": [
-            "剣闘士の未練",
-            "剣闘士の帰着",
-            "剣闘士の希望",
-            "剣闘士の酩酊",
-            "剣闘士の凱旋"
+            "Gladiator's Nostalgia",
+            "Gladiator's Destiny",
+            "Gladiator's Longing",
+            "Gladiator's Intoxication",
+            "Gladiator's Triumphus"
         ],
         "Extra": []
     },
     {
         "ID": 14004,
         "Icon": "UI_RelicIcon_14004",
-        "Name": "愛される少女",
+        "Name": "Maiden Beloved",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "与える治療効果+15%。"
+                "Skill": "Character Healing Effectiveness +15%"
             },
             {
                 "Num": 4,
-                "Skill": "元素スキルまたは元素爆発を発動した後10秒間、チーム全員の受ける治療効果+20%。"
+                "Skill": "Using an Elemental Skill or Burst increases healing received by all party members by 20% for 10s."
             }
         ],
         "Parts": [
-            "彼方にある少女の心",
-            "少女の揺らぐ思い",
-            "少女の短い華年",
-            "少女の暫く息抜き",
-            "少女の儚き顔"
+            "Maiden's Distant Love",
+            "Maiden's Heart-stricken Infatuation",
+            "Maiden's Passing Youth",
+            "Maiden's Fleeting Leisure",
+            "Maiden's Fading Beauty"
         ],
         "Extra": []
     },
     {
         "ID": 14003,
         "Icon": "UI_RelicIcon_14003",
-        "Name": "烈火を渡る賢者",
+        "Name": "Lavawalker",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "炎元素耐性+40%。"
+                "Skill": "Pyro RES increased by 40%."
             },
             {
                 "Num": 4,
-                "Skill": "炎元素の影響を受けた敵に対するダメージ+35%。"
+                "Skill": "Increases DMG against opponents affected by Pyro by 35%."
             }
         ],
         "Parts": [
-            "火渡りの堅実",
-            "火渡りの解放",
-            "火渡りの苦しみ",
-            "火渡りの悟り",
-            "火渡りの知恵"
+            "Lavawalker's Resolution",
+            "Lavawalker's Salvation",
+            "Lavawalker's Torment",
+            "Lavawalker's Epiphany",
+            "Lavawalker's Wisdom"
         ],
         "Extra": []
     },
     {
         "ID": 14002,
         "Icon": "UI_RelicIcon_14002",
-        "Name": "雷を鎮める尊者",
+        "Name": "Thundersoother",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "雷元素耐性+40%。"
+                "Skill": "Electro RES increased by 40%."
             },
             {
                 "Num": 4,
-                "Skill": "雷元素の影響を受けた敵に対するダメージ+35%。"
+                "Skill": "Increases DMG against opponents affected by Electro by 35%."
             }
         ],
         "Parts": [
-            "雷討ちの心",
-            "雷討ちの羽根",
-            "雷討ちの刻",
-            "雷討ちの器",
-            "雷討ちの冠"
+            "Thundersoother's Heart",
+            "Thundersoother's Plume",
+            "Hour of Soothing Thunder",
+            "Thundersoother's Goblet",
+            "Thundersoother's Diadem"
         ],
         "Extra": []
     },
     {
         "ID": 14001,
         "Icon": "UI_RelicIcon_14001",
-        "Name": "氷風を彷徨う勇士",
+        "Name": "Blizzard Strayer",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "氷元素ダメージ+15%。"
+                "Skill": "Cryo DMG Bonus +15%"
             },
             {
                 "Num": 4,
-                "Skill": "氷元素の影響を受けている敵を攻撃した場合、会心率+20%。敵が凍結状態の場合、会心率は更に+20%。"
+                "Skill": "When a character attacks an opponent affected by Cryo, their CRIT Rate is increased by 20%. If the opponent is Frozen, CRIT Rate is increased by an additional 20%."
             }
         ],
         "Parts": [
-            "吹雪の中の思い",
-            "氷を砕く執念",
-            "雪覆う故郷の最後",
-            "霜を纏った気骨",
-            "氷雪を踏む音"
+            "Snowswept Memory",
+            "Icebreaker's Resolve",
+            "Frozen Homeland's Demise",
+            "Frost-Weaved Dignity",
+            "Broken Rime's Echo"
         ],
         "Extra": []
     },
     {
         "ID": 10013,
         "Icon": "UI_RelicIcon_10013",
-        "Name": "医者",
+        "Name": "Traveling Doctor",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "受ける治療効果+20%。"
+                "Skill": "Increases incoming healing by 20%."
             },
             {
                 "Num": 4,
-                "Skill": "元素爆発を発動すると、HPを20%回復する。"
+                "Skill": "Using Elemental Burst restores 20% HP."
             }
         ],
         "Parts": [
-            "医者のアネモネ",
-            "医者の梟の羽根",
-            "医者の懐中時計",
-            "医者の薬壺",
-            "医者の方巾"
+            "Traveling Doctor's Silver Lotus",
+            "Traveling Doctor's Owl Feather",
+            "Traveling Doctor's Pocket Watch",
+            "Traveling Doctor's Medicine Pot",
+            "Traveling Doctor's Handkerchief"
         ],
         "Extra": []
     },
     {
         "ID": 10012,
         "Icon": "UI_RelicIcon_10012",
-        "Name": "学者",
+        "Name": "Scholar",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素チャージ効率+20%。"
+                "Skill": "Energy Recharge +20%"
             },
             {
                 "Num": 4,
-                "Skill": "元素オーブまたは元素粒子を獲得した時、チーム内全ての弓と法器キャラの元素エネルギーが3回復する。3秒毎に1回のみ発動可能。"
+                "Skill": "Gaining Elemental Particles or Orbs gives 3 Energy to all party members who have a bow or a catalyst equipped. Can only occur once every 3s."
             }
         ],
         "Parts": [
-            "学者のしおり",
-            "学者の羽根ペン",
-            "学者の時計",
-            "学者のコップ",
-            "学者のレンズ"
+            "Scholar's Bookmark",
+            "Scholar's Quill Pen",
+            "Scholar's Clock",
+            "Scholar's Ink Cup",
+            "Scholar's Lens"
         ],
         "Extra": []
     },
     {
         "ID": 10011,
         "Icon": "UI_RelicIcon_10011",
-        "Name": "幸運",
+        "Name": "Lucky Dog",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "防御力+100。"
+                "Skill": "DEF increased by 100."
             },
             {
                 "Num": 4,
-                "Skill": "モラを拾得すると、HPを300回復する。"
+                "Skill": "Picking up Mora restores 300 HP."
             }
         ],
         "Parts": [
-            "幸運のクローバー",
-            "幸運の鷹の羽根",
-            "幸運の砂時計",
-            "幸運のコップ",
-            "幸運の冠"
+            "Lucky Dog's Clover",
+            "Lucky Dog's Eagle Feather",
+            "Lucky Dog's Hourglass",
+            "Lucky Dog's Goblet",
+            "Lucky Dog's Silver Circlet"
         ],
         "Extra": []
     },
     {
         "ID": 10010,
         "Icon": "UI_RelicIcon_10010",
-        "Name": "冒険者",
+        "Name": "Adventurer",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "HP上限+1000。"
+                "Skill": "Max HP increased by 1000."
             },
             {
                 "Num": 4,
-                "Skill": "宝箱を開けた後5秒間、HPの30%を徐々に回復する。"
+                "Skill": "Opening a chest regenerates 30% Max HP over 5s."
             }
         ],
         "Parts": [
-            "冒険者の花",
-            "冒険者の羽根",
-            "冒険者の懐中時計",
-            "冒険者の金杯",
-            "冒険者のバンダナ"
+            "Adventurer's Flower",
+            "Adventurer's Tail Feather",
+            "Adventurer's Pocket Watch",
+            "Adventurer's Golden Goblet",
+            "Adventurer's Bandana"
         ],
         "Extra": []
     },
     {
         "ID": 10009,
         "Icon": "UI_RelicIcon_10009",
-        "Name": "亡命者",
+        "Name": "The Exile",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素チャージ効率+20%。"
+                "Skill": "Energy Recharge +20%"
             },
             {
                 "Num": 4,
-                "Skill": "元素爆発を発動すると、2秒毎にチーム全員（自分を除く）の元素エネルギーを2回復する、継続時間6秒。重ね掛け不可。"
+                "Skill": "Using an Elemental Burst regenerates 2 Energy for all party members (excluding the wearer) every 2s for 6s. This effect cannot stack."
             }
         ],
         "Parts": [
-            "亡命者の花",
-            "亡命者の羽根",
-            "亡命者の懐中時計",
-            "亡命者のコップ",
-            "亡命者の冠"
+            "Exile's Flower",
+            "Exile's Feather",
+            "Exile's Pocket Watch",
+            "Exile's Goblet",
+            "Exile's Circlet"
         ],
         "Extra": []
     },
     {
         "ID": 10008,
         "Icon": "UI_RelicIcon_10008",
-        "Name": "博徒",
+        "Name": "Gambler",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素スキルのダメージ+20%。"
+                "Skill": "Increases Elemental Skill DMG by 20%."
             },
             {
                 "Num": 4,
-                "Skill": "敵を倒した時、100%の確率で元素スキルのクールタイムをリセットする。15秒に1回のみ発動可能。"
+                "Skill": "Defeating an opponent has a 100% chance to remove Elemental Skill CD. Can only occur once every 15s."
             }
         ],
         "Parts": [
-            "博徒の花飾り",
-            "博徒の羽飾り",
-            "博徒の懐中時計",
-            "博徒のツボ",
-            "博徒のピアス"
+            "Gambler's Brooch",
+            "Gambler's Feather Accessory",
+            "Gambler's Pocket Watch",
+            "Gambler's Dice Cup",
+            "Gambler's Earrings"
         ],
         "Extra": []
     },
     {
         "ID": 10007,
         "Icon": "UI_RelicIcon_10007",
-        "Name": "教官",
+        "Name": "Instructor",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "元素熟知+80。"
+                "Skill": "Increases Elemental Mastery by 80."
             },
             {
                 "Num": 4,
-                "Skill": "元素反応を引き起こした後、チーム全員の元素熟知+120、継続時間8秒。"
+                "Skill": "Upon triggering an Elemental Reaction, increases all party members' Elemental Mastery by 120 for 8s."
             }
         ],
         "Parts": [
-            "教官の花飾り",
-            "教官の羽飾り",
-            "教官の懐中時計",
-            "教官のティーカップ",
-            "教官の帽子"
+            "Instructor's Brooch",
+            "Instructor's Feather Accessory",
+            "Instructor's Pocket Watch",
+            "Instructor's Tea Cup",
+            "Instructor's Cap"
         ],
         "Extra": []
     },
     {
         "ID": 10006,
         "Icon": "UI_RelicIcon_10006",
-        "Name": "武人",
+        "Name": "Martial Artist",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "通常攻撃と重擊ダメージ+15%。"
+                "Skill": "Normal and Charged Attack DMG +15%"
             },
             {
                 "Num": 4,
-                "Skill": "元素スキル発動後、通常攻撃と重撃ダメージ+25%、継続時間8秒。"
+                "Skill": "After using Elemental Skill, increases Normal Attack and Charged Attack DMG by 25% for 8s."
             }
         ],
         "Parts": [
-            "武人の赤い花",
-            "武人の羽飾り",
-            "武人の水時計",
-            "武人の酒器",
-            "武人のバンダナ"
+            "Martial Artist's Red Flower",
+            "Martial Artist's Feather Accessory",
+            "Martial Artist's Water Hourglass",
+            "Martial Artist's Wine Cup",
+            "Martial Artist's Bandana"
         ],
         "Extra": []
     },
     {
         "ID": 10005,
         "Icon": "UI_RelicIcon_10005",
-        "Name": "狂戦士",
+        "Name": "Berserker",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "会心率+12%。"
+                "Skill": "CRIT Rate +12%"
             },
             {
                 "Num": 4,
-                "Skill": "HPが70%以下になると、会心率+24%。"
+                "Skill": "When HP is below 70%, CRIT Rate increases by an additional 24%."
             }
         ],
         "Parts": [
-            "狂戦士の薔薇",
-            "狂戦士の羽根",
-            "狂戦士の時計",
-            "狂戦士のコップ",
-            "狂戦士の仮面"
+            "Berserker's Rose",
+            "Berserker's Indigo Feather",
+            "Berserker's Timepiece",
+            "Berserker's Bone Goblet",
+            "Berserker's Battle Mask"
         ],
         "Extra": []
     },
     {
         "ID": 10004,
         "Icon": "UI_RelicIcon_10004",
-        "Name": "奇跡",
+        "Name": "Tiny Miracle",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "全ての元素耐性+20%。"
+                "Skill": "All Elemental RES increased by 20%."
             },
             {
                 "Num": 4,
-                "Skill": "元素ダメージを受けると、その元素の耐性+30%、継続時間10秒。10秒毎に1回のみ発動可能。"
+                "Skill": "Incoming elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
             }
         ],
         "Parts": [
-            "奇跡の花",
-            "奇跡の羽根",
-            "奇跡の砂",
-            "奇跡のコップ",
-            "奇跡のピアス"
+            "Tiny Miracle's Flower",
+            "Tiny Miracle's Feather",
+            "Tiny Miracle's Hourglass",
+            "Tiny Miracle's Goblet",
+            "Tiny Miracle's Earrings"
         ],
         "Extra": []
     },
     {
         "ID": 10003,
         "Icon": "UI_RelicIcon_10003",
-        "Name": "守護の心",
+        "Name": "Defender's Will",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "防御力+30%。"
+                "Skill": "DEF +30%"
             },
             {
                 "Num": 4,
-                "Skill": "チーム内の自身のキャラクターの元素タイプ1種類につき、自身にその元素の耐性+30%。"
+                "Skill": "For each different element present in your own party, the wearer's Elemental RES to that corresponding element is increased by 30%."
             }
         ],
         "Parts": [
-            "守護の花",
-            "守護の印",
-            "守護の置き時計",
-            "守護の瓶",
-            "守護の帯"
+            "Guardian's Flower",
+            "Guardian's Sigil",
+            "Guardian's Clock",
+            "Guardian's Vessel",
+            "Guardian's Band"
         ],
         "Extra": []
     },
     {
         "ID": 10002,
         "Icon": "UI_RelicIcon_10002",
-        "Name": "勇士の心",
+        "Name": "Brave Heart",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "HPが50%以上の敵に対するダメージ+30%。"
+                "Skill": "Increases DMG by 30% against opponents with more than 50% HP."
             }
         ],
         "Parts": [
-            "勇士の勲章",
-            "勇士の期待",
-            "勇士の毅然",
-            "勇士の壮行",
-            "勇士の冠"
+            "Medal of the Brave",
+            "Prospect of the Brave",
+            "Fortitude of the Brave",
+            "Outset of the Brave",
+            "Crown of the Brave"
         ],
         "Extra": []
     },
     {
         "ID": 10001,
         "Icon": "UI_RelicIcon_10001",
-        "Name": "旅人の心",
+        "Name": "Resolution of Sojourner",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "攻撃力+18%。"
+                "Skill": "ATK +18%."
             },
             {
                 "Num": 4,
-                "Skill": "重撃の会心率+30%。"
+                "Skill": "Increases Charged Attack CRIT Rate by 30%."
             }
         ],
         "Parts": [
-            "故人の心",
-            "帰郷の羽",
-            "逐光の石",
-            "異国の杯",
-            "別離の冠"
+            "Heart of Comradeship",
+            "Feather of Homecoming",
+            "Sundial of the Sojourner",
+            "Goblet of the Sojourner",
+            "Crown of Parting"
         ],
         "Extra": []
     }
@@ -12096,663 +12097,663 @@ var _RelicConfig = [
 var _MaterialConfig = {
     "100021": {
         "Icon": "UI_ItemIcon_100021",
-        "Text": "<b>ググプラム</b>"
+        "Text": "<b></b>"
     },
     "100022": {
         "Icon": "UI_ItemIcon_100022",
-        "Text": "<b>ヴァルベリー</b>"
+        "Text": "<b></b>"
     },
     "100023": {
         "Icon": "UI_ItemIcon_100023",
-        "Text": "<b>セシリアの花</b>"
+        "Text": "<b></b>"
     },
     "100024": {
         "Icon": "UI_ItemIcon_100024",
-        "Text": "<b>風車アスター</b>"
+        "Text": "<b></b>"
     },
     "100025": {
         "Icon": "UI_ItemIcon_100025",
-        "Text": "<b>慕風のマッシュルーム</b>"
+        "Text": "<b></b>"
     },
     "100027": {
         "Icon": "UI_ItemIcon_100027",
-        "Text": "<b>絶雲の唐辛子</b>"
+        "Text": "<b></b>"
     },
     "100028": {
         "Icon": "UI_ItemIcon_100028",
-        "Text": "<b>夜泊石</b>"
+        "Text": "<b></b>"
     },
     "100029": {
         "Icon": "UI_ItemIcon_100029",
-        "Text": "<b>霓裳花</b>"
+        "Text": "<b></b>"
     },
     "100030": {
         "Icon": "UI_ItemIcon_100030",
-        "Text": "<b>琉璃百合</b>"
+        "Text": "<b></b>"
     },
     "100031": {
         "Icon": "UI_ItemIcon_100031",
-        "Text": "<b>清心</b>"
+        "Text": "<b></b>"
     },
     "100033": {
         "Icon": "UI_ItemIcon_100033",
-        "Text": "<b>星螺</b>"
+        "Text": "<b></b>"
     },
     "100034": {
         "Icon": "UI_ItemIcon_100034",
-        "Text": "<b>琉璃袋</b>"
+        "Text": "<b></b>"
     },
     "100055": {
         "Icon": "UI_ItemIcon_100055",
-        "Text": "<b>イグサ</b>"
+        "Text": "<b></b>"
     },
     "100056": {
         "Icon": "UI_ItemIcon_100056",
-        "Text": "<b>ドドリアン</b>"
+        "Text": "<b></b>"
     },
     "100057": {
         "Icon": "UI_ItemIcon_100057",
-        "Text": "<b>蒲公英の種</b>"
+        "Text": "<b></b>"
     },
     "100058": {
         "Icon": "UI_ItemIcon_100058",
-        "Text": "<b>石珀</b>"
+        "Text": "<b></b>"
     },
     "101201": {
         "Icon": "UI_ItemIcon_101201",
-        "Text": "<b>オニカブトムシ</b>"
+        "Text": "<b></b>"
     },
     "101202": {
         "Icon": "UI_ItemIcon_101202",
-        "Text": "<b>緋櫻毬</b>"
+        "Text": "<b></b>"
     },
     "101203": {
         "Icon": "UI_ItemIcon_101203",
-        "Text": "<b>晶化骨髄</b>"
+        "Text": "<b></b>"
     },
     "101204": {
         "Icon": "UI_ItemIcon_101204",
-        "Text": "<b>血石華</b>"
+        "Text": "<b></b>"
     },
     "101205": {
         "Icon": "UI_ItemIcon_101205",
-        "Text": "<b>鳴草</b>"
+        "Text": "<b></b>"
     },
     "101206": {
         "Icon": "UI_ItemIcon_101206",
-        "Text": "<b>ウミレイシ</b>"
+        "Text": "<b></b>"
     },
     "101207": {
         "Icon": "UI_ItemIcon_101207",
-        "Text": "<b>珊瑚真珠</b>"
+        "Text": "<b></b>"
     },
     "101208": {
         "Icon": "UI_ItemIcon_101208",
-        "Text": "<b>天雲草の実</b>"
+        "Text": "<b></b>"
     },
     "101209": {
         "Icon": "UI_ItemIcon_101209",
-        "Text": "<b>ユウトウタケ</b>"
+        "Text": "<b></b>"
     },
     "101213": {
         "Icon": "UI_ItemIcon_101213",
-        "Text": "<b>ルッカデヴァータダケ</b>"
+        "Text": "<b></b>"
     },
     "101214": {
         "Icon": "UI_ItemIcon_101214",
-        "Text": "<b>パティサラ</b>"
+        "Text": "<b></b>"
     },
     "101215": {
         "Icon": "UI_ItemIcon_101215",
-        "Text": "<b>サウマラタ蓮</b>"
+        "Text": "<b></b>"
     },
     "101217": {
         "Icon": "UI_ItemIcon_101217",
-        "Text": "<b>カルパラタ蓮</b>"
+        "Text": "<b></b>"
     },
     "101220": {
         "Icon": "UI_ItemIcon_101220",
-        "Text": "<b>赤念の実</b>"
+        "Text": "<b></b>"
     },
     "101222": {
         "Icon": "UI_ItemIcon_101222",
-        "Text": "<b>砂脂蛹</b>"
+        "Text": "<b></b>"
     },
     "101223": {
         "Icon": "UI_ItemIcon_101223",
-        "Text": "<b>悼霊花</b>"
+        "Text": "<b></b>"
     },
     "101224": {
         "Icon": "UI_ItemIcon_101224",
-        "Text": "<b>サングイト</b>"
+        "Text": "<b></b>"
     },
     "101225": {
         "Icon": "UI_ItemIcon_101225",
-        "Text": "<b>聖金虫</b>"
+        "Text": "<b></b>"
     },
     "101232": {
         "Icon": "UI_ItemIcon_101232",
-        "Text": "<b>蒼晶螺</b>"
+        "Text": "<b></b>"
     },
     "101233": {
         "Icon": "UI_ItemIcon_101233",
-        "Text": "<b>ロマリタイムフラワー</b>"
+        "Text": "<b></b>"
     },
     "101235": {
         "Icon": "UI_ItemIcon_101235",
-        "Text": "<b>ルミドゥースベル</b>"
+        "Text": "<b></b>"
     },
     "101236": {
         "Icon": "UI_ItemIcon_101236",
-        "Text": "<b>レインボーローズ</b>"
+        "Text": "<b></b>"
     },
     "101237": {
         "Icon": "UI_ItemIcon_101237",
-        "Text": "<b>ルエトワール</b>"
+        "Text": "<b></b>"
     },
     "101238": {
         "Icon": "UI_ItemIcon_101238",
-        "Text": "<b>湖光の鈴蘭</b>"
+        "Text": "<b></b>"
     },
     "101239": {
         "Icon": "UI_ItemIcon_101239",
-        "Text": "<b>探測ユニット·子機</b>"
+        "Text": "<b></b>"
     },
     "101240": {
         "Icon": "UI_ItemIcon_101240",
-        "Text": "<b>初露の源</b>"
+        "Text": "<b></b>"
     },
     "101241": {
         "Icon": "UI_ItemIcon_101241",
-        "Text": "<b>清水玉</b>"
+        "Text": "<b></b>"
     },
     "104303": {
         "Icon": "UI_ItemIcon_104303",
-        "Text": "<b>「自由」の哲学</b><br>Mondstadt / Mon Thu Sun"
+        "Text": "<b></b><br>Mondstadt / Mon Thu Sun"
     },
     "104306": {
         "Icon": "UI_ItemIcon_104306",
-        "Text": "<b>「抗争」の哲学</b><br>Mondstadt / Tue Fri Sun"
+        "Text": "<b></b><br>Mondstadt / Tue Fri Sun"
     },
     "104309": {
         "Icon": "UI_ItemIcon_104309",
-        "Text": "<b>「詩文」の哲学</b><br>Mondstadt / Wed Sat Sun"
+        "Text": "<b></b><br>Mondstadt / Wed Sat Sun"
     },
     "104312": {
         "Icon": "UI_ItemIcon_104312",
-        "Text": "<b>「繁栄」の哲学</b><br>Liyue / Mon Thu Sun"
+        "Text": "<b></b><br>Liyue / Mon Thu Sun"
     },
     "104315": {
         "Icon": "UI_ItemIcon_104315",
-        "Text": "<b>「勤労」の哲学</b><br>Liyue / Tue Fri Sun"
+        "Text": "<b></b><br>Liyue / Tue Fri Sun"
     },
     "104318": {
         "Icon": "UI_ItemIcon_104318",
-        "Text": "<b>「黄金」の哲学</b><br>Liyue / Wed Sat Sun"
+        "Text": "<b></b><br>Liyue / Wed Sat Sun"
     },
     "104322": {
         "Icon": "UI_ItemIcon_104322",
-        "Text": "<b>「浮世」の哲学</b><br>Inazuma / Mon Thu Sun"
+        "Text": "<b></b><br>Inazuma / Mon Thu Sun"
     },
     "104325": {
         "Icon": "UI_ItemIcon_104325",
-        "Text": "<b>「風雅」の哲学</b><br>Inazuma / Tue Fri Sun"
+        "Text": "<b></b><br>Inazuma / Tue Fri Sun"
     },
     "104328": {
         "Icon": "UI_ItemIcon_104328",
-        "Text": "<b>「天光」の哲学</b><br>Inazuma / Wed Sat Sun"
+        "Text": "<b></b><br>Inazuma / Wed Sat Sun"
     },
     "104331": {
         "Icon": "UI_ItemIcon_104331",
-        "Text": "<b>「忠言」の哲学</b><br>Sumeru / Mon Thu Sun"
+        "Text": "<b></b><br>Sumeru / Mon Thu Sun"
     },
     "104334": {
         "Icon": "UI_ItemIcon_104334",
-        "Text": "<b>「創意」の哲学</b><br>Sumeru / Tue Fri Sun"
+        "Text": "<b></b><br>Sumeru / Tue Fri Sun"
     },
     "104337": {
         "Icon": "UI_ItemIcon_104337",
-        "Text": "<b>「篤行」の哲学</b><br>Sumeru / Wed Sat Sun"
+        "Text": "<b></b><br>Sumeru / Wed Sat Sun"
     },
     "104340": {
         "Icon": "UI_ItemIcon_104340",
-        "Text": "<b>「公平」の哲学</b><br>Fontaine / Mon Thu Sun"
+        "Text": "<b></b><br>Fontaine / Mon Thu Sun"
     },
     "104343": {
         "Icon": "UI_ItemIcon_104343",
-        "Text": "<b>「正義」の哲学</b><br>Fontaine / Tue Fri Sun"
+        "Text": "<b></b><br>Fontaine / Tue Fri Sun"
     },
     "104346": {
         "Icon": "UI_ItemIcon_104346",
-        "Text": "<b>「秩序」の哲学</b><br>Fontaine / Wed Sat Sun"
+        "Text": "<b></b><br>Fontaine / Wed Sat Sun"
     },
     "112004": {
         "Icon": "UI_ItemIcon_112004",
-        "Text": "<b>スライムのピュレ</b>"
+        "Text": "<b></b>"
     },
     "112007": {
         "Icon": "UI_ItemIcon_112007",
-        "Text": "<b>不吉な仮面</b>"
+        "Text": "<b></b>"
     },
     "112010": {
         "Icon": "UI_ItemIcon_112010",
-        "Text": "<b>禁呪の絵巻</b>"
+        "Text": "<b></b>"
     },
     "112013": {
         "Icon": "UI_ItemIcon_112013",
-        "Text": "<b>歴戦の矢先</b>"
+        "Text": "<b></b>"
     },
     "112016": {
         "Icon": "UI_ItemIcon_112016",
-        "Text": "<b>黒晶の角笛</b>"
+        "Text": "<b></b>"
     },
     "112019": {
         "Icon": "UI_ItemIcon_112019",
-        "Text": "<b>幽邃なる彫刻</b>"
+        "Text": "<b></b>"
     },
     "112022": {
         "Icon": "UI_ItemIcon_112022",
-        "Text": "<b>地脈の新芽</b>"
+        "Text": "<b></b>"
     },
     "112025": {
         "Icon": "UI_ItemIcon_112025",
-        "Text": "<b>混沌の炉心</b>"
+        "Text": "<b></b>"
     },
     "112028": {
         "Icon": "UI_ItemIcon_112028",
-        "Text": "<b>霧虚ろの灯芯</b>"
+        "Text": "<b></b>"
     },
     "112031": {
         "Icon": "UI_ItemIcon_112031",
-        "Text": "<b>検査官の刀</b>"
+        "Text": "<b></b>"
     },
     "112034": {
         "Icon": "UI_ItemIcon_112034",
-        "Text": "<b>尉官の記章</b>"
+        "Text": "<b></b>"
     },
     "112037": {
         "Icon": "UI_ItemIcon_112037",
-        "Text": "<b>ゴールドの鴉マーク</b>"
+        "Text": "<b></b>"
     },
     "112040": {
         "Icon": "UI_ItemIcon_112040",
-        "Text": "<b>原素花の蜜</b>"
+        "Text": "<b></b>"
     },
     "112043": {
         "Icon": "UI_ItemIcon_112043",
-        "Text": "<b>石化した骨片</b>"
+        "Text": "<b></b>"
     },
     "112046": {
         "Icon": "UI_ItemIcon_112046",
-        "Text": "<b>名刀の鍔</b>"
+        "Text": "<b></b>"
     },
     "112049": {
         "Icon": "UI_ItemIcon_112049",
-        "Text": "<b>混沌の真眼</b>"
+        "Text": "<b></b>"
     },
     "112052": {
         "Icon": "UI_ItemIcon_112052",
-        "Text": "<b>偏光プリズム</b>"
+        "Text": "<b></b>"
     },
     "112055": {
         "Icon": "UI_ItemIcon_112055",
-        "Text": "<b>フライムの晶化核</b>"
+        "Text": "<b></b>"
     },
     "112058": {
         "Icon": "UI_ItemIcon_112058",
-        "Text": "<b>隠獣の鬼爪</b>"
+        "Text": "<b></b>"
     },
     "112061": {
         "Icon": "UI_ItemIcon_112061",
-        "Text": "<b>キノコンの晶胞子</b>"
+        "Text": "<b></b>"
     },
     "112064": {
         "Icon": "UI_ItemIcon_112064",
-        "Text": "<b>キノコンの壮菌核</b>"
+        "Text": "<b></b>"
     },
     "112067": {
         "Icon": "UI_ItemIcon_112067",
-        "Text": "<b>金織の赤い絹</b>"
+        "Text": "<b></b>"
     },
     "112070": {
         "Icon": "UI_ItemIcon_112070",
-        "Text": "<b>混沌ボルト</b>"
+        "Text": "<b></b>"
     },
     "112073": {
         "Icon": "UI_ItemIcon_112073",
-        "Text": "<b>輝くプリズム</b>"
+        "Text": "<b></b>"
     },
     "112076": {
         "Icon": "UI_ItemIcon_112076",
-        "Text": "<b>刻紋の背骨</b>"
+        "Text": "<b></b>"
     },
     "112079": {
         "Icon": "UI_ItemIcon_112079",
-        "Text": "<b>流浪者の満開の花</b>"
+        "Text": "<b></b>"
     },
     "112082": {
         "Icon": "UI_ItemIcon_112082",
-        "Text": "<b>色変わりの結晶</b>"
+        "Text": "<b></b>"
     },
     "112085": {
         "Icon": "UI_ItemIcon_112085",
-        "Text": "<b>奇械のコア歯車</b>"
+        "Text": "<b></b>"
     },
     "112088": {
         "Icon": "UI_ItemIcon_112088",
-        "Text": "<b>生まれたての濁水幻霊</b>"
+        "Text": "<b></b>"
     },
     "112091": {
         "Icon": "UI_ItemIcon_112091",
-        "Text": "<b>異界生命体のコア</b>"
+        "Text": "<b></b>"
     },
     "112094": {
         "Icon": "UI_ItemIcon_112094",
-        "Text": "<b>従者の時々刻々</b>"
+        "Text": "<b></b>"
     },
     "112097": {
         "Icon": "UI_ItemIcon_112097",
-        "Text": "<b>淵光の羽鰭</b>"
+        "Text": "<b></b>"
     },
     "112100": {
         "Icon": "UI_ItemIcon_112100",
-        "Text": "<b>光揺らぐ剣の柄</b>"
+        "Text": "<b></b>"
     },
     "113001": {
         "Icon": "UI_ItemIcon_113001",
-        "Text": "<b>暴風の種</b>"
+        "Text": "<b></b>"
     },
     "113002": {
         "Icon": "UI_ItemIcon_113002",
-        "Text": "<b>雷光のプリズム</b>"
+        "Text": "<b></b>"
     },
     "113003": {
         "Icon": "UI_ItemIcon_113003",
-        "Text": "<b>東風の羽根</b>"
+        "Text": "<b></b>"
     },
     "113004": {
         "Icon": "UI_ItemIcon_113004",
-        "Text": "<b>東風の爪</b>"
+        "Text": "<b></b>"
     },
     "113005": {
         "Icon": "UI_ItemIcon_113005",
-        "Text": "<b>東風の吐息</b>"
+        "Text": "<b></b>"
     },
     "113006": {
         "Icon": "UI_ItemIcon_113006",
-        "Text": "<b>北風のしっぽ</b>"
+        "Text": "<b></b>"
     },
     "113007": {
         "Icon": "UI_ItemIcon_113007",
-        "Text": "<b>北風のリング</b>"
+        "Text": "<b></b>"
     },
     "113008": {
         "Icon": "UI_ItemIcon_113008",
-        "Text": "<b>北風の魂箱</b>"
+        "Text": "<b></b>"
     },
     "113009": {
         "Icon": "UI_ItemIcon_113009",
-        "Text": "<b>玄岩の塔</b>"
+        "Text": "<b></b>"
     },
     "113010": {
         "Icon": "UI_ItemIcon_113010",
-        "Text": "<b>極寒のコア</b>"
+        "Text": "<b></b>"
     },
     "113011": {
         "Icon": "UI_ItemIcon_113011",
-        "Text": "<b>常燃の火種</b>"
+        "Text": "<b></b>"
     },
     "113012": {
         "Icon": "UI_ItemIcon_113012",
-        "Text": "<b>浄水の心</b>"
+        "Text": "<b></b>"
     },
     "113013": {
         "Icon": "UI_ItemIcon_113013",
-        "Text": "<b>呑天の鯨·只角</b>"
+        "Text": "<b></b>"
     },
     "113014": {
         "Icon": "UI_ItemIcon_113014",
-        "Text": "<b>魔王の刃·残片</b>"
+        "Text": "<b></b>"
     },
     "113015": {
         "Icon": "UI_ItemIcon_113015",
-        "Text": "<b>武煉の魂·孤影</b>"
+        "Text": "<b></b>"
     },
     "113016": {
         "Icon": "UI_ItemIcon_113016",
-        "Text": "<b>未熟の玉石</b>"
+        "Text": "<b></b>"
     },
     "113017": {
         "Icon": "UI_ItemIcon_113017",
-        "Text": "<b>龍王の冠</b>"
+        "Text": "<b></b>"
     },
     "113018": {
         "Icon": "UI_ItemIcon_113018",
-        "Text": "<b>血玉の枝</b>"
+        "Text": "<b></b>"
     },
     "113019": {
         "Icon": "UI_ItemIcon_113019",
-        "Text": "<b>鍍金の鱗</b>"
+        "Text": "<b></b>"
     },
     "113020": {
         "Icon": "UI_ItemIcon_113020",
-        "Text": "<b>凝結の華</b>"
+        "Text": "<b></b>"
     },
     "113022": {
         "Icon": "UI_ItemIcon_113022",
-        "Text": "<b>魔偶の芯</b>"
+        "Text": "<b></b>"
     },
     "113023": {
         "Icon": "UI_ItemIcon_113023",
-        "Text": "<b>恒常からくりの芯</b>"
+        "Text": "<b></b>"
     },
     "113024": {
         "Icon": "UI_ItemIcon_113024",
-        "Text": "<b>陰燃の珠</b>"
+        "Text": "<b></b>"
     },
     "113025": {
         "Icon": "UI_ItemIcon_113025",
-        "Text": "<b>溶滅の刻</b>"
+        "Text": "<b></b>"
     },
     "113026": {
         "Icon": "UI_ItemIcon_113026",
-        "Text": "<b>獄炎の蝶</b>"
+        "Text": "<b></b>"
     },
     "113027": {
         "Icon": "UI_ItemIcon_113027",
-        "Text": "<b>灰燼の心</b>"
+        "Text": "<b></b>"
     },
     "113028": {
         "Icon": "UI_ItemIcon_113028",
-        "Text": "<b>排他の露</b>"
+        "Text": "<b></b>"
     },
     "113029": {
         "Icon": "UI_ItemIcon_113029",
-        "Text": "<b>雷霆の念珠</b>"
+        "Text": "<b></b>"
     },
     "113030": {
         "Icon": "UI_ItemIcon_113030",
-        "Text": "<b>獣域王器</b>"
+        "Text": "<b></b>"
     },
     "113031": {
         "Icon": "UI_ItemIcon_113031",
-        "Text": "<b>ドラゴエアのニセヒレ</b>"
+        "Text": "<b></b>"
     },
     "113032": {
         "Icon": "UI_ItemIcon_113032",
-        "Text": "<b>凶将の手眼</b>"
+        "Text": "<b></b>"
     },
     "113033": {
         "Icon": "UI_ItemIcon_113033",
-        "Text": "<b>禍神の禊涙</b>"
+        "Text": "<b></b>"
     },
     "113034": {
         "Icon": "UI_ItemIcon_113034",
-        "Text": "<b>万劫の真意</b>"
+        "Text": "<b></b>"
     },
     "113035": {
         "Icon": "UI_ItemIcon_113035",
-        "Text": "<b>符文の歯車</b>"
+        "Text": "<b></b>"
     },
     "113036": {
         "Icon": "UI_ItemIcon_113036",
-        "Text": "<b>茸王の鉤状のくちばし</b>"
+        "Text": "<b></b>"
     },
     "113037": {
         "Icon": "UI_ItemIcon_113037",
-        "Text": "<b>隠雷の実</b>"
+        "Text": "<b></b>"
     },
     "113038": {
         "Icon": "UI_ItemIcon_113038",
-        "Text": "<b>永続コア</b>"
+        "Text": "<b></b>"
     },
     "113039": {
         "Icon": "UI_ItemIcon_113039",
-        "Text": "<b>導光四面体</b>"
+        "Text": "<b></b>"
     },
     "113040": {
         "Icon": "UI_ItemIcon_113040",
-        "Text": "<b>滅諍の蔓</b>"
+        "Text": "<b></b>"
     },
     "113041": {
         "Icon": "UI_ItemIcon_113041",
-        "Text": "<b>傀儡の糸</b>"
+        "Text": "<b></b>"
     },
     "113042": {
         "Icon": "UI_ItemIcon_113042",
-        "Text": "<b>無心の淵鏡</b>"
+        "Text": "<b></b>"
     },
     "113043": {
         "Icon": "UI_ItemIcon_113043",
-        "Text": "<b>空行の虚鈴</b>"
+        "Text": "<b></b>"
     },
     "113044": {
         "Icon": "UI_ItemIcon_113044",
-        "Text": "<b>蒼礫蕊羽</b>"
+        "Text": "<b></b>"
     },
     "113045": {
         "Icon": "UI_ItemIcon_113045",
-        "Text": "<b>常闇の輪</b>"
+        "Text": "<b></b>"
     },
     "113046": {
         "Icon": "UI_ItemIcon_113046",
-        "Text": "<b>天地に生える蕨</b>"
+        "Text": "<b></b>"
     },
     "113047": {
         "Icon": "UI_ItemIcon_113047",
-        "Text": "<b>原初のオアシスの初咲き</b>"
+        "Text": "<b></b>"
     },
     "113048": {
         "Icon": "UI_ItemIcon_113048",
-        "Text": "<b>太古の樹海の一瞬</b>"
+        "Text": "<b></b>"
     },
     "113049": {
         "Icon": "UI_ItemIcon_113049",
-        "Text": "<b>奇械部品·コッペリア</b>"
+        "Text": "<b></b>"
     },
     "113050": {
         "Icon": "UI_ItemIcon_113050",
-        "Text": "<b>奇械部品·コペリウス</b>"
+        "Text": "<b></b>"
     },
     "113051": {
         "Icon": "UI_ItemIcon_113051",
-        "Text": "<b>帝王の決断</b>"
+        "Text": "<b></b>"
     },
     "113052": {
         "Icon": "UI_ItemIcon_113052",
-        "Text": "<b>「トゥールビヨン装置」</b>"
+        "Text": "<b></b>"
     },
     "113053": {
         "Icon": "UI_ItemIcon_113053",
-        "Text": "<b>原海駿の角</b>"
+        "Text": "<b></b>"
     },
     "113054": {
         "Icon": "UI_ItemIcon_113054",
-        "Text": "<b>光なき糸</b>"
+        "Text": "<b></b>"
     },
     "113055": {
         "Icon": "UI_ItemIcon_113055",
-        "Text": "<b>光なき渦の眼</b>"
+        "Text": "<b></b>"
     },
     "113056": {
         "Icon": "UI_ItemIcon_113056",
-        "Text": "<b>光なき一塊</b>"
+        "Text": "<b></b>"
     },
     "113057": {
         "Icon": "UI_ItemIcon_113057",
-        "Text": "<b>超越に至らぬ水</b>"
+        "Text": "<b></b>"
     },
     "113058": {
         "Icon": "UI_ItemIcon_113058",
-        "Text": "<b>凝雲の鱗甲</b>"
+        "Text": "<b></b>"
     },
     "113059": {
         "Icon": "UI_ItemIcon_113059",
-        "Text": "<b>金色の旋律の断章</b>"
+        "Text": "<b></b>"
     },
     "113060": {
         "Icon": "UI_ItemIcon_113060",
-        "Text": "<b>???</b>"
+        "Text": "<b></b>"
     },
     "114004": {
         "Icon": "UI_ItemIcon_114004",
-        "Text": "<b>高塔の王の砕けた夢</b>"
+        "Text": "<b></b>"
     },
     "114008": {
         "Icon": "UI_ItemIcon_114008",
-        "Text": "<b>凛風奔狼の郷愁</b>"
+        "Text": "<b></b>"
     },
     "114012": {
         "Icon": "UI_ItemIcon_114012",
-        "Text": "<b>獅牙戦士の理想</b>"
+        "Text": "<b></b>"
     },
     "114016": {
         "Icon": "UI_ItemIcon_114016",
-        "Text": "<b>孤雲寒林の神体</b>"
+        "Text": "<b></b>"
     },
     "114020": {
         "Icon": "UI_ItemIcon_114020",
-        "Text": "<b>霧海雲間の転還</b>"
+        "Text": "<b></b>"
     },
     "114024": {
         "Icon": "UI_ItemIcon_114024",
-        "Text": "<b>漆黒の隕鉄の塊</b>"
+        "Text": "<b></b>"
     },
     "114028": {
         "Icon": "UI_ItemIcon_114028",
-        "Text": "<b>遠海夷地の金枝</b>"
+        "Text": "<b></b>"
     },
     "114032": {
         "Icon": "UI_ItemIcon_114032",
-        "Text": "<b>鳴神御霊の勇武</b>"
+        "Text": "<b></b>"
     },
     "114036": {
         "Icon": "UI_ItemIcon_114036",
-        "Text": "<b>今昔劇画の鬼人</b>"
+        "Text": "<b></b>"
     },
     "114040": {
         "Icon": "UI_ItemIcon_114040",
-        "Text": "<b>静謐な森のしずくの金符</b>"
+        "Text": "<b></b>"
     },
     "114044": {
         "Icon": "UI_ItemIcon_114044",
-        "Text": "<b>オアシスガーデンの真諦</b>"
+        "Text": "<b></b>"
     },
     "114048": {
         "Icon": "UI_ItemIcon_114048",
-        "Text": "<b>烈日権威の往日</b>"
+        "Text": "<b></b>"
     },
     "114052": {
         "Icon": "UI_ItemIcon_114052",
-        "Text": "<b>悠久の弦の響き</b>"
+        "Text": "<b></b>"
     },
     "114056": {
         "Icon": "UI_ItemIcon_114056",
-        "Text": "<b>純聖な雫の精髄</b>"
+        "Text": "<b></b>"
     },
     "114060": {
         "Icon": "UI_ItemIcon_114060",
-        "Text": "<b>無垢な海の金盃</b>"
+        "Text": "<b></b>"
     }
 }
 
@@ -12970,7 +12971,7 @@ var index_weapon = {
     "ARCDANGE": 0,
     "15513": 0,
     "白雨心弦": 0,
-    "POURINGHEARTSTRINGS": 0,
+    "SILVERSHOWERHEARTSTRINGS": 0,
     "PLEDGE": 1,
     "15512": 1,
     "最初的大魔术": 1,
@@ -13010,7 +13011,7 @@ var index_weapon = {
     "ULTIMATUM": 10,
     "15426": 10,
     "筑云": 10,
-    "CLOUDWEAVER": 10,
+    "CLOUDFORGED": 10,
     "VORPAL": 154,
     "15425": 11,
     "静谧之曲": 11,

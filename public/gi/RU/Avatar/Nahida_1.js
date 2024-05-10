@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Акара",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов перед собой, наносящих <color style='color:#99FF88;'>Дендро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#99FF88;'>Дендро урон по площади</color> впереди, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию растений, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#99FF88;'>Дендро урон по площади</color>.",
+                        "Name": "Normal Attack: Akara",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks that deal <color style='color:#99FF88;'>Dendro DMG</color> to opponents in front of her.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#99FF88;'>AoE Dendro DMG</color> to opponents in front of her after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the might of Dendro, Nahida plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.305%",
                                     "43.328%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.974%",
                                     "39.748%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "45.874%",
                                     "49.315%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "58.406%",
                                     "62.787%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Пелена знаний",
-                        "Desc": "Выпускает рядом с собой кармическую связь трав и деревьев, которая наносит <color style='color:#99FF88;'>Дендро урон по площади</color>. До 8 поражённых противников получают Семя скандхи.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания, в котором можно выбрать нескольких противников в определённой области. В режиме прицеливания сопротивление прерыванию Нахиды увеличивается. По завершении прицеливания выбранные враги получат <color style='color:#99FF88;'>Дендро урон</color> и Семя скандхи.<br>Режим прицеливания длится до 5 сек., в нём можно выбрать до 8 противников.<br><br><color style='color:#FFD780;'>Семя скандхи</color><br>Между врагами с Семенем скандхи на определённом расстоянии устанавливается связь.<br>Если помеченные Семенем скандхи враги подвергаются воздействию элементальных реакций или получают урон от Дендро ядер (включая урон от Цветения и Вегетации), Нахида выпускает Очищение трикармы, которое наносит им и всем связанным с ними врагам <color style='color:#99FF88;'>Дендро урон</color>, зависящий от её силы атаки и мастерства стихий.<br>Очищение трикармы может быть вызвано максимум один раз за определённый период.<br><br><i>Божество трав и деревьев являет истину пустоте, проливая свет на истоки и уничтожение трёх карм.</i>",
+                        "Name": "All Schemes to Know",
+                        "Desc": "Sends forth karmic bonds of wood and tree from her side, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color> and marking up to 8 opponents hit with the Seed of Skandha.<br>When held, this skill will trigger differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode, which will allow you to select a limited number of opponents within a limited area. During this time, Nahida's resistance to interruption will be increased.<br>When released, this skill deals <color style='color:#99FF88;'>Dendro DMG</color> to these opponents and marks them with the Seed of Skandha.<br>Aiming Mode will last up to 5s and can select a maximum of 8 opponents.<br><br><color style='color:#FFD780;'>Seed of Skandha</color><br>Opponents who have been marked by the Seed of Skandha will be linked to one another up till a certain distance.<br>After you trigger Elemental Reactions on opponents who are affected by the Seeds of Skandha or when they take DMG from Dendro Cores (including Burgeon and Hyperbloom DMG), Nahida will unleash Tri-Karma Purification on the opponents and all connected opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> based on her ATK and Elemental Mastery.<br>You can trigger at most 1 Tri-Karma Purification within a short period of time.<br><br><i>Lo, the god of grass and trees shines her ultimate truth into the void, illuminating the origin and destruction of the three karmas.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Nahida_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон быстрого нажатия",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "98.4%",
                                     "105.78%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия",
+                                "Desc": "Hold DMG",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -231,276 +231,276 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Очищения трикармы",
+                                "Desc": "Tri-Karma Purification DMG",
                                 "ParamLevelList": [
-                                    "103.2% силы атаки + 206.4% мастерства стихий",
-                                    "110.94% силы атаки + 221.88% мастерства стихий",
-                                    "118.68% силы атаки + 237.36% мастерства стихий",
-                                    "129.0% силы атаки + 258.0% мастерства стихий",
-                                    "136.74% силы атаки + 273.48% мастерства стихий",
-                                    "144.48% силы атаки + 288.96% мастерства стихий",
-                                    "154.8% силы атаки + 309.6% мастерства стихий",
-                                    "165.12% силы атаки + 330.24% мастерства стихий",
-                                    "175.44% силы атаки + 350.88% мастерства стихий",
-                                    "185.76% силы атаки + 371.52% мастерства стихий",
-                                    "196.08% силы атаки + 392.16% мастерства стихий",
-                                    "206.4% силы атаки + 412.8% мастерства стихий",
-                                    "219.3% силы атаки + 438.6% мастерства стихий",
-                                    "232.2% силы атаки + 464.4% мастерства стихий",
-                                    "245.1% силы атаки + 490.2% мастерства стихий"
+                                    "103.2% ATK+206.4% Elemental Mastery",
+                                    "110.94% ATK+221.88% Elemental Mastery",
+                                    "118.68% ATK+237.36% Elemental Mastery",
+                                    "129.0% ATK+258.0% Elemental Mastery",
+                                    "136.74% ATK+273.48% Elemental Mastery",
+                                    "144.48% ATK+288.96% Elemental Mastery",
+                                    "154.8% ATK+309.6% Elemental Mastery",
+                                    "165.12% ATK+330.24% Elemental Mastery",
+                                    "175.44% ATK+350.88% Elemental Mastery",
+                                    "185.76% ATK+371.52% Elemental Mastery",
+                                    "196.08% ATK+392.16% Elemental Mastery",
+                                    "206.4% ATK+412.8% Elemental Mastery",
+                                    "219.3% ATK+438.6% Elemental Mastery",
+                                    "232.2% ATK+464.4% Elemental Mastery",
+                                    "245.1% ATK+490.2% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "Интервал активации Очищения трикармы",
+                                "Desc": "Tri-Karma Purification Trigger Interval",
                                 "ParamLevelList": [
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек."
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Семени скандхи",
+                                "Desc": "Seed of Skandha Duration",
                                 "ParamLevelList": [
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек."
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s"
                                 ]
                             },
                             {
-                                "Desc": "Откат быстрого нажатия",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Откат долгого нажатия",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Призрачное сердце",
-                        "Desc": "Являет миру Чертоги сновидений и создаёт Святилище Майи.<br><br>При этом, в зависимости от представленных в отряде элементов персонажей, отдельно друг от друга активируются соответствующие эффекты:<br> · <color style='color:#FF9999;'>Пиро</color>: Пока Нахида пребывает в Святилище Майи, урон Очищения трикармы её элементального навыка Пелена знаний увеличивается.<br> · <color style='color:#FFACFF;'>Электро</color>: Пока Нахида пребывает в Святилище Майи, интервал активации Очищения трикармы её элементального навыка сокращается.<br> · <color style='color:#80C0FF;'>Гидро</color>: Продлевает действие Святилища Майи.<br><br>Если во время активации Святилища Майи в отряде 2 или больше персонажей соответствующего элемента, эффекты усилятся.<br><br>Эти усиления действуют, пока отряд находится в Святилище Майи, даже если Нахида не на поле боя.<br><br><i>Для божества мудрости мир в сени деревьев всего лишь скоротечный перевёрнутый сон.</i>",
+                        "Name": "Illusory Heart",
+                        "Desc": "Manifests the Court of Dreams and expands the Shrine of Maya.<br><br>When the Shrine of Maya field is unleashed, the following effects will be separately unleashed based on the Elemental Types present within the party.<br> · <color style='color:#FF9999;'>Pyro</color>: While Nahida remains within the Shrine of Maya, the DMG dealt by Tri-Karma Purification from \"All Schemes to Know\" is increased.<br> · <color style='color:#FFACFF;'>Electro</color>: While Nahida remains within the Shrine of Maya, the interval between each Tri-Karma Purification from \"All Schemes to Know\" is decreased.<br> · <color style='color:#80C0FF;'>Hydro</color>: The Shrine of Maya's duration is increased.<br><br>If there are at least 2 party members of the aforementioned Elemental Types present when the field is deployed, the aforementioned effects will be increased further.<br><br>Even if Nahida is not on the field, these bonuses will still take effect so long as party members are within the Shrine of Maya.<br><br><i>Perhaps all that dwell under the bowers of trees are naught but a fleeting upside-down dream in the eyes of the God of Wisdom.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Nahida_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Пиро: Бонус урона",
+                                "Desc": "Pyro: DMG Bonus",
                                 "ParamLevelList": [
-                                    "1 персонаж: 14.88%",
-                                    "1 персонаж: 15.996%",
-                                    "1 персонаж: 17.112%",
-                                    "1 персонаж: 18.6%",
-                                    "1 персонаж: 19.716%",
-                                    "1 персонаж: 20.832%",
-                                    "1 персонаж: 22.32%",
-                                    "1 персонаж: 23.808%",
-                                    "1 персонаж: 25.296%",
-                                    "1 персонаж: 26.784%",
-                                    "1 персонаж: 28.272%",
-                                    "1 персонаж: 29.76%",
-                                    "1 персонаж: 31.62%",
-                                    "1 персонаж: 33.48%",
-                                    "1 персонаж: 35.34%"
+                                    "1 Character 14.88%",
+                                    "1 Character 15.996%",
+                                    "1 Character 17.112%",
+                                    "1 Character 18.6%",
+                                    "1 Character 19.716%",
+                                    "1 Character 20.832%",
+                                    "1 Character 22.32%",
+                                    "1 Character 23.808%",
+                                    "1 Character 25.296%",
+                                    "1 Character 26.784%",
+                                    "1 Character 28.272%",
+                                    "1 Character 29.76%",
+                                    "1 Character 31.62%",
+                                    "1 Character 33.48%",
+                                    "1 Character 35.34%"
                                 ]
                             },
                             {
-                                "Desc": "Пиро: Бонус урона",
+                                "Desc": "Pyro: DMG Bonus",
                                 "ParamLevelList": [
-                                    "2 персонажа: 22.32%",
-                                    "2 персонажа: 23.994%",
-                                    "2 персонажа: 25.668%",
-                                    "2 персонажа: 27.9%",
-                                    "2 персонажа: 29.574%",
-                                    "2 персонажа: 31.248%",
-                                    "2 персонажа: 33.48%",
-                                    "2 персонажа: 35.712%",
-                                    "2 персонажа: 37.944%",
-                                    "2 персонажа: 40.176%",
-                                    "2 персонажа: 42.408%",
-                                    "2 персонажа: 44.64%",
-                                    "2 персонажа: 47.43%",
-                                    "2 персонажа: 50.22%",
-                                    "2 персонажа: 53.01%"
+                                    "2 Characters 22.32%",
+                                    "2 Characters 23.994%",
+                                    "2 Characters 25.668%",
+                                    "2 Characters 27.9%",
+                                    "2 Characters 29.574%",
+                                    "2 Characters 31.248%",
+                                    "2 Characters 33.48%",
+                                    "2 Characters 35.712%",
+                                    "2 Characters 37.944%",
+                                    "2 Characters 40.176%",
+                                    "2 Characters 42.408%",
+                                    "2 Characters 44.64%",
+                                    "2 Characters 47.43%",
+                                    "2 Characters 50.22%",
+                                    "2 Characters 53.01%"
                                 ]
                             },
                             {
-                                "Desc": "Электро: Уменьшение отката активации",
+                                "Desc": "Electro: Trigger Interval Decrease",
                                 "ParamLevelList": [
-                                    "1 персонаж: 0.248 сек.",
-                                    "1 персонаж: 0.2666 сек.",
-                                    "1 персонаж: 0.2852 сек.",
-                                    "1 персонаж: 0.31 сек.",
-                                    "1 персонаж: 0.3286 сек.",
-                                    "1 персонаж: 0.3472 сек.",
-                                    "1 персонаж: 0.372 сек.",
-                                    "1 персонаж: 0.3968 сек.",
-                                    "1 персонаж: 0.4216 сек.",
-                                    "1 персонаж: 0.4464 сек.",
-                                    "1 персонаж: 0.4712 сек.",
-                                    "1 персонаж: 0.496 сек.",
-                                    "1 персонаж: 0.527 сек.",
-                                    "1 персонаж: 0.558 сек.",
-                                    "1 персонаж: 0.589 сек."
+                                    "1 Character 0.248s",
+                                    "1 Character 0.2666s",
+                                    "1 Character 0.2852s",
+                                    "1 Character 0.31s",
+                                    "1 Character 0.3286s",
+                                    "1 Character 0.3472s",
+                                    "1 Character 0.372s",
+                                    "1 Character 0.3968s",
+                                    "1 Character 0.4216s",
+                                    "1 Character 0.4464s",
+                                    "1 Character 0.4712s",
+                                    "1 Character 0.496s",
+                                    "1 Character 0.527s",
+                                    "1 Character 0.558s",
+                                    "1 Character 0.589s"
                                 ]
                             },
                             {
-                                "Desc": "Электро: Уменьшение отката активации",
+                                "Desc": "Electro: Trigger Interval Decrease",
                                 "ParamLevelList": [
-                                    "2 персонажа: 0.372 сек.",
-                                    "2 персонажа: 0.3999 сек.",
-                                    "2 персонажа: 0.4278 сек.",
-                                    "2 персонажа: 0.465 сек.",
-                                    "2 персонажа: 0.4929 сек.",
-                                    "2 персонажа: 0.5208 сек.",
-                                    "2 персонажа: 0.558 сек.",
-                                    "2 персонажа: 0.5952 сек.",
-                                    "2 персонажа: 0.6324 сек.",
-                                    "2 персонажа: 0.6696 сек.",
-                                    "2 персонажа: 0.7068 сек.",
-                                    "2 персонажа: 0.744 сек.",
-                                    "2 персонажа: 0.7905 сек.",
-                                    "2 персонажа: 0.837 сек.",
-                                    "2 персонажа: 0.8835 сек."
+                                    "2 Characters 0.372s",
+                                    "2 Characters 0.3999s",
+                                    "2 Characters 0.4278s",
+                                    "2 Characters 0.465s",
+                                    "2 Characters 0.4929s",
+                                    "2 Characters 0.5208s",
+                                    "2 Characters 0.558s",
+                                    "2 Characters 0.5952s",
+                                    "2 Characters 0.6324s",
+                                    "2 Characters 0.6696s",
+                                    "2 Characters 0.7068s",
+                                    "2 Characters 0.744s",
+                                    "2 Characters 0.7905s",
+                                    "2 Characters 0.837s",
+                                    "2 Characters 0.8835s"
                                 ]
                             },
                             {
-                                "Desc": "Гидро: Продление Святилища",
+                                "Desc": "Hydro: Duration Extension",
                                 "ParamLevelList": [
-                                    "1 персонаж: 3.344 сек.",
-                                    "1 персонаж: 3.5948 сек.",
-                                    "1 персонаж: 3.8456 сек.",
-                                    "1 персонаж: 4.18 сек.",
-                                    "1 персонаж: 4.4308 сек.",
-                                    "1 персонаж: 4.6816 сек.",
-                                    "1 персонаж: 5.016 сек.",
-                                    "1 персонаж: 5.3504 сек.",
-                                    "1 персонаж: 5.6848 сек.",
-                                    "1 персонаж: 6.0192 сек.",
-                                    "1 персонаж: 6.3536 сек.",
-                                    "1 персонаж: 6.688 сек.",
-                                    "1 персонаж: 7.106 сек.",
-                                    "1 персонаж: 7.524 сек.",
-                                    "1 персонаж: 7.942 сек."
+                                    "1 Character 3.344s",
+                                    "1 Character 3.5948s",
+                                    "1 Character 3.8456s",
+                                    "1 Character 4.18s",
+                                    "1 Character 4.4308s",
+                                    "1 Character 4.6816s",
+                                    "1 Character 5.016s",
+                                    "1 Character 5.3504s",
+                                    "1 Character 5.6848s",
+                                    "1 Character 6.0192s",
+                                    "1 Character 6.3536s",
+                                    "1 Character 6.688s",
+                                    "1 Character 7.106s",
+                                    "1 Character 7.524s",
+                                    "1 Character 7.942s"
                                 ]
                             },
                             {
-                                "Desc": "Гидро: Продление Святилища",
+                                "Desc": "Hydro: Duration Extension",
                                 "ParamLevelList": [
-                                    "2 персонажа: 5.016 сек.",
-                                    "2 персонажа: 5.3922 сек.",
-                                    "2 персонажа: 5.7684 сек.",
-                                    "2 персонажа: 6.27 сек.",
-                                    "2 персонажа: 6.6462 сек.",
-                                    "2 персонажа: 7.0224 сек.",
-                                    "2 персонажа: 7.524 сек.",
-                                    "2 персонажа: 8.0256 сек.",
-                                    "2 персонажа: 8.5272 сек.",
-                                    "2 персонажа: 9.0288 сек.",
-                                    "2 персонажа: 9.5304 сек.",
-                                    "2 персонажа: 10.032 сек.",
-                                    "2 персонажа: 10.659 сек.",
-                                    "2 персонажа: 11.286 сек.",
-                                    "2 персонажа: 11.913 сек."
+                                    "2 Characters 5.016s",
+                                    "2 Characters 5.3922s",
+                                    "2 Characters 5.7684s",
+                                    "2 Characters 6.27s",
+                                    "2 Characters 6.6462s",
+                                    "2 Characters 7.0224s",
+                                    "2 Characters 7.524s",
+                                    "2 Characters 8.0256s",
+                                    "2 Characters 8.5272s",
+                                    "2 Characters 9.0288s",
+                                    "2 Characters 9.5304s",
+                                    "2 Characters 10.032s",
+                                    "2 Characters 10.659s",
+                                    "2 Characters 11.286s",
+                                    "2 Characters 11.913s"
                                 ]
                             },
                             {
-                                "Desc": "Базовая длительность",
+                                "Desc": "Base Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек."
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Просветлённое сострадание",
-                        "Desc": "При активации <color style='color:#FFD780;'>Призрачного сердца</color> Святилище Майи получает следующие эффекты:<br> ·  Мастерство стихий активного персонажа в области навыка повышается на 25% от мастерства стихий персонажа отряда с самым высоким его значением.<br> ·  Мастерство стихий таким образом может быть увеличено максимум на 250 ед.",
+                        "Name": "Compassion Illuminated",
+                        "Desc": "When unleashing <color style='color:#FFD780;'>Illusory Heart</color>, the Shrine of Maya will gain the following effects:<br>The Elemental Mastery of the active character within the field will be increased by 25% of the Elemental Mastery of the party member with the highest Elemental Mastery.<br>You can gain a maximum of 250 Elemental Mastery in this manner.",
                         "Icon": "UI_Talent_S_Nahida_05"
                     },
                     {
-                        "Name": "Озарённое пробуждение",
-                        "Desc": "За каждую единицу мастерства стихий Нахиды свыше 200 урон Очищения трикармы её <color style='color:#FFD780;'>Пелены знаний</color> увеличивается на 0,1%, а шанс крит. попадания - на 0,03%.<br>Урон Очищения трикармы может таким образом увеличиться на 80%, а шанс крит. попадания - на 24%.",
+                        "Name": "Awakening Elucidated",
+                        "Desc": "Each point of Nahida's Elemental Mastery beyond 200 will grant 0.1% Bonus DMG and 0.03% CRIT Rate to Tri-Karma Purification from <color style='color:#FFD780;'>All Schemes to Know</color>.<br>A maximum of 80% Bonus DMG and 24% CRIT Rate can be granted to Tri-Karma Purification in this manner.",
                         "Icon": "UI_Talent_S_Nahida_06"
                     },
                     {
-                        "Name": "Осмысление всего сущего",
-                        "Desc": "С помощью <color style='color:#FFD780;'>Пелены знаний</color> Нахида может взаимодействовать с некоторыми подбираемыми предметами в определённой области.<br>Возможно, у этого навыка есть и другие эффекты...",
+                        "Name": "On All Things Meditated",
+                        "Desc": "Nahida can use <color style='color:#FFD780;'>All Schemes to Know</color> to interact with some harvestable items within a fixed AoE.<br>This skill may even have some other effects...",
                         "Icon": "UI_Talent_S_Nahida_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Семя потаённых знаний",
-                        "Desc": "Когда активируется <color style='color:#FFD780;'>Святилище Майи</color>, при подсчёте типов элементов персонажей к количеству Пиро, Электро и Гидро персонажей прибавляет по 1.",
+                        "Name": "The Seed of Stored Knowledge",
+                        "Desc": "When the <color style='color:#FFD780;'>Shrine of Maya</color> is unleashed and the Elemental Types of the party members are being tabulated, the count will add 1 to the number of Pyro, Electro, and Hydro characters respectively.",
                         "Icon": "UI_Talent_S_Nahida_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Корень всей полноты",
-                        "Desc": "Враги, на которых наложены <color style='color:#FFD780;'>Семена скандхи</color> самой Нахиды, подвергаются воздействию следующих эффектов:<br> ·  Полученный урон от реакций Горение, Бутонизация, Вегетация и Цветение может становиться критическим. Шанс крит. попадания составляет 20%, а крит. урон - 100%.<br> ·  В течение 8 сек. после воздействия реакций Стимуляция, Обострение и Разрастание защита понижается на 30%.",
+                        "Name": "The Root of All Fullness",
+                        "Desc": "Opponents that are marked by <color style='color:#FFD780;'>Seeds of Skandha</color> applied by Nahida herself will be affected by the following effects:<br> · Burning, Bloom, Hyperbloom, and Burgeon Reaction DMG they receive can score CRIT Hits. CRIT Rate and CRIT DMG are fixed at 20% and 100% respectively.<br> · Within 8s of being affected by Quicken, Aggravate, Spread, DEF is decreased by 30%.",
                         "Icon": "UI_Talent_S_Nahida_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Росток перенятых успехов",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Пелена знаний</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Shoot of Conscious Attainment",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>All Schemes to Know</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Nahida_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Стебель ясных заключений",
-                        "Desc": "Когда 1/2/3/4 и более противников попадают под воздействие Семян скандхи навыка <color style='color:#FFD780;'>Пелена знаний</color>, мастерство стихий Нахиды увеличивается на 100/120/140/160 ед.",
+                        "Name": "The Stem of Manifest Inference",
+                        "Desc": "When 1/2/3/4 (or more) nearby opponents are affected by <color style='color:#FFD780;'>All Schemes to Know</color>'s Seeds of Skandha, Nahida's Elemental Mastery will be increased by 100/120/140/160.",
                         "Icon": "UI_Talent_S_Nahida_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Листья просветляющей речи",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Призрачное сердце</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Leaves of Enlightening Speech",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Illusory Heart</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Nahida_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Плод апогея доводов",
-                        "Desc": "Если после активации <color style='color:#FFD780;'>Призрачного сердца</color> Нахида поразит обычной или заряженной атакой врага, отмеченного Семенем скандхи навыка <color style='color:#FFD780;'>Пелена знаний</color>, на него и всех связанных с ним противников будет наложено Очищение трикармы: Кармическое небытие, которое наносит <color style='color:#99FF88;'>Дендро урон</color> равный 200% от силы атаки и 400% от мастерства стихий.<br>Урон Очищения трикармы: Кармическое небытие считается уроном элементального навыка и может возникнуть один раз в 0,2 сек.<br> Через 10 сек. либо после 6 активаций Очищения трикармы: Кармическое небытие эффект исчезнет.",
+                        "Name": "The Fruit of Reason's Culmination",
+                        "Desc": "When Nahida hits an opponent affected by <color style='color:#FFD780;'>All Schemes to Know</color>'s Seeds of Skandha with Normal or Charged Attacks after unleashing <color style='color:#FFD780;'>Illusory Heart</color>, she will use Tri-Karma Purification: Karmic Oblivion on this opponent and all connected opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> based on 200% of Nahida's ATK and 400% of her Elemental Mastery.<br>DMG dealt by Tri-Karma Purification: Karmic Oblivion is considered Elemental Skill DMG and can be triggered once every 0.2s.<br>This effect can last up to 10s and will be removed after Nahida has unleashed 6 instances of Tri-Karma Purification: Karmic Oblivion.",
                         "Icon": "UI_Talent_S_Nahida_04"
                     }
                 ]

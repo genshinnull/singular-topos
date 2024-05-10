@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소폭발로 주는 피해가 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가하고, 원소폭발의 치명타 확률이 <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color>  증가한다"
+                    " "
                 ]
             }
         }

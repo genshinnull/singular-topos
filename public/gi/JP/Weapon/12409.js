@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "フィールドにいる時、4秒毎に、与えるダメージ+ <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color> 、被ダメージ+ <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>2.7%</color> / <color style='color:#99FFFFFF'>2.4%</color> / <color style='color:#99FFFFFF'>2.2%</color> / <color style='color:#99FFFFFF'>2%</color> 。最大5重まで、退場後もリセットされず、攻撃を受けると効果数-1。"
+                    " "
                 ]
             }
         }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Сверкающее копьё - Оборона",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Gleaming Spear - Guardian Stance",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "60.802%",
                                     "65.751%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "61.146%",
                                     "66.123%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "35.488%+43.374%",
                                     "38.377%+46.905%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "94.944%",
                                     "102.672%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "124.184%",
                                     "134.292%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,163 +184,163 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Священный обряд: Обитель цапли",
-                        "Desc": "Боевой стиль Кандакии позволяет ей противостоять целой волне врагов.<br><br><color style='color:#FFD780;'>Быстрое нажатие</color><br>Совершает рывок со щитом вперёд, нанося <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Поднимает щит, блокируя атаки врагов поблизости, и создаёт барьер. Поглощаемый им урон зависит от максимального HP Кандакии. Барьер поглощает <color style='color:#80C0FF;'>Гидро урон</color> с 250% эффективностью. С активацией элементального навыка действие барьера завершится.<br>Если завершить зарядку, удерживая кнопку навыка некоторое время, то, когда кнопка навыка будет отпущена, действие навыка истечёт или барьер будет разрушен, Кандакия выполнит удар в прыжке, который наносит <color style='color:#80C0FF;'>Гидро урон</color> противникам впереди.<br><br><i>Клятва стражей прочнее унаследованных ими щитов.</i>",
+                        "Name": "Sacred Rite: Heron's Sanctum",
+                        "Desc": "Candace's fighting style is capable of warding off an entire tide of foes.<br><br><color style='color:#FFD780;'>Tap</color><br>Rushes forward with her shield, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to opponents in front of her.<br><br><color style='color:#FFD780;'>Hold</color><br>Raises her shield to block incoming attacks from nearby opponents, forming a barrier that absorbs DMG based on her Max HP and absorbs <color style='color:#80C0FF;'>Hydro DMG</color> 250% more effectively. This barrier lasts until the Elemental Skill is unleashed.<br>After holding for a certain period of time, Candace will finish charging, and when the skill button is released, the skill duration expires, or when the barrier is broken, she will perform a leaping strike that deals <color style='color:#80C0FF;'>Hydro DMG</color> to opponents in front of her.<br><br><i>The oath of the guardians is more stalwart yet than the shields they inherit.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Candace_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Поглощение урона",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "12.0% от макс. HP + 1155.56287",
-                                    "12.9% от макс. HP + 1271.13525",
-                                    "13.8% от макс. HP + 1396.33862",
-                                    "15.0% от макс. HP + 1531.17297",
-                                    "15.9% от макс. HP + 1675.63843",
-                                    "16.8% от макс. HP + 1829.73486",
-                                    "18.0% от макс. HP + 1993.4624",
-                                    "19.2% от макс. HP + 2166.8208",
-                                    "20.4% от макс. HP + 2349.81055",
-                                    "21.6% от макс. HP + 2542.43115",
-                                    "22.8% от макс. HP + 2744.68262",
-                                    "24.0% от макс. HP + 2956.56519",
-                                    "25.5% от макс. HP + 3178.07886",
-                                    "27.0% от макс. HP + 3409.22363",
-                                    "28.5% от макс. HP + 3650.0"
+                                    "12.0% Max HP+1155.56287",
+                                    "12.9% Max HP+1271.13525",
+                                    "13.8% Max HP+1396.33862",
+                                    "15.0% Max HP+1531.17297",
+                                    "15.9% Max HP+1675.63843",
+                                    "16.8% Max HP+1829.73486",
+                                    "18.0% Max HP+1993.4624",
+                                    "19.2% Max HP+2166.8208",
+                                    "20.4% Max HP+2349.81055",
+                                    "21.6% Max HP+2542.43115",
+                                    "22.8% Max HP+2744.68262",
+                                    "24.0% Max HP+2956.56519",
+                                    "25.5% Max HP+3178.07886",
+                                    "27.0% Max HP+3409.22363",
+                                    "28.5% Max HP+3650.0"
                                 ]
                             },
                             {
-                                "Desc": "Базовый урон",
+                                "Desc": "Basic DMG",
                                 "ParamLevelList": [
-                                    "12.0% макс. HP",
-                                    "12.9% макс. HP",
-                                    "13.8% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.9% макс. HP",
-                                    "16.8% макс. HP",
-                                    "18.0% макс. HP",
-                                    "19.2% макс. HP",
-                                    "20.4% макс. HP",
-                                    "21.6% макс. HP",
-                                    "22.8% макс. HP",
-                                    "24.0% макс. HP",
-                                    "25.5% макс. HP",
-                                    "27.0% макс. HP",
-                                    "28.5% макс. HP"
+                                    "12.0% Max HP",
+                                    "12.9% Max HP",
+                                    "13.8% Max HP",
+                                    "15.0% Max HP",
+                                    "15.9% Max HP",
+                                    "16.8% Max HP",
+                                    "18.0% Max HP",
+                                    "19.2% Max HP",
+                                    "20.4% Max HP",
+                                    "21.6% Max HP",
+                                    "22.8% Max HP",
+                                    "24.0% Max HP",
+                                    "25.5% Max HP",
+                                    "27.0% Max HP",
+                                    "28.5% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Урон полного заряда",
+                                "Desc": "Charged Up DMG",
                                 "ParamLevelList": [
-                                    "19.04% макс. HP",
-                                    "20.468% макс. HP",
-                                    "21.896% макс. HP",
-                                    "23.8% макс. HP",
-                                    "25.228% макс. HP",
-                                    "26.656% макс. HP",
-                                    "28.56% макс. HP",
-                                    "30.464% макс. HP",
-                                    "32.368% макс. HP",
-                                    "34.272% макс. HP",
-                                    "36.176% макс. HP",
-                                    "38.08% макс. HP",
-                                    "40.46% макс. HP",
-                                    "42.84% макс. HP",
-                                    "45.22% макс. HP"
+                                    "19.04% Max HP",
+                                    "20.468% Max HP",
+                                    "21.896% Max HP",
+                                    "23.8% Max HP",
+                                    "25.228% Max HP",
+                                    "26.656% Max HP",
+                                    "28.56% Max HP",
+                                    "30.464% Max HP",
+                                    "32.368% Max HP",
+                                    "34.272% Max HP",
+                                    "36.176% Max HP",
+                                    "38.08% Max HP",
+                                    "40.46% Max HP",
+                                    "42.84% Max HP",
+                                    "45.22% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Откат быстрого нажатия",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Откат долгого нажатия",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек."
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Священный обряд: Прилив трясогузки",
-                        "Desc": "Подняв оружие над головой, Кандакия призывает благословение свыше, которое наносит <color style='color:#80C0FF;'>Гидро урон по площади</color> пропорционально её макс. HP и предоставляет вашему активному персонажу Молитву алой короны.<br><br><color style='color:#FFD780;'>Молитва алой короны</color><br>Обладает следующими свойствами:<br> ·  При нанесении элементального урона обычной атакой персонажи наносят повышенный урон.<br> ·  Персонаж, становясь активным, выпускает водяной вал, который наносит <color style='color:#80C0FF;'>Гидро урон</color> врагам поблизости. Количество волн, которые можно вызвать во время действия навыка, ограничено.<br> ·  Персонаж, владеющий одноручным, двуручным или древковым оружием, во время действия этого эффекта получает <color style='color:#80C0FF;'>инфузию Гидро</color>.<br><br><i>Тайный ритуал, передаваемый из поколения в поколение в клане Кандакии. Древние верования давно канули в забвение тысячелетий, но песчаное море всё так же оберегает потомков древнего государства.</i>",
+                        "Name": "Sacred Rite: Wagtail's Tide",
+                        "Desc": "Raising her weapon on high, Candace calls upon a divine blessing that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on her Max HP and continuously confers the Prayer of the Crimson Crown on your active character.<br><br><color style='color:#FFD780;'>Prayer of the Crimson Crown</color><br>This effect has the following properties:<br> · Characters deal increased Elemental DMG with their Normal Attacks.<br> · Whenever a character takes the field, they will unleash a rippling wave of water that deals <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents. There is a limited number of waves that can be triggered in the duration of this skill.<br> · Sword, Claymore, and Polearm-wielding characters under this effect will obtain a <color style='color:#80C0FF;'>Hydro Infusion</color>.<br><br><i>This secret rite has been passed down through Candace's clan from generation to generation. Though the old faiths have become lost over the years, the sands still protect the heirs of the ancient realm.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Candace_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "6.61% макс. HP",
-                                    "7.106% макс. HP",
-                                    "7.602% макс. HP",
-                                    "8.263% макс. HP",
-                                    "8.759% макс. HP",
-                                    "9.255% макс. HP",
-                                    "9.916% макс. HP",
-                                    "10.577% макс. HP",
-                                    "11.238% макс. HP",
-                                    "11.899% макс. HP",
-                                    "12.56% макс. HP",
-                                    "13.221% макс. HP",
-                                    "14.047% макс. HP",
-                                    "14.873% макс. HP",
-                                    "15.7% макс. HP"
+                                    "6.61% Max HP",
+                                    "7.106% Max HP",
+                                    "7.602% Max HP",
+                                    "8.263% Max HP",
+                                    "8.759% Max HP",
+                                    "9.255% Max HP",
+                                    "9.916% Max HP",
+                                    "10.577% Max HP",
+                                    "11.238% Max HP",
+                                    "11.899% Max HP",
+                                    "12.56% Max HP",
+                                    "13.221% Max HP",
+                                    "14.047% Max HP",
+                                    "14.873% Max HP",
+                                    "15.7% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек."
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             },
                             {
-                                "Desc": "Бонус урона",
+                                "Desc": "DMG Bonus",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "20.0%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон водяного вала",
+                                "Desc": "Wave Impact DMG",
                                 "ParamLevelList": [
-                                    "6.61% макс. HP",
-                                    "7.106% макс. HP",
-                                    "7.602% макс. HP",
-                                    "8.263% макс. HP",
-                                    "8.759% макс. HP",
-                                    "9.255% макс. HP",
-                                    "9.916% макс. HP",
-                                    "10.577% макс. HP",
-                                    "11.238% макс. HP",
-                                    "11.899% макс. HP",
-                                    "12.56% макс. HP",
-                                    "13.221% макс. HP",
-                                    "14.047% макс. HP",
-                                    "14.873% макс. HP",
-                                    "15.7% макс. HP"
+                                    "6.61% Max HP",
+                                    "7.106% Max HP",
+                                    "7.602% Max HP",
+                                    "8.263% Max HP",
+                                    "8.759% Max HP",
+                                    "9.255% Max HP",
+                                    "9.916% Max HP",
+                                    "10.577% Max HP",
+                                    "11.238% Max HP",
+                                    "11.899% Max HP",
+                                    "12.56% Max HP",
+                                    "13.221% Max HP",
+                                    "14.047% Max HP",
+                                    "14.873% Max HP",
+                                    "15.7% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Активации водяного вала",
+                                "Desc": "Wave Instances",
                                 "ParamLevelList": [
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза",
-                                    "3.0 раза"
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0",
+                                    "3.0"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Защита скрещённых стрел",
-                        "Desc": "Если во время зарядки <color style='color:#FFD780;'>Священного обряда: Обитель цапли</color> Кандакию атакуют, навык заряжается мгновенно.",
+                        "Name": "Aegis of Crossed Arrows",
+                        "Desc": "If Candace is hit by an attack in the Hold duration of <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color>, that skill will finish charging instantly.",
                         "Icon": "UI_Talent_S_Candace_05"
                     },
                     {
-                        "Name": "Песчаный свод небес",
-                        "Desc": "Элементальный урон, наносимый обычной атакой персонажей под воздействием Молитвы алой короны <color style='color:#FFD780;'>Священного обряда: Прилив трясогузки</color>, увеличивается на 0,5% за каждые 1000 ед. макс. HP Кандакии.",
+                        "Name": "Celestial Dome of Sand",
+                        "Desc": "Characters affected by the Prayer of the Crimson Crown caused by <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> will deal 0.5% increased DMG to opponents for every 1,000 points of Candace's Max HP when they deal Elemental DMG with their Normal Attacks.",
                         "Icon": "UI_Talent_S_Candace_06"
                     },
                     {
-                        "Name": "К первому лучу зари",
-                        "Desc": "Уменьшает потребление выносливости активного персонажа во время карабканья на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "To Dawn's First Light",
+                        "Desc": "Decreases climbing Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Climb"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Возвращение наследницы алых песков",
-                        "Desc": "Длительность Молитвы алой короны <color style='color:#FFD780;'>Священного обряда: Прилив трясогузки</color> увеличивается на 3 сек.",
+                        "Name": "Returning Heiress of the Scarlet Sands",
+                        "Desc": "The duration of Prayer of the Crimson Crown effect triggered by <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> is increased by 3s.",
                         "Icon": "UI_Talent_S_Candace_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Пронзающее луну сияние",
-                        "Desc": "Попадание <color style='color:#FFD780;'>Священного обряда: Обитель цапли</color> по врагу увеличивает макс. HP Кандакии на 20% на 15 сек.",
+                        "Name": "Moon-Piercing Brilliance",
+                        "Desc": "When <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color> hits opponents, Candace's Max HP will be increased by 20% for 15s.",
                         "Icon": "UI_Talent_S_Candace_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Подношение охотницы",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Священный обряд: Прилив трясогузки</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Hunter's Supplication",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Candace_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Клятва часового",
-                        "Desc": "Уменьшает время отката заряженного режима <color style='color:#FFD780;'>Священного обряда: Обитель цапли</color>, делая его равным времени отката незаряженного варианта.",
+                        "Name": "Sentinel Oath",
+                        "Desc": "Shortens the Hold CD of <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color> to be the same as that of the Tapping CD.",
                         "Icon": "UI_Talent_S_Candace_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Разноцветные глаза",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Священный обряд: Обитель цапли</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Heterochromatic Gaze",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Candace_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Затопляющий прилив",
-                        "Desc": "Обычные атаки персонажей под воздействием Молитвы алой короны <color style='color:#FFD780;'>Священного обряда: Прилив трясогузки</color> (кроме самой Кандакии), наносящие элементальный урон, вызывают Водяной вал, который наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>, равный 15% от макс. HP Кандакии.<br>Эффект может возникнуть не чаще 1 раза в 2,3 сек. Урон водяных валов считается уроном взрыва стихии.",
+                        "Name": "The Overflow",
+                        "Desc": "When characters (excluding Candace herself) affected by the Prayer of the Crimson Crown caused by <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> deal Elemental DMG to opponents using Normal Attacks, an attack wave will be unleashed that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> equal to 15% of Candace's Max HP.<br>This effect can trigger once every 2.3s and is considered Elemental Burst DMG.",
                         "Icon": "UI_Talent_S_Candace_04"
                     }
                 ]

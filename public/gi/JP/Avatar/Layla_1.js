@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 煌めく軌跡の剣",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大3段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Sword of the Radiant Path",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "51.217%",
                                     "55.386%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "48.483%",
                                     "52.43%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "72.974%",
                                     "78.913%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "47.73%+52.546%",
                                     "51.615%+56.823%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "垂裳凛然の夜",
-                        "Desc": "安眠天幕シールドを展開し、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br>安眠天幕シールドのダメージ吸収量はレイラのHP上限によって決まり、<color style='color:#99FFFF;'>氷元素ダメージ</color>に対しては250%の吸収効果を持つ。またシールド生成時、レイラに短時間の<color style='color:#99FFFF;'>氷元素付着</color>を与える。<br><br><color style='color:#FFD780;'>夜星と飛星</color><br>安眠天幕シールドは継続している間、1.5秒ごとにシールドに寄り添う夜星を1つ生成する。このシールド状態のキャラクターが元素スキルを発動すると夜星が2つ生成され、0.3秒ごとにこの方法で夜星を最大1回生成できる。また、同時に存在できる夜星の上限は4つとなる。<br>安眠天幕シールドの夜星が4つになり、かつ近くに敵がいる場合、夜星は自動索敵する飛星に変わって順次発射され、命中した敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>安眠天幕シールドの継続時間が終了、またはシールドが破壊された時、夜星は共に消える。夜星がすでに飛星に変わって発射を開始していた場合、飛星はそのラウンドの発射が終了するまで存在し続ける。<br><br>1ラウンドの飛星が全部発射されるまで、新しい夜星は生成されない。<br><br><i>「あたしとこの子は見ず知らずの熟練職人同士のように、同じ座布団に座って、同じ夢の花を刺繍している。」</i>",
+                        "Name": "Nights of Formal Focus",
+                        "Desc": "Puts forth a shield known as the Curtain of Slumber, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br>The Curtain of Slumber's DMG Absorption is based on Layla's Max HP and absorbs <color style='color:#99FFFF;'>Cryo DMG</color> with 250% effectiveness. When the shield is deployed, Layla will have <color style='color:#99FFFF;'>Cryo</color> applied to her briefly.<br><br><color style='color:#FFD780;'>Night Stars and Shooting Stars</color><br>While the Curtain of Slumber is active, it will create 1 Night Star that will be attached to it every 1.5s. When a character protected by this shield uses an Elemental Skill, 2 Night Stars will be created. Night Stars can be created once every 0.3s in this way. A maximum of 4 Night Stars can be accumulated at any one time.<br>Once the Curtain of Slumber has accumulated 4 Night Stars and there are opponents nearby, these Night Stars will transform into homing Shooting Stars that will be fired off in sequence, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to any opponents hit.<br>If the Curtain of Slumber's duration ends or it is destroyed, the Night Stars will disappear. If they are already being fired off as Shooting Stars, these Shooting Stars will last until this wave of shots ends.<br><br>New Night Stars cannot be created until the previous wave of Shooting Stars has been fired completely.<br><br><i>\"She and I are like two master artisans who have never met, yet who sit at the same cushioned seat, embroidering the same dream-flower.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Layla_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "12.8%",
                                     "13.76%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "飛星ダメージ",
+                                "Desc": "Shooting Star DMG",
                                 "ParamLevelList": [
                                     "14.72%",
                                     "15.824%",
@@ -211,136 +211,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "シールド基礎吸収量",
+                                "Desc": "Base Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "10.8%HP上限+1040.00696",
-                                    "11.61%HP上限+1144.02209",
-                                    "12.42%HP上限+1256.7052",
-                                    "13.5%HP上限+1378.05615",
-                                    "14.31%HP上限+1508.07507",
-                                    "15.12%HP上限+1646.76196",
-                                    "16.2%HP上限+1794.1167",
-                                    "17.28%HP上限+1950.1394",
-                                    "18.36%HP上限+2114.83008",
-                                    "19.44%HP上限+2288.18872",
-                                    "20.52%HP上限+2470.21509",
-                                    "21.6%HP上限+2660.90967",
-                                    "22.95%HP上限+2860.27197",
-                                    "24.3%HP上限+3068.30225",
-                                    "25.65%HP上限+3285.0"
+                                    "10.8% Max HP+1040.00696",
+                                    "11.61% Max HP+1144.02209",
+                                    "12.42% Max HP+1256.7052",
+                                    "13.5% Max HP+1378.05615",
+                                    "14.31% Max HP+1508.07507",
+                                    "15.12% Max HP+1646.76196",
+                                    "16.2% Max HP+1794.1167",
+                                    "17.28% Max HP+1950.1394",
+                                    "18.36% Max HP+2114.83008",
+                                    "19.44% Max HP+2288.18872",
+                                    "20.52% Max HP+2470.21509",
+                                    "21.6% Max HP+2660.90967",
+                                    "22.95% Max HP+2860.27197",
+                                    "24.3% Max HP+3068.30225",
+                                    "25.65% Max HP+3285.0"
                                 ]
                             },
                             {
-                                "Desc": "シールド継続時間",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "星流揺籠の夢",
-                        "Desc": "眠りを誘う夢の天球を放ち、領域内の敵に星光弾を連続発射して、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>星光弾が命中すると、近くの安眠天幕シールドに夜星を1つ生成させる。各安眠天幕シールドはこの方法を通して、0.5秒ごとに最大1つの夜星を獲得できる。<br><br><i>「眠れ、眠れ。たくさんの星の軌跡が君の夢の中にあり、たくさんの運命が君のまどろんだ目の前に現れることを、あたしは知っている。」</i>",
+                        "Name": "Dream of the Star-Stream Shaker",
+                        "Desc": "Unleashes a Celestial Dreamsphere that constantly fires Starlight Slugs at opponents within its AoE, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When a Starlight Slug hits, it will generate 1 Night Star for nearby Curtains of Slumber. Each Curtain of Slumber can gain 1 Night Star this way every 0.5s.<br><br><i>\"Sleep now, sleep now; and may many destinies be revealed before your slumbering eyes, within your star-paved dreams.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Layla_01",
                         "ParamDesc": [
                             {
-                                "Desc": "星光弾ダメージ",
+                                "Desc": "Starlight Slug DMG",
                                 "ParamLevelList": [
-                                    "4.649%HP上限",
-                                    "4.997%HP上限",
-                                    "5.346%HP上限",
-                                    "5.811%HP上限",
-                                    "6.16%HP上限",
-                                    "6.508%HP上限",
-                                    "6.973%HP上限",
-                                    "7.438%HP上限",
-                                    "7.903%HP上限",
-                                    "8.368%HP上限",
-                                    "8.833%HP上限",
-                                    "9.298%HP上限",
-                                    "9.879%HP上限",
-                                    "10.46%HP上限",
-                                    "11.041%HP上限"
+                                    "4.649% Max HP",
+                                    "4.997% Max HP",
+                                    "5.346% Max HP",
+                                    "5.811% Max HP",
+                                    "6.16% Max HP",
+                                    "6.508% Max HP",
+                                    "6.973% Max HP",
+                                    "7.438% Max HP",
+                                    "7.903% Max HP",
+                                    "8.368% Max HP",
+                                    "8.833% Max HP",
+                                    "9.298% Max HP",
+                                    "9.879% Max HP",
+                                    "10.46% Max HP",
+                                    "11.041% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "降って湧いた光のように",
-                        "Desc": "<color style='color:#FFD780;'>安眠天幕シールド</color>が存在している間、夜星を1つ獲得するたびに深眠効果を発動する。<br> · 安眠天幕シールド状態のキャラクターは、そのシールド強化+6%。<br> · この効果は最大4層まで重ね掛けでき、安眠天幕シールドが消えるまで有効。",
+                        "Name": "Like Nascent Light",
+                        "Desc": "While the <color style='color:#FFD780;'>Curtain of Slumber</color> is active, the Deep Sleep effect will activate each time the Curtain gains 1 Night Star:<br> · The Shield Strength of a character under the effect of the Curtain of Slumber increases by 6%.<br> · This effect can have a maximum of 4 stacks and persists until the Curtain of Slumber disappears.",
                         "Icon": "UI_Talent_S_Layla_05"
                     },
                     {
-                        "Name": "熟睡妨害禁止！",
-                        "Desc": "<color style='color:#FFD780;'>垂裳凛然の夜</color>が発射した飛星によるダメージ量が、レイラのHP上限の1.5%分アップする。",
+                        "Name": "Sweet Slumber Undisturbed",
+                        "Desc": "The DMG dealt by the Shooting Stars fired by <color style='color:#FFD780;'>Nights of Formal Focus</color> is increased by 1.5% of Layla's Max HP.",
                         "Icon": "UI_Talent_S_Layla_06"
                     },
                     {
-                        "Name": "重なる影の夢兆",
-                        "Desc": "キャラクター天賦素材を合成する時、10%の確率でアイテムを2倍獲得する。",
+                        "Name": "Shadowy Dream-Signs",
+                        "Desc": "When Layla crafts Character Talent Materials, she has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Eula_Combine"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "果てなき夢の領土",
-                        "Desc": "<color style='color:#FFD780;'>垂裳凛然の夜</color>の安眠天幕シールドのダメージ吸収量+20%。<br>また、垂裳凛然の夜を発動する際、安眠天幕シールド状態ではない周囲のチーム全員にダメージを吸収するシールドを生成する。ダメージ吸収量は安眠天幕シールドの35%分、継続時間12秒、<color style='color:#99FFFF;'>氷元素ダメージ</color>に対しては250%の吸収効果を持つ。",
+                        "Name": "Fortress of Fantasy",
+                        "Desc": "The Shield Absorption of the Curtain of Slumber generated by <color style='color:#FFD780;'>Nights of Formal Focus</color> is increased by 20%.<br>Additionally, when unleashing Nights of Formal Focus, she will generate a shield for any nearby party members who are not being protected by a Curtain of Slumber. This shield will have 35% of the absorption of a Curtain of Slumber, will last for 12s, and will absorb <color style='color:#99FFFF;'>Cryo DMG</color> with 250% effectiveness.",
                         "Icon": "UI_Talent_S_Layla_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "便りと共に還る星影",
-                        "Desc": "<color style='color:#FFD780;'>垂裳凛然の夜</color>が発射した飛星が敵に命中すると、レイラの元素エネルギーを1ポイント回復させる。この方法を通して、各飛星はレイラの元素エネルギーを最大で1回のみ回復できる。",
+                        "Name": "Light's Remit",
+                        "Desc": "When Shooting Stars from <color style='color:#FFD780;'>Nights of Formal Focus</color> strike opponents, they will each restore 1 Energy to Layla. Each Shooting Star can restore Energy to her in this manner once.",
                         "Icon": "UI_Talent_S_Layla_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "秘密を見せる長夜",
-                        "Desc": "<color style='color:#FFD780;'>垂裳凛然の夜</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Secrets of the Night",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nights of Formal Focus</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Layla_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "啓示を照らす星芒",
-                        "Desc": "<color style='color:#FFD780;'>垂裳凛然の夜</color>が1ラウンドの飛星を発射し始める時、周囲のチーム全員に「啓明」効果を付与し、通常攻撃と重撃によるダメージをレイラのHP上限の5%分アップする。<br>「啓明」効果は最大で3秒間継続でき、通常攻撃や重撃ダメージを与えた0.05秒後に解除される。",
+                        "Name": "Starry Illumination",
+                        "Desc": "When <color style='color:#FFD780;'>Nights of Formal Focus</color> starts to fire off Shooting Stars, it will grant all nearby party members the Dawn Star effect, causing their Normal and Charged Attack DMG to increase based on 5% of Layla's Max HP.<br>Dawn Star can last up to 3s and will be removed 0.05s after dealing Normal or Charged Attack DMG.",
                         "Icon": "UI_Talent_S_Layla_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "浮流の時に夢みるように",
-                        "Desc": "<color style='color:#FFD780;'>星流揺籠の夢</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Stream of Consciousness",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dream of the Star-Stream Shaker</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Layla_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "夜彩は輝く灯火のように",
-                        "Desc": "<color style='color:#FFD780;'>垂裳凛然の夜</color>の飛星によるダメージ+40%、<color style='color:#FFD780;'>星流揺籠の夢</color>の星光弾によるダメージ+40%。<br>また、垂裳凛然の夜による夜星の生成間隔が20%短縮する。",
+                        "Name": "Radiant Soulfire",
+                        "Desc": "Shooting Stars from <color style='color:#FFD780;'>Nights of Formal Focus</color> deal 40% increased DMG, and Starlight Slugs from <color style='color:#FFD780;'>Dream of the Star-Stream Shaker</color> deal 40% increased DMG.<br>Additionally, the interval between the creation of Night Stars via Nights of Formal Focus is decreased by 20%.",
                         "Icon": "UI_Talent_S_Layla_04"
                     }
                 ]

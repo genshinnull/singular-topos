@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 페보니우스 검술 · 메이드",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Favonius Bladework - Maid",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "79.12%",
                                     "85.56%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "73.358%",
                                     "79.329%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "86.258%",
                                     "93.279%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "113.434%",
                                     "122.667%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "50.74%",
                                     "54.87%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "90.472%",
                                     "97.836%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,74 +224,74 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "호심경",
-                        "Desc": "몸을 지키는 바위 갑주를 소환해 주변의 적에게 <color style='color:#FFE699;'>바위 원소 피해</color>를 주고 보호막을 생성한다. 피해 흡수량은 노엘의 방어력의 영향을 받는다.<br>보호막은 아래의 효과를 가진다:<br> · 노엘의 일반 공격과 강공격이 명중 시 일정 확률로 파티 내 모든 캐릭터의 HP를 회복한다.<br> · 모든 원소 피해와 물리 피해에 대해 150%의 흡수 효과가 있다.<br><br>치유 효과 발동 시 치유량은 노엘의 방어력의 영향을 받는다.<br><br><i>노엘은 메이드일 뿐만 아니라 강인한 기사이기도 하다</i>",
+                        "Name": "Breastplate",
+                        "Desc": "Summons protective stone armor, dealing <color style='color:#FFE699;'>Geo DMG</color> to surrounding opponents and creating a shield. The shield's DMG Absorption scales based on Noelle's DEF.<br>The shield has the following properties:<br> · When Noelle's Normal and Charged Attacks hit a target, they have a certain chance to regenerate HP for all characters.<br> · Possesses 150% DMG Absorption efficiency against all Elemental and Physical DMG.<br><br>The amount of HP healed when regeneration is triggered scales based on Noelle's DEF.<br><br><i>Noelle is both a dutiful maid and a valiant knight.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Noel_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "방어력의 120.0%",
-                                    "방어력의 129.0%",
-                                    "방어력의 138.0%",
-                                    "방어력의 150.0%",
-                                    "방어력의 159.0%",
-                                    "방어력의 168.0%",
-                                    "방어력의 180.0%",
-                                    "방어력의 192.0%",
-                                    "방어력의 204.0%",
-                                    "방어력의 216.0%",
-                                    "방어력의 228.0%",
-                                    "방어력의 240.0%",
-                                    "방어력의 255.0%",
-                                    "방어력의 270.0%",
-                                    "방어력의 285.0%"
+                                    "120.0% DEF",
+                                    "129.0% DEF",
+                                    "138.0% DEF",
+                                    "150.0% DEF",
+                                    "159.0% DEF",
+                                    "168.0% DEF",
+                                    "180.0% DEF",
+                                    "192.0% DEF",
+                                    "204.0% DEF",
+                                    "216.0% DEF",
+                                    "228.0% DEF",
+                                    "240.0% DEF",
+                                    "255.0% DEF",
+                                    "270.0% DEF",
+                                    "285.0% DEF"
                                 ]
                             },
                             {
-                                "Desc": "흡수량",
+                                "Desc": "DMG Absorption",
                                 "ParamLevelList": [
-                                    "방어력의 160.0%+769.7851",
-                                    "방어력의 172.0%+846.77429",
-                                    "방어력의 184.0%+930.17926",
-                                    "방어력의 200.0%+1020.0",
-                                    "방어력의 212.0%+1116.23645",
-                                    "방어력의 224.0%+1218.88879",
-                                    "방어력의 240.0%+1327.95679",
-                                    "방어력의 256.0%+1443.44067",
-                                    "방어력의 272.0%+1565.34021",
-                                    "방어력의 288.0%+1693.65552",
-                                    "방어력의 304.0%+1828.38672",
-                                    "방어력의 320.0%+1969.53357",
-                                    "방어력의 340.0%+2117.09619",
-                                    "방어력의 360.0%+2271.07471",
-                                    "방어력의 380.0%+2431.46875"
+                                    "160.0% DEF+769.7851",
+                                    "172.0% DEF+846.77429",
+                                    "184.0% DEF+930.17926",
+                                    "200.0% DEF+1020.0",
+                                    "212.0% DEF+1116.23645",
+                                    "224.0% DEF+1218.88879",
+                                    "240.0% DEF+1327.95679",
+                                    "256.0% DEF+1443.44067",
+                                    "272.0% DEF+1565.34021",
+                                    "288.0% DEF+1693.65552",
+                                    "304.0% DEF+1828.38672",
+                                    "320.0% DEF+1969.53357",
+                                    "340.0% DEF+2117.09619",
+                                    "360.0% DEF+2271.07471",
+                                    "380.0% DEF+2431.46875"
                                 ]
                             },
                             {
-                                "Desc": "치유량",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "방어력의 21.28%+102.71802",
-                                    "방어력의 22.876%+112.99125",
-                                    "방어력의 24.472%+124.12057",
-                                    "방어력의 26.6%+136.10602",
-                                    "방어력의 28.196%+148.94756",
-                                    "방어력의 29.792%+162.64519",
-                                    "방어력의 31.92%+177.19893",
-                                    "방어력의 34.048%+192.60878",
-                                    "방어력의 36.176%+208.87473",
-                                    "방어력의 38.304%+225.99677",
-                                    "방어력의 40.432%+243.97491",
-                                    "방어력의 42.56%+262.80917",
-                                    "방어력의 45.22%+282.49954",
-                                    "방어력의 47.88%+303.04599",
-                                    "방어력의 50.54%+324.44855"
+                                    "21.28% DEF+102.71802",
+                                    "22.876% DEF+112.99125",
+                                    "24.472% DEF+124.12057",
+                                    "26.6% DEF+136.10602",
+                                    "28.196% DEF+148.94756",
+                                    "29.792% DEF+162.64519",
+                                    "31.92% DEF+177.19893",
+                                    "34.048% DEF+192.60878",
+                                    "36.176% DEF+208.87473",
+                                    "38.304% DEF+225.99677",
+                                    "40.432% DEF+243.97491",
+                                    "42.56% DEF+262.80917",
+                                    "45.22% DEF+282.49954",
+                                    "47.88% DEF+303.04599",
+                                    "50.54% DEF+324.44855"
                                 ]
                             },
                             {
-                                "Desc": "치유 발동 확률",
+                                "Desc": "Healing Triggering Chance",
                                 "ParamLevelList": [
                                     "50.0%",
                                     "51.0%",
@@ -311,56 +311,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초",
-                                    "24.0초"
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "대청소",
-                        "Desc": "반석의 힘을 무기에 모아 주변의 적에게 충격을 주고 한차례 큰 범위 공격으로 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>발동 후 아래의 효과를 가진다:<br> · 노엘의 공격 범위가 증가한다.<br> · 공격이 <color style='color:#FFE699;'>바위 원소 피해</color>로 전환되며, 해당 원소 전환은 다른 원소 부여 효과로 대체 될 수 없다.<br> · 노엘의 방어력에 기반하여 공격력이 증가한다.<br><br><i>청소해야 하는 건 먼지뿐만이 아니다…</i>",
+                        "Name": "Sweeping Time",
+                        "Desc": "Gathering the strength of stone around her weapon, Noelle strikes the opponents surrounding her within a large AoE, dealing <color style='color:#FFE699;'>Geo DMG</color>.<br>Afterwards, Noelle gains the following effects:<br> · Larger attack AoE.<br> · Converts attack DMG to <color style='color:#FFE699;'>Geo DMG</color> that cannot be overridden by any other elemental infusion.<br> · Increased ATK that scales based on her DEF.<br><br><i>Sometimes, it's not just dust that needs sweeping...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Noel_01",
                         "ParamDesc": [
                             {
-                                "Desc": "버스트 피해",
+                                "Desc": "Burst DMG",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "92.8%",
                                     "99.76%",
@@ -400,67 +400,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "공격력 증가",
+                                "Desc": "ATK Bonus",
                                 "ParamLevelList": [
-                                    "방어력의 40.0%",
-                                    "방어력의 43.0%",
-                                    "방어력의 46.0%",
-                                    "방어력의 50.0%",
-                                    "방어력의 53.0%",
-                                    "방어력의 56.0%",
-                                    "방어력의 60.0%",
-                                    "방어력의 64.0%",
-                                    "방어력의 68.0%",
-                                    "방어력의 72.0%",
-                                    "방어력의 76.0%",
-                                    "방어력의 80.0%",
-                                    "방어력의 85.0%",
-                                    "방어력의 90.0%",
-                                    "방어력의 95.0%"
+                                    "40.0% DEF",
+                                    "43.0% DEF",
+                                    "46.0% DEF",
+                                    "50.0% DEF",
+                                    "53.0% DEF",
+                                    "56.0% DEF",
+                                    "60.0% DEF",
+                                    "64.0% DEF",
+                                    "68.0% DEF",
+                                    "72.0% DEF",
+                                    "76.0% DEF",
+                                    "80.0% DEF",
+                                    "85.0% DEF",
+                                    "90.0% DEF",
+                                    "95.0% DEF"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "전심전의",
-                        "Desc": "노엘이 대기 상태일 때 현재 필드 위에 있는 자신의 캐릭터의 HP가 30% 미만이면 자동으로 발동한다:<br>현재 필드 위에 있는 자신의 캐릭터에게 노엘 방어력의 400%만큼의 피해를 흡수할 수 있는 보호막을 생성한다. 지속 시간: 20초<br> · 모든 원소 피해와 물리 피해에 대해 150%의 흡수 효과가 있다.<br>해당 효과는 60초마다 1회만 발동한다",
+                        "Name": "Devotion",
+                        "Desc": "When Noelle is in the party but not on the field, this ability triggers automatically when your active character's HP falls below 30%:<br>Creates a shield for your active character that lasts for 20s and absorbs DMG equal to 400% of Noelle's DEF.<br>The shield has a 150% DMG Absorption effectiveness against all Elemental and Physical DMG.<br>This effect can only occur once every 60s.",
                         "Icon": "UI_Talent_S_Noel_05"
                     },
                     {
-                        "Name": "산뜻깔끔",
-                        "Desc": "노엘의 일반 공격 혹은 강공격이 적에게 누적 4회 명중하면 <color style='color:#FFD780;'>호심경</color>의 재사용 대기시간이 1초 감소한다.<br>0.1초마다 최대 1회 카운트된다",
+                        "Name": "Nice and Clean",
+                        "Desc": "Noelle will decrease the CD of <color style='color:#FFD780;'>Breastplate</color> by 1s for every 4 Normal or Charged Attack hits she scores on opponents.<br>One hit may be counted every 0.1s.",
                         "Icon": "UI_Talent_S_Noel_06"
                     },
                     {
-                        "Name": "메이드의 태도",
-                        "Desc": "방어류 요리를 완벽 조리하면 12% 확률로 요리량의 2배를 획득한다",
+                        "Name": "Maid's Knighthood",
+                        "Desc": "When a Perfect Cooking is achieved on a DEF-boosting dish, Noelle has a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_Cook_Defense"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "지원은 저한테 맡기세요",
-                        "Desc": "<color style='color:#FFD780;'>대청소</color>와 <color style='color:#FFD780;'>호심경</color>이 동시에 발동된 상태일 때 호심경의 HP 회복 효과 발동 확률이 100%까지 증가한다",
+                        "Name": "I Got Your Back",
+                        "Desc": "While <color style='color:#FFD780;'>Sweeping Time</color> and <color style='color:#FFD780;'>Breastplate</color> are both in effect, the chance of Breastplate's healing effects activating is increased to 100%.",
                         "Icon": "UI_Talent_S_Noel_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "선풍의 메이드",
-                        "Desc": "노엘의 강공격 스태미나 소모량이 20% 감소하고 피해가 15% 증가한다",
+                        "Name": "Combat Maid",
+                        "Desc": "Decreases the Stamina Consumption of Noelle's Charged Attacks by 20% and increases her Charged Attack DMG by 15%.",
                         "Icon": "UI_Talent_S_Noel_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "메이드는 다치지 않아요",
-                        "Desc": "<color style='color:#FFD780;'>호심경</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Invulnerable Maid",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Breastplate</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Noel_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "나중에 청소할게요",
-                        "Desc": "<color style='color:#FFD780;'>호심경</color> 효과가 종료되거나 피해를 받아 파괴되면 주변의 적에게 공격력 400%의 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다",
+                        "Name": "To Be Cleaned",
+                        "Desc": "When <color style='color:#FFD780;'>Breastplate</color>'s duration expires or it is destroyed by DMG, it will deal 400% of Noelle's ATK as <color style='color:#FFE699;'>Geo DMG</color> to surrounding opponents.",
                         "Icon": "UI_Talent_S_Noel_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "기사단 청소 전문가",
-                        "Desc": "<color style='color:#FFD780;'>대청소</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Favonius Sweeper Master",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sweeping Time</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Noel_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "티끌 하나도 용서할 수 없어",
-                        "Desc": "<color style='color:#FFD780;'>대청소</color> 발동 시 추가로 노엘 방어력의 50%만큼 공격력이 증가한다.<br>이외에도 스킬 지속 시간 내에 적 1기를 처치할 때마다 지속 시간이 1초 늘어난다. 최대 지속 시간: 10초",
+                        "Name": "Must Be Spotless",
+                        "Desc": "<color style='color:#FFD780;'>Sweeping Time</color> increases Noelle's ATK by an additional 50% of her DEF.<br>Additionally, every opponent defeated during the skill's duration adds 1s to the duration, up to 10s.",
                         "Icon": "UI_Talent_S_Noel_04"
                     }
                 ]

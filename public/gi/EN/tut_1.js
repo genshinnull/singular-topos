@@ -16,12 +16,12 @@ var _tut_1 = [
     },
     {
         "_id": 13378,
-        "N": "",
-        "S": "",
+        "N": "Imaginarium Theater: Challenge Rewards",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RoleCombat_BasicRule04",
-                "D": "After completing Performance Challenges in the \"Imaginarium Theater,\" you can select a wide variety of rewards. Clearing the Performance Challenge in at least @3# will unlock Wolfy's \"Thespian Trove.\" There, you can exchange Toy Medals for Thespian Tricks."
+                "D": "After completing Performance Challenges in the \"Imaginarium Theater,\" you can earn various goods from both \"Debut Performance Gifts\" and \"Performance Tour Rewards.\" Clearing the Performance Challenge in at least @3# Acts will unlock Wolfy's \"Thespian Trove.\" There, you can exchange Toy Medals for Thespian Tricks."
             }
         ],
         "Y": 4,
@@ -38,7 +38,7 @@ var _tut_1 = [
             },
             {
                 "I": "UI_RoleCombat_BattleRule02",
-                "D": "Each character who takes part in performances will start with 2 Vigor. Each time they complete a Combat Event, they will lose 1 Vigor, and a random character from your Principal Cast will be selected to join the party."
+                "D": "Each character who takes part in the performance will start with @2# Vigor. Each time they complete a Combat Event, they will lose @1# Vigor, and @1#random character from your Standby Characters will be selected to join the Deployable Team."
             }
         ],
         "Y": 4,
@@ -51,15 +51,15 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_RoleCombat_EventRule01",
-                "D": "All sorts of events can happen during an Imaginarium Theater challenge. Of these, Companion Events allow you to invite character(s) into your standby team. Wondrous Boons can grant your party combat buffs. Mystery Caches can grant specific buffs but also carry a certain amount of risk."
-            },
-            {
-                "I": "UI_RoleCombat_EventRule03",
-                "D": "After selecting Companion Events, Wondrous Boons, or Mystery Cahces, the lineup of selectable events will be reset. Only the remaining Combat Events will be retained.<br>Characters who have yet to be added to the Alternate or Principal Casts have a chance to provide External Audience Support for Companion Events and Wondrous Boons, bringing additional benefits."
+                "D": "All sorts of events can happen during an Imaginarium Theater challenge. Of these, Companion Events allow you to invite character(s) into your Deployable Team. Wondrous Boons can grant your party combat buffs. Mystery Caches can grant specific buffs but also carry a certain amount of risk."
             },
             {
                 "I": "UI_RoleCombat_EventRule02",
                 "D": "After selecting a Combat Event, step on stage and begin the Performance Challenge."
+            },
+            {
+                "I": "UI_RoleCombat_EventRule03",
+                "D": "After selecting Companion Events, Wondrous Boons, or Mystery Caches, the lineup of selectable events will be reset. Only the remaining Combat Events will be retained.<br>Characters who have yet to be added to the Standby Characters or Deployable Team have a chance to provide External Audience Support for Companion Events and Wondrous Boons, bringing additional benefits."
             }
         ],
         "Y": 4,
@@ -80,7 +80,7 @@ var _tut_1 = [
             },
             {
                 "I": "UI_RoleCombat_BasicRule03",
-                "D": "You must select companions to form your challenge party according to the restrictions set by performance requirements. Each character starts with @2# Vigor. Each time they complete an Act's Performance Challenge, they will lose @1# Vigor."
+                "D": "You must select companions to form your party for the challenges according to the restrictions set by performance requirements. Each character starts with @2# Vigor. Each time they complete an Act's Performance Challenge, they will lose @1# Vigor."
             }
         ],
         "Y": 4,
@@ -93,7 +93,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
@@ -118,7 +118,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
@@ -131,6 +131,10 @@ var _tut_1 = [
             {
                 "I": "UI_Activity_MvM_04",
                 "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+            },
+            {
+                "I": "UI_Activity_MvM_14",
+                "D": "During Assault Scenarios, your goal is to use combat units to destroy the opposing base."
             },
             {
                 "I": "UI_Activity_MvM_11",
@@ -151,7 +155,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
@@ -167,15 +171,19 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_MvM_21",
-                "D": "Defense scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
+                "D": "Defense Scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
             },
             {
                 "I": "UI_Activity_MvM_22",
-                "D": "After enemy units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and mechanisms."
+                "D": "After combat units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and frontline buildings."
+            },
+            {
+                "I": "UI_Activity_MvM_24",
+                "D": "During Defense Scenarios, when deploying combat units, their defensive zones will be visible. Once an opponent enters this zone, the unit will lock onto and initiate combat against them."
             },
             {
                 "I": "UI_Activity_MvM_23",
-                "D": "During Defense scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
+                "D": "During Defense Scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
             }
         ],
         "Y": 3,
@@ -186,6 +194,10 @@ var _tut_1 = [
         "N": "Mutual Security Enhancing Simulation",
         "S": "Gameplay Tutorial",
         "T": [
+            {
+                "I": "UI_Activity_MvM_14",
+                "D": "During Assault Scenarios, your goal is to use combat units to destroy the opposing base."
+            },
             {
                 "I": "UI_Activity_MvM_11",
                 "D": "Stronghold Mechanisms will be reset as an enemy Stronghold Mechanism a short time after they are destroyed.<br>Units can be deployed near your own Stronghold Mechanisms."
@@ -214,15 +226,19 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_MvM_21",
-                "D": "Defense scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
+                "D": "Defense Scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
             },
             {
                 "I": "UI_Activity_MvM_22",
-                "D": "After enemy units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and mechanisms."
+                "D": "After combat units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and frontline buildings."
+            },
+            {
+                "I": "UI_Activity_MvM_24",
+                "D": "During Defense Scenarios, when deploying combat units, their defensive zones will be visible. Once an opponent enters this zone, the unit will lock onto and initiate combat against them."
             },
             {
                 "I": "UI_Activity_MvM_23",
-                "D": "During Defense scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
+                "D": "During Defense Scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
             }
         ],
         "Y": 3,
@@ -235,7 +251,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "After selecting a combat unit, it can be deployed within your base's staging area.<br>After combat units have been deployed, they will automatically advance toward the depths of the enemy base and engage in battle."
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             }
         ],
         "Y": 3,
@@ -265,11 +281,11 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
@@ -286,11 +302,11 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
@@ -298,19 +314,19 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             }
         ],
         "Y": 3,
@@ -323,11 +339,11 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
@@ -335,23 +351,23 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             },
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
@@ -368,11 +384,11 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
@@ -380,23 +396,23 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             },
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
@@ -404,15 +420,15 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_Watergun_10",
-                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and are very tough, requiring many hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and have very high durability, requiring multiple hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
             },
             {
                 "I": "UI_Activity_Watergun_11",
-                "D": "Tenacious Blubberballs will briefly expose weakpoints, and if @enough weakpoints are destroyed# within the window of expore, the Tenacious Blubberball will become paralyzed.<br>@Paralyzed Tenacious Blubberballs take more damage when hit#"
+                "D": "Tenacious Blubberballs will briefly expose their weak points. Only by @destroying a certain number of weak points# can you cause them to enter a stunned state."
             },
             {
                 "I": "UI_Activity_Watergun_12",
-                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, they will periodically restore durability to the Tenacious Blubberball. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, and the Energy Reserve of the Improved Crococannon will be replenished."
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, the Tenacious Blubberball will enter the \"Fortitude\" state, in which it will take no damage and its durability will be periodically restored. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -425,11 +441,11 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it call also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Brouhaha Balls, Dual-Charged Balls, and EZ-Charge Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
@@ -437,23 +453,23 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             },
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
@@ -461,19 +477,19 @@ var _tut_1 = [
             },
             {
                 "I": "UI_Activity_Watergun_10",
-                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and are very tough, requiring many hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and have very high durability, requiring multiple hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
             },
             {
                 "I": "UI_Activity_Watergun_11",
-                "D": "Tenacious Blubberballs will briefly expose weakpoints, and if @enough weakpoints are destroyed# within the window of expore, the Tenacious Blubberball will become paralyzed.<br>@Paralyzed Tenacious Blubberballs take more damage when hit#"
+                "D": "Tenacious Blubberballs will briefly expose their weak points. Only by @destroying a certain number of weak points# can you cause them to enter a stunned state."
             },
             {
                 "I": "UI_Activity_Watergun_12",
-                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, they will periodically restore durability to the Tenacious Blubberball. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, and the Energy Reserve of the Improved Crococannon will be replenished."
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, the Tenacious Blubberball will enter the \"Fortitude\" state, in which it will take no damage and its durability will be periodically restored. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_13",
-                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and become immune to all damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, it will lose its concealment, and the Energy Reserve of the Improved Crococannon will be replenished."
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and will not take any damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned and it will lose its concealment.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -486,19 +502,19 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @ different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls."
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "After breaking an EZ-Charge Ball, the Energy Reserve will be slightly replenished. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Their destruction will not count toward your score."
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             }
         ],
         "Y": 3,
@@ -511,7 +527,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "Firing a Horizontal Salvo can hit three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit a vertical line of three once."
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
@@ -528,15 +544,15 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_10",
-                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and are very tough, requiring many hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and have very high durability, requiring multiple hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
             },
             {
                 "I": "UI_Activity_Watergun_11",
-                "D": "Tenacious Blubberballs will briefly expose weakpoints, and if @enough weakpoints are destroyed# within the window of expore, the Tenacious Blubberball will become paralyzed.<br>@Paralyzed Tenacious Blubberballs take more damage when hit#"
+                "D": "Tenacious Blubberballs will briefly expose their weak points. Only by @destroying a certain number of weak points# can you cause them to enter a stunned state."
             },
             {
                 "I": "UI_Activity_Watergun_12",
-                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, they will periodically restore durability to the Tenacious Blubberball. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, and the Energy Reserve of the Improved Crococannon will be replenished."
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, the Tenacious Blubberball will enter the \"Fortitude\" state, in which it will take no damage and its durability will be periodically restored. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -549,7 +565,7 @@ var _tut_1 = [
         "T": [
             {
                 "I": "UI_Activity_Watergun_13",
-                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and become immune to all damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned, it will lose its concealment, and the Energy Reserve of the Improved Crococannon will be replenished."
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and will not take any damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned and it will lose its concealment.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,

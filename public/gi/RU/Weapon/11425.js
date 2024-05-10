@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Активация элементального навыка повышает силу атаки на <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  на 15 сек. и накладывает Долг жизни, равный 25% от макс. HP. Эффект может возникнуть один раз в 10 сек. Когда Долг жизни снимается, сила атаки повышается на <color style='color:#99FFFFFF'>2,4%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3,6%</color> / <color style='color:#99FFFFFF'>4,2%</color> / <color style='color:#99FFFFFF'>4,8%</color>  от отданного значения Долга жизни (макс. <color style='color:#99FFFFFF'>150</color> / <color style='color:#99FFFFFF'>187,5</color> / <color style='color:#99FFFFFF'>225</color> / <color style='color:#99FFFFFF'>262,5</color> / <color style='color:#99FFFFFF'>300</color>  ед.) на 15 сек."
+                    " "
                 ]
             }
         }

@@ -800,7 +800,7 @@ var _tut_2 = [
             },
             {
                 "I": "UI_Avatar_HPDebts_Add",
-                "D": "When a character is granted another Bond of Life, the healing required to clear the Bond of Life will also stack.<br>The Bond of Life has a very long duration if not actively canceled or removed by a Statue of The Seven."
+                "D": "When a character is granted another Bond of Life, the healing required to clear the Bond of Life will also stack. Normally, this effect can stack up to 200% of the character's max HP.<br>The Bond of Life has a very long duration if not actively canceled or removed by a Statue of The Seven."
             }
         ],
         "Y": 2,
@@ -4411,7 +4411,7 @@ var _tut_2 = [
         "T": [
             {
                 "I": "UI_Activity_GravenBOSS_03",
-                "D": "An evolved Fungus. When it is hit by @Electro attacks# and Catalyze reactions, it will accumulate Activation. When it is hit by Pyro attacks, it will lose Activation progress. When it accumulates sufficient Activation, it will enter an @Activated state#. An activated Jadeplume Terrorshroom will unleash more fearsome attacks until it becomes exhausted. When it is not Activated, the Jadeplume Terrorshroom can be put into a Burning state via the use of @Pyro#, which will cause it to become Scorched. It will then spread spores around to create Fungi in an attempt to escape this status."
+                "D": "An evolved Fungus. When it is hit by @Electro attacks# and Catalyze reactions, it will accumulate Activation. When it is hit by @Pyro attacks#, it will lose Activation progress. When it accumulates sufficient Activation, it will enter an @Activated state#. An activated Jadeplume Terrorshroom will unleash more fearsome attacks until it becomes exhausted. When it is not Activated, the Jadeplume Terrorshroom can be put into a Burning state via the use of @Pyro#, which will cause it to become Scorched. It will then spread spores around to create Fungi in an attempt to escape this status."
             }
         ],
         "Y": 1,

@@ -4,501 +4,501 @@ var _AvatarFetterConfig_ = {
     "37": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "리월의 대부분의 사람은 「옥경대」 생활을 동경하지만, 옥경대의 운행 규칙에 대해서는 잘 알지 못한다.<br>사람들은 「리월 칠성」이 걸출한 인재들이라는 것과 그들이 도시의 운명을 쥐고 있다는 것은 알지만, 모든 결정 뒤의 데이터와 수치들이 어떻게 만들어지는지는 알지 못한다.<br>사람들은 매년 새로 공포되는 조항들이 시장에 새로운 변수를 가져온다는 것은 알지만, 그것들이 어떻게 복잡한 회의 내용에서 정리되어 유려한 문장으로 만들어지는지 알 수 없다.<br>「월해정」 비서인 감우는 사람들에게 보이지 않는 수많은 일을 맡고 있다.<br>그들이 설령 감우의 지위를 알게 되더라도 「월해정」의 비서와 동틀 녘 부두에 서서 조용히 아침 식사를 즐기는 소녀를 함께 떠올리기는 힘들 것이다.<br>그러나 그녀는 해가 뜨기 전에 반드시 옥경대의 월해정으로 돌아가 「계약」을 계속한다.<br>——그것은 3000년 전 그녀가 「암왕제군」과 체결한 계약이다",
+                "Title": "Character Details",
+                "Content": "Though many in Liyue are fascinated by life in Yujing Terrace, its day-to-day operations and rules are a mystery to them.<br>They are aware that the Liyue Qixing are the cream of the crop who hold the fate of the city in their hands, but the calculations and data behind the Qixing's every decision are far harder to grasp.<br>The people understand that the new policies announced each year will change the dynamics of the market, yet none can comprehend how policy is plucked from complex meeting minutes and compiled into something easier on the human eye.<br>As the secretary of Yuehai Pavilion, Ganyu undertakes many tasks that ordinary folk do not see.<br>For those that have witnessed her standing by the dock at daybreak, enjoying her breakfast in silence, it is difficult to imagine her in such a post.<br>Even still, by the time the sun has fully risen, she will have returned to Yuehai Pavilion overlooking Yujing Terrace, to continue to fulfill her contract.<br>A contract that she signed three thousand years ago with Rex Lapis.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "감우는 칠성 중 어느 한 명의 비서가 아니라 「리월 칠성」 전체의 비서다.<br>조용하고 부드러운 그녀의 외면 아래엔 반석과 같은 끈기가 있다.<br>선인을 통솔하던 암왕제군은 그 사실을 진작부터 알고 있었다.<br>감우는 아주 오래전 「리월 칠성」이 리월에 처음 나타났을 때부터 그들의 비서였다.<br>이후 여러 해 동안 리월 칠성은 계속 바뀌었지만, 감우는 언제나 그들 곁을 지켰다.<br>이는 즉, 그동안 산더미처럼 쌓인 각 부서의 각종 업무가 모두 그녀에게 쏟아졌단 말과 같다.<br>하지만 7배, 100배, 1,000배의 업무량이 쏟아지는데도, 그녀의 책임감은 처음과 같이 조금도 달라지지 않았다.<br>누군가 그녀의 원동력이 대체 무엇인지 알아내려고 했지만, 돌아온 대답은 질문과 그다지 부합하지 않았다.<br>「제가 한 일은 제군께서 하신 일에 비하면… 아직 한참 부족해요」",
+                "Title": "Character Story 1",
+                "Content": "Ganyu is not the secretary of any one leader in the Liyue Qixing but is instead the general secretary for the entire organization. Under her gentle exterior, Ganyu is as persevering as stone itself. This was something that Rex Lapis, the leader of the adepti, noticed very early on. Thus when the Liyue Qixing first emerged ages ago, Ganyu was their secretary. Through the years and the changes in the Qixing's roster, Ganyu has remained by their side as a constant. This has also meant that the mountainous piles of paperwork from the various departments and bureaus in Liyue have fallen upon Ganyu's shoulders. But though her workload has increased seven, a hundred, or even a thousandfold, her sense of responsibility has never wavered. Someone once queried as to the source of her motivation and received an answer that was not quite congruous with the question. \"What I've done... is nothing compared to what Rex Lapis has accomplished.\"",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "「제 일은, 리월의 수많은 생명을 위해 최대의 행복을 제공하는 거예요.」<br>감우는 대부분의 상황에서 아주 신뢰할 수 있는 비서다.<br>이 엄청난 업무량을 그녀보다 더 잘 처리할 수 있는 사람은 아마 없을 거다. 게다가 그녀는 리월의 모든 것에 대해 그녀만의 날카로운 견해를 가지고 있다.<br>하지만 감우의 신뢰도는 「대부분의 상황」에서만 유지된다.<br>그녀는 중요한 일이면 일일수록 완벽하게 해내기 위해 더 긴장하게 되고, 엄청난 심리적 압박 속에서 서두르다가 실수를 하곤 한다.<br>예를 들어, 「칠성 청신의례」는 리월의 가장 중요한 의식 중 하나인데, 감우는 한번 이 의식에 3분이나 지각한 적이 있다. 그녀는 수많은 사람들의 눈빛 속에서 겨우 인파를 뚫고 참석할 수 있었다.<br>감우는 얼굴을 붉히고 우물쭈물하며 이유를 말하지 못하고 그저 마음속으로 「암왕제군」에게 수천 번 사과했다.<br>감우와 늘 함께 지내 온 동료들은 이번 실수에 분명 무슨 이유가 있을 거라고 생각했다.<br>친하지 않은 사람들은 제군이 아무 말씀 없는 걸 보곤 별다른 말을 하지 않았다.<br>그녀와 개인적인 친분이 있는 사람들은 조용히 그녀를 걱정하며 업무량을 조절해야 하는 건 아닌지, 아니면 단기 휴가라도 가져야 하는 건 아닌지 물었다. 하지만 감우는 고개를 저으며 거절했다.<br>「작년 의례 때랑 다른 옷차림을 하려면 올해엔 뭘 입는 게 좋을까? 이것 때문에 2시간을 날려 버렸어….」<br>이런 이유를 감우는 절대로! 입 밖으로 꺼낼 수 없다",
+                "Title": "Character Story 2",
+                "Content": "\"I work for the well-being of all living things in Liyue.\"<br>Under almost all circumstances, Ganyu is a very trustworthy secretary.<br>It is hard to imagine anyone outperforming her in the face of such an enormous workload, especially given her unique and penetrating insights into all of Liyue's matters.<br>Nevertheless, her reliability can only be guaranteed under \"almost all circumstances.\"<br>The more important the matter, the more Ganyu strives for perfection, and the more nervous she becomes. Under pressure, her nervousness does result in the occasional error.<br>One such incident occurred during the Rite of Descension, without doubt the most important annual event in Liyue's calendar.<br>Ganyu was three minutes late for the Rite and had to squeeze through the crowd in full view of all.<br>Later on, with a face as red as a tomato, she stammered her way through an unconvincing explanation, all the while apologizing profusely to Rex Lapis in her heart.<br>Her colleagues guessed that there must be some reason for the mistake.<br>Those who did not know her well saw that Rex Lapis did not mind, and thus paid the incident no attention.<br>Those closer to her worried in private, and asked if she needed a workload adjustment or a short vacation, but Ganyu refused.<br>\"I spent two hours making sure that I wasn't wearing anything too similar to last year's Rite...\"<br>Needless to say, Ganyu was not about to admit to this being the real reason for her tardiness!",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "천년은 얼마나 긴 시간일까?<br>적화주에 만개한 유리백합이 홍수에 휩쓸려 자취를 감추고, 귀리 평원의 북적이던 마을이 전쟁 후 허물어진 폐허로 남게 될 만큼 긴 시간이다.<br>천년은 얼마나 짧은 시간일까?<br>감우에게 있어선 눈 깜짝할 새에 불과하다.<br>인간이 상상할 수 없을 정도로 긴 시간 동안, 감우는 줄곧 옥경대에 앉아 여러 일을 처리했다.<br>직접 누각 한 채 한 채의 완공을 기록했고, 모든 산업의 번영을 목격했다.<br>감우에게 시간의 흐름을 객관적으로 느낄 수 있는 지표는 백지에 적힌 점점 늘어나는 방대한 숫자와, 내용을 구분하기 위해서 더 많은 색을 써야만 하는 표였다.<br>시간은 감우의 마음을 거의 바꾸지 못했다. 그녀의 마음은 계속해서 「인간」과 「신수」 사이를 갈등했다.<br>한편으로 기린인 그녀는 인간 세상의 수많은 분쟁을 이해할 수 없었다.<br>그리고 또 한편으론, 몸속에 흐르는 인간의 피가 계속해서 그녀에게 인간 사회의 일원이 될 수 있다는 희망을 속삭였다",
+                "Title": "Character Story 3",
+                "Content": "How long is a thousand years?<br>Long enough for the Glaze Lilies that once teemed throughout Dihua Marsh to be wiped out by floodwaters, and long enough for the thriving settlement that sprung up upon Guili Plains to come to ruin in war.<br>How short is a thousand years?<br>To Ganyu, it has felt shorter than the blink of an eye.<br>Throughout a passage of time unimaginable to mortals, Ganyu has been working on all manner of things at Yujing Terrace.<br>She recorded the raising and demolishing of every building, and witnessed the rise to prosperity of every industry.<br>Ganyu's sense of objectivity towards the passage of time comes from the endless reams of data she must trawl through, and from the ever-increasing number of colors she finds that she needs to categorize it all.<br>All this time, her mindset has never changed — she constantly wavers between her human and adeptus halves.<br>On one hand, Ganyu the qilin finds it difficult to comprehend mortal squabbles.<br>But on the other hand, her human blood reminds her always to hold out hope that she might someday be able to fit in.",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캐릭터 스토리4",
-                "Content": "감우는 업무 범위를 벗어나면 남들과 본질적으로 다른 점을 쉽게 드러낸다.<br>그녀는 낮잠을 자는 습관이 있다. 몸속에 아주 정교한 시계라도 장착된 듯 점심시간이 되면 상황과 장소에 상관없이 몸을 웅크리기만 하면 바로 잠에 빠진다. 츄츄족이 그녀 옆에 모여서 시끄럽게 춤을 춰도 그녀는 절대 깨어나지 않는다.<br>처음에 이런 습관은 「리월 칠성」 사이에서만 떠도는 우스갯소리에 불과했다.<br>그런데 어느 날, 「천선성」을 모시고 밖에서 점심을 먹으러 간 감우는 밥을 배불리 먹고는 길가의 건초 더미에 들어가더니 이내 잠들어버렸다. 건초 더미가 적화주로 옮겨지고 화물차의 짐을 내릴 때가 되어서야 감우는 머리를 땅에 부딪혀 깨어났다.<br>이 왕복 3시간 동안 어디에서도 감우를 찾을 수 없었던 「천선성」은 감우가 인사도 하지 않고 떠났을 리 없다는 걸 알았기에 하마터면 실종 신고를 할 뻔하기도 했다.<br>그때부터 감우는 「앞으로는 안전한 곳에서만 낮잠을 자야 한다」라는 경고에 조금 억울한 마음으로 대답했다:<br>「리월은 어느 곳이든… 안전하지 않나요?」<br>감우가 이런 행동을 한 원인은 아마 신수의 피가 섞여 사물에 대한 인지가 인간과는 많이 달라서 일지도 모른다",
+                "Title": "Character Story 4",
+                "Content": "Outside the confines of her work, Ganyu very quickly shows how different she is from most other people.<br>She has a habit of taking afternoon naps and has a shockingly accurate internal clock. When lunch hour arrives, no matter where she is, she will simply curl up into a ball and fall asleep on the spot. Even the raucous dancing of hilichurls will fail to wake her.<br>These habits were at first just a running joke within the Liyue Qixing.<br>But once, after accompanying the then-Tianxuan to lunch outside the city, a well-fed Ganyu simply crawled into the nearest roadside haystack. She ended up being transported all the way to Dihua Marsh, awakening only after bumping her head during the unloading.<br>Unable to find Ganyu anywhere over the subsequent three hours, and knowing that she would not depart unannounced, the Tianxuan almost filed a missing person report.<br>After receiving a stern admonishment to \"only take afternoon naps where it's safe,\" Ganyu retorted:<br>\"Well... isn't everywhere in Liyue safe?\"<br>Perhaps, with the mixture of human and illuminated beast blood flowing through her veins, Ganyu's understanding of the world's affairs is a little different to that of most humans.",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캐릭터 스토리5",
-                "Content": "리월항에서 감우가 신수 「기린」의 혈통이라는 사실을 아는 자는 극히 드물다.<br>비운 언덕을 지날 때 이 사실을 모르는 사람이 긴 머리칼 사이로 튀어나온 게 뭐냐고 물으면, 그녀는 집안 대대로 내려오는 머리 장식이라고 거짓말을 한다.<br>「만약 사람들이 진실을 알게 되면 나와 더 멀어질 거야….」<br>사실 사람들과 가깝게 지낸 적은 없지만, 감우에게 있어 멀어진다는 것은 결코 좋은 일이 아니었다.<br>물론, 더 큰 이유는 사람들에게 「이건 기린의 뿔이에요」라고 알려주면, 분명 호기심에 뿔을 만지려는 사람이 있을 것이기 때문이다.<br>——뿔이라는 건 심리적으로든 생리적으로든 감각을 느낄 수 있는 기관이다.<br>이 외에도 감우가 숨기고 있는 비밀이 하나 더 있는데, 바로 「체형을 유지해야 한다」는 것이다.<br>기린 일족은 엄격한 채식주의지만 리월 요리는 천하의 미식이 집대성된 지라, 설령 채식 요리라도 식욕을 억제할 수 없게 만들어 버린다.<br>그래서 도시 생활에 익숙해진 감우는 자신의 체중과 체형을 매우 신경 쓴다.<br>자기도 모르게 맛있는 음식에 홀려버려도 먹는 양을 엄격히 통제해야 한다는 것은——감우에게 있어 드래곤 스파인에서 화염꽃을 발견하는 것만큼 어려웠다.<br>하지만 감우는 결코 도중에 포기하지는 않는다.<br>그녀는 수천 년 전 마신 전쟁에서 공처럼 뚱뚱한 몸으로 괴수의 식도를 막아버려 상대를 가볍게 진압한 적이 있다.<br>감우는 이런 부끄러운 과거를 다시는 마주하고 싶지 않다고 마음먹었다",
+                "Title": "Character Story 5",
+                "Content": "Ganyu's qilin heritage is little-known in Liyue Harbor.<br>Whenever she is asked by someone walking along Feiyun Slope as to the obvious protrusions in her hair, she says that they are ornamental heirlooms.<br>\"If I told them the truth, they would distance themselves from me...\"<br>Despite never having been on particularly close terms with Liyue's citizens in the first place, Ganyu would still not consider distancing to be a good thing.<br>Her more important reason for hiding the truth is to prevent curious onlookers from touching her qilin horns.<br>After all, a qilin's horns are a sensitive part of their body, both physically and mentally speaking.<br>Another secret that Ganyu is anxious to keep hidden is the fact that she is watching her physique.<br>The qilin are strict vegetarians, but Liyue is a veritable powerhouse of gastronomical delights, one in which even vegetarians struggle to control their appetites.<br>Ganyu, who has grown accustomed to city life, is thus very vigilant in matters concerning her weight and physique.<br>Whenever she finds herself being drawn towards some delicious dish, she will attempt to reassert her self-control. For Ganyu, the difficulty of such a challenge is second only to finding a Flaming Flower atop Dragonspine.<br>But she is not one to give up half-way through the ascent.<br>During the Archon War, she once choked a giant monster to death with ease after getting lodged in its throat when it tried to eat her, said monster having fatally underestimated quite how wide her waistline was.<br>For Ganyu, avoiding any similarly embarrassing episodes in the future is an absolute must.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "옥경대 식물지",
-                "Content": "옥경대에서 흔히 볼 수 있는 식물의 형태와 특징, 습성을 기록한 책자. 수려한 글씨는 감우 본인이 직접 쓴 것이다.<br>분류가 명확하고 내용이 간결하고 상세하며, 심지어 유리백합을 키울 때 주의할 점이나 예상꽃의 접목 방법 같은 시중에서 보기 힘든 까다로운 내용까지 정리되어 있다.<br>그 가독성과 전문성은 정식 간행물로 낸다 해도 전혀 손색이 없다.<br>위에 말한 것들은 책자를 앞에서 뒤로 읽어봤을 때 느낄 수 있는 감상이다.<br>그러나 만약 뒤에서부터 앞으로 본다면 어안이 벙벙해질 것이다.<br>책자의 마지막 몇 페이지에는 엄청난 양의 지우고 고친 흔적이 까맣게 남아있기 때문이다.<br>인내심을 가지고 자세히 읽다 보면, 원래는 각종 채소의 재배 방법이 적혀 있었다는 것을 겨우 알아볼 수 있다.<br>「만약 직접 채소를 가꾸면 분명 식욕을 조절하기 더 힘들어질 거야.」<br>감우는 주먹을 꽉 쥐고 애써 참으며 힘들게 얻어 낸 성과를 전부 지워 버렸다.<br>그러나 시간이 지나고, 칼로리 섭취가 부족해 배고픈 배를 부여잡고 꽃에 물을 주러 간 감우는 예상꽃 더미에 머리를 처박곤 '이건 달콤달콤꽃이야'라는 상상으로 스스로를 위로했다.<br>그리고 어느새 낮잠에 빠진 그녀는 산이 온통 달콤달콤꽃으로 가득해진 꿈을 꿨다",
+                "Title": "The Flora of Yujing Terrace",
+                "Content": "Handwritten notes detail the morphological features and behaviors of the plants in Yujing Terrace, with each beautiful stroke penned by Ganyu's own hand.<br>The notes are succinct, comprehensive, and well-categorized, and even offer some insights that one would be hard-pressed to find elsewhere on the market.<br>These include pointers on caring for Glaze Lilies and methods for grafting Silk Flowers.<br>In readability and scientific accessibility, they come close to the standard of official publications.<br>Or rather, this is the experience if one starts reading from the front.<br>Skip to near the end, however, and one may well be left dumbfounded.<br>The final few pages are a shocking rash of black ink and frantically scribbled-out text.<br>Reading patiently and painstakingly between the lines, one might just discover that these notes were, at one time, various methods for vegetable cultivation.<br>\"But if I learn to grow vegetables, I'll be even less able to control my appetite.\"<br>Her hands balling into fists, it was with much difficulty that Ganyu erased the results of her research.<br>Later, whilst watering the plants on an empty stomach, Ganyu found herself plunging her head into a thicket of Silk Flowers, fantasizing that they were Sweet Flowers in an effort to comfort herself.<br>Many more fantasy Sweet Flowers followed shortly afterward during her afternoon nap...",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "신의 눈",
-                "Content": "기린은 신수 중에서도 가장 자애롭고, 반드시 이슬만 마시고 잘 익은 벼만 먹는다.<br>살아있는 벌레를 밟지 않고 풀을 꺾지 않으며, 무리 짓지 않고 여행을 하지 않는다. 또한, 그들은 계략에 빠지지 않으며, 차분하고 질서 있는 아주 온화하고 우아한 일족이다.<br>그러나 바다의 괴수가 날뛰고 발밑의 대지가 위기에 처하자 삶 속에서 평화는 사라졌다.<br>감우는 3천 년 전, 바위 신 모락스의 부름에 응해 마신 전쟁에서 그의 조력자가 되었다.<br>전쟁이 끝난 후, 그녀는 리월에 남아 사람들이 더 완벽한 도시를 건설 할 수 있도록 돕기로 했다.<br>감우는 의연하게 초대 리월 칠성을 보좌하는 일을 맡아 그들의 비서가 되었다.<br>그녀가 이러한 결정을 내린 순간, 허리춤에 「신의 눈」이 나타났고 그녀는 육체를 초월하는, 세계와 공명할 수 있는 힘을 갖게 되었다.<br>그 순간 감우의 마음속은 잔잔한 안정감으로 가득해졌다.<br>아무리 강해진다 하더라도 「신의 눈」의 힘을 이용하는 일은 없을 거다. 그녀에게 있어 「신의 눈」은 리월을 지키기 위한 마지막 수단이기 때문이다.<br>신수와 인간의 피가 섞인 그녀는 두 종족을 잇는 다리가 되기로 결심했다. 그리고 「신의 눈」은 그녀의 새로운 책임에 대한 새로운 '증거'이다",
+                "Title": "Vision",
+                "Content": "Qilin are paragons of benevolence among the adepti, drinking only freshwater and eating only plants. Flies they will not hurt, and a bruised reed they will not break. They do not travel abroad, do not gather in herds, and no trap will hold them. They are leisurely yet composed, active but reserved — a gentle and elegant race. Yet when a wicked beast from the sea arose and threatened the land beneath their feet, that peaceful life ceased to be an option. Three thousand years ago, Ganyu answered the call of Morax the God of Geo, aiding him in the Archon Wars. And when the war was over, she chose to stay in Liyue and help the humans build a better polity there. The first Liyue Qixing would need support, and she took this task up as a matter of course, becoming their secretary. The moment she made that decision, a Vision appeared at her hip, granting her power to resonate with the world to a degree beyond her natural abilities. Whether she would grow strong enough to no longer need it, or whether she would use it as a last resort in Liyue's defense... Regardless, she chose to serve as the bridge between adepti and humans. Her Vision, then, was proof and witness of her new duty.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "첫 만남…",
-                "Content": "알겠습니다. 파견 근무의 「계약」을 완성했으니 한 번 보세요. 오늘부터 당신을 위해… 어… 아! 서명을 안 했다고요? 잠시만요. 음… 이름은 감, 감우… 휴, 다 됐습니다. 그래서 구체적인 업무는 뭐죠?",
+                "Title": "Hello",
+                "Content": "Copy that! Here is a draft Service Agreement for your review and consideration. Effective immediately, if all is in order... Ah! Wait a sec, wait a sec, I forgot to sign it... Gan... Yu... There. Right. Now... What was it you needed me to do for you exactly?",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 느슨함",
-                "Content": "편안한 분위기… 마음에 들어요",
+                "Title": "Chat: Relaxed",
+                "Content": "It's so nice to de-stress.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 경청",
-                "Content": "초원에 엎드리면 대지의 심장 소리를 들을 수 있어요",
+                "Title": "Chat: Attentive",
+                "Content": "If you lie on the grass, you can feel the heartbeat of the world.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 초조함",
-                "Content": "일…일을 아직 다 못 끝냈는데… 정말 미리 휴식해도 되는 걸까요?",
+                "Title": "Chat: Anxious",
+                "Content": "Should we really be off work this early? There is still a lot left to do...",
                 "Tips": []
             },
             {
-                "Title": "비가 올 때 · 걱정",
-                "Content": "비운상회에서 기르는 예상꽃은 충분한 비가 필요해요. 음… 하지만 화물을 운송하는 사람들은 비가 그친 후 진흙탕이 된 산길을 싫어하죠…",
+                "Title": "When It Rains: Worries",
+                "Content": "Oh good! I was just thinking that the Silk Flowers at the Feiyun Commerce Guild needed watering. The transport co-ordinators will probably moan about the muddy mountain roads again, though...",
                 "Tips": []
             },
             {
-                "Title": "비가 올 때 · 빗소리 듣기",
-                "Content": "정원에서 빗소리를 듣는 건 참 좋지만, 너무 사치에요",
+                "Title": "When It Rains: Listening to the Rain",
+                "Content": "It is something of a luxury, but I love listening to the rain from the courtyard.",
                 "Tips": []
             },
             {
-                "Title": "비가 그친 후…",
-                "Content": "네? 날이 갰다고요? 언제…",
+                "Title": "After the Rain",
+                "Content": "Oh, the sun's out. When did that happen?",
                 "Tips": []
             },
             {
-                "Title": "햇살이 좋을 때…",
-                "Content": "음, 기분 좋은 공기네요",
+                "Title": "When the Sun Is Out",
+                "Content": "Ah, the air is just right.",
                 "Tips": []
             },
             {
-                "Title": "바람이 불 때…",
-                "Content": "아, 유리백합 향기는 정말 좋네요…",
+                "Title": "When It's Windy",
+                "Content": "Ah, I love the smell of Glaze Lilies.",
                 "Tips": []
             },
             {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침입니다. 어… 제 머리에 헝클어진 곳이라도 있나요? 제 머리 장식을… 그렇게 빤히 보지 말아 주세요",
+                "Title": "Good Morning",
+                "Content": "Morning! What's wrong, is there something stuck in my hair? ...Oh. Please don't stare at my h—hairpiece.",
                 "Tips": []
             },
             {
-                "Title": "점심 인사…",
-                "Content": "아… 낮잠이 필요해요. 별다른 일이 없다면… 전 먼저 가볼게요",
+                "Title": "Good Afternoon",
+                "Content": "*yawn* Ugh... I need a nap. If there aren't any urgent matters, I'll excuse myself.",
                 "Tips": []
             },
             {
-                "Title": "저녁 인사…",
-                "Content": "수많은 등불이 눈앞에 펼쳐져 있네요. 사람들의 생활은 대체 어떤 모습일까요… 네? 야시장에 함께 가자고요? 아… 죄, 죄송해요. 전 안 갈래요",
+                "Title": "Good Evening",
+                "Content": "Look how brightly lit the city is at night! Amazing. I wonder what it's like for all the people down there... Hmm? Umm... No thanks, I think I'll pass on the night market. Sorry...",
                 "Tips": []
             },
             {
-                "Title": "굿나잇…",
-                "Content": "제군이 당신을 지켜주시길, 편안하고 달콤한 꿈 꾸세요",
+                "Title": "Good Night",
+                "Content": "May Rex Lapis watch over you. May your dreams be peaceful and sweet.",
                 "Tips": []
             },
             {
-                "Title": "감우 자신에 대해…",
-                "Content": "제 일은 제군과의 「계약」에 따라, 리월의 많은 생명을 위해 최고의 복지를 강구하는 것이죠",
+                "Title": "About Ganyu",
+                "Content": "My job is to honor my contract with Rex Lapis by looking out for the interests of all living things in Liyue.",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 업무",
-                "Content": "오늘의 업무는 진작 다 마쳤어요. 추,추가 근무요? …알겠습니다. 최선을 다해 완료할게요",
+                "Title": "About Us: Work",
+                "Content": "I finished all my assignments early today. ...O—Overtime? I understand. I'll get right on the case.",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 부탁",
-                "Content": "인간에 대한 이야기를 더 많이 알고 싶어요… 특히, 당신이 그들에 대해 어떻게 평가하는지 알고 싶어요. 왜냐면 당신은 티바트 대륙의 평범한 사람들과는 다르니까요. 저도 그렇고요… 부디 저에게 전부 알려주세요",
+                "Title": "About Us: Requests",
+                "Content": "I want to understand more about humans... And I especially wish to hear what you think of them. Why, you ask? Because you're... you're a bit different from most people in Teyvat, just as I am... Please, tell me what you think.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "우리에 대해 · 평가",
-                "Content": "음… 전, 당신이 제 업무에 대해 어떻게 평가하는지 알고 싶어요. …일반 보물상자의 레벨인가요 아니면 화려한 보물상자의 레벨인가요? 괘, 괜찮아요. 받아들일 수 있어요",
+                "Title": "About Us: Evaluation",
+                "Content": "Um, so, yeah, uh, I was, uh... I was wondering what your opinion is on my work so far? Would you say I'm... more of a Common Chest or more of a Luxurious Chest? I—It's fine. I—I can, uh... I can take it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "「모든 권력에는 책임이 따른다」고 하죠. 널리 고금을 볼 수 있는 시야를 지녔지만, 어쩔 수 없이 자신의 삶을 포기하신 제군이야말로 리월에서 가장 피곤한 사람이겠죠. 그에 비해 단순히 평범한 「신의 눈」을 지녀 평범한 책임만 지면 되는 전, 훨씬 편하죠",
+                "Title": "About the Vision",
+                "Content": "\"With authority over a thousand comes responsibility to a thousand.\" Rex Lapis knows the meaning of hardship better than anyone else in Liyue — he has seen everything that has happened from ancient times to the present day, and yet he was forced to give up his entire life. Compared to him, I'm just an everyday Vision holder with everyday responsibilities. I can't complain about my workload.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "「모든 상회가 운집하고 배들이 끝없이 드나들며, 온갖 화물이 들고나고 온 바다를 두루 품네」 사람들은 이렇게 리월을 칭송하죠. 하지만 이런 장관이 있기까지, 수많은 사람의 노력이 있었습니다. 전 이 영광에 걸맞는 마음가짐으로 업무에 임하고 있어요.",
+                "Title": "Something to Share",
+                "Content": "\"Where merchants flock and all ships dock, and over the oceans flows its stock.\" People say this in praise of Liyue's prosperity. But a city only becomes this successful through everyone playing their part diligently. That's the attitude I take to my work — I want to be worthy of what we enjoy here.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일 · 이름",
-                "Content": "리월에서 사는 모든 강아지에게 이름을 지어줬어요. 어떤 강아지는 다른 이름으로 불러도 반응을 보입니다. 정말 대단하죠. 누군가 갑자기 절 「고설」이라고 부른다면 전 반응하지 못할 거예요",
+                "Title": "Interesting Facts: Name",
+                "Content": "I've named every single doggie living in Liyue. But they're so funny. Some of them still respond even when you call them the completely wrong name. How fascinating is that? Like, if people were to call me \"Bantu,\" how am I supposed to know they're talking to me? No way would I respond.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일 · 청심",
-                "Content": "청심화 꽃잎은 맛있어요… 매우 맛있다고 할 수 있죠. 너무 맛있어서 차마 옥경대에 심질 못하고 있어요. 혹시라도 못 참고… 에? 엄청… 쓰다고요? 하지만 청심화는 원래 그런 맛이잖아요",
+                "Title": "Interesting Facts: Qingxin",
+                "Content": "Qingxin flower petals are pretty tasty. Incredibly tasty, actually. The only reason I don't plant any at Yujing Terrace is because they taste so good that I worry I wouldn't be able to control myself... Huh? Bitter? Yes, they are... Isn't that what they're supposed to taste like?",
                 "Tips": []
             },
             {
-                "Title": "모락스에 대해 · 신뢰",
-                "Content": "전 제군을 절대적으로 신뢰합니다. 그때 제군이 계셨기에 우리는 마물과 바다의 괴수를 처치하고 이곳의 평화를 지킬 수 있었죠. 제군이 모두를 지키던 모습, 천 년이 넘는 우정을 전 잊지 못할 겁니다",
+                "Title": "About Morax: Trust",
+                "Content": "I have absolute faith in Rex Lapis. It was only through his leadership that we were able to repel the monsters and subdue the sea creatures, and thus protect the peace of Liyue. The sight of him protecting the masses, and the memory of our centuries of camaraderie... I shall never forget it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "모락스에 대해 · 추종",
-                "Content": "제군의 결단은 항상 리월의 수많은 생명에게 큰 복을 가져다줬죠. 그런 점에서 전 그분을 무척 존경해요. 그렇게 되고 싶기도 하고… 하지만 때론 제군의 발걸음을 좇으려고 할수록 긴장해서 더 실수를 하더라고요…",
+                "Title": "About Morax: Follower",
+                "Content": "All of Rex Lapis' decisions prioritize the welfare of all life in Liyue. That's what I admire about him the most. I want to live up to the same standard... but it seems that the harder I try to follow in his footsteps, the more overwhelmed I get and the more mistakes I make...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "응광에 대해…",
-                "Content": "「천권」을 역임하면 리월의 고대 율법을 해석하고 보충하게 되죠. 그중에서도 현재 「천권」이신 응광님의 처리 효율은 아무도 따라잡을 수 없죠. 다만 효율과 효과를 우선으로 추구하는 그녀의 태도는 종종 지적을 당하곤 하죠. 트집을 잡는 게 포용보다 훨씬 쉬우니까요",
+                "Title": "About Ningguang",
+                "Content": "Each Tianquan adds their own interpretation and amendments to the founding laws of Liyue. The current one, Ningguang, does it with unmatched efficiency, but that efficacious manner of hers draws a great deal of criticism. I suppose it is always simpler to criticize than to tolerate.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "각청에 대해 · 서먹함",
-                "Content": "전 그녀가 제군을 대하는 태도를 받아들일 수 없어요. 하지만… 제군께선 「감우, 이게 지금 리월에 필요한 사람이야」라고 말씀하셨죠. 제가 너무 어리석었어요. 제군의 말의 속뜻을 이해하려면 더 많은 일을 경험해 봐야겠죠",
+                "Title": "About Keqing: Estrangement",
+                "Content": "I cannot stand her disrespectful attitude towards Rex Lapis! But he says to me, \"Ganyu, this is just the kind of person Liyue needs in this day and age.\" I guess I'm not smart enough, because I simply do not understand what he means by that. I think I need more life experience to become wise enough to comprehend his words.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "각청에 대해 · 관점 변화",
-                "Content": "최근 그녀가 먼저 저에게 찾아와 벽수상로를 수리하는 방안을 논의하기 시작했어요. 게다가 제게 제군이라면 어떻게 했을지 물어봤어요. 그녀가 계속해서 상황을 분석하고 해결책을 생각해내는 모습을 보고… 조금이나마 그녀를 이해할 수 있게 됐어요",
+                "Title": "About Keqing: Changing Perspective",
+                "Content": "She came to me recently to discuss the reopening of the Bishui trade route. She even asked me what Rex Lapis would do if it were him. Admittedly, what we came up with was not quite on par with what he would have chosen. But... seeing the way she kept starting her plan from scratch over and over again, I think I started to understand her a little bit.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "행추에 대해…",
-                "Content": "비운상회의 그 푸른 옷의 소년, 그는 그의 부친과 형처럼 직물 경영에 크게 신경 쓰는 것 같지는 않아요. 아마 그에겐 더욱 중요한 일이 있는 거겠죠. 물론… 제 추측이지만…",
+                "Title": "About Xingqiu",
+                "Content": "You mean the boy in the blue jacket from the Feiyun Commerce Guild? He's nothing like his father and brother, doesn't seem to care about the textile business at all. Seems it's because as far as he's concerned, there are more important things for him to be doing. Of course, I'm merely speculating...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "향릉에 대해…",
-                "Content": "향릉은 엄청 유명해요! 하지만… 전 「만민당」 근처엔 못 가겠어요…. 그냥… 하, 못 가겠다니까요. 조, 좋아요. 비밀도 아니니 말할게요. 그곳엔 맛있는 음식 냄새로 가득하죠. 홀린 듯이 음식을 주문해 버리면 채소 요리도… 하… 절제할 수 없게 돼요. 그렇게 되면…",
+                "Title": "About Xiangling",
+                "Content": "Xiangling is a celebrity! Um, but... I try to avoid her restaurant. Just... because. No reason. ...Okay, fine. It's not a big secret anyway. It's because you can smell her cooking all the way from the other end of the street. And once you get a whiff, I mean, that's it. You're gone. Next thing you know, you're ordering your second, maybe third round... You just can't control it. Even though I only eat the vegetarian dishes, I don't know what it is. But that is not a road I want to go down again... Not after...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "북두에 대해…",
-                "Content": "최근 옥경대에서 남십자함대에 대한 불평이 끊이질 않고 있습니다. 하지만 제 생각엔 북두 함장이 리월을 위해 세운 공은 유언비어를 날조하는 놈들보다 훨씬… 이런, 제가 말실수를 했네요",
+                "Title": "About Beidou",
+                "Content": "Recently, everyone in Yujing Terrace has been saying nasty things about The Crux Fleet. But in my personal opinion, Beidou's contribution to Liyue Harbor goes far beyond what those miserable, rumor-loving heathens could even contemplate! ...Oops! I'm sorry, I... I'm not quite sure how that one slipped out...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "요요에 대해…",
-                "Content": "요요… 전 총무부에서 아는 사람의 부탁을 받고, 그녀가 배에 오르지 못하도록 그녀를 돌봤어요. 총무부의 업무 범위요? 어… 음, 글쎄요",
+                "Title": "About Yaoyao",
+                "Content": "Yaoyao... Someone I know at the Ministry of Civil Affairs tasked me with keeping an eye on her in the city, making sure she doesn't try and sneak aboard The Crux... Oh, you want to know what the Ministry of Civil Affairs does? ...Who knows, am I right!? Heh... Who knows what they do? ...Not me...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "소에 대해…",
-                "Content": "그는 줄곧 인간과 거리를 유지해왔어요. 본인의 성격 때문이겠죠… 그를 충분히 이해할 수 있지만, 그에게 「접근」을 할 수는 없어요. 그와 함께 「계약」을 이행하는 동료가 없어졌으니…",
+                "Title": "About Xiao",
+                "Content": "He seems like a bit of an outsider, socially. Probably just his personality... I can understand that, to be honest, but I'm not really about to try and get close to him. I mean... all the people he's ever agreed to team up with are no longer with us...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "연비에 대해…",
-                "Content": "연비요…? 그녀는 세상 물정 모르는 어린 소녀였을 때부터 제게 계약을 지키며 행복하게 살아야 한다고 말했어요. 지금은 아주 훌륭히 자라 리월의 유명인이 되었죠.<br>법률 고문이 하는 일은 아주 복잡하지만, 그녀가 늘 아무 걱정 없어 보여서 저도 안심돼요",
+                "Title": "About Yanfei",
+                "Content": "Ah, Yanfei... Even back when she was an innocent little girl, she would tell me that \"you have to keep your promises to live a happy life.\" Now, she's grown up to be a beautiful, graceful, and highly successful young woman.<br>Although the work of a legal adviser is complicated, she always seems so carefree. This puts my mind at ease.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "신학에 대해…",
-                "Content": "그녀를 결코 잘 아는 편은 아니에요. 류운진군이 그녀에 대해 말하는 것만 몇 번 들었는데, 성격이 사납다고 해요. 성질을 억누르지 못하면 쉽게 주변을 파괴한다더라구요. 음… 너무 한가해서 그런 거 아닐까요? 제… 제가 일을 소개해줘야 하려나요?",
+                "Title": "About Shenhe",
+                "Content": "I actually don't know her all that well — I've only heard bits and pieces from Cloud Retainer. From what I've heard, she can be quite ferocious. Whenever her temper gets the better of her, she is likely to start obliterating her surroundings. I wonder if maybe she's just... bored. Should... Should I recommend some work to keep her occupied?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "야란에 대해…",
-                "Content": "야란 씨가 일 년 중 근 7할 정도 결근 상태이긴 하지만, 응광 님이 그분에게 그런 특권을 준 데엔 그럴 만한 이유가 있을 거예요. 물론, 제가 알아야 할 일이 아니라 구체적인 건 잘 모르겠네요. 하지만 전에 월해정으로 돌아가는 길에 야란 씨가 사람들과 담소 나누고 차 마시면서 아침 식사를 하고 있는 걸 본 적이 있어요. 그걸 보니까… 어쩐지 좀 부러웠어요",
+                "Title": "About Yelan",
+                "Content": "Even though Ms. Yelan is absent from work for the majority of the year, I'm sure Lady Ningguang must have her reasons for making exceptions for her. Of course, it wouldn't be my place to ask, so I don't know the details of their arrangement. I remember seeing her one day on my way back to Yuehai Pavilion, she was having breakfast with a group of people — they were all talking and laughing, eating, drinking tea... I must admit, I found myself feeling a little envious in that moment.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "한운에 대해…",
-                "Content": "류운진군… 아, 아니, 한운 님과 얼마 전에 같이 쇼핑하러 갔었는데, 노점을 지날 때마다 멈춰 서서 물건을 하나하나 꼼꼼히 살펴보시더군요. 식사를 할 때 쯤엔 이미 해가 진 뒤였구요. 그러다 문득 예전에 산속에서 수행하던 시절이 떠올랐어요. 그때도 지금처럼 시간이 참 빠르게 지나가곤 했는데…",
+                "Title": "About Xianyun",
+                "Content": "Cloud Retainer... Oh, I mean, Ms. Xianyun — we went shopping together a while back, but we ended up stopping at every single stall, and she wanted to inspect every item they sold before we could leave. When we finally remembered to get something to eat, it was already dark out. It really reminded me of the time I used to spend training in the mountains with her... Back then, time also seemed to pass in the blink of an eye...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "감우에 대해 알기 · 첫 번째",
-                "Content": "임시적인 업무요? 아, 구체적으로 말씀하실 필요 없어요. 요구 사항을 적어서 여기에 놓아주세요",
+                "Title": "More About Ganyu: I",
+                "Content": "You have a last-minute job for me? Okay, uh... Sorry, please don't try and explain it all verbally... Write it down, leave a note here. I'll get to it as soon as possible.",
                 "Tips": []
             },
             {
-                "Title": "감우에 대해 알기 · 두 번째",
-                "Content": "「감우에 대해 더 많이 알고 싶어」… 이, 이건 무슨 일에 필요한 거죠? 저, 전 이런 걸 처리해본 적이 없어서… 작년 연말의 업무 보고서를 외우면 될까요? 아, 안 되는군요",
+                "Title": "More About Ganyu: II",
+                "Content": "Let's see... \"I want to understand Ganyu better...\" Wh—What sort of request is that!? I've never done this before... Um, um, um... Okay... I can, ah... run you through my annual review from last year? That should bring you up to speed on me... No good? Oh, okay then...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "감우에 대해 알기 · 세 번째",
-                "Content": "생각해봤는데… 「업무」라면, 부끄러워할 필요 없겠죠. 저에 대해 알고 싶다면, 이 머리 장식부터… 사실 이건 뿔이에요. 제 몸에는 신수 「기린」의 피가 흐르죠. 음… 이해되셨으면 이 비밀 유지 계약서에 서명해 주세요. 절대 다른 사람에게 이야기하면 안 돼요…",
+                "Title": "More About Ganyu: III",
+                "Content": "I've had a long, hard think, and I've realized that so long as it's for a work-related matter, there's really nothing for me to be embarrassed about. So if you really need to understand me more... This, uh, hairpiece... it's actually my horns. That's right. I'm part illuminated beast, qilin to be exact. Okay, so, now we've got that out the way... Please sign this non-disclosure agreement for me. And don't tell a soul.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "감우에 대해 알기 · 네 번째",
-                "Content": "전 신수의 후예이기도 하지만 그와 동시에 인간의 피도 흐르고 있어요. 몇 년이 지났는데도, 제가 리월항 인간들의 삶에 녹아들었는지는 모르겠네요…. 아마 땅을 파고들어 가는 풀 슬라임처럼 데이터와 보고서에 파묻혀 도피하는 거겠죠",
+                "Title": "More About Ganyu: IV",
+                "Content": "Even though I'm part qilin, I'm still part human, too. Still, all these years I've been asking myself the same question: Do I really belong in the human world? Maybe I'm just like a Dendro Slime hiding in the earth, burying myself in numbers and reports in order to escape reality.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "감우에 대해 알기 · 다섯 번째",
-                "Content": "저와 이야기해 줘서 고마워요. 당신을 만난 후, 10여 년 동안 가장 말을 많이 한 것 같아요… 이렇게 훈련을 계속한다면 비서 외에 다른 직업에도 종사할 수 있겠어요. 몇 백 년 동안 익숙해지면, 치명적인 실수는 안 하겠죠",
+                "Title": "More About Ganyu: V",
+                "Content": "Thank you for always making time to chat with me. I feel like I must have spoken more after meeting you than I have in the last ten years put together. If I keep going like this... Maybe one day I'll be able to move on to something other than secretarial work. Now that I've got a few hundred years of experience under my belt, I should be able to avoid any more major mistakes.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "감우의 취미…",
-                "Content": "취미라, 취미는… 일이에요. 네? 일은 취미가 아니라고요? 왜요? 취미는 자신이 하고 싶고, 하면 즐거운 일을 말하는 게 아닌가요? 그럼 취미가 일인 게 무슨 문제가 되나요?",
+                "Title": "Ganyu's Hobbies",
+                "Content": "My hobby... I would say... my job. What? Why don't jobs count as hobbies? I thought hobbies are supposed to be things you look forward to doing, and that make you feel good when you've done them. That describes my job perfectly. So what's the issue?",
                 "Tips": []
             },
             {
-                "Title": "감우의 고민…",
-                "Content": "사람들은 왜 항상… 자신의 가치가 남보다 높다는 걸 증명하려고 안달일까요? 존재한다는 것 자체가 충분히 아름다운 일이잖아요?",
+                "Title": "Ganyu's Troubles",
+                "Content": "I don't understand why people insist on going all out to try and prove how their existence is more valuable than everyone else's. To exist in the first place is a beautiful thing, and that's enough... isn't it?",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "「먹고 마시는 건 풍요로워야 한다」가 제 수칙입니다. 그러니 저 「선도장」 좀 제 시야에서 치워주세요…",
+                "Title": "Favorite Food",
+                "Content": "\"Drink only spring water, eat only whole grains,\" that's my motto. So I would be grateful if you could please remove that treacherously enticing-looking plate of delicacies from my field of view. Much obliged!",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "저희 일족은 엄격한 채식주의자예요. 육류 요리는 사절이에요. 음, 맞아요. 돼지기름으로 튀긴 채소 완자도 안 돼요…. 안 된다구요! 전 냄새로 알아차릴 수 있어요",
+                "Title": "Least Favorite Food",
+                "Content": "Qilins are strict vegetarians, so please do not take offense when I decline meat dishes. Yes, that includes your vegetable fritters since they have been fried in animal fat. Thanks, but I can't. I'm afraid I really can't. I don't mean to argue, it's just I have a keen sense of smell, so I know how they've been cooked.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "아주 제대로 된 요리네요…. 아! 제가 너무 많이 먹었나요?",
+                "Title": "Receiving a Gift: I",
+                "Content": "Such authentic delicacies... Oh no! I think I might have eaten too much...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "제가 먹는 거에 많이 까다로운 편인데, 정말 고생하셨어요…",
+                "Title": "Receiving a Gift: II",
+                "Content": "I'm somewhat of a picky eater, sorry you went to all this trouble...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "마음은 알겠어요. 하지만 기름진 음식은… 사양할게요",
+                "Title": "Receiving a Gift: III",
+                "Content": "I appreciate the thought, but... meat's not really my thing.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "생일 축하해요. 당신에게 이렇게 오랫동안 신세를 졌는데, 선물도 준비하지 못했네요. 이거 참… 손 뒤에 숨긴 거요? 휴… 다 봤군요… 실패한 청심화 푸딩이에요… 완벽하게 만들겠다고 다짐했는데… 맛, 맛있다고요? 저, 정말요…?",
+                "Title": "Birthday",
+                "Content": "Many happy returns! After all the times you've looked out for me, I didn't even remember to get you a gift — whoops! Silly me, I... What's that behind my back? Ah. You saw it then. It's a failed attempt at making a Qingxin flower cake... I wanted it to be perfect, but... Oh, you think it tastes good? Do you really?",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "이 힘은… 정말 오랜만이군요",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Power? ...Now there's a key performance indicator I haven't needed in a long time.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "만약… 평화로운 방식으로 해결할 수 있다면. 아, 아니에요…",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Could we maybe... find a peaceful resolution instead...? Never mind, doesn't matter...",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "이게 바로 새로운 삶의 길… 알겠어요, 불평하지 않을게요",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I suppose this is the new way of life, then. I'm not going to complain. I'll try to embrace it.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "예전에 고서에서 「기린이 싸우면 해는 빛을 잃는다」라는 말을 본 적이 있어요. 사실 그 정도는 아니지만, 만약 당신을 위해 싸워야 한다면 제 모든 힘을 바칠게요",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I remember reading in an ancient text that \"Only when days be darker than the darkest night, may a qilin be compelled to fight.\" That's a massive exaggeration, but... should the time come for battle, and should you need me, then I will give it every ounce of my strength.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "접촉 금지",
+                "Title": "Elemental Skill: I",
+                "Content": "No touching!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "방해하지 마세요",
+                "Title": "Elemental Skill: II",
+                "Content": "Access denied.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "얼음과 서리가 되어",
+                "Title": "Elemental Skill: III",
+                "Content": "Born of ice and frost.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "눈바람의 형상",
+                "Title": "Elemental Burst: I",
+                "Content": "All hail!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "유리처럼 흩날려라",
+                "Title": "Elemental Burst: II",
+                "Content": "Glaze over!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "슬슬 끝내도 되겠군요",
+                "Title": "Elemental Burst: III",
+                "Content": "This is long overdue.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 네 번째",
-                "Content": "암왕제군을 위하여!",
+                "Title": "Elemental Burst: IV",
+                "Content": "For Rex Lapis!",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 첫 번째",
-                "Content": "다음으로 해야 할 일은…",
+                "Title": "Sprint Start: I",
+                "Content": "We're way behind schedule...",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 두 번째",
-                "Content": "금방 따라갈게요…",
+                "Title": "Sprint Start: II",
+                "Content": "Next on the agenda...",
                 "Tips": []
             },
             {
-                "Title": "대시 종료 · 첫 번째",
-                "Content": "운동은 필수이죠…",
+                "Title": "Sprint End: I",
+                "Content": "Healthy body, healthy mind...",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "수확이 있는 것만으로도 좋은 일이에요",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "There's nothing wrong with reaping a reward every now and then.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "아름다운 보물은 사람을 즐겁게 하죠",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Beautiful treasures are a cause for great happiness.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "보물상자를 남긴 사람도 어떤 「계약」을 따른 걸까요?",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Perhaps whoever left these behind was... also fulfilling a contract?",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "…전투는 오랜만이군요",
+                "Title": "Low HP: I",
+                "Content": "I'm just way out of practice.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "어? 망친 것 같은데?",
+                "Title": "Low HP: II",
+                "Content": "Did I miscalculate?",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "에너지 충전이… 필요해요",
+                "Title": "Low HP: III",
+                "Content": "I'm a little low on energy.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "뒤로 물러나세요!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Please step back!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "아… 「섣불리 진공하면 안 됩니다」!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Uh...  \"Don't try to rush your enemy\"!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "죄송합니다… 제군",
+                "Title": "Fallen: I",
+                "Content": "Rex Lapis... I am sorry!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "「계약」을… 완성하지 못했어요…",
+                "Title": "Fallen: II",
+                "Content": "My contract goes... unfulfilled...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "좀 더… 버텨야 해…",
+                "Title": "Fallen: III",
+                "Content": "Must... press... on...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "경솔했어…",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ngh... Didn't see that coming.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "괜찮습니다…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "I can fix this!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "일할 시간이 됐나요?",
+                "Title": "Joining Party: I",
+                "Content": "Time to begin work?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "지령을 내려주세요",
+                "Title": "Joining Party: II",
+                "Content": "What are my orders?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "당신과의 「계약」에 따를게요",
+                "Title": "Joining Party: III",
+                "Content": "As per our contract.",
                 "Tips": []
             }
         ]
@@ -510,15 +510,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340015,
-                "Name": "흑옥에 핀 꽃",
-                "Desc": "가벼우면서도 우아한 축제 의상. 자흑색과 옥청색 바탕에 청심처럼 화사한 머리 장식이 더해지자 감우가 가장 좋아하는 조합이 탄생했다",
+                "Name": "Twilight Blossom",
+                "Desc": "A light and graceful festive outfit accented mainly in black nightshade and cerulean blue. Its hair accessory is as radiant as the Qingxin — a pairing that Ganyu is most fond of.",
                 "Icon": "UI_AvatarIcon_GanyuCostumeYu",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "서리에 맺힌 이슬",
-                "Desc": "감우의 코스튬. 「삼안오현 선인」의 축복을 받은 우아한 복장이다",
+                "Name": "Frostdew Trail",
+                "Desc": "Ganyu's outfit. Elegant clothes blessed by the mighty and illuminated adepti.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,9 +526,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108213,
             "JD": 108203,
-            "Name": "<b>태평성대</b>",
-            "Eff": "선택한 캐릭터 HP 최대치의 40%를 회복하고 추가로 HP를 2350pt 회복한다",
-            "Desc": "감우의 특제 요리. 기린이 꽃밭에서 쉬는 모습을 바라보기만 해도 마음이 차분해진다. 감우는 소중히 여기는 여행자에게 세상이 아름답길 바라는 마음을 담아 만든 요리와 자신이 제일 좋아하는 청심화를 남겼다",
+            "Name": "<b></b>",
+            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
+            "Desc": "Ganyu's specialty. The image of a resting qilin is by itself enough to calm a person down. Ganyu has put her well-wishes for all that is lovely in this world into this dish — and she's saved some of her favorite Qingxin Flowers just for you, too.",
             "Recipe": {
                 "100092": 4,
                 "100026": 2,
@@ -537,8 +537,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>감우·기린 흔적</b>",
-            "Desc": "명함 스킨.<br>풀을 꺾지 않고, 벌레를 죽이지 않는다",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Do no harm to plant nor insect.",
             "Pic": "UI_NameCardPic_Ganyu_P"
         }
     }

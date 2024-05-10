@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "シールド強化+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。攻撃が命中した8秒間、攻撃力+ <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> 。この効果は最大5重まで、0.3秒毎に1回のみ発動可能。また、シールド状態の時、攻撃力アップの効果量が2倍になる。"
+                    " "
                 ]
             }
         }

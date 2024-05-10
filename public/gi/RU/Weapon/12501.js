@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Увеличивает наносимый урон на <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> . После активации взрыва стихий попадания обычными или заряженными атаками запускают неосязаемое лезвие, которое наносит <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color>  урона всем врагам на своём пути. Длится 20 сек. или 8 неосязаемых лезвий."
+                    " "
                 ]
             }
         }

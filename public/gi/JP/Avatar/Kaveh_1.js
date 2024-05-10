@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 円規定則",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>メラックを動かし、最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、素早い連続斬撃を発動する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Schematic Setup",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Uses Mehrak to perform up to 4 consecutive attacks.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "76.186%",
                                     "82.387%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "69.639%",
                                     "75.307%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "84.261%",
                                     "91.119%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "102.688%",
                                     "111.047%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "連続重撃ダメージ",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "53.148%",
                                     "57.474%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃終了ダメージ",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "96.148%",
                                     "103.974%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "最大継続時間",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "精緻なる絵図",
-                        "Desc": "メラックの測図エネルギーを攻撃用に転換して円形スキャンを行い、<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。さらに、スキャン範囲内にあるすべての草原核を直ちに迸らせる。<br><br><i>メラックは古代技術による産物を基に改造されたもの。測図関連の仕事をサポートしてくれる以外にも、何か他の機能があるかもしれない…</i>",
+                        "Name": "Artistic Ingenuity",
+                        "Desc": "Uses Mehrak's mapping ability for offensive purposes, initiating a radial scan that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>. It will also scan all Dendro Cores in its AoE and cause them to immediately burst.<br><br><i>Mehrak was created through the modification of ancient technology and may have some other functions apart from mapping work...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Kaveh_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "ムカルナスの描像",
-                        "Desc": "「メラック」のエネルギーを完全に解放し、立方体の測図空間を作り出す。空間内の敵に<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与え、範囲内にあるすべての草原核を直ちに迸らせる。また、カーヴェの戦闘能力を一定時間強化する。<br> · カーヴェの通常攻撃、重撃、落下攻撃の攻撃範囲がアップする。また、そのダメージは元素付与によって他の元素に変化しない<color style='color:#99FF88;'>草元素ダメージ</color>へと変わる。<br> · チーム内の自身キャラクターが起こした開花反応で生成した草原核が迸る時、与えるダメージがアップする。<br> · カーヴェの中断耐性がアップする。<br>以上の効果はカーヴェが退場する時に解除される。<br><br><i>「一つひとつの建築物のスタイルには、それを創造した人の、世界に対する独自の考えが含まれているんだ。この点から見れば、建築そのものが人々の記憶の凝集物だと言えるだろう。」</i>",
+                        "Name": "Painted Dome",
+                        "Desc": "Completely unleashes Mehrak's energy and creates a cubic scanned space, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color> to all opponents within it, causing all Dendro Cores in its AoE to immediately burst, and granting Kaveh the following enhanced combat abilities for a specific duration:<br> · Increases Kaveh's Normal, Charged, and Plunging Attack AoE, and converts his attack DMG to <color style='color:#99FF88;'>Dendro DMG</color> that cannot be overridden.<br> · All Dendro Cores created by all your own party members through Bloom reactions will deal additional DMG when they burst.<br> · Increases Kaveh's resistance to interruption.<br>These effects will be canceled once Kaveh leaves the field.<br><br><i>\"Every building style includes the architect's unique worldview, and from this angle, one can say that the buildings themselves are coalescences of human memories.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Kaveh_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "草原核が迸る時のダメージがアップ",
+                                "Desc": "Dendro Core Burst DMG Bonus",
                                 "ParamLevelList": [
                                     "27.488%",
                                     "29.55%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "創造者の役目",
-                        "Desc": "草原核によるダメージ（烈開花、超開花を含む）がカーヴェに命中した時、カーヴェのHPが回復する。回復量はカーヴェの元素熟知の300%に相当。この効果は0.5秒毎に1回のみ発動可能。",
+                        "Name": "An Architect's Undertaking",
+                        "Desc": "When DMG dealt by a Dendro Core (including DMG from Burgeon and Hyperbloom) hits Kaveh, Kaveh will regain HP equal to 300% of his Elemental Mastery. This effect can be triggered once every 0.5s.",
                         "Icon": "UI_Talent_S_Kaveh_05"
                     },
                     {
-                        "Name": "芸術家の奇想",
-                        "Desc": "<color style='color:#FFD780;'>ムカルナスの描像</color>の継続時間中に、カーヴェの通常攻撃、重撃、落下攻撃が敵に命中すると、元素熟知+25。この効果は0.1秒毎に1回のみ発動でき、最大4層まで重ね掛け可能。<br>ムカルナスの描像の効果終了時、この効果はクリアされる。",
+                        "Name": "A Craftsman's Curious Conceptions",
+                        "Desc": "During <color style='color:#FFD780;'>Painted Dome</color>, after Kaveh's Normal, Charged, or Plunging Attacks hit opponents, his Elemental Mastery will increase by 25. This effect can be triggered once every 0.1s. Max 4 stacks.<br>This effect will be canceled when Painted Dome's effects end.",
                         "Icon": "UI_Talent_S_Kaveh_06"
                     },
                     {
-                        "Name": "積算士の技巧",
-                        "Desc": "景観、建築、庭園の調度品を製作する時、100%の確率で一部の材料が返還される。",
+                        "Name": "The Art of Budgeting",
+                        "Desc": "When Kaveh crafts Landscape, Building, and Courtyard-type Furnishings, he has a 100% chance to refund a portion of the materials used.",
                         "Icon": "UI_Talent_S_Yoimiya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "イーワーンにて謁見",
-                        "Desc": "<color style='color:#FFD780;'>精緻なる絵図</color>を発動した後の3秒間、カーヴェの<color style='color:#99FF88;'>草元素耐性</color>+50%、受ける治療効果+25%。",
+                        "Name": "Sublime Salutations",
+                        "Desc": "Within 3s after using <color style='color:#FFD780;'>Artistic Ingenuity</color>, Kaveh's <color style='color:#99FF88;'>Dendro RES</color> and Incoming Healing Bonus will be increased by 50% and 25% respectively.",
                         "Icon": "UI_Talent_S_Kaveh_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "キャラバンサライの轍",
-                        "Desc": "<color style='color:#FFD780;'>ムカルナスの描像</color>継続時間中、カーヴェの通常攻撃の攻撃速度+15%。",
+                        "Name": "Grace of Royal Roads",
+                        "Desc": "Kaveh's Normal Attack SPD increases by 15% during <color style='color:#FFD780;'>Painted Dome</color>.",
                         "Icon": "UI_Talent_S_Kaveh_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "ジッグラトへの供物",
-                        "Desc": "<color style='color:#FFD780;'>ムカルナスの描像</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Profferings of Dur Untash",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Painted Dome</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaveh_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "アパダーナの饗宴",
-                        "Desc": "カーヴェの起こした開花反応によって生成された草原核が迸る時、与えるダメージ+60%。",
+                        "Name": "Feast of Apadana",
+                        "Desc": "Dendro Cores created from Bloom reactions Kaveh triggers will deal 60% more DMG when they burst.",
                         "Icon": "UI_Talent_S_Kaveh_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "聖なるカーバ",
-                        "Desc": "<color style='color:#FFD780;'>精緻なる絵図</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Treasures of Bonkhanak",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Artistic Ingenuity</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaveh_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "パイリダエーザの理想",
-                        "Desc": "<color style='color:#FFD780;'>ムカルナスの描像</color>継続時間中、カーヴェの通常攻撃、重撃または落下攻撃が敵に命中した時、敵の位置にパイリダエーザの光を放ち、カーヴェの攻撃力の61.8%分の<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。さらに、影響範囲内のすべての草原核を迸らせる。この効果は3秒毎に1回のみ発動可能。",
+                        "Name": "Pairidaeza's Dreams",
+                        "Desc": "When Kaveh's Normal, Charged, or Plunging Attacks hit opponents during <color style='color:#FFD780;'>Painted Dome</color>, they will unleash Pairidaeza's Light upon the opponent's position, dealing 61.8% of Kaveh's ATK as <color style='color:#99FF88;'>AoE Dendro DMG</color> and causing all Dendro Cores within that AoE to burst. This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Kaveh_04"
                     }
                 ]

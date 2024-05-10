@@ -2113,15 +2113,6 @@ var _LoadTip = [
                 "Ver": ""
             },
             {
-                "_id": 1100,
-                "Name": "Spiral Abyss",
-                "Desc": "Blessing of the Abyssal Moon changes with the phases of the moon. The Spiral Abyss contains two kinds of blessings, one of which belongs to the night sky of an unknown land.",
-                "Stage": [
-                    7
-                ],
-                "Ver": ""
-            },
-            {
                 "_id": 1101,
                 "Name": "Spiral Abyss",
                 "Desc": "Food and potions cannot be consumed within the Spiral Abyss. Those seeking to conquer the immense Abyssal Moon Spire and Abyss Corridor must rely on their strength and courage alone.",
@@ -10904,7 +10895,7 @@ var _LoadTip = [
             {
                 "_id": 1768,
                 "Name": "\"Imaginarium Theater\"",
-                "Desc": "A challenge left behind by a witch from days past that requires a cast composed of many companions to collaborate in order to complete.<br>Just as she wrote in her tale, friendship and the journey itself were the keys to guiding the heroes.",
+                "Desc": "A challenge left behind by a witch from days past that requires a cast composed of many collaborating companions to complete.<br>Just as she wrote in her tale, friendship and the journey itself were the keys to guiding the heroes.",
                 "Stage": [
                     66
                 ],
@@ -11003,7 +10994,7 @@ var _LoadTip = [
             {
                 "_id": 1779,
                 "Name": "\"Imaginarium Theater\"",
-                "Desc": "The only constant in this world is change, and the theater's theme is no exception.<br>The theme of the Imaginarium Theater changes over time, revealing new challenges and treasures. So, too, will the eligibility requirements also change, as well as the Special Guest Stars.",
+                "Desc": "The only constant in this world is change, and the theater's theme is no exception.<br>The theme of the Imaginarium Theater changes over time, revealing new challenges and treasures. So, too, will the eligibility requirements also shift, as well as the Special Guest Stars.",
                 "Stage": [
                     66
                 ],
@@ -11012,7 +11003,7 @@ var _LoadTip = [
             {
                 "_id": 1780,
                 "Name": "\"Imaginarium Theater\"",
-                "Desc": "You can only form a team out of companions who meet the eligibility requirements for the current season.<br>However, there are also special guests that are not subject to these restrictions who may freely participate.",
+                "Desc": "You can only form a team out of companions who meet the eligibility requirements for the current season.<br>However, there are also special guests who are not subject to these restrictions. They may freely participate.",
                 "Stage": [
                     66
                 ],
@@ -11057,7 +11048,7 @@ var _LoadTip = [
             {
                 "_id": 1785,
                 "Name": "Self-Serve Divination Machine",
-                "Desc": "A device most wondrous left behind by a certain witch that can be operated by virtually anyone.<br>It is said it can read the course of fate from the pages of books.",
+                "Desc": "A device most wondrous left behind by a certain witch. It can even be operated by those with no knowledge of divination.<br>It is said to be capable of reading the course of fate from the pages of books.",
                 "Stage": [
                     66
                 ],
@@ -11066,7 +11057,7 @@ var _LoadTip = [
             {
                 "_id": 1786,
                 "Name": "Self-Serve Divination Machine",
-                "Desc": "A device most wondrous left behind by a certain witch that can be operated by virtually anyone.<br>Sometimes, the results it produces seem to be wholly unrelated to horoscopes...",
+                "Desc": "A device most wondrous left behind by a certain witch. It can even be operated by those with no knowledge of divination.<br>Sometimes, the results it produces seem to be wholly unrelated to horoscopes...",
                 "Stage": [
                     66
                 ],

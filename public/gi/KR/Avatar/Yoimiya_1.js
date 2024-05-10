@@ -15,34 +15,34 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 쏘아 올린 불꽃",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 화염이 화살 촉에 계속해서 모이며 공격과 동시에 발사된다. 차지 시간에 따라 다른 효과가 발동된다:<br> · 1단 차지: 불타는 화살을 발사해 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br> · 2단 차지: 차지 시간에 따라 최대 3발의 염초 화살이 생성되고, 요이미야의 조준 사격에 따라 발사된다. 염초 화살은 근처의 적을 자동으로 추적하고 명중 시 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Firework Flare-Up",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will accumulate on the arrowhead before being fired off as an attack. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off a flaming arrow that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br> · Charge Level 2: Generates a maximum of 3 Kindling Arrows based on time spent charging, releasing them as part of this Aimed Shot. Kindling Arrows will home in on nearby opponents, dealing <color style='color:#FF9999;'>Pyro DMG</color> on hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
-                                    "35.64%*2",
-                                    "38.07%*2",
-                                    "40.5%*2",
-                                    "43.74%*2",
-                                    "46.17%*2",
-                                    "49.005%*2",
-                                    "52.65%*2",
-                                    "56.295%*2",
-                                    "59.94%*2",
-                                    "63.585%*2",
-                                    "67.23%*2",
-                                    "70.875%*2",
-                                    "74.52%*2",
-                                    "78.165%*2",
-                                    "81.81%*2"
+                                    "35.64%×2",
+                                    "38.07%×2",
+                                    "40.5%×2",
+                                    "43.74%×2",
+                                    "46.17%×2",
+                                    "49.005%×2",
+                                    "52.65%×2",
+                                    "56.295%×2",
+                                    "59.94%×2",
+                                    "63.585%×2",
+                                    "67.23%×2",
+                                    "70.875%×2",
+                                    "74.52%×2",
+                                    "78.165%×2",
+                                    "81.81%×2"
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "68.376%",
                                     "73.038%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "88.889%",
                                     "94.949%",
@@ -82,27 +82,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
-                                    "46.42%*2",
-                                    "49.585%*2",
-                                    "52.75%*2",
-                                    "56.97%*2",
-                                    "60.135%*2",
-                                    "63.828%*2",
-                                    "68.575%*2",
-                                    "73.322%*2",
-                                    "78.07%*2",
-                                    "82.818%*2",
-                                    "87.565%*2",
-                                    "92.313%*2",
-                                    "97.06%*2",
-                                    "101.807%*2",
-                                    "106.555%*2"
+                                    "46.42%×2",
+                                    "49.585%×2",
+                                    "52.75%×2",
+                                    "56.97%×2",
+                                    "60.135%×2",
+                                    "63.828%×2",
+                                    "68.575%×2",
+                                    "73.322%×2",
+                                    "78.07%×2",
+                                    "82.818%×2",
+                                    "87.565%×2",
+                                    "92.313%×2",
+                                    "97.06%×2",
+                                    "101.807%×2",
+                                    "106.555%×2"
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "105.864%",
                                     "113.082%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "염초 화살 피해",
+                                "Desc": "Kindling Arrow DMG",
                                 "ParamLevelList": [
                                     "16.4%",
                                     "17.63%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,83 +224,83 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "염초 정화(庭火)의 춤",
-                        "Desc": "선향불꽃을 휘둘러 폭죽에 사용되는 염초로 둘러싸인다.<br><br><color style='color:#FFD780;'>정화(庭火) 염초</color><br>지속 시간 동안 요이미야의 일반 공격으로 발사되는 화살이 염초 화살로 전환돼 <color style='color:#FF9999;'>불 원소 피해</color>를 주고, 일반 공격으로 주는 피해도 증가한다. 「일반 공격 · 쏘아 올린 불꽃」의 2단 차지 지속 시간 동안은 염초 화살을 다시 생성할 수 없다.<br><br>이 효과는 요이미야가 퇴장하면 사라진다.<br><br><i>「정화(庭火)」는 요이미야가 자체적으로 개발한 선향불꽃으로 사전 준비와 훈련 없이 피울 수 있어서 인기가 많다. 텐료 봉행은 수차례 화재 사건 이후 성내에 정화(庭火) 금지 명령을 내렸지만, 작은 불꽃은 여전히 어두운 밤을 비추곤 한다. 높은 곳에서 보면 반짝거리는 별빛처럼 보일지도 모른다</i>",
+                        "Name": "Niwabi Fire-Dance",
+                        "Desc": "Yoimiya waves a sparkler and causes a ring of saltpeter to surround her.<br><br><color style='color:#FFD780;'>Niwabi Enshou</color><br>During this time, arrows fired by Yoimiya's Normal Attack will be Blazing Arrows, and their DMG will be increased and converted to <color style='color:#FF9999;'>Pyro DMG</color>. During this time, Normal Attack: Firework Flare-Up will not generate Kindling Arrows at Charge Level 2.<br><br>This effect will deactivate when Yoimiya leaves the field.<br><br><i>\"Niwabi\" is a form of incense firework created by Yoimiya herself. Its ability to be lit without any prior training or preparation has made it a real hit. After many fire-related incidents, the Tenryou Commission ordered the use of \"Niwabi\" banned, but small, bright sparks can often still be seen springing up at night. If seen from above, they look almost like little twinkling stars.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Yoimiya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "염초 화살 피해",
+                                "Desc": "Blazing Arrow DMG",
                                 "ParamLevelList": [
-                                    "일반 공격 피해의 137.909%",
-                                    "일반 공격 피해의 140.179%",
-                                    "일반 공격 피해의 142.449%",
-                                    "일반 공격 피해의 145.4%",
-                                    "일반 공격 피해의 147.67%",
-                                    "일반 공격 피해의 149.94%",
-                                    "일반 공격 피해의 152.891%",
-                                    "일반 공격 피해의 155.842%",
-                                    "일반 공격 피해의 158.793%",
-                                    "일반 공격 피해의 161.744%",
-                                    "일반 공격 피해의 164.695%",
-                                    "일반 공격 피해의 167.646%",
-                                    "일반 공격 피해의 170.597%",
-                                    "일반 공격 피해의 173.548%",
-                                    "일반 공격 피해의 176.499%"
+                                    "137.909% Normal Attack DMG",
+                                    "140.179% Normal Attack DMG",
+                                    "142.449% Normal Attack DMG",
+                                    "145.4% Normal Attack DMG",
+                                    "147.67% Normal Attack DMG",
+                                    "149.94% Normal Attack DMG",
+                                    "152.891% Normal Attack DMG",
+                                    "155.842% Normal Attack DMG",
+                                    "158.793% Normal Attack DMG",
+                                    "161.744% Normal Attack DMG",
+                                    "164.695% Normal Attack DMG",
+                                    "167.646% Normal Attack DMG",
+                                    "170.597% Normal Attack DMG",
+                                    "173.548% Normal Attack DMG",
+                                    "176.499% Normal Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "유금 운간초",
-                        "Desc": "요이미야가 직접 개발한 폭죽 「유금 운간초」와 함께 공중으로 뛰어올라 전방에 찬란한 불화살을 발사해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 주고, 명중한 적 중 1기에게 「유금화광」을 부착한다.<br><br><color style='color:#FFD780;'>유금화광</color><br>파티 내 모든 캐릭터(요이미야 자신 제외)의 일반 공격, 강공격, 낙하 공격, 원소전투 스킬, 원소폭발이 유금화광 상태의 적에게 명중 시, 폭발이 일어나며 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>유금화광 상태의 적이 효과 지속 시간 안에 처치되면, 유금화광은 근처의 또 다른 적에게 이동해 지속 시간을 이어받는다.<br><br>유금화광은 2초마다 최대 1회 폭발한다. 요이미야가 전투 불능 상태가 되면, 요이미야의 스킬로 생성된 유금화광 효과는 사라진다.<br><br><i>불꽃은 인간이 만들어낸 별빛, 하늘로 향하는 혜성. 찰나의 시간 동안만 존재하지만, 휘황찬란한 빛은 사람들의 마음속에 오래도록 남을 것이다</i>",
+                        "Name": "Ryuukin Saxifrage",
+                        "Desc": "Yoimiya leaps into the air along with her original creation, the \"Ryuukin Saxifrage,\" and fires forth blazing rockets bursting with surprises that deal <color style='color:#FF9999;'>AoE Pyro DMG</color> and mark one of the hit opponents with Aurous Blaze.<br><br><color style='color:#FFD780;'>Aurous Blaze</color><br>All Normal/Charged/Plunging Attacks, Elemental Skills, and Elemental Bursts by any party member other than Yoimiya that hit an opponent marked by Aurous Blaze will trigger an explosion, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>When an opponent affected by Aurous Blaze is defeated before its duration expires, the effect will pass on to another nearby opponent, who will inherit the remaining duration.<br><br>One Aurous Blaze explosion can be triggered every 2s. When Yoimiya is down, Aurous Blaze effects created through her skills will be deactivated.<br><br><i>Fireworks are man-made starlight, comets fired into the sky. Though they last for but an instant, the memory of their brilliance shall surely live on.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_E_Yoimiya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "127.2%",
                                     "136.74%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "유금화광 폭발 피해",
+                                "Desc": "Aurous Blaze Explosion DMG",
                                 "ParamLevelList": [
                                     "122.0%",
                                     "131.15%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "소매불 백경도",
-                        "Desc": "<color style='color:#FFD780;'>염초 정화(庭火)의 춤</color> 지속 시간 동안 요이미야의 일반 공격이 명중하면 요이미야에게 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 2% 제공한다. 효과 지속 시간: 3초. 최대 중첩수: 10회",
+                        "Name": "Tricks of the Trouble-Maker",
+                        "Desc": "During <color style='color:#FFD780;'>Niwabi Fire-Dance</color>, shots from Yoimiya's Normal Attack will increase her <color style='color:#FF9999;'>Pyro DMG Bonus</color> by 2% on hit. This effect lasts for 3s and can have a maximum of 10 stacks.",
                         "Icon": "UI_Talent_S_Yoimiya_05"
                     },
                     {
-                        "Name": "한낮의 풍물시",
-                        "Desc": "<color style='color:#FFD780;'>유금 운간초</color> 발동 후 15초 동안 주변에 있는 파티 내 모든 캐릭터(요이미야 자신 제외)의 공격력이 10% 증가한다. 또한 요이미야가 <color style='color:#FFD780;'>유금 운간초</color>를 발동하면 고유 특성 「소매불 백경도」의 중첩 스택에 따라 1스택마다 추가로 공격력이 1% 증가한다",
+                        "Name": "Summer Night's Dawn",
+                        "Desc": "Using <color style='color:#FFD780;'>Ryuukin Saxifrage</color> causes nearby party members (not including Yoimiya) to gain a 10% ATK increase for 15s. Additionally, a further ATK Bonus will be added on based on the number of \"Tricks of the Trouble-Maker\" stacks Yoimiya possesses when using <color style='color:#FFD780;'>Ryuukin Saxifrage</color>. Each stack increases this ATK Bonus by 1%.",
                         "Icon": "UI_Talent_S_Yoimiya_06"
                     },
                     {
-                        "Name": "불꽃색 배합법",
-                        "Desc": "인테리어, 장식, 경관 유형의 장식을 제작 시 100%의 확률로 일부 재료를 반환한다",
+                        "Name": "Blazing Match",
+                        "Desc": "When Yoimiya crafts Decoration, Ornament, and Landscape-type Furnishings, she has a 100% chance to refund a portion of the materials used.",
                         "Icon": "UI_Talent_S_Yoimiya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "적옥의 유금",
-                        "Desc": "<color style='color:#FFD780;'>유금 운간초</color>의 유금화광 지속 시간이 4초 증가한다.<br>요이미야의 유금화광 상태의 적이 효과 지속 시간 내에 처치되면, 요이미야의 공격력이 20% 증가한다. 지속 시간: 20초",
+                        "Name": "Agate Ryuukin",
+                        "Desc": "The Aurous Blaze created by <color style='color:#FFD780;'>Ryuukin Saxifrage</color> lasts for an extra 4s.<br>Additionally, when an opponent affected by Aurous Blaze is defeated within its duration, Yoimiya's ATK is increased by 20% for 20s.",
                         "Icon": "UI_Talent_S_Yoimiya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "만등 점화",
-                        "Desc": "요이미야의 <color style='color:#FF9999;'>불 원소 피해</color>로 치명타 발생 후, 요이미야는 6초 동안 25%의 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 획득한다.<br>요이미야가 대기 상태일 때도 해당 효과를 획득할 수 있다",
+                        "Name": "A Procession of Bonfires",
+                        "Desc": "When Yoimiya's <color style='color:#FF9999;'>Pyro DMG</color> scores a CRIT Hit, Yoimiya will gain a 25% <color style='color:#FF9999;'>Pyro DMG Bonus</color> for 6s.<br>This effect can be triggered even when Yoimiya is not the active character.",
                         "Icon": "UI_Talent_S_Yoimiya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "쥐불놀이",
-                        "Desc": "<color style='color:#FFD780;'>염초 정화(庭火)의 춤</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Trickster's Flare",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Niwabi Fire-Dance</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yoimiya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "폭죽장인의 깨달음",
-                        "Desc": "요이미야 자신의 유금화광이 폭발할 때 <color style='color:#FFD780;'>염초 정화(庭火)의 춤</color>의 재사용 대기시간이 1.2초 감소한다",
+                        "Name": "Pyrotechnic Professional",
+                        "Desc": "When Yoimiya's own Aurous Blaze triggers an explosion, <color style='color:#FFD780;'>Niwabi Fire-Dance</color>'s CD is decreased by 1.2s.",
                         "Icon": "UI_Talent_S_Yoimiya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "한여름의 전야제",
-                        "Desc": "<color style='color:#FFD780;'>유금 운간초</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "A Summer Festival's Eve",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ryuukin Saxifrage</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yoimiya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "나가노하라 유성군",
-                        "Desc": "<color style='color:#FFD780;'>염초 정화(庭火)의 춤</color> 지속 시간 동안 요이미야가 일반 공격 시, 50%의 확률로 염초 화살을 추가로 1발 더 발사해 기존 피해의 60%에 해당하는 피해를 준다. 해당 피해는 일반 공격 피해로 간주한다",
+                        "Name": "Naganohara Meteor Swarm",
+                        "Desc": "During <color style='color:#FFD780;'>Niwabi Fire-Dance</color>, Yoimiya's Normal Attacks have a 50% chance of firing an extra Blazing Arrow that deals 60% of its original DMG. This DMG is considered Normal Attack DMG.",
                         "Icon": "UI_Talent_S_Yoimiya_04"
                     }
                 ]

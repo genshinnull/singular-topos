@@ -4,438 +4,438 @@ var _AvatarFetterConfig_ = {
     "41": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "テイワットの人は、皆生活に奔走している。商人は貨物を運輸し、騎士は街を巡回し、農民は耕作に励んでいる。<br>もしモナ——神秘的かつ誇り高い占星術師——が何に奔走しているかと聞かれたら、「生活」という名の帳簿の計算と答えるだろう。<br>彼女本人は「貧乏」であることを認めず、以下の弁解を口にする。<br>「綺麗過ぎるものは、素朴な真実を覆い隠します。<br>美味しすぎる食べ物に拘ると栄養が疎かになります。<br>質素な生活を送ることで、世界の真実を覗くことができるのです」<br>貧しい生活は真実への修行なのです…これは、モナ本人がずっと言っていることだ。<br>テイワットの人は皆生活に奔走している。神秘的な占星術師も例外ではない<br>——おや、吟遊詩人だけは、本当に何もしていないようだ。",
+                "Title": "Character Details",
+                "Content": "Teyvat is a place where people of all sorts go about their business. Merchants move products, knights patrol, and farmers till the land.<br>But if one were to ask Mona — the enigmatic and prideful astrologist — what she busies herself with, she will reply by saying that she is servicing a debt known as \"life.\"<br>She will, however, vigorously deny being \"poor,\" giving the following explanation:<br>\"Beautiful veneers may obscure simple truths.<br>Exquisite food may mask its nutritional value.<br>One lives simply, all the better to expose this world's truths.\"<br>A frugal lifestyle, therefore, is a form of training to access the truth... Or so Mona will insist.<br>Teyvat is a place where people of all sorts go about their business, and even an enigmatic astrologist must look to hers.<br>—That said, it seems like bards might be the exception to this rule.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "最近、モナの師匠、強い魔力を持つ老いた女術師は、モナに大事な任務を任せた。<br>師匠にはモンド在住の「敵にして友」の故人がいる。彼女はモナに、その旧友の継承者から極秘の箱を取り戻してくるよう伝えた。<br>「その箱の中身を勝手に覗いたら、どうなるか分かっているね」<br>出発する前、モナはこのような警告を受けた。<br>意外なことに、旧友の継承者というのは、モンドの「火花騎士」ことクレーだった。<br>箱は健在だったが、クレーや一連の「意外な出来事」によって…モナは箱の秘密を見てしまった。<br>「しっ、しまった。中身は少女時代のおばばが書いた日記だったなんて。このまま戻ると、おばばに殺されてしまいます…」<br>仕方なくモナはモンドに留まり、貧乏かつ豊富な生活を始めた。",
+                "Title": "Character Story 1",
+                "Content": "Recently, Mona's teacher, an old but highly skilled female astrologist, has entrusted a very important task to her.<br>Her teacher has an erstwhile rival-friend in Mondstadt, and she wanted Mona to retrieve a highly confidential box from that person's successor.<br>\"If you dare look inside that box... Well, you'll see.\"<br>That was the warning Mona received before departing.<br>To Mona's surprise, this successor was none other than the Spark Knight, Klee.<br>The box was still extant, but due to Klee's actions and a series of accidents... Mona unwittingly unraveled the enigma behind the box.<br>\"I—I'm done for. The thing inside this was the dark history of her youth... she will kill me if I go back like this...\"<br>Mona was thus forced to stay in Mondstadt, beginning a bitterly frugal but bountifully fulfilling existence.",
                 "Tips": [
-                    "好感度Lv.2後に解放",
-                    "シナリオ「この世の星空の外」をクリアする"
+                    "Unlocks at Friendship Lv. 2",
+                    "Complete \"Beyond This World's Stars\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "モナが占星に使うのは、水占式の占星術である。彼女はかつて、その原理を説明したことがある。<br>「星空の輝きは人の運命です。水面に映った幻象を通せば、「真実」が現れるのです」<br>人々には、その原理の意味は分からないが、彼女には認めざるを得ない実力があった。<br>だが、その実力は人々から少し嫌われていた。<br>彼女の占星術は非常に正確である。同時に、彼女は嘘を吐くことも、占いの結果を隠すこともしない。<br>「あなたの息子さんが、将来立派な人間になるというのは嘘です」<br>「彼とはうまくいきませんよ。もうすぐ彼は、遠いところへ行きます」<br>——残酷で知る必要のない現実でも、ありのまま人々に伝える。<br>この点だけは、たとえ冷たい人だと思われても、モナは譲らないのだ。<br>だが、晴れの日の夜は時折、高い丘で彼女の姿を見かけられる。<br>手が届きそうな星空を見るモナの顔は、とても優しい。彼女はそこで、誰も知らない歌を口ずさむのだ。",
+                "Title": "Character Story 2",
+                "Content": "Mona's astrology utilizes hydromancy, and she once explained the underlying principles thusly:<br>\"It is people's fate that shines in the night sky, and though its reflection in water is but an illusion, it reveals the truth nonetheless.\"<br>No one else can quite comprehend this principle, but Mona's ability convinces people to believe in it anyway.<br>Albeit, sometimes grudgingly...<br>Her astrological readings are exceptionally precise, and she will neither lie nor hold anything back when revealing the results of her readings.<br>\"Your son says that he's made it. That's a lie.\"<br>\"You've got no chance with him. In fact, he will soon leave you.\"<br>The cold, hard truth is laid bare before people' eyes, complete with all the grisly details that they would rather remained buried.<br>Mona will make no exceptions to this, and as such she can seem completely lacking in human emotion.<br>But sometimes, on a clear night, she can be seen on a high mountain slope.<br>There, Mona gazes up at the stars in the sky — so close, she feels, that she could almost reach out and touch them — with gentle eyes, humming an unknown tune to herself.",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "研究経費の援助がないため、モナはいつも衣食の問題で困っている。<br>食費を節約するため、一ヶ月間、野生キノコだけを食べていたこともあった。途中、偶然にも助けを差し伸べられ、辛くも一命を取り留めたのだ。<br>実は、モナには、少しだけまとまった金がある。収入がないとは言え、食費を引いても多少は手元に残るのだ。<br>ならば、そのモラはどこへ行ってしまったのだろう？モナの研究室に行けば答えが分かる。そこには、たくさんの占星の工具と資料がある。<br>実際、モナの研究室にある研究装置は、どれも非常に高価だ。璃月の古書、スメールの占星の盤…送料だけでもかなりの出費だろう。<br>つまり、モナがお金に困るのは必然とも言える。<br>生活費を稼ぐため、モナはライターの仕事を始めた。『スチームバード新聞』の星座コーナーへの寄稿が、彼女の安定した最大の収入源だ。<br>毎月決まった収入を得られるようになり、やっと貧困生活に別れを告げられそうだ。しかし、占星術師として、知識への渇望を止めるわけにはいかない。<br>原稿料が入ってくると、モナはすぐにたくさんの占星資料を購入する…こうして、また貧困な生活に戻ったのだ。<br>このようなことが、毎月繰り返し起こっている。<br>そして今日も、モナはモラに頭を悩ませている。",
+                "Title": "Character Story 3",
+                "Content": "Having never studied the art of finance, the astrologist Mona is always hovering around the poverty line.<br>In order to save on food expenses, she once ate mushrooms for an entire month straight. If not for some relief funds coming from time to time, she would have had trouble eking out a living.<br>Mona does in fact have some money set aside. Even though she must eventually run dry without an income, she can slow the bleeding by scrimping in the food department.<br>So where does the rest of the Mora go? Well, if you've ever had a look inside her lab, then know that the big pile of astrology-related apparatus and tools in there didn't come out of thin air.<br>In fact, all of them come with a hefty price tag — books from Liyue, an astrolabe from Sumeru... The shipping fees alone are impressive.<br>That Mona should be in abject poverty comes, therefore, as no surprise.<br>In order to support herself, Mona eventually took up a commercial contract — her contributions to a column about constellations in The Steambird have become her most stable income source.<br>Now having a monthly income, Mona could have left her life of poverty. But how could an astrologist's pursuit of knowledge end here?<br>Whenever she gets paid, Mona will immediately shell out on more astrology-related resources, returning to a state of destitution once more.<br>This process plays out every month.<br>Today, too, is another day Mona worries over Mora.",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "キャラクターストーリー4",
-                "Content": "時折、モナはクレーとアルベドと一緒に食事をする。一番の目的はタダ飯を食べること。<br>そして、二番目の目的がアルベドとの学術的交流である。<br>世界の理を探求する者であり、偉大な師を持つ者同士である二人。共に競い合い、高め合うのは当然の結果だろう。<br>アルベドの前では、モナは師匠のイメージを極力守ろうとする。<br>ただそれと同時に、彼女は「おばば」と呼ばれる師匠の皮肉をいつも口にしていた。<br>「キミの師匠の実力はただ者ではない。彼女は『頑固で愚かなおばば』。一体どっちのが正しいのかな？」<br>アルベドは、それをモナに聞いたことがある。しかし、モナ自身はこれについて考えたことがなかった。<br>彼女は顎に手を置き、考え始める。<br>「ふむ、この学問は実に奥深いものですが、私からすれば、おばばは話になりません。<br>あの人は卵やバター、小麦の相場さえも知らないんですよ？その点を考えると、私は既におばばを超えたと言っても過言ではないしょう。」",
+                "Title": "Character Story 4",
+                "Content": "Mona will sometimes meet up with Klee and Albedo, her primary reason being to get a free meal.<br>Secondary to that is to exchange pointers with Albedo.<br>Since they are both people who seek to unveil the principles of the world, and both are accomplished students of famed masters, aligning themselves with one another and working together is perfectly normal.<br>Mona staunchly defends her teacher's image in front of Albedo.<br>However, she also often complains about \"that old hag.\"<br>\"You speak of your illustrious lineage, yet you also refer to your master as a 'hag' and a 'stubborn dimwit.' Which of these descriptions is accurate?\"<br>Albedo could not help but ask this question — and when he did, Mona promptly realized that she had never given it much thought herself.<br>Stroking her chin, she pondered this paradox deeply for a moment, before responding:<br>\"Hmph. The techniques passed down to me are exceptional, of course, but my teacher is not my equal.<br>Does she know the market rates for eggs, butter, or wheat? In this regard, I have already far surpassed her.\"",
                 "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「この世の星空の外」をクリアする"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Beyond This World's Stars\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー5",
-                "Content": "師匠から教わった抽象的な法則は、全ての物の運行規律を解釈するものだ。<br>人の心は規律と法則にとらわれる。しかし強大な推算能力を有すれば、この複雑な世界を正確に読み取ることもできる。<br>——かつてモナはこう考えていた。<br>しかし、自力で衣食住を調達し、人間らしい生活を始めた時、彼女は戸惑った。<br>この世界にいる全員が、豊かな生活を過ごしているわけではない。食べ物と着る物に困り、物乞いのような生活を送る人もいる。<br>モナは山菜や果物を採取している途中、このような貧しい冒険者に出会ったことがある。彼は気前よく、自分の食料を半分をモナに分け与えた。<br>「故郷を離れた者は助け合うんだ」<br>このような、世界の運行規律に載ってない出来事は、次から次へと彼女の近くで起きた——どろぼうの誠実、強盗の優しさ、臆病者の勇気、悪人の良心…<br>これらのことにモナは疑問を抱く一方、心に落ち着きを感じていた。<br>再び星空の下で考え始めたモナは、自分の研究に、こんなにも多くの漏れがあったことに気付いた。<br>恐らく、彼女は生きている限り、この世界の理の研究を止めることはないだろう。",
+                "Title": "Character Story 5",
+                "Content": "During her apprenticeship, Mona found that the subtle abstractions of her master's teachings could explain the laws that governed the existence of all things.<br>Human hearts were guided by these laws, and if one had great enough powers of calculation, all the mysteries of the world could be understood.<br>Mona once believed this to be true.<br>But when she had to strike out on her own and live day-to-day, she found herself doubting.<br>Not everyone lived wealthy and comfortable lives. Some neither had food nor warm clothes, living no differently from beggars.<br>And it was just such an adventurer who, when meeting Mona while she was out looking for fruits and vegetables to fill her stomach, shared half their food with her.<br>\"Out here, we've gotta have each other's backs.\"<br>This was not something inscribed on these so-called principles of the world. And many other such things she encountered on her journey — the honesty of a thief, a robber's change of heart, a coward's courage, the good deeds of a wicked person...<br>Mona began to have some doubts, but she also felt like she finally had her feet on solid ground.<br>When she was again alone with her thoughts under the stars, she marveled that her research had been so full of holes.<br>Perhaps she would have to continue researching the world's principles for the rest of her life.",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「星座相談」",
-                "Content": "フォンテーヌ廷の主流新聞『スチームバード新聞』には、様々なコーナーがあり、七国の情報からゴシップまで、なんでも書かれている。<br>モナが担当している『星座相談』は、星占いのファンと専門家のために設けられた星座コーナーだ。この機会を得たのは偶然だった。<br>前にこのコーナーに寄稿していた作家が旅をしている時、たまたま「変わった占星術師」の情報を耳にした。星占いファンとしての好奇心に駆られるまま、彼はモナを訪問した。<br>モナに会い、会話を交わした作家は、モナの知識量に惹かれた。<br>ちょうどその時期、作家は引退について考えていた。お金に困っているモナを助けようと、作家は『スチームバード新聞』の編集長にモナを紹介した。<br>モナの最初の記事『占星術入門』が発表されて以来、気軽に楽しめる『星座相談』の雰囲気が一変した。<br>毎回、半分以上の内容が「星体運行」のような難しい話題で占められ、参考文献やたくさんの注釈に加えて、手描きの星の挿絵まで描かれていた。<br>学術研究のような書き方は、読者に受け入れられないのではと、編集長は心配した。たが意外なことに、新聞社に読者からたくさんの手紙が届いた。<br>「本当にすごいね。よくわからないけど、とにかく面白い。今日から私は『アストローギスト · モナ · メギストス』先生のファンだ」<br>編集長から、寄稿継続の連絡をもらったモナは、ほっと息を吐いた。<br>——お祝いに初めてもらった報酬で、ずっと欲しかった最新のプラネタリウムを買うことにしよう。",
+                "Title": "All Things Astrological",
+                "Content": "The Court of Fontaine's mainline newspaper, The Steambird, has many a featured section that contains all sorts of news and gossip drawn from every corner of the seven nations.<br>The section Mona contributes to is known as \"All Things Astrological,\" and it is a column specifically targeted at hobbyists and professionals. That she had this opportunity at all was pure chance.<br>When the previous contributing author was traveling the world, he heard tell of a strange astrologist, and his hobbyist's curiosity compelled him to seek her out.<br>Their correspondence left him deeply impressed.<br>As it happened, he was also looking to retire, and seeing that Mona was strapped for Mora, reached out to help her by recommending her to the editor-in-chief of The Steambird.<br>When Mona released her first column, \"An Introduction to Astrology,\" the column, heretofore known for being easy reading, experienced a massive shift in tone.<br>Most of each issue was dedicated to discussing the movement of celestial bodies and other difficult (and obscure) topics. Academic quotations, dense footnotes and even the occasional hand-drawn star maps abounded in these writings.<br>The editor-in-chief could not help but feel worried that this approach was too academic. Would it find acceptance with long-time readers? As it turned out, there was no need to fret. The publishing house received a great many letters that read something like this:<br>\"Wow, this is amazing. I don't really get it, but this is super interesting. Consider me a fan of Astrologist Mona Megistus.\"<br>After getting approval to continue submitting manuscripts, Mona could finally heave a sigh of relief.<br>Now, how best to celebrate... Ah yes. Perhaps she should use her first paycheck to purchase that latest-edition celestial globe she'd had her eye on for a while now...",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "神の目",
-                "Content": "モナにとって、「神の目」はただの神の眷属の証であり、特に気にするほどのものではない。<br>しかし、その価値は「魔力を引き出す外付け器官」に留まらない。<br>力を持つこと自体は悪いことではない。ただ、偉大なる「理」に比べ、「武力」は微小な概念に過ぎないのだ。<br>神ですら、この世界の規律に捕らわれている。そして、モナが求めるのは遠い星空の中にある世界の究極の真理だ。<br>神から認められた証や力の源である「神の目」に、彼女は媚びない。<br>とは言え、この実用性のない「神の目」は彼女の大切なものだ。<br>これは、彼女が師匠からもらった道具であり、師匠と一緒に過ごした日々の唯一の証だ。<br>女の子がアクセサリーを身に着けるように、彼女はこの精巧な道具とその中に秘められた記憶と共に、いくつもの日々を過ごしてきた。<br>そしてある日、彼女の「神の目」は突如、この古い道具に降臨した…",
+                "Title": "Vision",
+                "Content": "To Mona, that her Vision was sent to her from the gods doesn't mean a great deal.<br>This is not to say that possessing an external focus for elemental power is not useful.<br>Having power is always a good thing, but when compared to lofty \"truth,\" \"martial prowess\" is such a pathetically small concept.<br>The gods, too, are bound by the rules of this world. Mona seeks the final truth of the world, hidden amidst the sea of stars.<br>As such, she does not have any reverence for her Vision, which the people of this world consider to be a sign of divine favor and the source of all power.<br>Nonetheless, this item that serves no practical use in her hands is something that she treasures greatly.<br>It was gifted to her by her teacher as a teaching aid, and it is the only evidence of their time together as master and pupil.<br>She preserves these distant memories with great care. This exquisitely-made teaching aid thus accompanied her everywhere, like an accessory worn by any other maiden.<br>Until one day, when a Vision of her very own would quietly indwell this old teaching aid...",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "初めまして…",
-                "Content": "私の名前はアストローギスト · モナ · メギストス、「偉大なる占星術師モナ」っていう意味です。私に占って欲しいのなら、名前を覚えることが私に対する最低限のマナーですよ…一文字も間違えちゃだめですからね！",
+                "Title": "Hello",
+                "Content": "I am Astrologist Mona Megistus, meaning \"The Great Astrologist Mona.\" If it is divination you seek from me, then I ask you respect my name by learning it wholly, here and now.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 占い",
-                "Content": "占いとは、人の決まった運命を正確に示すものです。行き過ぎた装飾は、かえって人々の誤解を招くことになってしまいます。",
+                "Title": "Chat: Astrology",
+                "Content": "Divination is about precisely foretelling one's written destiny. Over-embellishing that fate only leads to misconception.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 生活",
-                "Content": "物欲を抑えることは占星術師の修行の一部。質素な生活を送ることで、世界の真実を覗くことができるのです。",
+                "Title": "Chat: Life",
+                "Content": "Astrologers must rid themselves of material desires. Only by ridding oneself of clutter can one see the true world around them.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 運命",
-                "Content": "変えられない、逆らえない、受け入れる以外何もできないのが運命の運命たる所以なのです。",
+                "Title": "Chat: Fate",
+                "Content": "Fate is called as such, for it cannot be changed, nor can it be reversed. It can only but be accepted.",
                 "Tips": []
             },
             {
-                "Title": "雨の日…",
-                "Content": "こんな大雨じゃ…星の光どころか、水占の盤も見えません。",
+                "Title": "When It Rains",
+                "Content": "With rain this heavy, not only are the stars clouded, so too is my scryglass hazy.",
                 "Tips": []
             },
             {
-                "Title": "雷の日…",
-                "Content": "この雷は…どの星空から落ちてくるものだったでしょうか？",
+                "Title": "When Thunder Strikes",
+                "Content": "Which of the starry skies do these thunderbolts fall from?",
                 "Tips": []
             },
             {
-                "Title": "雪の日…",
-                "Content": "純粋な雪解け水は、水占の盤に最も適しているんですよ。",
+                "Title": "When It Snows",
+                "Content": "The pure waters of melted snow are optimal for hydromancy.",
                 "Tips": []
             },
             {
-                "Title": "晴れの日…",
-                "Content": "ん～…占わなくても分かるくらい良い天気です。",
+                "Title": "When the Sun Is Out",
+                "Content": "One need not scry to know today's weather will be good.",
                 "Tips": []
             },
             {
-                "Title": "おはよう…",
-                "Content": "タイミングが悪かったですね、明けの明星はついさっき消えたばかり…朝食？も、もう食べましたよ。",
+                "Title": "Good Morning",
+                "Content": "Your arrival is untimely. The morning star has just waned... Breakfast? No, I—I've already eaten.",
                 "Tips": []
             },
             {
-                "Title": "こんにちは…",
-                "Content": "もうお昼ですね、何を食べましょうか。へっ？私？…私はサラダでいいのです。質素な生活は…占星術師の修行の一環ですからっ！",
+                "Title": "Good Afternoon",
+                "Content": "Noon is upon us, we should eat. Hm? I... I will have a salad, for simplicity is the way of the astrologer.",
                 "Tips": []
             },
             {
-                "Title": "こんばんは…",
-                "Content": "もう夜ですか、もう少ししたら占いを始められます…えっと、昨日の原稿って終わってましたっけ…",
+                "Title": "Good Evening",
+                "Content": "Nightfall has arrived. I will soon be able to begin my divination. Ah... Did I finish writing my astrology column last night...?",
                 "Tips": []
             },
             {
-                "Title": "おやすみ…",
-                "Content": "こんな時間なのに、明日締め切りの原稿がまったく進んでません…なんですか？もう寝るんですか？うー…私も寝たいのにぃ…",
+                "Title": "Good Night",
+                "Content": "It's already so late, and I'm no further along on finishing tomorrow's astrology column. What? You're off to sleep? *sigh* I wish I could sleep now too...",
                 "Tips": []
             },
             {
-                "Title": "モナ自身について…",
-                "Content": "占星術師の仕事は、悩める人々にその運命を正確に示すことです。これまでずっとそうしてきましたけど…運命を受け入れられなかった者もいました。",
+                "Title": "About Mona",
+                "Content": "The work of the astrologer is to show people what fate has in store for them, and that's exactly what I do. There will always be those, however, who are unable to accept what they are told.",
                 "Tips": []
             },
             {
-                "Title": "仕事について…",
-                "Content": "どうして、占いではなく執筆の仕事でお金を稼ぐのかですか？…モラのために「水占の術」を使いたくないんです…それにお金のために「水占の術」を学んだわけじゃありませんから。",
+                "Title": "About Us: Work",
+                "Content": "Why do I write reports rather than using my divination to earn Mora? I would never use hydromancy for the sake of Mora, nor did I learn hydromancy for that purpose.",
                 "Tips": []
             },
             {
-                "Title": "私の運命について…",
-                "Content": "分かってます。やむを得ない場合を除き、占星術師は自身の運命を占いません。こういった行為は運命の矛盾を招くことになるから危険だって、昔おばばが言ってました。",
+                "Title": "About Us: My Fate",
+                "Content": "I don't know. Unless left with no other choice, astrologers do not foretell their own fate. The elders of my art warned against it, for it can turn fate in on itself, which is incredibly dangerous.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "あなたの運命について",
-                "Content": "あなたはこの世界の人間じゃないから、正確な予言をしてあげることができません。唯一言えるのは、あなたが歩む道はまだまだ先が長いってことでしょうか。",
+                "Title": "About Us: Your Fate",
+                "Content": "As you are not from this world, I am unable to give you a prediction. All I can tell you is that your journey is far from over.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について · 嫌厭",
-                "Content": "「神の目」を手に入れたばかりの頃、おばばが偉ぶって「真実を求める心があらんことを」って言ってました。結局「神の目」は「水占の術」の何の役にも立たなかったですし、ずぶ濡れになるだけでしたけど…",
+                "Title": "About the Vision: Disdain",
+                "Content": "When I first received my Vision, the elderly woman that gave it to me, she put on this air and said \"May your heart of truth be with you.\" And yet this thing does nothing for my hydromancy, all it does is get me wet.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "「神の目」について · 価値",
-                "Content": "でも、「神の目」をアクセサリーとして身につけるのは悪くありません。なにせ、これはあのケチなおばばが初めて私にくれたものですから。",
+                "Title": "About the Vision: Value",
+                "Content": "That said, a Vision doesn't hurt to have as a little accessory. It is, after all, the one useful study tool that miserly old lady ever gave me, in a rare act of generosity.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "シェアしたいこと…",
-                "Content": "「命ノ星座」って聞いたことありますか？「命ノ星座」は「神の目」の所有者の運命が星空に映った物、というのが占星術師の見解です。その者の過去、現在、未来、全てがその中にあるんですよ。",
+                "Title": "Something to Share",
+                "Content": "Do you know about constellations? Astrologers believe that the patterns of the stars map out the destiny of Vision bearers — past, present, and future, everything is written in the stars.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "興味のあること…",
-                "Content": "あなたの隣にいるおチビちゃんは、一体どこから来たんでしょうか？どんな手段を用いても、その運命の片鱗すら見ることができません。<br>…ええっ？あなたも知らないんですか？",
+                "Title": "Interesting Things",
+                "Content": "This... travel companion of yours — do you know anything of her origins? No matter what, I cannot seem to discern a single shred of information regarding this floating fairy's fate.<br>...Oh? So you don't know where she comes from, either?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ジンについて…",
-                "Content": "あの西風騎士団の代理団長？彼女の「命ノ星座」は「仔獅子座」ですね。この星座は力と早すぎた責任を表しています。「雄獅子」が早くして群れを離れた結果、獅子の群れの栄光を完全に継承するまで彼女は成長し続けます。",
+                "Title": "About Jean",
+                "Content": "You mean the Acting Grand Master of the Knights of Favonius? Her constellation is Leo Minor, which represents strength and responsibility shouldered too young... Though the lioness has been separated from her pride for a long time, she grows from strength to strength, and the day will come when she is ready to return as its glorious leader.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "アルベドについて…",
-                "Content": "アルベド？あぁ…雑事に追われることなく、研究に専念できる彼が羨ましいです。なんて素敵な暮らしなんでしょうか。もしあのおばばの頭がもっとまともだったら、私もあんな生活を送れたのに…",
+                "Title": "About Albedo",
+                "Content": "Albedo? Ah... I envy his ability to solely focus on his research without getting bogged down in mundane worldly affairs. What a wonderful life! If that batty old lady hadn't had one too many screws loose, perhaps that's the life I'd be living by now myself...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "クレーについて…",
-                "Content": "アリスさんの娘のことですか？西風騎士団に住んでて、アルベドが彼女の面倒を見てるんですよね…なんというか、さすが幸運を象徴する「四つ葉座」、羨ましい限りです…<br>あっでも、私が彼女のように幸運に恵まれてたら、まずあのおばばとは出会ってなかったでしょうね。",
+                "Title": "About Klee",
+                "Content": "Ah yes, Alice's daughter. She's in the custody of the Knights of Favonius, and Albedo looks after her too. She's blessed to have Trifolium as her constellation, which represents good luck. I'm slightly envious... *smirk*<br>Although, if I'd been blessed with good luck, I suppose I never would have had the great honor of running into that old woman, would I...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ディルックについて…",
-                "Content": "ディルック · ラグヴィンド。「夜梟座」が彼の「命ノ星座」です、闇夜の見張りと孤独な守護を象徴する星座ですね。彼が認める白昼が訪れるまで、彼は孤独と共に歩み続けます。<br>あれ、ちょっと待ってください、「夜梟座」は富を象徴する星座でしたっけ？",
+                "Title": "About Diluc",
+                "Content": "Diluc Ragnvindr. His constellation, Noctua, represents vigilance in the darkness of night... A lone guardian keeping watch, longing for the splendor of dawn, yet destined to solitude in the dark days preceding its arrival.<br>...Or, wait, maybe Noctua's the one tied to wealth...?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ガイアについて…",
-                "Content": "ガイア · アルベリヒですか？彼の「孔雀羽座」は高貴さを象徴すると同時に、「華麗なる隠蔽」を象徴するものです。彼は自分の過去を断ち切ったと思ってるらしいですけど。運命の日が訪れた時、彼は、再び選択を迫られるでしょう。",
+                "Title": "About Kaeya",
+                "Content": "Kaeya Alberich? He's a Pavo Ocellus. Destined for greatness and grandeur... and to hide ugly realities behind a layer of charm and elegance. He believes he has made a clean break with his past, but one day fate will catch up with him. When it does, he will have a major decision to make.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "リサについて…",
-                "Content": "彼女の「命ノ星座」は「砂時計」が名前の由来です。知識と時間、等価交換を象徴しています。一粒の砂が落ちれば、時間…あるいは命の瞬間が過ぎていく。砂が落ちるのを止めたければ、砂時計を横向きにして「時を止める」しかありません…簡単に言うと、やり方を変えてサボるってことですね。",
+                "Title": "About Lisa",
+                "Content": "A Tempus Fugit... The constellation derives its name from the hourglass, and stands for knowledge and time — or rather, the trade-off between them. As each grain of sand falls down, a moment of time — of life, even, dies for good. To stop the unrelenting flow of sand, one would have to turn the hourglass on its side. But once the sand comes to rest, it remains motionless forever... Hmm, maybe \"becomes lazy\" is more accurate than \"comes to rest,\" in this case.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ウェンティについて…",
-                "Content": "ウェンティ？あの毎日ダラけてる吟遊詩人のことですか？あの人に何か面白いことでも？ちょっと占ってみましょうか…<br>あ、あれっ、水占の盤が…何も見えません。ど、どうして急に風が、目が開けてられません！私の帽子！ふ、服まで吹き飛ばされそうです！止めて！もうやめる、やめますからぁぁぁっ！",
+                "Title": "About Venti",
+                "Content": "Venti? The bard that sits around doing nothing all day? What's so interesting about him? Sure, I guess I can take a look...<br>Huh, that's weird, the scryglass, it's... I can't see a thing... this wind... I can't... open my eyes! No, my hat! Ah! My clothes, stop! The wind's going to strip all my clothes off! Make it stop, make it stop! ...Alright, alright! I'll never do this again!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "モナを知る · 1",
-                "Content": "それって…私とお喋りしたいってことですか？うーん、時間を無駄にするようなことってあまりしないんですが…それにまだ終わってない原稿もたくさんありますし…うん、でもあなただったら、ダメってことはありません。ふふっ、気分転換です。",
+                "Title": "More About Mona: I",
+                "Content": "You want to chat... for fun? Oh... I don't usually have spare time for such activities, especially when I have so many columns left to write... Then again, since it's you, it might be worth it. Hehe, a change of pace once in a while isn't such a bad thing.",
                 "Tips": []
             },
             {
-                "Title": "モナを知る · 2",
-                "Content": "占星術師としての収入…？お金のような…もので、占星術を語らないでください！よく聞きなさい、私の「水占の術」はこのテイワット大陸で、唯一真実の運命を覗ける占術です！モラだろうと宝石だろうと「運命」を計ることはできません！だから、もうそんな愚問二度としないでください！",
+                "Title": "More About Mona: II",
+                "Content": "Income? From astrology...? You can't use... things like Mora to determine the value of astrology! You need to understand: hydromancy is the one and only means of discerning people's true destiny in the whole of Teyvat! No matter how much Mora or gems you might have, the value of fate is quite simply incalculable! Perhaps not the smartest question you might have had for me...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "モナを知る · 3",
-                "Content": "私の占い術ですか？言っても分からないと思いますが。ふふん、まあ…少しくらい説明してあげなくもないです。<br>私が使う「水占の術」は水面に映った星空の幻象に基づいて運命を導き出す占術です。水面に映った偽りの空を通して、世界の真実を覗きます。これはあのおばばが残した唯一のちゃんとした研究成果なんですよ。",
+                "Title": "More About Mona: III",
+                "Content": "You want me to explain how astrology works? I'm not sure you'd understand even if I told you. But since you ask... The method I use is called hydromancy. The art of inferring fate from the illusory reflection of the stars on the water's surface. The inverted reflection in the water is an image of the heavens from within which the truth of our world can be observed. ...It is the one and only success story of that old lady's research endeavors.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "モナを知る · 4",
-                "Content": "アストローギスト · モナ · メギストス、この名前はおばばと私が一緒に決めたんです。名前の綴りにはおばばの好きなものが含まれてるって聞きました。でもおばばってたまに私のこと「メギ」って呼ぶんですよ。「モナ」とは違って、なんか幼名みたいですよね…だから、あなたはその名前で呼ばないでくださいね！恥ずかしいですから！もう…教えなければよかったです！",
+                "Title": "More About Mona: IV",
+                "Content": "Mona Megistus, the Astrologist — we came up with that name together, the old lady and me. She said it had a nice ring to it... But then she started calling me 'Meg' for short, which is obviously unnecessary, because clearly 'Mona' is already suffice for a shorter name— No! You are NOT allowed to call me that, it's embarrassing! Gah! I knew I shouldn't have told you!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "モナを知る · 5",
-                "Content": "占星術師にはある1つの禁忌があります。占いをするとき助言をしてはいけないんです、あくまで告げるのは予言だけ。これは占い師自身が他人の「運命」に陥らないためです。けどあなたなら、その「禁忌」を破ってもいいかもしれませんね。<br>なぜなら、私たちの「運命」はすでに交わっているんですから。",
+                "Title": "More About Mona: V",
+                "Content": "The golden rule all fortune-tellers abide by is: never offer advice. Only state the results of the divination. Otherwise, you risk your fate becoming tangled up with that of your subject. But for you, I will make an exception to this rule — because our fates have been intertwined from the beginning.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "モナの趣味…",
-                "Content": "私の趣味ですか？星空を眺めることですよ。この現実的すぎる世界で、私たちはみんな星空を眺める必要があると思います。ましてや私は占星術師ですからね。",
+                "Title": "Mona's Hobbies",
+                "Content": "My hobby? Stargazing! In this all-too-real world in which we live, we all need to look up from the dust once in a while and fix our gaze on the stars, in a spirit of wonder... That, plus the whole thing about me being an astrologer.",
                 "Tips": []
             },
             {
-                "Title": "モナの悩み…",
-                "Content": "器具の修繕費、予約したプラネタリウムの残金、学術雑誌の注文代、来月の家賃…どれを先に支払うべきでしょうか。やっぱり…先にプラネタリウムの残金ですかね、品切れになったら嫌ですから…",
+                "Title": "Mona's Troubles",
+                "Content": "*sigh* The equipment repair bill is due, and so is the final payment for that celestial globe I ordered... Also, I still need to renew my journal subscriptions, not to mention pay the rent... Hmm, which one to prioritize? ...Ah, I'll pay off the celestial globe first. If I leave it any longer, they'll sell out, and then I'll never get my hands on one...",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "サラダ、サラダです！サラダこそこの世界で最高の食べ物ですよ。原価が安くて、手間もかからない、その上お腹を満たせます。それに食べやすいですし、原稿を書く時や器具の修理をする時もお手軽にいただけます。",
+                "Title": "Favorite Food",
+                "Content": "Salad. Salad is by far the best food in the world. Cheap to buy, easy to whip up, filling, and it's the most convenient thing there is when you're working on a column or fixing some equipment — I mean, who's got time for a proper dinner anyway?",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "…値段が高くて手が届きにくい食べ物です。だって、その…モラを不必要なまでに使って食欲を満たすのは、低俗で忌避すべき行為ですから。",
+                "Title": "Least Favorite Food",
+                "Content": "You know, all those... overpriced, fancy foods. Personally, I think it's uncivilized and, frankly, dangerous to splash out and indulge yourself every time you have a little hunger pang.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "ふぅ、満足しました——あなたと知り合えたのも、悪くないことですね。",
+                "Title": "Receiving a Gift: I",
+                "Content": "Ah, so satisfied... Who would have thought knowing you would bear so many benefits.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "もう一度確認しますが、本当に…奢ってくれるのですか？",
+                "Title": "Receiving a Gift: II",
+                "Content": "Just to be clear... you're sure I don't have to pay... for any of this?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "別に不満を言うわけではありませんが、その…うぅ…あまりお腹が膨れませんでした。",
+                "Title": "Receiving a Gift: III",
+                "Content": "I don't mean to nitpick, or anything, it's just... I haven't quite eaten enough.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとうございますっ！はい、この袋をどうぞ。中には困難を乗り越えるため力になってくれる「助言」が入っています。くれぐれもいま開けないでくださいね。この先の1年で、いずれこの袋を開ける日が来ますから。",
+                "Title": "Birthday",
+                "Content": "Happy Birthday. Here's my gift to you — it's a bag containing some words of advice that may help you through tough patches. ...No, don't open it yet. During the year ahead, this bag will open itself when the right time comes.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "これが運命、私はとうに知っていましたよ。",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "This was ordained by fate! Long had I foreseen it.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "…もう一歩進めば、世界の真実に辿り着くことができるのでしょうか？",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "...One step closer. Maybe soon I shall finally uncover the truth of this world?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "偽りの空、星空の下の運命はもう決まっています。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "My scryglass has long since preordained all that will take place beneath the stars it reflects.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "水面の影、さざ波から明けの明星が昇るのが垣間見えますね。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "In the reflection of the water, I see the ascension of the morning star.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "水中幻願。",
+                "Title": "Elemental Skill: I",
+                "Content": "Let me scry!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "…運命の虚影。",
+                "Title": "Elemental Skill: II",
+                "Content": "Shadows of fate!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "運命よ、水面に映るのです。",
+                "Title": "Elemental Skill: III",
+                "Content": "Delve into destiny!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "運命よ、ここにいでよ。",
+                "Title": "Elemental Burst: I",
+                "Content": "Fate is upon you.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "これが運命です。",
+                "Title": "Elemental Burst: II",
+                "Content": "Written in the stars!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "運命には逆らえません！",
+                "Title": "Elemental Burst: III",
+                "Content": "Decided by destiny!",
                 "Tips": []
             },
             {
-                "Title": "風の翼を広げる · 1",
-                "Content": "これで星空がよりはっきり見えます…",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Scry the sky!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "今後もこのようなことがあればいいのですが…",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "We could do with some more fortune...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "家賃と食費の足しになります！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "This should cover food and rent for a while!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "ああ…お宝を見つけるのっていいですね…",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Ah, finding treasure is pretty exhilarating!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "判断に迷います…",
+                "Title": "Low HP: I",
+                "Content": "My vision is clouded...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "嫌な運命です…",
+                "Title": "Low HP: II",
+                "Content": "Odius fate...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "ここまでとは…計算外です！",
+                "Title": "Low HP: III",
+                "Content": "This was not foretold!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "これ以上無理すると倒れてしまいます。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Do not tempt fate.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "あなたの運命はまだ終わってません。",
+                "Title": "Ally at Low HP: II",
+                "Content": "This is not your destiny.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "星空が…暗くなっていきます…",
+                "Title": "Fallen: I",
+                "Content": "The stars... are fading...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "これが逆らえない…運命…",
+                "Title": "Fallen: II",
+                "Content": "Destiny cannot be... denied.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "運命を見るのもこれでおしまい…",
+                "Title": "Fallen: III",
+                "Content": "My reckoning... has come...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "しつこいです。",
+                "Title": "Light Hit Taken: I",
+                "Content": "Curses.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "ちょっと…離れてくださいっ！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Leave my space!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "これが、運命です。",
+                "Title": "Joining Party: I",
+                "Content": "This is destiny.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "仕方ありませんね。",
+                "Title": "Joining Party: II",
+                "Content": "This is how it must be.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "満天の星は、この掌の中にあります。",
+                "Title": "Joining Party: III",
+                "Content": "It is as the stars foretold.",
                 "Tips": []
             }
         ]
@@ -447,15 +447,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340008,
-                "Name": "星と月の約束",
-                "Desc": "モナの衣装。占星術の概念である「運命の時」を迎えるため、特別に買った服。プラネタリウム予約金で得た三割引きクーポンに感謝。",
+                "Name": "Pact of Stars and Moon",
+                "Desc": "Mona's outfit. A costume made specifically to encompass the astrological concept of \"the destined moment,\" thanks to the 30% discount ticket she got from the celestial globe refund.",
                 "Icon": "UI_AvatarIcon_MonaCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "星命流転",
-                "Desc": "モナの衣装。生地の量を減らしたことで、コストパフォーマンスに特化した軽快な服装。",
+                "Name": "Flowing Fate",
+                "Desc": "Mona's outfit. A light astrologist's outfit that does away with superfluous fabric to provide top quality at an affordable price.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -463,9 +463,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108114,
             "JD": 108030,
-            "Name": "<b>最高の知恵·生活</b>",
-            "Eff": "チーム全員の会心率+16%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "モナのオリジナル料理。偉大なる占星術師による偉大な料理、その偉大さはこの料理は効率よく空腹を満たせるところにある。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' CRIT Rate by 16% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Mona's specialty. A great work from a great astrologer. Its greatest aspect lies with its cost-effectiveness in filling one's stomach.",
             "Recipe": {
                 "100018": 2,
                 "100001": 2,
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>モナ·天星</b>",
-            "Desc": "名刺の飾り紋。<br>満天の星が水の中に映り、少女は俯いてその中の喜びと悲しみ、巡り合いと別れを見ている。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>A girl gazes down at the stars' reflection on the water, pondering the joys and sorrows of life.",
             "Pic": "UI_NameCardPic_Mona_P"
         }
     }

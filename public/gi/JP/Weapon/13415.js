@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素爆発ダメージ+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 、元素爆発の会心率+ <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color> 。"
+                    " "
                 ]
             }
         }

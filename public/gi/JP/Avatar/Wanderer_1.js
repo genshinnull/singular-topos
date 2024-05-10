@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 幡舞鳴弦",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>風刃による最大3段の連続攻撃を行い、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、前方に高圧気流を凝集して<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から風元素の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。",
+                        "Name": "Normal Attack: Yuuban Meigen",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 attacks using wind blades, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina, gathers a build up of high wind pressure, and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the power of Anemo, the Wanderer plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "68.714%",
                                     "74.307%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "65.016%",
                                     "70.308%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "47.644%+47.644%",
                                     "51.522%+51.522%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "132.08%",
                                     "141.986%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "羽画 · 風姿華歌",
-                        "Desc": "大気の力を凝集し、その力を借りて大地の束縛を振り払う。周囲に<color style='color:#80FFD7;'>風元素ダメージ</color>を与え、空中に飛び上がり「児姿優風」状態に入る。<br><br><color style='color:#FFD780;'>児姿優風</color><br>この状態の時、放浪者は落下攻撃を行うことができない。また、通常攻撃と重撃はそれぞれ空居 · 不生断と空居 · 風刀界へと変わり、与えるダメージおよび影響範囲がアップする。これらのダメージは、それぞれ通常攻撃ダメージと重撃ダメージに見なされる。なお、空居 · 風刀界を行う際にスタミナは消費されない。<br>この状態の時、放浪者は空中を浮遊し続け、行動は以下の特性を持つ。<br> · 持続的に「空居力」を消費し、浮遊状態を維持する。<br> · ダッシュすると、追加で空居力を消費して空中を素早く移動する。長押しによるダッシュは持続的に空居力を消費し、高速移動を維持する。この効果はダッシュに取って代わる。<br> · ジャンプすると、追加で空居力を消費して浮遊する高度を上げる。長押しによるジャンプは持続的に空居力を消費し、高度を上げ続ける。<br><br>空居力が尽きると、この状態は解除される。<br>児姿優風の継続時間中に再び元素スキルを発動すると、この状態は解除される。<br><br><i>「浮世傾舞、秘すれば花。」</i>",
+                        "Name": "Hanega: Song of the Wind",
+                        "Desc": "Concentrates the power of the winds to break free from the shackles of the earth, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> before leaping into the air and entering the Windfavored state.<br><br><color style='color:#FFD780;'>Windfavored</color><br>The Wanderer cannot perform Plunging Attacks in this state. When he uses Normal and Charged Attacks, they will be converted into Kuugo: Fushoudan and Kuugo: Toufukai respectively; the DMG they deal and their AoE will be increased, and their DMG will be considered Normal and Charged Attack DMG respectively. Kuugo: Toufukai will not consume Stamina.<br>The Wanderer will hover persistently during this time. While this state is active, the Wanderer's movements gain the following properties:<br> · Persistently consumes Kuugoryoku Points to maintain this hovering state.<br> · When sprinting, additional Kuugoryoku Points will be consumed for the Wanderer to accelerate mid-air. Holding sprint will cause persistent Kuugoryoku Point consumption to maintain speed. This effect will replace his default sprint.<br> · Jumping expends extra Kuugoryoku Points to increase hovering height. Holding jump will cause persistent Kuugoryoku Point consumption to keep increasing hovering height.<br><br>Running out of Kuugoryoku Points will end the Windfavored state.<br>A second cast during the duration of Windfavored will also end it.<br><br><i>\"The world dances in a weightless whirl, presenting a secret that can only be found in the flowers.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Wanderer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "95.2%",
                                     "102.34%",
@@ -191,96 +191,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "空居 · 不生断のダメージ",
+                                "Desc": "Kuugo: Fushoudan DMG",
                                 "ParamLevelList": [
-                                    "132.983%通常攻撃ダメージ",
-                                    "134.958%通常攻撃ダメージ",
-                                    "136.933%通常攻撃ダメージ",
-                                    "139.5%通常攻撃ダメージ",
-                                    "141.475%通常攻撃ダメージ",
-                                    "143.45%通常攻撃ダメージ",
-                                    "146.018%通常攻撃ダメージ",
-                                    "148.585%通常攻撃ダメージ",
-                                    "151.153%通常攻撃ダメージ",
-                                    "153.72%通常攻撃ダメージ",
-                                    "156.288%通常攻撃ダメージ",
-                                    "158.855%通常攻撃ダメージ",
-                                    "161.423%通常攻撃ダメージ",
-                                    "163.99%通常攻撃ダメージ",
-                                    "166.558%通常攻撃ダメージ"
+                                    "132.983% Normal Attack DMG",
+                                    "134.958% Normal Attack DMG",
+                                    "136.933% Normal Attack DMG",
+                                    "139.5% Normal Attack DMG",
+                                    "141.475% Normal Attack DMG",
+                                    "143.45% Normal Attack DMG",
+                                    "146.018% Normal Attack DMG",
+                                    "148.585% Normal Attack DMG",
+                                    "151.153% Normal Attack DMG",
+                                    "153.72% Normal Attack DMG",
+                                    "156.288% Normal Attack DMG",
+                                    "158.855% Normal Attack DMG",
+                                    "161.423% Normal Attack DMG",
+                                    "163.99% Normal Attack DMG",
+                                    "166.558% Normal Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "空居 · 風刀界のダメージ",
+                                "Desc": "Kuugo: Toufukai DMG",
                                 "ParamLevelList": [
-                                    "126.386%重撃ダメージ",
-                                    "127.966%重撃ダメージ",
-                                    "129.546%重撃ダメージ",
-                                    "131.6%重撃ダメージ",
-                                    "133.18%重撃ダメージ",
-                                    "134.76%重撃ダメージ",
-                                    "136.814%重撃ダメージ",
-                                    "138.868%重撃ダメージ",
-                                    "140.922%重撃ダメージ",
-                                    "142.976%重撃ダメージ",
-                                    "145.03%重撃ダメージ",
-                                    "147.084%重撃ダメージ",
-                                    "149.138%重撃ダメージ",
-                                    "151.192%重撃ダメージ",
-                                    "153.246%重撃ダメージ"
+                                    "126.386% Charged Attack DMG",
+                                    "127.966% Charged Attack DMG",
+                                    "129.546% Charged Attack DMG",
+                                    "131.6% Charged Attack DMG",
+                                    "133.18% Charged Attack DMG",
+                                    "134.76% Charged Attack DMG",
+                                    "136.814% Charged Attack DMG",
+                                    "138.868% Charged Attack DMG",
+                                    "140.922% Charged Attack DMG",
+                                    "142.976% Charged Attack DMG",
+                                    "145.03% Charged Attack DMG",
+                                    "147.084% Charged Attack DMG",
+                                    "149.138% Charged Attack DMG",
+                                    "151.192% Charged Attack DMG",
+                                    "153.246% Charged Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "初期空居力",
+                                "Desc": "Initial Kuugoryoku Points",
                                 "ParamLevelList": [
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント",
-                                    "100.0ポイント"
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "狂言 · 式楽伍番",
-                        "Desc": "大気を圧縮し、あらゆる煩悩を塵とする空洞を生み出し<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を複数回与える。<br>元素スキル「羽画 · 風姿華歌」の児姿優風状態時、元素爆発を発動した後、児姿優風状態は解除される。<br><br><i>「仄仄と 光そそぎし 朝焼けに 萩の風吹き 旧夢は沈みて」</i>",
+                        "Name": "Kyougen: Five Ceremonial Plays",
+                        "Desc": "Compresses the atmosphere into a singular vacuum that grinds all troubles away, dealing multiple instances of <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>If the character is in the Windfavored state due to the skill \"Hanega: Song of the Wind,\" Windfavored state will end after casting.<br><br><i>\"Bright be the narrowed gaze of the sky, casting its sight on dreams both past and present, like radiance washing over dust on the winds.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Wanderer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "147.2%×5",
                                     "158.24%×5",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "拾玉得花",
-                        "Desc": "<color style='color:#FFD780;'>羽画 · 風姿華歌</color>を発動時、<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>に触れると、触れた元素を基に現在の児姿優風状態に各種強化効果を与える。<br> · <color style='color:#80C0FF;'>水元素</color>：空居力上限+20ポイント。<br> · <color style='color:#FF9999;'>炎元素</color>：攻撃力+30%。<br> · <color style='color:#99FFFF;'>氷元素</color>：会心率+20%。<br> · <color style='color:#FFACFF;'>雷元素</color>：通常攻撃および重撃が敵に命中した後、元素エネルギーが0.8ポイント回復する。この方法による元素エネルギー回復は、0.2秒毎に1回のみ可能。<br><br>同時に獲得できる元素タイプと対応する強化効果は最大2種類まで。",
+                        "Name": "Jade-Claimed Flower",
+                        "Desc": "If <color style='color:#FFD780;'>Hanega: Song of the Wind</color> comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> when it is unleashed, this instance of the Windfavored state will obtain buffs according to the contacted element(s):<br> · <color style='color:#80C0FF;'>Hydro</color>: Kuugoryoku Point cap increases by 20.<br> · <color style='color:#FF9999;'>Pyro</color>: ATK increases by 30%.<br> · <color style='color:#99FFFF;'>Cryo</color>: CRIT Rate increases by 20%.<br> · <color style='color:#FFACFF;'>Electro</color>: When Normal and Charged Attacks hit an opponent, 0.8 Energy will be restored. Energy can be restored this way once every 0.2s.<br><br>You can have up to 2 different kinds of these buffs simultaneously.",
                         "Icon": "UI_Talent_S_Wanderer_05"
                     },
                     {
-                        "Name": "夢跡一風",
-                        "Desc": "<color style='color:#FFD780;'>児姿優風</color>状態時、放浪者の空居 · 不生断または空居 · 風刀界が敵に命中すると、16%の確率で「傾落」効果を獲得できる。「傾落」効果：放浪者は現在の児姿優風状態で空中ダッシュをすると空居力を消費せず、代わりに傾落効果を解除する。また同時に風の矢を4本放ち、それぞれ攻撃力の35%に相当する<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br>空居 · 不生断および空居 · 風刀界で傾落効果が発動しなかった場合、次回の発動確率+12%。発動判定は0.1秒毎に1回のみ行われる。",
+                        "Name": "Gales of Reverie",
+                        "Desc": "When the Wanderer hits opponents with Kuugo: Fushoudan or Kuugo: Toufukai in his <color style='color:#FFD780;'>Windfavored</color> state, he has a 16% chance to obtain the Descent effect: The next time the Wanderer accelerates in mid-air while in this instance of the Windfavored state, this effect will be removed, this acceleration instance will not consume any Kuugoryoku Points, and he will fire off 4 wind arrows that deal 35% of his ATK as <color style='color:#80FFD7;'>Anemo DMG</color> each.<br>For each Kuugo: Fushoudan and Kuugo: Toufukai that does not produce this effect, the next attack of those types will have a 12% increased chance of producing it. The calculation of the effect production is done once every 0.1s.",
                         "Icon": "UI_Talent_S_Wanderer_06"
                     },
                     {
-                        "Name": "廻色雲弦",
-                        "Desc": "弓と法器を突破する時、消費するモラ-50%。",
+                        "Name": "Strum the Swirling Winds",
+                        "Desc": "Mora expended when ascending Bows and Catalysts is decreased by 50%.",
                         "Icon": "UI_Talent_S_Wanderer_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "初番 · 茂風流羽行",
-                        "Desc": "<color style='color:#FFD780;'>児姿優風</color>状態時、放浪者の空居 · 不生断および空居 · 風刀界の攻撃速度+10%。<br>また、固有天賦「夢跡一風」により発射された風の矢は追加で攻撃力25%のダメージを与えられる。固有天賦「夢跡一風」を解放する必要がある。",
+                        "Name": "Shoban: Ostentatious Plumage",
+                        "Desc": "When in the <color style='color:#FFD780;'>Windfavored</color> state, the Attack SPD of the Wanderer's Kuugo: Fushoudan and Kuugo: Toufukai is increased by 10%.<br>Additionally, the wind arrows fired by the Passive Talent \"Gales of Reverie\" will deal an additional 25% of his ATK as DMG. You must unlock the Passive Talent \"Gales of Reverie\" first.",
                         "Icon": "UI_Talent_S_Wanderer_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "弐番 · 箙島廓白浪",
-                        "Desc": "<color style='color:#FFD780;'>児姿優風</color>状態時、空居力の上限値と現在の空居力の差が1あるごとに<color style='color:#FFD780;'>狂言 · 式楽伍番</color>の与えるダメージが4%アップする。<br>この方法でアップできる狂言 · 式楽伍番のダメージは最大200%までとなる。",
+                        "Name": "Niban: Isle Amidst White Waves",
+                        "Desc": "When in the <color style='color:#FFD780;'>Windfavored</color> state, <color style='color:#FFD780;'>Kyougen: Five Ceremonial Plays</color> will see its DMG increased by 4% per point of difference between the max amount of Kuugoryoku Points contrasted with Kuugoryoku's present capacity when using this skill.<br>Through this method, you can increase Kyougen: Five Ceremonial Plays's DMG by a maximum of 200%.",
                         "Icon": "UI_Talent_S_Wanderer_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "参番 · 久世舞夕顔",
-                        "Desc": "<color style='color:#FFD780;'>狂言 · 式楽伍番</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Sanban: Moonflower Kusemai",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kyougen: Five Ceremonial Plays</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wanderer_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "肆番 · 花月歌浮舟",
-                        "Desc": "<color style='color:#FFD780;'>羽画 · 風姿華歌</color>発動時、固有天賦「拾玉得花」で元素タイプと対応する強化効果を得ると、今回の発動で未獲得の強化効果をランダムで1つ獲得する。同時に獲得できる元素タイプと対応する強化効果は最大3種類まで。<br>固有天賦「拾玉得花」を解放する必要がある。",
+                        "Name": "Yonban: Set Adrift into Spring",
+                        "Desc": "When casting <color style='color:#FFD780;'>Hanega: Song of the Wind</color>, should the Passive Talent \"Jade-Claimed Flower\" be triggered, the character will gain buffs in correspondence to the contacted Elemental Type(s), and also obtain a random untriggered buff. A maximum of 3 such corresponding elemental buffs can exist simultaneously.<br>You must unlock the Passive Talent \"Jade-Claimed Flower\" first.",
                         "Icon": "UI_Talent_S_Wanderer_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "末番 · 今昔渡来殿",
-                        "Desc": "<color style='color:#FFD780;'>羽画 · 風姿華歌</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Matsuban: Ancient Illuminator From Abroad",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hanega: Song of the Wind</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wanderer_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "言祝 · 霞幕傾松風",
-                        "Desc": "<color style='color:#FFD780;'>児姿優風</color>状態時、放浪者が自ら発動した空居 · 不生断が敵に命中すると、下記の効果を発動する。<br> · 命中した位置に空居 · 不生断を追加で1回発動し、本来の40%分のダメージを与える。このダメージは通常攻撃ダメージとみなされる。<br> · 放浪者の空居力が40ポイント未満の時、空居力を4ポイント回復する。この方法による空居力の回復は、0.2秒毎に1回のみ可能。また、1回の児姿優風の継続時間中に最大5回まで発動可能。",
+                        "Name": "Shugen: The Curtains' Melancholic Sway",
+                        "Desc": "When the Wanderer actively hits an opponent with Kuugo: Fushoudan while in the <color style='color:#FFD780;'>Windfavored</color> state, the following effects will occur:<br> · Deals an additional instance of Kuugo: Fushoudan at the position hit, dealing 40% of the attack's original DMG. This DMG will be considered Normal Attack DMG.<br> · When the Wanderer falls below 40 Kuugoryoku Points, restores 4 Points to him. Kuugoryoku Points can be restored in this manner once every 0.2s. This restoration can occur up to 5 times within one Windfavored duration.",
                         "Icon": "UI_Talent_S_Wanderer_04"
                     }
                 ]

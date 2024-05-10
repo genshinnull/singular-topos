@@ -4,443 +4,443 @@ var _AvatarFetterConfig_ = {
     "64": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "「화유다관」은 리월에서 여가 시간에 방문하기 좋은 곳이다.<br>화유다관이 늘 붐비는 이유로는 첫째 사장인 범가 어르신의 탁월한 경영 능력과 초빙한 차 박사의 입담을 들 수 있다.<br>두 번째로는 리월에서 가장 유명한 극단인 「운한사」도 이곳 소속으로, 운한사의 기둥인 운근이 가끔 이곳에서 연극을 하기 때문이다.<br>맛있는 음식, 이야기꾼의 이야기는 괜찮은 곳에 가면 언제든지 즐길 수 있다. 그러나 운근의 연극을 볼 수 있는 기회는 날이면 날마다 있는 게 아니다.<br>그래서 운근의 팬들은 화유다관 앞에서 죽치고 그녀를 기다리며, 운근의 연극을 봤던 소감을 나누고는 한다.<br>다관은 단골손님이 많은데 그중, 열에 아홉은 운근의 팬이다.<br>범가 어르신도 이를 아주 뿌듯해한다",
+                "Title": "Character Details",
+                "Content": "Heyu Tea House has been a popular leisure spot for the people of Liyue.<br>Its business thrives on two things, one of them being its boss Fan Er'ye's business acumen in inviting a top-notch Tea Master who tells the best stories of all.<br>Besides that, there is also the performance of the acclaimed troupe, Yun-Han Opera Troupe. Its director and soul — a famed opera singer named Yun Jin — takes the stage at the tea house from time to time.<br>While one can always get delicious delicacies or good storytelling as long as one knows where to look, Yun Jin's performance does not just await one there.<br>As a result, you can always find fans of Yun Jin trying their luck at Heyu Tea House. While waiting for Yun Jin's performance, they discuss her past performances and how they feel about them.<br>As such, more people frequent the tea house, with nine out of ten of them being Yun Jin's fans.<br>Fan Er'ye couldn't be more satisfied with this state of affairs.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "리월에는 조상 대대로 내려온 전통 예술이 아주 다양한데, 리월극도 그중 하나이다.<br>리월극은 유구한 역사를 자랑하며 지금까지도 이어지고 있다. 지금의 리월극은 처음의 모습과는 조금 다르다.<br>하지만 다행히도 오늘날의 리월극은 고대 리월극의 어지럽고 복잡한 음악과, 감칠맛이 넘치는 곡조를 아직도 유지하고 있다.<br>오늘날의 리월 예술가들은 극단을 결성해 공연하는데, 여러 극단 중 가장 유명한 곳이 바로 「운한사」이다.<br>「운한사」는 희곡 가문인 운 씨 가문에 대대로 내려오는 극단으로, 지금 극단을 이끌고 있는 사람은 리월항에서 가장 명성이 높은 인물 중 한 명인 운근이다.<br>운근은 어렸을 때부터 유명세를 떨쳤다. 첫 공연에서부터 그녀는 맑고 청아한 목소리와 상큼하고 발랄한 옷으로 관중들 이목을 끌었다.<br>주역으로 활약한 연극이 많아지면서, 그녀의 다채롭고 진정성 있는 자연스러운 연기도 점점 더 무르익는다.<br>부드럽고 단아한 부잣집 아가씨든, 정의로운 영웅이든, 그녀는 모든 배역을 완벽하게 소화한다.<br>이 젊은 배우는 극본을 직접 쓰기까지 한다. 《사원을 가른 신녀》 외에도 최근에 운한사의 신작은 모두 운근의 손에서 탄생했다.<br>이러니 연극 팬들이 연극이 보고 싶을 때마다 화유다관에가서 운근의 일정을 알아보는 것이다",
+                "Title": "Character Story 1",
+                "Content": "Liyue Opera is one of the traditional arts of Liyue that has been passed down for generations.<br>Liyue Opera enjoys a long history, and it has gone through quite some changes from what it was originally created to be.<br>The good thing is, the Liyue Opera we see now retains the sophisticated-sounding vocals and richly varied melodies of old.<br>Liyue Opera performers usually perform in troupes, and the most acclaimed one of them is the Yun-Han Opera Troupe.<br>For generations, the troupe has been run by the historic house of Yun, and its current director is a prominent figure in Liyue Harbor — the opera singer Yun Jin.<br>Yun Jin made her name at a young age when she stunned her audience with a sweet voice and lively costumes in her debut performance.<br>The more she performs, the better-honed her animated and dynamic style becomes.<br>Whether it's a delicate and dignified young lady or a mighty and honorable heroine, she can play any role.<br>What's even rarer is that this young actress is also a playwright. Other than \"The Divine Damsel of Devastation,\" the Yun-Han Opera Troupe has performed many other new plays in recent years, all of which were written by Yun Jin.<br>With her superb skill, it is no wonder why long-time opera fans often visit Heyu Tea House to ask about Yun Jin's performance schedule when their starving ears demand good opera singing.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "운근은 리월의 예술가 가문에서 태어났다.<br>그녀의 어머니는 할아버지의 뒤를 이은 리월항에서 아주 유명한 명배우였고, 그녀의 아버지는 극작가였다.<br>이런 집안에서 태어나 리월극과 함께 자라온 운근은 항상 어머니를 따라 리월극을 불렀다.<br>어렸을 때의 취미가 평생 직업으로 이루어지기란 쉽지 않지만, 운근은 그렇지 않았다.<br>운근은 어렸을 때부터 연극에 빠져 부모님에게 먼저 가르쳐달라고 했다.<br>딸의 그런 모습에 부모는 기뻐하며 가르침을 아끼지 않았고, 이렇게 운근은 어려서부터 연극을 배우기 시작했다.<br>리월극은 신경 써야 할 게 많아서 제대로 배우려면 오랜 시간이 걸린다.<br>운근처럼 학습능력이 뛰어난 아이에게도 연극을 배우기란 쉽지 않았다. 평범한 아이는 다리 스트레칭과 대본 암기를 어려워하며 견디지 못하는데, 운근은 이를 물고 끝까지 버티고 제법 흉내도 잘 내었다.<br>그녀가 모든 걸 다 배웠을 때, 「운한사」에서 그녀의 성장 과정을 지켜본 단원들은 모두 감탄했다.<br>「리월항에 대단한 명배우가 탄생했어!」",
+                "Title": "Character Story 2",
+                "Content": "Yun Jin was born in a family of Liyue Opera performers.<br>Her father is a playwright, and her mother used to be a famous opera singer in Liyue Harbor, taking up the mantle from Yun Jin's grandfather.<br>In such an environment, Yun Jin was exposed to Liyue Opera at a very early age, often amusing herself by echoing her mother's singing.<br>A childhood hobby, as many would tend to believe, seems unlikely to be developed into a lifelong career, yet Yun Jin proved to be an exception.<br>She was serious about it and insisted on learning the art.<br>Her parents were delighted to see their daughter's determination and imparted everything they knew about the Liyue Opera to her. As such, Yun Jin started learning the opera early.<br>However, Liyue Opera is a complex art that takes years of perfection to master.<br>So even for a child as gifted as Yun Jin, what awaited her was sweat and tears. While ordinary children might shy away from the pain of hamstring stretches and the tedium of memorizing lyrics, little Yun Jin hung tough and became quite accomplished.<br>By the time she finished all the subjects in Liyue Opera, veterans of Yun-Han Opera Troupe who watched her grow up couldn't help but exclaim,<br>\"Yet another rising opera star is about to shine upon Liyue Harbor!\"",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "「운한사」에는 배테랑 배우들이 많았다. 운근 할아버지가 극단의 단장일 때부터 같이 해온 단원들이다.<br>운근이 할아버지에게 「운한사」를 물려받고, 그들은 운근의 극단 운영을 성심성의껏 도왔다.<br>그들은 자신이 하는 예술을 정말 좋아하다 못해 리월극 외의 모든 음악은 다 정통 예술이 아니라고 생각했다.<br>운근은 그들과 생각이 달랐고, 로큰롤이 지닌 엄청난 힘을 마음에 들어 했으며, 로큰롤 가수인 신염과 좋은 친구가 되기도 했다.<br>나이 많은 배우들은 무대에서 연습을 할 때 운근의 지시를 따르지만, 무대 밖에서는 운근을 손녀처럼 대한다.<br>「착하지, 매운 거는 목에 안 좋으니 먹으면 안 되고, 고기는 먹어도 되지만 살이 찌니까 적당히 먹어야 해.」<br>「정말 먹고 싶거든, 새우를 먹어. 그리고 그… 시끄럽기만 한 로큰롤은 듣지 마.」<br>로큰롤 공연을 듣고 돌아올 때마다, 운근은 그들의 잔소리를 들어야 한다.<br>고집이 센 어르신에게 이치를 따지기는 쉽지 않다. 잔소리를 조금이라도 적게 듣기 위해 어쩔 수 없이 그녀는 핑계를 대야 한다.<br>신염의 공연을 봤다고 하면 안 되겠지만, 범가 어르신의 양녀인 「성연」과 같이 리월극에 대해 이야기를 나눴다고 하면 넘어갈 수 있다.<br>어르신들은 로큰롤을 하는 신염을 좋아하지는 않지만, 범가의 성연에게는 호의적이기 때문이다.<br>「성연, 그 아가씨는 자수도 잘 놓고, 요리도 잘하는 훌륭한 사람입니다. 그 아가씨와 가깝게 지내면 본받을 게 많으니 참 좋군요.」<br>운근은 범가 어르신과 오래전에 입을 맞춰서 들통날 걱정은 없다. 이건 작은 거짓말이니까!",
+                "Title": "Character Story 3",
+                "Content": "Many veterans of the Yun-Han Opera Troupe first joined the troupe when Yun Jin's grandfather was in charge.<br>They have remained committed since Yun Jin took the troupe over.<br>Their love for the art of Liyue Opera is so deep — perhaps even to an excessive degree — that they frown upon any other forms of music performance, including rock 'n' roll.<br>Yun Jin, however, thinks otherwise. She finds that rock 'n' roll vibrates with vigor and even became friends with the rock 'n' roll musician Xinyan.<br>Elders of the troupe are glad to follow Yun Jin's lead during rehearsals, but when it comes to daily life, they treat her like their little granddaughter.<br>\"Sweetie, listen to us. No spicy food, it hurts your voice. Meat is fine, but refrain from eating too much, or you will put on weight.\"<br>\"If you really can't help yourself, have more shrimp. Stay away from the... roll 'n' roll thing. All they know is yelling.\"<br>These caring elders will nag Yun Jin about attending rock 'n' roll performance for hours on end.<br>Faced with the impossible mission of persuading stubborn granddads and grannies, Yun Jin has to be creative.<br>While it's not an option to go to Xinyan's performance, it's perfectly acceptable to visit Fan Er'ye's adopted daughter Xingyan and discuss Liyue Opera with her.<br>The elders are not fond of the rock star Xinyan, but they have taken a shine to Xingyan the adopted daughter of Fan Er'ye.<br>\"I've heard that Xingyan can cook and do embroidery. She must be a polite and accomplished young lady. Yun Jin may be able to pick up a thing or two from hanging out with her. How capital!\"<br>Yun Jin has long got Fan Er'ye to agree on the details concerning the made-up Xingyan, so don't worry. No one's gonna call her out on this!",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캐릭터 스토리4",
-                "Content": "사람들은 운근을 여러 호칭으로 부른다. 사장이라 부르는 사람도 있고, 운 선생이라고 부르는 사람이 있다.<br>사장이라고 부르는 이유는 운근이 「운한사」의 단장이기 때문이다. 잡다한 일을 처리해 주는 사람이 있지만 대부분의 일은 운근이 결정하므로, 상업계 사람들은 대부분 운근을 사장이라고 부른다.<br>운근이 선생이라는 호칭을 얻게 된 데에는 짤막한 일화가 있다.<br>운근의 할아버지가 「운한사」를 관리하던 시절에 팬들은 그를 존경하는 마음으로 운 선생이라고 불렀다. 운근이 극단을 맡게 되자, 그들은 역시 운근의 연극을 보러 자주 왔다.<br>그 중 한 팬은 그녀가 연기가 훌륭하다고 느끼고 사람들과 이야기할 때 농담조로, 「지금의 『운 선생』도 연기가 정말 끝내줘요.」라고 칭찬했다.<br>그 소리를 들은 관객 하나가 「어린 여자한테 선생이란 호칭이 어울리나요?」라고 반박했다.<br>운근은 그 말을 듣고 웃으며, 「나이가 많고 견문이 넓은 사람들을 선생이라 부릅니다.」<br>「그러나 박학다식하다고 다 나이가 많은 건 아니지 않습니까. 게다가 여자라고 지식이 많으면 안 된다는 법이 있던가요?」<br>「말씀 참 시원시원하게 하시네요. 선생이라 불릴 만합니다. 젊은 여성이 선생님의 질문에 기가 막힌 답을 내놨으니 선생이라 불려도 되지 않겠습니까?」<br>현장에 있던 관객들은 매우 흥미로워하며, 이 상황을 자주 이야기하곤 했다. 그러다 보니 운근을 본 적이 없는 사람도 어느새 습관적으로 그녀를 선생이라고 부르게 되었다",
+                "Title": "Character Story 4",
+                "Content": "Yun Jin goes by many names. To some, she is Director Yun, and to others, Sir Yun.<br>They call her Director Yun for her leadership of the Yun-Han Opera Troupe. Though there are managers to help with everyday work, Yun Jin is the one who makes the big decisions. She thus earned the name of Director Yun from people in business circles.<br>As for Sir Yun, that is another story.<br>When Yun Jin's grandfather was in charge of the Yun-Han Opera Troupe, long-time fans respectfully addressed him as Sir Yun. After Yun Jin took charge later, these fans frequented her performances as well.<br>There was once after a show when an impressed fan half-joked with others, \"the Sir Yun we have now sings rather well too.\"<br>A voice from the crowd immediately countered by saying: \"How can you address a young girl as Sir?\"<br>Upon hearing this, Yun Jin curved her lips.<br>\"Those who were born early, learn early. They are naturally better-informed than others. It's every bit right for them to be referred to as Sirs.\"<br>\"But one doesn't have to be old to be knowledgeable. Besides, why can't a girl be knowledgeable?\"<br>\"You are quick in mind and speech, and are thus qualified to be called Sir. I have answered your eminent question — that also makes me a Sir.\"<br>Her remarks impressed the fans present, who shared this story to many. In the end, everyone followed the trend and started to call her Sir Yun whether they had or had not met her in person.",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캐릭터 스토리5",
-                "Content": "전통 리월극에는 레파토리가 있는데, 대부분 선인과 암왕제군에 관한 주제이다.<br>《사원을 가른 신녀》가 바로 이 종류에 속한다. 리월 사람들은 선인들을 좋게만 보기 때문에, 무대에서 선인이 어떻게 표현되는지 보고 싶어했고, 그래서 이런 주제가 리월극의 주류가 되었다.<br>어린 시절에는 이런 이야기들이 운근의 심금을 울렸지만, 모든 선인 전기를 섭렵하고 나자 그녀의 생각은 조금씩 바뀌기 시작했다.<br>왜 다른 주제는 시도도 안 해보는 거지? 예를 들면… 나 자신의 이야기라든지?<br>속세 이야기는 인간의 오욕칠정을 그린 것이다.<br>이런 이야기들은 리월극의 주류가 아니지만, 금지된 건 아니었다.<br>애착, 탐욕, 집념. 사람은 아름답거나 비장한 감정 속에서 마음을 가다듬고 영혼을 음미한다.<br>운근은 선인이 아니기에, 선인의 생각을 진짜 체험할 수 없지만, 사람의 감정은 익숙하기 때문에 달랐다.<br>「그럼 사람의 이야기를 노래하고, 내 붓과 목소리로 천하의 모든 사람의 마음을 표현하리.」<br>이게 바로 운근이 다른 사람에게는 말하지 않은 자신만의 소원이다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "장명쇄",
-                "Content": "운씨 가문의 선조들은 원래는 예술이 아닌 무기 제조를 업으로 삼았었다.<br>그러다 어느 대에 이르러 무기 만드는 것에 염증을 느끼고 희곡에 흥미를 느꼈다고 한다. 아무튼 운근의 세대에 와서는 가문에 무기를 제조하는 사람이 거의 없어졌다고 한다.<br>그렇긴 해도 선조들이 만든 물건들은 많이 전해져 내려왔다. 운근이 지니고 있는 동으로 만든 자물쇠도 그중 하나다.<br>그녀는 어릴 때 땡볕 아래서 쓰러질 때까지 온종일 연습하다가 종종 쓰러지곤 했다.<br>운근의 부모는 그런 운근이 안쓰러웠지만, 기본기 연습을 게을리해서는 안 된다는 것을 잘 알고 있었기에 말리지 않았다.<br>운근의 부모는 이 자물쇠를 운근의 옷에 넣어두고 좋은 운세를 묶어두어 운근이 건강하도록 지켜주길 기도했다.<br>그녀가 어른이 돼서도 이 자물쇠는 그녀의 곁을 계속 지키고 있다. 연극이 시작되기 전, 그녀는 힘들었지만 행복했던 그 시절을 떠올리기 위해, 항상 자물쇠를 꺼내 조심스레 닦곤 한다.<br>그럴 때면 그녀는 연극을 배울 당시의 초심을 떠올리며 자물쇠를 부드럽게 다룬다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "총명한 운근은 무대에 선지 얼마 되지 않아 크고 작은 무대를 거치며 연극의 핵심을 파악했다.<br>운근이 모습을 드러내면 사람들은 박수갈채를 아끼지 않았다. 하지만 연극을 하면 할수록 그녀는 자신이 원하는 건 이런 연극이 아님을 깨닫게 된다.<br>연극에서 갈등이 격화되는 대목에는 목소리가 높아지고, 기세가 수그러드는 대목에서는 목소리도 낮아지며 대사도 느려진다.<br>시간이 지나자, 그녀는 어떤 역할이든 다 비슷하다고 느꼈다.<br>운을 떼고, 아름다운 춤사위를 펼치며 아름다운 목소리를 뽐내고, 운근에게 《사원을 가른 신녀》의 신녀와 《연심주》의 어부 아가씨는 별다를 바 없었다.<br>관중들은 괜찮다고 생각할 수 있어도, 운근은 받아들일 수 없었다. 노래 실력과 아름다운 춤사위만으로 심금을 울리는 이야기를 들려줄 수 있는 것인가?<br>이 난관을 헤쳐 나가게 해준 게 바로 《눈길을 걷다》라는 연극이었다.<br>이 연극은 눈길을 헤치며 앞으로 나아가는 이야기를 담은 일인극이다. 운근이 《눈길을 걷다》를 처음 선보일 때도 마침 눈이 내렸다.<br>연극에서 주인공은 눈길을 걷다가 길을 잃고 어쩔 줄 몰라 탄식한다. 뒤를 이어 눈보라가 몰아치는 장면인데, 실제로도 눈보라가 몰아치기 시작했다. 망연자실하던 운근은 극 중에서 길을 잃은 주인공에게 완전히 녹아들었다.<br>바로 이런 느낌이다. 그녀는 그녀이기도 하지만 그녀가 연기한 수많은 캐릭터이기도 하다.<br>극 중의 인물처럼 똑같이 숨을 쉬고 살아가며, 극 중의 인물이 울고 웃을 때 그녀도 따라서 울고 웃어야 한다.<br>수많은 인물들의 삶이 하나로 어우러지며 만들어진 감정이 살아있는 세상, 이것이야말로 그녀가 원하던 연극이며, 그녀가 들려주고 싶은 이야기다.<br>운근은 그때 깨달음을 얻고 어떻게 무대에서 내려갔는지 기억하지 못한다. 무대 의상을 벗을 때 옷깃에 신의 눈이 하나 더 달려있었던 것만 기억날 뿐이다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "누군가를 알아갈 때 소문으로 듣는 것보단 직접 만나는 게 낫다고 하죠. 이렇게 만나게 돼서 정말 기뻐요. 제 성은 '운'이고 이름은 '근'이에요. 아직 부족하지만 현재 운한사를 주관하고 있죠. 최근 저희 극단은 화유다관에서 공연하고 있어요. 나중에 많이 보러 와줘요",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 민감한 주제",
-                "Content": "요즘 허리가 좀 끼는데, 설마… 살쪘나?",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 편안함",
-                "Content": "오늘은 머리도 세게 안 묶고, 분장도 안 하니까 편하네요",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 무반주 노래",
-                "Content": "구름에 걸린 달빛이 꽃에도 걸리니, 산과 물에 운치가 가득하네 (노래)",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "…으아, 천, 천둥소리 들었어요? 깜짝 놀랐어요",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "흐유, 추워 죽는 줄 알았군",
-                "Tips": []
-            },
-            {
-                "Title": "햇살이 좋을 때…",
-                "Content": "날씨가 포근하니 좋네요",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침이에요. 아침 이슬은 차를 달이기 딱이죠. 차 한잔 마시고 출발할까요?",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "점심 먹고 나면 잠이 몰려와요… 하암… 당신은 안 졸린가요?",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "저녁엔 이야기꾼의 강담을 들으러 갈까요? 유소 씨가 들려주는 《비를 베는 소리》는 아주 일품이거든요",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "밤엔 꽤 쌀쌀하니 일찍 쉬어요. 잘 자요",
-                "Tips": []
-            },
-            {
-                "Title": "운근 자신에 대해 · 글 깨우치기",
-                "Content": "전 글을 일찍 깨우쳤어요. 아주 어렸을 때부터 아버지가 글을 가르쳐주셨거든요. 아버지의 능력이 10이라면 전 그중 3할만 깨우쳤죠. 극본을 쓰기엔 충분하지만, 박식한 사람과 비교하면 한참 멀었답니다",
-                "Tips": []
-            },
-            {
-                "Title": "운근 자신에 대해 · 연극 훈련",
-                "Content": "어머니는 젊으셨을 때 리월항의 유명한 배우셨어요. 제가 하는 연극도 다 어머니가 가르쳐주신 거죠. 당신은 그분이 얼마나 엄한지 모를 거예요. 예전에 같이 연극 배웠던 시절을 떠올리면… 아니 아니, 안 떠올릴래요",
-                "Tips": []
-            },
-            {
-                "Title": "우리에 대해 · 임시 극단",
-                "Content": "최근에 좀 큰 연극이 여럿 있는데, 칼춤 실력이 뛰어난 배우가 필요해요. 당신이 여러 방면으로 적합한 것 같은데, 어때요? 한번 해볼래요? 쉴 때 같이 차도 마시고요",
-                "Tips": []
-            },
-            {
-                "Title": "우리에 대해 · 로큰롤",
-                "Content": "응? 당신도 로큰롤을 듣나요? 잘 됐네요. 다음 콘서트 때 같이 가면 되겠어요. 돌아오면, 당신을 만나고 왔다고 할 거예요. 그럼 극단 어르신들도 잔소리할 구실이 없을 테니까요",
+                "Title": "Character Story 5",
+                "Content": "Many traditional Liyue Operas revolve around the theme of the adepti and Rex Lapis himself.<br>A prime example would be \"The Divine Damsel of Devastation.\" People are full of wonderful fantasies about the adepti and would like to see the representation of their joy and anger on stage. Thus, stories portraying them make up the majority of the repertoire of Liyue Opera.<br>When Yun Jin was young, she would find these stories engaging, but having exhausted every adeptal legend in her performing career, her take on theming gradually changed.<br>Why not experiment with other themes? For instance... stories of our own, perhaps?<br>Stories that tell of our earthly joys and sorrows, songs that sing of the hatreds and passions of humanity.<br>Maybe these stories of mere mortals may not make it as classics of Liyue Opera, but there will always be some people who remember them.<br>In love our thoughts linger, in rage our hearts burn, and in obsession, our minds go astray. These emotions, good or bad, lift the veil that covers our feelings and souls.<br>Yun Jin is no adeptus. She can never put herself in the shoes of the adepti, yet she is endowed with the most accurate and sensitive grasp of human emotions.<br>\"So, let me sing of human stories. May my brush be the brush of all hearts and my voice the voice of all souls.\"<br>This is the unspoken wish that Yun Jin has so far only kept to herself.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "신의 눈이라… 암왕제군도 연극을 좋아하시는 거 아닐까요? 공연을 보고 마음에 드셔서 저한테 신의 눈을 선물로 주신 걸지도 몰라요, 하하",
+                "Title": "Longevity Lock",
+                "Content": "Her ancestors used to work as weaponsmiths instead of opera performers.<br>Later, someone in the family who was tired of weapon forging grew an interest in the performing arts. By the time it came to Yun Jin's generation, few of the Yuns still practiced the art of forging.<br>Many forged things have been passed down, though. The lock-shaped copper pendant that Yun Jin carries with her is one such item.<br>In her childhood, she often practiced dancing for a whole day under the scorching heat of the sun. Sometimes, she would even faint from the exhaustion.<br>Her parents' hearts ached for her, but they knew well that she had to go through such things to lay a solid foundation.<br>So instead of stopping her, they gave Yun Jin the lock in the hopes that it would keep fortune and health within her.<br>Since then, the lock has never left Yun Jin's side. Before every performance, it is a routine for Yun Jin to reminisce about those days of bittersweet training by cleaning the lock with great care.<br>It feels as if she was caressing the devoted heart of the little Yun Jin who was learning the opera.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기 · 음료",
-                "Content": "전 다양한 음료를 마셔보는 게 좋아요. 윗 세대분들이 발명한 전통 차 중에 '소나무 이슬'이나 '매화에 앉은 눈' 같은 건 다 마셔봤죠. 새로운 음료를 찾고 있는데, 추천할 만한 거 있나요?",
+                "Title": "Vision",
+                "Content": "Shortly after Yun Jin's debut, Yun Jin quickly got the hang of stage performance through dozens of shows and her great intelligence.<br>At the time, her appearance meant a whole night of applause for a performance. However, the more she played, the more she felt at a loss — these were not the operas she wanted to perform.<br>In every opera, the pitch and tempo would invariably go either up or down to indicate drama or doldrum.<br>As time passed by, the visage of the various characters seemed to blend and blur.<br>The music would come on, followed by a neat dance, and then her sweet voice. The girl in \"The Divine Damsel of Devastation\" seemed no different from the fisherman's daughter in \"String of Pearls.\"<br>While the audience did not object, Yun Jin was not satisfied. \"Is skillful singing and dancing all it takes to tell a moving tale?\"<br>What broke her bottleneck was an opera named \"Snow Treading.\"<br>It was a monodrama about a strenuous walk in the snow. It happened to be a snowy day when Yun Jin first performed the opera.<br>Having gone astray in the snow, the character felt lost and lamented her helplessness. Somehow, the snow in the story seemed to fall into reality. Yun Jin, who had also found herself adrift, felt as if she had become her character.<br>That was what she had been looking for, the feeling of leaving herself behind and walking in the shoes of the many characters she played.<br>To breathe, to live, and to smile just like them.<br>That was the opera she had wanted to sing, the story she had wanted to tell — one about true emotions, a world built on tens of thousands of individuals who live lives of their own.<br>Yun Jin could no longer recall how she returned backstage after the epiphany. All she knew was that when she finally had time to take off her costume, she found a Vision in her sleeve.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "As the saying goes, you never truly know someone until you meet them in person, and at long last, I finally have the great honor of meeting you today. My name is Yun Jin, and I am humbled to be the director of the Yun-Han Opera Troupe. We have been performing at Heyu Tea House as of late, and we'd be honored to have you attend a performance sometime.",
                 "Tips": []
             },
             {
-                "Title": "하고 싶은 이야기 · 소원",
-                "Content": "저도 가끔은 무대 의상을 벗고, 밖으로 나가서 더 큰 세계를 보고 싶어요. 이 소원을 이루려면 더 노력해야겠네요",
+                "Title": "Chat: Sensitive Topic",
+                "Content": "My waistband has been feeling a little snug these last couple of days... Methinks I perchance have overindulged...",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "매일 새벽에 해가 뜨면 되새가 지저귀는 소리가 들려서 기분 좋아요",
+                "Title": "Chat: Relaxing",
+                "Content": "Ahhh... Yes, I shall spare myself the hair and makeup routine today, and happily idle my time away!",
                 "Tips": []
             },
             {
-                "Title": "신염에 대해…",
-                "Content": "극단 어르신들은 맨날 로큰롤을 많이 들으면 삐뚤어진다고 신염의 콘서트에 못 가게 하셔요. 말로는 절 위해서라는데, 흥, 그냥 신문물을 못 받아들이시는 거겠죠. 그렇다고 순순히 안 갈 제가 아니죠. 신염의 콘서트는 매주 갈 거예요",
+                "Title": "Chat: Singing Opera",
+                "Content": "(Translated) How gently do the clouds and flowers sway, as dancing winds meander through the vales.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "*gasp* D—Did you hear that? Whew, it really startled me!",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "(Translated) Fie! This cold shall be mine end!",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "What a sight to behold, the sun so warm and radiant...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning! The dew at dawn is perfect for brewing tea, so I made some for you. Drink up, and then we'll head off!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "I'd like to indulge in a nap after lunch. Oh? ...You're not tired?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Let's go listen to tonight's storytelling performance together. Liu Su's rendition of \"Ring of Raining Blades\" is most sublime!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "There's a chill in the air tonight, so you mustn't stay out late. Good night!",
+                "Tips": []
+            },
+            {
+                "Title": "About Yun Jin: Schooling",
+                "Content": "My schooling started very early. In fact, my earliest memories are of my father teaching me to read. Despite my best efforts, my ability is not half of his. Enough to write operas, but compared to his level of erudition, I still have much to strive for.",
+                "Tips": []
+            },
+            {
+                "Title": "About Yun Jin: Opera Training",
+                "Content": "In her youth, my mother was a famous opera singer in Liyue Harbor, and I learned all the operas I know from her. But, you could never imagine how strict she was with me as a teacher. Thinking back on it now, I... *sigh* No, no, no, I'd rather not think about it at all.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Opera Troupe",
+                "Content": "We have some grand performances coming up soon, and it just so happens that we have an opening for someone to play the part of a skilled swordfighter. I think you'd be a perfect match for the part. How about it? Would you like to join our troupe? We can even enjoy some tea together in between acts.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Rock 'n' Roll",
+                "Content": "Huh? You like rock 'n' roll? Oh, that's great! I'll be sure to bring you along the next time I go out to see a show. And when I get back, I can just tell the senior troupe members that I went out to visit you... Hehe, that way, they won't have any reason to get on my case about going out.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Hmm? My Vision? Hehe, I suppose the Lord of Geo must be a fan of the opera. Perhaps the old man was so delighted with my performance that he decided to grant me a Vision.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "호두에 대해…",
-                "Content": "호두는 표정이 다양하고 두뇌 회전이 빨라요. 일상적인 얘기를 해도 항상 「재치 있게 받아치죠」. 정말 부러워요. 이런 친구랑 같이 있으면 뭘 하든 재밌다니까요",
+                "Title": "Something to Share: Drinks",
+                "Content": "One of my absolute favorite pastimes is trying out all kinds of new beverages. I've already tried all the sophisticated-sounding drinks that previous generations came up with — you know, like Pine Nectar Tea and Snow Blossom Tea. I'm beginning to worry that I'll run out of new drinks to try soon. You don't happen to have any recommendations, do you?",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Dreams",
+                "Content": "Sometimes, I just feel like casting off my opera costume and going traveling overseas. You know, to explore the outside world. For now, I'll need to keep working hard at what I'm doing, so someday that dream can come true.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "The chirping of the songbirds at daybreak always puts me in the best of moods.",
+                "Tips": []
+            },
+            {
+                "Title": "About Xinyan",
+                "Content": "The elders of the troupe are always harping on about rock 'n' roll being a bad influence. Needless to say, they never approve of me going to see Xinyan's shows. \"It's for your own good,\" they say. Hmph, all it's really about is their inability to accept anything new. Whatever, those old fogies can't tell me what to do. I'm going to keep rocking out at Xinyan's gigs, every week, and that's that.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "종려에 대해…",
-                "Content": "이 업계의 규칙은 대대로 전해져 내려오는 거라 지켜야 할 게 많아요. 어떤 일은 저도 겉만 알고 깊게는 잘 몰라요. 근데 종려 선생님은 훤히 꿰뚫고 있더라구요. 그렇게 전문적인 관중을 싫어할 사람이 어디 있겠어요?",
+                "Title": "About Hu Tao",
+                "Content": "Ah yes, Hu Tao. Very expressive face, and she has a sharp mind too — you can be discussing the most mundane thing in the world, and she'll always bring out a string of witty remarks. I admire her a lot. There's never a dull moment when you have friends like her around.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "응광에 대해…",
-                "Content": "천권성은 통이 커서 저희 극단을 많이 후원해 줬어요. 그녀가 저희에게 준 것이 있으니 저희도 최고의 공연으로 보답해야죠",
+                "Title": "About Zhongli",
+                "Content": "The customs of the opera are very particular, and are passed down from generation to generation. Sometimes I find that I only know the hows but not the whys behind what we do. But when speaking with Zhongli, it is abundantly evident that he knows the origins behind almost everything. Who wouldn't be delighted to have such a connoisseur in their audience?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "행추에 대해…",
-                "Content": "당신도 행추를 아는군요. 하하, 행추는 머리가 좋잖아요. 짓궂어서 맨날 사람 놀릴 생각만 한다니까요. 당하지 않게 조심해요",
+                "Title": "About Ningguang",
+                "Content": "The Tianquan is a big spender and has made several very generous donations to our troupe. I can only return her generosity by delivering my best possible performance.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "신학에 대해…",
-                "Content": "《사원을 가른 신녀》의 각본은 달달 외울 정도로 읽었는데, 그 「신녀」가 실존한다는 걸 이제야 알았어요. 인연이란 신기하네요. 이젠 더 이상 쓸쓸하지 않게 항상 그녀 곁에 좋은 친구가 있었으면 좋겠어요",
+                "Title": "About Xingqiu",
+                "Content": "Oh, so you are also acquainted with Xingqiu? Haha, he is quite the clever one, and with a sharp wit as well. The moment you let your guard down, you're at risk of becoming the butt of one of his practical jokes... Don't say I didn't warn you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Shenhe",
+                "Content": "I have long since known \"The Divine Damsel of Devastation\" inside out, back to front, but it was only very recently that I learned that the \"divine damsel\" in question is actually a real person. Life is full of strange twists sometimes! My only hope is that she can find true friendship and never be lonely again.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "각청에 대해…",
-                "Content": "옥형성이 연극을 보러 온 적은 없었던 것 같아요. 길에서 우연히 만날 때마다 바쁜 모습이었죠",
+                "Title": "About Keqing",
+                "Content": "I have yet to see the Yuheng ever attend an opera performance. Now that I think about it, whenever I happen to see her out on the street, she always seems to be in a great hurry.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "카에데하라 카즈하에 대해…",
-                "Content": "연극을 좋아하는 외국인도 많답니다. 카에데하라 카즈하 씨도 그중 하나죠. 관현악 부분이든 타악기 부분이든 조용히 경청하는 좋은 관중이에요",
+                "Title": "About Kaedehara Kazuha",
+                "Content": "Kaedehara Kazuha is among the many outlanders who enjoy Liyue opera. Whether it's an orchestral section or a percussive piece, he always sits there and listens quietly. Talk about great manners!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "운근에 대해 알기 · 첫 번째",
-                "Content": "저희 극단에선 제가 극단을 이어받은 후에 새로 쓴 극본도 꽤 많이 공연해요. 제가 극본을 쓰기도 하고 직접 부르기도 해서 그런지 리월항에서 꽤 유명한 편이랍니다",
+                "Title": "More About Yun Jin: I",
+                "Content": "Many of the operas we've been performing recently are new ones that I wrote after assuming the directorship of the troupe. I suppose the fact that I can both write and sing my own material has contributed to my rising popularity in Liyue Harbor.",
                 "Tips": []
             },
             {
-                "Title": "운근에 대해 알기 · 두 번째",
-                "Content": "전통에 따르면 배우가 무대에 오르기 전엔 머리를 꽉 묶고, 분장도 하고, 무대 의상도 입어야 해요. 그리고 다른 준비 작업도 많죠. 이렇게 「완전무장」을 하면 보기엔 더 좋지만, 체력적으로 힘들어서 가능하면 무반주로 편하게 공연하는 편이에요. 그럼 분장이나 복장을 전부 갖추지 않아도 되거든요. 정 필요할 땐 최대한 가벼운 분장을 한답니다.<br>저희 극단과 오랫동안 함께한 화유다관이 느슨한 편이라 다행이에요. 아니면 진짜 힘들었을 거예요",
+                "Title": "More About Yun Jin: II",
+                "Content": "Per the tradition, actors must wrap their hair, put on full-face makeup and an elaborate costume, and make all sorts of other preparations before they take the stage. There's no doubt that an opera star in full attire looks spectacular, but achieving this look is frightfully exhausting. So I perform without hair and makeup whenever I have the option — and if I must perform in full dress, I try to select a costume that isn't too heavy. Fortunately, the good folks at Heyu Tea House are quite lenient with us. Otherwise, we'd be working ourselves to early graves.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "운근에 대해 알기 · 세 번째",
-                "Content": "무대에 오른 지 얼마 안 됐을 때, 관객분들의 사랑으로 콧대가 높아졌던 시기가 있었어요. 각본이 마음에 안 든다고 노래를 안 하고, 무대가 작다고 안 하고, 관중이 적어도 안 했죠. 지금 생각해 보면 그땐 진짜… 너무 오만했어요… 다시는 그러면 안 되겠어요",
+                "Title": "More About Yun Jin: III",
+                "Content": "At the start of my opera career, I have to say I did let the standing ovations from our audiences go to my head a little. It wasn't long before I developed a captious attitude... If I didn't like the script, or if the stage was too small, or if I thought there weren't enough people in the audience, I would refuse to perform. Looking back now, it was all terribly arrogant of me... my goodness. I shall never let myself become so vain again.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "운근에 대해 알기 · 네 번째",
-                "Content": "생각해 보니, 운한사를 물려받은 지도 좀 됐네요. 전 원래 대본만 쓰고 노래만 부를 줄 알았어요. 경영하고 사람 대하는 일엔 관심이 아예 없었는데, 극단 주인이 되고 나니까 어쩔 수 없이 이런 걸 신경 쓰게 되더라구요. 그러면서 세상의 달고 쓴맛을 모두 보게 됐죠….<br>그러다 깨달았답니다. 인생이 한바탕 연극 같고, 연극이 인생 같다는 걸",
+                "Title": "More About Yun Jin: IV",
+                "Content": "Now that I think about it, the Yun-Han Opera Troupe has been under my leadership for quite some time now. Before taking it over, I only knew two things: how to write opera and how to perform it on stage. I never gave any thought to how to run a troupe. Becoming the troupe's director gave me a crash course in this unfamiliar area and I've experienced all the highs and lows of working with people along the way... Only now do I understand that life mirrors opera, just as opera reflects life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "운근에 대해 알기 · 다섯 번째",
-                "Content": "리월의 대부분 전설은 마신과 선인에 관한 이야기예요. 그래서 리월극엔 신선극이 가장 많죠. 최근 새로 공연 중인 《사원을 가른 신녀》처럼요. 나이가 있으신 분들이 이런 이야기를 좋아하지만, 지금은 인간들의 시대잖아요. 저도 제 분야에 변화를 가져오고 싶어요. 제가 연기하고 싶은 건 세상 사람들의 삶과 마음이거든요.<br>이런 생각은 아무한테도 말한 적이 없는데, 묵묵히 들어줘서 고마워요. 마음을 알아주는 친구가 있는 전 정말 행운아예요",
+                "Title": "More About Yun Jin: V",
+                "Content": "Well you know, many of Liyue's legends are centered around stories of gods and the adepti, so most operas focus on the supernatural, too. A prime example would be \"The Divine Damsel of Devastation,\" which we have been performing recently. Long-time opera fans adore this sort of material, but in this age of humanity, I would rather like to tell stories about ordinary people. Yes, how grand it would be to sing about the hopes and dreams of ordinary people for all to hear. I've never shared these thoughts with anyone before... Thank you for listening so patiently. I'm fortunate to have a close friend like you.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "운근의 취미…",
-                "Content": "취미? 그야 당연히 연극이죠. 전 이 일을 평생 할 생각이에요",
+                "Title": "Yun Jin's Hobbies",
+                "Content": "My hobbies? Well, opera, of course! It's what I truly love and it's what I will be pursuing for the rest of my life.",
                 "Tips": []
             },
             {
-                "Title": "운근의 고민…",
-                "Content": "고민이라… 음, 체형을 유지하기 위해 평소에 먹는 양을 조절하는 편이에요. 살면서 맛있는 음식도 마음껏 못 먹는다니, 슬프네요",
+                "Title": "Yun Jin's Troubles",
+                "Content": "*sigh* Well, as you can probably imagine, I always have to be mindful of what I eat and make sure I stay in shape. It's a shame, because the temptation to indulge in all the tasty delicacies the city has to offer is just as strong to me as to anyone else...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "천추육, 삶은 검정 농어, 훈제고기 볶음… 전부 다 먹고 싶어요. 근데 평소엔 못 먹죠. 저기… 그냥 물어보는 건데… 혹시 제가 말한 음식들 만들 줄 알아요?",
+                "Title": "Favorite Food",
+                "Content": "Tianshu Meat, Black-Back Perch Stew, Cured Pork Dry Hotpot... Oh, I just want them all! Unfortunately, I basically never get to eat such things, but... um, if you don't mind me asking... Can you cook any of those dishes?",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "매일 새우살 볶음만 먹어요. 하루도 빠짐없이…. 어떻게 조리하든 다 같은 맛이에요. 진짜 질렸어",
+                "Title": "Least Favorite Food",
+                "Content": "Every day's the same... Stir-Fried Shrimp, day in and day out. No matter how they prepare it, it always tastes the same. Ugh, ghastly! I really can't stand it anymore...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "맛있는 요리를 먹으면 정말 행복해요…. 과식하면 안 되니까, 아쉽지만 그만 먹어야겠어요",
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm! There's no better feeling than indulging in your favorite food... It's a shame that I can only afford to have a little bite.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "정말 푸짐하군요! 마실 걸 가져올 테니, 요리랑 같이 즐겨요",
+                "Title": "Receiving a Gift: II",
+                "Content": "Oh, what a magnificent feast! Wait a second, I'll grab us some drinks to accompany the meal.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "죄송하지만… 이 음식은 많이 못 먹겠어요",
+                "Title": "Receiving a Gift: III",
+                "Content": "I'm sorry... This meal isn't really agreeing with me.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "오늘이 생일이었어요? 잔치를 벌일 재주는 없으니 노래 한 곡 불러줄게요. 당신만을 위한 노래요. 뭐 듣고 싶어요? 당신이 정해주세요",
+                "Title": "Birthday",
+                "Content": "Oh, so today's your birthday? Well, I wouldn't know how to throw you a feast if I tried... so how about I sing you a song? For you alone, an audience of one. So... what song would you like to hear me sing? The choice is yours.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "이런 속담이 있죠. 「배움은 근면함으로 인해 정진하고, 노는 것 때문에 황폐해진다」",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "As the saying goes: \"Achievement in a field is the result of how hard you are willing to work at it, not how much you enjoy it.\"",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "지금까지 성실하게 노력해온 성과예요",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "It looks like all my rigorous training is finally paying off.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "처음엔 무대를 위해 창술을 배웠지만, 나중엔 무예를 익히려고 배웠어요. 지금은 두 가지 목표를 다 이뤘네요",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I began my training in the art of the spear hoping to enhance my performance in stage combat. I stuck with it hoping to master the techniques of self-defense. Today, it looks like I have finally achieved both of these goals.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "창술은 변화무쌍하고 오묘해요. 연습할 때 당신이 옆에 있어 줘서 다행이에요. 이미 요령을 알았으니 앞으로 대련할 땐 조심해야 할 거예요",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "The art of the spear is a vast and profound discipline... There is an almost infinite number of things one can learn. I am glad to have had you by my side during my training. Haha, I believe I've grasped the basics now. I daresay you'd better be careful when we're sparring together in the future.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "닿아라!",
+                "Title": "Elemental Skill: I",
+                "Content": "And step!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "무너져!",
+                "Title": "Elemental Skill: II",
+                "Content": "And leap!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "흩날리는 깃발!",
+                "Title": "Elemental Skill: III",
+                "Content": "Flags up!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 네 번째",
-                "Content": "구름의 기치!",
+                "Title": "Elemental Skill: IV",
+                "Content": "Flags fly!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 다섯 번째",
-                "Content": "내 창을 보아라!",
+                "Title": "Elemental Skill: V",
+                "Content": "Observe!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "내 호령을 들어라!",
+                "Title": "Elemental Burst: I",
+                "Content": "Break a leg!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "일심동체!",
+                "Title": "Elemental Burst: II",
+                "Content": "Strike as one!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "이 기세를 몰아가자!",
+                "Title": "Elemental Burst: III",
+                "Content": "Your grand finale!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "어디 보자",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "The troupe appreciates any donation.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "여행하면서 쓸만한 물건인가요?",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Hmm... Anything the troupe could use on our journey?",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "사양 말고 받으세요",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "No need to stand on ceremony. I'll just take this.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "치마가 찢어지겠어요…",
+                "Title": "Low HP: I",
+                "Content": "Oof, watch the costume!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "재정비가 필요해요",
+                "Title": "Low HP: II",
+                "Content": "Ugh, the curtain's not down yet...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "흥, 클라이맥스는 이제부터예요",
+                "Title": "Low HP: III",
+                "Content": "This script needs a rewrite...",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "먼저 퇴장하세요",
+                "Title": "Ally at Low HP: I",
+                "Content": "Exit stage right!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "제가 수습할게요",
+                "Title": "Ally at Low HP: II",
+                "Content": "I'll save the show!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "곡이 끝나자… 모두 흩어지네…",
+                "Title": "Fallen: I",
+                "Content": "Thank you... And goodnight...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "어쩔 수 없지…",
+                "Title": "Fallen: II",
+                "Content": "A true tragedy...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "더는… 노래를 부를 수 없어…",
+                "Title": "Fallen: III",
+                "Content": "The show... Must go on...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "진정하자…",
+                "Title": "Light Hit Taken: I",
+                "Content": "Stay in character...",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "꼴이 말이 아니네요…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "How embarrassing...",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 두 번째",
-                "Content": "정도란 게 없는 겁니까…?",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "This isn't stage fighting...",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "가——자——꾸——나——",
+                "Title": "Joining Party: I",
+                "Content": "(Translated) Ahem! Oh, Maestro!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "오늘은 어떤 곡을 불러볼까요?",
+                "Title": "Joining Party: II",
+                "Content": "Hmm, which opera shall we perform today?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "당신이 날 불렀으니 당연히 와야죠",
+                "Title": "Joining Party: III",
+                "Content": "Let's get this show on the road!",
                 "Tips": []
             }
         ]
@@ -452,8 +452,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "무대의 연기구름",
-                "Desc": "운근의 예복 코스튬. 비운 상회의 솜씨 좋은 재봉사가 제작한 치마. 운근의 마음을 첫눈에 사로잡은 이 스커트는, 그날 이후 운근이 가장 즐겨 입는 의상이 되었다고 한다",
+                "Name": "Mistcloud Stage",
+                "Desc": "Yun Jin's outfit. It was made by skilled tailors from the Feiyun Commerce Guild. Yun Jin fell in love with it at first sight, and it is now her favorite set of casual wear.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -461,9 +461,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108373,
             "JD": 108121,
-            "Name": "<b>옥을 가린 구름</b>",
-            "Eff": "파티 내 모든 캐릭터의 대시 시 소모하는 스태미나가 25% 감소한다. 지속 시간: 1500초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "운근의 특제 요리. 달콤하고 부드러우며, 먹어도 목에 영향이 없는 후식이라 운근이 가장 좋아하는 디저트다. 깔끔한 맛이라 많이 먹어도 질리지 않는다. 그래서 평소 자신이 먹는 양보다 넉넉하게 만들었다. 이 또한 운근의 호의가 아닐까",
+            "Name": "<b></b>",
+            "Eff": "Decreases all party members' sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Yun Jin's specialty. This sweet and sticky snack will somehow not affect your throat in any negative way, which is why it's Yun Jin's favorite. The aftertaste is most elegant, not something one would get sick of quickly. Come to think of it... This is quite a decent bit more than she would usually make for herself — but who are you to question her kindness?",
             "Recipe": {
                 "100026": 1,
                 "100062": 1,
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>운근·압운(押韻)</b>",
-            "Desc": "명함 스킨.<br>운 선생에겐 두 명의 스승이 있다. 외적으론 무대에 섰을 때 「날 비판하는 자는 나의 스승」이며, 내적으론 극을 창작할 때 필요한 운서가 스승이다",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Ms. Yun has two sorts of teachers. The critics of her onstage performances are one, and the books on rhyme she references while writing are the other.",
             "Pic": "UI_NameCardPic_Yunjin_P"
         }
     }

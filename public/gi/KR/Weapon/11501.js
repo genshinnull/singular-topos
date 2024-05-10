@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "공격력이 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가한다. 피해를 받으면 발동: 투쟁의 깃발을 높이 든 서풍 매의 영혼이 깨어나 공격력 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>115%</color> / <color style='color:#99FFFFFF'>130%</color> / <color style='color:#99FFFFFF'>145%</color> / <color style='color:#99FFFFFF'>160%</color> 만큼의 HP를 회복하고 주변의 적에게 공격력 <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>230%</color> / <color style='color:#99FFFFFF'>260%</color> / <color style='color:#99FFFFFF'>290%</color> / <color style='color:#99FFFFFF'>320%</color> 의 피해를 준다. 해당 효과는 15초마다 1번 발동한다"
+                    " "
                 ]
             }
         }

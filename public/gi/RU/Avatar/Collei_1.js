@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Лук молельщицы",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается стихией Дендро. Полностью заряженная стрела наносит <color style='color:#99FF88;'>Дендро урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
+                        "Name": "Normal Attack: Supplicant's Bowmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, Dendro energy will accumulate on the arrowhead. A fully charged arrow will deal <color style='color:#99FF88;'>Dendro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.602%",
                                     "47.151%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "42.656%",
                                     "46.128%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.094%",
                                     "58.497%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "68.026%",
                                     "73.563%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Заряженный выстрел",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Сметающие цветы",
-                        "Desc": "Бросает Цветочное кольцо, которое наносит однократный <color style='color:#99FF88;'>Дендро урон</color> врагам, с которыми оно соприкоснулось.<br>Цветочное кольцо через некоторое время возвращается и наносит <color style='color:#99FF88;'>Дендро урон</color> ещё раз.<br><br><i>Надёжный инструмент, который помогает Коллеи утихомиривать яростных зверей. После парочки ударов даже самые неистовые из них приходят в полное спокойствие. Он так же хорошо работает и для недружелюбно настроенных людей.</i>",
+                        "Name": "Floral Brush",
+                        "Desc": "Throws out a Floral Ring that deals 1 instance of <color style='color:#99FF88;'>Dendro DMG</color> to targets it comes into contact with.<br>The Floral Ring will return after a set time, dealing <color style='color:#99FF88;'>Dendro DMG</color> once again.<br><br><i>This is Collei's go-to gadget for dealing with unruly wild beasts. A few good thwacks from this tool will generally improve their behavior. This same principle works just as well on evildoers.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Collei_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "151.2%",
                                     "162.54%",
@@ -211,36 +211,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Кошачье сокровище",
-                        "Desc": "Надёжнейший Куйлейн-Анбар спешит на помощь!<br>Бросает куклу по имени Куйлейн-Анбар, взрыв которой наносит <color style='color:#99FF88;'>Дендро урон по площади</color>, и создаёт зону Куйлейн-Анбара. Куйлейн-Анбар беспрестанно прыгает внутри неё, нанося <color style='color:#99FF88;'>Дендро урон по площади</color>.<br><br><i>«Круто, да? ...А? Как я придумала это имя, \"Куйлейн-Анбар\"? Эм, ну, я...»</i>",
+                        "Name": "Trump-Card Kitty",
+                        "Desc": "Trusty Cuilein-Anbar comes to save the day!<br>Throws the doll named Cuilein-Anbar, causing an explosion that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>, creating a Cuilein-Anbar Zone. Cuilein-Anbar will bounce around within this zone, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br><br><i>\"Pretty impressive, huh? ... Eh? You want to know how I came up with the name Cuilein-Anbar? Uh, well, I...\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Collei_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон от взрыва",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "201.824%",
                                     "216.961%",
@@ -260,7 +260,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон прыжка",
+                                "Desc": "Leap DMG",
                                 "ParamLevelList": [
                                     "43.248%",
                                     "46.492%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Возвращение цветов",
-                        "Desc": "Свой персонаж, который до возвращения <color style='color:#FFD780;'>Цветочного кольца</color> вызвал Горение, Стимуляцию, Обострение, Разрастание, Бутонизацию, Вегетацию или Цветение, по его возвращении получит Росток. Во время его действия враги поблизости будут получать продолжительный <color style='color:#99FF88;'>Дендро урон</color>, равный 40% от силы атаки Коллеи. Эффект длится 3 сек.<br>При повторной активации Ростка существующий эффект снимается. Нанесённый Ростком урон считается уроном элементального навыка.",
+                        "Name": "Floral Sidewinder",
+                        "Desc": "If one of your party members has triggered Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions before the <color style='color:#FFD780;'>Floral Ring</color> returns, it will grant the character the Sprout effect upon return, which will continuously deal <color style='color:#99FF88;'>Dendro DMG</color> equivalent to 40% of Collei's ATK to nearby opponents for 3s.<br>If another Sprout effect is triggered during its initial duration, the initial effect will be removed. DMG dealt by Sprout is considered Elemental Skill DMG.",
                         "Icon": "UI_Talent_S_Collei_05"
                     },
                     {
-                        "Name": "Безмолвная чаща",
-                        "Desc": "Когда персонаж в <color style='color:#FFD780;'>зоне Куйлейн-Анбара</color> активирует реакцию Горение, Стимуляция, Обострение, Разрастание, Бутонизация, Вегетация или Цветение, длительность зоны увеличивается на 1 сек.<br>Длительность одного и того же <color style='color:#FFD780;'>Кошачьего сокровища</color> можно увеличить этим способом до 3 раз.",
+                        "Name": "The Languid Wood",
+                        "Desc": "When a character within the <color style='color:#FFD780;'>Cuilein-Anbar Zone</color> triggers Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions, the Zone's duration will be increased by 1s.<br>A single <color style='color:#FFD780;'>Trump-Card Kitty</color> can be extended this way by up to 3s.",
                         "Icon": "UI_Talent_S_Collei_06"
                     },
                     {
-                        "Name": "Чемпион полётов Сумеру",
-                        "Desc": "Уменьшает потребление выносливости активного персонажа во время полёта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Gliding Champion of Sumeru",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Охрана чащи",
-                        "Desc": "Когда Коллеи в отряде, но не является активным персонажем, её восстановление энергии повышается на 20%.",
+                        "Name": "Deepwood Patrol",
+                        "Desc": "When in the party and not on the field, Collei's Energy Recharge is increased by 20%.",
                         "Icon": "UI_Talent_S_Collei_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "По горам и лесам",
-                        "Desc": "Пассивный талант «Возвращение цветов» меняется следующим образом:<br>Возвращаясь, <color style='color:#FFD780;'>Цветочное кольцо</color> наделяет персонажа эффектом Ростка, который наносит врагам поблизости продолжительный <color style='color:#99FF88;'>Дендро урон</color>, равный 40% от силы атаки Коллеи. Эффект длится 3 сек.<br>Если с момента использования навыка <color style='color:#FFD780;'>Сметающие цветы</color> до завершения текущего Ростка свой персонаж отряда вызывает Горение, Стимуляцию, Обострение, Разрастание, Бутонизацию, Вегетацию или Цветение, действие Ростка продлится на 3 сек.<br>Продлить действие Ростка таким способом можно только один раз. При повторной активации Ростка текущий эффект снимается. Урон, наносимый эффектом «Росток», считается уроном элементального навыка.<br>Требуется разблокировать пассивный талант «Возвращение цветов».",
+                        "Name": "Through Hill and Copse",
+                        "Desc": "The Passive Talent Floral Sidewinder is changed to this:<br>The <color style='color:#FFD780;'>Floral Ring</color> will grant the character the Sprout effect from Floral Sidewinder upon return, dealing 40% of Collei's ATK as <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents for 3s.<br>From the moment of using <color style='color:#FFD780;'>Floral Brush</color> to the moment when this instance of Sprout effect ends, if any of your party members triggers Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions, the Sprout effect will be extended by 3s.<br>The Sprout effect can only be extended this way once. If another Sprout effect is triggered during its initial duration, the initial effect will be removed. DMG dealt by Sprout is considered Elemental Skill DMG.<br>Requires you to have unlocked the Floral Sidewinder Passive Talent.",
                         "Icon": "UI_Talent_S_Collei_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Благоухание лета",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Сметающие цветы</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Scent of Summer",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Floral Brush</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Collei_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Дар лесов",
-                        "Desc": "Активация <color style='color:#FFD780;'>Кошачьего сокровища</color> увеличивает мастерство стихий всех членов отряда поблизости (кроме самой Коллеи) на 60 ед. на 12 сек.",
+                        "Name": "Gift of the Woods",
+                        "Desc": "Using <color style='color:#FFD780;'>Trump-Card Kitty</color> will increase all nearby characters' Elemental Mastery by 60 for 12s (not including Collei herself).",
                         "Icon": "UI_Talent_S_Collei_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Всё как угли",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Кошачье сокровище</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "All Embers",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Trump-Card Kitty</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Collei_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Лес падающих стрел",
-                        "Desc": "Попадание <color style='color:#FFD780;'>Цветочного кольца</color> создаёт миниатюрного Куйлейн-Анбара, который наносит <color style='color:#99FF88;'>Дендро урон</color>, равный 200% от силы атаки Коллеи.<br>При каждом использовании <color style='color:#FFD780;'>Сметающих цветов</color> можно создать только одного миниатюрного Куйлейн-Анбара.",
+                        "Name": "Forest of Falling Arrows",
+                        "Desc": "When the <color style='color:#FFD780;'>Floral Ring</color> hits, it will create a miniature Cuilein-Anbar that will deal 200% of Collei's ATK as <color style='color:#99FF88;'>Dendro DMG</color>.<br>Each <color style='color:#FFD780;'>Floral Brush</color> can only create one such miniature Cuilein-Anbar.",
                         "Icon": "UI_Talent_S_Collei_04"
                     }
                 ]

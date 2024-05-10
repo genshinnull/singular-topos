@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 匿影隠曜の弓",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、流水を矢先に凝集させ、激流に満ちた矢で敵に<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>打破</color><br>戦闘状態が解除されてから5秒経過すると「打破」状態に入り、次のフルチャージ狙い撃ちのチャージ時間-80%、かつフルチャージ時に「打破の矢」を放ち、夜蘭のHP上限を基準に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Stealthy Bowshot",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flowing water will accumulate on the arrowhead. A fully charged torrential arrow will deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Breakthrough</color><br>Yelan will enter a \"Breakthrough\" state after spending 5s out of combat, which will cause her next Charged Aimed Shot to have 80% decreased charge time, and once charged, she can fire a \"Breakthrough Barb\" that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Yelan's Max HP.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.678%",
                                     "43.989%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "39.044%",
                                     "42.222%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "51.6%",
                                     "55.8%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "32.508%+32.508%",
                                     "35.154%+35.154%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "狙い撃ち",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "フルチャージ狙い撃ち",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "打破の矢ダメージ",
+                                "Desc": "Breakthrough Barb DMG",
                                 "ParamLevelList": [
-                                    "11.576%HP上限",
-                                    "12.444%HP上限",
-                                    "13.312%HP上限",
-                                    "14.47%HP上限",
-                                    "15.338%HP上限",
-                                    "16.206%HP上限",
-                                    "17.364%HP上限",
-                                    "18.522%HP上限",
-                                    "19.679%HP上限",
-                                    "20.837%HP上限",
-                                    "21.994%HP上限",
-                                    "23.152%HP上限",
-                                    "24.599%HP上限",
-                                    "26.046%HP上限",
-                                    "27.493%HP上限"
+                                    "11.576% Max HP",
+                                    "12.444% Max HP",
+                                    "13.312% Max HP",
+                                    "14.47% Max HP",
+                                    "15.338% Max HP",
+                                    "16.206% Max HP",
+                                    "17.364% Max HP",
+                                    "18.522% Max HP",
+                                    "19.679% Max HP",
+                                    "20.837% Max HP",
+                                    "21.994% Max HP",
+                                    "23.152% Max HP",
+                                    "24.599% Max HP",
+                                    "26.046% Max HP",
+                                    "27.493% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,163 +204,163 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "絡み合う命の糸",
-                        "Desc": "「命の糸」を引きながら疾走し、経路上の敵を絡めてマークする。<br>疾走終了時、「命の糸」は爆発し、夜蘭のHP上限を基準に<color style='color:#80C0FF;'>水元素ダメージ</color>をマークした敵に与える。<br><br><color style='color:#FFD780;'>一回押し</color><br>驚異的なスピードで疾走し、前方へと一定距離移動する。<br><br><color style='color:#FFD780;'>長押し</color><br>疾走を続け、かつ本状態中は中断耐性をアップさせる。<br>継続時間中、夜蘭は進行方向を変えることができる。再び発動すると疾走状態を早期に終了できる。<br><br>また、「命の糸」が爆発する際、マークした敵1体につき、夜蘭が「打破」状態に入る確率が34%アップする。<br><br><i>彼女が糸に指を掛け、それを引いた時、陰謀を企てる悪党や賊たちは、初めて自分の定められた運命に気付く。</i>",
+                        "Name": "Lingering Lifeline",
+                        "Desc": "Fires off a Lifeline that allows her to move rapidly, entangling and marking opponents along its path.<br>When this rapid movement ends, the Lifeline will explode, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to the marked opponents based on Yelan's Max HP.<br><br><color style='color:#FFD780;'>Tap</color><br>Moves a certain distance forward swiftly.<br><br><color style='color:#FFD780;'>Hold</color><br>Engages in continuous, swift movement, during which Yelan's resistance to interruption is increased.<br>During this time, Yelan can control this rapid movement and end it by using this Skill again.<br><br>Additionally, each opponent marked by the Lifeline when it explodes grants Yelan a 34% chance to reset her Breakthrough state.<br><br><i>Not until she begins to tug on the strings do evildoers, crooks, and scheming villains alike know that there is no escape.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yelan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "22.614%HP上限",
-                                    "24.31%HP上限",
-                                    "26.006%HP上限",
-                                    "28.267%HP上限",
-                                    "29.963%HP上限",
-                                    "31.659%HP上限",
-                                    "33.92%HP上限",
-                                    "36.182%HP上限",
-                                    "38.443%HP上限",
-                                    "40.705%HP上限",
-                                    "42.966%HP上限",
-                                    "45.227%HP上限",
-                                    "48.054%HP上限",
-                                    "50.881%HP上限",
-                                    "53.707%HP上限"
+                                    "22.614% Max HP",
+                                    "24.31% Max HP",
+                                    "26.006% Max HP",
+                                    "28.267% Max HP",
+                                    "29.963% Max HP",
+                                    "31.659% Max HP",
+                                    "33.92% Max HP",
+                                    "36.182% Max HP",
+                                    "38.443% Max HP",
+                                    "40.705% Max HP",
+                                    "42.966% Max HP",
+                                    "45.227% Max HP",
+                                    "48.054% Max HP",
+                                    "50.881% Max HP",
+                                    "53.707% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "長押し最大継続時間",
+                                "Desc": "Max Duration (Hold)",
                                 "ParamLevelList": [
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒"
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "深謀玲瓏賽",
-                        "Desc": "<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与えた後、「玲瓏一擲」を凝集させて戦闘を支援する。<br><br><color style='color:#FFD780;'>玲瓏一擲</color><br>キャラクターに追従し、以下の状況で夜蘭のHP上限を基準に<color style='color:#80C0FF;'>水元素ダメージ</color>の連携攻撃を発動する。<br> · フィールド上でチーム内の自身キャラクターが通常攻撃を行う時、1秒につき1回発動する。<br> · 夜蘭自身が放った「命の糸」が爆発して敵に命中した時、連携攻撃を1回発動する。<br><br><i>「賭け事ばかりしていてはダメよ。胴元として、数の大小でそれを説明してあげるわ。サイコロを1つしか持たない君が、どうやって私が持つ7つのサイコロに勝つのかしら？」</i>",
+                        "Name": "Depth-Clarion Dice",
+                        "Desc": "Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> and creates an \"Exquisite Throw,\" which aids her in battle.<br><br><color style='color:#FFD780;'>Exquisite Throw</color><br>Follows the character around and will initiate a coordinated attack under the following circumstances, dealing <color style='color:#80C0FF;'>Hydro DMG</color> based on Yelan's Max HP:<br> · Can occur once every second when your active character uses a Normal Attack.<br> · Will occur each time Yelan's Lifeline explodes and hits opponents.<br><br><i>\"A gambling addiction is going to do you no good. I mean, let me just do the math for you as the dealer. What do you think your odds of beating me are, when I have seven dice and you, only one?\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Yelan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "7.308%HP上限",
-                                    "7.856%HP上限",
-                                    "8.404%HP上限",
-                                    "9.135%HP上限",
-                                    "9.683%HP上限",
-                                    "10.231%HP上限",
-                                    "10.962%HP上限",
-                                    "11.693%HP上限",
-                                    "12.424%HP上限",
-                                    "13.154%HP上限",
-                                    "13.885%HP上限",
-                                    "14.616%HP上限",
-                                    "15.529%HP上限",
-                                    "16.443%HP上限",
-                                    "17.356%HP上限"
+                                    "7.308% Max HP",
+                                    "7.856% Max HP",
+                                    "8.404% Max HP",
+                                    "9.135% Max HP",
+                                    "9.683% Max HP",
+                                    "10.231% Max HP",
+                                    "10.962% Max HP",
+                                    "11.693% Max HP",
+                                    "12.424% Max HP",
+                                    "13.154% Max HP",
+                                    "13.885% Max HP",
+                                    "14.616% Max HP",
+                                    "15.529% Max HP",
+                                    "16.443% Max HP",
+                                    "17.356% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "玲瓏一擲ダメージ",
+                                "Desc": "Exquisite Throw DMG",
                                 "ParamLevelList": [
-                                    "4.872%HP上限×3",
-                                    "5.237%HP上限×3",
-                                    "5.603%HP上限×3",
-                                    "6.09%HP上限×3",
-                                    "6.455%HP上限×3",
-                                    "6.821%HP上限×3",
-                                    "7.308%HP上限×3",
-                                    "7.795%HP上限×3",
-                                    "8.282%HP上限×3",
-                                    "8.77%HP上限×3",
-                                    "9.257%HP上限×3",
-                                    "9.744%HP上限×3",
-                                    "10.353%HP上限×3",
-                                    "10.962%HP上限×3",
-                                    "11.571%HP上限×3"
+                                    "4.872% Max HP ×3",
+                                    "5.237% Max HP ×3",
+                                    "5.603% Max HP ×3",
+                                    "6.09% Max HP ×3",
+                                    "6.455% Max HP ×3",
+                                    "6.821% Max HP ×3",
+                                    "7.308% Max HP ×3",
+                                    "7.795% Max HP ×3",
+                                    "8.282% Max HP ×3",
+                                    "8.77% Max HP ×3",
+                                    "9.257% Max HP ×3",
+                                    "9.744% Max HP ×3",
+                                    "10.353% Max HP ×3",
+                                    "10.962% Max HP ×3",
+                                    "11.571% Max HP ×3"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "先後の決め手",
-                        "Desc": "チーム内キャラクターの元素タイプが1/2/3/4種類の時、夜蘭自身のHP上限+6%/12%/18%/30%。",
+                        "Name": "Turn Control",
+                        "Desc": "When the party has 1/2/3/4 Elemental Types, Yelan's Max HP is increased by 6%/12%/18%/30%.",
                         "Icon": "UI_Talent_S_Yelan_05"
                     },
                     {
-                        "Name": "気随気儘",
-                        "Desc": "<color style='color:#FFD780;'>「玲瓏一擲」</color>継続時間中、フィールド上にいるチーム内の自身キャラクターの与えるダメージ+1%、1秒毎に3.5%アップする。最大で50%までアップする。<br>継続時間中、深謀玲瓏賽を再発動すると、既存の上記効果が先にクリアされる。",
+                        "Name": "Adapt With Ease",
+                        "Desc": "So long as an <color style='color:#FFD780;'>Exquisite Throw</color> is in play, your own active character deals 1% more DMG. This increases by a further 3.5% DMG every second. The maximum increase to DMG dealt is 50%.<br>The pre-existing effect will be dispelled if Depth-Clarion Dice is recast during its duration.",
                         "Icon": "UI_Talent_S_Yelan_06"
                     },
                     {
-                        "Name": "長考一手",
-                        "Desc": "璃月で20時間かかる探索任務を完了した時、獲得する報酬+25%。",
+                        "Name": "Necessary Calculation",
+                        "Desc": "Gains 25% more rewards when dispatched on a Liyue Expedition for 20 hours.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "共謀する者、以局征局",
-                        "Desc": "<color style='color:#FFD780;'>絡み合う命の糸</color>の使用可能回数+1。",
+                        "Name": "Enter the Plotters",
+                        "Desc": "<color style='color:#FFD780;'>Lingering Lifeline</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Yelan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "罠に陥る者、多々益善",
-                        "Desc": "<color style='color:#FFD780;'>「玲瓏一擲」</color>による連携攻撃を行った時、追加で水の矢を1本発射し、夜蘭のHP上限の14%に相当する水元素ダメージを与える。<br>1.8秒毎に1回のみ発動可能。",
+                        "Name": "Taking All Comers",
+                        "Desc": "When <color style='color:#FFD780;'>Exquisite Throw</color> conducts a coordinated attack, it will fire an additional water arrow that will deal 14% of Yelan's Max HP as Hydro DMG.<br>This effect can trigger once every 1.8s.",
                         "Icon": "UI_Talent_S_Yelan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "壺振り師、賽子詭計",
-                        "Desc": "<color style='color:#FFD780;'>深謀玲瓏賽</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Beware the Trickster's Dice",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Depth-Clarion Dice</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yelan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "騙し取る者、移花接木",
-                        "Desc": "<color style='color:#FFD780;'>「命の糸」</color>が爆発した時、マークした敵1体につき、チーム全員のHP上限+10%、継続時間25秒。この方法でアップできるHP上限は最大40%まで。",
+                        "Name": "Bait-and-Switch",
+                        "Desc": "Increases all party members' Max HP by 10% for 25s for every opponent marked by <color style='color:#FFD780;'>Lifeline</color> when the Lifeline explodes. A maximum increase of 40% Max HP can be attained in this manner.",
                         "Icon": "UI_Talent_S_Yelan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "胴元になる者、三仙奇術",
-                        "Desc": "<color style='color:#FFD780;'>絡み合う命の糸</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Dealer's Sleight",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lingering Lifeline</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yelan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "勝ち得る者、独り勝ち",
-                        "Desc": "<color style='color:#FFD780;'>深謀玲瓏賽</color>を発動後、夜蘭は「権謀術数」状態に入る。<br>通常攻撃は特殊な「打破の矢」に変化する。この矢は打破の矢に近い特性を持ち、与えるダメージは打破の矢の156%、かつ重撃ダメージとみなされる。<br><br>「権謀術数」状態の継続時間は最大20秒となり、5本の矢が発射されると終了する。",
+                        "Name": "Winner Takes All",
+                        "Desc": "After using <color style='color:#FFD780;'>Depth-Clarion Dice</color>, Yelan will enter the Mastermind state.<br>In this state, all of Yelan's Normal Attacks will be special Breakthrough Barbs. These Breakthrough Barbs will have similar abilities to normal ones and the DMG dealt will be considered Charged Attack DMG, dealing 156% of a normal Breakthrough Barb's DMG.<br><br>The Mastermind state lasts 20s and will be cleared after Yelan fires 5 arrows.",
                         "Icon": "UI_Talent_S_Yelan_04"
                     }
                 ]

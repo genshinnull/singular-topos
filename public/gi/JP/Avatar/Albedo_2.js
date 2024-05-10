@@ -4,422 +4,422 @@ var _AvatarFetterConfig_ = {
     "38": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "「錬金」、その技術の歴史は古く、長い年月の中で多くの知識が失われてきた。そして現代において、錬金術は物質の欠片を組み合わせることで、僅かなモラを節約するためだけの技術として人々に認識されていた。<br>もし人々がこう話すのを錬金術師が聞けば「そんなくだらない学問ではない！」と叫ぶことだろう。<br>だが、アルベドがモンド城に現れたことでその認識は一変する。<br>彼は誰もが驚く技術を披露し、錬金術の真髄を皆に知らしめた。<br>スメール教令院ですら認知していない膨大な知識を持ってして、この少年は人々を魅了したのだ。<br>「宇宙——それは空の最果て。地層——それは時が忘れ去った夢。これは灰、生命という複雑な構造を最もシンプルにした状態である」<br>この奇妙な言葉を証明するかのように、アルベドは草スライムの頭に生えた花から燃えるような灰を手に取って掲げる。<br>すると数秒後、その灰の中からセシリアの花が咲いた。<br>「新たな生命の誕生だ」",
+                "Title": "Character Details",
+                "Content": "Alchemy is an ancient art, and many of its secrets have been lost to history. The few commonly known alchemy techniques of today are but enough to put some broken odds and ends together, saving you the money you would have otherwise spent on glue.<br>\"Nay, alchemy is not so ignoble an art!\" Or so most alchemists would protest.<br>But as far as the average citizen of Mondstadt was concerned, that was alchemy.<br>At least until the day Albedo suddenly appeared and decided to stay in Mondstadt.<br>This young man displayed the true prowess of alchemy to all, bringing with him a massive corpus of wisdom that even the Sumeru Akademiya did not possess.<br>\"The universe is heaven reversed, and the earth is a dream lost to time. This is dust, the most basic form of complex life.\"<br>As if to provide evidence for this claim, Albedo lifted the burnt ash of the flower that once grew atop a Dendro Slime's head.<br>Seconds later, a Cecilia sprouted forth from the ash in his hand.<br>\"And this... is new life.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "アルベドは騎士団において、極めて重要な職務に就いている。だが、彼が人前に姿を現すことは滅多にない。<br>学者にありがちな変わった性格が災いしているわけではなく、むしろ彼はとても誠実に人と接する。<br>ただ、行き過ぎた情によって結ばれた親密な関係を彼は当てにしておらず、またそれを維持するための多大な労力を良しとしていないのだ。<br>そのため、アルベドは他人と友好的かつ適度な距離を置くことにしている。<br>彼が工房の鍵を閉めて外へ出かけたり、素材を探しに行ったりしている日には、彼の姿をモンドで見つけることは決してできない。<br>だが、人を遠ざけるその行為は、アルベドの心が冷淡であることを示しているわけではない。<br>助手であるティマイオスやスクロースを指導している時、彼は心の底から楽しんでいるのだ。<br>そして、モンドの人たちに描いたばかりのクロッキーを渡す時も、彼は心の底から喜びを感じている。<br>また才能に恵まれたリサが図書館司書の職に甘んじている姿を見れば…心の底から残念に思うのである。",
+                "Title": "Character Story 1",
+                "Content": "Albedo has a very important job within the Knights of Favonius but does not often appear in public.<br>Still, he does not have the strange and eccentric temper that people tend to assume of academics. In fact, he is earnest in all his dealings.<br>He is, however, of the persuasion that it requires more energy to maintain relationships established on excessive enthusiasm.<br>As a result, Albedo's equivalent of friendship involves maintaining an appropriate degree of distance.<br>On days when he shuts himself away in his laboratory to focus on his work, or heads out into the wild to gather materials, no one in Mondstadt will be able to find him.<br>Yet Albedo's tendency to avoid social interactions does not make him a cold-hearted person.<br>He delights in giving guidance to his assistants, Timaeus and Sucrose.<br>He finds pleasure in giving his sketches to the citizens of Mondstadt.<br>Yet he cannot help but feel sincere disappointment that Lisa, for all her great talents, has chosen to remain a mere Librarian.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "「アルベドは、師匠の推薦状によりモンドに腰を落ち着けることができた」<br>これは一応事実である。ただ、モンド城はいついかなる時もあらゆる者を歓迎しているため、推薦状は大して重要ではなかっただろう。<br>むしろ、アルベドにしてみれば推薦状がなかった方が、モンド城の生活はもっと居心地の良いものになっていたかもしれない。<br>——なぜなら、推薦状の受取人はかの有名な観光ガイドの作者アリス、アルベドの師匠レインドットの旧友だ。<br>アリスは推薦状を読み終えた後、しばし考えにふけった。<br>「レインが、君に実験室を用意してくれだってさ…でも、この規模になると一般市民じゃ手が届かないよね。うーん…あ、そうだ！」<br>こうして、アルベドはアリスによって西風騎士団へと放り込まれたのであった。<br>騎士団の仕事はアルベドにとって、実に楽なものであった。実力の5%ほどの力を出せば、騎士団の仕事は万事処理できてしまう。<br>つまり、それ以外の力は全て実験に費やせる上、騎士団の実験室や機材を好きに扱えるということだ。<br>ところが——<br>アリスには娘がいたのだ、名前はクレー。<br>…そう、あの「クレー」だ。<br>「今日から私たちは家族よ。この子のことは実の妹だと思ってあげて！」<br>それからアルベドは、クレーの後始末によって日々労力を費やしていくことになる。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "アルベドは実の親のことを覚えていない。物心ついた頃から、彼は師匠と共に秘境深界を探索していた。<br>騎士団の人たち、アリス、そして星海の気をまとう旅人。誰もがアルベドにとって特別な存在であるが、その中でも師匠はひと際特別である。<br>なぜなら、アルベドにとって彼女こそが唯一の親であるからだ。<br>師匠は冷淡かつ厳格な女性だった。彼女はアルベドを育て、錬金術の秘訣を教えた。<br>「宇宙——それは星が輝く漆黒の空の本質、地層——それは時間と生命が蓄えた記憶。<br>白亜——それはあなた、黒土——それは錬金術の語源であり、命の根源でもある。そして——」<br>彼女はアルベドにその技術を見せる。巨大な生命が卵を突き破り、培養槽の破片が床一面に散乱した。<br>「これが誕生だ」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "かつて、アルベドは煩わしさとは無縁の気楽な生活を送っていた。<br>何も考える必要はない。生命とは単調なものであり、ただ師匠と共に行動し、師匠の指示に従い、師匠の期待を裏切らなければよかった。<br>ある日、その師匠と弟子が世界の奥底で「ナベリスの心」と呼ばれる聖遺物を見つけた。<br>だがその日を境に、師匠は姿を消してしまう。残されたのはメモと推薦状、そして1冊の書物。<br>メモには「アルベドをモンドへ向かわせ、旧友であるアリスに推薦状を渡し、最後の課題を成し遂げさせる」と書かれていた。<br>書物は師匠が収蔵していた「大義秘典」の断片。<br>また、師匠からアルベドへ向けた少し変わった贈り物もあった、それは見習いを卒業したことを証明する「白亜の申し子」という称号。<br>過去にアルベドがこなしてきた課題は、いずれも困難なものであった。<br>「できなければ見捨てる」といった師匠の脅しも、アルベドは本気で信じ、課題に打ち込んできた。<br>ただ、今回アルベドが受け取った課題はあまりにも難問であり、彼の許容範囲をゆうに超えていた…<br>もしかすると、これは二度と師匠と再会できないことを意味しているのではないだろうか？<br>「最後の課題——私に世界の真相、そして世界の意義を示せ」",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "アルベドの「錬金術」は、テイワットの七国に存在するどの技術とも異なっている。<br>彼が師匠から受け継いだものは、七国とはまた別の国——「カーンルイア」に由来するものだ。<br>カーンルイアは地底奥深くに隠された国であり、そこには動物がめったにいない。そのため、その地の「錬金術」は「生命の創造」に重きを置かれていた。<br>命を育てる術、「黒土の術」。<br>幼いアルベドは師匠のメモからそれを理解した。<br>また「黒土」のもう一つ上の存在が「白亜」である。これについては、師匠が過去に口にしたことがあった。<br>「白亜は無垢なる土であり、原始の人々の材料である」と。<br>今のアルベドは、あの頃よりも錬金術の理解を深めており、知識も過去のものとは比べ物にならない。<br>「黒土が白亜を産む」<br>彼はこの一言に込められた意味を完全に理解していた。<br>言葉で言い表せない神秘は、師匠との思い出に固く結びついている。<br>師匠は母ではない、だがアルベドの命は間違いなく師匠から生まれたものであった。<br>「はぁ、ボクの思い込みじゃなければいいのだが。両親が子供に求める『世界の意義』は…きっと幸せな暮らしのことなのだろう」<br>アルベドは、たまにそう考えるのであった。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "アルベドの絵",
-                "Content": "アルベドの絵を描く習慣は、師匠と旅をしていた頃に身に着いたものだ。<br>最初は、メモの挿絵を描く程度だった。だが、細部まで絵を描き込む事で物体の構造や法則を理解しやすくなり、錬金術を学ぶのに大いに役立つことに気付いた。<br>その上、絵を描いている時は無心になれる、対象の観察と筆を動かすこと以外は何も考えなくていいのだ。それは心地いい感覚であった。<br>そしてアルベドは独学で絵を学び、芸術家の域に達するまでになった。<br>モンド城内を散策する時、アルベドはいつもスケッチをする。彼は人々の幸せな時間を記録するのが好きであった。<br>時折、彼は描いた絵を事情の知らない「モデル」へとプレゼントする。なぜなら、幸福な時間が閉じ込められた絵は、大切にされるべきだと考えているからだ。<br>時が経つとともに、アルベドの画力も日に日に増していった。それでも、「稲妻の挿絵」を初めて目にした時、彼の全身に衝撃が走ったという。<br>この世界に、絵を使って膨大な物語を伝える技術が存在したことにただただ驚いたのだ。<br>奇妙な感覚であった、それをアルベド自身も試してみたいと強く思った。<br>…そして、行秋という小説家と出会い、共に『沈秋拾剣録』を出版することになったのである。<br>ただ残念なことに、この小説はあまり反響を呼ぶことなく、「神絵師の絵が載っている本」という評価だけが世に残った。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "「神の目」を手にしたことに対し、アルベドは特に驚きを示さなかった。<br>神の目を手にした瞬間、アルベドはそれを一瞥しただけで、元の作業に戻ったのである。<br>彼の感情には一切の変化もなく、まるでそれがさも当然のことであるかのように平然としていた。<br>アルベドにとって、神の目はただ研究を便利にするだけの道具に過ぎなかったのだ。<br>彼が喜ぶのは、「未知」なるものが知識となった時だけ。<br>いつの日か、彼は世界中の神秘と智慧を解き明かすことだろう——もちろん、「神の目」もそのうちの一つである。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "ボクはアルベド、西風騎士団の首席錬金術師だ。キミから感じる星海の気配に興味があってね、近くで観察したいと思ったんだ。きっとこれから一緒に行動する機会が増えると思うよ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 写生",
-                "Content": "いい景色だね。休憩中にこの景色を絵にしようか。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 探究",
-                "Content": "「世界の真相」とは…一体何なんだろう？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 過去を懐かしむ",
-                "Content": "自分の両足で土地を測り、「未知」を知識に変えていく。この感じ、懐かしいなぁ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "土が潤っている、ボムボムウリの根の採集に相応しいね。大丈夫、ボクに任せて。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "師匠…",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "光が十分、生物活動も活発、うん、スケッチに向いてるね。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよう、古代遺物を探しに出かけるのかい？",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "こんにちは、キミの足音が聞こえたんだ。工房の外は賑やかだね。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "外はやっと静かになったね、ふう。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "おやすみ、先に休んでていいよ。ボクは最後の実験を終わらせたいんだ。そんなに興味があるなら…明日会う時、実験結果について一緒に話し合おう。",
-                "Tips": []
-            },
-            {
-                "Title": "アルベド自身について · 天才",
-                "Content": "天才？ボクをそう呼ぶ人は多いけど…ボクはそうとは思わないんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "アルベド自身について · 人付き合い",
-                "Content": "人付き合いは…面倒だよ。始めると維持が必要だし、繋がりが途絶えると再び紡ぐのにもっと時間がかかる…",
-                "Tips": []
-            },
-            {
-                "Title": "実験について…",
-                "Content": "キミ…ボクの実験に付き合ってくれるのかい？光栄だね。<br>ああ、緊張しないで。ボクの実験は危険だけど、無実の人を傷つけたりしないから。",
-                "Tips": []
-            },
-            {
-                "Title": "助手について…",
-                "Content": "ボクの助手になってくれないかい？何度もボクのそばで見てきたから、もう覚えてるよね。安心して、ボクがついてる。たとえ実験をするのが初めてだとしても、問題はないさ。ボクはボクの指導力に自信があるし、何よりもキミの才能を信じてるからね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "「神の目」？所詮実験用の道具だよ、ビーカーやるつぼと変わらないさ。唯一興味があるのはその原理だ…いつかボクが解明してみせる、時間の問題だよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "キミに拒否されたら落ち込むから少し言いにくいけど…<br>うーん…キミの周りを飛んでるちびっ子に興味があるんだ、少し貸してもらえないかな？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "石化古樹のことをもっと知りたい？うーん…キミが近くの秘境で見たあれはそれほど古くないものだ。より古い木だと2、3000メートルくらいの高さがあるからね。その根元には大きな蜘蛛が集まってる。その蜘蛛をクチナシとオガルカヤでくくって、カルダモンを塗り、数時間焼いた後の香りは…本当に忘れられないよ。",
-                "Tips": []
-            },
-            {
-                "Title": "家族について…",
-                "Content": "…家族のこと？お母さんって呼んでほしいとアリスさんには言われてるけど…ボクにとっての家族はやはり師匠かな。物心がついた頃から師匠と一緒に探検してたし、錬金術も世の中の知識も彼女が教えてくれたんだ。…ボクにとって彼女は、「家族」や「師匠」って言葉だけでは表現しきれないかもしれない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "スクロースについて · 方向性",
-                "Content": "スクロースかい？彼女が「生物錬金」に夢中になってる理由は理解できると思うよ…ともあれ、彼女の研究が順調に進んでるのを見ると、ボクも嬉しくなるんだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "スクロースについて · こだわり",
-                "Content": "学術的な面に関しては仲良くやってるけど、研究課題以外のことに関しては、こだわりが強すぎるきらいがあるんだ。たとえば、同世代なんだからボクのことは呼び捨てでいいよって言っても、彼女は先生と呼んでくる。はぁ、彼女の好きなようにさせるしかないね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 5"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "リサかい？彼女との話し合いはいつも価値のある結果をもたらしてくれるんだ。あんなに才能があるのに図書館司書の肩書きで満足するとは、きっとその才能に関わる因縁深い理由があるんだと思う。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "クレーについて…",
-                "Content": "クレーのことは実の妹のように思ってるよ。だから彼女が何かトラブルを起こしても、アリスさんに比べたらその破壊力はかわいいものだって自分に言い聞かせるようにしてるんだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ジンについて…",
-                "Content": "ジン？彼女は真面目な代理団長で、あの大団長よりも頼もしいと言える…みんなも、彼女が正式に団長となる日を密かに期待してるんじゃないかな。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "行秋について…",
-                "Content": "行秋かい？彼の書いた小説は面白いよ。ただ、稲妻の「八重堂」がいつも他の作者とコラボしてほしいと言ってくるんだ、そうすれば印税の収入も多くなるってさ。フン、ボクは別にお金に困ってないのに。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "バーバラについて…",
-                "Content": "バーバラかい？彼女は真面目な牧師だよ。そういえば昔、彼女のクロッキーを描いたことがあってね…絵はどうしたかって？うん…アルバートの購入希望を断って、代理団長にプレゼントしたよ。…人付き合いって、本当に大変だね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "アルベドを知る · 1",
-                "Content": "ボクに聞きたいことがあるのかい？何かな。あっ、その前にひとつ聞きたいんだけど、その質問はそんなに時間かからないよね？いま進めている研究がもうすぐ最終段階に入るんだ…",
-                "Tips": []
-            },
-            {
-                "Title": "アルベドを知る · 2",
-                "Content": "ああ、これは余談なんだけど、人の介入がない限り、8倍の大きさの太陽が消滅しないと黄金は自然生成されないんだ。",
+                "Title": "Character Story 2",
+                "Content": "\"Albedo got into Mondstadt because of his master's recommendation letter.\"<br>This statement is technically true. But Monstadt's gates are open to everyone, and he would have been quite welcome even without the recommendation letter.<br>In fact, Albedo's life in Mondstadt may even have been more comfortable without it.<br>This is because the recipient of the letter was the famed travel writer, Alice, an old friend of Albedo's master, Rhinedottir.<br>After receiving the letter, Alice considered its requests.<br>\"So, Rhine said that you'll need a laboratory... And not one of a size that a civilian could build, either. Hmm... I know!\"<br>And just like that, she threw him into the Knights of Favonius.<br>The work of the Knights was actually quite easy for Albedo, requiring only five percent of his energy.<br>The rest of his energy could be spent on experiments, with the Knights' full range of apparatus at his disposal, he thought.<br>And yet...<br>Alice has a daughter, named Klee.<br>Yes, \"that\" Klee.<br>\"We'll be a family from now on, treat her like a real younger sister!\"<br>From that day forth, cleaning up after Klee would come to take up most of Albedo's remaining energy...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "アルベドを知る · 3",
-                "Content": "人物画の作業時間は主に気分次第だ。ホフマンを描く時は半日もかかったりするけど、ガイアを描く時はちょんちょんで終わるよ——この丸は顔、これが眼帯の紐でこっちが眼帯って具合にね。",
+                "Title": "Character Story 3",
+                "Content": "Albedo has no memory of any blood relations. From as far back as he can remember, he was already adventuring deep within domains with his master.<br>Of course, Miss Alice, the Knights of Favonius, and that traveler who had a sense of the stellar depths about them... They are all important people. And yet his master is unquestionably the most special to him.<br>For Albedo, she is his only kin.<br>She was a cold and strict woman who raised him and taught him the secrets of alchemy.<br>\"The universe is the sable essence of the true starry sky... Earth is the accumulated memory of time and being...<br>Chalk: that is you. Soil is where alchemy derives its name, and is the basis of all life. And this...\"<br>She demonstrated her technique before him as a huge life form burst from its culture tank in a shower of shattered fragments.<br>\"...This is new birth.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "アルベドを知る · 4",
-                "Content": "絵と研究以外では…たまに稲妻と璃月の小説を読んだりしているよ。面白い考えをたくさん見られるし、時には予想もつかないインスピレーションを得られるんだ。",
+                "Title": "Character Story 4",
+                "Content": "Albedo once led a simple and content existence.<br>There was no need for him to contemplate anything. Life was uneventful, its meaning consisted of nothing more than accompanying his teacher, doing what she asked of him, and meeting her expectations.<br>But one day, deep in the heart of a dungeon, master and apprentice discovered an artifact known as The Heart of Naberius.<br>And with that, his master disappeared, leaving naught but a note, a recommendation letter, and a classical text behind.<br>Upon the note was written: \"Albedo, go to Mondstadt. Find my old friend, Alice, and give her the recommendation letter. Then, complete your final assignment.\"<br>The classical text was one of the last extant manuscripts of the Opus Magnum from his master's collection.<br>If one were to push the definition a little, she had left him another gift — the title of Kreideprinz, and with it, a written acknowledgment that she had nothing further to teach him.<br>In the past, Albedo's assignments had always been very difficult.<br>He had always believed wholeheartedly that his master would make good on her threat to leave him, should he fail.<br>But this assignment she had left to him was far too hard, far beyond the limit of his abilities.<br>Did this mean, then, that he was fated to never complete it, and thus never see his master again?<br>\"Your final assignment: show me the truth and the meaning of this world.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "アルベドを知る · 5",
-                "Content": "今でも、師匠に教わった「黒土の術」は謎だらけだ、師匠は一体この技術で何を作り出そうとしていたんだろう…研究はまだまだ終わらない、キミにも一緒に探索をしてもらわないとね。",
+                "Title": "Character Story 5",
+                "Content": "The alchemy that Albedo commands is wholly different from any of the arts practiced in the Seven Nations of Teyvat.<br>Its lineage can be traced back to the nation of Khaenri'ah.<br>Khaenri'ah was an underground realm, with precious few natural fauna. As such, its alchemy focused more heavily on the creation of life.<br>This art of creation was known as \"The Art of Khemia.\"<br>Albedo had learned of this in his youth from reading his master's notes.<br> The next stage after \"soil\" is \"chalk,\" which was also something his master had mentioned.<br>\"Chalk is the spotless soil, and was used to make primordial man.\"<br>Now, Albedo understands alchemy in far greater depth than he did in the beginning, and his knowledge on the subject is far more comprehensive.<br>\"From soil was birthed chalk.\"<br>The profundity of this statement is well understood by Albedo now.<br>Such ineffable secrets are bound up with his fond memories of his master.<br>She was not his birth mother, but there is no doubt that his life stems from her.<br>\"I hope this isn't just wishful thinking, but... when parents speak to their children about 'the meaning of this world'... surely they just mean the pursuit of a happy life?\"<br>From time to time, Albedo finds himself musing on this sentiment.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "アルベドの趣味…",
-                "Content": "うーん…研究以外で一番時間をかけたいのは絵を描くことかな。最初は物体や材料の構造を理解し、それを研究に応用するために始めたんだけど、気付いたら趣味になっていた。うん、いいリラックスになってると思うよ。",
+                "Title": "Albedo's Artwork",
+                "Content": "Albedo's interest in drawing and painting began back in the days of traveling with his master.<br>At first, he would simply illustrate his notes with basic sketches. But he soon noticed that the process of rendering things in great detail helped him to intimately understand their physical makeup, which was of great utility to his alchemical studies.<br>Additionally, it also allowed him to enter into a pleasant state of clarity, in which he needed only to focus on observation and creating his artwork, and nothing else.<br>Eventually, Albedo became a master artist without ever having received formal tuition.<br>When strolling through Mondstadt, he enjoys sketching and painting all manner of living things, but particularly people in moments of joy.<br>Sometimes, he even gifts his artwork to his unsuspecting models, believing that when a work of art captures a transient moment of enjoyment, it is something worth treasuring.<br>Albedo continued to refine his skills in this manner, going from strength to strength — until one day, when he was taken aback by illustrations from Inazuma.<br>How was it that drawings of such generality could possess such narrative power?<br>Amazed, he decided to give it a go himself.<br>...Eventually, after collaborating with a certain novelist by the name of Xingqiu, \"A Legend of Sword\" was printed and published.<br>Unfortunately, it received lukewarm reviews, being lambasted as \"a dictionary with divine illustrations.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Gaining a Vision came as no great surprise to Albedo.<br>When he received it, he gave it a single glance before continuing to engross himself in his work.<br>He barely felt any wave of emotion at all, as if this was something to be taken for granted.<br>As far as he is concerned, his Vision is merely a tool with which he can more conveniently conduct his research.<br>What truly sparks joy within him is turning the unknown into the known.<br>One day, he will understand all there is to know about this world — and Visions are no exception.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I am Albedo, Chief Alchemist of the Knights of Favonius. You carry the aura of the stars, interesting... I would like to study you, if you do not mind. I'm certain we will have many opportunities to be alone in the future.",
                 "Tips": []
             },
             {
-                "Title": "アルベドの悩み…",
-                "Content": "時間が足りないことかな。面倒なことを他の人に任せても、やっぱり時間は足りないって思ってしまうよ。",
+                "Title": "Chat: Still Life",
+                "Content": "What a view... How about a quick break so I can sketch this beautiful scenery?",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "スイーツは好きだよ。なんというか…スイーツを食べると、カロリーを一気に補給出来て、集中力や効率が上がるんだ。",
+                "Title": "Chat: Investigation",
+                "Content": "\"The truth of this world\"... *sigh* What could it be?",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "嫌いな食べ物…レストランに出てくる大量の肉かな。ボクは小食だから、「もったいない」上に「美味しくなくなる」。だからいっそのこと、ボクはレストランに行くことをやめたんだ。そのせいで、料理に費やす時間が増えてしまったけどね…",
+                "Title": "Chat: Reminiscing",
+                "Content": "Going out into the world and investigating, turning the \"unknown\" into the \"known.\" ...Ahhh, I missed this feeling.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "味覚が色をまるで反射しているようだ…ふむ、これは黄金色だね。",
+                "Title": "When It Rains",
+                "Content": "The soil is moist, ideal for collecting the roots of Boom Blossoms. No please, allow me to handle this.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "キミは料理を作ることに時間をかけるようだ。だから、このような味が作れるのだろう。",
+                "Title": "When It Snows",
+                "Content": "Master...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "量が少し多いようだ…キミも一緒に食べないかい？",
+                "Title": "When the Sun Is Out",
+                "Content": "Ample light... active biological organisms... Yes, this is a good place to sketch.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう。嬉しそうだね。そんなキミを絵に描いてもいいかい？人の脳の容量は限られてるから、つい忘れてしまうんだ。でも絵にすれば、それは記憶の延長になる。将来、絵をもう一度目にすることで、当時の気持ちを思い出すことができるんだ。",
+                "Title": "Good Morning",
+                "Content": "Good morning. Are we going to search for ancient relics today?",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "「黒土」は錬金術の語源でもあり、最初の状態のことだよ。この世界に生きてる限り、ボクたちは存在する意味を探さないといけない。",
+                "Title": "Good Afternoon",
+                "Content": "Good afternoon. I heard your footsteps. My, it certainly is lively outside of the workshop.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "*sigh* It's gotten quiet outside...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Good night, you go ahead and rest. I will just finish one last experiment before bed... If you are interested in the results, I can discuss them with you tomorrow.",
+                "Tips": []
+            },
+            {
+                "Title": "About Albedo: Genius",
+                "Content": "Genius? ...A number of people call me that. But I don't think I'm any \"genius.\"",
+                "Tips": []
+            },
+            {
+                "Title": "About Albedo: Socializing",
+                "Content": "Relationships are... *sigh* quite troublesome. Once you establish a relation with someone, you must continue to maintain it; if you lose contact, you must reestablish the relation. This taxing cycle requires...a lot of time.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Experiments",
+                "Content": "You... want to accompany me while I experiment? I'm honored.<br>Oh, don't be nervous. My experiments may be dangerous, but no one gets hurt... most of the time.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Assistant",
+                "Content": "Would you oblige me by serving as my assistant? After observing so many experiments, you surely know a good deal about alchemy by now. Relax, we will work together. I don't think you will have any problems. I have faith in my ability to instruct you, and even more faith in your exceptional talents.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "My Vision? Ah, that's nothing more than a tool to aid in my experiments, no different from a beaker or crucible. The one thing about it that really intrigues me is the principle behind how it works... One day, I will uncover its secrets. It's only a matter of time.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "There's something I've always wanted to ask you, but feared rejection and disappointment...<br>Ahem... I am very interested in your... little floating companion. May I borrow her to investigate for a short while?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "You would like to know more about petrified trees? Um... ahem. Actually, the petrified trees you have come across in domains aren't that ancient. Truly ancient trees usually grow to around one or two miles in height? Oh, and there's a kind of large spider that lives around their roots — if you tie one up in cape jasmine and lemongrass and sprinkle on some cardamom, smoke it for a few hours — you get a fragrant taste that's simply... unforgettable.",
+                "Tips": []
+            },
+            {
+                "Title": "About Family",
+                "Content": "Family? Although Alice has always asked me to call her \"Mother,\" when I think of the idea of \"family,\" my master comes to mind first. My earliest memories in life are of going on adventures with her. She taught me the art of alchemy and much knowledge about the world. Perhaps... even the words \"family\" and \"master\" are incapable of fully expressing her meaning to me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Sucrose: Direction",
+                "Content": "Sucrose? I think I more or less understand why she is so dedicated to her research in bio-alchemy... Either way, I'm happy to see her succeed more and more in her endeavors.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sucrose: Habits",
+                "Content": "Working with Sucrose on alchemy research is quite pleasant, but she has some... stubborn qualities in regards to certain aspects unrelated to research. For example, I have told her numerous times to just call me \"Albedo\" since we are hardly generations apart, but she insists on addressing me in an excessively formal manner. *sigh* ...Whatever she prefers, I guess.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "Lisa? I always am impressed by the valuable perspectives she brings to discussions. But is a person with her talents satisfied with such a basic occupation as librarian? There must be some hidden reason for this.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Klee",
+                "Content": "Indeed, I view Klee as my younger sister. Whenever she gets herself into some explosive sort of trouble, I can only console myself with the fact that her current destructiveness is nothing compared to that of Miss Alice.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "Jean? She has served exceptionally well as Acting Grand Master. One can even say she is more reliable than Grand Master Varka. Perhaps in our hearts, we all eagerly await the day she can become the official Grand Master herself.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xingqiu",
+                "Content": "Oh, Xingqiu? I find his written works quite interesting. The Yae Publishing House in Inazuma has been asking that I cooperate with a different author for greater royalties. Hmph, do I seem the type to be swayed by a few extra Mora?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Barbara",
+                "Content": "Barbara? She's a very earnest Deaconess. I once had the opportunity to sketch her a simple portrait... What happened to the sketch? Ah yes... Albert offered to purchase it, but I rejected his bid and gave it to the Acting Grand Master. Social relations... really require a lot of effort.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Albedo: I",
+                "Content": "Have a question for me? Go ahead, ask. It doesn't take too long to ask a single question, does it? I'm about to begin the final stage of an experiment...",
+                "Tips": []
+            },
+            {
+                "Title": "More About Albedo: II",
+                "Content": "Oh, by the way. Did you know that without human manipulation, you would need to harness the power of a sun eight times the size of our own in order to naturally create gold?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Albedo: III",
+                "Content": "The time required to sketch portraits closely correlates with one's mood. I could spend half a day sketching Huffman, while I might only need three strokes of the pencil to sketch Kaeya — one for the face, one for the eyepatch string... and one for the eyepatch.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Albedo: IV",
+                "Content": "What do I do besides sketching and research...? I will occasionally read novels from Inazuma and Liyue. They contain many fascinating ideas which can sometimes provide me with unexpected inspirations for my own creations.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Albedo: V",
+                "Content": "Even now, I find the nigredo processing stage of alchemy passed down by my master to be full of mystery. What did my master want to create using this technique...? My research is far from over. I will require your help to investigate further.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Albedo's Hobbies",
+                "Content": "Hmm... Besides research, the activity I spend most of my time on is probably sketching. At first I saw it simply as a way to better study the structure of living things and materials so as to aid me in my experiments, but it eventually became a hobby of mine. Indeed, it is a very good way to relax.",
+                "Tips": []
+            },
+            {
+                "Title": "Albedo's Troubles",
+                "Content": "There's just never enough time, is there? Even when I remove the most troublesome matters from my schedule, I still can't find enough time for everything.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "I really do enjoy having dessert. How can I put it...? When both physical and mental capacity are spent, high-energy materials further provide a kind of primordial, highly-effective boost.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "What food do I dislike? ...Large portions of meat at restaurants. I have a rather small appetite, so a meal like that only ends up in tragedy — either I overeat and the joy of the taste is lost, or I don't finish it and the food is wasted. I decided to simply not go to restaurants, although that has also meant I must spend more time preparing my own food...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "If flavors were colors... this one would be gold.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "You're willing to spend so much time on improving your cooking, and that's precisely how you're able to make it taste so good.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "This is more than I can manage... maybe we could split it between us?",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy birthday. You look especially happy, would you mind if I sketched you? The capacity of our brains is limited, so we are bound to forget things. But when an image is transferred onto paper or canvas, the sketch becomes an extension of our memory. We can remember that past feeling when we later look at the sketch.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Nigredo is the first step in alchemy, drawing from primordial forms. As beings who live in this world, we must find our own meaning.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "「白亜」、それは変化の始まり。不純物が取り除かれ、あらゆる知識を受け入れる準備ができた。ボクと共に世界を探索してみないかい？",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Albedo is the step in which change begins. Clearing away the excess so we can take on all the knowledge that is available. Would you like to investigate this world with me?",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "「赤化」、錬金術では感情の精錬を意味するんだ。ボクの赤はキミが原因らしい。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Rubedo in alchemy refers to the refining of feeling. I feel the refining of my own emotions is also thanks to you.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "「黄金」、錬金術の最後の段階。無価値のものは存在する意味を見つけ、黄金になった。ボクも、ちゃんと意味を見つけたよ。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Citrinitas is the final stage of the alchemical transmutation process. The meaning of the object being transmuted has finally been brought to light, becoming gold and revealing its true value... I too have found my own meaning.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "咲け。",
+                "Title": "Elemental Skill: I",
+                "Content": "Burst forth.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "擬似陽華。",
+                "Title": "Elemental Skill: II",
+                "Content": "Come into being!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "創生の術。",
+                "Title": "Elemental Skill: III",
+                "Content": "Live.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "今こそ、誕生の時。",
+                "Title": "Elemental Burst: I",
+                "Content": "Moment of birth.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "冥王、顕生へ。",
+                "Title": "Elemental Burst: II",
+                "Content": "Feel this ancient power.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "偉業を見届けよ。",
+                "Title": "Elemental Burst: III",
+                "Content": "Witness my great undertaking.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "大地の秘宝か。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "This world holds many a rare treasure.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "無言なる叙述。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "If this treasure could talk...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "「黄金」の比ではないが、価値がある。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Although it's not gold, it certainly glitters.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "計算ミス…",
+                "Title": "Low HP: I",
+                "Content": "My calculations were off...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "再評価が必要だ…",
+                "Title": "Low HP: II",
+                "Content": "Time to reassess...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "策を変えないと。",
+                "Title": "Low HP: III",
+                "Content": "A new strategy's required.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "ボクに任せて。",
+                "Title": "Ally at Low HP: I",
+                "Content": "I'll take over from here.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "変わって、キミには無理だよ。",
+                "Title": "Ally at Low HP: II",
+                "Content": "This is too dangerous for you.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "灰は灰に、塵は塵に…",
+                "Title": "Fallen: I",
+                "Content": "Ashes to ashes, dust to dust...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "実験が失敗したのか？",
+                "Title": "Fallen: II",
+                "Content": "My... experiment... failed...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "ボクの研究も、終わりか…",
+                "Title": "Fallen: III",
+                "Content": "Seems my research... is over...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "しきい値内だ…",
+                "Title": "Light Hit Taken: I",
+                "Content": "Still within my threshold.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "ミスしたか…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "A miscalculation...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "了解。",
+                "Title": "Joining Party: I",
+                "Content": "Understood.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "課外活動かな？",
+                "Title": "Joining Party: II",
+                "Content": "Some in-the-field research?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "一緒に探索しよう。",
+                "Title": "Joining Party: III",
+                "Content": "Let's investigate this further.",
                 "Tips": []
             }
         ]
@@ -431,8 +431,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "新月の星芒",
-                "Desc": "アルベドの衣装。アルベドが実験する時に身に着ける西風騎士団錬金術師の制服。",
+                "Name": "Newmoon Starlight",
+                "Desc": "Albedo's outfit. The Knights of Favonius alchemist's uniform that Albedo often wears when conducting his experiments.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -440,9 +440,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108214,
             "JD": 108209,
-            "Name": "<b>「林の夢」</b>",
-            "Eff": "チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "アルベドのオリジナル料理。平らに並べた果物は草を表し、立てたものは樹を表す。皿の上では世界が斑模様の城壁を囲み、茶色の小道に沿って歩けば、淡いオレンジの城に辿り着く。柔らかく甘い味は瞬時に咲き誇る。目を開けば、白髪の王子が目の前で微笑んでいた。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Albedo's specialty. The fruits and vegetables are laid out like grass, and they stand tall like trees. In this miniature world-in-a-plate, you circle the mottled city wall, follow brown alleys, and enter the light orange castle. A sweet, tender taste then bursts forth like a blooming flower. You open your eyes. There is a smile in the white-haired prince's eyes.",
             "Recipe": {
                 "110004": 3,
                 "100084": 3,
@@ -451,8 +451,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>アルベド·陽華</b>",
-            "Desc": "名刺の飾り紋。<br>この奇跡の証人となろう。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Allow me to bear witness to this miracle.",
             "Pic": "UI_NameCardPic_Albedo_P"
         }
     }

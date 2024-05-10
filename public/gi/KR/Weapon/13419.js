@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소 반응 발동 후 10초 동안 공격력이 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가하고, 원소 마스터리가 <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>72</color> / <color style='color:#99FFFFFF'>84</color> / <color style='color:#99FFFFFF'>96</color> pt 증가한다"
+                    " "
                 ]
             }
         }

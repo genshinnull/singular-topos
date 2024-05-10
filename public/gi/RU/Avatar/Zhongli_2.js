@@ -4,525 +4,525 @@ var _AvatarFetterConfig_ = {
     "30": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "«Церемония Сошествия» и «Церемония Вознесения» одинаково важны в Ли Юэ. Семья Ху владеет ритуальным бюро «Ваншэн» и является профессиональными организаторами похорон уже на протяжении семидесяти семи поколений. Но хозяйка похоронного бюро, госпожа Ху Тао, в основном занимается церемониями похорон простых смертных. В подготовке к проводам Адептов Ху Тао приходится прибегать к помощи своего хорошего друга по имени Чжун Ли. Адепты живут в землях Ли Юэ тысячелетиями, но только малая их часть вознеслась за последние три тысячи лет. Описание ритуалов вознесения и похорон Адептов осталось только в неразборчивых древних текстах. Вознесение Адепта вряд ли кому-то получится увидеть дважды за целую жизнь. Но даже самые придирчивые учёные и исследователи древности не могут найти ошибки в ритуалах «Церемонии Вознесения», проводимых ритуальным бюро «Ваншэн». В этих ритуалах всё должно быть идеально: от костюмов, времени, места, предметов, погоды и численности допущенных присутствующих до роста, рода деятельности и возраста приглашённых людей. Ничто не может быть упущено из виду. Когда люди называют Чжун Ли «ходячим учебником истории», он просто улыбается и со вздохом отвечает: «У меня всего лишь хорошая память... Вот и всё».",
+                "Title": "Character Details",
+                "Content": "In Liyue's traditional customs, \"receiving adepti\" and \"sending adepti off\" are equally important.<br>The Hus of the Wangsheng Funeral Parlor, who have been in this business for 77 generations, are the masters of handling funerals. However, Hu Tao, the current owner of Wangsheng Funeral Parlor, primarily focuses on the art of sending mortals on their way.<br>For the various ceremonies for sending adepti off, Hu Tao usually employs the help of a friend in more or less the same business. That person's name is Zhongli. The adepti have been with Liyue for millennia, but only a handful have ascended in the past three thousand years, which means that everything regarding the traditions now only exists in texts. This is not something one would likely witness twice in their entire lifetime.<br>Not even the most particular and learned of researchers or scholars could find one fault in Wangsheng Funeral Parlor's ceremonies for sending adepti off.<br>Everything must be perfect, from the costumes, the time, the place, the items, the weather, the scheduled length, the size of the permitted audience, to the stature, profession, and age of said audience. Nothing can be overlooked.<br>When folk describe Zhongli as \"living history,\" the latter usually only smiles and sighs.<br>\"I... just have a good memory.\"",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Если человек имеет жёсткие стандарты, то в Ли Юэ его называют педантом. На самом деле, каждый человек в той или иной степени педантичен. Кто-то будет отмахиваться от острых блюд, даже не попробовав их, или от рыбы, или будет жаловаться, что его тофу не достаёт мягкости и сладкого послевкусия... Что касается Чжун Ли, то он педантичен во всём. Он будет наслаждаться выступлением только самых знаменитых артистов, выводить на прогулку только самую роскошную птицу и будет даже заходить на кухню к шеф-повару, чтобы объяснить ему пропорции рыбы к креветкам для приготовления идеальной полнолунной яичницы. Чжун Ли разбирается абсолютно во всём: от повседневной жизни до политики, однако в повседневном разговоре с вами он будет говорить только на самые бесполезные темы. Большим он не собирается делиться ни с кем.",
+                "Title": "Character Story 1",
+                "Content": "In Liyue, if a person pays great attention to details, and has insuperable criteria by which they judge certain matters, then they are called \"particular.\"<br>In truth, everyone is \"particular\" about something. Some people hate spicy food, others don't eat fish, and some want their tofu served sweet...<br>But as for Zhongli, he is particular about everything.<br>He attends operas performed by only the most celebrated stars, takes only the most luxuriant thrushes out for walks, and he goes into the kitchen personally to instruct the cooks as to the ratio of shrimp and fish required to make the most authentic Fullmoon Egg.<br>Zhongli has expertise in all manner of things, from fashion to daily essentials, to fine wines and delicacies, to teas and spices, and to flora and fauna. He is also more than capable of participating in discussions on commerce, politics, and international relations.<br>But on a typical day, all you will glean from him is a few pieces of useless trivia, because he particularly enjoys sharing these fun tidbits with you.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Нельзя покупать вещи не поторговавшись. Эту привычку разделяют все жители Ли Юэ, и они знают, что какой бы высокой ни была цена, лучше всего начать торги с её половины. Однако Чжун Ли никогда не смотрит на ценники. Если ему приглянулась вещица, он заплатит за неё столько, сколько скажет продавец, иногда даже не будет против переплатить. Но по неизвестной причине Чжун Ли постоянно забывает свой кошель дома. С мелкими покупками ему помогают его друзья, а с крупными он всегда находит оправдание, чтобы отложить оплату. Многие льстивые торговцы, которых обогатил Чжун Ли, сходятся во мнении, что он обладает редким качеством: Чжун Ли знает цену деньгам, но также и понимает, с каким трудом они достаются. Однако он не понимает, как слово «бедность» может отнестись к нему. Другими словами, Чжун Ли не может представить себя без денег. Он не понимает, как такие люди ещё не умерли с голоду.",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "Однако Чжун Ли не может умереть с голоду. Ему не нужно волноваться о деньгах, ведь его сердце и разум лежат в семи королевствах. Что касается финансов... Чжун Ли и есть их воплощение, ведь он - Властелин Камня, Гео Архонт, правящий Ли Юэ, он же Моракс, в честь которого была названа валюта «мора». С наступлением ночи кипящий жизнью Ли Юэ засыпает, и иногда Архонт поднимается на вершину горы и смотрит на город, который создал собственными руками. Жители Ли Юэ называют Властелина Камня многими именами. Когда он написал свод законов Ли Юэ, люди окрестили его богом соглашений и контрактов. Когда он отчеканил первую монету моры, которая стала фундаментальным звеном мировой экономики, торговцы прозвали его богом коммерции. Будучи самым древним из семи Архонтов, Чжун Ли стал свидетелем многотысячелетней истории мира, поэтому учёные-историки провозгласили его богом истории. Тысячи лет назад, когда первые поселенцы Ли Юэ впервые развели огонь в своих каменных печах и приготовили себе еду, они начали называть его богом очага. Чужеземцы называют его Моракс, но жителям Ли Юэ больше нравится называть его Властелином Камня. Кроме того, детям и оперным сценаристам особенно нравится его образ воинственного божества, покаравшего злых Архонтов на полях древних сражений. Уличная еда, которую придумал Властелин Камня, заблудившись в лесах; каменные таблички с надписями Властелина Камня; знаменитая оперетта, в которой Властелин Камня сам принял участие... С уверенностью можно сказать, что многие обычаи и традиции Ли Юэ возникли благодаря влиянию Гео Архонта на жизни людей. Жители Ли Юэ неимоверно гордятся тем, что их Архонт живёт среди них.",
-                "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Будучи основателем гавани Ли Юэ, Моракс больше всего ценит в этой торговой столице «договоры». В Ли Юэ их великое множество: от простых торговых соглашений до древнего свода законов, который составил он сам во время основания Ли Юэ. Все «договоры» служат разным целям. Для торговцев договоры являются гарантией честной и надёжной сделки и привязывают её к датам отгрузки, оплаты, местам передачи товара и т.д. Это способствует здоровой коммерции, которая является кровеносной системой Ли Юэ. Группировка Цисин жёстко наказывает нарушителей этих договоров не только чтобы соблюдать законы Моракса, но и для поддержания жизнеспособности всего города. На протяжении поколений Цисин были теми, кто толковал и вносил поправки в свод законов, пытаясь закрыть все найденные в них лазейки. Те же лазейки, которые они не могли перекрыть, считались «разрешёнными ходами» до тех пор, пока соответствующая поправка не будет принята. На сегодняшний день в последнем издании свода законов насчитывается 279 страниц. Волю Небес Цисин, Нин Гуан, избранную ныне для толкования и изменения правил, за свою эффективность и точность называют «портным Ли Юэ». Однако как бы сложны и запутанны ни были эти законы, один закон для Властелина Камня стоит выше других: «На того, кто нарушит договор, обрушится гнев Камня».",
-                "Tips": [
-                    "Уровень дружбы 5",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Моракс - старший из семи Архонтов. Он был свидетелем тех времён, когда Война Архонтов наконец была окончена, и оставшиеся семеро Архонтов заняли свои троны, положив конец эпохе богов. Хотя их взгляды и расходились, и жили они далеко друг от друга, но всем им было поручено одно - направлять людей. Время шло, одни Архонты сменялись другими. Только два Архонта остались с тех времён и до наших дней: Властелин Камня и Анемо Архонт свободы и ветра. Анемо Архонт, Барбатос, был вторым по старшинству. Две тысячи лет назад он прибыл в Ли Юэ, чтобы навестить Гео Архонта, и тот был готов оказать любую услугу Анемо Архонту, но Барбатос просто протянул ему бутылку и сказал: «Это вино сделали в Мондштадте. Угощайся, пожалуйста». Моракс не мог поверить, что Архонт может просто так оставить свои обязанности ради того, чтобы угостить вином своего товарища. Однако это был далеко не последний визит Барбатоса в Ли Юэ. Он хотел знать всё про город и его жителей, его любопытство струилось, словно вино из бутылки. В те времена семеро Архонтов проводили встречи в Ли Юэ, и Моракс до сих пор помнит вкус того вина, которое они пили во время этих собраний. Мир продолжал меняться, Архонты умирали и возрождались. Из семерых присутствующих на собраниях Архонтов осталось только двое. Новые молодые Архонты начали забывать о своём долге. Трёх тысяч лет было достаточно, чтобы сточить самые крепкие камни. Даже Барбатос не навещал Ли Юэ в течение многих сотен лет. Однажды прогуливающийся по набережной Моракс услышал, как торговец хвалит своего работника: «Ты выполнил свою работу. Теперь можешь отдохнуть». Стоя посреди оживлённой улицы, Моракс погрузился в свои мысли: «А выполнил ли я свою работу?..»",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Моракс - старший из семи Архонтов. Он был свидетелем тех времён, когда Война Архонтов наконец была окончена, и оставшиеся семеро Архонтов заняли свои троны, положив конец эпохе богов. Хотя их взгляды и расходились, и жили они далеко друг от друга, но всем им было поручено одно - направлять людей. Время шло, одни Архонты сменялись другими. Только два Архонта остались с тех времён править своими землями: Властелин Камня и Анемо Архонт свободы и ветра. Анемо Архонт, Барбатос, был вторым по старшинству. Две тысячи лет назад он прибыл в Ли Юэ, чтобы навестить Гео Архонта, и тот был готов оказать любую услугу Анемо Архонту, но Барбатос просто протянул ему бутылку и сказал: «Это вино сделали в Мондштадте. Угощайся, пожалуйста». Моракс не мог поверить, что Архонт может просто так оставить свои обязанности ради того, чтобы угостить вином своего товарища. Однако это был далеко не последний визит Барбатоса в Ли Юэ. Он хотел знать всё про город и его жителей, его любопытство струилось, словно вино из бутылки. В те времена семеро Архонтов проводили встречи в Ли Юэ, и Моракс до сих пор помнит вкус того вина, которое они пили во время этих собраний. Мир продолжал меняться, Архонты умирали и возрождались. Из семерых присутствующих на собраниях Архонтов осталось только двое. Новые молодые Архонты начали забывать о своём долге. Трёх тысяч лет было достаточно, чтобы сточить самые крепкие камни. Даже Барбатос не навещал Ли Юэ в течение многих сотен лет. Однажды прогуливающийся по набережной Моракс услышал, как торговец хвалит своего работника: «Ты выполнил свою работу. Теперь можешь отдохнуть». Стоя посреди оживлённой улицы, Моракс погрузился в свои мысли: «А выполнил ли я свою работу?..»",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            },
-            {
-                "Title": "Гидро продукты",
-                "Content": "Во время Войны Архонтов весь Тейват был охвачен сражениями. Война вспыхнула не только между Архонтами, но и среди дьявольских сил, жаждавших расширить свои владения, пользуясь всеобщим хаосом. Среди этих отродий были монстры, вызывавшие тревогу у ещё не вступившего в свои права Гео Архонта. Эти монстры поднялись из морских глубин. Тела их были скользкими, конечности - ловкими да быстрыми и отрастали вновь, даже если их отрубить. Сами монстры сочились липкой жидкостью... Да, они были омерзительны, но главным в них было не это. Эти монстры были очень маленькими, а потому могли всюду поместиться. Щели в столах, стульях и между оконными рамами, чашки, книги и стаканчики для кистей - они могли пролезть куда угодно. Стоило человеку протянуть руку, чтобы вдруг ощутить на коже нечто холодное, липкое и мокрое... Эти монстры быстро взбирались по тыльной стороне руки, оставляя сияющий след. Моракс откликнулся на молитвы жителей Ли Юэ и согласился стереть этих монстров с лица земли. Но он не мог сражаться с паразитирующими на людях монстрами так же, как он бился на поле брани - меча копья и сотрясая землю... Но он оставался богом контрактов, и данное людям обещание должен был во что бы то ни стало выполнить. Чувство ответственности вело его от дома к дому, где он планомерно извлекал этих монстров одного за другим и запирал их в каменные клетки... Когда эта утомительная война с паразитами наконец закончилась, Моракс впервые понял значение выражения «гора с плеч». Этот тяжёлый поход против монстров, их тошнотворный запах и ощущение слизи на коже оказали на него неизгладимое впечатление. Поэтому, даже когда Моракс приходит в мир в облике простого смертного по имени Чжун Ли, он обходит стороной все живые и склизкие морепродукты. Но от тофу с морепродуктами он не отказывается, если эти ингредиенты нарезаны так мелко, что и не разглядишь.",
-                "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "После того как спектакль «Церемония Вознесения» был мастерски поставлен и сыгран Чжун Ли, исполнившим в нём главную роль, Синьора, одна из Предвестников Фатуи, лично явилась к нему. Согласно заранее подписанному договору, она пришла за Сердцем Бога Гео Архонта Моракса. Стоя лицом к лицу перед путешественни{F#цей}{M#ком} и двумя Предвестниками Фатуи, Чжун Ли честно рассказал о соглашении с Крио Архонтом. По его словам, это его последний договор, «контракт, завершающий все контракты». Но, кто бы что ни говорил, потеря божественных сил - слишком высокая цена даже за то, чтобы защитить Ли Юэ. Среди простых смертных существует незыблемое правило «равноценного обмена». Бог контрактов за долгие тысячелетия своего существования подписал великое множество контрактов, поэтому такое важное соглашение просто обязано сулить ему некие выгоды. Итак, Гео Архонт отдал своё Сердце Бога по контракту. Так что же такого могла предложить ему Крио Архонт, чтобы уравнять чаши весов?",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            },
-            {
-                "Title": "Сердце Бога",
-                "Content": "После того как спектакль «Церемония Вознесения» был мастерски поставлен и сыгран Чжун Ли, исполнившим в нём главную роль, Синьора, одна из Предвестников Фатуи, лично явилась к нему. Согласно заранее подписанному договору, она пришла за Сердцем Бога Гео Архонта Моракса. Стоя лицом к лицу перед путешественни{F#цей}{M#ком} и двумя Предвестниками Фатуи, Чжун Ли честно рассказал о соглашении с Крио Архонтом. По его словам, это его последний договор, «контракт, завершающий все контракты». Но, кто бы что ни говорил, потеря божественных сил - слишком высокая цена даже за то, чтобы защитить Ли Юэ. Среди простых смертных существует незыблемое правило «равноценного обмена». Бог контрактов за долгие тысячелетия своего существования подписал великое множество контрактов, поэтому такое важное соглашение просто обязано сулить ему некие выгоды. Итак, Гео Архонт отдал своё Сердце Бога по контракту. Так что же такого могла предложить ему Крио Архонт, чтобы уравнять чаши весов?",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Приближение новой звезды»"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Новый контракт? Что ж, хорошо... Хотя я всё ещё в отпуске, я могу составить тебе компанию один раз. Каким именем мне подписать наше соглашение? У меня много имён... Отпуск я провожу под именем «Чжун Ли». А каким именем подпишешь контракт ты, путешественн{F#ица}{M#ик}?",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Путешествия",
-                "Content": "Все пути однажды приведут к концу. Не стоит торопиться.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Туры",
-                "Content": "Куда направимся? Если хочешь посмотреть на достопримечательности Ли Юэ, то у меня есть несколько неплохих вариантов.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Ли Юэ",
-                "Content": "Корабли созданы, чтобы перевозить товары по морям. Они с удовольствием бросают якорь в гавани Ли Юэ. Поэтому здесь оседают богатства.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Воспоминания",
-                "Content": "Вкус вина из османтуса не изменился... Но где же те, кто разделит воспоминания?",
-                "Tips": []
-            },
-            {
-                "Title": "После дождя...",
-                "Content": "Стеклянные колокольчики предпочитают сырую погоду, их лучше всего собирать после дождя. Если встретишь эти цветы, собери несколько впрок.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Давай найдём место, где можно спрятаться от снега. Мне всё равно, но вот ты можешь простудиться.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Хм... Не лучшая погода для отпуска. Пойдём в театр, послушаем оперу.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Надеюсь, экономическая ситуация сегодня будет благоприятна.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Хочешь поесть, чтобы взбодриться? Хм. На горе Тигра есть неплохой ресторан...",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Хотя к этому времени постановки госпожи Юнь уже заканчиваются, в ночном Ли Юэ есть много других мест, стоящих того, чтобы их посетить.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Рынок закрыт, спит причал крепким сном. Иди и ты отдохни.",
-                "Tips": []
-            },
-            {
-                "Title": "О Чжун Ли...",
-                "Content": "Нет жизни без правил. Будь то Адепт или простой смертный, каждый должен выполнять свою работу. Вот почему в Ли Юэ царит спокойствие.",
-                "Tips": [
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О нас: Золото",
-                "Content": "Золото - это богатство Ли Юэ, это кровь, которая заставляет биться сердце города. Сияет ли золотом твоё сердце?.. Время покажет.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Соглашение",
-                "Content": "Между нами существует контракт, и в его рамках ты можешь обратиться ко мне с чем угодно.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "О нас: Честность",
-                "Content": "Впрочем, мы можем обсудить и дела, не входящие в рамки контракта. В конце концов я давно живу на этой земле и знаю многие вещи. В то же время я надеюсь, что и ты сможешь помочь мне. Ведь так будет справедливо.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О нас: Недоразумение",
-                "Content": "Контракт не может определить границы дружбы, не может исчислить её в какой-либо величине. Так как нам измерить те отношения, что возникли между нами? Ты знаешь ответ на этот вопрос, мой друг?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "Глаз Бога... Это тоже своего рода «контракт». Нужно понимать, что всё имеет свою цену. С великой силой приходит большая ответственность.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся...",
-                "Content": "Торговля - это и правила, и справедливость. Это то, о чём не должны забывать заключающие контракт: лишённый справедливости, договор превращается в свидетельство обмана.",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Если ты направляешься в Заоблачный предел, будь добр{F#а}, принеси мне цветы цинсинь. Да, букета будет достаточно. Что касается расходов на дорогу... А, чуть не забыл, в период действия контракта все путевые расходы ложатся на тебя. Благодарю за любезность.",
-                "Tips": []
-            },
-            {
-                "Title": "О Сяо...",
-                "Content": "Говоришь, юный Адепт из долины Гуйли... Хм... Он и поныне беспрекословно исполняет свои обязанности... Пожалуйста, передай ему от меня это лекарство. Ах да, ни в коем случае не давай малышке Паймон съесть его. Это лекарство... Слишком сильное для простых смертных.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Венти...",
-                "Content": "Хм... Я чую винный перегар. Здесь только что был этот бард, да? Этот пьяница - позор для искусства... Постой, ты невнятно говоришь. Он и тебя обманом напоил?.. Подожди, я заварю для тебя освежающий чай. Через шесть часов будет готов... Подожди, хорошо?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Нин Гуан...",
-                "Content": "Хотя Нин Гуан приходится заботиться о множестве дел каждый день, она продолжает идти вперёд. Это такая редкость. Напоминает мне те времена, когда она босиком шла с отмели Яогуан на южный причал и продавала по дороге свои товары. Время не щадит смертных...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Ху Тао...",
-                "Content": "Нынешняя хозяйка ритуального бюро? Кхм, я не справляюсь с этим ребёнком.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Тарталье: Хладнокровие",
-                "Content": "Тот пройдоха из Снежной ещё не покинул Ли Юэ? Ничего страшного. Если он будет докучать, позови меня, я с ним справлюсь.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Тарталье: Ужин",
-                "Content": "Я слышал, что репутация Чайльда среди Фатуи пошатнулась. Но таким, как он, не составляет труда свергнуть недовольных. Хм... Похоже, когда мы вновь соберёмся за одним столом, нас ждёт много интересных историй. Путешественн{F#ица}{M#ик}, ты присоединишься к нам?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Гань Юй...",
-                "Content": "Процветание Ли Юэ основано не только на провидении Властелина Камня, но и на людях, заключивших с ним контракт. Среди них Гань Юй дольше всех исполняет свои обязанности. Что касается её прошлого... Пусть она расскажет сама. Боюсь, что мой рассказ будет не столь тактичным по отношению к ней.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Кэ Цин...",
-                "Content": "В группировке Цисин она меньше всех проявляет уважение к богам, но я восхищаюсь такими людьми. «Громко заявлять о том, что правильно, и неуклонно двигаться вперёд» - раз в Ли Юэ есть мыслящие так люди, я могу спокойно задуматься об уходе от дел.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Янь Фэй...",
-                "Content": "Она не заключала со мной контракт, но она поддерживает порядок в Ли Юэ, исправляет несправедливость и искореняет предрассудки. Если её отец однажды вернётся из долгого путешествия, думаю, он будет ещё более доволен ею, чем я.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О Баал...",
-                "Content": "Время закаляет волю. Она одна из тех, кто отдаст всё, что у неё есть, за убеждения. Возможно, именно поэтому она зашла так далеко. Я бы хотел увидеть «вечность», ради которой она пожертвовала всем.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Буер...",
-                "Content": "Божество мудрости Буер не только управляет всем Сумеру - на ней лежит долг защищать Ирминсуль. Такое по плечу только тем, кто обладает великой мудростью. Все существа Тейвата должны быть благодарны ей за спасение Ирминсуля.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
-                ]
-            },
-            {
-                "Title": "О Фурине...",
-                "Content": "Подписать контракт с «самой собой» о спасении страны, строго следовать ему в течение пяти веков и в итоге обмануть небесный порядок... Я уважаю все формы справедливости, которые люди для себя устанавливают. Хотя её божественность исчезла, а трон Архонта прекратил существование, Фурина по праву остаётся достойной признания Богиней справедливости.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Masquerade of the Guilty\""
-                ]
-            },
-            {
-                "Title": "О Сянь Юнь...",
-                "Content": "Я слышал от многих торговцев рассказы о Сянь Юнь. Говорят, на первый взгляд она кажется гордой и неприветливой, но в разговоре оказывается, что она честная и прямолинейная. В итоге все очень рады знакомству с ней. Это замечательно. Но ещё от многих я слышал, что она «сорит деньгами»...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A Thousand Moonlit Miles\""
-                ]
-            },
-            {
-                "Title": "Узнать больше о Чжун Ли I",
-                "Content": "Тебе редко выпадает возможность отдохнуть, но, вместо того, чтобы ею воспользоваться, ты приходишь ко мне. Хочешь послушать мои истории?",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше о Чжун Ли II",
-                "Content": "Знаешь, как появилась кузница Черногорья? <br>В далёком прошлом люди добывали руду в горах Тяньхэн и сооружали там цеха для работы с ней. Постепенно они отстроили крупнейший завод на восточном побережье континента. В горах осталось множество дорог и туннелей, и некоторые из них ведут к древним руинам, что погребены глубоко под землёй. Сейчас, пожалуй, не осталось никого, кто знал бы все эти пути.",
+                "Title": "Character Story 2",
+                "Content": "When making a purchase, look to haggle.<br>This is a common understanding among the people of Liyue. No matter what high heavens the store owner praises their product to, no matter its ancient history or classical value, prices are always flexible. Half the stated cost is a good place to start.<br>But when Zhongli pays up (or rather, calls for someone else to pay up on his behalf), he never looks at the price tag. As long as it catches his eye, Zhongli will pay as much as the owner asks. Indeed, he will even buy it at a premium sometimes.<br>But for some reason, Zhongli always forgets to bring money.<br>For small purchases, he has friends to help him out, and large bills he somehow finds ways to have written off.<br>To those merchants who secretly pride themselves on their powers of flattery, Zhongli is a man of strange proclivities: in truth, he knows a great deal about the value of money and finance, and he also understands the suffering of the people. However, he seems to not understand that poverty is part of the human condition.<br>Or perhaps it might be said that he cannot imagine himself being poor.<br>How has such a person not died of hunger yet?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Чжун Ли III",
-                "Content": "А знаешь ли ты историю Праздника морских фонарей? <br>Во времена древней войны по ночам люди запускали ярко горящие фонари, чтобы отчаянно сражавшиеся на полях брани солдаты не забыли дорогу домой и чтобы сердца их не забывали о доброте. Наверное, сейчас никто уже не помнит об этом.",
+                "Title": "Character Story 3",
+                "Content": "There is no way Zhongli can starve.<br>Such concerns as profit and loss are beneath his notice. The Seven Nations and the world itself are where his efforts are directed.<br>As for wealth... He is wealth itself.<br>He is Morax, the overlord Rex Lapis who rules Liyue, and the Geo Archon of the Seven Archons. The very money that circulates throughout Teyvat, Mora, is named after him.<br>When night falls and bustling Liyue begins to slumber, he will sometimes stand atop the towering mountains and gaze upon this city, which he made with his own hands.<br>To the people of Liyue, Rex Lapis has many divine titles.<br>When he laid down Liyue's laws by his divine might, he was the God of Contracts. When he minted the first Mora and made Liyue strong by dint of commerce, the merchants revered him as the God of Commerce.<br>He has lived through countless years and is the eldest of the Seven, and so historians call him the God of History.<br>Thousands of years ago, the forebears of the citizens of Liyue Harbor struck stones together to start fires and used piled stones to create stoves. These blessings derived from the Geo element led the Geo Archon to gain the title of God of the Stove.<br>People from other lands tend to call him Morax, though the people of Liyue prefer to use the term Rex Lapis.<br>But in the hearts of lovers of opera and children, Morax's on-stage aspect, the all-conquering defender of Liyue — the Warrior God — is the most fascinating.<br>The delicacies that Rex Lapis discovered while lost in the streets, the plaques inscribed with his handwriting, a famous opera that he once starred in, playing the part of a warrior... Many stories and tales of Liyue are, when studied closely, stories of people visited by their deity at some point — and the citizens of Liyue are most proud indeed of that history.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Узнать больше о Чжун Ли IV",
-                "Content": "Ты слышал{F#а}, что говорят о боге контрактов? <br>У него прекрасная память. Он помнит имя каждого соперника и даты спуска на воду всех созданных на верфи Ли Юэ кораблей. В конце концов только обладатель такой памяти может хранить в ней все контракты до последней буквы. <br>Но... не все воспоминания приносят радость.",
+                "Title": "Character Story 4",
+                "Content": "As the founder of Liyue Harbor, \"contracts\" are the most important thing to Morax.<br>From simple monetary exchange and agreements between merchants to the ancient laws that Morax himself laid down, there is no part of city life untouched by \"contracts.\"<br>To merchants, \"contracts\" are the most important standard to which they hold themselves: deadlines, invoices, shipping destinations... Only a refined and strict order can sustain vibrant commerce, which is itself the lifeblood of Liyue Harbor.<br>Thus the Qixing punish violators of such laws unceasingly, not only to uphold the divine rulings of Morax but also to allow Liyue to maintain its vitality.<br>Through the millennia, every generation of the Liyue Qixing commits to interpreting the law, including subtle amendments to plug loopholes found in the law. Any loopholes that remain undiscovered are seen by the merchants as \"permissible if unaddressed,\" and they make killings off such holes until they are discovered and patched up by the Liyue Qixing.<br>Amid this game of cat-and-mouse, the book that collates such amendments has reached a whopping 279 pages thick.<br>The person currently responsible for maintaining this book, the Tianquan Ningguang, is secretly (and humorously) referred to as the \"Tailor of Liyue,\" in honor of her speed in patching these laws up, and for her sharpness of eye.<br>But no matter how complicated or tangled mortal laws become, one of these stands above all others in the eyes of Rex Lapis.<br>\"The one who reneges on their words shall suffer the Wrath of the Rock.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Узнать больше о Чжун Ли V",
-                "Content": "Удел тех, кто живёт слишком долго - искать в памяти образы друзей из давних времён и вспоминать пейзажи прошлого. <br>Но я всё равно не жалею, что встретил тебя, друг мой. Если однажды нам придётся расстаться, в моей памяти ты всегда будешь сиять, как золото.",
+                "Title": "Character Story 5",
+                "Content": "Rex Lapis, most ancient of The Seven, has lived far too long.<br>Rex Lapis still remembers that moment when the final archon took their divine seat, thus ending the Archon War and the era of warring gods. The Seven were a diverse lot and dispersed far and wide, but they all shouldered the burden of guiding humanity.<br>As time passed, many of The Seven's titles changed hands, and only two remain of the first Seven: Rex Lapis and the Anemo Archon.<br>The carefree Barbatos, the Anemo Archon, is the second eldest of The Seven.<br>When Barbatos first came to Liyue, Rex Lapis believed his fellow archon to have encountered some terrible crisis in pursuit of their duties, thus requiring his aid.<br>So when Barbatos descended in a gust of wind, the Geo Archon had already prepared himself to receive this neighboring deity and lend what help he may.<br>But as he looked, the Anemo Archon tossed a wine bottle at him.<br>\"Here's some wine from Mondstadt. Care for a taste?\"<br>To forsake one's duty to deliver a single bottle of wine — what a preposterous notion!<br>Yet the Anemo Archon kept coming to visit, to explore Liyue Harbor, all sorts of strange questions on his lips. The Anemo Archon's questions knew as little limits as the wine in his hands.<br>From then on, the first Seven would often gather in Liyue.<br>Rex Lapis still remembers how those wines tasted.<br>The world has changed much since then, and all that was once familiar has faded into memory.<br>The seven seats changed and again were changed, till five of the seven at the table were all departed.<br>Nor would the duty of guiding humanity be honored by the new archons.<br>Even the hardest rocks may be worn down after three thousand years.<br>Nor would the wind ever return again.<br>One drizzly day, the ancient ruler was strolling about Liyue Harbor, and overheard a merchant telling one of his workers,<br>\"You've finished your duties, go ahead and call it a day.\"<br>Long did he stand amidst the milling crowd.<br>\"Have I... already finished my duties?\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Хобби Чжун Ли...",
-                "Content": "Люблю прогуляться по городу на досуге. Такие прогулки расслабляют и развеивают тревоги... Хм. С каких это пор меня посещают такие чувства?",
+                "Title": "Character Story 5",
+                "Content": "Rex Lapis, most ancient of The Seven, has lived far too long.<br>Rex Lapis still remembers that moment when the final archon took their divine seat, thus ending the Archon War and the era of warring gods. The Seven were a diverse lot and dispersed far and wide, but they all shouldered the burden of guiding humanity.<br>As time passed, many of The Seven's titles changed hands, and only two of the first Seven remain in positions of rulership: Rex Lapis and the Anemo Archon.<br>The carefree Barbatos, the Anemo Archon, is the second eldest of The Seven.<br>When Barbatos first came to Liyue, Rex Lapis believed his fellow archon to have encountered some terrible crisis in pursuit of their duties, thus requiring his aid.<br>So when Barbatos descended in a gust of wind, the Geo Archon had already prepared himself to receive this neighboring deity and lend what help he may.<br>But as he looked, the Anemo Archon tossed a wine bottle at him.<br>\"Here's some wine from Mondstadt. Care for a taste?\"<br>To forsake one's duty to deliver a single bottle of wine — what a preposterous notion!<br>Yet the Anemo Archon kept coming to visit, to explore Liyue Harbor, all sorts of strange questions on his lips. The Anemo Archon's questions knew as little limits as the wine in his hands.<br>From then on, the first Seven would often gather in Liyue.<br>Rex Lapis still remembers how those wines tasted.<br>The world has changed much since then, and all that was once familiar has faded into memory.<br>The seven seats changed and again were changed, till five of the seven at the table were all departed.<br>Nor would the duty of guiding humanity be honored by the new archons.<br>Even the hardest rocks may be worn down after three thousand years.<br>Nor would the wind ever return again.<br>One drizzly day, the ancient ruler was strolling about Liyue Harbor, and overheard a merchant telling one of his workers,<br>\"You've finished your duties, go ahead and call it a day.\"<br>Long did he stand amidst the milling crowd.<br>\"Have I... already finished my duties?\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "That Which Rises From the Sea",
+                "Content": "During the Archon Wars, every corner of Teyvat was consumed in the fires of conflict. Not only did gods fight amongst themselves, but countless wicked things also sought to expand their domains.<br>One such type of creature caused no end of woe for the Geo Archon, long before he took that title along with his place among The Seven.<br>These foul creatures, straight from the murky depths of the ocean abyss, had a squishy exterior, and possessed agile tentacles that would live on even after being cut off, even secreting some thick and revolting fluid in the process.<br>This alone would have been enough to make them the most monstrous of all creatures, and still it was not the pinnacle of their monstrosity.<br>What made them so truly terrible was their small size, which gave them the ability to duck into unimaginably small nooks and crannies.<br>No space was too narrow for them, neither the wooden boards of tables and chairs, nor the seams of windows and doors and curtain folds, nor even books and brushes.<br>Many a poor soul had, on at least one occasion, unwittingly outstretched their hand, only to quickly retract it in horror with a blood-curdling scream at the sensation of something cold, clammy and damp, while one or more of these despicable creatures came crawling up their arm, leaving a shiny trail behind them...<br>At the behest of the people of Liyue, Morax agreed to wipe these creatures out. But these parasites upon civilization could not be destroyed like enemies on a battlefield, by simply summoning a storm of stone spears that would shatter the earth and churn the soil...<br>Still, he was the God of Contracts. His word had to be his bond.<br>So, he went through the town from house to house with prisons of stone, seizing these creatures one by one and locking them away for good...<br>This long campaign of pest extermination taught Morax the true meaning of \"a burden lifted.\"<br>The grueling campaign itself, and the terrible smell of those ocean creatures' secretions, left a lasting impression on the deity.<br>Today, even when he goes out incognito as the mortal man, Zhongli, Morax gives those living, squirming seafood products a wide berth.<br>...Well, except for dishes where said seafood products have been sliced and diced into oblivion, such as seafood tofu. He'll quite happily eat those.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Once the Rite of Parting, of which Zhongli was both director and star, was over, the Fatui Harbinger named Signora appeared before him.<br>By prior contract, she was here to claim the Geo Archon Morax's Gnosis.<br>Before the Traveler and the two Fatui Harbingers, Zhongli related the truth that he had established a contract with the Cryo Archon.<br>In his own words, this was his final \"Contract to End All Contracts.\"<br>Yet no matter how one looks at it, the loss of his divine ability to defend Liyue was too great a price to pay.<br>Even amongst mortals, the basis of a contract is \"equivalent exchange.\"<br>And for the God of Contracts, who must have established countless such agreements in his long years of existence, such an important contract must have come with its benefits.<br>Now, the Geo Archon has given away his Gnosis as his part of the deal.<br>What, then, must the Cryo Archon have wagered to balance the scales?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Gnosis",
+                "Content": "Once the Rite of Parting, of which Zhongli was both director and star, was over, the Fatui Harbinger named Signora appeared before him.<br>By prior contract, she was here to claim the Geo Archon Morax's Gnosis.<br>Before the Traveler and the two Fatui Harbingers, Zhongli related the truth that he had established a contract with the Cryo Archon.<br>In his own words, this was his final \"contract to end all contracts.\"<br>Yet no matter how one looks at it, the loss of his divine ability to defend Liyue was too great a price to pay.<br>Even amongst mortals, the basis of a contract is \"equivalent exchange.\"<br>And for the God of Contracts, who must have established countless such agreements in their long years of existence, such an important contract must have come with its benefits.<br>Now, the Geo Archon has given away his Gnosis as his part of the deal.<br>What, then, must the Cryo Archon have wagered to balance the scales?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "A new contract? Okay. I'm still on leave, but I can accompany you for a while. What name should I use on the contract? I have a great many names, though when on leave I tend to go by Zhongli. And you, Traveler? What name will you be signing on this contract?",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Чжун Ли...",
-                "Content": "Я сделал так, чтобы люди руководствовались контрактами и прописанными в них правилами, в надежде, что благодаря этому они начнут руководствоваться и понятием справедливости. Это совсем не сложно. Вот только всегда остаются люди, которые этого не осознают.",
+                "Title": "Chat: Journeys",
+                "Content": "Every journey has its final day. Don't rush.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Tours",
+                "Content": "Where do you want to go next? If you'd like to see Liyue's tourist spots, I have a few references.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Liyue",
+                "Content": "Boats are made for transferring commodities back and forth, and those that come across Liyue tend to stay a while, so it is where many things come to settle.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Reminiscing",
+                "Content": "Osmanthus wine tastes the same as I remember... But where are those who share the memory?",
+                "Tips": []
+            },
+            {
+                "Title": "After the Rain",
+                "Content": "Violetgrass is a plant that enjoys a moist environment and is best picked after it rains. If you should choose to pick any, be sure to store them appropriately.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "We should look for a place to take shelter. I'll be fine, but we don't want you catching a cold.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "This weather is no good for being on vacation. We should go and take in an opera.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "I hope today too shall be prosperous.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Want a quick meal to pick us back up? I know a good place in Chihu Rock.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "By this time of night, we will have already missed Ms. Yun's play, but Liyue is full of interesting places to explore, even at night.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "The market is closed and the port has settled. Go get some rest.",
+                "Tips": []
+            },
+            {
+                "Title": "About Zhongli",
+                "Content": "Nothing can be accomplished without rules or standards. No matter if it is mortals or adepti, everyone has their place. This rule is what keeps Liyue in peace.",
                 "Tips": [
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Давным-давно я пил вино с друзьями. Как жаль, что я больше не могу насладиться тем мягким вкусом. Хм, возможно, это из-за изменения климата?",
+                "Title": "About Us: Gold",
+                "Content": "Gold is Liyue's treasure. It is the blood that runs through her heart. As for whether your own heart shines like gold — we will have to wait and see.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Я не люблю морепродукты. Как только я их вижу, тут же возникает это ощущение чего-то липкого, скользкого, вспоминается запах сырой рыбы, который ничем не вытравить... Спрашиваешь, почему такие ассоциации? <br>Долгая история. Просто у меня слишком хорошая память.",
+                "Title": "About Us: Contracts",
+                "Content": "You and I have a contract, so feel free to discuss anything at all within the scope of said contract.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Fairness",
+                "Content": "We can discuss matters that fall outside of our contract, too. After all, I have been on this land for a time, and have come to know a thing or two. Of course, I do hope you can do some things for me as well. That would only be fair.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Us: Confusion",
+                "Content": "Contracts cannot be used to define friendship, nor measure sentiment. So just what can we use to measure the weight of our emotions? Do you know the answer, friend?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Visions... are also a type of contract. You should know that all power comes at a price. For every bit of power you gain, so too do you gain more responsibility.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Trade relies on both contracts and fairness. There is one thing you must never forget when making and abiding by a contract: if fairness is lost, then the contract shall become proof of one's deception.",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Лучшие ингредиенты, приготовленные с истинным профессионализмом. Настоящий кулинарный подвиг.",
+                "Title": "Interesting Things",
+                "Content": "If you're heading to Jueyun Karst, please bring me back a bunch of Qingxin. Just one bunch is enough. Travel expenses...? Ah, I almost forgot. During the effective period of our contract, travel expenses are to be paid for by yourself. Sorry to bother you.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Искусство гастрономии невероятно увлекательно. Неудивительно, что тебе нравится.",
+                "Title": "About Xiao",
+                "Content": "You speak of the young adeptus of Guili Plains... *sigh* Still fulfilling his duty to this very day. Please, give this Remedium Tertiorum to him on my behalf. Oh, yes... be sure not to let Paimon eat them. Nothing of this world can withstand the power of this medicine.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Venti",
+                "Content": "*sniff* Tsk... It reeks of wine. That bard has just been through here, hasn't he? That drunkard is a disgrace to the arts. Oh... Has he tricked you into getting drunk? You're slurring a little. Wait a moment, I'll brew a pot of sobering tea. It'll be ready in only six hours, so just wait a moment.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Ningguang",
+                "Content": "Despite the multitude of affairs that she deals with in a day, Ningguang always continues to press on. A rare gem indeed. I'm reminded of the time that she used to walk barefoot from Yaoguang Shoal to the south wharf, trying to sell her wares as she went. Time is cruel to humans.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Hu Tao",
+                "Content": "The current overseer of the funeral parlor? Ahem. I cannot deal with that child.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Tartaglia: Composed",
+                "Content": "That rascal from Snezhnaya has yet to depart from Liyue? Heh, no matter. Just let me know if he gives you any trouble. I shall deal with the matter swiftly.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Tartaglia: Drinks",
+                "Content": "It's said that Childe and his reputation have yet again stirred up waves among the inner ranks of the Fatui. Knowing his type, he will be sure to swiftly depose anyone who dares to challenge his actions. Hmm... Come to think of it, there will be a lot of interesting news to be heard the next time we gather for drinks. Care to join me when the time comes, Traveler?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Ganyu",
+                "Content": "Liyue's prosperity has not merely been built on Rex Lapis' oracles or wisdom. It is also thanks to the countless servants of the Geo Archon who have honored their end of the contract. Of them, Ganyu is the one who has served for the longest time. If you want to know about her past... You should ask her about it. I fear my wording would not be delicate enough to receive her approval.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Keqing",
+                "Content": "She is the most impious of the Qixing — but I actually find the conviction of such people quite endearing. The only reason I was able to consider taking a step back from such overarching management of Liyue was because there are people like her. People who speak up when they believe themselves to be right, and then go and do something decisive about it.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Yanfei",
+                "Content": "Despite never having signed a contract with me, she upholds order within many strata of Liyue society in her own way, dispelling misconceptions and correcting biases... Should her father one day return from his travels, I imagine that he would be even more delighted than I.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Baal",
+                "Content": "Time tempers all volition. Yet she would give up everyone for her beliefs. Perhaps it is for this very reason that she has come to where she stands today... Should the chance come by me, I too would like to learn of the Eternity for which she so earnestly endeavors.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Buer",
+                "Content": "As well as ruling over all of Sumeru, the God of Wisdom, Buer, has a duty to guard Irminsul. Only one who possesses great wisdom could hope to shoulder these responsibilities. All life in Teyvat owes her gratitude for saving Irminsul.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                ]
+            },
+            {
+                "Title": "About Furina",
+                "Content": "She made a contract with her own self to save the nation, strictly adhered to it for over five centuries without once wavering, and even fooled the Heavenly Principles in the end... I have great respect for approaches to justice that place exacting demands not only on others, but also on the self. Though her divinity has vanished and the throne of the Archon is no more, Furina will go down in Fontaine's history as a God of Justice worthy of recognition.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Masquerade of the Guilty\""
+                ]
+            },
+            {
+                "Title": "About Xianyun",
+                "Content": "I hear many merchants of Liyue tell tales of a Ms. Xianyun. By most accounts, she appears proud and taciturn upon first glance, yet in conversation, people find her to be forthright and fair-minded, and they are pleased to make her acquaintance. I am glad to hear this. But... I have also heard a great many accounts lauding her readiness to part with large sums of Mora...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A Thousand Moonlit Miles\""
+                ]
+            },
+            {
+                "Title": "More About Zhongli: I",
+                "Content": "Why is it that once you finally get a break, rather than taking a rest, you instead come to me? Is it that you want to hear one of my stories?",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Раз у тебя столько свободного времени, давай лучше найдём тихое местечко, и я расскажу тебе одну из своих историй.",
+                "Title": "More About Zhongli: II",
+                "Content": "Have you heard of the origin of the Blackcliff Forge? In the past, they would mine the ore veins of Mt. Tianheng, and then replace the cavities with factory equipment. Tunnels run in all directions throughout the mountain — some even run to the ruins deep within the earth. I doubt there is a person today who could map out all the tunnels.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Zhongli: III",
+                "Content": "Have you heard of the origins of the Lantern Rite? In a war, long ago, the people of Liyue would release lanterns to remind their soldiers of the way home, and to never lose sight of themselves. Though in this day and age, I doubt there are any that remember.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Zhongli: IV",
+                "Content": "The God of Contracts. Have you heard of him? He has an impressive memory. He remembers the name of every person he comes across, and the date that every ship built in Liyue sets sail. After all, only in being able to do so can he memorize all of the contracts he holds. With that said, not every memory is a happy one...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "More About Zhongli: V",
+                "Content": "For those that live too long, the friends of days gone by and scenes from their adventures live on in their memories. As such, I have no regrets in meeting you, friend. Should the day ever come that we are not together, you will continue to shine like gold in my memories.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Zhongli's Hobbies",
+                "Content": "I enjoy partaking in walks through the city — when time permits. I find it very calming. Yes... Just when did this feeling begin...?",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днём рождения. Это засушенные цветы глазурной лилии, распустившейся в тот день, когда ты родил{F#ась}{M#ся}. <br>В давние времена жители Ли Юэ говорили, что эти цветы впитывают прекрасные воспоминания и молитвы земли, на которой распустились. Мне хочется верить, что твоё рождение подобно их цветению.",
+                "Title": "Zhongli's Troubles",
+                "Content": "To get people to abide by a contract and act in accordance with the guidelines set out within is simply to ask them to respect the concept of fairness. It is not a large request. How are there those who still do not understand such simplicity?",
+                "Tips": [
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "There was once a drink I used to enjoy with friends — long ago... Is it because the climate has changed? A shame I will never be able to relish in its smooth flavor again.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Кажется, прежние силы начинают возвращаться ко мне. Это немного, но лучше, чем ничего.",
+                "Title": "Least Favorite Food",
+                "Content": "I don't like seafood. Just seeing it reminds me of that... slimy texture, and that scent that just won't wash off. As for why I hate it... *sigh* It's a long story, so let's just say my memory is a little too good.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "The finest ingredients cooked with true expertise. This is no small feat.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "The art of gastronomy is a fascinating one. That it appeals to you comes as no surprise.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Since you seem to have some time on your hands, why don't we find a quiet place and I'll share one of my stories with you.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy birthday. This is a dried Glaze Lily that came into bloom on the day of your birth. Long ago, the people of Liyue would say that this flower blooms bearing the weight of the beautiful memories and prayers of the land. I believe this to have applied on the day you were born as well.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "It seems my strength is returning. Not a lot, but enough.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Сила растёт, и с ней увеличивается нагрузка на физическое тело... О, не волнуйся, моя конституция отличается от той, что присуща простым смертным. Я буду в порядке.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "My power is growing, and so with it grows the burden on my body... I'm okay. My structure is not the same as that of normal people. Please, do not worry yourself.",
                 "Tips": [
                     "Unlocks at ascension phase 2",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Оказывается, управлять элементами через Глаз Бога - сложная задача для простого смертного. Вот как... В те времена они осознавали это и всё равно стояли со мной плечом к плечу...",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I see. Using a Vision harnesses elements. As far as the common folk are concerned, this is no small feat. So... back then... they were aware of this as they stood beside me...",
                 "Tips": [
                     "Unlocks at ascension phase 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Я и не думал, что, отдав Сердце Бога, ещё смогу увидеть такую картину. Спасибо тебе, друг мой. Ах, да, у меня есть новый контракт... Посмотрим вместе?",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "After letting go of my Gnosis, I never expected to see a day like this again. Thank you, friend. Ah, yes, I have a new contract here. Care to take a look at it together?",
                 "Tips": [
                     "Unlocks at ascension phase 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Подъём!",
+                "Title": "Elemental Skill: I",
+                "Content": "Rise!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Встряска!",
+                "Title": "Elemental Skill: II",
+                "Content": "Quake!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "В крошку!",
+                "Title": "Elemental Skill: III",
+                "Content": "Crumble!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык IV",
-                "Content": "Сбор!",
+                "Title": "Elemental Skill: IV",
+                "Content": "Gather.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык V",
-                "Content": "Стабилизация!",
+                "Title": "Elemental Skill: V",
+                "Content": "Stabilize.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык VI",
-                "Content": "Закрепление!",
+                "Title": "Elemental Skill: VI",
+                "Content": "Solidify.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Следуй приказу.",
+                "Title": "Elemental Burst: I",
+                "Content": "Order guide you.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Это приказ.",
+                "Title": "Elemental Burst: II",
+                "Content": "This is order.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Приказывать буду я!",
+                "Title": "Elemental Burst: III",
+                "Content": "I will have order!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Что для одного - мусор, для другого - сокровище.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "One man's stone is another man's gem...",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Неожиданно... И потому более ценно.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Unsolicited... and all the more valuable for it.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Путь того стоил.",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Certainly worth the extra mile.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Я вижу твою мощь.",
+                "Title": "Low HP: I",
+                "Content": "I see your power.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Ха, это уже интересно!",
+                "Title": "Low HP: II",
+                "Content": "Ha, this is getting interesting.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Срочные контрмеры - это не моё.",
+                "Title": "Low HP: III",
+                "Content": "Emergency countermeasures aren't my thing.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Не нападай опрометчиво.",
+                "Title": "Ally at Low HP: I",
+                "Content": "Don't try to rush your enemy.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Отдохни. Предоставь это мне.",
+                "Title": "Ally at Low HP: II",
+                "Content": "Take a rest. Leave it to me.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Ох... я слегка... не в себе...",
+                "Title": "Fallen: I",
+                "Content": "Ugh... I'm feeling a little... off...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Тебе нельзя смотреть на меня в таком виде...",
+                "Title": "Fallen: II",
+                "Content": "You shouldn't see me like this...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Даже скалы рассыпаются в прах...",
+                "Title": "Fallen: III",
+                "Content": "Even bedrock can be turned to dust...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Какая беспечность...",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Careless...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Бояться нечего.",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Nothing to fear.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Идёт.",
+                "Title": "Joining Party: I",
+                "Content": "Sure.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Прогуляться было бы неплохо.",
+                "Title": "Joining Party: II",
+                "Content": "A walk would be nice.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Что будем делать?",
+                "Title": "Joining Party: III",
+                "Content": "What shall we do?",
                 "Tips": []
             }
         ]
@@ -534,8 +534,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Смертная жизнь",
-                "Desc": "Наряд Чжун Ли. В выходные дни консультант ритуального бюро «Ваншэн» Чжун Ли предпочитает носить именно его.",
+                "Name": "Hermit of Mortal Life",
+                "Desc": "Zhongli's outfit. This is the leisurewear of choice for Zhongli, the Wangsheng Funeral Parlor's consultant.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -543,9 +543,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108173,
             "JD": 108154,
-            "Name": "<b>Томлёный свиной суп с бамбуком</b>",
-            "Eff": "Восстанавливает 34% от макс. HP выбранному персонажу, затем каждые 5 сек. восстанавливает 980 HP в течение 30 сек.",
-            "Desc": "Особое блюдо Чжун Ли. Ветчина выбрана по стандартам кухни павильона Лунного моря. Это свежее мраморное мясо, доставленное из Спрингвейла сразу в день охоты. Бамбуковые побеги в блюде самые нежные из тех, что можно найти в деревне Цинцэ. Само блюдо приготовлено на медленном огне с душой и со всей тщательностью. Такое изысканное яство можно предложить лишь тому, кто оценит его по достоинству.",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Zhongli's specialty. The ham is a butt end selected according to Yuehai Pavilion's gourmet standards. The fresh meat is pork belly, freshly hunted in Springvale, while the bamboo shoots are the densest you'll find in Qingce Village. It is then heated, slowly, gently, and with the utmost care and technique... Such a \"particular\" taste may only be shared with those who know how to appreciate it.",
             "Recipe": {
                 "100061": 2,
                 "110005": 2,
@@ -553,8 +553,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Падение кометы</b>",
-            "Desc": "Именная карта.<br>Звёзды падают, и блеск жизни тускнеет.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Stars fall, light dims.",
             "Pic": "UI_NameCardPic_Zhongli_P"
         }
     }

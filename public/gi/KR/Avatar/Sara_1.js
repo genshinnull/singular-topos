@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 텐구 궁술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 뇌정의 힘이 화살촉에 모이며, 뇌정의 힘이 가득 찬 화살이 적에게 명중 시 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>「까마귀 깃의 수호」 상태에서 풀차지된 화살은 명중 시 「까마귀 깃」을 남긴다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Tengu Bowmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, crackling lightning will accumulate on the arrowhead. An arrow fully charged with the storm's might will deal <color style='color:#FFACFF;'>Electro DMG</color>.<br>When in the Crowfeather Cover state, a fully-charged arrow will leave a Crowfeather behind after it hits.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.894%",
                                     "39.897%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.7%",
                                     "41.85%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "48.504%",
                                     "52.452%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "50.396%",
                                     "54.498%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "58.05%",
                                     "62.775%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "까마귀 깃 텐구의 뇌정 소환",
-                        "Desc": "텐구의 신속함으로 뒤로 물러나면서 까마귀 깃의 가호를 소환한다.<br>18초 동안 지속되는 「까마귀 깃의 수호」를 획득한다. 쿠죠 사라가 풀차지 화살을 발사할 때 「까마귀 깃의 수호」를 소모하고, 명중한 위치에 「까마귀 깃」을 남긴다.<br>「까마귀 깃」은 잠시 후 텐구 주뢰 · 매복을 발동하여 범위 내의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고, 쿠죠 사라의 기초 공격력에 기반해 범위 내에 있는 필드 위 캐릭터는 일정 비율의 공격력 보너스를 획득한다.<br><br>텐구 주뢰가 제공하는 각종 공격력 향상 효과는 중첩되지 않으며, 효과 및 지속 시간은 나중에 발동한 것을 기준으로 한다.<br><br><i>텐구 일족에 번개 원소 신의 눈을 가진 자는 아주 흔하다. 그들은 번개 원소를 사용할 때 습관적으로 번개 신을 찬양하는 주문을 읊는다:</i><br><i>「나루카미 대권현의 이름을 찬양하나니 번개의 힘을 하사하소서, 사바하!」</i>",
+                        "Name": "Tengu Stormcall",
+                        "Desc": "Retreats rapidly with the speed of a tengu, summoning the protection of the Crowfeather.<br>Gains Crowfeather Cover for 18s, and when Kujou Sara fires a fully-charged Aimed Shot, Crowfeather Cover will be consumed, and will leave a Crowfeather at the target location.<br>Crowfeathers will trigger Tengu Juurai: Ambush after a short time, dealing <color style='color:#FFACFF;'>Electro DMG</color> and granting the active character within its AoE an ATK Bonus based on Kujou Sara's Base ATK.<br><br>The ATK Bonuses from different Tengu Juurai will not stack, and their effects and duration will be determined by the last Tengu Juurai to take effect.<br><br><i>The tengu race have never lacked for exceptional talents who have received an Electro Vision. It's just that they often habitually chant praises to the Electro Archon while manipulating Electro. The chants go something like this</i><br><i>\"Show forth your might, O praiseworthy Narukami, and grant this supplicant your thunderous might! Sowaka!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "텐구 주뢰 · 매복 피해",
+                                "Desc": "Tengu Juurai: Ambush DMG",
                                 "ParamLevelList": [
                                     "125.76%",
                                     "135.192%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "공격 보너스 비율",
+                                "Desc": "ATK Bonus Ratio",
                                 "ParamLevelList": [
                                     "42.96%",
                                     "46.182%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "공격력 보너스 지속 시간",
+                                "Desc": "ATK Bonus Duration",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "빛나는 천도의 진법",
-                        "Desc": "목표의 위치에 텐구 주뢰 · 금강괴를 내려 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다. 그 후 텐구 주뢰 · 금강괴는 4개의 연속되는 텐구 주뢰 · 번개 자갈로 확산되어 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다.<br>텐구 주뢰 · 금강괴와 텐구 주뢰 · 번개 자갈은 그 범위 내에 있는 필드 위 캐릭터에게 원소전투 스킬 「까마귀 깃 텐구의 뇌정 소환」과 같은 공격력 보너스를 부여한다.<br><br>텐구 주뢰가 제공하는 각종 공격력 향상 효과는 중첩되지 않으며, 효과 및 지속 시간은 나중에 발동한 것을 기준으로 한다.<br><br><i>사라는 텐구 무리를 떠났고 텐료 봉행에 대한 믿음도 일시적으로 잃었다. 이는 그녀가 역경을 헤치고 새롭게 찾은 자신만의 뇌광이다</i>",
+                        "Name": "Subjugation: Koukou Sendou",
+                        "Desc": "Casts down Tengu Juurai: Titanbreaker, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>. Afterwards, Tengu Juurai: Titanbreaker spreads out into 4 consecutive bouts of Tengu Juurai: Stormcluster, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br>Tengu Juurai: Titanbreaker and Tengu Juurai: Stormcluster can provide the active character within their AoE with the same ATK Bonus as given by the Elemental Skill, Tengu Stormcall.<br><br>The ATK Bonus provided by various kinds of Tengu Juurai will not stack, and their effects and duration will be determined by the last Tengu Juurai to take effect.<br><br><i>Sara departed from her people, the tengu, and also temporarily lost her faith in the Tenryou Commission. But once the clouds over her heart cleared, she found her own lightning anew.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "텐구 주뢰 · 금강괴 피해",
+                                "Desc": "Tengu Juurai: Titanbreaker DMG",
                                 "ParamLevelList": [
                                     "409.6%",
                                     "440.32%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "텐구 주뢰 · 번개 자갈 피해",
+                                "Desc": "Tengu Juurai: Stormcluster DMG",
                                 "ParamLevelList": [
                                     "34.12%",
                                     "36.679%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "부동심",
-                        "Desc": "<color style='color:#FFD780;'>까마귀 깃 텐구의 뇌정 소환</color>의 「까마귀 깃의 수호」 상태에서 조준 사격에 필요한 차지 시간이 60% 감소한다",
+                        "Name": "Immovable Will",
+                        "Desc": "While in the Crowfeather Cover state provided by <color style='color:#FFD780;'>Tengu Stormcall</color>, Aimed Shot charge times are decreased by 60%.",
                         "Icon": "UI_Talent_S_Sara_01"
                     },
                     {
-                        "Name": "공의",
-                        "Desc": "텐구 주뢰 · 매복이 적에게 명중 시 쿠죠 사라의 원소 충전 효율에 기반하여 100%마다 파티 내 모든 캐릭터의 원소 에너지가 1.2pt 회복된다. 해당 효과는 3초마다 최대 1회 발동한다",
+                        "Name": "Decorum",
+                        "Desc": "When Tengu Juurai: Ambush hits opponents, Kujou Sara will restore 1.2 Energy to all party members for every 100% Energy Recharge she has. This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Sara_06"
                     },
                     {
-                        "Name": "대지 조사",
-                        "Desc": "이나즈마에서 탐사 파견 수행 시 소모하는 시간이 25% 감소한다",
+                        "Name": "Land Survey",
+                        "Desc": "When dispatched on an expedition in Inazuma, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_S_Sara_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "까마귀의 눈",
-                        "Desc": "텐구 주뢰가 캐릭터에게 공격력 증가 효과를 부여하거나 적에게 명중 시 <color style='color:#FFD780;'>까마귀 깃 텐구의 뇌정 소환</color> 재사용 대기시간이 1초 감소한다.<br>해당 효과는 3초마다 최대 1회 발동된다",
+                        "Name": "Crow's Eye",
+                        "Desc": "When Tengu Juurai grant characters ATK Bonuses or hits opponents, the CD of <color style='color:#FFD780;'>Tengu Stormcall</color> is decreased by 1s.<br>This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Sara_05"
                     },
                     {
                         "Level": 2,
-                        "Name": "까마귀의 깃털",
-                        "Desc": "<color style='color:#FFD780;'>까마귀 깃 텐구의 뇌정 소환</color> 발동 시 쿠죠 사라의 원래 위치에 비교적 약한 텐구 주뢰 · 매복을 발동하는 「까마귀 깃」을 남기고 기존 피해의 30%에 해당하는 피해를 준다",
+                        "Name": "Dark Wings",
+                        "Desc": "Unleashing <color style='color:#FFD780;'>Tengu Stormcall</color> will leave a weaker Crowfeather at Kujou Sara's original position that will deal 30% of its original DMG.",
                         "Icon": "UI_Talent_S_Sara_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "심마",
-                        "Desc": "<color style='color:#FFD780;'>빛나는 천도의 진법</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "The War Within",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Subjugation: Koukou Sendou</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sara_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "철저한 증명",
-                        "Desc": "<color style='color:#FFD780;'>빛나는 천도의 진법</color>이 방출하는 텐구 주뢰 · 번개 자갈이 6개로 증가한다",
+                        "Name": "Conclusive Proof",
+                        "Desc": "The number of Tengu Juurai: Stormcluster released by <color style='color:#FFD780;'>Subjugation: Koukou Sendou</color> is increased to 6.",
                         "Icon": "UI_Talent_S_Sara_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "주문 영창",
-                        "Desc": "<color style='color:#FFD780;'>까마귀 깃 텐구의 뇌정 소환</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Spellsinger",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Tengu Stormcall</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sara_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "아계(我界)",
-                        "Desc": "텐구 주뢰의 공격력 증가 효과를 받는 캐릭터의 <color style='color:#FFACFF;'>번개 원소 피해</color> 치명타 피해가 60% 증가한다",
+                        "Name": "Sin of Pride",
+                        "Desc": "The <color style='color:#FFACFF;'>Electro DMG</color> of characters who have had their ATK increased by Tengu Juurai has its Crit DMG increased by 60%.",
                         "Icon": "UI_Talent_S_Sara_04"
                     }
                 ]

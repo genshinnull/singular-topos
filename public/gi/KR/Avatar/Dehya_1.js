@@ -541,14 +541,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 모래폭풍 검투술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>양손검 검술과 체술을 결합해서 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 빠른 속도로 연속 베기를 한다.<br>강공격 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Sandstorm Assault",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes using her Claymore and her martial arts.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "62.118%",
                                     "67.174%",
@@ -568,7 +568,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "61.71%",
                                     "66.733%",
@@ -588,7 +588,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "76.631%",
                                     "82.869%",
@@ -608,7 +608,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "95.291%",
                                     "103.048%",
@@ -628,7 +628,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "56.33%",
                                     "60.915%",
@@ -648,7 +648,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "101.824%",
                                     "110.112%",
@@ -668,47 +668,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -728,7 +728,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -750,14 +750,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "지옥불 용광로",
-                        "Desc": "데히야가 전투 상황에 따라 각기 다른 창작 전투 기술을 펼친다.<br><br><color style='color:#FFD780;'>불굴의 화염</color><br>필드 위에 데히야 자신의 「검지옥」이 존재하지 않을 때 발동한다.<br><color style='color:#FF9999;'>불 원소 범위 피해</color>를 주고 검지옥 영역을 생성한다.<br><br><color style='color:#FFD780;'>정화의 땅</color><br>필드 위에 데히야의 검지옥이 존재할 때 발동한다.<br>도약 공격으로 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 주고 새로운 위치에 다시 검지옥을 생성한다.<br>해당 방식으로 다시 생성한 검지옥 영역은 기존 영역의 지속 시간을 계승한다.<br><br>1번의 검지옥 영역 지속 시간 내에, 정화의 땅은 1번만 발동할 수 있다.<br><br><color style='color:#FFD780;'>검지옥</color><br>영역 내 적이 피해를 입을 경우, 검지옥은 협동 공격으로 대상에게 데히야의 공격력과 HP 최대치를 기반으로 한 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 해당 효과는 2.5초마다 최대 1회 발동한다.<br>영역 내 필드 위 캐릭터의 경직 저항력이 증가하며, 피해를 입을 경우, 일부 피해를 경감하고 경감한 피해를 「붉은 갈기의 피」로 전환해 데히야가 10초에 걸쳐 대신 받는다. 붉은 갈기의 피에 저장된 피해량이 데히야 HP 최대치의 일정 비율 이상에 도달하면 더 이상 피해를 경감하지 않는다.<br><br>데히야 자신이 생성한 검지옥은 동시에 1개만 존재할 수 있다.<br><br><i>함께 적염의 시련을 견뎌내며 모든 불결함을 태워 버리자. 화염 빛의 야수가 불꽃 속에서 강림하듯이</i>",
+                        "Name": "Molten Inferno",
+                        "Desc": "This art of Dehya's own invention changes its method of use depending on the combat situation.<br><br><color style='color:#FFD780;'>Indomitable Flame</color><br>This skill will be unleashed should there be no Fiery Sanctum field created by Dehya herself present at the time.<br>Deals <color style='color:#FF9999;'>AoE Pyro DMG</color>, and creates a field known as Fiery Sanctum.<br><br><color style='color:#FFD780;'>Ranging Flame</color><br>This skill will be unleashed should a Fiery Sanctum field created by Dehya herself already exist.<br>Dehya will perform a leaping attack, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> before recreating a Fiery Sanctum field at her new position.<br>A Fiery Sanctum field created this way will inherit the remaining duration of the previous field.<br><br>Ranging Flame can be used only once throughout a single Fiery Sanctum field's duration.<br><br><color style='color:#FFD780;'>Fiery Sanctum</color><br>When an opponent within a Fiery Sanctum field takes DMG, the field will unleash a coordinated attack, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> to them based on Dehya's ATK and Max HP. This effect can be triggered once every 2.5s.<br>Active characters within this field have their resistance to interruption increased, and when such characters take DMG, a portion of that damage will be mitigated and flow into Redmane's Blood. Dehya will then take this DMG over 10s. When the mitigated DMG stored by Redmane's Blood reaches or goes over a certain percentage of Dehya's Max HP, she will stop mitigating DMG in this way.<br><br>Only 1 Fiery Sanctum created by Dehya herself can exist at the same time.<br><br><i>Walk this fiery ordeal with me and purge all impurity, just as a beast of flames that must descend from the blaze.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Dehya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "불굴의 화염 피해",
+                                "Desc": "Indomitable Flame DMG",
                                 "ParamLevelList": [
                                     "112.88%",
                                     "121.346%",
@@ -777,7 +777,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "정화의 땅 피해",
+                                "Desc": "Ranging Flame DMG",
                                 "ParamLevelList": [
                                     "132.8%",
                                     "142.76%",
@@ -797,27 +797,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영역 피해",
+                                "Desc": "Field DMG",
                                 "ParamLevelList": [
-                                    "공격력의 60.2%+HP 최대치의 1.032%",
-                                    "공격력의 64.715%+HP 최대치의 1.109%",
-                                    "공격력의 69.23%+HP 최대치의 1.187%",
-                                    "공격력의 75.25%+HP 최대치의 1.29%",
-                                    "공격력의 79.765%+HP 최대치의 1.367%",
-                                    "공격력의 84.28%+HP 최대치의 1.445%",
-                                    "공격력의 90.3%+HP 최대치의 1.548%",
-                                    "공격력의 96.32%+HP 최대치의 1.651%",
-                                    "공격력의 102.34%+HP 최대치의 1.754%",
-                                    "공격력의 108.36%+HP 최대치의 1.858%",
-                                    "공격력의 114.38%+HP 최대치의 1.961%",
-                                    "공격력의 120.4%+HP 최대치의 2.064%",
-                                    "공격력의 127.925%+HP 최대치의 2.193%",
-                                    "공격력의 135.45%+HP 최대치의 2.322%",
-                                    "공격력의 142.975%+HP 최대치의 2.451%"
+                                    "60.2% ATK+1.032% Max HP",
+                                    "64.715% ATK+1.109% Max HP",
+                                    "69.23% ATK+1.187% Max HP",
+                                    "75.25% ATK+1.29% Max HP",
+                                    "79.765% ATK+1.367% Max HP",
+                                    "84.28% ATK+1.445% Max HP",
+                                    "90.3% ATK+1.548% Max HP",
+                                    "96.32% ATK+1.651% Max HP",
+                                    "102.34% ATK+1.754% Max HP",
+                                    "108.36% ATK+1.858% Max HP",
+                                    "114.38% ATK+1.961% Max HP",
+                                    "120.4% ATK+2.064% Max HP",
+                                    "127.925% ATK+2.193% Max HP",
+                                    "135.45% ATK+2.322% Max HP",
+                                    "142.975% ATK+2.451% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "피해 경감",
+                                "Desc": "Mitigation",
                                 "ParamLevelList": [
                                     "32.0%",
                                     "34.0%",
@@ -837,156 +837,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "붉은 갈기의 피 상한",
+                                "Desc": "Redmane's Blood Maximum",
                                 "ParamLevelList": [
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%",
-                                    "HP 최대치의 200.0%"
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP",
+                                    "200.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "영역 지속 시간",
+                                "Desc": "Field Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "사자 송곳니",
-                        "Desc": "타오르는 분노를 뿜어내며 불편한 대검을 버리고 「화염 사자」 상태에 진입하여 경직 저항력이 증가한다.<br>해당 상태에서 데히야는 자동으로 연속해서 갈기 펀치를 휘둘러 공격력과 HP 최대치를 기반으로 한 <color style='color:#FF9999;'>불 원소 피해</color>를 주며, 지속 시간 종료 시 불꽃 다이브킥을 날려 공격력과 HP 최대치를 기반으로 한 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>발동 시 필드 위에 데히야의 원소전투 스킬 「지옥불 용광로」의 「검지옥」 영역이 존재할 경우 이를 회수하고, 화염 사자 상태 종료 시 새로운 위치에 검지옥 영역을 다시 생성한다. 해당 영역은 회수 시의 지속 시간을 계승한다.<br>해당 상태에서 데히야는 원소전투 스킬을 발동하거나 일반 공격 및 강공격, 낙하 공격을 할 수 없으며, 「일반 공격 · 모래폭풍 검투술」과 원소전투 스킬 「지옥불 용광로」가 「불꽃 연타」로 변경된다.<br><br><color style='color:#FFD780;'>불꽃 연타</color><br>갈기 펀치 발동 후 0.4초 내에 불꽃 연타를 발동할 경우 다음 갈기 펀치 발동 속도가 증가한다.<br><br><i>변화무쌍한 불꽃조차 그녀의 분노 앞에 순종하여 날카로운 이빨과 발톱으로 변하리라</i>",
+                        "Name": "Leonine Bite",
+                        "Desc": "Unleashing her burning anger and casting her inconvenient blade aside, Dehya enters the Blazing Lioness state and increases her resistance to interruption.<br>In this state, Dehya will automatically and continuously unleash the Flame-Mane's Fists, dealing <color style='color:#FF9999;'>Pyro DMG</color> based on her ATK and Max HP, and when its duration ends, she will unleash an Incineration Drive, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> based on her ATK and Max HP.<br>If a Fiery Sanctum field created by Dehya's own Elemental Skill \"Molten Inferno\" exists when this ability is unleashed, Dehya will retrieve it, and then create another field once Blazing Lioness's duration expires. This field will take on the retrieved field's duration at the moment of its retrieval.<br>In this state, Dehya will be unable to cast her Elemental Skill, or perform Normal, Charged, and Plunging Attacks. \"Normal Attack: Sandstorm Assault\" and Elemental Skill \"Molten Inferno\" will be replaced by \"Roaring Barrage.\"<br><br><color style='color:#FFD780;'>Roaring Barrage</color><br>Unleashing Roaring Barrage within 0.4s after each Flame-Mane's Fist strike will increase the speed at which the next Flame-Mane's Fist strike will be triggered.<br><br><i>Even the flowing flames must obey her rage and at her command become her fangs and claws.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Dehya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "갈기 펀치 피해",
+                                "Desc": "Flame-Mane's Fist DMG",
                                 "ParamLevelList": [
-                                    "공격력의 98.7%+HP 최대치의 1.692%",
-                                    "공격력의 106.103%+HP 최대치의 1.819%",
-                                    "공격력의 113.505%+HP 최대치의 1.946%",
-                                    "공격력의 123.375%+HP 최대치의 2.115%",
-                                    "공격력의 130.778%+HP 최대치의 2.242%",
-                                    "공격력의 138.18%+HP 최대치의 2.369%",
-                                    "공격력의 148.05%+HP 최대치의 2.538%",
-                                    "공격력의 157.92%+HP 최대치의 2.707%",
-                                    "공격력의 167.79%+HP 최대치의 2.876%",
-                                    "공격력의 177.66%+HP 최대치의 3.046%",
-                                    "공격력의 187.53%+HP 최대치의 3.215%",
-                                    "공격력의 197.4%+HP 최대치의 3.384%",
-                                    "공격력의 209.737%+HP 최대치의 3.596%",
-                                    "공격력의 222.075%+HP 최대치의 3.807%",
-                                    "공격력의 234.413%+HP 최대치의 4.018%"
+                                    "98.7% ATK+1.692% Max HP",
+                                    "106.103% ATK+1.819% Max HP",
+                                    "113.505% ATK+1.946% Max HP",
+                                    "123.375% ATK+2.115% Max HP",
+                                    "130.778% ATK+2.242% Max HP",
+                                    "138.18% ATK+2.369% Max HP",
+                                    "148.05% ATK+2.538% Max HP",
+                                    "157.92% ATK+2.707% Max HP",
+                                    "167.79% ATK+2.876% Max HP",
+                                    "177.66% ATK+3.046% Max HP",
+                                    "187.53% ATK+3.215% Max HP",
+                                    "197.4% ATK+3.384% Max HP",
+                                    "209.737% ATK+3.596% Max HP",
+                                    "222.075% ATK+3.807% Max HP",
+                                    "234.413% ATK+4.018% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "불꽃 다이브킥",
+                                "Desc": "Incineration Drive DMG",
                                 "ParamLevelList": [
-                                    "공격력의 139.3%+HP 최대치의 2.388%",
-                                    "공격력의 149.748%+HP 최대치의 2.567%",
-                                    "공격력의 160.195%+HP 최대치의 2.746%",
-                                    "공격력의 174.125%+HP 최대치의 2.985%",
-                                    "공격력의 184.573%+HP 최대치의 3.164%",
-                                    "공격력의 195.02%+HP 최대치의 3.343%",
-                                    "공격력의 208.95%+HP 최대치의 3.582%",
-                                    "공격력의 222.88%+HP 최대치의 3.821%",
-                                    "공격력의 236.81%+HP 최대치의 4.06%",
-                                    "공격력의 250.74%+HP 최대치의 4.298%",
-                                    "공격력의 264.67%+HP 최대치의 4.537%",
-                                    "공격력의 278.6%+HP 최대치의 4.776%",
-                                    "공격력의 296.012%+HP 최대치의 5.074%",
-                                    "공격력의 313.425%+HP 최대치의 5.373%",
-                                    "공격력의 330.837%+HP 최대치의 5.672%"
+                                    "139.3% ATK+2.388% Max HP",
+                                    "149.748% ATK+2.567% Max HP",
+                                    "160.195% ATK+2.746% Max HP",
+                                    "174.125% ATK+2.985% Max HP",
+                                    "184.573% ATK+3.164% Max HP",
+                                    "195.02% ATK+3.343% Max HP",
+                                    "208.95% ATK+3.582% Max HP",
+                                    "222.88% ATK+3.821% Max HP",
+                                    "236.81% ATK+4.06% Max HP",
+                                    "250.74% ATK+4.298% Max HP",
+                                    "264.67% ATK+4.537% Max HP",
+                                    "278.6% ATK+4.776% Max HP",
+                                    "296.012% ATK+5.074% Max HP",
+                                    "313.425% ATK+5.373% Max HP",
+                                    "330.837% ATK+5.672% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -1010,56 +1010,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "아낌없는 지원",
-                        "Desc": "<color style='color:#FFD780;'>지옥불 용광로 · 정화의 땅</color> 또는 <color style='color:#FFD780;'>사자 송곳니</color>로 검지옥을 회수 후 6초 동안 데히야가 붉은 갈기의 피로 대신 받는 피해가 60% 감소한다. 해당 효과는 2초마다 최대 1회 발동된다.<br>또한 데히야가 <color style='color:#FFD780;'>지옥불 용광로 · 불굴의 화염</color> 발동 후 9초 동안 파티 내 모든 캐릭터에게 「황금 주조물」 상태를 부여한다. 황금 주조물 상태의 캐릭터가 검지옥 영역 내에 있을 시, 추가 경직 저항력을 획득한다. 해당 상태는 18초마다 최대 1회 생성된다",
+                        "Name": "Unstinting Succor",
+                        "Desc": "Within 6 seconds after Dehya retrieves the Fiery Sanctum field through <color style='color:#FFD780;'>Molten Inferno: Ranging Flame</color> or <color style='color:#FFD780;'>Leonine Bite</color>, she will take 60% less DMG when receiving DMG from Redmane's Blood. This effect can be triggered once every 2s.<br>Additionally, within 9s after Dehya unleashes <color style='color:#FFD780;'>Molten Inferno: Indomitable Flame</color>, she will grant all party members the Gold-Forged Form state. This state will further increase a character's resistance to interruption when they are within the Fiery Sanctum field. Gold-Forged Form can be activated once every 18s.",
                         "Icon": "UI_Talent_S_Dehya_05"
                     },
                     {
-                        "Name": "참된 충심",
-                        "Desc": "HP가 40% 미만일 시 데히야는 HP 최대치의 20%만큼 HP를 회복하고, 다음 10초 동안 2초마다 HP 최대치의 6%만큼 데히야의 HP를 회복한다. 해당 효과는 20초마다 최대 1회 발동된다",
+                        "Name": "Stalwart and True",
+                        "Desc": "When her HP is less than 40%, Dehya will recover 20% of her Max HP and will restore 6% of her Max HP every 2s for the next 10s. This effect can be triggered once every 20s.",
                         "Icon": "UI_Talent_S_Dehya_06"
                     },
                     {
-                        "Name": "태양이 비추는 길",
-                        "Desc": "낮(6시-18시)에 파티 내 자신의 캐릭터가 속행 효과를 획득한다: 이동 속도 10% 증가<br>속행 효과는 비경, 영역 토벌, 나선 비경에서 적용되지 않는다. 또한 속행 효과는 중첩되지 않는다",
+                        "Name": "The Sunlit Way",
+                        "Desc": "During the day (06:00 – 18:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
                         "Icon": "UI_Talent_S_Dehya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "밝게 타오르는 불꽃",
-                        "Desc": "데히야의 HP 최대치가 20% 증가한다. 또한 HP 최대치에 기반하여 데히야가 주는 아래 공격의 피해가 증가한다:<br> · <color style='color:#FFD780;'>지옥불 용광로</color>의 피해 증가량: HP 최대치의 3.6%<br> · <color style='color:#FFD780;'>사자 송곳니</color>의 피해 증가량: HP 최대치의 6%",
+                        "Name": "The Flame Incandescent",
+                        "Desc": "Dehya's Max HP is increased by 20%, and she deals bonus DMG based on her Max HP when using the following attacks:<br> · <color style='color:#FFD780;'>Molten Inferno</color>'s DMG will be increased by 3.6% of her Max HP.<br> · <color style='color:#FFD780;'>Leonine Bite</color>'s DMG will be increased by 6% of her Max HP.",
                         "Icon": "UI_Talent_S_Dehya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "빛나는 모래와 검",
-                        "Desc": "<color style='color:#FFD780;'>지옥불 용광로 · 정화의 땅</color> 발동 시 다시 생성된 검지옥 영역의 지속 시간이 6초 연장된다.<br>또한 필드에 검지옥 영역이 존재하고 영역 안의 필드 위 캐릭터가 공격받을 시, 검지옥의 다음 협동 공격이 주는 피해가 50% 증가한다",
+                        "Name": "The Sand-Blades Glittering",
+                        "Desc": "When Dehya uses <color style='color:#FFD780;'>Molten Inferno: Ranging Flame</color>, the duration of the recreated Fiery Sanctum field will be increased by 6s.<br>Additionally, when a Fiery Sanctum exists on the field, DMG dealt by its next coordinated attack will be increased by 50% when active character(s) within the Fiery Sanctum field are attacked.",
                         "Icon": "UI_Talent_S_Dehya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "빠르게 번지는 분노",
-                        "Desc": "<color style='color:#FFD780;'>사자 송곳니</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "A Rage Swift as Fire",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Leonine Bite</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Dehya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "변치 않는 맹세",
-                        "Desc": "<color style='color:#FFD780;'>사자 송곳니</color>의 갈기 펀치와 불꽃 다이브킥이 적에게 명중 시 데히야는 원소 에너지를 1.5pt 회복하고 HP 최대치의 2.5%만큼 HP를 회복한다. 해당 효과는 0.2초마다 최대 1회 발동한다",
+                        "Name": "An Oath Abiding",
+                        "Desc": "When Flame-Mane's Fist and Incineration Drive attacks unleashed during <color style='color:#FFD780;'>Leonine Bite</color> hit opponents, they will restore 1.5 Energy for Dehya and 2.5% of her Max HP. This effect can be triggered once every 0.2s.",
                         "Icon": "UI_Talent_S_Dehya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "길들일 수 없는 사자",
-                        "Desc": "<color style='color:#FFD780;'>지옥불 용광로</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "The Alpha Unleashed",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Molten Inferno</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Dehya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "찢어발기는 화염 발톱",
-                        "Desc": "<color style='color:#FFD780;'>사자 송곳니</color>의 치명타 확률이 10% 증가한다.<br>또한 1번의 화염 사자 지속 시간 동안 갈기 펀치가 적에게 명중해 치명타가 발생한 후, 지속 시간 동안 사자 송곳니의 치명타 피해가 15% 증가하고 화염 사자의 지속 시간을 0.5초 연장한다. 해당 효과는 0.2초마다 최대 1회 발동하며, 해당 방식을 통해 지속 시간은 최대 2초, 치명타 피해는 최대 60% 증가한다",
+                        "Name": "The Burning Claws Cleaving",
+                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Leonine Bite</color> is increased by 10%.<br>Additionally, after a Flame-Mane's Fist attack hits an opponent and deals CRIT Hits during a single Blazing Lioness state, it will cause the CRIT DMG of Leonine Bite to increase by 15% for the rest of Blazing Lioness's duration and extend that duration by 0.5s. This effect can be triggered every 0.2s. The duration can be extended for a maximum of 2s and CRIT DMG can be increased by a maximum of 60% this way.",
                         "Icon": "UI_Talent_S_Dehya_04"
                     }
                 ]

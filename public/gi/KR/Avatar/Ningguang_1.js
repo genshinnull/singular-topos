@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 천금투",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>보석을 발사해 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>명중 시 응광에게 별을 한 개 부여한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 소모해 거대한 보석을 발사하여 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>만약 응광이 별을 보유하고 있을 경우 강공격 발동 시 모든 별을 함께 발사해 추가 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 바위 결정의 힘을 모은 후 지면을 강타해 경로상의 적을 공격하고 착지 시 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: Sparkling Scatter",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Shoots gems that deal <color style='color:#FFE699;'>Geo DMG</color>.<br>Upon hit, this grants Ningguang 1 Star Jade.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of stamina to fire off a giant gem that deals <color style='color:#FFE699;'>Geo DMG</color>.<br>If Ningguang has any Star Jades, unleashing a Charged Attack will cause the Star Jades to be fired at the enemy as well, dealing additional DMG.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Geo, Ningguang plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FFE699;'>AoE Geo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "일반 공격 피해",
+                                "Desc": "Normal Attack DMG",
                                 "ParamLevelList": [
                                     "28.0%",
                                     "30.1%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "174.08%",
                                     "187.136%",
@@ -62,47 +62,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "별 피해",
+                                "Desc": "DMG per Star Jade",
                                 "ParamLevelList": [
-                                    "개당 49.6%",
-                                    "개당 53.32%",
-                                    "개당 57.04%",
-                                    "개당 62.0%",
-                                    "개당 65.72%",
-                                    "개당 69.44%",
-                                    "개당 74.4%",
-                                    "개당 79.36%",
-                                    "개당 84.32%",
-                                    "개당 89.28%",
-                                    "개당 94.438%",
-                                    "개당 101.184%",
-                                    "개당 107.93%",
-                                    "개당 114.675%",
-                                    "개당 121.421%"
+                                    "49.6%",
+                                    "53.32%",
+                                    "57.04%",
+                                    "62.0%",
+                                    "65.72%",
+                                    "69.44%",
+                                    "74.4%",
+                                    "79.36%",
+                                    "84.32%",
+                                    "89.28%",
+                                    "94.438%",
+                                    "101.184%",
+                                    "107.93%",
+                                    "114.675%",
+                                    "121.421%"
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -144,14 +144,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "선기 병풍",
-                        "Desc": "황금, 흑요암과 강자의 여유로 단단한 선기 병풍을 만들어내 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>선기 병풍</color><br> · 적이 발사하는 모든 투사체를 막아낸다.<br> · 선기 병풍은 응광의 HP 최대치를 일정 비율 계승한다.<br><br>선기 병풍은 <color style='color:#FFE699;'>바위 원소 창조물</color>로 간주되며 일부 공격을 막을 수 있고 등반할 수 없다. 선기 병풍은 동시에 1개만 존재할 수 있다.<br><br><i>별이 온 하늘에 총총히 널리고 선기가 합병한다</i>",
+                        "Name": "Jade Screen",
+                        "Desc": "Ningguang creates a Jade Screen out of gold, obsidian, and her great opulence, dealing <color style='color:#FFE699;'>AoE Geo DMG</color>.<br><br><color style='color:#FFD780;'>Jade Screen</color><br> · Blocks opponents' projectiles.<br> · Endurance scales based on Ningguang's Max HP.<br><br>Jade Screen is considered a <color style='color:#FFE699;'>Geo Construct</color> and can be used to block certain attacks, but cannot be climbed. Only one Jade Screen may exist at any one time.<br><br><i>The canvas of stars is written upon this jade screen.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Ningguang_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP 계승",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "50.1%",
                                     "53.1%",
@@ -171,7 +171,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "230.4%",
                                     "247.68%",
@@ -191,76 +191,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "천권 붕옥",
-                        "Desc": "응광은 자신의 주변에 수많은 보석을 모았다가 순식간에 분산시켜 주변의 적을 추적해 대량의 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>근처에 선기 병풍이 존재할 때 천권 붕옥을 발동하면 선기 병풍이 추가로 보석을 발사해 함께 공격한다.<br><br><i>별이 흩어지고 옥이 무너지면 악이 소멸할 것이다</i>",
+                        "Name": "Starshatter",
+                        "Desc": "Gathering a great number of gems, Ningguang scatters them all at once, sending homing projectiles at her opponents that deal massive <color style='color:#FFE699;'>Geo DMG</color>.<br>If Starshatter is cast when a Jade Screen is nearby, the Jade Screen will fire additional gem projectiles at the same time.<br><br><i>Stars shatter. Silence falls.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ningguang_01",
                         "ParamDesc": [
                             {
-                                "Desc": "보석 피해",
+                                "Desc": "DMG Per Gem",
                                 "ParamLevelList": [
-                                    "개당 86.96%",
-                                    "개당 93.482%",
-                                    "개당 100.0%",
-                                    "개당 108.7%",
-                                    "개당 115.222%",
-                                    "개당 121.744%",
-                                    "개당 130.44%",
-                                    "개당 139.136%",
-                                    "개당 147.832%",
-                                    "개당 156.528%",
-                                    "개당 165.224%",
-                                    "개당 173.92%",
-                                    "개당 184.79%",
-                                    "개당 195.66%",
-                                    "개당 206.53%"
+                                    "86.96%",
+                                    "93.482%",
+                                    "100.0%",
+                                    "108.7%",
+                                    "115.222%",
+                                    "121.744%",
+                                    "130.44%",
+                                    "139.136%",
+                                    "147.832%",
+                                    "156.528%",
+                                    "165.224%",
+                                    "173.92%",
+                                    "184.79%",
+                                    "195.66%",
+                                    "206.53%"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -284,56 +284,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "전세역전",
-                        "Desc": "별을 보유할 시 응광의 강공격은 스태미나를 소모하지 않는다",
+                        "Name": "Backup Plan",
+                        "Desc": "When Ningguang is in possession of Star Jades, her Charged Attack does not consume Stamina.",
                         "Icon": "UI_Talent_S_Ningguang_02"
                     },
                     {
-                        "Name": "사전 준비",
-                        "Desc": "<color style='color:#FFD780;'>선기 병풍</color>을 통과하는 캐릭터는 <color style='color:#FFE699;'>바위 원소 피해 보너스</color>를 12% 획득한다. 지속 시간: 10초",
+                        "Name": "Strategic Reserve",
+                        "Desc": "A character that passes through the <color style='color:#FFD780;'>Jade Screen</color> will gain a 12% <color style='color:#FFE699;'>Geo DMG Bonus</color> for 10s.",
                         "Icon": "UI_Talent_S_Ningguang_06"
                     },
                     {
-                        "Name": "기석 보물록",
-                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>단조용 광석의 광맥</color> 위치가 나타난다",
+                        "Name": "Trove of Marvelous Treasures",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>ore veins used in forging</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Ore"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "부서지는 파편",
-                        "Desc": "일반 공격 명중 시 범위 피해를 준다",
+                        "Name": "Piercing Fragments",
+                        "Desc": "When a Normal Attack hits, it deals AoE DMG.",
                         "Icon": "UI_Talent_S_Ningguang_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "곤륜을 억누르는 선기",
-                        "Desc": "<color style='color:#FFD780;'>선기 병풍</color> 파열 시 재사용 대기시간이 초기화된다.<br>해당 효과는 6초마다 1회만 발동한다",
+                        "Name": "Shock Effect",
+                        "Desc": "When <color style='color:#FFD780;'>Jade Screen</color> is shattered, its CD will reset.<br>Can occur once every 6s.",
                         "Icon": "UI_Talent_S_Ningguang_05"
                     },
                     {
                         "Level": 3,
-                        "Name": "천권 강림",
-                        "Desc": "<color style='color:#FFD780;'>천권 붕옥</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Majesty Be the Array of Stars",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starshatter</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ningguang_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "공수전환",
-                        "Desc": "<color style='color:#FFD780;'>선기 병풍</color> 주변 캐릭터의 모든 원소 내성이 10% 증가한다",
+                        "Name": "Exquisite be the Jade, Outshining All Beneath",
+                        "Desc": "<color style='color:#FFD780;'>Jade Screen</color> increases nearby characters' Elemental RES by 10%.",
                         "Icon": "UI_Talent_S_Ningguang_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "천개의 선기 병풍",
-                        "Desc": "<color style='color:#FFD780;'>선기 병풍</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Invincible Be the Jade Screen",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Jade Screen</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ningguang_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "칠성의 아름답고 찬란한 빛",
-                        "Desc": "<color style='color:#FFD780;'>천권 붕옥</color> 발동 시 응광의 주변에 7개의 별이 생성된다",
+                        "Name": "Grandeur Be the Seven Stars",
+                        "Desc": "When <color style='color:#FFD780;'>Starshatter</color> is used, Ningguang gains 7 Star Jades.",
                         "Icon": "UI_Talent_S_Ningguang_04"
                     }
                 ]

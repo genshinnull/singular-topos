@@ -4,445 +4,445 @@ var _AvatarFetterConfig_ = {
     "88": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "폰타인성에서는 매 순간 다양한 「이야기」가 일어난다.<br>예를 들어 바다 이슬 항구가 갑자기 바빠지고 딱 봐도 폰타인 사람이 아닌 선원들이 움직이고 있다든지, 푸아송 마을의 어느 생선 상인이 갑자기 지난 석 달간의 구매량에 달하는 양의 생선을 사들였다든지, 폰타인성에 갑자기 어디의 생선이 유난히 맛있다는 전단지가 곳곳에 나타났다든지 말이다.<br>이 일들은 평범한 기자와 시민들의 눈에는 따로 일어난 「이야기」에 불과해, 마치 해수면 위에서 솟구치는 파도처럼 평범하고 눈길을 줄 가치도 없다.<br>그리고 어설픈 기자들 역시 파도를 좇아 그 형태와 방향, 속도 같은 무료한 「표면적인 이야기」를 무기력하게 반복한다.<br>하지만 샤를로트의 눈에 비친 파도는 표상에 불과하다. 샤를로트가 좇는 이야기는 이 파도들이 거세게 솟구치는 원인이다.<br>어쩌면 해수면 위에서 몰아치는 광풍 때문일 수도 있고, 탈라타 해곡 밑바닥의 복잡한 환경 때문이거나, 엘튼 해구 깊은 곳에서 일어난 진동 때문일 수도 있다….<br>이것들이야말로 샤를로트가 좇으려는 「심층 뉴스」다.<br>기자는 고지식하고 둔한 「기록자」가 아니라 예리하고 영민한 「탐사자」여야 한다.<br>이게 바로 샤를로트의 「업무 원칙」이다.<br>그렇다면 어떻게 자신이 그 「심층 뉴스」에 휩쓸리지 않게 할 수 있을까? 그건 외프라지와 사리에 밝은 시민들에게 맡기도록 하자!",
+                "Title": "Character Details",
+                "Content": "In the Court of Fontaine, a new \"story\" is born every minute.<br>For example, Romaritime Harbor might suddenly swell with new ships, crewed by sailors of obviously non-Fontainian origin. Some fishmonger in Poisson might suddenly buy three months' worth of fish in a single month, or countless flyers boasting of a certain place where especially delicious fish can be found might suddenly appear in the Court...<br>In the eyes of a mediocre reporter or ordinary city folk, these are \"independent\" tales, just like there will always be waves rippling across the sea's surface — such ordinary events are barely worth paying attention to at all.<br>Clumsier journalists might even chase these waves, and dispiritedly end up merely following the wave's patterns, constantly pumping out \"surface-level stories\" of little interest.<br>But in Charlotte's eyes, these waves are but the superficial representation of other forces. What is causing them to crest and break? That is the story she seeks.<br>Perhaps it is the wild winds wailing over the surface, or perhaps they are due to the Thalatta Submarine Canyon's complex seabed topography. Of course, you can't rule out the possibility of tremors from the Elton Trench either...<br>These stories are the \"deep dives\" Charlotte desires.<br>A reporter should be an agile \"seeker\" — not a mere gauche \"recorder.\"<br>This, then, is Charlotte's \"work doctrine.\"<br>As to how she avoids being swept up in her \"deep dives\"... well, that's up to Euphrasie and her fellow citizens!",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "샤를로트는 어린 시절부터 세상에 관심이 많았다.<br>봄날의 정원에 핀 첫 번째 무지개 장미의 유난히 화려한 꽃잎 한 장, 지나간 폭풍에 의해 떨어진 나뭇가지와 낙엽으로 가득 메워진 거리에서 신나게 물웅덩이를 밟는 아이들과 그 옆에서 체념한 채 웃는 아이의 가족들, 모래 사장의 고요하고 아름다운 조개껍데기와 조개 껍데기 아래에서 조심스럽게 세계를 들여다보고 있는 작은 게, 그리고 생일에 가족들과 함께 먹은 탱글탱글 슈크림, 또… 슈크림 속 색깔이 조금 진해 보이던 크림까지…<br>다른 사람에겐 꽃은 그저 꽃일 뿐이고, 조개껍데기는 그저 조개껍데기일 뿐이며 달디단 슈크림은 그저 슈크림일 것이다. 세상은 원래 그러했으니까.<br>하지만 샤를로트에겐 이러한 희미한 빛 속에 숨어있는, 사람들이 모르는 「디테일」이야말로 세상을 완성시키는 주요한 요소였다.<br>샤를로트의 아버지는 야생 동물의 생태를 전문적으로 기록하는 경험 많은 기자였다. 그는 자신의 딸이 「관찰」에 관심이 많으며 천부적인 재능도 있다는 걸 알아차렸다. 샤를로트의 열 번째 생일날, 그녀는 아버지로부터 사이즈와 버튼의 위치까지 고려해 특별 제작된 「사진기」를 받았는데 그것은 샤를로트에게 꼭 알맞았다.<br>「모든 사람이 사물의 작은 특별한 부분을 보려 하는 건 아니란다. 샤를로트, 이건 너만의 유일무이한 재능이야」<br>——샤를로트의 아버지인 「들판의 기자」 갈라노풀로는 그녀에게 이렇게 말했다.<br>이후 이 위대한 기자의 곁엔 작은 기자가 함께했다. 이 아빠와 딸 콤비는 폰타인성의 곳곳을 돌아다니며 크고 작은 카메라로 셀 수 없이 많은 아름다운 사진을 찍었다.<br>비록 그들의 「인터뷰」는 늘 부드럽고 엄격한 가네쁘띠 부인의 잔소리를 야기했지만, 샤를로트의 미소는 항상 빠르게 어머니의 잔소리를 멈췄다. 더러워진 옷가지와 모자는 만능 갈라노풀로 씨에게 맡기면 되니까.<br>샤를로트에겐 온 세상이 거대한 보물 매장지였다.<br>그리고 사진들은 그녀만의 보물지도였다",
+                "Title": "Character Story 1",
+                "Content": "Charlotte was fascinated with the world around her from a young age.<br>The first Rainbow Rose that bloomed in the yard come spring, exceeding all others in vibrance. The children gladly padding about in puddles on the leaf-strewn streets after a storm and their hapless laughing families. The beauty of a solitary shell on the seashore, and the tiny crab surveying the world from underneath. The Blubber Profiterole she had with her family on her birthday, and the ever-so-slightly-too-deep color of the cream...<br>To most, a flower is a flower, a shell is a shell, and a Profiterole is still a Profiterole even if it is a bit too sweet — that's just how the world is.<br>But to Charlotte, these hidden \"details\" — only visible out of the corners of her eyes — are essential to understanding the world.<br>Charlotte's father, a seasoned reporter and professional nature photographer, noticed his daughter's interest in and knack for \"observation.\" Thus, on her tenth birthday, he gave her a custom-made Kamera, its dimensions and the positions of its buttons built specially for her.<br>\"Not all people are attentive enough to seek out and observe subtle differences, but this, Charlotte, is your unique talent.\"<br>Those were the words of her father, the \"Reporter of the Idylls,\" Galanopoulo.<br>From then on, there was a little junior reporter by the senior reporter's side. This father-daughter tag team could be found on streets wide and narrow, forests and rivers alike, raising two Kameras, one large and one small, taking countless still images of moving beauty.<br>Even though their \"interviews\" always caused the gentle yet strict Mrs. Gagnepetit to nag them incessantly, Charlotte's laughter never failed to be the quickest way to make her mother stop. And as for her soiled clothes and dirtied hat, those were left to the ever-capable Mr. Galanopoulo.<br>To her, the whole world is a giant treasure trove.<br>And those pictures, for their part, are her special treasure maps.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "갈라노풀로는 종종 샤를로트에게 이 말을 했다.<br>「사진 한 장에 담긴 아름다움이 충분히 매력적이면 사람들은 그것을 무시할 수 없게 되지」<br>샤를로트의 동의를 구한 후, 갈라노풀로는 그와 샤를로트가 찍은 사진을 《스팀버드》로 보냈다. 편집자들은 첫눈에 그 사진들, 주로 샤를로트가 찍은 사진에 매료되었다. 그들은 갈라노풀로 씨의 촬영 기술이 나날이 발전한다며 감탄했고, 항상 그래왔듯이 신문에 그 훌륭한 사진들을 위한 자리를 마련했다.<br>사진들이 공개되자 폰타인 사진계에 거대한 파동이 일었다. 평론가들은 앞다투어 찬사를 표했고, 스크랩 애호가들은 그들의 스크랩북을 더욱 아름답게 꾸미기 위해 줄을 서서 신문을 구매했다.<br>그리고 평론가와 동료 기자들이 갈라노풀로를 찾아와 미적 감각을 향상시킬 방법을 물을 때마다…<br>늙은 기자는 그들의 앞에 샤를로트를 데려다 놓고, 어리둥절한 사람들에게 이렇게 말했다: 「전 이런 사진을 찍을 줄 모릅니다. 이 모든 건 다 우리 딸이 해낸 거죠!」<br>경험 많고 식견 높은 그들은 처음엔 침묵하다 이내 깜짝 놀랐고, 뒤이어 서로 소곤거리더니 질문을 던지기 시작했다.<br>샤를로트가 눈을 깜빡였다. 아이에게 깜짝 놀란 어른들의 모습은 마치 갑작스럽게 쏟아지는 폭우 속, 몸을 숨길 곳을 찾는 작은 벌레처럼 느껴졌다. 그들은 서로 더듬이를 부딪히며 큰 소리로 외치고 있었다: 「나뭇잎이 어디 있지!? 나뭇잎 어디 있어!」<br>「헤헷! 다들 여기 보세요!」<br>앳된 목소리에 놀란 사람들이 본능적으로 고갤 돌리자, 그들을 맞아준 것은 특제 사진기와 찰칵거리는 셔터음이었다.<br>문가에서 잔뜩 찡그리던 얼굴, 올라간 입꼬리, 붉게 상기된 얼굴, 흐트러진 머리카락, 날뛰는 맥박까지 순식간에 사진에 기록되었다. 이러한 디테일들은 폭우 속 작은 벌레들의 어지러운 마음과 불안함을 설명하기 충분했다.<br>작은 기자가 사진을 찍곤 이빨을 드러내며 웃었다.<br>「이 사진의 이름은… 『이러면 안 되는 거잖아!』예요」",
+                "Title": "Character Story 2",
+                "Content": "Galanopoulo always emphasized one thing to Charlotte:<br>\"A picture of sufficiently great beauty cannot be ignored.\"<br>With her consent, he sent the photos they'd taken to The Steambird. The editors were quickly taken with their photos — especially Charlotte's — and profusely praised Galanopoulo's ever-improving photography skills, reserving, just as before, prime placement for them in their publication.<br>Those pictures caused quite a stir in the Fontainian photography space when they were published, with critics stumbling over each other to flatter them, and newspaper hobbyists fighting to get copies to make their clipping collections yet more colorful and vivid.<br>But when both critics or fellow journalists came calling and asked how Galanopoulo advanced his aesthetic sensibilities by leaps and bounds...<br>The veteran reporter lightly pushed Charlotte forward, saying calmly: \"Ah, such pictures are beyond me. It's all my daughter's handiwork!\"<br>The experienced, learned ladies and gentlemen who had come knocking could not but fall silent first, before expressing surprise, and then beginning to whisper amongst themselves and even venturing a few questions.<br>Charlotte blinked. The bewildered adults before her seemed every bit like little insects searching for shelter in a storm, waving their antennae this way and that, crying \"Where are the leaves? Where are the leaves?\"<br>\"Hey, everyone, look this way!\"<br>The young child's cry caused them to collectively leap out of their worn skins, and everyone turned to look, only to be greeted by a custom-made Kamera and the click of a shutter.<br>In that moment, all of it was captured on film — the furrowed brows, quirked lips, red faces, tangled hair, and waving arms, perfectly encapsulating those panicked bugs in the storm.<br>The little reporter patted her Kamera and smiled toothily.<br>\"I'll call this one... 'No, No, That Won't Do!'\"",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "샤를로트가 뛰어난 촬영 기술로 유명세를 얻은 이후 원고 작가, 잡지 편집자, 뉴스 스크랩 수집가와 아버지의 동료 기자들까지 종종 그녀를 찾아왔는데 그중에는 《스팀버드》 편집장 외프라지도 있었다.<br>외프라지는 단도직입적으로 자신의 방문 목적을 밝혔는데, 그녀는 샤를로트가 사진을 찍는 동시에 전문가를 인터뷰하고 사건을 기고하는 「전문 기자」가 되어주길 바랐다.<br>…그러나 늘 다정했던 아버지는 샤를로트가 「전문 기자」가 되는 것을 꿋꿋이 반대했다. 그는 딸이 나쁜 마음을 먹고 있는 놈들이나 겉과 속이 다른 사기꾼들과 엮이지 않길 바랐다.<br>「자연은 위험하지만 진실하지. 폭우가 이유 없이 내리는 법은 없고, 맹수가 이유 없이 이빨을 드러내는 경우 또한 없어」<br>「하지만 사람은 거짓을 말할 수 있어. 사람들이란 늘 그래. 사진기는 사람의 겉모습밖에 담지 못하고, 렌즈는 그들의 마음에 초점을 맞추지 못해」<br>아버지는 샤를로트의 선택을 지지하겠지만, 그래도 그녀가 사람의 늪에 빠지지 않고 더 단순하고 행복한 삶을 살길 바랐다.<br>샤를로트에게 있어 이 세상은 보물 매장지였으며, 보물의 단서를 담은 사진들은 그녀의 보물지도였다.<br>그러나 그녀는 처음으로 느꼈다. 보물지도 뒤에는 아직 발굴되지 않은 수많은 「진실」들이 맴돌고 있다는 걸.<br>그리고 그 「진실」들은 「보물」이 아닌 음침한 사념이었다. 사람에 의해 감춰지고 버림받으며 위장되어 여기까지 흘러온 그것들은 영영 누군가에게 발견되지 않길 바랐고, 또 그것과 연관된 모든 것이 그 자리에서 끝나길 희망했다.<br>샤를로트는 자신이 그것들을 발굴해 낼 수 있음을, 진실을 찾아낼 수 있다는 것을 알았다! 마치 정원에서 꽃의 뿌리를 파헤치듯, 조개껍데기 속에서 소라게를 꺼내듯, 다람쥐에 의해 숨겨진 솔방울을 찾아내듯이 말이다.<br>…또한 그것은 마치 새가 쏟아지는 물에 의해 산이 무너져 내리는 것을 목격하고, 두더지가 지진을 예언하고, 물고기가 해일이 다가오는 것을 느끼는 것과 같았다.<br>그녀에게는 재능이 있었기에 책임 또한 피할 수 없었다.<br>「진실」을 파헤칠 힘이 있는 자에겐 「진실」을 세상에 알릴 의무가 있다.<br>딱 하나 문제가 있었다. 샤를로트에게 그럴 「용기」가 있는가?<br>아버지와 어머니는 딸의 결심을 알고 있었기에 침묵으로 답했다. 샤를로트는 성장했다. 새가 둥지를 떠나 날개를 펼치려 하고 있었다.<br>다음 날 아침, 제시간에 출근한 외프라지는 《스팀버드》사 입구에서 사진기와 노트를 든 채 모든 준비를 마친 샤를로트를 마주했다.<br>「어서 와, 샤를로트」<br>외프라지가 손을 내밀며 말했다.<br>「다음 라베리떼상은 분명 네가 타게 될 거라 믿어」",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "《스팀버드》의 협찬으로 설립된 「라베리떼상」, 즉 「진실상」은 폰타인성 기자들에게 있어 가장 가치 있는 상이다.<br>이 상의 수상자는 하나같이 최고의 기자들이었다. 일라이야는 한때 법률 집행청을 따라 이곳저곳을 돌아다니며 셀 수 없이 많은 사건이 해결되는 과정을 상세히 기록했고, 최고 경지에 다다른 오베로는 해양 생물의 생태계를 촬영하기 위해 몇십 년을 바닷가에서 보냈다. 물론 직설적이기로 유명한 디에르보도 빼놓을 수 없는데, 십 년간의 기자 생활 동안 어떤 위협과 비방에도 그의 펜은 흔들리지 않았다.<br>폰타인 언론계의 유명 인사인 천재 기자 샤를로트 또한 그 명단에 이름이 오른 지 오래였다. 샤를로트는 뛰어난 보도 능력으로 「라베리떼상」을 수차례 수상했다.<br>평론가들은 샤를로트의 기사에 찬사를 아끼지 않았다. 「그 누구도 흉내 낼 수 없는 문장력」, 「매우 새로운 시선」, 「내용을 의심조차 할 수 없다」, 「훌륭하기 그지없다」…<br>반대 의견을 가진 자들은 샤를로트가 수 차례 상을 받을 수 있었던 것은 《스팀버드》가 「라베리떼상」의 심사위원들과 내통하고 있기 때문이며, 샤를로트라는 이 젊고 규칙을 어기는 어린 기자는 그저 그들이 명예와 이익을 손에 넣기 위해 내세운 대리인이라는 주장을 했다…. 그게 아니고서야 샤를로트가 심사위원과 가깝게 지낼 이유가 없지 않은가?<br>주변사람들이 뭐라 하든 샤를로트의 재능엔 의심의 여지가 없었다. 또 한 번의 「라베리떼상」 선정을 앞둔 그때 샤를로트의 동료들은 그녀가 또 「라베리떼상」을 수상할 거라는 걸 믿어 의심치 않았다.<br>봐, 샤를로트가 혼자 범죄 집단의 공장에 숨어들었대…. 무수한 기사에서 그녀는 가시밭길을 헤치며 고생스럽게 이곳저곳을 돌아다녔어. 독자들에게 진실을 알리겠다는 그 이유 하나로 말이야…. 기자로서의 자질, 문장력, 그리고 보도의 태도를 판단하는 시야에서 봐도 심사위원들은 샤를로트의 손을 들어줄 수 밖에 없을 거야. 확실해!<br>모든 사람——특히 투기꾼들——은 샤를로트가 어떤 기사를 위원회에 제출할지 주목했다.<br>이 기사는 그녀에게 「라베리떼상」을 안겨주는 계단이 되어줄 것이며, 그 기사를 실었던 신문은 소장 가치와 그 금액이 천정부지로 상승할 것이다.<br>그러나 모두의 예상과 달리 샤를로트는 그 어느 신문에도 실린 적 없는 새로운 기사를 제출할 것이라 말했다. 그것은 엄청난 「진실」을 폭로할 기사였다.<br>독자 여러분, 내일 자 《스팀버드》의 헤드라인을 기대해 주세요",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "「땅에 떨어진 위신, 『라베리떼상』 심사는 과연 공정한가」<br>——수상 당일 《스팀버드》의 헤드라인을 차지한 기사의 제목이었다.<br>샤를로트는 기사를 통해 지난 십 년 동안 라베리떼상 심사위원회의 상임 심사위원들이 각 조직 및 개인들과 금전 거래를 했다는 사실과 각종 불공정한 심사 이유를 밝히고 구체적으로 피해를 받은 기자들과 관련 신문 기사들을 나열했다.<br>기사가 나간 이후 폰타인성은 발칵 뒤집혔다. 수많은 기자가 「라베리떼상」 심사위원회 소재지로 몰려들었다. 물론 그중엔 샤를로트도 있었다.<br>엄청난 기세로 쏟아지는 셔터 세례 속에서 샤를로트는 미리 준비해 둔 두꺼운 질문지를 꺼내 얼이 빠진 위원회에 질문했다. 붉게 달아오른 심사위원들은 애써 옹졸한 입을 놀렸지만, 그들의 해명엔 구멍이 많았기에 그들은 결국 이러한 질문 방식은 규정에 맞지 않는다는 말을 남기고 기자들의 시선을 뒤로한 채 급하게 자리를 떴다.<br>하지만 샤를로트의 「보도」는 이제 막 시작됐을 뿐이었다.<br>그녀는 계속해서 《스팀버드》에 「라베리떼상」 관련 기사들을 내보냈는데, 그 펜 끝은 「라베리떼상」 심사위원들과 연관된 일부 스팀버드사 소속 인원들에게까지 향해있었다. 기사에는 그들이 어떤 방법으로 이해관계가 있는 기자를 추천하고 기자에게 어떤 식으로 보답을 받았는지 적혀있었다….<br>샤를로트의 기사는 폰타인 언론계에 거대한 파도를 몰고 왔다. 매서운 성토 아래 법률 집행청은 정식으로 「라베리떼상」을 대상으로 전면적인 수사를 시작했으며, 심사를 멈추고 의혹이 있는 수상자들에 대한 조사를 진행했다.<br>샤를로트는 한동안 신문사에 머물렀다. 샤를로트와 「대화」를 나누고자 하는 모든 이는 강경한 태도의 외프라지에 의해 문전박대당했고, 결국 법률 집행청에서는 사람을 시켜 《스팀버드》 앞에서 대기하기에 이르렀다.<br>샤를로트에 의해 모두가 무관심하던 이 거대한 돌이 들어 올려졌고, 그 틈 사이에 서식하던 벌레들은 타오르는 「진실」을 마주해야만 했다.<br>법률 집행청의 수사는 3개월 뒤 종료되었다. 불공정한 심사를 하던 심사위원들과 정당하지 않은 수단으로 상을 타려던 기자들, 그 중간에서 주머니를 채우려던 편집자들까지… 모든 비열한 자들에겐 마땅한 벌이 내려졌다.<br>「라베리떼상」 심사위원회 또한 여러 조직의 감독하에 재편성되었다. 편성이 끝난 이후 그들이 제일 처음 한 일은 샤를로트에게 이제 더는 완전한 믿음을 주지 못하게 된 「라베리떼상」의 트로피를 건넨 것이었다.<br>물론 이 트로피엔 아무런 의미도 없었다.<br>샤를로트에게 있어 진짜 영광은 그 기사와 이후 세상에 드러난 수많은 「진실」이었다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "「베리떼 씨」",
-                "Content": "아버지가 샤를로트에게 준 사진기는 여전히 그녀와 함께하고 있다.<br>샤를로트가 정식 《스팀버드》 소속 전문 기자가 된 이후에도 아버지는 여전히 딸이 복잡한 일들을 하는 것을 싫어했으나 그녀의 의견을 존중하기로 했다.<br>그는 기관 기술과 사진기 개조에 능한 친구에게 의뢰해 그 작은 사진기를 대대적으로 개조했다.<br>필름을 쉽게 교체할 수 있도록 카메라 하판을 개조해, 한 손으로 편하게 필름을 교체할 수 있게 됐다. 물과 불, 충격, 폭발에 강하게 만들어 아무리 큰 충격을 받아도, 설사 외부가 완전히 망가지는 한이 있더라도 카메라 내부와 그 안의 사진은 무사할 수 있게 했다….<br>아버지의 친구는 못 말린다는 듯 웃으며 「굳이 그럴 필요가…」라고 말했지만 아버지의 고집에 못 이겨 사진기에 작동 시 귀청을 때릴 만큼 경보음이 울리는 고성능 확성기를 달았다. 또 추가로 사진기의 측면에는 비밀 무기인 날카로운 칼날 발사 장치를 달았는데, 버튼만 누르면 강력한 스프링이 초고속으로 칼을 날리는 구조로 이루어져 있다….<br>그 밖에도 「셔터 타이머 장치」와 「자동 초점 맞춤 구조」 등이 있다….<br>아버지의 걱정과 수많은 기관 장치들이 집약된 이 사진기는 마치 샤를로트처럼 너무나도 믿음직스럽고 또… 엄청난 사진기가 되어버렸다.<br>개조가 끝난 그날 샤를로트는 그것에게 「베리떼」라는 새로운 이름을 줬다.<br>「진실」이라는 뜻을 담은 새로운 이름을——",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "「신의 눈」의 획득 시기에 관해서는 샤를로트 본인조차 잘 모른다.<br>얼마 전, 그녀는 잠수부들의 처우 문제에 관한 기사를 쓰기 위해 많은 잠수부를 고용한 돌랜더를 찾아갔다. 이 살만 뒤룩뒤룩 찐 남자는 사실대로 말할 생각이 없는지 모든 질문에 모호한 답을 내놓으며 화제를 돌렸고, 그의 곁에 있는 잠수부들은 입을 굳게 다물었다.<br>장시간 물속에 있었던 탓에 폐와 고막이 크게 손상되었으며, 원칙 따위는 없는 오랜 작업 시간에 피로가 누적되었고, 잠수복은 엉망인 데다 음식은 삼키지조차 못할 정도였지만… 돌랜더 앞에서 그들은 침묵할 수밖에 없었다. 돌랜더는 아무것도 얻지 못한 샤를로트를 보며 마치 자신이 이겼다는 듯 만족스럽게 웃었다.<br>하루 뒤, 샤를로트는 개인적인 루트로 잠수복을 구매했다. 몰래 작업 중인 잠수부들에게 다가가 사진기로 돌랜더의 악행을 담을 생각이었다. 이곳은 거대한 해저 협곡으로 폰타인성의 잠수 규정대로라면 절대 작업을 해선 안 되는 구역이었다.<br>그날 이후 샤를로트는 오랫동안 모습을 드러내지 않았다. 《스팀버드》의 기자들은 신문사를 들락날락하는 법률 집행청 경찰관들과 드물게 불안해하는 외프라지가 매일 밤늦게까지 신문사에 남아있는 모습을 봤다.<br>한 기자는 행색이 남루한 사람이 온몸이 젖은 채 신문사 앞에 쪼그려 앉아 떠는 걸 봤다고 말했다.<br>또 한 기자는 얼마 전 탈라타 해곡에 해저 대지진이 일어났고, 돌랜더라는 사람이 고용한 잠수부들이 그곳에서 작업을 하다 다쳤다고 말했다.<br>또 다른 기자는 돌랜더라는 사람이 남몰래 어떤 사진기에 현상금을 내걸었으며, 그 안에는 그에 관한 매우 중요한 사진이 담겨있다는 소문을 들었다고 말했다.<br>하지만 이러한 상황에서도 샤를로트는 나타나지 않았다.<br>기자란 절대 수동적인 자들이 아니기에 《스팀버드》의 기자들은 조용히 행동을 시작했다. 누군가는 인맥을 활용해 돌랜더의 사업을 캤고, 누군가는 몰래 잠수부들의 뒤를 밟았으며 또 누군가는 원고로 돌랜더를 슬쩍 공격했다….<br>《스팀버드》의 전력이 동원된 끝에 단기간에 돌랜더의 불법 행위에 관한 구체적인 기사가 완성됐다.<br>그러나 그 기사엔 증거 사진이 없었다. 기자들에게 있어 증거가 없다는 것은…<br>그 순간, 신문사의 대문이 누군가에 의해 힘차게 열렸다. 안경과 신발은 보이지도 않으며, 너덜너덜한 차림새를 한 샤를로트가 안으로 들어서며 품속의 「베리떼 씨」를 내려놓곤 웃었다.<br>「사진 여기 있어요!」<br>마치 약속이라도 한 듯 그 누구도 샤를로트에게 무슨 일이 있었느냐고 묻지 않았고, 그 대신 사람들은 사진 하나하나를 기사에 넣는 데 집중했다.<br>다음 날, 《스팀버드》의 1면에는 「돌랜더, 물밑의 착취자」라는 헤드라인으로 돌랜더의 불법 고용 및 급여를 가로챈 행위, 직원들의 건강을 해친 행위 등 그의 악행이 실려있었으며, 이 기사의 작성자란에는 「스팀버드 기자」라고 적혀있었다.<br>기사가 나가기 하루 전날 밤, 샤를로트는 평소와 같이 인쇄 공장에 머물며 마지막 감수 작업을 하고 있었다.<br>마지막 글자의 감수를 마치고 원고를 덮는 순간, 얼음처럼 푸른 「신의 눈」이 정갈히 그녀의 손 근처에서 기다리고 있었다.<br>샤를로트는 그것을 들며 한숨 쉬듯 혼잣말을 중얼거렸다.<br>「…이 일은 기사로 내지 말자」",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "만나서 반가워. 난 《스팀버드》의 기자 샤를로트야. 혹시 특별 인터뷰에 응해줄 시간 있어? 너한테서 특종 냄새가 나거든, 기자의 직감이야!",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 뉴스",
-                "Content": "날카로운 눈빛과 명석한 두뇌만 있다면 매일 좋은 기삿거리를 찾을 수 있어",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 기자",
-                "Content": "폰타인성에는 수많은 기자들이 있지만 모두가 충분한 자질을 가진 건 아냐. 인터뷰를 하고 싶다면… 날 찾는 게 좋을걸",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 스팀버드",
-                "Content": "《스팀버드》는 훌륭한 신문사야. 깨어 있는 편집장님과 뛰어난 기자들이 있거든. 그리고 가장 중요한 건 원고료 입금이 빠르다는 거지",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "물이 렌즈에 들어가면 안 돼!",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "앗! 아쉽다, 번개 사진을 또 못 찍었네…",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "…정말 춥네, 손이 얼어서 셔터를 못 누르겠어",
-                "Tips": []
-            },
-            {
-                "Title": "햇살이 좋을 때…",
-                "Content": "햇살 참 좋네! 자, 어서 포즈를 취해봐, 내가 사진을 찍어 줄게!",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침이야, 오늘 신문 봤어? 아직 안 봤다고? 그럼 내가 읽어줄게…",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "점심시간이네, 괜찮은 식당을 알고 있으니까 날 따라와",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "밤에는 속마음을 나누기 좋지. 들려주고 싶은 이야기가 있어? 걱정 마, 네 허락 없이는 신문에 싣지 않겠다고 약속할게",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "어서 쉬어. 난 신문사에 가서 원고를 감수해야 하거든, 내일 보자~",
-                "Tips": []
-            },
-            {
-                "Title": "샤를로트 자신에 대해 · 직업",
-                "Content": "사람들은 기자를 좋아하지 않아. 거짓은 둥글고, 진실은 각졌으니까",
-                "Tips": []
-            },
-            {
-                "Title": "샤를로트 자신에 대해 · 촬영",
-                "Content": "난 흥미 있는 것을 촬영할 때만 좋은 사진을 찍을 수 있어. 흥미 없는 대상을 찍을 때는… 셔터를 누르는 것조차 엄청난 인내심이 필요하다구",
+                "Title": "Character Story 3",
+                "Content": "After Charlotte's extraordinary photography skills had made her famous, she began receiving frequent visits from manuscript writers, magazine editors, news clipping collectors, and her father's reporter colleagues. Even Euphrasie, the Editor-in-Chief of The Steambird, was amongst them.<br>Euphrasie was straightforward about her intent. She hoped that Charlotte would agree to become a \"special correspondent\" — someone who would conduct interviews and write articles in addition to taking photographs.<br>...However, her father, despite his usual mild temperament, was strongly against it. He did not wish for his daughter to associate with those kinds of people, either full of ulterior motives or hypocrites.<br>\"Nature is fierce, but it is honest. Storms don't loose their fury without reason, nor do beasts bare their fangs without cause.\"<br>\"But people lie — they always do. A Kamera can only capture their faces, but the lens cannot target their hearts.\"<br>He would respect Charlotte's decision, of course, but he preferred that Charlotte live a simpler, happier life, without sinking into the morass of humanity.<br>To Charlotte, this world was a treasure trove, and pictures her treasure maps.<br>But for the first time, she came to realize that this trove still harbored undiscovered \"truths.\"<br>These truths were not themselves treasures, but were more akin to a procession of dark memories. Intentionally hidden, discarded, disguised, and then abandoned, with those having done so wishing that they would never be discovered, and that all events connected to them would simply end right there.<br>Charlotte knew that she could find them. She could dig up these truths, like digging tulip bulbs in a garden, like leading hermit crabs out of their shells, like finding pinecones hidden by squirrels.<br>...But she also felt like a bird glimpsing an onrushing flash flood, a cave rat foreseeing an earthquake, or a fish sensing a coming tsunami.<br>With great ability comes great responsibility.<br>One with the talent for uncovering \"truth\" was also responsible for bringing the \"truth\" to light.<br>The only question was, did she have the courage to do so?<br>Her parents responded with silence, for they knew that their daughter had already made her choice. Charlotte was old enough, and all birds are destined to spread their wings and leave the nest someday.<br>The next morning, Euphrasie went to work as usual, and there, waiting for her at the entrance to The Steambird, she saw Charlotte, ready with her Kamera and notepad.<br>\"Welcome to The Steambird, Charlotte.\"<br>Euphrasie extended a hand.<br>\"I believe the next La Verite Prize is yours to win.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "우리에 대해 · 장편 칼럼",
-                "Content": "hi~ 특별 인터뷰에 응하고 최고의 스타가 될 준비 됐어? 자, 내 지시에 따라 멋진 포즈를 취해봐. 페이몬, 너도 예쁘게 날아보라구!",
+                "Title": "Character Story 4",
+                "Content": "The La Verite Prize, established and funded by The Steambird, is the most prestigious prize a Fontainian reporter can win.<br>Only the best of the best have ever won it: Hirailles and her tireless reporting on the investigative work of the Maison Gardiennage, the solitary Hobereau and his marine life photography honed over decades living by the sea, and of course, Dieuleveux, famed for his unbending, straight-talking nature, to the point where all threats and criticism simply bounced off his hide, never causing his quill to waver in the slightest.<br>And of course, the renowned genius reporter, Charlotte, has long since joined their storied number. In fact, her reporting stands out so far above the rest that she has won the prize several times in a row.<br>Critics have lavished her with praise, lauding her \"unequaled sense of composition,\" \"incomparably fresh angles,\" \"unquestionable impartiality,\" and \"unparalleled flair\"...<br>Detractors, on the other hand, believe that her successive triumphs are the result of collusion between The Steambird and the prize selection committee. How could such a young and unorthodox reporter be showered with glory, if not so the newspaper employing her could also bask in that glow? And why else would she be so close to the committee members, anyway?<br>Even so, her talents are beyond doubt. As another round of selection for the La Verite prize drew near, all her colleagues believed that she was guaranteed to emerge victorious once again.<br>They'd seen how she infiltrated the haunts of criminal rings alone and secretly visited illegal sweatshops... For report after report, Charlotte had braved unspeakable dangers and endured unimaginable hardships to bring the truth to readers... Whether it be in her professional dedication to the profession, her masterful manuscripts, or her attitude toward reporting, Charlotte was worthy of the committee's favor.<br>The question on everyone's minds, really — especially those of the sponsors — was \"Which one of her reports will she submit to the committee?\"<br>It would, after all, be her ticket to the La Verite Prize, and that would make it a collectors' item of... considerable value, surely.<br>But to everyone's astonishment, Charlotte unexpectedly declared that her submission would be a brand-new, never-before-published report, one that would reveal some heretofore unrivaled \"truth.\"<br>Dear readers, to find out, please subscribe to The Steambird and look out for tomorrow's headline!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "Character Story 5",
+                "Content": "\"Prestige Prize Proved Perniciously Partial — The Real La Verite.\"<br>This was the headline on the day the award was to be announced.<br>In it, Charlotte detailed the various monetary dealings that the long-serving members of the La Verite Award selection committee had engaged in over the previous decade, various inequities in their judgments, and provided an exhaustive list of reporters and reports who had been done dirty in the process.<br>Her report caused an uproar in the Court of Fontaine, with countless reporters surging to the committee offices — Charlotte, of course, among them.<br>Amidst a broadside of shutter clicks, Charlotte unleashed a barrage of meticulously-prepared questions from a thick notebook at the dumbstruck committee members, one after another. Red and shame-faced, the gentlemen flapped their clumsy lips as best they could, only to produce explications akin to porous cheese. In the end, they had to declare the questions out of order and in violation of normal procedure, before fleeing right before the gathered reporters' eyes.<br>Charlotte's \"report\" had barely begun, though.<br>She continued publishing articles concerning the La Verite Award in The Steambird, even directing her pen against certain figures in the newspaper itself who had been connected to the La Verite selection committee, laying out the manner in which they had recommended reporters with whom they shared beneficial arrangements for awards, and how those reporters had returned the favors...<br>Charlotte's articles swept through the Fontainian media world like a tidal wave, and in response to public outcry, the Maison Gardiennage declared an official inquiry into the Award, suspending its activities and investigating all suspicious awardees.<br>Charlotte, for her part, temporarily lived inside The Steambird's offices, with all prospective visitors \"wanting a word with her\" being turned away by Euphrasie with extreme prejudice. It reached the point where the Maison Gardiennage even dispatched a guard detail to the newspaper's office entrance.<br>With her own hand Charlotte had lifted a huge stone that none had wanted to peek under, and the creepy crawlies that had lurked in its cracks and crevices now had to face the searing sunlight of the \"truth.\"<br>The Maison Gardiennage's investigation concluded three months later. Judges who had given unjust judgment, contestants who had contended to win glory undeserved, and editors who sought to edify themselves all received their just deserts.<br>The La Verite Award selection committee was also wholly reorganized, now under various forms of new oversight. Once this was complete, the first thing they did was to give Charlotte the now utterly discredited award.<br>Of course, the trophy was but dead dross to her.<br>The real honor she had received was that the \"truth\" she had revealed in her report — and the ones that followed in its wake, of course — now shone in the sun.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "\"Monsieur Verite\"",
+                "Content": "A gift to Charlotte from her father that she carries with her to this day.<br>Though he still didn't wish for her to take on such complicated work, her father respected her decision to formally accept the job of being a special correspondent for The Steambird.<br>He commissioned a friend skilled with machinery and modifying Kameras, and made extensive modifications to that small Kamera.<br>For example: Making it easier to switch out the film canisters such that Charlotte could swap film with only one hand, or making the photographic compartment water, fire, impact, and explosion-proof, to the point that the Kamera's exterior casing could be utterly destroyed, yet the compartment containing the film would remain intact and unharmed...<br>Her father insisted on numerous modifications to which his friend initially opined, \"This isn't necessary, is it...?\" with a bitter smile. Nevertheless, in the end they agreed to make the modifications, including a high-powered loudspeaker that, when activated, unleashed an ear-splitting alarm, as well as a hidden self-defense system on the Kamera's side that ejected a concealed knife outward at high speed when the right button was pressed...<br>They also included \"a shutter delay device,\" a \"lens self-coupling setup,\" and more...<br>All the concerns and worries of her father were installed into the device along with all manner of contraptions, transforming it into an ever-reliable, unequaled super Kamera that reflected its owner perfectly.<br>And when the modifications were finished, Charlotte gave it a new name — \"Verite.\"<br>Meaning, of course, \"truth.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Charlotte does not, in fact, really know just when she obtained her Vision.<br>Previously, she had been penning a new piece about problems in how salvage divers were treated, and had gone to interview Dollander, who employed a great number of said divers. The chubby-faced man did not seem keen on speaking the truth, and indeed was only interested in answering any questions insofar as he might redirect them. The divers he employed, too, proved quite tight-lipped.<br>Despite the serious damage that had been done to their lungs and eardrums, the long work hours exhausting them utterly, the decrepit divesuits they used, and the inedible food, they held their silence in front of Dollander. Their smug boss smiled triumphantly at her lack of progress.<br>By the next day, Charlotte had procured a divesuit through personal connections and was ready to get close to the divers in secret as they worked, and use her Kamera to capture Dollander's ill-treatment of them firsthand. They were in a titanic undersea rift, a place where it was completely forbidden to work according to Fontainian diving regulations.<br>After that, Charlotte did not appear at work for a good long while. All the other Steambird reporters saw was a stream of Maison Gardiennage officers coming in and out of the office, with Euphrasie uncharacteristically ruffled, working late into the night every day.<br>Some reporters said that they saw someone dressed in outmoded clothes, drenched and shivering as they squatted at the office entrance.<br>Some said that an undersea earthquake had occurred in the Thalatta Submarine Canyon, where divers employed by some fellow named Dollander had been working, and that they had avoided injury by the skin of their teeth.<br>Some other reporters even said that this Dollander had secretly put out a bounty for a Kamera that was said to contain pictures important to him.<br>Still, Charlotte did not emerge.<br>But reporters are most certainly not a passive lot. The Steambird's reporters began to act quietly and surreptitiously. Some utilized their personal connections to look into Dollander's business, while others followed the divers, and others still wrote pieces implicating Dollander...<br>With The Steambird working at full steam, it was fearsomely quick indeed, and before long an extensive report on Dollander's illicit employment practices was complete.<br>However, without any photographic evidence to corroborate the article, the reporters felt it was...<br>Just then, the doors to the main entrance were suddenly flung wide open, and in strode Charlotte, clad in rags and sans spectacles and shoes. Placing Monsieur Verite on the table, she grinned.<br>\"I have the pictures right here!\"<br>No questions were asked about what she'd been through. Instead, all worked as one, focusing on slotting each image into the report.<br>The next day, The Steambird headline was this — \"Dollander: Undersea Scrooge,\" detailing his illegal employment practices, salary deductions, the harm done to the health of his employees, and other vile conduct. As for the article's author, it was listed as \"The Steambird Reporters.\"<br>The night before that edition was to be published, Charlotte was, as always, in the printing room doing some final proofreading work.<br>When she finished reading the final word and put the manuscript down, she suddenly noticed that an icy-blue Vision had appeared beside her hand.<br>Scrutinizing it, all she could manage was to mumble a few words:<br>\"I think we'll have to leave out this little detail...\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Hi there! I'm Charlotte, a journalist with The Steambird. It's a pleasure to meet you. If you've got time, would you be open to doing an exclusive interview? My journalistic instincts tell me that there's a treasure trove of news in you just bursting to get out!",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 표지 인물",
-                "Content": "좋은 소식이야! 드디어 외프라지 씨를 설득했어. 다음 《스팀버드》의 「표지 인물」은 바로 너희야. 거기에 내가 직접 쓴 칼럼까지… 어… 필요 없다고? 내가 얼마나 오랫동안 설득했는데! 한 번만 더 생각해 봐! 내… 내가 맛있는 거 사줄게!",
+                "Title": "Chat: News",
+                "Content": "If you keep your eyes peeled and your mind engaged, you'll find there's always a news story nearby just waiting to be discovered.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Journalists",
+                "Content": "There are lots of journalists in the Court of Fontaine, but not all of them hold themselves to a high professional standard. If you're ever looking to do an interview... I'm your best choice.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: The Steambird",
+                "Content": "The Steambird is an excellent publication. They have many outstanding journalists and the Editor-in-Chief is always open to new ideas. But most importantly, they pay their writers on time.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Uh-oh, I better find a way to keep my Kamera dry!",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Drat! Missed it again. I never quite manage to get a shot of the lightning strike...",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "Brrr! My fingers are frozen stiff. I can barely manage to press the shutter button.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Perfect lighting for a photo! C'mon, strike a pose. Don't forget to smile!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning! Did you read the paper yet? No? ...No worries, I'll read it for you...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Lunch time! Come with me — I know a great place!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Time for an evening chat. Any stories you're willing to share? I'd love to hear them. ...Oh, don't worry, I won't print any of them without your permission. You have my word.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Good night. You go get some rest — I gotta head to The Steambird offices to do some final proofreading of some articles. See you tomorrow!",
+                "Tips": []
+            },
+            {
+                "Title": "About Charlotte: Career",
+                "Content": "People aren't always very fond of journalists. You know what they say — lies are soft and malleable, but the truth is sharp and inflexible.",
+                "Tips": []
+            },
+            {
+                "Title": "About Charlotte: Photography",
+                "Content": "I can't take a good photograph without an interesting subject. I really have to force myself to press the shutter button if I'm not excited by what I'm snapping.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Exclusive Feature",
+                "Content": "Alright, the time has come for your interview. Ready to be a star? Just follow my lead and try to look good for the Kamera! You too, Paimon — you have the power of flight! Could you try to make it look a little more exciting?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Headliners",
+                "Content": "Good news — I've convinced Euphrasie to make you the next headliners of The Steambird! You'll be right up there on the front cover, there'll be a whole feature about you that I wrote myself, and— Huh? What do you mean, \"no need\"? C'mon, I've been pushing Euphrasie for ages on this! Can't you reconsider? I'll make it up to you, I promise! I'll treat you to a huge meal, pleeease?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "실은… 난 「바람 원소」 신의 눈을 갖고 싶었어. 바람의 힘으로 여기저기 날아다니며 인터뷰를 할 수 있으니까. 물론 이 「얼음 원소」 신의 눈도 나쁘지 않아. 덕분에 사진기가 과열될 일은 없거든",
+                "Title": "About the Vision",
+                "Content": "To be honest... I'd prefer to have an Anemo Vision. Being able to fly around freely would make getting to interviews sooo much easier! A Cryo Vision's not too bad, though. At least I don't need to worry about my Kamera overheating.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "진실 추구와 훌륭한 스토리. 이게 바로 내 업무 원칙이야. 음? 뭐가 중점이냐고? 당연히 「진실성」이지. 「스토리성」은 뉴스 이해에 도움을 주는 방법일 뿐이야. 하지만 관찰한 결과… 독자는 「진실」보다 「스토리」에 돈을 더 많이 쓰더라",
+                "Title": "Something to Share",
+                "Content": "\"Your credible source of the unbelievable truth!\" That's my journalistic motto. Hmm? ...Haha, yep, exactly — \"credible\" and \"incredible\" at the same time! What's that? ...Oh, if I had to choose, then obviously being credible is much more important! But most readers would sooner pay money for sensational stories than mundane facts... So we have to focus on the most incredible true stories to keep our readers engaged.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "내 최고의 파트너이자, 조수를 소개할게. 단 하나밖에 없는 사진기 「베리떼 씨」야. 이 모자와 넥타이 좀 봐. 특별히 치오리 씨를 찾아가 주문 제작했어. 멋지지? 다양한 인터뷰를 위해 여러 가지 스타일의 옷을 잔뜩 주문했다구",
+                "Title": "Interesting Things",
+                "Content": "Allow me to introduce the one and only Monsieur Verite. He's not just any Kamera — he's my trusty companion and assistant. See his little hat and bow tie? I had those custom made by Chiori. Pretty neat, huh? I've got loads of other outfits for him too, all in different styles. He comes dressed to impress for every interview, whatever the occasion!",
                 "Tips": []
             },
             {
-                "Title": "나비아에 대해…",
-                "Content": "아버지가 누명을 벗고 「소녀 연쇄 실종 사건」도 종결이 되었으니까, 나비아도 조금이나마 마음을 놓을 수 있겠지. 그런데 어째서인지 요즘 나비아는 각종 나쁜 뉴스에 휩싸이고 있어. 그래도 다행인 건, 나비아 관련 기사 내용은 내가 최대한 통제하고 있다는 거야.<br>비록… 그것 때문에 외프라지 씨에게 많이 혼났지만 나비아를 돕기 위해, 그리고 약속받은 단독 심층 인터뷰를 위해… 그 정도쯤은 괜찮아!",
+                "Title": "About Navia",
+                "Content": "Now that her father's name's been cleared, and the case of the serial disappearances of young women is resolved, I guess Navia must be able to finally breathe a little easier. I don't know why, but somehow, she's found herself at the epicenter of all sorts of bad news lately... Luckily for her, I've been snatching up all the articles that mention her and doing whatever damage control I can before they get published. Heh, and uh... then getting told off constantly by Euphrasie for interfering... But y'know, I think Navia deserves a break, so I'm happy to take one for the team. Also, she agreed to do an in-depth exclusive interview, which definitely sweetens the deal!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "리니에 대해…",
-                "Content": "후우, 리니가 또 인터뷰를 거절했어. 이번이 몇 번째지… 괜찮아! 리니가 날 거절하는 건, 그만큼 엄청난 이야기가 숨겨져 있다는 뜻이야. 분명히 전례 없는 특종이겠지. 반드시 알아내야만 해!",
+                "Title": "About Lyney",
+                "Content": "Surprise, surprise — Lyney refused an interview with me once again. Do you know how many times that is now? ...Uh, actually, I've lost count. But never mind! Evading me only further confirms my suspicion that he's hiding the news story of a lifetime! As long as I keep digging, I'll find it — and when I do, it will shake the world like no other news report in history!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "리넷에 대해…",
-                "Content": "리넷은 무엇을 물어보든 무표정인 채로 시선을 내리깔지. 그 모습은 마치… 태엽 인형 같아. 《마술의 비결——천재 마술사의 「인형 조수」》라는 보도를 쓰고 싶은 마음이 굴뚝같지만! 리넷은 그 보도를 봐도 아무런 반응이 없을 것 같아…",
+                "Title": "About Lynette",
+                "Content": "No matter what question you pose to her, Lynette just calmly lowers her eyes with an expressionless look on her face. It's like she's some sort of... clockwork doll. I'm really tempted to write an article titled something like: \"The Genius Magician's Puppet Assistant: Magic's Best-Kept Secret\"... but I have a sneaking suspicion that even that wouldn't get a reaction out of her.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "클로린드에 대해…",
-                "Content": "클로린드 씨는 폰타인에서 가장 유명하고 신비로운 「결투 대리인」이야. 개인 루트를 통해 알게 된 건데, 신비한 의식으로 자신의 무기를 관리한대. 아마 그게 바로 무패의 비결이겠지? 하지만 클로린드 씨는 공식적으로 인터뷰를 받지 않는다고 선언해서… 직접 물어볼 수는 없어",
+                "Title": "About Clorinde",
+                "Content": "Clorinde is the most well-known Champion Duelist in Fontaine, but she's also the most mysterious. I have a source who tells me that she uses some sort of mystical ritual to keep her weapon as good as new... Could this be the secret behind her famously undefeated track record in the Duelists' Ring? Ah, I'd love to spring that question on her one day... but I don't think I'll get the chance. She's publicly stated that she doesn't accept interviews.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "라이오슬리에 대해…",
-                "Content": "너 최근 그 「공작」을 만났지? 약속대로 관련 정보를 알아봤어? 특별 허가 쿠폰, 특별 허가 식당… 「일하지 않는 자, 먹지도 말라」… 이런 흔한 정보는 됐고. 혹시 「공작」의 개인사는 없어? 뭐, 비밀이라고… 왜 너도 입이 무거운 거야?! 내가 사준 음식 다 뱉어 내! 이 사기꾼! 다시 요새에나 들어가 버려!",
+                "Title": "About Wriothesley",
+                "Content": "So... Did you get to meet the Duke in person? Yeah? Any nuggets of information that I should know about? Never mind the Credit Coupons, the Coupon Cafeteria, \"If a man will not work, he shall not eat\"... That's all just generic filler. I'm talking about personal anecdotes about the man of Meropide himself... What do you mean, \"confidentiality\"? Aw, not you, too! We had a deal! That does it — remember that gigantic feast I treated you to? I want my money back! Get your butts back to prison and do your time, you swindlers, you!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening\""
                 ]
             },
             {
-                "Title": "에밀리에 대해…",
-                "Content": "에밀리 씨의 향수는 폰타인 최고야! 며칠 전에 방충과 땀멎이 그리고 땀내 방지 효과가 있는 향수를 추천받았는데, 나처럼 자주 외근하는 사람한테 정말 필수품이라니까. 오늘도 손목에 살짝 뿌렸는데… 자, 맡아봐, 엄청 향기로워",
+                "Title": "About Emilie",
+                "Content": "Emilie makes the best perfume in the whole Court of Fontaine. She introduced me to this amazing one the other day that works as an insect repellent, anti-perspirant, and deodorant all in one! It's a total life-saver for someone like me who spends so much time zooming around all over the place. I actually sprayed some on my wrist today... Go on, take a whiff, it's heavenly!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "치오리에 대해…",
-                "Content": "난 「치오리 부티크」를 자세히 관찰한 적이 있어. 부티크에는 폰타인 귀부인과 명성을 듣고 찾아온 외국 여행객뿐만 아니라, 무서운 사람들도 자주 방문해! 얼굴에 흉터가 있는 덩치나 칼을 품은 복면인 등등 말이야… 어찌 됐든 그들은 대부분 선물 같은 걸 들고 있고 태도도 공손해. 음… 태도가 불량한 사람은 붕 뜬 채로 쫓겨나곤 하는데. 그 순간을 찍은 사진도 있어!",
+                "Title": "About Chiori",
+                "Content": "I did a little snooping around at Chioriya Boutique once. Aside from the wealthy housewives of Fontaine and the box-ticking tourists from overseas, some of the regular customers there look like really rough characters! Big muscly types with scars on their face, guys in masks and hats with their swords drawn... But they always come bearing gifts and acting like humble servants. Uh... Well, mostly. Anyone with a bad attitude is literally sent flying back out the door. Seriously! I snapped a photo of a guy being thrown out once, he was like four feet in the air!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "프레미네에 대해…",
-                "Content": "그 뒤로 프레미네를 몇 번 더 만났어. 내 사진기 조수 「베리떼 씨」에 흥미를 보이더니 렌즈도 개량해 줬지. 사실… 「베리떼 씨」를 순식간에 해체했을 때 심장이 멎는 줄 알았어… 의외로 조립이 깔끔하고 능숙하더라고. 그래서 폰타인 과학원 출신인 줄 알았는데 아니라더라",
+                "Title": "About Freminet",
+                "Content": "I've met Freminet a few times since being introduced. He quickly took an interest in Monsieur Verite — that's my Kamera-slash-assistant — and even made a few improvements to my lenses. I gotta say, though, my heart was in my mouth watching him completely dismantle Monsieur Verite in a matter of seconds... Amazing he managed to reassemble it just as swiftly. He seems very experienced — I was convinced he must have graduated from the Fontaine Research Institute, but he denied it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "느비예트에 대해…",
-                "Content": "「최고 심판관」을 인터뷰하려면 미리 인터뷰 내용을 정하고 원고를 멜모니아궁 관련 부서에 보내 심사를 받아야 해. 그리고 심사를 통과한 내용으로만 인터뷰를 진행할 수 있지… 인터뷰 사고를 방지하기 위해서긴한데, 과정이 너무 복잡해서 생각만 해도 벌써 힘이 빠진다니깐",
+                "Title": "About Neuvillette",
+                "Content": "If you want to interview the Iudex, you have to provide all the interview questions in advance and get them reviewed by the relevant department at the Palais Mermonia, who decide which questions to approve and which ones you're not allowed to ask... It's their way of making sure the interview goes off without a hitch. It's such a rigmarole. I'm losing the will to live just talking about it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "푸리나에 대해…",
-                "Content": "물의 신 푸리나 님은 언행이 정말 매력적이셔. 정말이지 타고난 슈퍼스타라니까. 전에 외프라지 씨가 그분을 인터뷰할 기자를 지정했는데, 그는 얼마 지나지 않아 사임했어.<br>사임한 이유는… 사진을 찍을 때마다 푸리나 님이 만족하실 때까지 다시 찍어야 했기 때문이래. 한번은 같은 포즈를 127번이나 다시 찍었다는 소문도 있어",
+                "Title": "About Furina",
+                "Content": "Lady Furina has a very captivating presence. She was born to be a star. Euphrasie once assigned a journalist to shadow her, but he quit not long into the assignment... From what I've heard, the reason he left was that Furina insisted on seeing every photo he took of her right away, and she'd make him redo it if she wasn't happy with how it turned out. Apparently, she was so picky that the poor guy once had to take 127 shots of her in the same pose before she was content...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "샤를로트에 대해 알기 · 첫 번째",
-                "Content": "「진실」 추구에는 리스크가 잇따르는 걸 난 잘 알고 있어. 하지만 「독점 진실」은 「특종」을 의미하기 때문에 절대 놓치지 않을 거야… 크흠! 내 말은… 기자의 책임을 이행할 기회를 절대 놓치지 않겠다는 뜻이야. 난 가장 흥미롭고 힘 있으며 진실된 특종을 모든 사람들에게 선사하고 싶어!",
+                "Title": "More About Charlotte: I",
+                "Content": "I'm well aware that following the truth wherever it leads is risky business. But buried truths make exclusive news, so good luck trying to keep secrets from me when we need a good story... telling journalist like me in this world with a strong sense of journalistic integrity! Ahem! I make it my goal to provide the public with only the best exclusive news, through powerful, engaging, and honest reporting!",
                 "Tips": []
             },
             {
-                "Title": "샤를로트에 대해 알기 · 두 번째",
-                "Content": "막 기자가 되었을 때 보도 작성에 대해 아는 게 없어서 다른 보도를 읽으면서 공부했어. 《스팀버드》 외에도 소량으로 발행하는 개인 간행물, 예를 들면 폰타인 연예인 가십을 보도하는 《엿보기 신문》이나 엔터테인먼트와 시합을 보도하는 《레저 주간》, 미식을 평론하는 《주방장》, 헛소문이나 퍼뜨리는 《경이로움!》 등등이 있었지.<br>이 신문들을 보고 나서 난… 음, 다양한 글쓰기 스타일을 익혔어",
+                "Title": "More About Charlotte: II",
+                "Content": "When I first started working as a journalist, I didn't know anything about how to write the news, so I had to figure it all out for myself by reading articles by other people. As well as The Steambird, I also looked at some other independent publications out there, which tend to be more specialized. For example, there's \"The Observer\" for celebrity gossip, \"Leisure Weekly,\" which focuses on competitive sport and other entertainment news, \"Top Chef\" for those who like to read... all the food critiques in one place, and \"Bedazzled!\" which is just sort of a glorified rumor and speculation mill. I learned a whole lot from reading all those papers. Or... Well, I at least learned how to master a bunch of different writing styles.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "샤를로트에 대해 알기 · 세 번째",
-                "Content": "난 진실을 밝히기 위해 부랑자인 척하고 불량 식료품상 주방에 잠입한 적이 있어. 6개월 동안 잡일을 하면서 수집한 자료로 녀석들이 저지른 짓을 신문에 폭로했지.<br>반응은 뜨거웠고 불량 식료품상도 처벌됐지만, 바로 녀석들의 보복이 들어온 거야. 집에 돌아갈 때마다 협박 편지가 침대맡에 놓여 있었고 신문사 입구에는 늘 진흙이 뿌려져 있었어…<br>그래서 신문사는 경찰에 신고했고, 난 몬드로 파견되어 「일곱 성인의 소환」을 보도하게 됐어. 한참 후에야 폰타인으로 돌아올 수 있었지.<br>이런 일들이 여러 번 있었는데 외프라지 씨는 그때마다 어떻게 해결했는지 모르겠네…",
+                "Title": "More About Charlotte: III",
+                "Content": "I once spent six months working undercover for an exposé piece about a merchant who was selling shoddy food products. I disguised myself as a vagrant, infiltrated the back kitchen, took a job as a kitchen hand, and stuck around until I'd gathered enough solid evidence about their misdeeds. Then, I put it all in an article and had it published in the paper. The backlash was intense. They were punished for their crimes, sure, but that didn't stop them from launching a vicious campaign of vengeance against me almost immediately. I was coming home to threat letters sitting on my bedside table on a daily basis, and we'd also find mud slung on the front door to our office... The Steambird quickly filed a report to the Gardes, and I was sent to Mondstadt to report on Genius Invokation TCG. It took a while before I could safely return to Fontaine. These kind of things happen all the time. I honestly don't know Euphrasie deals with it...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "샤를로트에 대해 알기 · 네 번째",
-                "Content": "어린 시절부터 호기심이 왕성했던 난, 기자가 되기 전부터 모든 사물과 사건에는 비밀이 숨겨져 있다고 생각했어.<br>나에게 이 세상은 거대한 보물섬과도 같았고, 그속엔 사람들이 알지 못하는 수많은 이야기가 숨겨져 있다고 생각했거든. 그래서 수상한 사물을 볼 때마다 사진을 찍어 앨범에 수록했어.<br>이 사진들은 나만의 「보물지도」야… 난 온갖 방법을 동원해서 사진 속에 숨겨진 「진실」을 해석해 왔어",
+                "Title": "More About Charlotte: IV",
+                "Content": "I've always been a very curious person. Even as a kid, long before I ever thought about going into journalism, I was always convinced that secrets and mysteries were lurking in every corner... To me, the world is a giant hoard of hidden treasure, with countless stories waiting to be uncovered. Every time I see something where I think a secret might be hiding, I snap a photo with my Kamera and add it to my collection. These photos are like my own personal treasure map... and I'm constantly going back to them, trying new ways to decipher them and expose the truth.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "샤를로트에 대해 알기 · 다섯 번째",
-                "Content": "난 「진실」이 얼마나 가치가 있는지, 무엇을 의미하는지, 또는 어떤 일과 관련이 있는지 신경 쓰지 않아… 단지 그것들을 밝혀내고 싶을 뿐이야. 모험가로 빗대자면, 난… 보물찾기 과정을 즐기는 사람이라고 볼 수 있어. 보물은 그리 중요하게 생각하지 않지.<br>난 진실을 탐구하는 과정에서 수많은 사람들을 사귀었어. 폰타인 친구들, 나한테 기자의 재능이 있다고 알려준 외프라지 씨, 그리고 나와 함께 「진실」을 탐구하는 너까지. 모두의 도움이 없었다면 난 그저 이곳저곳 돌아다니며 사진을 찍는 말괄량이 소녀였을 거야.<br>아무튼… 네 「특별 인터뷰」를 받게 돼서 정말 즐거웠어",
+                "Title": "More About Charlotte: V",
+                "Content": "I don't really care whether these hidden truths are significant, what they mean, or what the wider ramifications are... I just want to bring them into the light of day. To put it in adventurer terms, I guess for me... it's all about the thrill of the chase, and not the treasure at the end. I've also met a lot of people along the way: all my Fontaine friends, Euphrasie, who believes I was born to be a journalist, and people like you, who join me in the search for the truth. Without everyone's help, I'd probably still be that nosy kid who runs around furiously snapping photos like a lunatic... Anywho... It's not often that I get to be the interviewee, but... this has been a real pleasure.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "샤를로트의 취미…",
-                "Content": "내 취미는 사진기 렌즈 수집이야. 어떤 렌즈는 줌인 성능이 뛰어나고, 어떤 렌즈는 넓은 시야를 가지고 있지. 맞다, 사진을 찍으면 특수효과가 나타나는 렌즈도 있어. 이 렌즈를 봐, 이걸로 사람을 찍으면 얼굴이 통통하게 나오거든… 자! 한 장 찍어줄게, 페이몬도 같이 찍자!",
+                "Title": "Charlotte's Hobbies",
+                "Content": "I love collecting different Kamera lenses. They all have different strengths — some might have an incredible range of focal lengths, others might have a really wide field of view. Oh, and there's also more novelty ones that can apply special effects to the image. Take this one, for example — when you take a portrait photo with this, it turns their face all chubby... C'mon, I'll take one of you! And you, Paimon!",
                 "Tips": []
             },
             {
-                "Title": "샤를로트의 고민…",
-                "Content": "가끔은 내가 너무… 집요하게 질문해서, 어떤 사람들은 나에 대한 인상이 좋지 않나 봐. 매번 인터뷰하러 갈 때마다 날 피하는 거 같아… 후, 하지만 일부 인터뷰 대상에게는 집요하게 물어볼 수밖에 없단 말이야…",
+                "Title": "Charlotte's Troubles",
+                "Content": "I've ended up with a less-than-favorable reputation in some people's eyes — I think it's because I can sometimes be a little bit, um... intense in interviews. Now, whenever I show up to interview someone, they're always really wary of me... *sigh* But in my defense, with some people, you really have to put the pressure on or they won't open up...",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "헤헤, 난 달콤한 음식이 제일 좋아. 주식을 아무리 많이 먹어도 디저트는 먹을 수 있어. 어머니께서 말씀하셨지… 디저트 배는 따로 있다고 말이야",
+                "Title": "Favorite Food",
+                "Content": "Hehe, sweet things are my weakness. However big the main meal, I can always manage a dessert or several. Or as my mother puts it... There's always a special place reserved in my stomach for dessert!",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "난 매운 음식은 못 먹어. 위 속에 매운맛을 탐지하는 엄~청 민감한 장치가 있는지, 조금만 먹어도 배탈이 나거든… 그것도 하루 종일 말이야, 흑…",
+                "Title": "Least Favorite Food",
+                "Content": "Spicy food doesn't agree with me at all. It's like my stomach is fitted with a super-sensitive spice detector or something, 'cause even the mildest hint of chili will set it off. One small bite and the stomachache begins... and it always lasts for like an entire day, ugh...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "솜씨가 정말 훌륭하네! 요리 칼럼을 써볼 생각 없어? 내가 지면 배치도 다 생각해 뒀다구",
+                "Title": "Receiving a Gift: I",
+                "Content": "You're a good chef! Any interest in starting a culinary column in our paper? I know just how we could slot you in.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "맛있다! 시간 나면… 요리 좀 가르쳐 줄래?",
+                "Title": "Receiving a Gift: II",
+                "Content": "Hey, not bad... Would you mind teaching me to make this some time?",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "휴… 이 요리의 맛과… 용케 이 요리를 맛본 나도… 충분히 신문에 실릴만하겠네…",
+                "Title": "Receiving a Gift: III",
+                "Content": "Whewee... This is uh, a juicy news story... with a gut-wrenching conclusion...",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "생일 축하해! 오늘 자 《스팀버드》 혹시 읽어봤어? 너에게 보낸 축전이 거기에 실렸거든… 어, 안 샀다고? 괜찮아, 내가 신문사에서 나오는 길에 하나 가지고 왔거든. 이것 좀 봐, 여기야, 내가 따낼 수 있는 최고의 지면에 실어 놨다구",
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Did you read today's Steambird yet? I put a birthday greeting in there for you, hehe... Wait, you still haven't bought a copy? No problem, I picked one up before leaving the office. Look — here it is! I fought pretty hard to get it on this page.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "정말 기묘한 느낌이네. 기록해 둬야겠어…",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "What a strange and wonderful feeling... I've gotta write this down for my records.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "이게 정말 성장에 도움이 된다고? 들어보기만 했지 직접 체험하게 될 줄은 몰랐네",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "So this stuff really does boost people's strength, huh? I thought it was all rumors, but now here I am, experiencing it for myself...",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "이런 방식으로 다른 사람을 도와준 적 있어? 그때는 재료가 다르지 않았고? 그리고… 아, 미안, 또 직업병이 도졌네",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Have you done this for other people in the past, too? Were the materials you used different, and if so, how? Also, I'm wondering... Uh, sorry. Force of habit.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "와! 두뇌 회전이 빨라지고 온몸에서 힘이 느껴져… 더 많은 특종을 찾을 수 있을 거 같아! 하지만 그 전에, 이 아름다운 순간을 기념하기 위해 같이 사진을 찍자",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Holy smokes! My mind can think faster, my body has more energy... There's not a news story out there that can escape me now! But first things first — let's take a photo to commemorate this beautiful moment.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "여길 봐!",
+                "Title": "Elemental Skill: I",
+                "Content": "Say cheese!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "치즈~",
+                "Title": "Elemental Skill: II",
+                "Content": "Smile!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "멋진 포즈 부탁해!",
+                "Title": "Elemental Skill: III",
+                "Content": "Hold that pose!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "진실을 위하여!",
+                "Title": "Elemental Burst: I",
+                "Content": "Truth bomb!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "특종이야!",
+                "Title": "Elemental Burst: II",
+                "Content": "Breaking news!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "샤를로트가 전해드립니다!",
+                "Title": "Elemental Burst: III",
+                "Content": "Hard-hitting exclusive!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "오! 괜찮아 보이네",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Ooh! This looks alright.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "누가 상자를 여기에 뒀는지 한번 인터뷰해 보고 싶네",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I wish I could interview whoever left this stuff here.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "이 물건은 분실물 리스트에 없겠지?",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I doubt anyone's still looking for these...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "나, 난 더 기록할 수 있어…",
+                "Title": "Low HP: I",
+                "Content": "I'm getting this all on Kamera...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "보도해야 할 기사가 있다고!",
+                "Title": "Low HP: II",
+                "Content": "There's still news to report!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "사진기는 아직 멀쩡해!",
+                "Title": "Low HP: III",
+                "Content": "My Kamera's still working!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "조심해!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Careful!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "이봐! 부고를 내고 싶진 않다고!",
+                "Title": "Ally at Low HP: II",
+                "Content": "I'm not writing your obituary!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "보도를… 신문사로 가져다줘…",
+                "Title": "Fallen: I",
+                "Content": "Take these photos to The Steambird...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "적어도… 기록은 남겼으니…",
+                "Title": "Fallen: II",
+                "Content": "At least I documented everything...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "기사 제목을… 못 정했는데…",
+                "Title": "Fallen: III",
+                "Content": "Headline... Still needs a headline...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "실례잖아",
+                "Title": "Light Hit Taken: I",
+                "Content": "How rude!",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "아, 내 사진기!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "My Kamera!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "취재를 시작하자!",
+                "Title": "Joining Party: I",
+                "Content": "Let's get this interview started!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "기삿거리 없어?",
+                "Title": "Joining Party: II",
+                "Content": "What's the news?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "현장에 다가갈수록 보도는 진실에 더 가까워지지",
+                "Title": "Joining Party: III",
+                "Content": "Nearer to the action is closer to the truth!",
                 "Tips": []
             }
         ]
@@ -454,8 +454,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "「렌즈에 담긴 세상」",
-                "Desc": "샤를로트의 코스튬. 「만약 보도가 사실이 아니라면, 네가 그만큼 가까이 가지 못했단 뜻이야」 샤를로트가 보도 업무에 대한 얘기를 할 때 자주 하는 말이다. 때론 「물론 네가 쓰는 렌즈가 별로인 걸 수도 있어」라는 말을 덧붙일 때도 있다",
+                "Name": "\"All Is Overt Through My Lens\"",
+                "Desc": "Charlotte's outfit. \"If your reporting isn't real enough, it's because you're not close enough.\" Charlotte often has this to say about journalism. Sometimes, however, she adds: \"But of course, maybe it's that the lens you're using just isn't that great.\"",
                 "Icon": "",
                 "Quality": 0
             }
@@ -463,9 +463,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108612,
             "JD": 108526,
-            "Name": "<b>독점 정보·미식 칼럼</b>",
-            "Eff": "스태미나를 130pt 회복한다",
-            "Desc": "샤를로트의 특제 요리. 샤를로트가 특종을 좇을 때 가지고 다니며 먹는 간식이다. 물고기 튀김을 씹을 때 나는 바삭 소리와 주위를 둘러보며 껑충껑충 뛰는 그녀의 발걸음이 점점 겹쳐지며 하모니를 이룬다…. 비록 뉴스 원고는 아직 완성되지 않았지만 마음속 기쁨과 만족은 이미 가장 높은 곳에 도달했다",
+            "Name": "<b></b>",
+            "Eff": "Restores 130 Stamina.",
+            "Desc": "Charlotte's specialty. A snack that she stuffed in your hands while you accompany her on a relentless pursuit of exclusive scoops. You glance at her skipping beside you, and the excited rhythm of her steps slowly overlaps with the crackling of crispy fried fish fillets in your mouth... Though this latest news has yet to be turned into a finished story, the joy and contentment in your heart has already reached its peak.",
             "Recipe": {
                 "100084": 3,
                 "100080": 3,
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>샤를로트·독점 보도</b>",
-            "Desc": "명함 스킨.<br>「1. 독점 보도 기사를 썼다. 분명 화젯거리가 될 거야! 2. 신문사에서 상황이 심상치 않다며 공개 보도로 전환한다는 말을 전했다…. 3. 공개 보도 기사를 작성한 사람이 내일 피고인 자격으로 에피클레스 오페라 하우스에 출두한다고 한다. 흐름이 다시 내게로 왔어!」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"One, I've written an exclusive, and it's going to generate a lot of buzz for sure! Two, the newspaper said the situation is developing too slowly, so they're changing to a press release instead... Three, the person writing the press release will be in the Opera Epiclese as the defendant tomorrow, so they've decided to run my piece after all!\"",
             "Pic": "UI_NameCardPic_Charlotte_P"
         }
     }

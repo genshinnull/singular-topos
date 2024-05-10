@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 神代の射術",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大6段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、天地の風を矢先に凝集させ、風の力に満ちた矢で敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Divine Marksmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, favorable winds will accumulate on the arrowhead. A fully charged wind arrow will deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "20.382%+20.382%",
                                     "22.041%+22.041%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "44.376%",
                                     "47.988%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "52.374%",
                                     "56.637%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "26.058%+26.058%",
                                     "28.179%+28.179%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "50.654%",
                                     "54.777%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6段ダメージ",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "70.95%",
                                     "76.725%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "狙い撃ち",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "フルチャージ狙い撃ち",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "高天の歌",
-                        "Desc": "詩を奏でる風を呼び、塵泥の中を歩くものを高空まで届ける。<br><br><color style='color:#FFD780;'>一回押し</color><br>目標の足もとに風域を召喚し、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、敵をノックバックする。<br><br><color style='color:#FFD780;'>長押し</color><br>自身を中心に更に大きい風域を召喚し、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、敵をノックバックする。<br>長押しで発動した後、ウェンティは風に乗り空中へ飛ぶ。<br>高天の歌にノックバックされた敵はゆっくりと落下する。<br><br><i>人と神がまだ共に大地にいた時代、無数の歌が四方の空に伝わっていた。それらはすでに忘れ去られた曲である。</i>",
+                        "Name": "Skyward Sonnet",
+                        "Desc": "O wind upon which all hymns and songs fly, bear these earth-walkers up into the sky!<br><br><color style='color:#FFD780;'>Press</color><br>Summons a Wind Domain at the opponent's location, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> and launching opponents into the air.<br><br><color style='color:#FFD780;'>Hold</color><br>Summons an even larger Wind Domain with Venti as the epicenter, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> and launching affected opponents into the air.<br>After unleashing the Hold version of this ability, Venti rides the wind into the air.<br><br>Opponents hit by Skyward Sonnet will fall to the ground slowly.<br><br><i>In the days when gods and men walked the earth together, the heavens were filled with countless songs. This melody has long since been forgotten.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Venti_01",
                         "ParamDesc": [
                             {
-                                "Desc": "一回押しダメージ",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "276.0%",
                                     "296.7%",
@@ -251,27 +251,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "一回押しクールタイム",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "長押しダメージ",
+                                "Desc": "Hold DMG",
                                 "ParamLevelList": [
                                     "380.0%",
                                     "408.5%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "長押しクールタイム",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "風神の詩",
-                        "Desc": "千の風を集めた矢を放ち、前方に巨大な暴風の目を作る。爆風は敵を巻き込み、<color style='color:#80FFD7;'>風元素ダメージ</color>を持続的に与える。<br><br><color style='color:#FFD780;'>元素変化</color><br>暴風の目がスキル継続中に<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>に接触すると、接触した元素の属性を獲得し、該当元素の付加ダメージを追加で与える。<br>元素変化はスキル継続中に1回のみ発生する。<br><br><i>風の神を讃頌する詩の多くはすでに散逸した。その中でこの詩は、彼と風の力を物語っている。</i>",
+                        "Name": "Wind's Grand Ode",
+                        "Desc": "Fires off an arrow made of countless coalesced winds, creating a huge Stormeye that sucks in opponents and deals continuous <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If the Stormeye comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>Many hymns written in praise of the Anemo Archon have been lost to time. This one sings of his mastery over the wind.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Venti_01",
                         "ParamDesc": [
                             {
-                                "Desc": "継続ダメージ",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "37.6%",
                                     "40.42%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "付加元素ダメージ",
+                                "Desc": "Additional Elemental DMG",
                                 "ParamLevelList": [
                                     "18.8%",
                                     "20.21%",
@@ -360,47 +360,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "余風の抱擁",
-                        "Desc": "<color style='color:#FFD780;'>高天の歌</color>を長押しした後、上昇気流が発生する、継続時間20秒。",
+                        "Name": "Embrace of Winds",
+                        "Desc": "Holding <color style='color:#FFD780;'>Skyward Sonnet</color> creates an upcurrent that lasts for 20s.",
                         "Icon": "UI_Talent_S_Venti_05"
                     },
                     {
-                        "Name": "暴風の目",
-                        "Desc": "<color style='color:#FFD780;'>風神の詩</color>効果終了後、ウェンティの元素エネルギーを15回復する。<br>元素変化があった場合、該当元素のチームメンバーの元素エネルギーを15回復する。",
+                        "Name": "Stormeye",
+                        "Desc": "Regenerates 15 Energy for Venti after the effects of <color style='color:#FFD780;'>Wind's Grand Ode</color> end.<br>If an Elemental Absorption occurred, this also restores 15 Energy to all characters of that corresponding element in the party.",
                         "Icon": "UI_Talent_S_Venti_06"
                     },
                     {
-                        "Name": "恒風と共に",
-                        "Desc": "チーム内の自身のキャラクター全員が滑翔に消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Windrider",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "矢先の蒼風",
-                        "Desc": "<color style='color:#FFD780;'>狙い撃ち</color>する時、分裂した矢を追加で2本放つ。それぞれ元の矢の33%のダメージを与える。",
+                        "Name": "Splitting Gales",
+                        "Desc": "Fires 2 additional arrows per <color style='color:#FFD780;'>Aimed Shot</color>, each dealing 33% of the original arrow's DMG.",
                         "Icon": "UI_Talent_S_Venti_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "恋い焦がれるそよ風",
-                        "Desc": "<color style='color:#FFD780;'>高天の歌</color>発動後、敵の<color style='color:#80FFD7;'>風元素耐性</color>と物理耐性-12%、継続時間10秒。<br><color style='color:#FFD780;'>高天の歌</color>によってノックバックされた敵が着地するまで、<color style='color:#80FFD7;'>風元素耐性</color>と物理耐性が更に-12%。",
+                        "Name": "Breeze of Reminiscence",
+                        "Desc": "<color style='color:#FFD780;'>Skyward Sonnet</color> decreases opponents' <color style='color:#80FFD7;'>Anemo RES</color> and Physical RES by 12% for 10s.<br>Opponents launched by <color style='color:#FFD780;'>Skyward Sonnet</color> suffer an additional 12% <color style='color:#80FFD7;'>Anemo RES</color> and Physical RES decrease while airborne.",
                         "Icon": "UI_Talent_S_Venti_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "千の風の詩",
-                        "Desc": "<color style='color:#FFD780;'>風神の詩</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Ode to Thousand Winds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wind's Grand Ode</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Venti_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "自由の凛風",
-                        "Desc": "ウェンティが元素オーブまたは元素粒子を獲得した時、<color style='color:#80FFD7;'>風元素ダメージ</color>+25%、継続時間10秒。",
+                        "Name": "Hurricane of Freedom",
+                        "Desc": "When Venti picks up an Elemental Orb or Particle, he receives a 25% <color style='color:#80FFD7;'>Anemo DMG Bonus</color> for 10s.",
                         "Icon": "UI_Talent_S_Venti_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "高天の協奏",
-                        "Desc": "<color style='color:#FFD780;'>高天の歌</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Concerto dal Cielo",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Skyward Sonnet</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Venti_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "抗争の暴風",
-                        "Desc": "<color style='color:#FFD780;'>風神の詩</color>のダメージを受けた敵の<color style='color:#80FFD7;'>風元素耐性</color>-20%。<br>元素変化があった場合、変化した元素の耐性も-20%。",
+                        "Name": "Storm of Defiance",
+                        "Desc": "Targets who take DMG from <color style='color:#FFD780;'>Wind's Grand Ode</color> have their <color style='color:#80FFD7;'>Anemo RES</color> decreased by 20%.<br>If an Elemental Absorption occurred, then their RES towards the corresponding Element is also decreased by 20%.",
                         "Icon": "UI_Talent_S_Venti_04"
                     }
                 ]

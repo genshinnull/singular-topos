@@ -4,501 +4,501 @@ var _AvatarFetterConfig_ = {
     "25": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Все торговцы Ли Юэ знакомы с молодым господином Син Цю из торговой гильдии «Фэйюнь».<br>Окружающие видят в нём доброго и воспитанного юношу, стремящегося к познаниям.<br>Будучи вторым сыном в семье, Син Цю не придётся взваливать на себя бремя ведения дел гильдии, однако пока дети других торговцев тратят деньги своих отцов, Син Цю занимается учёбой и слушает своих учителей.<br>Старший брат Син Цю, получивший экономическое образование от своего отца, также считает, что его младший брат будет полезным в будущем.<br>Но заканчивая читать учебники по коммерции и философии, он вырезал страницы и тайком носил в этих книгах романы о боевых искусствах.<br>Син Цю зачастую пропадал часами. Когда его спрашивали, где он был, он отвечал: «Я всего лишь хочу минуточку одиночества».",
+                "Title": "Character Details",
+                "Content": "Every merchant in Liyue Harbor knows of Xingqiu from the Feiyun Commerce Guild.<br>All see him as a kind and well-mannered young man who is an excellent student, a top talent in every sense.<br>As the second-born son of the family, Xingqiu is not required to shoulder the burden of managing the Guild's affairs. However, Xingqiu possesses a unique scholarly talent among his peers — that is, the offspring of Liyue's wealthiest merchants — and was often praised by his tutors as a young student.<br>Xingqiu's elder brother, while learning the family business from their father, firmly believed that Xingqiu would become a great asset to the business one day.<br>However, little did he know that Xingqiu, after finishing the dauntingly thick volumes on commerce and philosophy, would hollow them out and sneak martial art novels into them, which he read incessantly thereafter.<br>Sometimes, Xingqiu suddenly disappears for hours at a time with no explanation. When asked why, he simply replies: \"A moment of solitude.\"",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Для Син Цю «минуточка одиночества» означала совсем не то, что для других людей.<br>Он мог, к примеру, сходить в книжный магазин «Ваньвэнь» за новым романом или пойти в чайный дом «Хэюй» попробовать новые рецепты Юнь Цзинь.<br>Но также «минуточка одиночества» могла означать время, когда Син Цю становился «воином справедливости».<br>Обязанности «воина» заключались в том, чтобы сражаться с бандитами на дороге, отгонять монстров от города и помогать детишкам снимать воздушных змеев с деревьев.<br>Как герои в его романах, помогая другим, Син Цю скрывает своё лицо, но и не боится использовать своё положение в торговой гильдии, если другого выхода из ситуации нет.",
+                "Title": "Character Story 1",
+                "Content": "To Xingqiu, \"a moment of solitude\" can mean all sorts of things.<br>Examples include visiting Wanwen Bookhouse to peruse the latest novels and going to Heyu Tea House to sample Yun Jin's latest drink.<br>Sometimes, it means that he is off to fight for justice in the name of chivalry.<br>Defeating bandits on the road, driving away monsters, helping distressed children by fetching their kites from the tree tops... there are all manner of responsibilities that fall into the category of chivalry.<br>Inspired by tropes from his beloved martial arts novels — such as the king who wears a disguise and mingles with the common folk — Xingqiu does not hesitate to leverage the power of the Feiyun Commerce Guild to resolve more complex issues when violence isn't the answer.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Однажды, когда Син Цю не было дома, к нему в комнату зашёл брат. Когда Син Цю вернулся, у них состоялся серьёзный разговор в коридоре.<br>«В твоей комнате полный бардак, мне пришлось за тобой прибраться. Послушай, и ты, и я вместе ответственны за репутацию нашей гильдии, и мы должны подойти к своим обязанностям со всей ответственностью. Если ты не можешь навести порядок в своей комнате, то как ты изменишь мир? Адепты как-то сказали...»<br>После получасовой поучительной лекции брат наконец отпустил Син Цю, но уходя он добавил:<br>«Когда мне нужно будет зайти в твою комнату в следующий раз, я тебя предупрежу... Также скажу служанкам делать то же самое».<br>Син Цю не понял, о чём говорит его брат, который подумал про себя:<br>«Я не стану проверять, какие книги он прячет под кроватью. Син Цю уже совсем взрослый, не хочу, чтобы он думал, что я без конца его поучаю. Может, он просто так становится юношей?»<br>В итоге даже сам Син Цю был удивлён тем, сколько романов о боевых искусствах он прятал под своей кроватью. Он был готов к тому, что горничные станут смотреть на него косо, но оказалось, что ни одна из них не убиралась достаточно тщательно, чтобы увидеть его секрет.",
+                "Title": "Character Story 2",
+                "Content": "One day, Xingqiu's older brother came looking for him, only to find he wasn't around. When Xingqiu later returned, he came across his brother in the hallway.<br>\"Your room was a mess, so I cleaned it up. Listen, both you and I are responsible for the reputation of Feiyun Commerce Guild. We have to act the part. If you can't clean up a room, how will you clean up the world? An adeptus once said...\"<br>After half an hour of lecturing, Xingqiu was finally let go, but his brother said something strange at the end:<br>\"I'll not enter your room without permission next time... I'll make sure the maids do the same.\"<br>Xingqiu had no idea what he was talking about. However, as his brother turned away, with a despondent look upon his face, he muttered to himself:<br>\"Those books under his bed... No. No, I shouldn't go looking at what kind of books they are... Xingqiu is growing up after all... Don't want to be lecturing him all the time... Puberty perhaps?\"<br>Afterwards, even Xingqiu found it odd. Expecting that one of the maids would have something to say about the stash of martial arts novels under his bed, he had long since prepared his response, but in the end, no one ever bothered to check his room again.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "Чтобы Син Цю не сидел целыми днями в книжном магазине, его отец записал его в школу боевых искусств Гухуа. Но вскоре Син Цю обнаружил, что школа Гухуа оказалась в полном упадке. В ней не только не оказалось сносных учителей, но и то роскошное додзё, в котором проходила церемония посвящения, было коварным прикрытием. Отец знал об этом и в своё оправдание говорил, что он хотел бы, чтобы увлечение Син Цю боевыми искусствами было мимолётным развлечением. Он и подумать не мог, что умный и начитанный Син Цю добьётся таких успехов в стиле Гухуа. Благодаря глубоким познаниям в древности и литературе, Син Цю удалось вернуть школу Гухуа к её былому величию. Поначалу же Син Цю был разочарован школой, но он внезапно отыскал вдохновение в прикладных «трюках» этой школы, таких как известковый порошок, дымящийся песок, бумажная рыба, глотание мечей и дыхание огнём... Обилие этих трюков ослепило Син Цю, он тут же решил выучить их все, сколько бы времени у него на это ни ушло. Он знал, что всё это обязательно пригодится ему в его «другой» героической жизни.",
+                "Title": "Character Story 3",
+                "Content": "To keep Xingqiu from spending his whole day at Wanwen Bookhouse in Feiyun Slope, his father agreed to let him learn martial arts from the Guhua Clan. Much to his dismay, Xingqiu quickly discovered that Guhua was a dying art that had been in constant decline for years. There was no proper tuition and it turned out the luxury dojo he had signed up in didn't even belong to the clan — they had just rented it temporarily to keep up appearances.<br>Xingqiu's father was, of course, fully aware of this state of affairs in advance. To him, the whole thing was just for fun. He thought Xingqiu would be content to learn a spot of bladework for show, not for serious self-defense.<br>He hadn't counted on the prodigiously intelligent and extremely well-read Xingqiu being as outstanding a talent in Guhua as he was in every other discipline he had turned his hand to. A combination of his own intuition and extensive knowledge of ancient literature meant he was able to completely revitalize the dead art.<br>Xingqiu was disappointed by Guhua's martial arts program at the beginning, but he found the other tricks they taught to be exactly what he had hoped for.<br>Quicklime, smoking sand, paper fish, sword-swallowing, fire-breathing... Xingqiu was spoilt for choice.<br>He decided on the spot that he would learn them all, no matter how long it would take him. He reasoned that they would be useful to have in his repertoire during his future exploits as a chivalrous hero.",
                 "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Мечник, который любит читать»"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             },
             {
-                "Title": "История персонажа 4",
-                "Content": "Син Цю является довольно двуликим мастером меча. Перед незнакомыми людьми он обычно ведёт себя тихо и робко, но со своими близкими и друзьями он тот ещё экстраверт, да к тому же и ужасный ворчун (но не такой ворчун, как его брат).<br>Бывает, что он даже показывает свою озорную сторону. Жертвой его игр обычно становится некто по имени Чун Юнь, которого можно найти на лесных тропинках у Ли Юэ.<br>«Чун Юнь... Я нашёл дом с привидениями, в котором ты сможешь потренироваться!»<br>«Чун Юнь... Я честно не расставил там ловушек... Что? Там нет привидений? Что ж... Откуда мне было знать?»<br>«Чун Юнь... Не смотри так на меня. Ты уже поранился. Лучше просто лежи спокойно и не шевелись...»<br>«Чун Юнь... У нас есть одна служанка, которая училась массажу в доме знатного человека из Сумеру. Я попрошу, чтобы она осмотрела твои раны... За это ты теперь у меня в долгу...»",
+                "Title": "Character Story 4",
+                "Content": "There are two sides to the swashbuckling Xingqiu's personality. While quiet and unassuming in front of strangers, he is gregarious and chatty in the company of close friends and family. Though more restrained than his elder brother, he even has a playful and mischievous side.<br>The one who usually bears the brunt of his bizarre sense of humor is someone named Chongyun, an exorcist usually found on one of the forest trails around Liyue.<br>\"Chongyun... I found a haunted house for you to practice in...\"<br>\"Chongyun, you have to believe me... It wasn't me who laid the traps inside that haunted house— What? It's not haunted? Well... I, uh, couldn't have known that, could I?\"<br>\"Chongyun... Don't glare at me like that... Look, you're injured. You'd better just lie there and get some rest.\"<br>\"Tell you what, Chongyun, we have a maid who learned the art of essential oil therapy in a nobleman's house in Sumeru... How about I ask her to tend to your wounds? You owe me for this, though...\"",
                 "Tips": [
-                    "Уровень дружбы 5",
-                    "Завершите главу «Мечник, который любит читать»"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             },
             {
-                "Title": "История персонажа 5",
-                "Content": "Что делает обычного человека героем? У разных людей на этот счёт разные мнения.<br>Героем может быть тот, кто умеет отличать добро от зла, и действует в соответствии со своим чувством справедливости.<br>Однако для Син Цю это просто означает быть хорошим и делать добро людям.<br>Он родился в семье богатейшего торговца Ли Юэ, и ему было суждено плыть на волнах коммерции.<br>Жизнь борца за справедливость и геройские поступки с возрастом отдалялись от него.<br>Однако получив Глаз Бога, Син Цю мог наконец совершать подвиги, о которых в детстве так мечтал.<br>Конечно, он не может просто так отказаться от своих обязанностей в гильдии, но работа героем на полставки всегда приносила ему удовольствие.<br>Улыбку на его лице могли стереть только люди, с цинизмом говорящие, что герой - это всего лишь статус, личная выгода и тайные сделки...<br>Таких людей Син Цю записывал в свой чёрный список - список людей, которых он ненавидел больше, чем морковь.",
+                "Title": "Character Story 5",
+                "Content": "The notion of chivalry means different things to different people.<br>Chivalry means listening to your conscience calling you to action when you see an injustice, right? Or is chivalry simply about knowing right from wrong? No, that's not enough — it must have something to do with being a righteous person...<br>To Xingqiu, chivalry simply means: be good, and do good.<br>As a son of a wealthy merchant in Liyue Harbor, he was born to ride the waves in the world of trade. Notions of chivalry should have gradually left him as he grew up.<br>However, obtaining a Vision changed everything — it meant he was finally able to accomplish those legendary deeds he could only dream of as a child.<br>Of course, there is no way he can completely divest himself of his duties in the Guild, but so long as he gets to go out and be the hero even occasionally, he is perfectly content with his life.<br>The only thing that can wipe the smile from Xingqiu's face is when cynics question the true motives of chivalrous heroes.<br>Rank, reputation, reward, shadowy deals... Whenever Xingqiu hears people smearing the names of true heroes, the expression on his face may not change, but he will be sure to add that person to the special section of his blacklist reserved for people he despises even more than carrots.",
                 "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Мечник, который любит читать»"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             },
             {
-                "Title": "«Легенда о клинке»",
-                "Content": "Син Цю написал роман о боевых искусствах «Легенда о клинке», взяв за основу собственный опыт, и собирался было опубликовать его в Ли Юэ.<br>К его удивлению местные издательства рукопись отвергли, заявив, что место и время действия романа возмутительны, а сюжет до крайности избит.<br>Син Цю не примирился, и подложил несколько копий в любимый книжный магазин «Ваньвэнь». Роман, однако, и правда никому не понравился, что сильно задело Син Цю.<br>Но он не догадывался, что один странствующий купец купил и привёз одну из копий домой, в Инадзуму, где книгу встретили с восторгом. «Легенда о клинке» вызвала целую волну подражателей, но успех романа не удалось превзойти никому. С тех пор роман стал культовым и занял особое место в литературе Инадзумы.",
+                "Title": "\"A Legend of Sword\"",
+                "Content": "Xingqiu once wrote a martial arts novel named \"A Legend of Sword\" based on his own experiences, intending to publish it in Liyue Harbor.<br>To his surprise, his manuscript was rejected by local publishing houses, who believed that no one would have any interest in a story with \"a setting as wildly unrealistic as the plot is banal.\"<br>Undeterred, Xingqiu had a few copies printed privately, and sneakily placed them on the shelves of Wanwen Bookhouse during one of his many trips there. But just as the publishers had suspected, it failed to garner much interest from readers. This was quite a blow to Xingqiu's confidence.<br>Unbeknownst to him, however, a passing merchant from Inazuma did purchase a copy to bring home, where it received rave reviews. Writers the region over attempted to copy the success of \"A Legend of Sword,\" but none succeeded — it maintains permanent residency in the number one bestseller spot to this day.",
                 "Tips": [
-                    "Уровень дружбы 4"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Глаз Бога",
-                "Content": "Школа боевых искусств Гухуа последние несколько сотен лет находилась в упадке. В славные времена имя школы сталью гремело по землям Ли Юэ. Согласно легенде, у школы существовало три великих тайных искусства: «Путь светлого жала» для владеющих копьём, «Путь лезвия дождя» для избравших меч, и «Путь жнеца жизни» для тех, кто преуспел с обоими видами оружия. Эти техники передавались и оттачивались из поколения в поколение, и со временем достигли вершины. Но сила школы продолжала угасать, и она теряла былое влияние... Три великих искусства - словно запылившееся сокровище, которое ожидало своего наследника. И через множество лет он пришёл в лице Син Цю. Он стал единственным, кто смог постичь «Истину боя» всего лишь за четыре года. Боевое искусство Гухуа рассматривало оружие как продолжение тела бойца, как и многие другие школы Ли Юэ. Но по мнению Син Цю в основе боя с мечом и копьём лежало использование Глаза Бога. Глаз Бога был продолжением тела бойца, в то время как его оружие было продолжением Глаза Бога. Таким образом, как утверждает он, искусство меча и копья являются искусством «глаза». Разгадав эту тайну, Син Цю взмахнул пером и записал Истину боя в стихотворной форме. До слёз потрясённый стихом глава школы воскликнул: «Это не Син Цю нужна школа Гухуа, а школе Гухуа нужен Син Цю!» С тех пор стихотворение хранится в сердце школы в зале Ваншань. Ученикам, и тем более посторонним, читать его запрещается. А вот и сам стих:<br>Искусство Гухуа я изучал, пока секреты его не познал. Сталь Гухуа ржавчиной покрылась, но сегодня знанием умылась.<br>Как лепестки цветов на ветру искрятся мечи, копья подобны пляске огней во мраке ночи.<br>Вам скажут, что меч - продолжение вас. Не правы они. Меч - это блеск глаз.<br>Странник не ведает тяжести пут, клинки его дождь и свет рассекут. Как древний дракон, неуловим, он режет и колет глазом своим.<br>По правде говоря, содержание стиха следовало сделать доступным для всех учеников. Спрятали его ото всех из-за ужасного почерка Син Цю.",
+                "Title": "Vision",
+                "Content": "The martial arts school known as the Guhua Clan has been in decline for several hundred years now. In its heyday, the name of the Clan rang like steel throughout the harbor. It was said that the Clan harbored three great secret arts — the ways of the \"Light Piercer\" for polearms, \"Rain Cutter\" for swords, and \"Life Ender\" for those who excelled in both. The three arts would be refined over the generations, and with time would reach their apex. Yet the Clan's strength would continue to wane, leading to them losing their influence... The three arts became diamonds hidden in the rough, quietly awaiting a successor.<br>After many years, the Guhua Clan would finally get one in Xingqiu. It was he who successfully grasped the ancient \"Martial Principle\" after merely four years of study.<br>The Guhua weapon arts stress using the weapon as an extension of your body, and indeed this is a common idea amongst the various schools of martial arts in Liyue. But the way Xingqiu saw it, the basis of the polearm and sword was the use of a Vision. Martial artists were meant to see a Vision as an extension of themselves, and see their weapon as an extension of the Vision. Hence, he says: the arts of both the polearm and the sword are just the art of the \"eye.\" <br>Having come to this epiphany, Xingqiu took up a quill and penned a verse on the Martial Principle. Reading it, the Guhua head was shaken with tears, declaring that \"it is not Xingqiu who needs the Guhua Clan, but the Guhua Clan that needs Xingqiu.\" Since then, this verse has been sealed up at the Clan headquarters at Wangshan Hall. Disciples are proscribed from reading it, much less outsiders.<br>The verse reads thus:<br>Guhua's arts I have studied long, in its secrets I am trained, now its long-lost depths fall upon me like the coming of blessed rain.<br>The beating heart of Guhua's sword art is as a shower of floating flowers. One amidst may seize a bloom, but those without read only doom.<br>The Guhua lance is a lantern's dance, like flames in night's deep glooming. Like sparks, they scatter with ease in the dark, then join like the daybreak looming.<br>They say the sword is as your arm — I say its glint is the beholder's eye, a light like the bright dawn coming.<br>Those who wander are burdened not. Freely they cut rain, and enlightened they pierce light. Like a snaking dragon, they cannot be subdued. In their right eye the blade, and in the other the spear.<br>This text should have been free for all to read. The only reason why it was sealed is the dreadful handwriting.",
                 "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Мечник, который любит читать»"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Привет...",
-                "Content": "Син Цю к вашим услугам! Хотя я лишь обыкновенный книжный червь, человек маленький и заурядный, я искренне надеюсь, что мне представится шанс сослужить вам хорошую службу. Приятно вновь говорить в таком высокопарном стиле - мне редко удаётся так изъясняться.",
+                "Title": "Hello",
+                "Content": "Xingqiu at your service, my liege! I humbly trust that even one such as I, a mere bookworm, may yet prove to be of some utility under your wise leadership. Nice, I don't often get a chance to speak with such formality. It felt pretty good!",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Безлюдная ночь",
-                "Content": "«Безлюдной ночью, под полною луной герой вошёл в пристанище дракона злого...»",
+                "Title": "Chat: Night of Solitude",
+                "Content": "'Twas on a deserted moonlit night that the hero approached the vile dragon's limpid lair...",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Литература",
-                "Content": "Куда бы я ни шёл, всегда со мной в дорожный плащ завёрнутая книга.",
+                "Title": "Chat: Literature",
+                "Content": "I never embark on a journey without a good book to accompany me.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Отдых",
-                "Content": "Что называется, «Я всего лишь хочу минуточку одиночества...», ха-ха.",
+                "Title": "Chat: Taking a Break",
+                "Content": "Now this is what I call, \"a moment of solitude.\"",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Чтение",
-                "Content": "Так-так... Что же будет, что же будет... Что? «Продолжение следует»?! М-да...",
+                "Title": "Chat: Reading",
+                "Content": "Oh my goodness... Oh my gosh... Wow— Huh? \"All will be revealed in the next volume\"? Aw, drat...",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Новые книги",
-                "Content": "Если я правильно помню, в книжном магазине «Ваньвэнь» сегодня новое поступление... Может, зайдём, посмотрим?",
+                "Title": "Chat: New Books",
+                "Content": "If my calculations are correct, Wanwen Bookhouse is due to receive a batch of new releases today. Might we add a small detour to our adventure?",
                 "Tips": []
             },
             {
-                "Title": "Когда идёт дождь...",
-                "Content": "Следует признать, что шёлковые зонты с вышивкой, которые изготавливает наша семья, не защищают ни от солнца, ни от дождя и годятся только для того, чтобы вешать их на стену.",
+                "Title": "When It Rains",
+                "Content": "My family makes ornate umbrellas that block neither rain nor shine. Their sole purpose is for decoration upon a wall.",
                 "Tips": []
             },
             {
-                "Title": "После дождя...",
-                "Content": "Как хорошо, что дождь закончился. Ещё немного, и все мои книги вымокли бы.",
+                "Title": "After the Rain",
+                "Content": "Good, the rain has stopped. Any longer and my books would have gotten wet.",
                 "Tips": []
             },
             {
-                "Title": "Когда идёт снег...",
-                "Content": "Только в такую погоду я начинаю думать, что дома лучше, чем в книжной лавке. Дома есть уютный камин, а вот в книжном магазине запрещено разводить огонь.",
+                "Title": "When It Snows",
+                "Content": "Only when it snows like this would I prefer to be at home than in a book store. For there is a well-stocked fireplace at home, while there is no fire allowed in book stores.",
                 "Tips": []
             },
             {
-                "Title": "Когда светит солнце...",
-                "Content": "Неплохая погода для тренировки... Но ещё лучше она подходит для чтения. Нет, друг мой, у меня на лице ничего не написано, не надо так смотреть.",
+                "Title": "When the Sun Is Out",
+                "Content": "Great weather for practicing martial arts, but perfect weather for reading. Hey, what's that ridiculous look for? You look as if you're trying to decipher some strange text written on my forehead.",
                 "Tips": []
             },
             {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро! Утренние часы мимолётны и прекрасны. Посвяти же их тому, что любишь.",
+                "Title": "Good Morning",
+                "Content": "Morning! The morn hours are precious. Spend them on that which matters to you.",
                 "Tips": []
             },
             {
-                "Title": "Добрый день...",
-                "Content": "Мне не хочется плотно есть в обед. Предпочитаю сладкую выпечку. Всё равно, пока я обедаю в библиотеке за чтением, ни отец, ни старший брат не знают, что я ем... А? Хочешь присоединиться? Прошу. Только не кроши на книги, пожалуйста.",
+                "Title": "Good Afternoon",
+                "Content": "I am uninclined to eat a heavy meal this luncheon, but instead indulge in some baked treats. As long as I eat in the study, my father and brother never have to know! Oh, you want to join me? Well... As long as you don't get crumbs on the books, I suppose it's fine.",
                 "Tips": []
             },
             {
-                "Title": "Добрый вечер...",
-                "Content": "Как насчёт того, чтобы поймать несколько светлячков и почитать в их свете? Шучу. Лучше не стоит - испортишь зрение.",
+                "Title": "Good Evening",
+                "Content": "What say you we snatch a few fireflies and read in the light they give? Hehe... Hey, I'm joking. Seriously, don't, it's bad for your eyesight.",
                 "Tips": []
             },
             {
-                "Title": "Спокойной ночи...",
-                "Content": "Завтра я буду на старом месте. Увидимся там, если не заблудишься.",
+                "Title": "Good Night",
+                "Content": "You will find me in the same place as ever tomorrow. So I'll see you then. Unless you manage to get lost on the way.",
                 "Tips": []
             },
             {
-                "Title": "О Син Цю...",
-                "Content": "Я всегда должен быть вежлив и учтив с людьми, ведь все видят во мне только второго сына мастера Торговой гильдии «Фэйюнь». С тобой мне легче. Наверное, это потому что ты воспринимаешь меня иначе.",
+                "Title": "About Xingqiu",
+                "Content": "I always have to put on an act around other people, because they see me only as the second son of the Feiyun Commerce Guild. It's a relief that I can just be myself around you. I think it's because you don't see me in the same way.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "О нас: Товарищи по чтению",
-                "Content": "Мы с тобой друзья по книгам. Что? Драки? Школа боевых искусств Гухуа? Товарищи по оружию?.. Что ты такое говоришь! Я же сказал, что эти секреты должны остаться между нами!",
+                "Title": "About Us: Reading Buddies",
+                "Content": "I would say we are book buddies. Huh? Combat? Guhua Clan? Comrades in arms? ...What on earth are you talking about? I told you that's our little secret!",
                 "Tips": []
             },
             {
-                "Title": "О нас: Побратимы",
-                "Content": "Я бы хотел, чтобы мы с тобой стали названными брат{F#ом и сестрой}{M#ьями}. Давай пойдём к алтарю в Заоблачном пределе. Нет, отказ не принимается. Ты понимаешь меня, знаешь истинного меня, которого я вынужден скрывать ото всех... Я не отпущу тебя, пока ты не согласишься!",
+                "Title": "About Us: Swornship",
+                "Content": "We should become sworn siblings, let's go to the altar at Jueyun Karst. Nope, no ifs, no buts, you know too much about me! You know the real me, the one I normally have to hide. I simply can't let you go until you promise me you will go through with it!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Глаз Бога: Древние книги",
-                "Content": "Хотя в литературе не так много упоминаний Глаз Бога, мне удалось найти несколько абзацев о них в древних текстах. Я могу дать тебе почитать, если хочешь.",
+                "Title": "About the Vision: Ancient Books",
+                "Content": "There aren't many records on matters concerning Visions, but I do have a passage dedicated to the topic in my collection of ancient texts. I can lend it to you if you want.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Глаз Бога: Осознание",
-                "Content": "Прочитанное навело меня на мысль, что в основе и фехтования, и искусства владения копьём лежит одно - искусство видеть. Пожалуй, это сложно объяснить... Если тебе интересно, приходи в зал Ваншань. Только обещай не смеяться!",
+                "Title": "About the Vision: Realization",
+                "Content": "I've come to an epiphany based on some things I've been reading — ultimately, the arts of both the polearm and the sword are just the art of hand-eye coordination. Ugh, it's a little difficult to explain... If you want to know more, come with me to Wangshan Hall. But first, you have to promise me you won't laugh.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Давай поделимся...",
-                "Content": "Что посмотреть в Ли Юэ? Сложно сказать. Место, по которому я стал бы скучать, если бы оно вдруг исчезло... Это, конечно, книжный магазин «Ваньвэнь». Ну и клан Гухуа попадёт в десятку лучших.",
+                "Title": "Something to Share",
+                "Content": "Must-see places in Liyue? That's a tough question. Hmm... The place I would miss the most if it disappeared would be the Wanwen Bookhouse, first and foremost. The Guhua Sect would be in the top ten, too.",
                 "Tips": []
             },
             {
-                "Title": "Интересные вещи...",
-                "Content": "Раньше мне нравились зайцы, но теперь я больше люблю оленей. Для меня цитата «пусть одою рыцарству будет последняя битва моя» означает отринуть всё в момент смерти. Но последнее пристанище оленей обычно дышит надеждой на новую жизнь. О, как я хотел бы увидеть его снова.",
+                "Title": "Interesting Things",
+                "Content": "I used to like rabbits, but I'm more a fan of stags now. To me, the saying \"May my final stand be a monument to chivalry\" is about abandoning worldly possessions and reaching enlightenment. But the stag's final resting place represents the hope for life anew. Oh, how I'd love to see it again.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Бэй Доу...",
-                "Content": "Я очень уважаю госпожу Бэй Доу. Единственное, я бы хотел, чтобы она перестала звать меня «мальчиком» и трепать по волосам при каждой встрече.",
+                "Title": "About Beidou",
+                "Content": "I have great respect for Lady Beidou. I just wish she wouldn't call me \"kid\" and ruffle my hair each time she sees me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Нин Гуан...",
-                "Content": "Госпожа Воля Небес - та, кого я обязан уважать, иначе у моих отца и брата будут неприятности. Как я лично отношусь к ней? Дай мне подумать. Хм... Я не люблю плохо говорить о других, поэтому воздержусь от комментариев.",
+                "Title": "About Ningguang",
+                "Content": "In her capacity as the Tianquan, I am obliged to respect her. Otherwise, it could create issues for my father and brother. On a personal level? Let me think... I think I will go with \"no comment.\" I shan't speak ill of others.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Чун Юне...",
-                "Content": "А, дражайший Чун Юнь. Хотя он тоже прекрасно понимает меня, идти с ним на задание нужно осторожно. Его искусство фехтования с каждым днём становится всё лучше, но ему не достаёт понимания рыцарского благородства. Ему стоит больше практиковаться... И, конечно, есть больше острой пищи, ха-ха.",
+                "Title": "About Chongyun",
+                "Content": "Ah, dear Chongyun. Though he understands me quite well, one has to exercise caution when teaming up with him to go on a quest. He is making good progress in the martial arts, but I would say he hasn't quite internalized the chivalric code yet... He needs more practice. Especially at eating spicy food...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Юнь Цзинь...",
-                "Content": "Стоит Юнь Цзинь испить любимого напитка, как она тут же обретает вдохновение для создания новой пьесы. Поэтому под кроватью у меня всегда стоит чайничек с чаем, чтобы в тот день, когда вдохновение покинет её, я мог предложить ей немного чаю. Так что у неё никогда не закончатся героические истории для меня!",
+                "Title": "About Yun Jin",
+                "Content": "When Yun Jin drinks a beverage she is fond of, she will be inspired to write a new play. So, I keep a jar of tea leaves under my bed at all times, ready to deliver to her on the day that her inspiration dries up. This way, I shall never run out of heroic tales to listen to!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Ху Тао...",
-                "Content": "А, эта девушка, которая сейчас владеет ритуальным бюро «Ваншэн». Что я думаю о ней? Ходит много слухов о её стиле работы. Но чтобы по-настоящему узнать человека, нужно знать, к чему он действительно стремится.",
+                "Title": "About Hu Tao",
+                "Content": "Ah yes, the young lady who is now the Master of the Wangsheng Funeral Parlor. If you're asking what I think about her as a person... Well, there are all sorts of rumors about the way she works. But I think if you really want to understand someone, you need to find out what they are really after.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Ци Ци...",
-                "Content": "У меня такое ощущение, что в Ци Ци есть какая-то загадка. Но с ней невозможно общаться, когда рядом господин Бай Чжу. Разве что мы можем подождать удобного случая, когда его вызовут к больному на дом, и разговорить её...",
+                "Title": "About Qiqi",
+                "Content": "I've always thought there is more to Qiqi than meets the eye. But it's impossible to have a conversation with her when Baizhu's around. Hmm... We could wait till Baizhu makes a home call to one of his other patients and corner her...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Сян Лин...",
-                "Content": "При встрече с Сян Лин следует обратить внимание на выражение её лица. Особенно в момент, когда она только-только вернулась с охоты за новыми ингредиентами - чем шире её улыбка, тем опаснее ситуация. Если попадёшься ей в такое время, она заставит тебя пробовать её новое кулинарное творение... Обычно в таких ситуациях я прибегаю к помощи Чун Юня, ха-ха.",
+                "Title": "About Xiangling",
+                "Content": "When you first spot Xiangling out and about, the first thing you should do is check the look on her face. Especially when she's just coming back from collecting new ingredients — the more excited she looks, the more dangerous it is to approach. Because if she sees you, she'll force you to taste-test her latest concoction... I usually get Chongyun to handle these situations, hehe...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Синь Янь...",
-                "Content": "Где выступает Синь Янь? Везде от горы Тигра до террасы Юйцзин, там, где от её навязчивого присутствия не спрячешься... Прекрасный день, когда можно спокойно почитать книгу, - такая роскошь.",
+                "Title": "About Xinyan",
+                "Content": "Where does Xinyan perform? Anywhere from Chihu Rock to Yujing Terrace — no spot is untouched by her disruptive presence... A quiet day when I can curl up with a good book is a rare treasure indeed.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Об Альбедо...",
-                "Content": "Я уже придумал, какими должны быть иллюстрации к следующим трём томам! Ах, надо скорее записать, пока не забыл, составить письмо и отправить его Принцу мела...",
+                "Title": "About Albedo",
+                "Content": "I've thought of all the illustrations I want for each major event in the next three volumes! I should write my thoughts down before I forget them, and send them to Mr. Kreideprinz...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "О Чжун Ли...",
-                "Content": "Я видел, как отец и брат принимали этого господина. Судя по их учтивости, он должен быть важным человеком. Я слышал, он заведует похоронными церемониями для Адептов, поэтому, должно быть, многое знает. Хочешь, вместе займёмся раскрытием его тайн?",
+                "Title": "About Zhongli",
+                "Content": "My father and brother entertained that gentleman as a guest once. From the way they were acting, he must be a very high-profile figure indeed. I also heard that he directs funerals for the adepti, so he must surely have great depth to his character. We should do some digging and see what we can find out about him!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "О Шэнь Хэ...",
-                "Content": "Мне кажется, что госпожа Шэнь Хэ всегда смотрит на меня немного свирепо, поэтому я не осмеливаюсь к ней подходить. Странно, неужели я чем-то расстроил её? Или, может... расстроил кого-то из её близких?",
+                "Title": "About Shenhe",
+                "Content": "I find that Miss Shenhe seems to look at me somewhat fiercely, so I daren't approach her lightly. Bizarre, did I inadvertently upset her? Or maybe... upset someone close to her?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Е Лань...",
-                "Content": "Слышал{F#а} выражение «тот же человек, другое лицо»? Как по мне, так это идеально описывает госпожу Е Лань. Когда она пришла навестить мою семью, отец и брат отнеслись к ней с уважением, и она тоже была с ними вежлива. Она показалась мне доброй и зрелой девушкой. Но когда мы встретились позже, она произвела на меня совершенно иное впечатление.",
+                "Title": "About Yelan",
+                "Content": "Have you heard the expression \"same person, different face\"? Ms. Yelan gives me precisely this feeling. When she came to visit my family, my father and brother treated her with respect, and she was pleasant and polite in return. She seemed like a kind and mature young lady to me. But when I saw her elsewhere, she gave a completely different impression.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Ка Мине...",
-                "Content": "У профессии Ка Мина есть все признаки рыцарского героя. Только представь: тёмная безлунная ночь, на глухой деревенской дороге стоит одинокая фигура бесстрашного молодого человека, одетого в чёрное. Он не знает себе равных в боевых искусствах, а его мифический зверь всегда покорен ему... Бандиты и разбойники обходят его стороной, ведь бросив ему вызов, уже не пойти на попятную... Когда у него будет свободное время, я бы хотел послушать истории о его наёмнической жизни. Хочешь со мной?",
+                "Title": "About Gaming",
+                "Content": "Gaming's work has all the trappings of a chivalric hero. Picture the scene — on a dark and moonless night, a lone young figure clad in black stands fearless on a secluded country road. They say his mastery of the martial arts is unparalleled, and the mythical beast by his side always does his bidding... Bandits and brigands beware, for none who challenge him come away unscathed... When he has the time, I'd love to hear more about his experiences as a guard. You should come along too.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Син Цю I",
-                "Content": "Как дела, друг мой? Если у тебя есть свободное время, мы могли бы посетить книжный магазин «Ваньвэнь».",
+                "Title": "More About Xingqiu: I",
+                "Content": "Are you keeping well, my liege? If you have no other matters to attend to, might I recommend a trip to the Wanwen Bookhouse?",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Син Цю II",
-                "Content": "Почему мне нравится читать в одиночестве? Видишь ли... Любознательность - не порок. А других причин и нет, правда.",
+                "Title": "More About Xingqiu: II",
+                "Content": "You ask why I enjoy reading in solitude? ...Studiousness can hardly be considered a bad habit. There's not much more to it than that. Really.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Син Цю III",
-                "Content": "Есть свободное время сегодня? Замечательно. Я готов отправляться, когда ты скажешь. ...Как же моя книга? Неважно, к ней я могу вернуться позже. А вот люди, которым требуется наша помощь, не могут подождать.",
+                "Title": "More About Xingqiu: III",
+                "Content": "Your schedule is free today? Wonderful. I am ready to leave whenever you are. ...My book? Oh, never mind that! I can always pick up where I left off when I get back. But those in distress who need our assistance cannot afford to wait.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Син Цю IV",
-                "Content": "Говоришь, у тебя есть идея? Хочешь, чтобы мы вместе на основе наших приключений написали детективный роман о рыцарях и назвали его «Хроники Ваньвэнь»? А... А-ха-ха-ха... Хорошая идея, правда. Но я вынужден отказаться. Прости.",
+                "Title": "More About Xingqiu: IV",
+                "Content": "You feel inspired, you say? You want to write a martial arts detective novel based on our adventures together? And you want to call it the \"Chronicles of Wanwen\"? Hahaha... It's a good idea, it really is. But I'll have to decline, I'm sorry. Yes, really...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Син Цю V",
-                "Content": "«Ткач, из тысячи слов плетущий стихов узор...» Да, такую репутацию я хочу иметь. Но ты - единственн{F#ая}{M#ый}, с кем я могу этим поделиться. На самом деле, сейчас я пишу роман. Нет-нет, пока я не могу дать тебе его почитать... Лучше потом, когда увидишь его на полке в книжном магазине.",
+                "Title": "More About Xingqiu: V",
+                "Content": "\"A weaver of verses who draws from an ocean of expression...\" That's the reputation I aspire to. But you're the only person I can share that with. I am actually writing a novel... but I can't let you see it. Not yet. The time will come, though... You'll be able to read it when it's on sale in book stores all over Liyue.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Син Цю...",
-                "Content": "Естественно, моё хобби - это чтение книг. Я читаю всё, что попадается под руку. Почему это ты так недобро улыбаешься? Давай всё сказанное останется между нами. Ни к чему посвящать в это других. Да и бессмысленно...",
+                "Title": "Xingqiu's Hobbies",
+                "Content": "Evidently, my hobby is reading. I'll read anything and everything. ...What's that mischievous grin for? Oh. That's between the two of us, okay? It's not appropriate to discuss it out loud. There's no point in bringing it up anyway.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Син Цю...",
-                "Content": "Что меня беспокоит? Хм... Однажды старший брат унаследует семейный бизнес. Что тогда будет со мной? Боюсь, тогда моя беззаботная жизнь... О, нет, я не говорю о моём статусе, меня это не волнует. Мне кажется, мой брат несколько простоват для такого, и все дела лягут на мои плечи.",
+                "Title": "Xingqiu's Troubles",
+                "Content": "What annoys me? Hmm... Well, one day my brother will inherit the family business. What will happen to me then? I fear my current carefree existence would... Oh — no no no, it's not about my status or anything like that. I don't care for that kind of thing. I just think my brother is something of a simpleton and I would probably end up having to do most of his job for him...",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "О, я люблю сладкую выпечку и морепродукты кухни Юэ. Думаю, это потому, что дома мы обычно едим постные блюда.",
+                "Title": "Favorite Food",
+                "Content": "I like baked goods and Yue-style seafood. Probably because I'm used to quite a bland diet at home.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Я терпеть не могу морковь. В детстве мама часто толкла морковь в... О, не могу об этом говорить. Я только начинаю думать и уже чувствую тот привкус...",
+                "Title": "Least Favorite Food",
+                "Content": "I hate carrots. When I was young, my mother would mash them up into... Ugh, I can't go on. Just thinking about it makes me feel sick...",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Стоит лишь раз попробовать, и уже не забудешь этот вкус никогда.",
+                "Title": "Receiving a Gift: I",
+                "Content": "I need only sample this delight but once for its aroma to remain forever in my memory.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "С такими отличными кулинарными навыками стоило бы открыть собственный ресторан, как думаешь?",
+                "Title": "Receiving a Gift: II",
+                "Content": "With cooking skills as good as yours, it'd be a waste not to open a restaurant, wouldn't you agree?",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Я не могу. Но ты угощайся, не стесняйся.",
+                "Title": "Receiving a Gift: III",
+                "Content": "I couldn't possibly. But please, you eat your fill. I insist.",
                 "Tips": []
             },
             {
-                "Title": "День рождения: Пожелания",
-                "Content": "Кхе-кхе. Я поздравляю тебя с днём рождения и желаю тебе счастья и долголетия.",
+                "Title": "Birthday: Wishing",
+                "Content": "May this day of your birth be filled with much mirth!",
                 "Tips": []
             },
             {
-                "Title": "День рождения: Традиции",
-                "Content": "Согласно записям, каменный мост Тяньчэн сформировался во время древней войны вследствие падения каменного копья, которое метнул Гео Архонт Моракс. Если пройти по мосту в день рождения и бросить немного моры в море по обе его стороны, то в грядущем году на тебя снизойдёт благословение... День рождения бывает только раз в году, так что поторопись, если хочешь соблюсти традицию. Эй, я ни в коем случае не обманываю тебя!.. Иди скорее.",
+                "Title": "Birthday: Customs",
+                "Content": "According to historical records, Tiancheng's stone bridge was formed by a fallen rock spear thrown by the Geo Archon Morax in battle. If you walk along the bridge on your birthday and throw some Mora into the sea from both sides, you will be blessed in the coming year... Your birthday only comes once a year, so be quick about it if you wanna go... I'm not kidding, it's true! Go try it and you'll see!",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Если бы у меня не было моих способностей, то это состояние души, переполняющее моё сердце, осталось бы лишь на бумаге.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Were it not for my capability, the cause that so inspires me would remain confined to the pages that extol its virtues.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Если нет в сердце понимания, что есть добро, а что - зло, то все старания напрасны. За мелочами забывая о главном, мы становимся маленькими людьми, ищущими лишь насилия.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Had I no moral compass, my efforts would have been misguided. Doomed to grasp at shadows while missing the substance, I would have become a philistine that seeks only violence.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Не все в Ли Юэ понимают и разделяют моё желание найти то, понимание чего я ищу. Я давно знаю об этом, ибо таков мой путь.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "There is a cause that I seek to champion, yet few in Liyue share my aspiration. This I have known for a long time, for it is a path I have walked for many years.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Я счастлив путешествовать с тобой. Я горжусь своими достижениями как в фехтовальном искусстве, так и в своём поиске истинного понимания того самого слова... Ладно, хватит замалчивать. Я больше не собираюсь избегать слов «рыцарское благородство». Ни отец, ни старший брат не могут больше ставить под сомнение мою рыцарскую натуру. ...Но, конечно, мне по-прежнему не следует громко заявлять об этом.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I am most grateful for your company on my journey. I am proud of my achievements, both in the martial arts and in championing the cause so dear to my heart. ...Ah, I guess there's no need to euphemize any longer. Chivalry! That is the cause that inspires me, and that I seek to champion. Why should I shy away from it? I am sure my father and brother are under no illusion as to what I stand for by now. ...But of course, I still need to be somewhat discreet in the way I go about my business.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Дождь чертит линии твоей судьбы!",
+                "Title": "Elemental Skill: I",
+                "Content": "Rain outlines your fate!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Ха-хаа!",
+                "Title": "Elemental Skill: II",
+                "Content": "Ha... Hmph!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Познай мой меч!",
+                "Title": "Elemental Skill: III",
+                "Content": "Know my sword!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Узри силу Гухуа!",
+                "Title": "Elemental Burst: I",
+                "Content": "Witness the power of Guhua!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Я сочиню для тебя поэму.",
+                "Title": "Elemental Burst: II",
+                "Content": "Let me weave you a verse.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Радужная стойка!",
+                "Title": "Elemental Burst: III",
+                "Content": "Raincutter!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Тело и разум.",
+                "Title": "Sprint Start: I",
+                "Content": "Body and mind.",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта II",
-                "Content": "Время действовать.",
+                "Title": "Sprint Start: II",
+                "Content": "Time to act.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Превосходно.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Excellent.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Охота за сокровищами... Доблестное начинание.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Treasure-hunting... A valiant endeavor.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Надеюсь, мы найдём утерянные древние книги.",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I hope we find long-lost ancient literature.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Планы изменились...",
+                "Title": "Low HP: I",
+                "Content": "Change of plans...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Мне больше не продержаться.",
+                "Title": "Low HP: II",
+                "Content": "I can no longer hold back.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Моя последняя стойка станет памятником рыцарству!",
+                "Title": "Low HP: III",
+                "Content": "May my final stand be a monument to chivalry.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Идём. У меня есть план.",
+                "Title": "Ally at Low HP: I",
+                "Content": "Come. I have devised a plan.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Действуй осторожно.",
+                "Title": "Ally at Low HP: II",
+                "Content": "Tread carefully.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Для меня было честью... учить тебя...",
+                "Title": "Fallen: I",
+                "Content": "I have taught you... everything... I know...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Самое яркое пламя... затухает быстрее всего...",
+                "Title": "Fallen: II",
+                "Content": "The brightest flames... burn fastest...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Меня переиграли...",
+                "Title": "Fallen: III",
+                "Content": "I am outplayed...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Мелкая неудача.",
+                "Title": "Light Hit Taken: I",
+                "Content": "A minor setback.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Стоило только отвлечься...",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "I let my guard down.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Нехорошо...",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Not good...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Пусть знание ведёт тебя.",
+                "Title": "Joining Party: I",
+                "Content": "May knowledge guide you.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Рыцарский дух вечен.",
+                "Title": "Joining Party: II",
+                "Content": "Chivalry will never die.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "За справедливость!",
+                "Title": "Joining Party: III",
+                "Content": "For justice.",
                 "Tips": []
             }
         ]
@@ -510,15 +510,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340016,
-                "Name": "Бамбуковый дождь",
-                "Desc": "Формальный костюм, который торговая гильдия «Фэйюнь» подготовила для Син Цю. Наряд украшен бамбуковым узором и прекрасно скроен, но Син Цю больше всего нравится внутренний карман, в который может уместиться тонкая книга.",
+                "Name": "Bamboo Rain",
+                "Desc": "Formal wear prepared by the Feiyun Commerce Guild for Xingqiu. The bamboo prints are refined and the cut is most flattering, but Xingqiu's favorite aspect of the outfit is its inner pockets, into which a thinner novel might be stuffed.",
                 "Icon": "UI_AvatarIcon_XingqiuCostumeBamboo",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Лазурные шелка",
-                "Desc": "Наряд Син Цю. Изысканное одеяние из шёлковой материи высшего сорта, какие продаёт только торговая гильдия «Фэйюнь».",
+                "Name": "Azure Silk",
+                "Desc": "Xingqiu's outfit. Fine robes woven from the high-quality silk sold by the Feiyun Commerce Guild.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,9 +526,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108136,
             "JD": 108106,
-            "Name": "<b>Деликатесные мешочки</b>",
-            "Eff": "Восстанавливает 26% от макс. HP выбранному персонажу, затем каждые 5 сек. восстанавливает 570 HP в течение 30 сек.",
-            "Desc": "Особое блюдо Син Цю. Это на первый взгляд довольно обычное блюдо не вызывает бурного восторга, но раз попробуешь – и сложно отставить тарелку в сторону. Погодите... А куда Син Цю дел морковку?",
+            "Name": "<b></b>",
+            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
+            "Desc": "Xingqiu's specialty. This dish's almost artisan appearance makes one almost reluctant to tuck in. But once you get a taste, its fresh, light and lovely sweetness will make the dish hard to put down... Hang on a moment. Did he throw the carrots out, by any chance?",
             "Recipe": {
                 "100092": 3,
                 "100093": 3,
@@ -536,8 +536,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Мечи дождя</b>",
-            "Desc": "Именная карта.<br>Придите и узрите ночной дождь, за которым не следует радуга.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Come watch the night rain that brings no rainbow.",
             "Pic": "UI_NameCardPic_Xingqiu_P"
         }
     }

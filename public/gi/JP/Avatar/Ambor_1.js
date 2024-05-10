@@ -32,14 +32,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 一流射手",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、烈炎を矢先に凝集させ、烈炎に満ちた矢で敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Sharpshooter",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will accumulate on the arrowhead. A fully charged flaming arrow will deal <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -59,7 +59,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -79,7 +79,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "46.44%",
                                     "50.22%",
@@ -99,7 +99,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "47.3%",
                                     "51.15%",
@@ -119,7 +119,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "59.34%",
                                     "64.17%",
@@ -139,7 +139,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "狙い撃ち",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -159,7 +159,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "フルチャージ狙い撃ち",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -179,7 +179,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -199,7 +199,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -221,14 +221,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "爆弾人形",
-                        "Desc": "頼もしいウサギ伯爵の出番。<br><br><color style='color:#FFD780;'>ウサギ伯爵</color><br> · 持続的に周囲の敵を挑発し、攻撃を引き付ける。<br> · 耐久度はアンバーのHP上限によって決まる。<br> · 破壊された時または継続時間が終了した時に爆発し、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>投擲方向を調整できる。<br>投擲距離は長押しする時間によって増加する。<br><br><i>ウサギ伯爵の家系には長い歴史があるが、ウサギ893世からアンバーは数えるのをやめた。</i>",
+                        "Name": "Explosive Puppet",
+                        "Desc": "The ever-reliable Baron Bunny takes the stage.<br><br><color style='color:#FFD780;'>Baron Bunny</color><br> · Continuously taunts the enemy, drawing their fire.<br> · Baron Bunny's HP scales with Amber's Max HP.<br> · When destroyed or when its timer expires, Baron Bunny explodes, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjusts the throwing direction of Baron Bunny.<br>The longer the button is held, the further the throw.<br><br><i>Baron Bunny hails from a storied lineage, but Amber has stopped keeping count since Baron Bunny the 893rd.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Ambor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP継承",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "41.36%",
                                     "44.462%",
@@ -248,7 +248,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "爆発ダメージ",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "123.2%",
                                     "132.44%",
@@ -268,36 +268,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "矢の雨",
-                        "Desc": "前方に炎の矢の雨を放ち、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を持続的に与える。<br><br><i>情熱的なアンバーは本当に熱い。</i>",
+                        "Name": "Fiery Rain",
+                        "Desc": "Fires off a shower of arrows, dealing continuous <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>Amber's passion truly burns hot.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ambor",
                         "ParamDesc": [
                             {
-                                "Desc": "矢の雨1回のダメージ",
+                                "Desc": "Fiery Rain DMG Per Wave",
                                 "ParamLevelList": [
                                     "28.08%",
                                     "30.186%",
@@ -317,7 +317,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "矢の雨の合計ダメージ",
+                                "Desc": "Total Fiery Rain DMG",
                                 "ParamLevelList": [
                                     "505.44%",
                                     "543.348%",
@@ -337,47 +337,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒",
-                                    "2.0秒"
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -401,56 +401,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "百発百中！",
-                        "Desc": "<color style='color:#FFD780;'>矢の雨</color>の会心率+10%、影響範囲+30%。",
+                        "Name": "Every Arrow Finds Its Target",
+                        "Desc": "Increases the CRIT Rate of <color style='color:#FFD780;'>Fiery Rain</color> by 10% and widens its AoE by 30%.",
                         "Icon": "UI_Talent_S_Ambor_05"
                     },
                     {
-                        "Name": "制圧射撃",
-                        "Desc": "狙い撃ちが弱点に命中すると、攻撃力+15%、継続時間10秒。",
+                        "Name": "Precise Shot",
+                        "Desc": "Aimed Shot hits on weak points increase ATK by 15% for 10s.",
                         "Icon": "UI_Talent_S_Ambor_06"
                     },
                     {
-                        "Name": "飛行チャンピオン",
-                        "Desc": "チーム内の自身のキャラクター全員が滑翔に消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Gliding Champion",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "一挙双擒！",
-                        "Desc": "<color style='color:#FFD780;'>狙い撃ち</color>する時、矢を連続で2本放つ。2本目の矢は元の矢の20%のダメージを与える。",
+                        "Name": "One Arrow to Rule Them All",
+                        "Desc": "Fires 2 arrows per <color style='color:#FFD780;'>Aimed Shot</color>. The second arrow deals 20% of the first arrow's DMG.",
                         "Icon": "UI_Talent_S_Ambor_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "一触即発",
-                        "Desc": "ウサギ伯爵が改良された！フルチャージの狙い撃ちがウサギ伯爵の足に命中するとウサギ伯爵を直接起爆させることができる。<br>この方法で自らウサギ伯爵を起爆した場合、追加で200%のダメージを与える。",
+                        "Name": "Bunny Triggered",
+                        "Desc": "Baron Bunny, new and improved! Hitting Baron Bunny's foot with a fully-charged Aimed Shot manually detonates it.<br>Explosion via manual detonation deals 200% additional DMG.",
                         "Icon": "UI_Talent_S_Ambor_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "燃やせ！",
-                        "Desc": "<color style='color:#FFD780;'>矢の雨</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "It Burns!",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fiery Rain</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ambor_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "ただの人形じゃない",
-                        "Desc": "<color style='color:#FFD780;'>爆弾人形</color>のクールタイム-20%、使用可能回数+1。",
+                        "Name": "It's Not Just Any Doll...",
+                        "Desc": "Decreases <color style='color:#FFD780;'>Explosive Puppet</color>'s CD by 20%. Adds 1 additional charge.",
                         "Icon": "UI_Talent_S_Ambor_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "ウサギ伯爵だよ！",
-                        "Desc": "<color style='color:#FFD780;'>爆弾人形</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "It's Baron Bunny!",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Explosive Puppet</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ambor_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "野火の如く",
-                        "Desc": "<color style='color:#FFD780;'>矢の雨</color>を発動した10秒間、チーム全員の移動速度+15%、攻撃力+15%。",
+                        "Name": "Wildfire",
+                        "Desc": "<color style='color:#FFD780;'>Fiery Rain</color> increases all party members' Movement SPD by 15% and ATK by 15% for 10s.",
                         "Icon": "UI_Talent_S_Ambor_04"
                     }
                 ]

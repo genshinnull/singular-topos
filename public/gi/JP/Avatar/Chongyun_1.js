@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 滅邪四式",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Demonbane",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "70.0%",
                                     "75.702%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "63.124%",
                                     "68.262%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "80.324%",
                                     "86.862%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "101.222%",
                                     "109.461%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "連続重撃ダメージ",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "56.285%",
                                     "60.867%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃終了ダメージ",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "101.781%",
                                     "110.065%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "最大継続時間",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "霊刃 · 重華積霜",
-                        "Desc": "巨大な剣を振って地面を叩き、前方の円形範囲内に氷爆を起こし、敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>その後、氷爆による寒気が重華積霜エリアになり、エリア内の片手剣、両手剣、長柄武器キャラクターは<color style='color:#99FFFF;'>氷元素付与</color>を獲得する。<br><br><i>「珠玉が鳴り、世界は静まる。川は止まり、雲は霜となる。如法開壇、妖魔退散。」</i>",
+                        "Name": "Spirit Blade: Chonghua's Layered Frost",
+                        "Desc": "Chongyun strikes the ground with his greatsword, causing a Cryo explosion in a circular AoE in front of him that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br>After a short delay, the cold air created by the Cryo explosion will coalesce into a Chonghua Frost Field, within which all Sword, Claymore and Polearm-wielding characters' weapons will be infused with <color style='color:#99FFFF;'>Cryo</color>.<br><br><i>\"A crystal-clear ring, and all is silent. The rivers move not, and the clouds are heavy with frost. The altar gates open, and evil is banished.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Chongyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "172.04%",
                                     "184.943%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "元素付与継続時間",
+                                "Desc": "Infusion Duration",
                                 "ParamLevelList": [
-                                    "2.0秒",
-                                    "2.1秒",
-                                    "2.2秒",
-                                    "2.3秒",
-                                    "2.4秒",
-                                    "2.5秒",
-                                    "2.6秒",
-                                    "2.7秒",
-                                    "2.8秒",
-                                    "2.9秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒",
-                                    "3.0秒"
+                                    "2.0s",
+                                    "2.1s",
+                                    "2.2s",
+                                    "2.3s",
+                                    "2.4s",
+                                    "2.5s",
+                                    "2.6s",
+                                    "2.7s",
+                                    "2.8s",
+                                    "2.9s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             },
                             {
-                                "Desc": "エリア継続時間",
+                                "Desc": "Field Duration",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "霊刃 · 雲開星落",
-                        "Desc": "印を結び、前方の空中に3本の巨大霊刃を召喚する。霊刃は短時間内に1本ずつ地面に落ちて爆裂する。<br>霊刃が爆裂する時、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与え、敵を吹き飛ばす。<br><br><i>「卓越した剣が天地を行き交い、寒光がつららとなる。如律令！」</i>",
+                        "Name": "Spirit Blade: Cloud-Parting Star",
+                        "Desc": "Performing the secret hand seals, Chongyun summons 3 giant spirit blades in mid-air that fall to the earth one by one after a short delay, exploding as they hit the ground.<br>When the spirit blades explode, they will deal <color style='color:#99FFFF;'>AoE Cryo DMG</color> and launch opponents.<br><br><i>\"As ice doth give the biting frost birth, My transcendent blade shakes heaven and earth. Heed my summons and come hence!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chongyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "142.4%",
                                     "153.08%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "吐納真定",
-                        "Desc": "<color style='color:#FFD780;'>霊刃 · 重華積霜</color>エリア内にいる時、片手剣、両手剣、長柄武器キャラクターの通常攻撃の攻撃速度+8%。",
+                        "Name": "Steady Breathing",
+                        "Desc": "Sword, Claymore, or Polearm-wielding characters within the field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> have their Normal ATK SPD increased by 8%.",
                         "Icon": "UI_Talent_S_Chongyun_05"
                     },
                     {
-                        "Name": "追氷剣訣",
-                        "Desc": "<color style='color:#FFD780;'>霊刃 · 重華積霜</color>エリアが消えた時、自動的に付近の敵を攻撃する霊刃を召喚し、霊刃 · 重華積霜のスキルダメージ100%分の<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。命中した敵の<color style='color:#99FFFF;'>氷元素耐性</color>-10%、継続時間8秒。",
+                        "Name": "Rimechaser Blade",
+                        "Desc": "When the field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> disappears, another spirit blade will be summoned to strike nearby opponents, dealing 100% of Chonghua's Layered Frost's Skill DMG as <color style='color:#99FFFF;'>AoE Cryo DMG</color>. Opponents hit by this blade will have their <color style='color:#99FFFF;'>Cryo RES</color> decreased by 10% for 8s.",
                         "Icon": "UI_Talent_S_Chongyun_06"
                     },
                     {
-                        "Name": "雲遊山海",
-                        "Desc": "璃月の探索任務の所要時間-25%。",
+                        "Name": "Gallant Journey",
+                        "Desc": "When dispatched on an expedition in Liyue, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "釈凌詠氷",
-                        "Desc": "通常攻撃の最後の一撃が前方に3つの氷の刃を放ち、経路上の敵に重雲の攻撃力50%分の<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。",
+                        "Name": "Ice Unleashed",
+                        "Desc": "The last attack of Chongyun's Normal Attack combo releases 3 ice blades. Each blade deals 50% of Chongyun's ATK as <color style='color:#99FFFF;'>Cryo DMG</color> to all opponents in its path.",
                         "Icon": "UI_Talent_S_Chongyun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "周天の回転",
-                        "Desc": "<color style='color:#FFD780;'>霊刃 · 重華積霜</color>エリア内で発動した元素スキルと元素爆発のクールタイム-15%。",
+                        "Name": "Atmospheric Revolution",
+                        "Desc": "Elemental Skills and Elemental Bursts cast within the Frost Field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> have their CD time decreased by 15%.",
                         "Icon": "UI_Talent_S_Chongyun_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "雲の果てに光あり",
-                        "Desc": "<color style='color:#FFD780;'>霊刃 · 雲開星落</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Cloudburst",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Blade: Cloud-Parting Star</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chongyun_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "浮雲霜天",
-                        "Desc": "重雲の攻撃が<color style='color:#99FFFF;'>氷元素</color>の影響を受けた敵に命中した時、自身の元素エネルギーを1回復する。<br>この効果は2秒毎に1回のみ発動可能。",
+                        "Name": "Frozen Skies",
+                        "Desc": "Chongyun regenerates 1 Energy every time he hits an opponent affected by <color style='color:#99FFFF;'>Cryo</color>.<br>This effect can only occur once every 2s.",
                         "Icon": "UI_Talent_S_Chongyun_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "真道の正理",
-                        "Desc": "<color style='color:#FFD780;'>霊刃 · 重華積霜</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "The True Path",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chongyun_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "四霊の捧げ",
-                        "Desc": "HPの割合が重雲より低い敵に<color style='color:#FFD780;'>霊刃 · 雲開星落</color>が命中した時、ダメージ+15%。<br>また、スキル発動時さらに追加で霊刃を1本を召喚する。",
+                        "Name": "Rally of Four Blades",
+                        "Desc": "<color style='color:#FFD780;'>Spirit Blade: Cloud-Parting Star</color> deals 15% more DMG to opponents with a lower percentage of their Max HP remaining than Chongyun.<br>This skill will also summon 1 additional spirit blade.",
                         "Icon": "UI_Talent_S_Chongyun_04"
                     }
                 ]

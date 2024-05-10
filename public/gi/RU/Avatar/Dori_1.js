@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Чарующий танец мечей",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До трёх ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Marvelous Sword-Dance (Modified)",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "90.214%",
                                     "97.557%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.074%+43.12%",
                                     "44.417%+46.63%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "128.398%",
                                     "138.849%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Spinning DMG",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -122,47 +122,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек.",
-                                    "40.0 ед./сек."
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Лампа усмирения духов: Устраняющая проблемы пушка",
-                        "Desc": "Направляет Лампу усмирения духов и выстреливает во врагов Устраняющим проблемы зарядом, нанося <color style='color:#FFACFF;'>Электро урон</color>.<br>При попадании Устраняющий проблемы заряд создаёт 2 Снаряда гарантийного обслуживания, которые самостоятельно находят цели поблизости и наносят <color style='color:#FFACFF;'>Электро урон</color>.<br><br><i>Говорят, Дори решит любую проблему... если ей достаточно заплатить.</i>",
+                        "Name": "Spirit-Warding Lamp: Troubleshooter Cannon",
+                        "Desc": "Directs a Spirit-Warding Lamp to fire off a Troubleshooter Shot at opponents, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br>After the Troubleshooter Shot hits, it will create 2 After-Sales Service Rounds that will automatically track nearby opponents and deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><i>It is said that Dori can fix any problem for you... for the right price.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Dori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Устраняющего проблемы заряда",
+                                "Desc": "Troubleshooter Shot DMG",
                                 "ParamLevelList": [
                                     "147.28%",
                                     "158.326%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Снаряда гарантийного обслуживания",
+                                "Desc": "After-Sales Service Round DMG",
                                 "ParamLevelList": [
                                     "31.56%",
                                     "33.927%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек."
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Дотошность Алькасар-сарая",
-                        "Desc": "Призывает джинна, который оказывает клиентам всевозможную помощь.<br><br><color style='color:#FFD780;'>Джинн</color><br>Устанавливает связь с персонажем поблизости:<br> ·  Восстанавливает его HP пропорционально макс. HP Дори.<br> ·  Регенерирует его энергию.<br> ·  Имеет статус <color style='color:#FFACFF;'>Электро</color>.<br><br>Кроме того, когда связь между джинном и персонажем касается противника, она каждые 0,4 сек. наносит ему однократный <color style='color:#FFACFF;'>Электро урон</color>.<br><br>Одновременно может существовать только один джинн.<br><br><i>«Вы выбрали эту лампу, хм? Ой, у вас замечательный вкус! Вот только лампа эта - бесценное сокровище. Разве продали бы вы, например, свой талисман, сколько бы моры за него ни предложили?»</i>",
+                        "Name": "Alcazarzaray's Exactitude",
+                        "Desc": "Summons forth the Jinni within the lamp to give the client various kinds of aid.<br><br><color style='color:#FFD780;'>Jinni</color><br>Connects to a nearby character. The connected character will:<br> ·  Continuously restore HP based on Dori's Max HP.<br> ·  Continuously regenerate Energy.<br> ·  Be affected by <color style='color:#FFACFF;'>Electro</color>.<br>When the connector between the Jinni and the character touches opponents, it will deal one instance of <color style='color:#FFACFF;'>Electro DMG</color> to them every 0.4s.<br><br>Only one Jinni can exist at one time.<br><br><i>\"Hmm? You'll pick this lamp, will you? Oh my, you've got good taste! Unfortunately, there's no price on this treasure — comparable, I'd say, to how you will not sell that mascot by your side for any price in the world.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Dori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон связи",
+                                "Desc": "Connector DMG",
                                 "ParamLevelList": [
                                     "15.882%",
                                     "17.074%",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Периодическое лечение",
+                                "Desc": "Continuous Healing",
                                 "ParamLevelList": [
-                                    "6.67% макс. HP + 641.97955",
-                                    "7.17% макс. HP + 706.18646",
-                                    "7.671% макс. HP + 775.7439",
-                                    "8.338% макс. HP + 850.65192",
-                                    "8.838% макс. HP + 930.91052",
-                                    "9.338% макс. HP + 1016.51971",
-                                    "10.0% макс. HP + 1107.47949",
-                                    "10.672% макс. HP + 1203.78979",
-                                    "11.339% макс. HP + 1305.45068",
-                                    "12.006% макс. HP + 1412.46216",
-                                    "12.673% макс. HP + 1524.82422",
-                                    "13.34% макс. HP + 1642.53687",
-                                    "14.174% макс. HP + 1765.6",
-                                    "15.008% макс. HP + 1894.01379",
-                                    "15.841% макс. HP + 2027.77808"
+                                    "6.67% Max HP+641.97955",
+                                    "7.17% Max HP+706.18646",
+                                    "7.671% Max HP+775.7439",
+                                    "8.338% Max HP+850.65192",
+                                    "8.838% Max HP+930.91052",
+                                    "9.338% Max HP+1016.51971",
+                                    "10.0% Max HP+1107.47949",
+                                    "10.672% Max HP+1203.78979",
+                                    "11.339% Max HP+1305.45068",
+                                    "12.006% Max HP+1412.46216",
+                                    "12.673% Max HP+1524.82422",
+                                    "13.34% Max HP+1642.53687",
+                                    "14.174% Max HP+1765.6",
+                                    "15.008% Max HP+1894.01379",
+                                    "15.841% Max HP+2027.77808"
                                 ]
                             },
                             {
-                                "Desc": "Восстановление энергии",
+                                "Desc": "Energy Regeneration",
                                 "ParamLevelList": [
                                     "1.6",
                                     "1.7",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Золото в песках",
-                        "Desc": "Когда персонаж, у которого установлена связь с <color style='color:#FFD780;'>джинном</color>, вызывает реакции Заряжен, Сверхпроводник, Перегрузка, Стимуляция, Обострение, Вегетация, Электро Рассеивание или Электро Кристалл, откат навыка <color style='color:#FFD780;'>Лампа усмирения духов: Устраняющая проблемы пушка</color> уменьшается на 1 сек.<br>Эффект может возникнуть раз в 3 сек.",
+                        "Name": "An Eye for Gold",
+                        "Desc": "After a character connected to the <color style='color:#FFD780;'>Jinni</color> triggers an Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl or Crystallize reaction, the CD of <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> is decreased by 1s.<br>This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Dori_05"
                     },
                     {
-                        "Name": "Сложные проценты",
-                        "Desc": "Попадания Устраняющих проблемы зарядов и Снарядов гарантийного обслуживания навыка <color style='color:#FFD780;'>Лампа усмирения духов: Устраняющая проблемы пушка</color> восстанавливают 5 ед. энергии Дори за каждые 100% от её значения восстановления энергии.<br>Каждая активация навыка Лампа усмирения духов: Устраняющая проблемы пушка может восстановить энергию таким способом только один раз. Восстанавливает до 15 ед. энергии.",
+                        "Name": "Compound Interest",
+                        "Desc": "When the Troubleshooter Shots or After-Sales Service Rounds from <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> hit opponents, Dori will restore 5 Elemental Energy for every 100% Energy Recharge possessed.<br>Per Spirit-Warding Lamp: Troubleshooter Cannon, only one instance of Energy restoration can be triggered and a maximum of 15 Energy can be restored this way.",
                         "Icon": "UI_Talent_S_Dori_06"
                     },
                     {
-                        "Name": "Неожиданный заказ",
-                        "Desc": "При создании материалов улучшения персонажей и оружия имеет 25% шанс восстановить часть использованных материалов.",
+                        "Name": "Unexpected Order",
+                        "Desc": "Has a 25% chance to recover some of the materials used when crafting Character and Weapon Materials.",
                         "Icon": "UI_Talent_S_Dori_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Дополнительные вложения",
-                        "Desc": "Увеличивает количество Снарядов гарантийного обслуживания, создаваемых <color style='color:#FFD780;'>Устраняющими проблемы зарядами</color>, на 1.",
+                        "Name": "Additional Investment",
+                        "Desc": "The number of After-Sales Service Rounds created by <color style='color:#FFD780;'>Troubleshooter Shots</color> is increased by 1.",
                         "Icon": "UI_Talent_S_Dori_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Особая франшиза",
-                        "Desc": "В бою <color style='color:#FFD780;'>джинн</color>, исцеляя связанного с ним персонажа, выстреливает с его позиции Зарядом джинна, который наносит урон размером 50% от силы атаки Дори.",
+                        "Name": "Special Franchise",
+                        "Desc": "When you are in combat and the <color style='color:#FFD780;'>Jinni</color> heals the character it is connected to, it will fire a Jinni Toop from that character's position that deals 50% of Dori's ATK DMG.",
                         "Icon": "UI_Talent_S_Dori_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Непрекращающиеся чудеса",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Дотошность Алькасар-сарая</color> на 3.<br>Макс. уровень: 15.",
+                        "Name": "Wonders Never Cease",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Alcazarzaray's Exactitude</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Dori_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Разумное распределение",
-                        "Desc": "Персонаж, у которого установлена связь с <color style='color:#FFD780;'>джинном</color>, в зависимости от текущего HP и энергии может получить следующие усиления:<br> ·  Если осталось не более 50% HP, бонус получаемого лечения повышается на 50%.<br> ·  Если осталось не более 50% энергии, восстановление энергии увеличивается на 30%.",
+                        "Name": "Discretionary Supplement",
+                        "Desc": "The character connected to the <color style='color:#FFD780;'>Jinni</color> will obtain the following buffs based on their current HP and Energy:<br> · When their HP is lower than 50%, they gain 50% Incoming Healing Bonus.<br> · When their Energy is less than 50%, they gain 30% Energy Recharge.",
                         "Icon": "UI_Talent_S_Dori_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Оправданные затраты",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Лампа усмирения духов: Устраняющая проблемы пушка</color> на 3.<br>Макс. уровень: 15.",
+                        "Name": "Value for Mora",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Dori_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Расточая богатство",
-                        "Desc": "На 3 сек. после активации навыка <color style='color:#FFD780;'>Лампа усмирения духов: Устраняющая проблемы пушка</color> Дори получает следующие эффекты:<br> ·  <color style='color:#FFACFF;'>Инфузия Электро</color>.<br> ·  Попадания обычной атакой восстанавливают всем персонажам отряда поблизости HP, равное 4% от макс. HP Дори. Восстановить HP этим способом можно не чаще, чем раз в 0,1 сек.",
+                        "Name": "Sprinkling Weight",
+                        "Desc": "Dori gains the following effects for 3s after using <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color>:<br> · <color style='color:#FFACFF;'>Electro Infusion</color>.<br> · When Normal Attacks hit opponents, all nearby party members will heal HP equivalent to 4% of Dori's Max HP. This type of healing can occur once every 0.1s.",
                         "Icon": "UI_Talent_S_Dori_04"
                     }
                 ]

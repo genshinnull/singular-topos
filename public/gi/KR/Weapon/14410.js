@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "일반 공격으로 적을 명중 시킨 후, 대시나 대시를 대체할 수 있는 능력으로 소모되는 스태미나가 <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>22%</color>  감소한다. 지속 시간: 5초. 또한, 대시나 대시를 대체할 수 있는 능력을 사용한 후, 공격력이 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가한다. 지속 시간: 5초"
+                    " "
                 ]
             }
         }

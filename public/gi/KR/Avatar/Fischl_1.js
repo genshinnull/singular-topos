@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 죄멸의 화살",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 유야 정토의 검은 번개 정령이 황녀의 명령을 받아 그녀의 뇌영 화살에 깃든다. 단죄의 번개의 힘이 가득 찬 마법 화살은 강력한 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Bolts of Downfall",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the dark lightning spirits of Immernachtreich shall heed the call of their Prinzessin and indwell the enchanted arrowhead. When fully indwelt, the Rachsüchtig Blitz shall deal immense <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.118%",
                                     "47.709%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "46.784%",
                                     "50.592%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "58.136%",
                                     "62.868%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "57.706%",
                                     "62.403%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "72.068%",
                                     "77.934%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "밤을 순찰하는 그림자 날개",
-                        "Desc": "오즈를 소환한다. 암영과 뇌전으로 구성된 레이븐이 속세에 강림할 때 작은 범위 내의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>오즈는 존재하는 동안 <color style='color:#FFACFF;'>번개 에너지 탄</color>을 발사하여 주변의 적을 공격한다.<br><br>홀드하여 오즈의 위치를 조정할 수 있다.<br>오즈가 존재하는 동안 다시 한번 짧게 누르면 오즈를 자신의 주변으로 소환할 수 있다.<br><br><i>「이 황녀님의 시간은 아주 귀중하다고. 너희 같은 녀석들에게 낭비할 순 없어… 오즈, 나를 대신해 영원한 밤을 가르는 단죄의 번개를 내리거라.」</i><br><i>——《피슬 황녀 야화 · 4권 · 「세계와 영원히 이별한 부인」》</i>",
+                        "Name": "Nightrider",
+                        "Desc": "Summons Oz. The night raven forged of darkness and lightning descends upon the land, dealing <color style='color:#FFACFF;'>Electro DMG</color> in a small AoE.<br>For the ability's duration, Oz will continuously attack nearby opponents with <color style='color:#FFACFF;'>Freikugel</color>.<br><br>Hold to adjust the location Oz will be summoned to.<br>Press again any time during the ability's duration to once again summon him to Fischl's side.<br><br><i>\"My time is most precious, and I shall not waste it on the likes of you... Go, Oz, fall upon them, and bring down upon them your Rachsüchtig Blitz, that which tears open the long night.\"</i><br><i>—Flowers for Princess Fischl (IV): Farewell Frau Welt</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Fischl_01",
                         "ParamDesc": [
                             {
-                                "Desc": "오즈 공격 피해",
+                                "Desc": "Oz's ATK DMG",
                                 "ParamLevelList": [
                                     "88.8%",
                                     "95.46%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "소환 피해",
+                                "Desc": "Summoning DMG",
                                 "ParamLevelList": [
                                     "115.44%",
                                     "124.098%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "오즈 존재 시간",
+                                "Desc": "Oz's Duration",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초"
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "암야의 환상",
-                        "Desc": "오즈를 소환해 칠흑으로 엮은 두 날개로 피슬을 보호한다.<br>지속하는 동안 아래의 효과를 가진다:<br> · 오즈의 형태로 변해 고속 이동한다.<br> · 주변의 적에게 번개를 떨어트려 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다. 적 1명마다 낙뢰 피해를 1번만 받는다.<br> · 효과 종료 시 오즈는 필드에 머물러 황녀의 적을 공격한다. 만약 오즈가 필드에 있으면 오즈의 존재 시간이 초기화된다.<br><br><i>…저주받은 단죄의 피를 추종하여 따라온 야수 무리 중, 천 가지 세계의 적멸을 지켜본 까마귀 황제만이 그녀의 숭고함을 알아볼 수 있다. 그리하여 그는 칠흑으로 엮은 두 날개로 고귀한 황녀를 영원히 지켜주겠노라고 맹세했다.</i><br><i>——《피슬 황녀 야화 · 1권 · 「종말 해체 개요」》</i>",
+                        "Name": "Midnight Phantasmagoria",
+                        "Desc": "Summons Oz to spread his twin wings of twilight and defend Fischl.<br>Has the following properties during the ability's duration:<br> · Fischl takes on Oz's form, greatly increasing her Movement Speed.<br> · Strikes nearby opponents with lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents she comes into contact with. Each opponent can only be struck once.<br> · Once this ability's effects end, Oz will remain on the battlefield and attack his Prinzessin's foes. If Oz is already on the field, then this will reset the duration of his presence.<br><br><i>\"...In the hordes of beasts that follow the cursed blood, only Prince Nachtraben, who bore witness to the extinction of a thousand worlds, knows her true greatness. Thus the night wings he spreads are his eternal promise to protect Her Royal Highness.\"</i><br><i>—Flowers for Princess Fischl (I): End Time Zersetzung</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Fischl_01",
                         "ParamDesc": [
                             {
-                                "Desc": "낙뢰 피해",
+                                "Desc": "Falling Thunder DMG",
                                 "ParamLevelList": [
                                     "208.0%",
                                     "223.6%",
@@ -320,27 +320,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "별을 삼킨 까마귀",
-                        "Desc": "피슬의 차지 완료된 화살이 오즈에게 명중 시 오즈가 주변의 적에게 신성한 번개를 내리고 사격 피해의 152.7%에 달하는 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다",
+                        "Name": "Stellar Predator",
+                        "Desc": "When Fischl hits Oz with a fully-charged Aimed Shot, Oz brings down Thundering Retribution, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> equal to 152.7% of the arrow's DMG.",
                         "Icon": "UI_Talent_S_Fischl_05"
                     },
                     {
-                        "Name": "단죄의 뇌영",
-                        "Desc": "오즈가 필드에 존재 시 현재 필드 위에 있는 자신의 캐릭터가 적을 공격하여 <color style='color:#FFACFF;'>번개 원소 관련 반응</color>이 발동되었다면 적에게 신성한 번개를 내려 피슬 공격력 80%의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다",
+                        "Name": "Undone Be Thy Sinful Hex",
+                        "Desc": "If your current active character triggers an <color style='color:#FFACFF;'>Electro-related Elemental Reaction</color> when Oz is on the field, the opponent shall be stricken with Thundering Retribution that deals <color style='color:#FFACFF;'>Electro DMG</color> equal to 80% of Fischl's ATK.",
                         "Icon": "UI_Talent_S_Fischl_06"
                     },
                     {
-                        "Name": "황녀의 화원",
-                        "Desc": "몬드에서 탐색 임무 수행 시 소모하는 시간이 25% 감소한다",
+                        "Name": "Mein Hausgarten",
+                        "Desc": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_Expedition_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "그윽한 까마귀 눈",
-                        "Desc": "오즈가 필드에 존재하지 않을 때는 까마귀 눈으로 피슬을 지켜준다. 피슬이 적에게 일반 공격을 가할 시 오즈는 까마귀 눈을 통해 함께 공격해 공격력 22%의 피해를 준다",
+                        "Name": "Gaze of the Deep",
+                        "Desc": "Even when Oz is not present in combat, he can still watch over Fischl through his raven eyes. When Fischl performs a Normal Attack against an opponent, Oz fires a coordinated attack, dealing DMG equal to 22% of Fischl's ATK.",
                         "Icon": "UI_Talent_S_Fischl_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "신성한 판결의 그림자 깃털",
-                        "Desc": "<color style='color:#FFD780;'>밤을 순찰하는 그림자 날개</color> 발동 시 추가적으로 공격력 200%의 피해를 주고 영향 범위가 50% 확대된다",
+                        "Name": "Devourer of All Sins",
+                        "Desc": "When <color style='color:#FFD780;'>Nightrider</color> is used, it deals an additional 200% ATK as DMG, and its AoE is increased by 50%.",
                         "Icon": "UI_Talent_S_Fischl_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "심연색의 검은 날개",
-                        "Desc": "<color style='color:#FFD780;'>밤을 순찰하는 그림자 날개</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Wings of Nightmare",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nightrider</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Fischl_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "황녀의 환상 이야기",
-                        "Desc": "<color style='color:#FFD780;'>암야의 환상</color> 발동 시 주변의 적에게 공격력 222%의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>스킬 효과가 사라지면 피슬의 HP를 20% 회복한다",
+                        "Name": "Her Pilgrimage of Bleak",
+                        "Desc": "When <color style='color:#FFD780;'>Midnight Phantasmagoria</color> is used, it deals 222% of ATK as <color style='color:#FFACFF;'>Electro DMG</color> to surrounding opponents.<br>When the skill duration ends, Fischl regenerates 20% of her HP.",
                         "Icon": "UI_Talent_S_Fischl_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "암야 묵시록",
-                        "Desc": "<color style='color:#FFD780;'>암야의 환상</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Against the Fleeing Light",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Midnight Phantasmagoria</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Fischl_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "영야의 금수",
-                        "Desc": "오즈의 존재 시간을 2초 연장한다. 또한 오즈가 현재 필드 위에 있는 자신의 캐릭터와 함께 공격하여 피슬 공격력 30%의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다",
+                        "Name": "Evernight Raven",
+                        "Desc": "Extends the duration of Oz's presence on the field by 2s. Additionally, Oz performs coordinated attacks with your active character when present, dealing 30% of Fischl's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.",
                         "Icon": "UI_Talent_S_Fischl_04"
                     }
                 ]

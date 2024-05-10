@@ -4,501 +4,501 @@ var _AvatarFetterConfig_ = {
     "25": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "飛雲商会に行秋という名の坊ちゃんがいることを、璃月港の商人はみんな知っている。<br>行秋は穏やかで礼儀正しく、勉強熱心でもあるため、若い世代の中で優れた存在だと思われていた。<br>次男である彼は、商会を仕切る必要はないが、大手商家の出で勤勉な若者が少ないこともあり、行秋は教師たちからも一目を置かれる存在だ。<br>父親に商人としての心得を学んでいる行秋の兄も、行秋は将来大成すると思っている。<br>しかし実際の行秋は、商売の心得や先人の言葉などを読んだ後の時間、いつも武俠小説ばかりを読んでいる。<br>時にふと姿を消すこともある。一体どこに行ったのか、何をしていたのかと聞かれると、彼はいつも「儚い人生の中で一瞬の暇を得ただけだ」と答えている。",
+                "Title": "Character Details",
+                "Content": "Every merchant in Liyue Harbor knows of Xingqiu from the Feiyun Commerce Guild.<br>All see him as a kind and well-mannered young man who is an excellent student, a top talent in every sense.<br>As the second-born son of the family, Xingqiu is not required to shoulder the burden of managing the Guild's affairs. However, Xingqiu possesses a unique scholarly talent among his peers — that is, the offspring of Liyue's wealthiest merchants — and was often praised by his tutors as a young student.<br>Xingqiu's elder brother, while learning the family business from their father, firmly believed that Xingqiu would become a great asset to the business one day.<br>However, little did he know that Xingqiu, after finishing the dauntingly thick volumes on commerce and philosophy, would hollow them out and sneak martial art novels into them, which he read incessantly thereafter.<br>Sometimes, Xingqiu suddenly disappears for hours at a time with no explanation. When asked why, he simply replies: \"A moment of solitude.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "行秋にとって、「儚い人生の中での一瞬」には様々な意味が含まれている。<br>「万文集舎」で新たに入荷された小説を読む時があれば、「和裕茶屋」でオーナーの雲菫に新しいドリンクを開発してほしいと駄々をこねる時もある。<br>そしてたまに、「一人で人助け」ということを意味している時もある。<br>匪賊を倒したり、怪物を駆逐したり、泣いている子供のために木に引っ掛かった凧を取ってあげたり…それは全て行秋にとって「人助け」なのである。<br>そして、武俠小説によくある「身分を隠して訪問する」物語のように、冒険の終わりに、武力では解決できないような複雑な問題を飛雲商会の力で解決することも、行秋は少しも躊躇わないのだ。",
+                "Title": "Character Story 1",
+                "Content": "To Xingqiu, \"a moment of solitude\" can mean all sorts of things.<br>Examples include visiting Wanwen Bookhouse to peruse the latest novels and going to Heyu Tea House to sample Yun Jin's latest drink.<br>Sometimes, it means that he is off to fight for justice in the name of chivalry.<br>Defeating bandits on the road, driving away monsters, helping distressed children by fetching their kites from the tree tops... there are all manner of responsibilities that fall into the category of chivalry.<br>Inspired by tropes from his beloved martial arts novels — such as the king who wears a disguise and mingles with the common folk — Xingqiu does not hesitate to leverage the power of the Feiyun Commerce Guild to resolve more complex issues when violence isn't the answer.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "ある日、行秋の兄は弟の元を訪れたが、部屋には誰もいなかった。行秋が戻った時、廊下で待つ兄とばったり会った。<br>「お前の部屋があまりにも汚いから、片付けておいたぞ。行秋よ、お前は俺と同じ、飛雲商会を背負う人間なのだから、みんなの手本となる人でなければならない。部屋の乱れは心の乱れだぞ。昔、仙人様が…」<br>30分も説教した後、兄はやっと彼を解放した。しかし、次に兄は不可解な言葉を残した。<br>「次からもうお前の部屋には勝手に入らない。使用人たちにも言っておくから」<br>訳の分からない言葉に、行秋はどう返事すべきか分からなかった。そして、そんな行秋を置いて部屋を出た兄は、悲しい表情で独り言を漏らす。<br>「ベッドの下に本を隠すなんて…どんな本かはお兄ちゃんは見ないでおくから。はぁ、行秋も大人になったんだな。俺の事も口うるさい奴だと思ってるのだろうか。そうか、これが…思春期というやつなのかな？」<br>——その後、行秋自身もおかしいと思い始めた。自分が大量の武侠小説を隠しているのは、使用人たちの知恵と勇気を試すためだったのが、なぜ今日になっても誰も探そうとしないのだろう。",
+                "Title": "Character Story 2",
+                "Content": "One day, Xingqiu's older brother came looking for him, only to find he wasn't around. When Xingqiu later returned, he came across his brother in the hallway.<br>\"Your room was a mess, so I cleaned it up. Listen, both you and I are responsible for the reputation of Feiyun Commerce Guild. We have to act the part. If you can't clean up a room, how will you clean up the world? An adeptus once said...\"<br>After half an hour of lecturing, Xingqiu was finally let go, but his brother said something strange at the end:<br>\"I'll not enter your room without permission next time... I'll make sure the maids do the same.\"<br>Xingqiu had no idea what he was talking about. However, as his brother turned away, with a despondent look upon his face, he muttered to himself:<br>\"Those books under his bed... No. No, I shouldn't go looking at what kind of books they are... Xingqiu is growing up after all... Don't want to be lecturing him all the time... Puberty perhaps?\"<br>Afterwards, even Xingqiu found it odd. Expecting that one of the maids would have something to say about the stash of martial arts novels under his bed, he had long since prepared his response, but in the end, no one ever bothered to check his room again.",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "数年前、行秋が緋雲の丘にある本屋「万文集舎」に入り浸らないよう、父親は、武芸を学ばせるために彼を「古華派」に送り出した。しかし「古華派」はすでに没落した門派で、きちんと教えられる師範もいない。申し込んだ際に見た豪華な道場でさえ、一時的に借りたであると行秋はすぐに察した。<br>もちろん、父親はそれを承知の上で彼をそこに送った。趣味や娯楽として、見た目が華やかなだけの剣術を習ってもらうつもりだったからだ。<br>しかし、皆の予想を遥かに超える出来事がおきた。様々な知識を本で学んだ行秋は、すぐにコツを掴み、己の知識を使い、長らく没落していた古華武術を振興させたのだ——もちろん、それは少し経ってからの出来事である。<br>入門したばかりの行秋は、最初こそ古華派の実力に失望したものだが、世渡りに使う「小策」を目にした瞬間、やる気が沸き上がった。<br>石灰の粉、煙霧の砂、紙の魚、剣を飲み火を吹く…商人の家に生まれた行秋は、このような豊富な選択肢を持つ感覚が好きなのだ。<br>そして、きっとこれは自分の人助けにも役立つものでもある。この時、彼は古華派の奇術を全て覚えると決めたのだった。",
+                "Title": "Character Story 3",
+                "Content": "To keep Xingqiu from spending his whole day at Wanwen Bookhouse in Feiyun Slope, his father agreed to let him learn martial arts from the Guhua Clan. Much to his dismay, Xingqiu quickly discovered that Guhua was a dying art that had been in constant decline for years. There was no proper tuition and it turned out the luxury dojo he had signed up in didn't even belong to the clan — they had just rented it temporarily to keep up appearances.<br>Xingqiu's father was, of course, fully aware of this state of affairs in advance. To him, the whole thing was just for fun. He thought Xingqiu would be content to learn a spot of bladework for show, not for serious self-defense.<br>He hadn't counted on the prodigiously intelligent and extremely well-read Xingqiu being as outstanding a talent in Guhua as he was in every other discipline he had turned his hand to. A combination of his own intuition and extensive knowledge of ancient literature meant he was able to completely revitalize the dead art.<br>Xingqiu was disappointed by Guhua's martial arts program at the beginning, but he found the other tricks they taught to be exactly what he had hoped for.<br>Quicklime, smoking sand, paper fish, sword-swallowing, fire-breathing... Xingqiu was spoilt for choice.<br>He decided on the spot that he would learn them all, no matter how long it would take him. He reasoned that they would be useful to have in his repertoire during his future exploits as a chivalrous hero.",
                 "Tips": [
-                    "好感度Lv.4後に解放",
-                    "シナリオ「出自は問わない」をクリアする"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー4",
-                "Content": "剣客のお坊ちゃんである行秋は、よく知らない人の前では物静かだが、本当はとても活発で、親しい人に対してかなりお喋りである。そして、彼の兄ほどではないが、十分やんちゃでわんぱくでもある。<br>そんないたずらっ子な行秋の被害者は、主に璃月周囲の山道を往来する方士——重雲である。<br>「重雲、重雲、昨日幽霊が出る屋敷を見つけたよ。手慣らしにうってつけだ」<br>「重雲、重雲、信じてくれ、あのお化け屋敷の罠は僕の仕業じゃ…えっ？お化け屋敷じゃない？えっと、それは僕も予測できっこないよ…」<br>「重雲、重雲、そんなに睨まないでくれ…ほら、君あざだらけだから、休んだほうがいいよ…」<br>「重雲、重雲、うちにスメール国の貴族の家でオイルセラピーを学んできた使用人がいてさ、彼女に君の傷を診てもらおう。嫌とは言わないでくれよ…」",
+                "Title": "Character Story 4",
+                "Content": "There are two sides to the swashbuckling Xingqiu's personality. While quiet and unassuming in front of strangers, he is gregarious and chatty in the company of close friends and family. Though more restrained than his elder brother, he even has a playful and mischievous side.<br>The one who usually bears the brunt of his bizarre sense of humor is someone named Chongyun, an exorcist usually found on one of the forest trails around Liyue.<br>\"Chongyun... I found a haunted house for you to practice in...\"<br>\"Chongyun, you have to believe me... It wasn't me who laid the traps inside that haunted house— What? It's not haunted? Well... I, uh, couldn't have known that, could I?\"<br>\"Chongyun... Don't glare at me like that... Look, you're injured. You'd better just lie there and get some rest.\"<br>\"Tell you what, Chongyun, we have a maid who learned the art of essential oil therapy in a nobleman's house in Sumeru... How about I ask her to tend to your wounds? You owe me for this, though...\"",
                 "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「出自は問わない」をクリアする"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー5",
-                "Content": "「義侠心」という言葉の解釈は十人十色かもしれない。<br>自由に生きることだったり、善悪がはっきりしていることだったり、正義感を持つことだったり…<br>行秋にとって、「義侠心」の意味はいいことをして、いい人になることである。<br>本来、璃月港の商人の子供として、彼の本分はビジネスの場で生きることだ。「義侠心」からは離れていくはずだった。<br>しかし「神の目」のおかげで、彼はかつて憧れることしかできなかった「伝説の逸話」を、自ら作れるようになった。<br>もちろん、商会のことを放っておくわけにはいけないが、自らの手で人助けすることは、行秋を満ち足りた気分にさせてくれる。<br>行秋の笑顔が崩れるのは、他人が「任侠」に対してくだらない憶測を述べた時だけだ。<br>地位、名利、闇取引…任侠の心をこう解釈されると、彼は表情には出さないが心の中で必ず相手をブラックリスト——彼の一番嫌いなニンジンよりも下等の位に入れる。",
+                "Title": "Character Story 5",
+                "Content": "The notion of chivalry means different things to different people.<br>Chivalry means listening to your conscience calling you to action when you see an injustice, right? Or is chivalry simply about knowing right from wrong? No, that's not enough — it must have something to do with being a righteous person...<br>To Xingqiu, chivalry simply means: be good, and do good.<br>As a son of a wealthy merchant in Liyue Harbor, he was born to ride the waves in the world of trade. Notions of chivalry should have gradually left him as he grew up.<br>However, obtaining a Vision changed everything — it meant he was finally able to accomplish those legendary deeds he could only dream of as a child.<br>Of course, there is no way he can completely divest himself of his duties in the Guild, but so long as he gets to go out and be the hero even occasionally, he is perfectly content with his life.<br>The only thing that can wipe the smile from Xingqiu's face is when cynics question the true motives of chivalrous heroes.<br>Rank, reputation, reward, shadowy deals... Whenever Xingqiu hears people smearing the names of true heroes, the expression on his face may not change, but he will be sure to add that person to the special section of his blacklist reserved for people he despises even more than carrots.",
                 "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「出自は問わない」をクリアする"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             },
             {
-                "Title": "『沈秋拾剣録』",
-                "Content": "行秋が自分の経歴を元に『沈秋拾剣録』という武侠小説を書き、璃月港で出版しようとした。<br>しかしながら、璃月港の出版社に「常軌を逸した設定につまらない物語の展開、誰もこんな小説を読まないぞ」と出版を断られた。<br>納得行かなかった行秋は自分で数冊を印刷し、こっそりと勝手に行きつけの本屋「万文集舎」に置いた。残念ながらこの本に興味を持つ人はほとんどいなかった、行秋はかなりショックを受けた。<br>でも行秋は知らなかった。たまに通りかかった稲妻の商人がこの本を母国に持って帰ったところ、小説は稲妻で大人気を得た。さらに稲妻の文人は皆行秋の書き方を模倣し、たくさんの小説を書いたが、『沈秋拾剣録』を超えた小説はなかった。あれからこの小説は常に稲妻の文壇の一角を占めている。",
+                "Title": "\"A Legend of Sword\"",
+                "Content": "Xingqiu once wrote a martial arts novel named \"A Legend of Sword\" based on his own experiences, intending to publish it in Liyue Harbor.<br>To his surprise, his manuscript was rejected by local publishing houses, who believed that no one would have any interest in a story with \"a setting as wildly unrealistic as the plot is banal.\"<br>Undeterred, Xingqiu had a few copies printed privately, and sneakily placed them on the shelves of Wanwen Bookhouse during one of his many trips there. But just as the publishers had suspected, it failed to garner much interest from readers. This was quite a blow to Xingqiu's confidence.<br>Unbeknownst to him, however, a passing merchant from Inazuma did purchase a copy to bring home, where it received rave reviews. Writers the region over attempted to copy the success of \"A Legend of Sword,\" but none succeeded — it maintains permanent residency in the number one bestseller spot to this day.",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "神の目",
-                "Content": "ここ数百年、武学門派「古華派」はどんどん没落していった。最盛期の「古華派」は、槍と剣法で璃月で名を轟かせていた。噂によれば、古華派には門外不出の三つの秘術がある——槍法「刺明の法」、剣法「裁雨の法」、そして剣と槍の二刀流の「生克の法」。この三つの秘術は、歴代の当主の工夫によりどんどん強くなり完成の域に達したが、威力だけがどんどん弱くなった。そのせいで古華派は衰退し、門生も去っていった。…三つの秘術はお蔵入りになり、次の継承者の出現を待つことになった。<br>数年後、衰退した古華派に行秋が訪れた。ここ数百年の間で、四年以内に「武理」を悟った者は行秋しかいない。<br>古華の槍や剣術の真髄は「剣を指の如く使う」ことだ。璃月の数々の門派ではごく普通の考えである。しかし、行秋は違うと思った。槍と剣の使用の根本は「神の目」の使用だと。武人なら「神の目」を自身の体の一部だと思い、そして槍と剣を「神の目」の一部だと考えるべきだ、というのが行秋の考えである。すなわち、槍術と剣術の本質は瞳術そのもの。<br>真理を悟った行秋は、「武理の口訣」を作成した。当時の古華派の当主はそれを読み涙を流し、そしてその場で宣言した。「行秋が古華派を必要とするのではなく、古華派が行秋を必要とするのだ」。あれから、この口訣は古華派の要地である「王山庁」に保管されるようになった。部外者だけではなく、門生も閲覧禁止となっている。<br>以下は口訣の全文である。<br>長きこと古華派の武を修錬し、其の奥義全て習得せし。古華槍と剣術は古臭く、今変革の時なり。<br>古華の剣、雨に打たれし花びらの如く。花びらは拾えど、雨は拾えず。古華の槍は燃ゆる燈火の如く。燈火は消え、そして又燃ゆ、まるで燃えたり霞のごとし。<br>燃ゆ霞のひかり、何といふかがやきならむ。人は剣を己が身の指とたとえれど、我は剣人の目と思えし。<br>眼差しは物にとらわれず、正に活殺自在の剣なり。其の疾きこと龍の如く、目は剣、橫目は槍なり。<br>——実は、この口訣が未公開になった理由はたった一つ、行秋の字が汚すぎるからである。",
+                "Title": "Vision",
+                "Content": "The martial arts school known as the Guhua Clan has been in decline for several hundred years now. In its heyday, the name of the Clan rang like steel throughout the harbor. It was said that the Clan harbored three great secret arts — the ways of the \"Light Piercer\" for polearms, \"Rain Cutter\" for swords, and \"Life Ender\" for those who excelled in both. The three arts would be refined over the generations, and with time would reach their apex. Yet the Clan's strength would continue to wane, leading to them losing their influence... The three arts became diamonds hidden in the rough, quietly awaiting a successor.<br>After many years, the Guhua Clan would finally get one in Xingqiu. It was he who successfully grasped the ancient \"Martial Principle\" after merely four years of study.<br>The Guhua weapon arts stress using the weapon as an extension of your body, and indeed this is a common idea amongst the various schools of martial arts in Liyue. But the way Xingqiu saw it, the basis of the polearm and sword was the use of a Vision. Martial artists were meant to see a Vision as an extension of themselves, and see their weapon as an extension of the Vision. Hence, he says: the arts of both the polearm and the sword are just the art of the \"eye.\" <br>Having come to this epiphany, Xingqiu took up a quill and penned a verse on the Martial Principle. Reading it, the Guhua head was shaken with tears, declaring that \"it is not Xingqiu who needs the Guhua Clan, but the Guhua Clan that needs Xingqiu.\" Since then, this verse has been sealed up at the Clan headquarters at Wangshan Hall. Disciples are proscribed from reading it, much less outsiders.<br>The verse reads thus:<br>Guhua's arts I have studied long, in its secrets I am trained, now its long-lost depths fall upon me like the coming of blessed rain.<br>The beating heart of Guhua's sword art is as a shower of floating flowers. One amidst may seize a bloom, but those without read only doom.<br>The Guhua lance is a lantern's dance, like flames in night's deep glooming. Like sparks, they scatter with ease in the dark, then join like the daybreak looming.<br>They say the sword is as your arm — I say its glint is the beholder's eye, a light like the bright dawn coming.<br>Those who wander are burdened not. Freely they cut rain, and enlightened they pierce light. Like a snaking dragon, they cannot be subdued. In their right eye the blade, and in the other the spear.<br>This text should have been free for all to read. The only reason why it was sealed is the dreadful handwriting.",
                 "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「出自は問わない」をクリアする"
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Bookworm Swordsman\""
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "初めまして…",
-                "Content": "僕は行秋、ただの読書好きだ。不束者だが、君のために尽力するよ。せっかくこういうセリフを言えるんだ、ハハッ、悪くないね。",
+                "Title": "Hello",
+                "Content": "Xingqiu at your service, my liege! I humbly trust that even one such as I, a mere bookworm, may yet prove to be of some utility under your wise leadership. Nice, I don't often get a chance to speak with such formality. It felt pretty good!",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 夜を独歩す",
-                "Content": "「明月や、夜を独歩す、かたわらに、悪龍罰すも、また一興」",
+                "Title": "Chat: Night of Solitude",
+                "Content": "'Twas on a deserted moonlit night that the hero approached the vile dragon's limpid lair...",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 文章",
-                "Content": "「衣へと、言の葉綴る、筆先は、童に帰り、思うがままに」",
+                "Title": "Chat: Literature",
+                "Content": "I never embark on a journey without a good book to accompany me.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 暇を得る",
-                "Content": "「儚い人生の中で一瞬の暇を得た」というやつだ、ハハッ。",
+                "Title": "Chat: Taking a Break",
+                "Content": "Now this is what I call, \"a moment of solitude.\"",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 読書",
-                "Content": "ふむふむ、なるほど…えっ？次回お楽しみに？むっ…",
+                "Title": "Chat: Reading",
+                "Content": "Oh my goodness... Oh my gosh... Wow— Huh? \"All will be revealed in the next volume\"? Aw, drat...",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 新刊",
-                "Content": "そろそろ「万文集舎」の新刊入荷日だな…ついでに行ってみないかい？",
+                "Title": "Chat: New Books",
+                "Content": "If my calculations are correct, Wanwen Bookhouse is due to receive a batch of new releases today. Might we add a small detour to our adventure?",
                 "Tips": []
             },
             {
-                "Title": "雨の日…",
-                "Content": "そういえば、うちの商会の錦の傘は日傘としても雨傘としても使えないみたいだ。唯一の使い道は壁に飾るだけだよ。",
+                "Title": "When It Rains",
+                "Content": "My family makes ornate umbrellas that block neither rain nor shine. Their sole purpose is for decoration upon a wall.",
                 "Tips": []
             },
             {
-                "Title": "雨上がり…",
-                "Content": "晴れてよかった、でないと本がカビてしまう。",
+                "Title": "After the Rain",
+                "Content": "Good, the rain has stopped. Any longer and my books would have gotten wet.",
                 "Tips": []
             },
             {
-                "Title": "雪の日…",
-                "Content": "こういう日にだけ、本屋より自宅のほうがいいと思うんだ。うちは暖をとるための炭がいくらでもあるけど、本屋は火気厳禁だからね。",
+                "Title": "When It Snows",
+                "Content": "Only when it snows like this would I prefer to be at home than in a book store. For there is a well-stocked fireplace at home, while there is no fire allowed in book stores.",
                 "Tips": []
             },
             {
-                "Title": "晴れの日…",
-                "Content": "修行…いや、読書日和だね。よせ、僕の顔に字なんて書いていない、じっと見ないでくれ。",
+                "Title": "When the Sun Is Out",
+                "Content": "Great weather for practicing martial arts, but perfect weather for reading. Hey, what's that ridiculous look for? You look as if you're trying to decipher some strange text written on my forehead.",
                 "Tips": []
             },
             {
-                "Title": "おはよう…",
-                "Content": "おはよう。朝の時間は貴重だから、自分の好きなことができたらいいな。",
+                "Title": "Good Morning",
+                "Content": "Morning! The morn hours are precious. Spend them on that which matters to you.",
                 "Tips": []
             },
             {
-                "Title": "こんにちは…",
-                "Content": "昼ごはんは米よりも、菓子のほうが食べたいな。書斎で食べれば、父上や兄上に知られることもない…ん？一緒に来るのか？うん…本に食べかすを落とさなければいいよ。",
+                "Title": "Good Afternoon",
+                "Content": "I am uninclined to eat a heavy meal this luncheon, but instead indulge in some baked treats. As long as I eat in the study, my father and brother never have to know! Oh, you want to join me? Well... As long as you don't get crumbs on the books, I suppose it's fine.",
                 "Tips": []
             },
             {
-                "Title": "こんばんは…",
-                "Content": "ホタルを捕って読書に使ってみたくないかい？むっ、僕の冗談を真に受けるなよ、目に悪いぞ。",
+                "Title": "Good Evening",
+                "Content": "What say you we snatch a few fireflies and read in the light they give? Hehe... Hey, I'm joking. Seriously, don't, it's bad for your eyesight.",
                 "Tips": []
             },
             {
-                "Title": "おやすみ…",
-                "Content": "明日もいつもの場所にいるよ。君が道に迷わない限り、きっと見つけるさ。",
+                "Title": "Good Night",
+                "Content": "You will find me in the same place as ever tomorrow. So I'll see you then. Unless you manage to get lost on the way.",
                 "Tips": []
             },
             {
-                "Title": "行秋自身について…",
-                "Content": "みんなの前で礼儀正しくしてるのは、みんなが僕のことを飛雲商会の次男坊だと思ってるから。君に素を見せてるのは、君が僕をそんな目で見てないからだろうね。",
+                "Title": "About Xingqiu",
+                "Content": "I always have to put on an act around other people, because they see me only as the second son of the Feiyun Commerce Guild. It's a relief that I can just be myself around you. I think it's because you don't see me in the same way.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "読書仲間について…",
-                "Content": "君と僕は読書仲間だよね。ん？喧嘩？古華派？戦友？…ちょ、何を言ってるかな。二人の秘密だって言ったじゃないか！",
+                "Title": "About Us: Reading Buddies",
+                "Content": "I would say we are book buddies. Huh? Combat? Guhua Clan? Comrades in arms? ...What on earth are you talking about? I told you that's our little secret!",
                 "Tips": []
             },
             {
-                "Title": "契りについて…",
-                "Content": "君と契りを結ぶ、さっそく絶雲の間の祭壇に行くぞ。だめだ、断るなんて許さない。君は僕の内情を知ってしまったし、僕がずっと隠してきた本当の自分を知ってしまったんだ…君を手放すわけにはいかない。君が…手を引かないと約束してくれるなら話は別だけど。",
+                "Title": "About Us: Swornship",
+                "Content": "We should become sworn siblings, let's go to the altar at Jueyun Karst. Nope, no ifs, no buts, you know too much about me! You know the real me, the one I normally have to hide. I simply can't let you go until you promise me you will go through with it!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について · 古書",
-                "Content": "「神の目」に関する記載は少ないが、僕が集めた古書に特別な記述があるんだ。探してくるから待ってて。",
+                "Title": "About the Vision: Ancient Books",
+                "Content": "There aren't many records on matters concerning Visions, but I do have a passage dedicated to the topic in my collection of ancient texts. I can lend it to you if you want.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "「神の目」について · 理解",
-                "Content": "本を読んで悟ったんだけど、槍術と剣術の本質は瞳術にある。うん、説明するのは少し難しい…もし、ちゃんと知りたいなら、僕と一緒に「王山庁」に行こう。先に言っておくけど、笑ってはいけないからね。",
+                "Title": "About the Vision: Realization",
+                "Content": "I've come to an epiphany based on some things I've been reading — ultimately, the arts of both the polearm and the sword are just the art of hand-eye coordination. Ugh, it's a little difficult to explain... If you want to know more, come with me to Wangshan Hall. But first, you have to promise me you won't laugh.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "シェアしたいこと…",
-                "Content": "璃月の行かないと損する場所？この質問は難しいなぁ…でも、なくなると悲しい場所なら…「万文集舎」は不動の一位で、「古華堂」もトップ10に入るかな。",
+                "Title": "Something to Share",
+                "Content": "Must-see places in Liyue? That's a tough question. Hmm... The place I would miss the most if it disappeared would be the Wanwen Bookhouse, first and foremost. The Guhua Sect would be in the top ten, too.",
                 "Tips": []
             },
             {
-                "Title": "興味のあること…",
-                "Content": "昔はウサギで、今は鹿かな。僕にとって、九死の時に見せる義侠心は全てを捨てる覚悟であって、鹿は九死から新たに生まれる希望だからね。もう一度会ってみたいな。",
+                "Title": "Interesting Things",
+                "Content": "I used to like rabbits, but I'm more a fan of stags now. To me, the saying \"May my final stand be a monument to chivalry\" is about abandoning worldly possessions and reaching enlightenment. But the stag's final resting place represents the hope for life anew. Oh, how I'd love to see it again.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "北斗について…",
-                "Content": "北斗殿は僕の尊敬している方だ。でも、できれば僕のことを「坊や」って呼んだり、会う度に僕の髪をわしゃわしゃしたりするのはやめてほしいかな。",
+                "Title": "About Beidou",
+                "Content": "I have great respect for Lady Beidou. I just wish she wouldn't call me \"kid\" and ruffle my hair each time she sees me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "凝光について…",
-                "Content": "天権様は敬重しなくてはいけない相手だ、でないと父上や兄上に迷惑をかけるからね。ん？彼女本人？そうだな…うん、悪口はやめておこう。",
+                "Title": "About Ningguang",
+                "Content": "In her capacity as the Tianquan, I am obliged to respect her. Otherwise, it could create issues for my father and brother. On a personal level? Let me think... I think I will go with \"no comment.\" I shan't speak ill of others.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "重雲について…",
-                "Content": "はあ、重雲のやつか、彼は僕の秘密を知ってるけど一緒に任務を行うとなると、気を付けないといけない。今の彼はまだ「武」にこだわっていて、「義侠」の心を理解してないからね。まだまだ鍛錬が必要だ…特に、辛いものを食べることに関してはね、ハハハ。",
+                "Title": "About Chongyun",
+                "Content": "Ah, dear Chongyun. Though he understands me quite well, one has to exercise caution when teaming up with him to go on a quest. He is making good progress in the martial arts, but I would say he hasn't quite internalized the chivalric code yet... He needs more practice. Especially at eating spicy food...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "雲菫について…",
-                "Content": "雲菫はね、気に入った飲み物を飲むと、芝居の創作意欲が上がるんだ。僕の寝台の下に茶葉入れが置いてあるのも、彼女がやる気をなくした時にあげるためなんだよ。そうすれば、僕はずっと侠客物語を楽しめる。",
+                "Title": "About Yun Jin",
+                "Content": "When Yun Jin drinks a beverage she is fond of, she will be inspired to write a new play. So, I keep a jar of tea leaves under my bed at all times, ready to deliver to her on the day that her inspiration dries up. This way, I shall never run out of heroic tales to listen to!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "胡桃について…",
-                "Content": "あの小娘は今の往生堂の堂主だよ。ん？彼女をどう思ってるかって？…やり方に関しては噂話を聞いてもしょうがないよ。人を理解するには、相手の本当にほしいものを理解しなければいけないからね。",
+                "Title": "About Hu Tao",
+                "Content": "Ah yes, the young lady who is now the Master of the Wangsheng Funeral Parlor. If you're asking what I think about her as a person... Well, there are all sorts of rumors about the way she works. But I think if you really want to understand someone, you need to find out what they are really after.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "七七について…",
-                "Content": "七七は謎だらけって感じだね。でも白朮先生がいると、彼女とは話せないんだ。そうだな、白朮先生が診察に出かける時を狙ってさ…",
+                "Title": "About Qiqi",
+                "Content": "I've always thought there is more to Qiqi than meets the eye. But it's impossible to have a conversation with her when Baizhu's around. Hmm... We could wait till Baizhu makes a home call to one of his other patients and corner her...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "香菱について…",
-                "Content": "香菱に会った時は、彼女の表情を観察してみるといい。特に食材を手に入れたばかりの彼女が楽しそうに笑うほど、危ないんだ。試食を迫られたら…まあ、そういう時、僕は重雲を身代わりにするけどね。",
+                "Title": "About Xiangling",
+                "Content": "When you first spot Xiangling out and about, the first thing you should do is check the look on her face. Especially when she's just coming back from collecting new ingredients — the more excited she looks, the more dangerous it is to approach. Because if she sees you, she'll force you to taste-test her latest concoction... I usually get Chongyun to handle these situations, hehe...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "辛炎について…",
-                "Content": "辛炎は一体どこで演出してるんだ？チ虎岩から玉京台まで、どこもかしこも彼女から逃げられないじゃない…はあ、静かに本を読む時間はどんなに貴重か。",
+                "Title": "About Xinyan",
+                "Content": "Where does Xinyan perform? Anywhere from Chihu Rock to Yujing Terrace — no spot is untouched by her disruptive presence... A quiet day when I can curl up with a good book is a rare treasure indeed.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "アルベドについて…",
-                "Content": "次巻、次々巻、次々々巻の大事なシーンにどんな挿絵を入れるか全部考えておいたぞ！あっ、急いで文にして白亜先生に送らないと…",
+                "Title": "About Albedo",
+                "Content": "I've thought of all the illustrations I want for each major event in the next three volumes! I should write my thoughts down before I forget them, and send them to Mr. Kreideprinz...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "鍾離について…",
-                "Content": "父上と兄上がこの方を招待してるところを見たことがある。相手をとても敬っていたから、すごい人物なんだろうね。そういえば、彼は仙人の葬儀を担当すると聞いた、きっと物知りだと思う。彼の秘密を一緒に探ってみないかい？",
+                "Title": "About Zhongli",
+                "Content": "My father and brother entertained that gentleman as a guest once. From the way they were acting, he must be a very high-profile figure indeed. I also heard that he directs funerals for the adepti, so he must surely have great depth to his character. We should do some digging and see what we can find out about him!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "申鶴について…",
-                "Content": "申鶴さんの僕を見る目つきは、少し恐ろしい感じがする。だから僕も、気軽には話しかけられない。ふむ…おかしいな、まさか無意識のうちに彼女…もしくは彼女の周りの人からの恨みを買ったのだろうか？",
+                "Title": "About Shenhe",
+                "Content": "I find that Miss Shenhe seems to look at me somewhat fiercely, so I daren't approach her lightly. Bizarre, did I inadvertently upset her? Or maybe... upset someone close to her?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "夜蘭について…",
-                "Content": "「千の顔を持つ」という言葉を聞いたことはあるかい？夜蘭さんは、まさにそういった感じがする。あの人がうちを訪れた時、父上と兄上は礼をもって接し、向こうもまた礼をもって応えてくれた。まるで親切で落ち着きのあるお姉さんのようだったよ。けど、他のところで彼女を見かけた時、全然印象が違ったんだ。",
+                "Title": "About Yelan",
+                "Content": "Have you heard the expression \"same person, different face\"? Ms. Yelan gives me precisely this feeling. When she came to visit my family, my father and brother treated her with respect, and she was pleasant and polite in return. She seemed like a kind and mature young lady to me. But when I saw her elsewhere, she gave a completely different impression.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "嘉明について…",
-                "Content": "嘉明の仕事には、俠気の風格がある。考えてもみてごらん…風が吹き荒れる月光なき闇夜、屈強な黒衣の少年がいかめしい瑞獣を携えて、盗賊と悪党を完膚なきまで打ちのめす——今度彼に時間があれば、ぜひとも鏢師としての経験で得てきた見聞を話してもらいたいものだ。そのときは…君も一緒に聞きに来るかい？",
+                "Title": "About Gaming",
+                "Content": "Gaming's work has all the trappings of a chivalric hero. Picture the scene — on a dark and moonless night, a lone young figure clad in black stands fearless on a secluded country road. They say his mastery of the martial arts is unparalleled, and the mythical beast by his side always does his bidding... Bandits and brigands beware, for none who challenge him come away unscathed... When he has the time, I'd love to hear more about his experiences as a guard. You should come along too.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "行秋を知る · 1",
-                "Content": "最近、調子はどうだい？時間があるなら、「万文集舎」に来てみるといいよ。",
+                "Title": "More About Xingqiu: I",
+                "Content": "Are you keeping well, my liege? If you have no other matters to attend to, might I recommend a trip to the Wanwen Bookhouse?",
                 "Tips": []
             },
             {
-                "Title": "行秋を知る · 2",
-                "Content": "どうしていつもひとりで本を読むかって？学問を好むのって、悪いくせじゃないだろ。特別なことなんてないよ、うん、本当にないよ。",
+                "Title": "More About Xingqiu: II",
+                "Content": "You ask why I enjoy reading in solitude? ...Studiousness can hardly be considered a bad habit. There's not much more to it than that. Really.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "行秋を知る · 3",
-                "Content": "時間を空けておいてくれたのかい？ああ、僕もいつでも出発できるよ。本？ハハッ、いいんだ、本は帰ってからでも読めるけど、僕たちの助けを必要とする人たちを待たせるわけにはいかないからね。",
+                "Title": "More About Xingqiu: III",
+                "Content": "Your schedule is free today? Wonderful. I am ready to leave whenever you are. ...My book? Oh, never mind that! I can always pick up where I left off when I get back. But those in distress who need our assistance cannot afford to wait.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "行秋を知る · 4",
-                "Content": "いい案があるって？僕たちが前にしてきたことをモデルに、推理と武侠要素のある小説、『万文集事件簿』を書くって？うん、ハハハッ、いい案だね、でも却下、うん、却下だよ。",
+                "Title": "More About Xingqiu: IV",
+                "Content": "You feel inspired, you say? You want to write a martial arts detective novel based on our adventures together? And you want to call it the \"Chronicles of Wanwen\"? Hahaha... It's a good idea, it really is. But I'll have to decline, I'm sorry. Yes, really...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "行秋を知る · 5",
-                "Content": "「万の言葉を詩にして錦となる」なんて、僕もそんな評価がほしいな。この件は君にだけ教えるんだけど、実は僕も小説を書いてるんだ。い、今は見せられないよ。今後…今後本屋で見ることになるから。",
+                "Title": "More About Xingqiu: V",
+                "Content": "\"A weaver of verses who draws from an ocean of expression...\" That's the reputation I aspire to. But you're the only person I can share that with. I am actually writing a novel... but I can't let you see it. Not yet. The time will come, though... You'll be able to read it when it's on sale in book stores all over Liyue.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "行秋の趣味…",
-                "Content": "僕の趣味は読書だよ、なんでも読むよ。ん？何ニヤニヤしてるんだい？むっ、あのことは僕たちの秘密だから、他言無用だよ。言ったらつまらないじゃないか。",
+                "Title": "Xingqiu's Hobbies",
+                "Content": "Evidently, my hobby is reading. I'll read anything and everything. ...What's that mischievous grin for? Oh. That's between the two of us, okay? It's not appropriate to discuss it out loud. There's no point in bringing it up anyway.",
                 "Tips": []
             },
             {
-                "Title": "行秋の悩み…",
-                "Content": "悩みか…うん、いつか兄上が家業を継いだら、僕はどうなるだろうね。この悩みのない生活もおそらく…あっ、肩書きの話じゃないんだ、そんなの気にしてないよ。兄上はぼーっとしてるからね、僕の助けがないとやっていけない気がするんだ。",
+                "Title": "Xingqiu's Troubles",
+                "Content": "What annoys me? Hmm... Well, one day my brother will inherit the family business. What will happen to me then? I fear my current carefree existence would... Oh — no no no, it's not about my status or anything like that. I don't care for that kind of thing. I just think my brother is something of a simpleton and I would probably end up having to do most of his job for him...",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "僕は菓子と月菜海鮮が好きだよ。うちはいつも薄味だからかな。",
+                "Title": "Favorite Food",
+                "Content": "I like baked goods and Yue-style seafood. Probably because I'm used to quite a bland diet at home.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "ニンジンは嫌いだよ。小さい頃、母上はよくニンジンを砕いて…これ以上はやめておこう。思い出すだけで、ちょっと…",
+                "Title": "Least Favorite Food",
+                "Content": "I hate carrots. When I was young, my mother would mash them up into... Ugh, I can't go on. Just thinking about it makes me feel sick...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "一度食べたら忘れられない、それほどの美味だ。",
+                "Title": "Receiving a Gift: I",
+                "Content": "I need only sample this delight but once for its aroma to remain forever in my memory.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "それほどの腕があるなら、一緒に露店でも開いてみないかい？",
+                "Title": "Receiving a Gift: II",
+                "Content": "With cooking skills as good as yours, it'd be a waste not to open a restaurant, wouldn't you agree?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "どうぞ、君が食べてくれ。なに、遠慮することはない。",
+                "Title": "Receiving a Gift: III",
+                "Content": "I couldn't possibly. But please, you eat your fill. I insist.",
                 "Tips": []
             },
             {
-                "Title": "誕生日 · 祝福",
-                "Content": "オ、オホン…ハッピーバースデートゥユー、ハッピーバースデートゥユー。",
+                "Title": "Birthday: Wishing",
+                "Content": "May this day of your birth be filled with much mirth!",
                 "Tips": []
             },
             {
-                "Title": "誕生日 · 習わし",
-                "Content": "本によると、天成石橋は上古戦争の時、岩神モラクスが投げた石槍が崩れた後にできたものだ。誕生日に橋の上を歩き、両側の海にモラを投げると、一年間安らかに過ごせるんだって…誕生日は年に一度だけだから、行きたいなら早く行きなよ…嘘じゃない、本当、本当だよ、早く行きなって。",
+                "Title": "Birthday: Customs",
+                "Content": "According to historical records, Tiancheng's stone bridge was formed by a fallen rock spear thrown by the Geo Archon Morax in battle. If you walk along the bridge on your birthday and throw some Mora into the sea from both sides, you will be blessed in the coming year... Your birthday only comes once a year, so be quick about it if you wanna go... I'm not kidding, it's true! Go try it and you'll see!",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "力がなければ、僕の心にあるあの言葉も、紙に留まるだけかもしれないな。",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Were it not for my capability, the cause that so inspires me would remain confined to the pages that extol its virtues.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "心に善悪を見分ける物差しがなければ、努力の方向を間違えてしまう。根本を忘れて暴力だけを追い求める俗人になる。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Had I no moral compass, my efforts would have been misguided. Doomed to grasp at shadows while missing the substance, I would have become a philistine that seeks only violence.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "僕が求むあの言葉は、璃月ではどこでも通じるわけではない。ここまできて、僕も十分に理解しているけどね。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "There is a cause that I seek to champion, yet few in Liyue share my aspiration. This I have known for a long time, for it is a path I have walked for many years.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "君が一緒にいてくれたおかげで、僕は満足できた——武学に対しても、あの言葉の理解に対しても。ふう、もう「義侠」の心を隠さずとも平気かな。きっと父上も兄上も僕の「義侠心」を疑ったりしないはずだ。まぁ、目立たないよう行動することについてはまだ保留中だけど。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I am most grateful for your company on my journey. I am proud of my achievements, both in the martial arts and in championing the cause so dear to my heart. ...Ah, I guess there's no need to euphemize any longer. Chivalry! That is the cause that inspires me, and that I seek to champion. Why should I shy away from it? I am sure my father and brother are under no illusion as to what I stand for by now. ...But of course, I still need to be somewhat discreet in the way I go about my business.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "雨、描きがたし。",
+                "Title": "Elemental Skill: I",
+                "Content": "Rain outlines your fate!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "裁——！",
+                "Title": "Elemental Skill: II",
+                "Content": "Ha... Hmph!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "この剣は分かるかい！",
+                "Title": "Elemental Skill: III",
+                "Content": "Know my sword!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "古華奥義。",
+                "Title": "Elemental Burst: I",
+                "Content": "Witness the power of Guhua!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "詩よ、錦となれ。",
+                "Title": "Elemental Burst: II",
+                "Content": "Let me weave you a verse.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "裁雨留虹。",
+                "Title": "Elemental Burst: III",
+                "Content": "Raincutter!",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "形は精神と共にあれ。",
+                "Title": "Sprint Start: I",
+                "Content": "Body and mind.",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 2",
-                "Content": "動くべきだ。",
+                "Title": "Sprint Start: II",
+                "Content": "Time to act.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "実に良いものだ。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Excellent.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "宝探しは義侠心を養う。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Treasure-hunting... A valiant endeavor.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "古書などもあれば完璧だな。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I hope we find long-lost ancient literature.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "計画が変わった…",
+                "Title": "Low HP: I",
+                "Content": "Change of plans...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "次は本気を出すよ。",
+                "Title": "Low HP: II",
+                "Content": "I can no longer hold back.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "「九死の境より逃れるため、今こそ我が義侠心を見せる時だ。」",
+                "Title": "Low HP: III",
+                "Content": "May my final stand be a monument to chivalry.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "策があるからこっちへ。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Come. I have devised a plan.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "気を付けたほうがいい。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Tread carefully.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "勉強に…なった…",
+                "Title": "Fallen: I",
+                "Content": "I have taught you... everything... I know...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "灯火はいつか散る…わかってるんだ。",
+                "Title": "Fallen: II",
+                "Content": "The brightest flames... burn fastest...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "しまった…",
+                "Title": "Fallen: III",
+                "Content": "I am outplayed...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "構わない。",
+                "Title": "Light Hit Taken: I",
+                "Content": "A minor setback.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "油断した。",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "I let my guard down.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "まずい…",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Not good...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "雨垂れ石をも穿つ。",
+                "Title": "Joining Party: I",
+                "Content": "May knowledge guide you.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "我が義侠心は傑物にも恥じない。",
+                "Title": "Joining Party: II",
+                "Content": "Chivalry will never die.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "勧善懲悪、仁義を通すよ。",
+                "Title": "Joining Party: III",
+                "Content": "For justice.",
                 "Tips": []
             }
         ]
@@ -510,15 +510,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340016,
-                "Name": "竹身雨化",
-                "Desc": "飛雲商会が行秋のために用意した礼服。優雅な竹の模様が入っており、体にぴったり合うよう仕立てられている。なにより行秋が最も気に入っている点は、服の内側にあるほどよい大きさのポケット。薄めの小説がちょうど入るようになっている。",
+                "Name": "Bamboo Rain",
+                "Desc": "Formal wear prepared by the Feiyun Commerce Guild for Xingqiu. The bamboo prints are refined and the cut is most flattering, but Xingqiu's favorite aspect of the outfit is its inner pockets, into which a thinner novel might be stuffed.",
                 "Icon": "UI_AvatarIcon_XingqiuCostumeBamboo",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "藍色の錦衣",
-                "Desc": "行秋の衣装。飛雲商会が販売する上質な絹織物で作られた服装。",
+                "Name": "Azure Silk",
+                "Desc": "Xingqiu's outfit. Fine robes woven from the high-quality silk sold by the Feiyun Commerce Guild.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,9 +526,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108136,
             "JD": 108106,
-            "Name": "<b>江湖百味</b>",
-            "Eff": "選択したキャラのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。",
-            "Desc": "行秋のオリジナル料理。工芸品のような見た目は食べるのがもったいないと思わせるが、一口食べてみるとすぐにその甘い味わいの虜になる。待って…ニンジンをこっそり捨ててないよね？",
+            "Name": "<b></b>",
+            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
+            "Desc": "Xingqiu's specialty. This dish's almost artisan appearance makes one almost reluctant to tuck in. But once you get a taste, its fresh, light and lovely sweetness will make the dish hard to put down... Hang on a moment. Did he throw the carrots out, by any chance?",
             "Recipe": {
                 "100092": 3,
                 "100093": 3,
@@ -536,8 +536,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>行秋·雨虹</b>",
-            "Desc": "名刺の飾り紋。<br>断虹がかかり、宿雨を止ます。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Come watch the night rain that brings no rainbow.",
             "Pic": "UI_NameCardPic_Xingqiu_P"
         }
     }

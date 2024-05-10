@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "불 원소가 부착된 후 15초 동안 공격력이 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가한다. 해당 효과는 12초마다 최대 1회 발동된다. 물 원소, 얼음 원소, 번개 원소, 풀 원소가 부착된 후 15초 동안 모든 원소 피해 보너스가 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가한다. 해당 효과는 12초마다 최대 1회 발동된다"
+                    " "
                 ]
             }
         }

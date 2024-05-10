@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Попадания обычной или заряженной атакой дают музыкальную ноту. При накоплении 5 нот активируется сила музыки, которая наносит <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>175%</color> / <color style='color:#99FFFFFF'>200%</color>  урона окружающим врагам. Ноты исчезают через 30 сек. Новую ноту можно получить раз в 0,5 сек."
+                    " "
                 ]
             }
         }

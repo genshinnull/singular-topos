@@ -6,9 +6,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 2029,
-                "Name": "연금술 경영학",
-                "Desc": "페보니우스 기사단이 연금술 분야에서 성과를 내기 위한 장기적인 계획을 세우고 있다. 그러던 중, 좋은 생각이 떠오른 책임자 리사가 당신과 페이몬에게 함께 하자고 제안하는데…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 소개]</color><br>페보니우스 기사단이 연금술 분야에서 성과를 내기 위한 장기적인 계획을 세우고 있습니다. 그러던 중, 좋은 생각이 떠오른 책임자 리사가 당신과 페이몬에게 함께 하자고 제안하는데….<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20을 달성하고 선행 임무인 「드래곤과 자유의 노래」를 완료해야 합니다. (마신 임무 「죄인의 원무곡」, 전설 임무 「물보라의 장  제1막」 완료 후 이벤트에 참여하면 더 좋은 체험을 즐기실 수 있습니다)<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>「연금술 경영학」 이벤트에서 약재 재배, 포션 제조, 포션 판매를 통해 지속적으로 가게 매출을 끌어올리고, 경영 규모를 확장해야 합니다.<br><br>「약재 재배」<br>특수 처리를 거쳐서 재배한 약재는 연금 과정에서 더욱 큰 효과를 발휘합니다.<br><br>「포션 제조」<br>약재를 규칙에 따라 연금솥 안에 배치하면 다양한 효능과 특징을 가진 포션을 제조할 수 있습니다.<br><br>「포션 판매」<br>시장 정보를 토대로 수요에 따라 포션을 판매하면 사업 기회를 잡아 더욱 큰 이익을 남길 수 있습니다.<br><br>계속해서 수익을 누적하고 사업이 일정 궤도에 오르면 다양한 물자 보상을 획득할 수 있습니다",
+                "Name": "Alchemical Ascension",
+                "Desc": "The Knights of Favonius are currently coming up with long-term plans to promote the achievements of alchemy. The person in charge, Lisa, seems to have a good idea and has invited you and Paimon to assist her.",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>The Knights of Favonius are currently coming up with long-term plans to promote the achievements of alchemy. The person in charge, Lisa, seems to have a good idea and has invited you and Paimon to assist her.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the following prerequisite quest(s): Song of the Dragon and Freedom. (Complete the Archon Quest \"Masquerade of the Guilty\" and the Story Quest \"Aphros Delos Chapter Act I\" for a better experience.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>During \"Alchemical Ascension,\" you must cultivate ingredients, concoct potions, sell potions, and gain revenue from your business to fund the expansion of your operations:<br><br>Cultivating Ingredients<br>Ingredients that have been specially processed can be used to greater effect during the process of concocting potions.<br><br>Concocting Potions<br>Place your ingredients into the Alchemy Cauldron in a certain order in order to concoct potions with different effects and special characteristics.<br><br>Selling Potions<br>Make your plans according to market news and sell the potions that are in demand to seize business opportunities and garner greater profits.<br><br>Continue bringing in earnings to keep the shop on the right track, which will allow you to obtain various rewards.",
                 "Reward": [
                     201,
                     104319,
@@ -25,9 +25,9 @@ var _eventvers = [
             },
             {
                 "_id": 5182,
-                "Name": "파이즈 효과 토론",
-                "Desc": "기묘한 「파이즈 포션」을 개발한 생론파 학자 쟈미는 또다시 난관에 부딪히자, 새로 채택한 더 효율적인 개선책을 검증해 줄 사람을 기다리고 있다…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 안내]</color><br>기묘한 「파이즈 포션」을 개발한 생론파 학자 쟈미는 또다시 난관에 부딪히자, 새로 채택한 더 효율적인 개선책을 검증해 줄 사람을 기다리고 있습니다.<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20을 달성하고 선행 임무인 마신 임무 「드래곤과 자유의 노래」를 완료해야 합니다.<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>1. 「파이즈 토론장」에 진입해 전투를 시작한 후, 이동을 멈추거나 스킬을 발동하면 자동으로 「시간 초월」 상태에 진입합니다. 임의로 이동 또는 스킬 발동을 시도하면 시간이 다시 흐릅니다.<br><br>2. 전투 중 「파이즈 에너지」는 시간에 따라 지속적으로 증가하며, 적을 처치해도 「파이즈 에너지」를 획득합니다. 일정 「파이즈 에너지」 수치를 달성하고 특정 스킬을 발동한 후, 초월의 순간에 「시간 초월」 상태에 진입하면 필드에 「초월 입자」가 나타납니다. 뷰파인더 각도를 조절해 캐릭터로 「초월 입자」를 가리면 입자를 획득해 「초월 스킬」을 발동해서 랜덤 「파이즈 지원」을 획득하게 됩니다",
+                "Name": "The Great Fayz Reaction Debate",
+                "Desc": "Jami, the Amurta researcher who earlier developed the marvelous Fayz Potion, has once again encountered trouble. As such, he has adopted more efficient enhancement measures and is waiting for the right person to help verify his work...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Jami, the Amurta researcher who earlier developed the marvelous Fayz Potion, has once again encountered trouble. As such, he has adopted more efficient enhancement measures and is waiting for the right person to help verify his work...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>1. After entering the Fayz Discursive Facility and starting the challenge, if you stop moving and using skills, you will automatically enter the Time Dilation state. After conducting any movement or trying to use a Skill, you will cause time to flow normally again.<br><br>2. During the challenge, Fayz Force will accumulate over time. You can also obtain it by defeating opponents. Once Fayz Force reaches a certain level, after you use certain skills, you can take advantage of the Critical Moment to enter a Time Dilation state in which Supersense Particles will appear on the field. Adjust your camera angle such that your character blocks the Particles from view to collect them and use your Supersense Skill, and also obtain a random Fayz Furtherance.",
                 "Reward": [
                     201,
                     114038,
@@ -44,9 +44,9 @@ var _eventvers = [
             },
             {
                 "_id": 5183,
-                "Name": "복슬복슬 성 대모험",
-                "Desc": "최근 여행에서 신기한 동물을 많이 만났지만, 페이몬은 여러 가지 이유를 들며 고양이랑 놀고 싶다고 말한다.<br>그렇게 당신과 페이몬은 몬드에 있는 캣테일 술집을 둘러보기로 하는데…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 안내]</color><br>최근 여행에서 신기한 동물을 많이 만났지만, 페이몬은 여러 이유를 들면서 고양이랑 놀고 싶다고 합니다.<br>그렇게 당신과 페이몬은 몬드에 있는 캣테일 술집에 가보기로 하는데….<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20을 달성하고 선행 임무인 마신 임무 「드래곤과 자유의 노래」를 완료해야 합니다. (마신 임무 「이유 없이 내리는 비처럼」, 월드 임무 「비취 옥주전자·첫 번째」를 완료한 후 참여하면 더 나은 체험을 즐기실 수 있습니다)<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>이벤트 오픈 후 5일 동안 매일 새로운 스테이지가 개방됩니다. 각 스테이지의 「폭신폭신 야옹이집」 배치 완료 후, 고양이 밥그릇에 먹이를 놓으면 해당 스테이지의 고양이를 소환할 수 있습니다. 만족도가 최대치를 달성하면 특별한 고양이 한 마리가 소환되고, 상응하는 임무를 완료하면 해당 스테이지가 해금됩니다.<br>「폭신폭신 야옹이집」을 배치할 때는 합리적으로 가구를 배치하여 목표를 달성해야 합니다. 가구 배치에는 쾌적, 내구, 미관 세 가지 속성 수치가 있습니다. 각 타입에서 적절한 가구를 1개씩 선택해 전체 구역의 속성 분포를 요구에 알맞게 맞춰야 합니다.<br>「야옹 왕좌」에서 고양이와 놀아줄 때, 고양이의 다양한 부위를 눌러서 쓰다듬으면 고양이의 호감도를 높일 수 있습니다",
+                "Name": "Feline Fortress Furrdyssey",
+                "Desc": "Your recent travels have seen you and Paimon encounter all manner of strange creatures, but in light of various factors, Paimon would still like to have some fun with cats.<br>As such, you intend to return to Mondstadt and drop by The Cat's Tail...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Your recent travels have seen you and Paimon encounter all manner of strange creatures, but in light of various factors, Paimon would still like to have some fun with cats.<br>As such, you intend to return to Mondstadt and drop by The Cat's Tail...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"As Light Rain Falls Without Reason\" and the World Quest \"A Teapot to Call Home Part I\" for a better experience.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>A new stage will unlock each day for the first five days after the event starts. After you have furnished each Fluffy Feline Home, you can place food within the cat feeding bowl to call the corresponding cat. Once the Feline Favor value has reached its limit, you can call a special cat, and after completing its relevant quest, you can unlock a corresponding stage.<br>Set up your Fluffy Feline Homes with care to meet certain targets for Comfiness, Durability, and Aesthetics. You are required to select 1 suitable furnishing of each type and cause the overall area to fit the three attribute requirements exactly.<br>When playing with cats at the Throne of Meower, you must touch different parts of the cats to pet them and raise their Friendship level.",
                 "Reward": [
                     201,
                     362264,
@@ -61,9 +61,9 @@ var _eventvers = [
             },
             {
                 "_id": 5184,
-                "Name": "둥글뒹굴 집중포격",
-                "Desc": "신식 원격 포탑을 개발한 경비대의 「천재 발명가」가 포탑의 실전 효과를 시험하기 위해 특별한 사격 테스트에 참여할 전문가를 모집하고 있다…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 안내]</color><br>신식 원격 포탑을 개발한 경비대의 「천재 발명가」가 포탑의 실전 효과를 시험하기 위해 특별한 사격 테스트에 참여할 전문가를 모집하고 있습니다….<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20을 달성하고 선행 임무인 마신 임무 「드래곤과 자유의 노래」를 완료해야 합니다.<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>이벤트 오픈 후 5일 동안 매일 새로운 스테이지가 개방됩니다. 선행 스테이지에서 일정 점수를 획득하면 후속 스테이지를 개방할 수 있습니다.<br>원격 조종 장치로 포탑을 조종해 끊임없이 튀어나오는 슬라임을 처치해서 높은 점수를 획득해 보세요!",
+                "Name": "Rolling Crossfire",
+                "Desc": "The \"Genius Inventor\" of the Gardes has created a new kind of remote cannon. In order to test its combat effectiveness, they are looking for professionals to participate in firing experiments...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>The \"Genius Inventor\" of the Gardes has created a new kind of remote cannon. In order to test its combat effectiveness, they are looking for professionals to participate in firing experiments...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>A new stage will unlock each day for the first five days after the event starts. Score a certain number of points in the previous stage to open the following one.<br>You must control the turret remotely and defeat as many of the endless hordes of Slimes that show up as possible to earn more points.",
                 "Reward": [
                     201,
                     104003,
@@ -83,9 +83,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 5188,
-                "Name": "용 닮은 너, 내 동료가 돼라!",
-                "Desc": "어느 날, 여행자와 페이몬은 모험가 길드로부터 「주인공을 찾는다」는 수수께끼의 의뢰를 받게 된다. 그렇게 둘은 기묘한 동료를 찾는 여정에 오르게 되는데…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 안내]</color><br>어느 날, 여행자와 페이몬은 모험가 길드로부터 「주인공을 찾는다」는 수수께끼의 의뢰를 받게 됩니다. 그렇게 둘은 기묘한 동료를 찾는 여정에 오르게 되는데…<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.30 달성 및 선행 임무인 마신 임무 「드래곤과 자유의 노래」 클리어<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>이벤트 첫날부터 이틀마다 한 번씩 새로운 임무가 개방됩니다. 임무를 완료하면 상응하는 도전이 해금되며, 7일 차에는 모든 임무가 개방됩니다.<br>도전 중에는 도전 난이도와 「협상 전략」을 변경할 수 있습니다.<br>도전을 완료하면 선택한 도전 난이도와 전략에 따른 등급과 보상을 획득하게 됩니다",
+                "Name": "Specially-Shaped Saurian Search",
+                "Desc": "One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...<br><br><color style='color:#D3BC8EFF'>Eligibility Requirements</color><br>Reach Adventure Rank 30, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>After the first day of the event, a new part of the quest will begin every two days. Complete the quest to unlock the associated challenge, until the entire quest has been unlocked on day 7.<br>During challenges, Travelers can select the difficulty and their \"Negotiation Strategies.\"<br>Different evaluations will be given based on the difficulty of the challenge chosen and the Negotiation Strategies employed, and rewards will be awarded based on the evaluation earned.",
                 "Reward": [
                     201,
                     104003,
@@ -98,9 +98,9 @@ var _eventvers = [
             },
             {
                 "_id": 2030,
-                "Name": "아라타키 로큰롤 라이프 무지갯빛 투어",
-                "Desc": "어느 날, 여행자와 페이몬은 아라타키 이토가 보낸 초대장을 받았다. 열정이 가득한 초대장의 안내에 따라 둘은 와타츠미섬으로 향하는데…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 소개]</color><br>어느 날, 아라타키 이토가 보낸 초대장을 받은 여행자와 페이몬은 열정이 넘치는 초대장의 안내에 따라 와타츠미섬으로 향하는데….<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.30 달성 및 다음 선행 임무를 완료해야 합니다: 「이도 탈출 계획」 (전설 임무 「하늘 소의 장 제1막」 「천하인의 장 제2막」 클리어 후 이벤트에 참여하면 더 나은 체험을 즐기실 수 있습니다)<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>「아라타키 로큰롤 라이프 무지갯빛 투어」 이벤트는 세 가지 테마로 나뉩니다:<br><br>테마 1·「정열의 대합주」<br>악기를 이용해 자유롭게 연주하세요.<br><br>테마 2·「장식품 대수집」<br>드보르작의 리스트에 따라 필요한 물품을 모으고 그를 도와 행사장에 필요한 장식을 제작하세요.<br><br>테마 3·「멜로디 대교류」<br>음악을 듣고 작품에 빠진 음표를 복원해야 합니다. 음악 애호가들과 교류하고 더 많은 음악 애호가들을 축제에 초대해 보세요",
+                "Name": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness",
+                "Desc": "On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island..<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 30 and complete the following prerequisite quest: \"Ritou Escape Plan.\" Complete the Story Quests \"Taurus Iracundus Chapter: Act I\" and \"Imperatrix Umbrosa Chapter: Act II\" to get the best experience from this event.<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>The \"Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness\" is split into 3 main stages:<br><br>Stage 1: Xtreme Carnival Ensemble<br>Use instruments to play music freely.<br><br>Stage 2: Trillion Trinket Trawl<br>Collect items based on Dvorak's list, and help him make everything the set needs.<br><br>Stage 3: A Meeting of Melodies<br>Converse with music enthusiasts by listening to and restoring melodies by filling in the missing notes. Then, invite them to participate in the music festival.",
                 "Reward": [
                     201,
                     104319,
@@ -117,9 +117,9 @@ var _eventvers = [
             },
             {
                 "_id": 5189,
-                "Name": "진동 수정 응용 연구",
-                "Desc": "층암거연 외곽에서 폰타인 엔지니어 두 명이 「진동 수정」의 원리를 이용한 발명에 애쓰고 있다. 경제적 가치를 지닌 발명을 위해 그들은 「진동 수정」 사이에서 발생하는 「영사」 반응을 연구하며 더 많은 데이터를 모으기로 했다.<br>「울림 수정」과 「응답 수정」을 활용해 다양한 반응을 시도해 적을 처치하자",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 안내]</color><br>층암거연 외곽에서 폰타인 엔지니어 두 명이 「진동 수정」의 원리를 이용한 발명에 애쓰고 있습니다. 경제적 가치를 지닌 발명을 위해 그들은 「진동 수정」 사이에서 발생하는 「영사」 반응을 연구하며 더 많은 데이터를 모으기로 합니다. 「울림 수정」과 「응답 수정」을 활용해 다양한 반응을 시도하고 적을 처치해서 푸짐한 보상을 획득해 보세요.<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.28 달성 및 선행 임무인 마신 임무 「송신」을 완료해야 합니다.<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>「진동 수정 응용 연구」 이벤트 오픈 후 6일 동안 매일 1개의 새로운 도전이 오픈됩니다. 각 도전은 이벤트 전용 체험 캐릭터와 자신이 보유한 캐릭터로 2개의 파티를 편성해 상반부, 하반부 전투 실험을 진행할 수 있습니다.<br><br>진동 수정 공명: 모든 스테이지마다 파티에 각각의 「진동 수정」 조합을 설정하고 다양한 전투 버프 효과를 획득할 수 있습니다. 「진동 수정」은 다음 두 가지 유형으로 나뉩니다: <br>·「울림 수정」은 버프 효과의 발동 조건입니다.<br>·「응답 수정」은 조건 만족 시 발동되는 버프 효과입니다.<br>「울림 수정」을 발동해 「응답 수정」의 버프를 획득해 보세요!<br>여러 개의 「울림 수정」이 같은 「응답 수정」에 연결된 경우, 도전 중 각기 다른 조건으로 발동된 효과가 중첩되며, 약간의 중첩 보너스를 얻을 수 있습니다. 자세한 내용은 「진동 수정 영사」 화면에서 확인해 주세요.<br><br>도전 목표는 제한 시간 내에 최대한 많은 적을 처치하고 점수를 획득하는 것입니다. 도전 종료 시 획득한 점수에 해당하는 휘장을 획득할 수 있습니다.<br><br>「진동 수정 응용 연구」 이벤트 도전 중에는 음식 등 아이템을 사용할 수 없습니다",
+                "Name": "Vibro-Crystal Applications",
+                "Desc": "Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\"<br>Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced and defeat your enemies with ease.",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\" Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced, allowing you to defeat your foes with ease and obtain great rewards.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 28 and complete the Archon Quest \"Rite of Parting.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>For the first 6 days of the Vibro-Crystal Applications event, one new challenge will be unlocked each day. During each challenge, you can use trial characters provided by the event or your own to set up two parties and complete the first and second halves of each combat trial.<br><br>Vibro-Crystal Resonance: Each group in each stage can configure their own Vibro-Crystal setup to obtain different combat buffs. Vibro-Crystals are divided into two types:<br>· Transmitter Crystals govern the triggers for the buff effects.<br>· Receiver Crystals govern the effects once the conditions are met.<br>Activate the Transmitter Crystals to obtain the buffs from the Receiver Crystals.<br>When multiple \"Transmitter Crystals\" are connected to the same \"Receiver Crystal,\" the effect triggered by using different conditions in the challenge will stack, giving a small boost to the stacked effect. For more details, please view the Vibro-Crystal Harmonics page.<br><br>The goal of the challenge is to defeat as many opponents as possible within the time limit to score points. When the challenge ends, you will receive insignias based on this score.<br><br>Food and other items are not available during the Vibro-Crystal Applications challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -133,9 +133,9 @@ var _eventvers = [
             },
             {
                 "_id": 5190,
-                "Name": "바람의 행방·전략 승부",
-                "Desc": "몬드의 역사를 담은 게임 「바람의 행방」이 새로운 모습으로 다시 오픈했습니다!<br>저항 조직 역할을 맡은 「레인저」와 옛 귀족 역할을 맡은 「헌터」가 「대치의 땅」에서 사냥 시간이 끝날 때까지 서로 각축을 벌입니다. 게임에서 「행방 코인」을 획득하고 각종 보상을 노려보세요!",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 소개]</color><br>몬드성에서 가이각스가 「바람의 행방」 테스트 플레이어를 모집하고 있습니다. 이번 버전은 본인이 직접 개량하고 새로운 요소를 도입한 「바람의 행방·전략 승부」라고 합니다. 게임에 참여하면 「행방 코인」을 획득하고 다양한 등급의 보상을 해금할 수 있습니다.<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20 달성<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>1. 이벤트 오픈 후 6일 동안 획득할 수 있는 「행방 코인」의 최대치가 매일 1000개씩 증가합니다.<br>2. 혼자 도전하거나 최대 2명의 친구와 함께 「게임 매칭」을 통해 게임을 플레이하고 「행방 코인」을 획득할 수 있습니다. 해당 방식으로 플레이할 경우 파티 내 모든 플레이어는 강제로 레인저 진영으로 플레이하게 됩니다. 3명의 친구와 직접 파티 매칭해 게임을 플레이할 경우엔 「행방 코인」을 획득할 수 없습니다",
+                "Name": "Windtrace: Seekers and Strategy",
+                "Desc": "The game that passes down Mondstadt's history, Windtrace, is open once more in a new form!<br>Play as the resisting Rebels and evade capture by the Hunter sent by the aristocracy by competing against one another in the Contested Zones until the hour of the hunt ends and obtain Windtrace Coins during the game to earn various rewards.",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Summary</color><br>Gygax of Mondstadt has been improving Windtrace, adding all sorts of new design elements and renaming it \"Windtrace: Seekers and Strategy.\" Now, he is also calling for volunteer test players. Take part to obtain Windtrace Coins and unlock different levels of rewards.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 to take part in \"Windtrace: Seekers and Strategy.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>1. On each of the six days of the event after it has begun, the maximum number of Windtrace Coins you can collect is increased by 1,000.<br>2. You can earn Windtrace Coins in Solo Mode and matchmade games alongside up to 2 friends. If you use the latter method, all the members of your party will be Rebels. You will be unable to obtain Windtrace Coins while playing together with 3 friends.",
                 "Reward": [
                     201,
                     104003,
@@ -152,9 +152,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 5191,
-                "Name": "물대포 이중주",
-                "Desc": "흰 이슬 구역의 눈길이 닿지 않는 어느 구석에서 당신과 페이몬은 굉음을 들었다…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 소개]</color><br>흰 이슬 구역의 눈길이 닿지 않는 어느 구석에서 당신과 페이몬은 굉음을 들었습니다….<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20 달성 및 선행 임무인 마신 임무 「드래곤과 자유의 노래」를 완료해야 합니다. <br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>특수한 모양의 물대포를 사용해, 공중에 떠 있는 표적을 맞히고 타임어택 사격 도전을 완료하세요. 이벤트 시작 후 4일 동안 매일 새로운 도전 2개가 개방됩니다",
+                "Name": "Spino Doubleblaster",
+                "Desc": "In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...<br><br><color style='color:#D3BC8EFF'>Eligbility</color><br>Reach Adventure Rank 20, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>Activate the water cannon with a most peculiar appearance and hit the floating targets to complete timed shooting challenges. After the event begins, 2 new challenges will be unlocked every day for the first 4 days.",
                 "Reward": [
                     201,
                     393185,
@@ -168,9 +168,9 @@ var _eventvers = [
             },
             {
                 "_id": 5192,
-                "Name": "변화무쌍한 전장",
-                "Desc": "전장은 끊임없이 변화해서 본질을 꿰뚫기 어려우며, 정세를 따라 유리하게 이끌어야지만 승리를 거머쥘 수 있습니다.<br>현재 상황의 상변화 특성에 따라 최고의 파티를 만들어 전투를 승리로 이끌어 보세요!",
-                "Intro": "<color style='color:#D3BC8E;'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
+                "Name": "Endless Forms Most Martial",
+                "Desc": "The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -185,9 +185,9 @@ var _eventvers = [
             },
             {
                 "_id": 2031,
-                "Name": "연합 군사 모의전",
-                "Desc": "티바트 각지의 치안 개선을 위해 천암군은 이웃 나라의 장병들과 연합 모의전을 진행해 전술의 개선점을 탐구하려고 한다…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 안내]</color><br>티바트 각지의 치안 개선을 위해 천암군은 이웃 나라의 장병들과 연합 모의전을 진행해 전술의 개선점을 탐구하려고 합니다….<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20 달성 및 선행 임무인 「드래곤과 자유의 노래」를 완료해야 합니다. (마신 임무 「죄인의 원무곡」을 완료한 후 이벤트에 참여하면 더 좋은 체험을 즐기실 수 있습니다)<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>「연합 군사 모의전」의 스테이지는 「공격 상정」와 「방어 상정」 두 가지로 나뉩니다. 상정 목표를 확인하고 적의 라인업을 분석하여 게임 말을 아군 라인업에 편성해 도전을 진행해야 합니다.<br>상정 도전을 완료하면 「분석 진도」를 획득하여 진귀한 물자와 보상을 해금할 수 있습니다",
+                "Name": "Mutual Security Enhancing Simulation",
+                "Desc": "In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"Masquerade of the Guilty\" to get the best experience from this event.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>There are two types of stages in \"Mutual Security Enhancing Simulation\": Assault scenarios and Defense scenarios. Travelers must carefully consider the objectives, analyze enemy formations, and select units to deploy to complete challenges.<br>Gain Analysis Progress from completing challenges, which can be used to unlock various goods and rewards.",
                 "Reward": [
                     201,
                     104319,
@@ -205,9 +205,9 @@ var _eventvers = [
             },
             {
                 "_id": 5199,
-                "Name": "힘찬 구상 모음집",
-                "Desc": "몬드로 돌아온 여행자와 페이몬은 라이트 노벨 작가와 우연히 만나게 되고, 그녀가 준비한 대본을 토대로 기묘한 독서와 공상의 여정을 펼치는데…",
-                "Intro": "<color style='color:#D3BC8E;'>[이벤트 설명]</color><br>몬드로 돌아온 여행자와 페이몬은 라이트 노벨 작가와 우연히 만나게 되고, 그녀가 준비한 대본을 토대로 기묘한 독서와 공상의 여정을 펼치는데…<br><br><color style='color:#D3BC8E;'>[참여 조건]</color><br>모험 등급 Lv.20 달성(마신 임무 「천수백안의 세상」 완료 후 이벤트에 참여하면 더 나은 체험을 즐기실 수 있습니다)<br><br><color style='color:#D3BC8E;'>[이벤트 규칙]</color><br>이벤트 시작 후 6일 동안, 매일 새로운 도전이 1개씩 개방됩니다. 다섯 번째 스테이지까지는 지정된 캐릭터로 도전을 완료해야 합니다. 여섯 번째 스테이지에서는 지정된 캐릭터 중에서 두 명의 캐릭터를 선택해 도전을 완료할 수 있습니다.<br><br>도전 목표는 제한 시간 내에 미궁의 탄막 등 장치를 피하고, 최대한 많은 미궁 코인을 획득해 점수를 획득하는 것입니다. 각 스테이지 도전에서는 도전에 큰 힘을 보태줄 모험 특기를 사용할 수 있습니다. 또한 도전에서는 캐릭터의 원소폭발, 요리, 간편 아이템을 사용할 수 없습니다",
+                "Name": "Record of Reflective Writing",
+                "Desc": "Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20. (Complete the Archon Quest \"Omnipresence Over Mortals\" first to get the best experience from this event.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>For the first 6 days of the event, a new challenge will unlock every day. During the first five stages, Travelers will need to use the designated characters to complete the challenge. During the sixth stage, Travelers may choose two characters from among the designated characters to complete the challenge.<br><br>The objective of the challenge is to collect as many Labyrinth Coins as possible to earn points within the time limit while avoiding mechanisms firing curtains of bullets. During each stage, Adventure Skills can be used to assist you. In addition, characters cannot use Elemental Bursts, Food, or Gadgets during challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -225,73 +225,73 @@ var _items = {
     "201": {
         "_id": 201,
         "R": 5,
-        "Name": "원석",
-        "Desc": "세계를 초월한 원초 수정석. 칠흑 같이 어둡던 우주에서 누구의 것인지도 모르는 꿈과 희망이 모여 형성된 찬란한 빛이다",
+        "Name": "Primogem",
+        "Desc": "A primordial crystalline gem that's beyond the mundane world. Shines with the condensed hopes and dreams of universes that once were.",
         "Src": [],
         "Icon": "UI_ItemIcon_201"
     },
     "202": {
         "_id": 202,
         "R": 3,
-        "Name": "모라",
-        "Desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+        "Name": "Mora",
+        "Desc": "Common currency. The one language everybody speaks.",
         "Src": [
-            "장금의 꽃 활성화 보상"
+            "Blossom of Wealth Revitalization Reward"
         ],
         "Icon": "UI_ItemIcon_202"
     },
     "1055": {
         "_id": 1055,
         "R": 4,
-        "Name": "고로",
-        "Desc": "와타츠미군의 대장, 부하들의 깊은 신뢰를 받고 있다",
+        "Name": "Gorou",
+        "Desc": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
         "Src": [
-            "기원"
+            "Wish"
         ],
         "Icon": "UI_AvatarIcon_Gorou_Card"
     },
     "104003": {
         "_id": 104003,
         "R": 4,
-        "Name": "영웅의 경험",
-        "Desc": "캐릭터 경험치 소재. 경험치를 20000pt 획득할 수 있다.<br>셀레스티아를 목표로 티바트 대륙을 순례하는 것이라면 이 경험은 아주 소중하다",
+        "Name": "Hero's Wit",
+        "Desc": "Character EXP material. Gives 20000 EXP.<br>These experiences are extremely precious for a pilgrim traveling through Teyvat in order to be closer to Celestia.",
         "Src": [
-            "사건 해결 보상",
-            "계시의 꽃 활성화 보상",
-            "선계 보물 교환"
+            "Random Event Reward",
+            "Blossom of Revelation Revitalization Reward",
+            "Exchanged from the Realm Depot"
         ],
         "Icon": "UI_ItemIcon_104003"
     },
     "104012": {
         "_id": 104012,
         "R": 2,
-        "Name": "정제용 광물",
-        "Desc": "무기 경험치 소재. 경험치를 2000pt 획득할 수 있다.<br>이 특수한 광물을 흡수한 무기는 어떠한 원리로 더욱 강력해진다",
+        "Name": "Fine Enhancement Ore",
+        "Desc": "Weapon EXP material. Gives 2,000 EXP.<br>For reasons unknown, this special and refined ore can be absorbed by weapons to greatly increase their strengths.",
         "Src": [
-            "단조 획득",
-            "월드 이벤트 보상"
+            "Forged",
+            "Random Event Reward"
         ],
         "Icon": "UI_ItemIcon_104012"
     },
     "104013": {
         "_id": 104013,
         "R": 3,
-        "Name": "정제용 마법 광물",
-        "Desc": "무기 경험치 소재. 경험치를 10,000pt 획득할 수 있다.<br>재련된 광석 덩어리에는 대지가 기억한 전투의 기억이 응집되어 있어서 이 기억을 갖게 된 무기는 영혼이 생긴 것과 다름없다",
+        "Name": "Mystic Enhancement Ore",
+        "Desc": "Weapon EXP material. Gives 10,000 EXP.<br>Legend has it that this refined ingot contains the memories of battles that had taken place in the land. The weapons that benefit from these memories naturally become sentient.",
         "Src": [
-            "단조 획득",
-            "월드 이벤트 보상"
+            "Forged",
+            "Random Event Reward"
         ],
         "Icon": "UI_ItemIcon_104013"
     },
     "104111": {
         "_id": 104111,
         "R": 2,
-        "Name": "불타오르는 마노 가루",
-        "Desc": "캐릭터 돌파 소재",
+        "Name": "Agnidus Agate Sliver",
+        "Desc": "Character Ascension material.",
         "Src": [
-            "모험 핸드북 토벌 탭 확인",
-            "기념품 상점 교환"
+            "Check the Enemies Tab in the Adventurer Handbook",
+            "Purchase from the Souvenir Shop"
         ],
         "Icon": "UI_ItemIcon_104111",
         "Link": 1
@@ -299,11 +299,11 @@ var _items = {
     "104112": {
         "_id": 104112,
         "R": 3,
-        "Name": "불타오르는 마노 조각",
-        "Desc": "캐릭터 돌파 소재.<br>「소원을 위해 순례에 나서고, 구름처럼 몰려와 최강의 이름을 위해 다툰다…」",
+        "Name": "Agnidus Agate Fragment",
+        "Desc": "Character Ascension material.<br>\"A pilgrimage for a wish; a battle to earn a name...\"",
         "Src": [
-            "모험 핸드북 토벌 탭 확인",
-            "합성 획득"
+            "Check the Enemies Tab in the Adventurer Handbook",
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104112",
         "Link": 1
@@ -311,10 +311,10 @@ var _items = {
     "104302": {
         "_id": 104302,
         "R": 3,
-        "Name": "「자유」의 인도",
-        "Desc": "특성 육성 소재.<br>바람의 나라의 정신은 자유다.<br>자유 둘, 유람의 자유. 즉 푸른 대지를 자유롭게 통행하며 남에게 방해받지 않을 자유",
+        "Name": "Guide to Freedom",
+        "Desc": "Talent Level-Up material.<br>Freedom is the spirit of the land of the wind.<br>The freedom of travel is one of such. It is the freedom to traverse the land freely without being obstructed.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104302",
         "Link": 1
@@ -322,10 +322,10 @@ var _items = {
     "104303": {
         "_id": 104303,
         "R": 4,
-        "Name": "「자유」의 철학",
-        "Desc": "특성 육성 소재.<br>바람의 나라의 정신은 자유다.<br>자유 셋, 노래의 자유. 즉 바람 신이 창조한 아름다운 대지에서 노래하며, 자신의 마음을 노래에 실어 바람에 날리는 자유",
+        "Name": "Philosophies of Freedom",
+        "Desc": "Talent Level-Up material.<br>Freedom is the spirit of the land of the wind.<br>To sing is one such freedom. To sing on the land created by the Anemo Archon is to send your heart away with the song on the wind.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104303",
         "Link": 1
@@ -333,10 +333,10 @@ var _items = {
     "104311": {
         "_id": 104311,
         "R": 3,
-        "Name": "「번영」의 인도",
-        "Desc": "특성 육성 소재.<br>바위의 나라는 번영을 추구한다.<br>번영은 리월이 자녀에게 한 약속이다: 번영으로 근로자에게 보답하고 황금으로 이 땅을 비추리라",
+        "Name": "Guide to Prosperity",
+        "Desc": "Talent Level-Up material.<br>Prosperity is the people's pursuit in the land of Geo.<br>Prosperity is the promise made by Liyue to its children: To repay the hard-working laborers with enough gold to brighten up this land.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104311",
         "Link": 1
@@ -344,10 +344,10 @@ var _items = {
     "104319": {
         "_id": 104319,
         "R": 5,
-        "Name": "지식의 왕관",
-        "Desc": "특성을 올리는 데 필요한 진귀한 소재.<br>먼 옛날, 지식을 전수하는 데 사용한 의식용 도구이다. 오늘날에는 지혜가 언어와 책에 들어있으나, 「지식의 왕관」에 남아있는 힘과 지혜는 요즘 사람들도 위대한 진전을 이룰 수 있게 해준다",
+        "Name": "Crown of Insight",
+        "Desc": "A precious Talent Level-Up material.<br>Once a medium for the storage and transfer of wisdom in ancient times. Now, wisdom is found in ancient texts and in profound speech. Nevertheless, this Crown of Insight must still be able to impart some transcendent power and wisdom to its bearer.",
         "Src": [
-            "기간 한정 이벤트 보상"
+            "Limited-Duration Event Reward"
         ],
         "Icon": "UI_ItemIcon_104319",
         "Link": 1
@@ -355,10 +355,10 @@ var _items = {
     "104322": {
         "_id": 104322,
         "R": 4,
-        "Name": "「부세」의 철학",
-        "Desc": "특성 육성 소재.<br>번개의 나라의 꿈은 곧 부세다.<br>부세의 유한함이 곧 인간이 지닐 수 있는 아름다움의 본성이다. 인간의 삶이란 어찌 보면 찰나의 번개와 흡사하지 않은가? 신의 힘이 발현되는 그 순간의 의미, 그 영원한 위명을 대체 누가 감당할 수 있을까?",
+        "Name": "Philosophies of Transience",
+        "Desc": "Talent Level-Up material.<br>Transience is the dream of the nation of thunder.<br>The fleeting nature of this mortal world is the essence of beauty, for are our lives in this world not akin to the levin flash? Yet the might of the divine comes suddenly, and before the roar of eternity, who can stand?",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104322",
         "Link": 1
@@ -366,10 +366,10 @@ var _items = {
     "104339": {
         "_id": 104339,
         "R": 3,
-        "Name": "「공평」의 인도",
-        "Desc": "특성 육성 소재.<br>공평은 물의 나라의 제방이다.<br>공평은 폰타인 건국의 기틀이다. 공평은 법률의 기준을 형성했다. 만일 법률이 공평함이라는 본질을 잃는다면 그저 이익을 좇는 도구로 전락할 것이다",
+        "Name": "Guide to Equity",
+        "Desc": "Talent Level-Up Material.<br>The shore of the Nation of Water is equity.<br>Equity is the foundation upon which Fontaine was founded. Equity forms the standard of the law. If law loses the essence of equity, it will become a chessboard played for profit.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104339",
         "Link": 1
@@ -377,18 +377,18 @@ var _items = {
     "105002": {
         "_id": 105002,
         "R": 3,
-        "Name": "축복의 연고",
-        "Desc": "성유물 경험치 소재, 경험치를 2500pt 획득할 수 있다.<br>강력한 에너지를 함유하고 있는 정수 물질로 성유물을 강화할 수 있다",
+        "Name": "Sanctifying Unction",
+        "Desc": "Artifact EXP material. Gives 2,500 EXP.<br>Material that contains the distilled essence of great power. It can contribute to the enhancement of artifacts.",
         "Src": [],
         "Icon": "UI_ItemIcon_105002"
     },
     "114003": {
         "_id": 114003,
         "R": 4,
-        "Name": "고탑 왕의 조각",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>「안드리우스」는 일찍이 탑의 왕에게 선전포고를 했으나 왕도에 피해를 주지 못했다. 만약 「자유」의 노래가 울려 퍼지던 순간에 이 도시가 무너지지 않았다면 이 모든 게 영원했을 것이다",
+        "Name": "Fragment of Decarabian's Epic",
+        "Desc": "Weapon Ascension Material.<br>Andrius once declared war upon Decarabian, but failed to even scratch the capital of the Lord of the Tower. If it were not for the song of freedom that shattered the city in an instant, Decarabian's dream would have gone on forever.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114003",
         "Link": 1
@@ -396,10 +396,10 @@ var _items = {
     "114014": {
         "_id": 114014,
         "R": 3,
-        "Name": "고운한림의 휘암",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>때문에 사실을 아는 이들에게 고운각은 유쾌한 바다 풍경이 아닌 과거 리월 신들의 무덤이다. 여긴 확실히 주기적으로 불길함과 불결함이 솟아오르나 모두 퇴마 소년에 의해 수습된다",
+        "Name": "Lustrous Stone from Guyun",
+        "Desc": "Weapon Ascension Material.<br>The learned know that Guyun Stone Forest is far more than simply a miraculous sight on the sea to behold: It is the cemetery of the former gods of Liyue. Hatred and filth have periodically risen up from it, but all have been subdued by a demon-conquering young man.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114014",
         "Link": 1
@@ -407,10 +407,10 @@ var _items = {
     "114038": {
         "_id": 114038,
         "R": 3,
-        "Name": "숲의 이슬을 닮은 철 부적",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>훗날 초목의 주인은 인간들에게 흑철 단조 기술을 전수했다. 무지했던 인간들은 그렇게 날카로운 검과 불을 사용하는 방법을 깨우쳤다.<br>설령 불과 금속이 그녀를 다치게 할지라도, 인간들을 강하게 만들어줄 수 있음에 초목의 주인은 무척 기뻐했다",
+        "Name": "Iron Talisman of the Forest Dew",
+        "Desc": "Weapon Ascension Material.<br>Later, the Lord of Verdure taught people the mystery of the forging of black iron. The innocent mortals thus grasped the knowledge of using fire to forge blades.<br>The Lord of Verdure took pleasure in their knowledge — Lethal as fire and blades were to her, they made ordinary people powerful.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114038",
         "Link": 1
@@ -418,10 +418,10 @@ var _items = {
     "114042": {
         "_id": 114042,
         "R": 3,
-        "Name": "오아시스 화원의 은혜",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>모래에 묻힌 오래된 문헌에 따르면 꽃의 왕은 꿈의 여주인이라고 기록되어 있다.<br>과거 그녀는 추방된 자와 미쳐버린 자, 어리석은 자를 위해 꿈을 펼쳐 그 속에서 그들에게 달콤한 즐거움을 선사했다. 사손에 흑철로 된 그릇밖에 없었을지언정, 사람들은 여전히 꽃의 여왕의 매력에 굴복되었고 그녀의 아름다운 모습과 다정한 배려에 빠져들었다",
+        "Name": "Oasis Garden's Kindness",
+        "Desc": "Weapon Ascension Material.<br>In the literature buried deep beneath the yellow sands, the Lord of Flowers was the Mistress of Dreams.<br>She bestowed dreams upon the exiled, the manic, and the foolish. In those dreams, they were presented with their dearest delights. Burdened by the brutality of reality, they were fascinated by the charm of the Lord of Flowers and captivated by her beauty and care.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114042",
         "Link": 1
@@ -429,10 +429,10 @@ var _items = {
     "114046": {
         "_id": 114046,
         "R": 3,
-        "Name": "태양 같은 권위의 여광",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>수많은 생각들을 엮고, 수천수만 개의 영혼을 다스리는 것이 바로 권위의 길이다.<br>허나 권위의 길은 냉혹한 폭정이 아니라 가장 심오한 목적을 가지고 있다——아무도 고통받지 않고, 아무도 예속되거나 박해받지 않는 진정한 낙원을 만드는 것이다.<br>침묵한 왕이 수정석의 비밀에서 본 광경은 이미 사라진 반려자가 타일렀던 것들이었다.<br>그리하여 검은 갑충 인장과 철의 색을 띤 판결은 왕국 법도의 초석이 되었다",
+        "Name": "Remnant Glow of Scorching Might",
+        "Desc": "Weapon Ascension Material.<br>To weave together myriad thoughts and reign over countless souls — this is the essence of power.<br>However, power is not cold-blooded tyranny. Its true ideal, at its heart, is to create a utopia free of worry, schemes, and slavery.<br>It was just as the silent lord saw in the crystal's secrets, and just as the lost companion had once taught.<br>The dark insect insignia and the steel judgment thus laid the foundations of the kingdom's rules.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114046",
         "Link": 1
@@ -440,10 +440,10 @@ var _items = {
     "114050": {
         "_id": 114050,
         "R": 3,
-        "Name": "오래된 현악의 단장",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>전설에 따르면, 고대 왕조의 유민들은 흑철로 하프를 만들어 기념과 애도에 사용했다고 한다.<br>흑철로 만든 하프는 소리를 낼 수 없다. 금색 음악을 자랑으로 삼던 고대 왕조를 애도하기 위해, 유민들은 이런 무겁고 침묵하는 악기를 만든 것이다.<br>하지만 이유와 무관하게 흑철은 그 침묵의 시대처럼 어떠한 소리도 낼 수 없다",
+        "Name": "Chapter of an Ancient Chord",
+        "Desc": "Weapon Ascension Material.<br>Legends say that the survivors of that ancient dynasty once cast a harp out of black iron to commemorate and mourn.<br>A harp cast of black iron cannot be played. To mourn that ancient dynasty that was once so proud of its golden music, those remaining forged this heavy instrument and its yet weightier silence.<br>But no matter what, the black iron harp remained as silent as that lost era.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114050",
         "Link": 1
@@ -451,10 +451,10 @@ var _items = {
     "114054": {
         "_id": 114054,
         "R": 3,
-        "Name": "성스러운 이슬의 승화",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>「원시의 바다에서 나온 생명은 하나로 돌아갈 운명을 지녔다」 조율사 보에티우스는 그렇게 말했다. 「하지만 인간의 가능성은 무한하다. 원시 모태의 바다라도 모두 녹여버릴 수는 없을 것이다…」<br>오만한 참주는 순수한 물에 녹지 않는 영혼 이슬을 만들려 했다. 지혜와 기억을 그 안에 담아 신민들이 육신을 버려 영원하고 독립적인 생명을 얻을 수 있도록 말이다.<br>하지만 영혼과 육체가 뒤바뀌는 고통은 일반적인 생명이 이겨낼 수 없었고, 참주의 법령은 부서진 영혼을 찢어발겼을 뿐이었다….<br>영혼 이슬은 수많은 영혼의 통곡 속에 검게 물들었고, 조화로운 지혜는 사라진 채 혼돈과 광기만이 남게 되었다",
+        "Name": "Sublimation of Pure Sacred Dewdrop",
+        "Desc": "Weapon Ascension Material.<br>\"Life that came from the primordial sea is inevitably fated to return to it.\" Thus spoke the Harmost Boethius. \"But there are infinite possibilities for humans to transcend, and even the waters of the primordial sea cannot completely dissolve them...\"<br>The arrogant usurper once attempted to mix insoluble Ichor with pure water, to contain wisdom and memories, allowing his subjects and servants to discard their physical bodies, and obtain independent, eternal lives.<br>But the pain of severing soul and body cannot be endured by any ordinary life, and the usurper's order tore apart and shattered souls...<br>The Ichor was dyed black by the crying and howling of so many souls, and it lost its harmony and wisdom, leaving only chaos and madness.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114054",
         "Link": 1
@@ -462,10 +462,10 @@ var _items = {
     "114058": {
         "_id": 114058,
         "R": 3,
-        "Name": "순결한 바다의 술잔",
-        "Desc": "무기에 돌파의 힘을 부여하는 재료.<br>어떤 제국이 천년을 영속할 수 있을까? 용의 나라에서 돌아온 후, 참주는 이 문제를 고민했다.<br>썩지 않는 석재와 원시의 물에서 추출한 영혼 이슬을 결합해 흑철처럼 강인한 종족을 만들자. 마석을 피부로 삼고, 영혼 이슬을 혈액으로 삼으면 다시는 만황으로 돌아갈 저주를 두려워하지 않아도 된다….<br>침묵하는 골렘은 여전히 아름다운 제국의 꿈을 꾸고 있다. 제국이 멸망한 지 천 년도 넘었음에도…",
+        "Name": "Wine Goblet of the Pristine Sea",
+        "Desc": "Weapon Ascension Material.<br>What kind of empire can last for a thousand years? After returning from the kingdom of dragons, the usurper once pondered this question.<br>Combining the immortal stone with the Ichor essence extracted from primordial water, and carved into a race as black as iron — with arcane lithos for skin and Ichor for blood, never again fearing the curse of returning to the primeval past...<br>The silent golem still dreams the dream of the empire — not knowing it has been over a thousand years since the empire's obliteration.",
         "Src": [
-            "합성 획득"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114058",
         "Link": 1
@@ -473,51 +473,51 @@ var _items = {
     "220097": {
         "_id": 220097,
         "R": 4,
-        "Name": "밤바람 호른",
-        "Desc": "연주를 진행할 수 있는 폰타인 악기. 드보르작이 여행자에게 준 선물이다.<br>호른은 음색이 풍부하고 부드러워 숲에 부는 가벼운 밤바람 같다고 한다. 이에 폰타인의 작곡가들은 종종 호른으로 사냥꾼이나 숲 등 자유롭고 생기가 넘치는 이미지를 그려낸다고 하는데, 「라이프」가 메인 테마인 음악회에 가장 잘 어울리는 악기는 두말할 것 없이 호른일 것이다",
+        "Name": "Nightwind Horn",
+        "Desc": "This exquisite horn is a Fontainian instrument that can be used in performances, and was a gift from Dvorak to you.<br>They say the tones of the horn are both rich and mellow as well as gentle, like a gentle evening breeze blowing among a thicket of trees. So, Fontainian composers often use horns to vividly bring the imagery of hunters and forests to life. Without a doubt, this instrument is eminently suited to a musical gala celebrating \"life.\"",
         "Src": [],
         "Icon": "UI_ItemIcon_220097"
     },
     "390524": {
         "_id": 390524,
         "R": 4,
-        "Name": "「연금술과 경영학의 전당」",
-        "Desc": "작업 순서가 상세히 적힌 도면. 「『연금술과 경영학의 전당』」의 제작 방법이 기재되어 있다.<br>사용 후 제작 화면에서 확인할 수 있다",
+        "Name": "\"Site of Artful Ascension\"",
+        "Desc": "A detailed step-by-step blueprint for making a \"Site of Artful Ascension.\"<br>After using this item, you can view it in the Creation Screen.",
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
     "393185": {
         "_id": 393185,
         "R": 4,
-        "Name": "「개량형 악어 대포」",
-        "Desc": "작업 순서가 상세히 적힌 도면. 「『개량형 악어 대포』」의 제작 방법이 기재되어 있다.<br>사용 후 제작 화면에서 확인할 수 있다",
+        "Name": "Improved Crococannon",
+        "Desc": "A detailed step-by-step blueprint for making an Improved Crococannon.<br>After using this item, you can view it in the Creation Screen.",
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
     "13426": {
         "R": 4,
-        "Name": "위대한 사막 현자의 대답",
-        "Desc": "연금술의 명예를 상징하는 쌍뱀 지팡이. 지위에 걸맞게 특수한 합금을 사용했다. 튼튼하고 무거워 사람을 때릴 경우 큰 고통을 줄 수 있을 것 같다",
+        "Name": "Dialogues of the Desert Sages",
+        "Desc": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
         "Icon": "UI_EquipIcon_Pole_Caduceus",
         "Type": 1
     },
     "15426": {
         "R": 4,
-        "Name": "축운",
-        "Desc": "",
+        "Name": "Cloudforged",
+        "Desc": "A prototype for a standard-issue weapon the Yuheng commissioned from Blackcliff Forge after having analyzed the ancient mechanisms that protected the adeptal abode upon Tianheng.",
         "Icon": "UI_EquipIcon_Bow_Ultimatum",
         "Type": 1
     },
     "410020": {
         "R": 4,
-        "Name": "우연히 입양한 기묘한 고양이",
-        "Desc": "「복슬복슬 고양이 성」 시범 운영 기간에 의외의 손님을 맞이해 고양이 한 마리를 입양했다. 분석 결과 이 고양이는 당신과 아주 잘 맞는 것 같다…",
+        "Name": "Unexpectedly Adopted Fantastic Feline",
+        "Desc": "You met an unexpected guest during the Furball Fortress trial period and adopted a cat as a result. Analysis indicates that it seems to get along with you...",
         "Icon": "UI_DisplayItemIcon_410020",
         "Type": 2
     },
     "362264": {
-        "Name": "「야옹 왕좌」",
-        "Desc": "「복슬복슬 고양이 성」에서 볼 수 있는 고양이용 왕좌 모양 종합 가구. 고양이들이 좋아하는 실뭉치 장식과 부드러운 붉은색 방석을 설치했다.<br>고양이들 사이에는 이런 전설이 있다고 전해진다. 「운명의 순간이 강림하면, 그릇 속에 미식이 가득 찰 것이다. 호명된 고양이는 맛있는 식사를 즐기며 왕좌에 올라 지고지상한 지배자가 될지어니…」 이 때문에 많은 고양이들이 왕좌를 둘러싼 채 운명이 도래할 순간을 조용히 기다리고 있다…",
+        "Name": "Throne of Meower",
+        "Desc": "A combination of cat furnishings forming the shape of a throne. It comes equipped with yarn ornaments beloved by cats and soft, comfy raspberry-red pallets. Can be found in the Fluffball Fortress.<br>It is said amongst cats that \"When the fated moment arrives, the bowl shall be filled with delicious food, and the cat called upon shall enjoy that meal, ascend to the throne, and take the crown of undisputed ruler...\" As such, you can always find many cats surrounding the throne, waiting for that moment of destiny to arrive...",
         "Icon": "UI_Homeworld_Interior_Common_Decoration_Prop_Lumaotai_01_Lod0",
         "Type": 3
     }
@@ -525,124 +525,124 @@ var _items = {
 
 var _tuts = {
     "6155": {
-        "T": "복슬복슬 성 대모험",
-        "S": "튜토리얼",
+        "T": "Feline Fortress Furrdyssey",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_Catcafe_01",
-                "D": "「폭신폭신 야옹이집」을 배치할 때는 다양한 요구에 따라 가구를 선택해야 합니다.<br>가구에는 <color style='color:#FFCC33;'>쾌적, 내구, 미관</color> 3가지 속성 수치가 있습니다. 각 유형마다 적절한 가구를 1개씩 선택해, 구역 전체의 속성 수치를 조건에 <color style='color:#FFCC33;'>맞게</color> 구성해야 합니다"
+                "D": "You must take various requirements into consideration when setting up your Fluffy Feline Home.<br>There are three attributes in this event: <color style='color:#FFCC33'>Comfiness, Durability, and Aesthetics</color>. You are required to select 1 suitable furnishing of each type in such a way that the overall area fits the three attribute requirements <color style='color:#FFCC33'>exactly, no more and no less</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_02",
-                "D": "가구의 주요 속성은 왼쪽 상단에 <color style='color:#FFCC33;'>아이콘</color>으로 표시됩니다. 주요 속성 외에도 소량의 다른 속성을 제공합니다.<br>도전을 완료하는 데 필요한 가구의 <color style='color:#FFCC33;'>조합은 단 하나</color>뿐이며 조합 내 모든 가구의 <color style='color:#FFCC33;'>외관은 가장 조화롭게</color> 구성되어 있습니다"
+                "D": "The <color style='color:#FFCC33'>icon</color> of the furnishing's primary attribute will be displayed in the upper left corner of the interface. In addition to the main attribute, it will also provide a small amount of other attributes.<br>There is only <color style='color:#FFCC33'>one unique combination</color> of furnishings that furnishes the attributes needed to complete the challenge, and the furnishings that comprise that combination <color style='color:#FFCC33'>have appearances that complement each other the best</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_03",
-                "D": "「폭신폭신 야옹이집」 배치 완료 후, 고양이 밥그릇에 <color style='color:#FFCC33;'>먹이 주기</color>를 하면 고양이들의 인정을 받을 수 있습니다. 먹이를 주고 나면 「야옹 왕좌」에 상응하는 고양이를 소환하거나, 직접 고양이를 초대해 같이 놀 수 있습니다"
+                "D": "After you have completed your Fluffy Feline Home setup, you can <color style='color:#FFCC33'>place food</color> into the cat food bowl to be acknowledged by them. After you have fed a cat, you can call the corresponding cat at the Throne of Meower or invite it to play directly."
             },
             {
                 "I": "UI_Activity_Catcafe_04",
-                "D": "「야옹 왕좌」에서 고양이를 선택하거나, 직접 고양이를 초대해 같이 놀 수 있습니다.<br>고양이 호감도는 <color style='color:#FFCC33;'>신뢰, 친밀, 절친</color> 3가지 단계로 구성되어 있습니다"
+                "D": "You can select a cat from the Throne of Meower, or directly invite a cat to come and play.<br>The cat's Friendship levels are as follows: <color style='color:#FFCC33'>Trusted, Cherished, Inseparable</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_05",
-                "D": "쓰다듬을 수 있는 부위는 오른쪽 귀, 왼쪽 귀, 얼굴, 하체, 상체, 꼬리, 오른발, 왼발까지 총 <color style='color:#FFCC33;'>8곳</color>입니다. 선호하는 부위는 고양이마다 다릅니다"
+                "D": "The <color style='color:#FFCC33'>8</color> points where you can pet the cat are the right ear, left ear, face, lower body, upper body, tail, right paw, and left paw. Different cats have their own preferences for where they wish to be petted."
             },
             {
                 "I": "UI_Activity_Catcafe_06",
-                "D": "<color style='color:#FFCC33;'>{LAYOUT_MOBILE#화면 터치로}{LAYOUT_PC#마우스 클릭으로}{LAYOUT_PS#버튼 조작으로}</color> 고양이를 쓰다듬을 수 있습니다. <color style='color:#FFCC33;'>고양이가 선호하는 부위</color>를 쓰다듬으면 호감도가 상승합니다. <color style='color:#FFCC33;'>선호하지 않는 부위</color>를 만질 경우에는 호감도가 변하지 않거나 오히려 하락합니다"
+                "D": "<color style='color:#FFCC33'>Press</color> in order to pet the cat. If you pet <color style='color:#FFCC33'>right where the cat likes it</color>, its friendliness to you will increase, but this value will remain the same or even decrease should you pet <color style='color:#FFCC33'>a spot that displeases the feline</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_07",
-                "D": "같은 부위를 계속해서 쓰다듬으면 호감도 상승률이 <color style='color:#FFCC33;'>점점 낮아져</color> 더 이상 증가하지 않게 됩니다. 때문에 <color style='color:#FFCC33;'>다양한 부위</color>를 쓰다듬어야 합니다.<br>쓰다듬는 부위를 바꿔가면서 일정 횟수 이상 쓰다듬으면 고양이가 선호하는 부위의 호감도 상승률이 <color style='color:#FFCC33;'>초기화</color>됩니다"
+                "D": "Repeatedly petting the same part of a cat will cause friendliness <color style='color:#FFCC33'>to increase by less and less</color>, until it no longer increases at all. As such, you must adjust your approach and pet the cat <color style='color:#FFCC33'>in different spots</color>.<br>After you have switched up the places you are petting it a certain number of times, this cat's rate of friendliness increase will <color style='color:#FFCC33'>reset</color> across all the body parts it likes to be petted."
             },
             {
                 "I": "UI_Activity_Catcafe_08",
-                "D": "고양이 호감도 <color style='color:#FFCC33;'>단계가 상승</color>하면, 기존 <color style='color:#FFCC33;'>쓰다듬기 비선호 부위가 변경되어</color> 고양이가 쓰다듬기를 허락할 수도 있습니다.<br>고양이와 좋은 관계를 만들어 보세요!"
+                "D": "Once a cat's Friendship level<color style='color:#FFCC33'> has increased to the next stage</color>, <color style='color:#FFCC33'>areas where it did not enjoy being petted may change</color>, and it may now permit you to pet it in new places.<br>Use your keen observation and get along with them, now!"
             }
         ]
     },
     "13270": {
-        "T": "파이즈 효과 토론",
-        "S": "튜토리얼",
+        "T": "The Great Fayz Reaction Debate",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_AutoTimeStop_01",
-                "D": "「파이즈 토론장」에 진입해 전투를 시작한 후, <color style='color:#FFCC33;'>이동을 멈추거나 스킬을 발동</color>하면 자동으로 <color style='color:#FFCC33;'>「시간 초월」</color> 상태에 진입합니다. 이때 이동 또는 스킬 발동을 시도하면 시간이 다시 흐릅니다"
+                "D": "After entering the Fayz Discursive Facility and starting the challenge, If you <color style='color:#FFCC33'>cease movement or stop using skills</color>, you will automatically enter the <color style='color:#FFCC33'>Time Dilation state</color>. After conducting any movement or trying to use a skill, time will flow normally again."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_02",
-                "D": "전투 중에 「파이즈 에너지」는 시간에 따라 지속적으로 증가하며, 적을 처치해도 「파이즈 에너지」를 획득할 수 있습니다. 「파이즈 에너지」가 일정 수치에 도달한 상태에서 <color style='color:#FFCC33;'>특정 스킬 발동 후 즉시 행동을 멈추면</color>, 필드 위에 「초월 입자」가 나타납니다"
+                "D": "During combat, you will accumulate Fayz Force over time. You will also obtain it from defeating opponents. Once your Fayz Force hits a certain value and you have <color style='color:#FFCC33'>stopped all actions after unleashing certain skills</color>, Supersense Particles will appear on the field."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_05",
-                "D": "뷰파인더를 조정해서 캐릭터가 「초월 입자」를 가리도록 하면 입자를 획득해 「파이즈 에너지」를 대가로 「초월 스킬」을 발동해서 랜덤 「파이즈 지원」을 획득할 수 있습니다. 「파이즈 에너지」를 최대치까지 모으면 「초월 스킬」을 <color style='color:#FFCC33;'>3</color>회 발동할 수 있습니다. 만약 50초 동안 초월 스킬을 발동하지 않으면 캐릭터가 주는 피해가 현저하게 감소합니다"
+                "D": "Adjust your camera angle such that your character blocks the Particles from view to collect them and consume Fayz Force to use your Supersense Skill, and also obtain a random Fayz Furtherance. The maximum amount of Fayz Force that can be accumulated is sufficient to use the Supersense Skill <color style='color:#FFCC33'>3</color> times. If you do not use a Supersense Skill for 50s, the DMG you deal will decrease precipitously."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_04",
-                "D": "도전에서 간헐적으로 <color style='color:#FFCC33;'>보너스 적</color>이 등장합니다. 보너스 적은 일정 시간이 지나면 일반 적으로 변경됩니다. 보너스 적을 처치하면 더 많은 「파이즈 에너지」를 획득할 수 있습니다"
+                "D": "<color style='color:#FFCC33'>Focus Foes</color> will appear at intervals during this challenge. Focus Foes will become normal opponents after some time, but defeating Focus Foes will grant more Fayz Force."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_03",
-                "D": "도전 중에 간헐적으로 <color style='color:#FFCC33;'>위협 탄막</color>과 <color style='color:#FFCC33;'>에너지 탄막</color>이 나타납니다. 위협 탄막에 맞으면 피해를 받고, 에너지 탄막에 닿으면 「파이즈 에너지」를 획득하고 검증 점수가 증가합니다"
+                "D": "<color style='color:#FFCC33'>Menacing Projectiles</color> and <color style='color:#FFCC33'>Energizing Projectiles</color> will appear at intervals during the challenge. You will take DMG if hit by Menacing Projectiles, while Energizing Projectiles will grant you Fayz Force and increase your Verification Score."
             }
         ]
     },
     "13350": {
-        "T": "진동 수정 영사의 방법과 원리",
-        "S": "튜토리얼",
+        "T": "Vibro-Crystal Harmonics Methods and Principles",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_CrystalLink_01",
-                "D": "「진동 수정 응용 연구」 이벤트에서는 캐릭터를 <color=#FFE14BFF>2개의 파티</color>로 편성해 도전하며, 플레이어는 전투 시작 전 두 파티에 진동 수정 영사 플랜을 설정해 <color=#FFE14BFF>울림 수정과 응답 수정을 조합하여 다양한 전투 버프 효과를 획득할 수 있습니다</color>"
+                "D": "During the \"Vibro-Crystal Application\" event, you must split your characters into <color style='color:#FFE14BFF'>2 parties</color> for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine <color style='color:#FFE14BFF'>Transmitter Crystals and Receiver Crystals to obtain different combat buffs.</color>"
             },
             {
                 "I": "UI_Activity_CrystalLink_02",
-                "D": "<color=#FFE14BFF>울림 수정은 개당 응답 수정 1개씩만 비출 수 있지만 응답 수정은 개당 최대 3개의 울림 수정을 비출 수 있습니다.</color> 전투 중 다른 울림 수정 조건으로 응답 수정 효과를 발동할 경우 효과가 증가합니다. 증가율은 진동 수정 영사 설명을 확인하세요"
+                "D": "<color style='color:#FFE14BFF'>Each Transmitter Crystal can only project its radiation upon one Receiver Crystal, but each Receiver can receive transmissions from 3 Transmitters.</color> Using different Transmitter Crystals to trigger Receivers will increase their effects. Check the Vibro-Crystal Harmonics description to see the extent to which these buffs may extend."
             },
             {
                 "I": "UI_Activity_CrystalLink_03",
-                "D": "도전 중 <color=#FFE14BFF>울림 수정과 응답 수정의 「영사 효과」를 발동할 경우</color> 영사 포인트가 쌓입니다. 영사 포인트가 일정량 모이면 「영사 강도」의 등급이 증가되어 <color=#FFE14BFF>파티원 전원의 치명타 피해가 증가합니다</color>. 하지만 일정 시간 내에 「영사 효과」를 발동하지 못하면 이미 획득한 「영사 강도」도 사라집니다…"
+                "D": "As the challenge proceeds, <color style='color:#FFE14BFF'>successfully triggering the harmonic response between Transmitter and Receiver Crystals</color> will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: <color style='color:#FFE14BFF'>all party members' CRIT DMG will be increased</color>. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
             },
             {
                 "I": "UI_Activity_CrystalLink_04",
-                "D": "전투에서 <color=#FFE14BFF>제한 시간 내에 끊임없이 출현하는 적을 처치해 점수를 획득해야 하며</color> 도전 종료 후에는 도전에서 획득한 점수에 따라 각기 다른 휘장을 획득할 수 있습니다"
+                "D": "During this challenge, you must <color style='color:#FFE14BFF'>defeat opponents that constantly emerge to obtain points within the allotted time</color>. Once the challenge ends, you will gain different insignias based on the number of points you gained."
             }
         ]
     },
     "13353": {
-        "T": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "T": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "교전 유닛을 선택하면 아군 진지의 배치 가능 구역에 배치할 수 있습니다.<br>교전 유닛이 배치되면 자동으로 적 진지의 깊숙한 곳을 향해 이동하며 전투합니다"
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
-                "D": "대장 전투 스킬은 3회 사용할 수 있습니다.<br>짧게 누르면 바로 전투 스킬을 발동할 수 있습니다. 홀드하면 조준을 진행할 수 있고, 조준 기간 동안 대시와 점프를 통해 발동을 취소할 수 있습니다"
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
             },
             {
                 "I": "UI_Activity_MvM_03",
-                "D": "각 교전 유닛 사이에는 상성 규칙이 있습니다: 근접 유닛은 원거리 유닛에게 유리합니다. 원거리 유닛은 공중 유닛에게 유리합니다.<br>또한 범위 피해를 주는 유닛은 소대 유닛에게 유리합니다"
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
             },
             {
                 "I": "UI_Activity_MvM_04",
-                "D": "튼튼한 전방 유닛은 더 많은 피해를 감당해 다른 유닛을 어느 정도 보호합니다"
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
             }
         ]
     },
     "13360": {
-        "T": "「변화무쌍한 전장」",
-        "S": "튜토리얼",
+        "T": "\"Endless Forms Most Martial\"",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_AcrobaticsBattle_01",
-                "D": "「변화무쌍한 전장」에서 <color=#FFE14BFF>지정된 방식으로 적을 처치</color>하면, 도전 목표 진도를 누적할 수 있습니다. 다른 방식으로 적을 처치하면 도전 목표 진도가 누적되지 않습니다"
+                "D": "In \"Endless Forms Most Martial,\" you need to <color style='color:#FFE14BFF'>defeat opponents in the specified manner</color> to accumulate progress towards the challenge goals. Defeating them in other ways will not grant progress toward challenge goals."
             },
             {
                 "I": "UI_Activity_AcrobaticsBattle_02",
-                "D": "적을 처치하면 상변 값을 누적할 수 있습니다. 상변 값을 충분히 누적하면 일정 시간 동안 지속되는 <color=#FFE14BFF>「상변화」</color> 상태에 진입하고 <color=#FFE14BFF>강력한 보너스 효과</color>를 획득해, 도전 목표를 더 빠르게 완수할 수 있습니다. 지정된 방식대로 적을 처치하면 상변 값이 더 빠르게 누적됩니다"
+                "D": "Defeat opponents to gain Phase Variance. Once you have enough Phase Variance, you will enter <color style='color:#FFE14BFF'>Phase Shift</color> for a certain duration, gaining <color style='color:#FFE14BFF'>powerful buff(s)</color> that can help you complete the challenge goals quickly. Defeat opponents in the specified manner to gain Phase Variance more quickly."
             }
         ]
     }

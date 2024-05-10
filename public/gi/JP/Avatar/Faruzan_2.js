@@ -4,431 +4,431 @@ var _AvatarFetterConfig_ = {
     "76": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "ある妙論派の教材を開くと、著者のページにはファルザンの経歴が記載されている。<br>「ファルザン——教令院の卓越した学者。スメール謎解き協会名誉賞受賞者。古典ギミック術学科創始者の一人。」<br>しかし、知論派の志望選択の話になると、先輩たちは眉をしかめてファルザンの現状を語る。<br>「ファルザンか…彼女の研究は時代遅れだ。審査を通りやしない。うちの学院に出願するなら、別の指導教員にしたほうがいい。」<br>その評価は雲泥の差で、不思議に思わずにはいられない。<br>後輩たちの問いかけに、ファルザン先輩はいつも意味深な表情を見せる。<br>「ん？この百年間で何があって、何故こうなったか聞きたいと？それは重大な秘密なんじゃ。ちと耳を貸すがよい。もっと近う寄れ、もっとじゃ…」<br>——そして、パチンとデコピンをお見舞いする。<br>「その好奇心は、学問の研究に回すがよい——それと、ワシのことは先輩と呼ぶんじゃ！！」",
+                "Title": "Character Details",
+                "Content": "If you were to open any Kshahrewar textbook, you will find Faruzan's record penned proudly upon the author page.<br>\"Faruzan, outstanding researcher of the Akademiya, winner of the Sumeru Puzzlers' League Lifetime Achievement Award, one of the seminal scholars of Ancient Mechanics.\"<br>But if you were to talk to Haravatat students about their choices, they frown as they speak of Faruzan's current state.<br>\"Oh, you mean her... Well, her research is... obsolete, and there's no way it'll pass review, so you might as well find another mentor.\"<br>Such reviews, as disparate as heaven and earth, arouse one's curiosity as a matter of course.<br>And when asked by her juniors, Madam Faruzan often wears an inscrutable look.<br>\"Hmm? You mean to ask what happened these past hundred years? And how things came to this pass? Ah, but this is a secret most great. Come closer, and I shall tell you. Yes, yes, closer...\"<br>—And then she gives them a good conk on the head.<br>\"First! That curiosity of yours is best served in your studies. And secondly! You shall remember to call me 'Madam'!\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "多くの教令院の学者にとって、百年前に活躍していたファルザンは、ずっと「伝説の人物」であった。<br>学んだ期間は決して長くなかったが、彼女はその間にスメールの大半の遺跡やギミックを分析して解明した。このおかげで後世の人々が様々な謎を解く難易度は大幅に下がったのだ。<br>彼女が残した手記や論述は後世に学科発展の堅実な基礎を残し、クシャレワー学院の無数の学者が探求する道を照らしてくれた。<br>彼女の「結末」もまた、その伝説の人生をさらに彩るものだ——ある遺跡を探索していた途中、ファルザンは急に「消え」、それから消息が途絶えた。<br>百年もの歳月の間に、彼女の消失は次第に不思議さを増して伝えられるようになった。<br>ある人は、彼女はキングデシェレトの古い知識に触れて、沈黙の殿に監禁されたと話す。<br>ある人は、彼女は才能を神々に認められ、高天の上で神々と共にあるようになったと話す——<br>伝説の人物には、伝説的な閉幕が相応しいと、人々は思っているのだ。<br>こうして、「伝説」は「現実」とかけ離れていった。<br>「じゃから、ギミックを解く時に普通に失敗して、遺跡に閉じ込められたんじゃ。何じゃ？大先輩が失敗してはならんというルールでもあるのか？」",
+                "Title": "Character Story 1",
+                "Content": "For many researchers at the Akademiya, Faruzan, who has been one of their number since a century prior, has always been a legendary figure.<br>In her brief academic career, she was able to analyze over half the ruins within Sumeru's borders, thereby greatly lowering the difficulty of various further analyses into them and their machinery.<br>The manuscripts and theses she left behind have laid firm foundations for all researchers who would come after, lighting the way for the countless Kshahrewar researchers' pursuit of knowledge.<br>Her \"end\" would also add several layers of mystique to her legendary life, for she would disappear under mysterious circumstances while exploring some ruins, and would never be heard from again.<br>Each retelling of her tale would grow ever more mysterious with regard to her disappearance.<br>Some claim that she came into contact with King Deshret's ancient knowledge and was secretly imprisoned within the Temple of Silence.<br>Others said that her intellect that had been acknowledged by the gods, and that she had been brought up to the heavens to dwell with them.<br>After all, people generally believed that a legendary figure should have an equally legendary end.<br>Thus did the tale drift further and further from the truth.<br>\"So I made a miscalculation while solving a puzzle, and got trapped in the ruins. What? Is there a rule that says that senior researchers aren't allowed to mess up?\"",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "多くの後輩を驚かせたのは、ギミック術の領域で多くの成果を収めてきたファルザンは、実は文字研究をメインとする知論派の学者だという事実である。<br>簡単に言えば、彼女の研究領域は「石刻文字などの出土文献に基づいて古代遺跡の様々なギミックの構造と解き方を解明する」ことである。<br>百年前、教令院の古典ギミック研究はまだ未熟であった。そこへファルザンは古代文献によってギミックの動作を事前に予測し、遺跡の研究作業にかなりの利便性を提供した。<br>しかし、詳細が明らかになっていない遺跡が減っていくにつれて、妙論派のギミック関連学術も完全に近づき、彼女の研究は昔のような輝きを失ってしまった。<br>百年後、ファルザンが再び教令院に戻った時、知論派に彼女の論文が分かる学生はもういなかった。指導教員たちも彼女が提出した研究課題に対し、顔を見合わせるばかり。<br>一方、妙論派ではファルザンの手記を読んで卒業した学者が少なからずいる。彼女の苦境を聞き、クシャレワー学院へ移籍するよう説得を試みた学者は沢山いたが、成功した者は一人もいなかった。<br>説得する際には調子に乗って、「クシャレワー学院は将来ギミックを研究する実力を持つ唯一の学院だ」とか、「今はもう古代文字を解読する時代ではない！」と口走った学者がいたが、顔色を変えたファルザン先輩に丸二時限分もの時間、説教された。<br>その夜、学者はランバド酒場でやけ酒をし、落ち込んでいた。<br>知論派のある友人は彼の肩を叩き、一晩中慰めた。あまりの悔しさに、「明日知論派の答弁会で、あの頑固頭に仕返ししてやろう」という考えを胸に…<br>——次の日の夜、その友人もやけ酒の仲間入りをした。",
+                "Title": "Character Story 2",
+                "Content": "What may come as a surprise to many younger researchers is that though Faruzan has made great contributions to the study of mechanics, she is in fact a member of Haravatat, which specializes in the study of languages.<br>Simply put, her field of study is \"the analysis of the structure of and solutions to various ruin devices via the study of stone carvings and other ancient texts.\"<br>A century ago, the Akademiya's studies into Ancient Mechanics were not yet mature. As such, Faruzan's ability to prejudge the operations of such machines was indeed of great benefit to the act of exploring ruins.<br>However, as the number of as-yet-unexplored ruins grew fewer and fewer, and the Kshahrewar's understanding of mechanics grew more advanced, this field of research would slowly lose the luster of yesteryear.<br>By the time Faruzan re-entered the Akademiya a century later, no student in Haravatat could even understand her essays, and the mentors could only look at each other in dismay at the topics she would submit for study.<br>On the other hand, there are many students in Kshahwerar who, having graduated on the back of manuscripts she had written and hearing of her present plight, have come to persuade her to join their Darshan instead, only to see little success in that matter.<br>A certain researcher even went a bridge too far in their persuasion, making such claims as \"in the future, Kshahrewar will be the only Darshan that can do research into machines!\" and \"the era of interpreting ancient texts is over!\" This person wound up being chastised by an irate Faruzan for as long as it would take to sit through two entire classes.<br>They say that that evening, this poor researcher would be nursing some alcohol in Lambad's Tavern, aghast and humbled in equal measure.<br>A friend of his from Haravatat spent the whole night consoling him, while plotting in his heart to debate this old fogey and show her what for.<br>Alas, Lambad's Tavern would have a new inconsolable drunk the very next day.",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "研究課題が審査に通らないこと以外で、今ファルザンが最も頭を抱えている問題は、如何にして気に入った学生を招くかということだ。<br>知論派の体験授業で一連のギミック術の専門用語を聞かせると、いつも学生たちはみな頭を掻くか、居眠りし始める。<br>するとファルザンは大変腹を立てて教鞭を投げ捨てると、当時の知論派の同僚が仕事を怠り、風紀を正さなかったから、こんな後輩ができたのだと非難する。<br>意外にも、学生たちは百年前の人々が罵倒されるのを、ギミック理論よりも興味津々で聞き入った——ファルザンはもっと怒った。<br>ギミック研究を志す学生は、ファルザン先輩に勧誘されると、初めは感謝するのだが、所属先が知論派だと分かった瞬間、難しい顔をしてもう少し考えたいと言葉を濁す。<br>そして、考えた末の返答をファルザンが尋ねるよりも先に——次会う頃には、もう妙論派の学生となっている。<br>ティナリに誘われて雨林の遺跡を調査した時、ファルザンは森の奥へと歩を進め、そこで敬虔な祈りを耳にした。「——知恵の神様、あたしに文字をもっと勉強させてくれ！」<br>…祈りの声は切実で、真摯なものだった。ファルザンは思わず感動してしまった——今のスメールに、文字を研究することに対し、これほどの情熱を持つ者がまだいたとは！<br>今の声は文字を知らない幼子のものには聞こえなかったし、サティアワダライフにいる学者のものでもなかった。一人で雨林の奥深くにまで入ってきたということは、腕がいい証明だ。もしかしたら森のギミックに対処した経験もあるかもしれない。<br>しばらく考えたのち、百年の経験を持つファルザンは、この人物こそ研究方向もあっていて、素質も上等であり、学生に相応しいと判断した。学生にするとその場で決意したファルザンは、木の後ろから厳かに姿を現した。<br>そうして、周りに誰もいないと思い込んでいたコレイの叫び声が、森にこだましたのであった…<br>叫び声を聞いたティナリは、すぐに駆けつけてきた。コレイのしどろもどろな説明と、隣から入れられる師匠のフォローによって、この大きな誤解は解けた。<br>ファルザンもこの若いレンジャーのことをだんだん深く知っていき、彼女を改めて理解した。そして、毎回ガンダルヴァー村を訪れる度に、必ず美味しい差し入れを持って行くようになった。<br>しかし、コレイの戸惑いはさらに深まることとなった。——誤解は解けたけど、あたしを学生にするって考えは…むしろ強まったんじゃないか？<br>「師を尊敬し」「勉学に勤しむ」学生は…教令院に沢山いるはずだろ？<br>コレイのどんな所に惹き付けられたのかは、ファルザン自身も気づいていないかもしれない。<br>その美点とは、尋常ならぬ苦難を経験しても尚、したたかに人生に立ち向かえるところだ。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "「遺跡に閉じ込められていた」百年については、ファルザン自身の記憶も曖昧だ。<br>あの遺跡の由緒も、所在も知らない。覚えているのはただ、キングデシェレト文明と関係していたということだけだ。中には沢山のギミックがあり、壁は暗号文で埋め尽くされていた。<br>遺跡の謎の力によって、彼女の身体状態は閉じ込められた瞬間のまま停まっていた。空腹感もなければ、疲労も知らない。しかし、精神的な疲れだけは消えなかった。<br>持っているすべてのペンと紙を使い果たしても、暗号文は一つも解けず、一生分の知識を使い果たしても、ギミックは一つとして解けやしなかった。<br>ファルザンは数え切れないレポート用紙に囲まれたまま、暗号文でぎっしりと埋め尽くされた丸天井をぼーっと見上げた。<br>沈黙する古代の謎は、無言でファルザンの無知を嘲笑い、現代人のちっぽけさを嘲笑っていた。<br>自分が誇りに思う研究や、歴代の学者が一生を費やして得た知識の蓄えも、古代文明の前には価値なきものなのだろうか？<br>ファルザンは再び這い上がると、石の破片を拾い、引き続き地面に何かを刻み始めた。<br>生きてさえいれば、まだ希望はある。今分からないことも、明日になれば分かるかもしれない。文明は存在し続ける限り、発展していくものだ。今の人々には解明できないものも、未来の人々は解明してくれるだろう。<br>最終的にここに骨を埋めたとしても、演算と試行錯誤の記録を残し、次の遭難者に生の希望を与えなければ。<br>これこそが古代言語学者の存在する意味なのだ。<br>一体どれほどの時間が経ったのだろうか——彼女の触れた地面には、難解な演算の記号がぎっしりと刻まれていった。<br>どれほどの時間が経ったのだろうか。記憶は曖昧になり、精神もぼんやりとしてきた。彼女は誰にも分からない言葉を呟きながら解読し続けた…<br>どれほどの時間が経ったのだろうか。彼女はやっとこの謎の答えを見つけた。<br>しかし、意識が混濁していたファルザンは、まだ知らなかった。真の苦難は、遺跡の外で待ち受けているということを。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "遺跡から脱出した後、ファルザンは長い休養を経て、やっと正常な意識を取り戻した。<br>記憶にあるのとはかなり違うスメールを見たファルザンは、自分がまだ遺跡の中にいて、ただの幻のギミックが目の前に映し出されているのだと思った。<br>教令院から派遣された者が、アーカーシャに残されている百年前の記録情報を頼りに彼女の身分を確認し、百年間の世の移り変わりを彼女に説明するに至って、ファルザンは百年もの時間が過ぎ去ったのだという事実をようやく少しずつ受け入れ始めた。<br>教令院の学者は妙論派の書籍を持ってきて彼女に見せた。ファルザンが表紙をめくると、扉に書いてある文章が目に入った。<br>「本書の多くの内容は、ファルザン先輩の論述と手記から来るものである。先輩が教令院に帰還した時、後世の学生がまだファルザン先輩の名を覚えていますように。」<br>ファルザンは故人がまとめた手記を読んだ。あの頃、共に議論し、未来に思いを馳せた同輩たちの姿がまぶたの裏に浮かぶ。しかし、あれはもう百年も前の話だ。<br>自分が知っている人も、自分のことを知っている人も、もういない。<br>スメールに帰ってきたのに、周りのすべては馴染みないもので、まるで異国を彷徨っているようだった。<br>風に乗って放浪する遊子でさえ、いつかは故郷に帰れる。でも彼女は時間の流れに乗って放浪し、もう過去には戻れない。<br>傍にいる学者は言葉を選んで、この百年間に何かあったのか問おうとしたが、どう尋ねれば、この大先輩を悲しませずに済むか分からなかった。<br>ファルザンは静かに本を閉じ、いつもと変わらぬ表情で過去を話し始めた。<br>「——ただ、一度実験に失敗したにすぎぬ。学者である以上、誰もが数回は経験することじゃろう？」<br>どんな状況においても、どんな時代を生きていても、ファルザンの時間はそこで停まったりしない。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "毘藍婆重機",
-                "Content": "多機能遺跡探索補助端末——コードネーム「毘藍婆」。これはファルザンが教令院に帰還した後に経費を申請できた、数少ないプロジェクトのうちの一つだ。<br>このギミックには、護衛と見回り、魔物退治、土砂清掃など様々な機能が搭載されている。ファルザン個人の好みで、触ったり押したりと暇つぶしに使える部品も多い。<br>しかし、意外なことに、この「家庭用 · 旅行用何にでも使える神グッズ」はマハマトラの一団を呼び寄せた。彼らは有無を言わせずファルザンの工房に押し入ると、コードネーム「毘藍婆」を細かく精査し始めた。<br>そして、一見用途のない部品を大量に見つけると、マハマトラたちの疑いはさらに深まった。ファルザンの「それはただのストレス発散用じゃ！！」という主張を無視し、彼女の新作を解体してくまなく調べようとしたのである。<br>しかし幸い、駆け付けてきた大マハマトラのセノが部下たちを止め、事なきを得た。<br>謎の失踪を遂げた上、その間に起きたことについて言葉を濁しているからには、ファルザンは何らかの秘密を抱えていると、マハマトラたちは疑っていた。<br>クシャレワー学院の誘いを断ったのは、知論派の審査員がギミックのことを理解していない点を利用して、危険なものを再現しようとしているからではないか、と。<br>何しろ、キングデシェレト文明に触れた学者は皆、その奇妙な英知に引き込まれずにはいられなかったのだから。そういう理由で、ファルザンがギミックを作り始めたと聞いた彼らは、ものものしい警戒態勢を取り、過敏な反応を見せたわけである。<br>セノはファルザンと関連するすべての記録を調べて、彼らの疑問点を一つひとつ潰していき、部下の僭越な行動についてファルザンに謝罪した。そして一人のマハマトラを残し、後始末を任せたのであった。<br>ファルザンはちょうど人手不足に悩まされていたので、この対応については大変満足だった。大マハマトラの公正な判断を気に入り、ファルザンは新作の命名を任せたいと思った。<br>すると、セノは少し考えた後、こんな意見を出した——このギミックは出力が高いし、マハマトラたちともこうして繋がりを持った…「大マッハマシン」にするのはどうだ？<br>…その時のファルザンは、キングデシェレト遺跡を見た時よりも困惑した表情だった。<br>ありがたいことに、すぐ傍にいたマハマトラが、クシャレワー学院が既に同名のギミックを出しているからとフォローを入れてくれた。冷めきった顔でファルザンはその場でその提案を断り、セノに命名の「深意」を問わなかった。<br>だが「大マッハ」と「マシン」の組み合わせを参考に、ファルザンは新作の名前を思いついた——「毘藍婆重機」は、こうして誕生したのである。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "どうやってギミックを解いたかは覚えていないが、ファルザンは遺跡を出た時の状況を、おぼろげに思い出せる。<br>あの時、まずは光を感じた。目が開けられないほどの強い光に、彼女は思わず一歩下がった。<br>次は風だった。頬を撫で、腰や肩に触れる。それはまるで熱烈なキスで、彼女の帰還を歓迎しているようだった。<br>目を閉じていても、すべてが見えるような心地がした。彼女は風に向かって、一歩、また一歩と、百年ぶりの自由へ歩み初めた。<br>百年もの歳月は環境を変え、記憶を摩耗させ、彼女に帰る道を失わせるのに十分な時間だ。<br>しかし風の導きに従って、朦朧としながらも彼女は魔物や危険な場所を避け、よろけつつ荒野を歩いていた…懐かしく馴染みのない感覚が、彼女を襲うまで。<br>ファルザンが倒れた瞬間、彼女のお腹がぎゅるると鳴った。<br>「ああ…空腹感か？久しぶりじゃな…」<br>まさか、ギミックを解いて遺跡から脱出し、最後の最後に、生物の最も原始的な欲求を計算に入れ損ねていたとは。<br>風の音が弱まると、ファルザンは持ち堪えられなくなり、深い眠りについた。<br>……<br>一つのキャラバンがゆっくりと前進していた。すると突然風が巻き起こり、ある駄獣の目に砂が入ったようで、それ以上進んでくれなくなった。<br>商人たちは無理矢理駄獣を引っ張って列に戻そうとしたが、そこで遠くに何かが光っているのに気づいた。<br>「ほら、早く戻れ！何をそんなに見入ってるんだ？宝石でも見つけたか？」<br>「いや…えっ…おい待て！あそこに人が倒れてるぞ！」<br>遠くで気を失っているファルザンの傍らには、眩しい輝きを放つ神の目が横たわっていた。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "これは教令院から貰った優秀学者賞で、こっちはスメール謎解き協会から貰った生涯功績賞、そしてこっちが遺跡仕掛けシンポジウムの…どうじゃ、ワシに弟子入りしたくなったか？コホン、ちなみに先輩であるこのワシは知論派の学者じゃ。ワシを探すならクシャレワー学院じゃなく、ハルヴァタット学院に来てくれ。場所を間違えるでないぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · ルール",
-                "Content": "百年経とうが、教令院のばかげたルールは少しも変わっておらん…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 先輩",
-                "Content": "はぁ——？何じゃと？歳だから耳が遠いのじゃ。まずは先輩と呼んでみい。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 学術研究",
-                "Content": "学術研究は時流に乗るものではない。ゆえに、注目されていようがいまいが関係ないのじゃ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "子供じゃあるまいし、雨が降ったくらいでワクワクするわけないじゃろう。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "うわっ！？な、何じゃ？年寄りだって雷は怖いんじゃぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "なんと美しい…心が奪われるのう…ハクション！うぅ…風邪を引きそうじゃ…",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "気持ちよいな。やはり風通しのよいところは最高じゃ。",
-                "Tips": []
-            },
-            {
-                "Title": "砂漠にいる時…",
-                "Content": "回り回ってまたここに戻ったか…",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "若者よ、朝には元気を出してシャキッとすべきじゃ！もう一度挨拶せい。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "腹が減った…グランドバザールで何か食べぬか？ワシに好き嫌いはあまりない、斬新すぎる料理でさえなければ問題ないぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "驚くことはない。いつの時代も学者は徹夜で研究に取り組むものじゃ。夜は静かに考えごとができる貴重な時間なんじゃよ。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "この古文を読んでおったら頭がぼうっとして、目がくらくらしてきた…今日はこれくらいにしとくかのう。早う寝るんじゃぞ、ワシも寝るからな、おやすみ。",
-                "Tips": []
-            },
-            {
-                "Title": "ファルザン自身について · 先輩",
-                "Content": "何を知りたい？台座装置のバリエーション？それとも元素石碑の基礎設計についてか？うむ、待て…さっき質問した時、先輩って呼ぶのを忘れておらんかったか？",
-                "Tips": []
-            },
-            {
-                "Title": "ファルザン自身について · 徒を持たぬ師",
-                "Content": "ワシの生徒たちには、古文研究を心の底から好きであってほしい。もしそういった子に出会えなかったら、生徒を一人も持たずにこの一生を終えてもよい！えっ、なんじゃ？新入生に雑用をさせた件？放課後に先輩の手助けをするのはごく当たり前のことじゃろう？誰しもみんな、同じような経験をしてきたはずじゃ…",
+                "Title": "Character Story 3",
+                "Content": "Apart from having her topics rejected during review, Faruzan's other major headache is finding a student after her own heart.<br>Each time she plans a lecture at Haravatat, the students in the audience either scratch their heads or struggle not to fall asleep as they are subjected to a veritable barrage of mechanics jargon.<br>In a fury, Faruzan will hurl her pointer and begin lambasting her old colleagues in Haravatat for failing in their duties as teachers and training such a generation of juniors.<br>Her fury only grows when she realizes that the students pay more attention to her criticisms of folk from the previous century than her explanations of the principles of mechanics.<br>And when students who have a mind to study mechanics hear that Madam Faruzan would like them to join her, they often express gratitude initially, only to waffle and claim that they must reconsider when they realize, conflict clear on their faces, that it is Haravatat to which they must go.<br>Of course, Faruzan never hears these \"considerations\" — the next time they meet, that student will have already joined Kshahrewar.<br>But there was once, when Faruzan had accepted Tighnari's invitation to investigate some rainforest ruins, when she happened upon the humblest of prayers as she walked: \"Oh, great Dendro Archon, please help me learn words faster!\"<br>Those words were spoken sadly yet earnestly, and even Faruzan was moved: To think that Sumeru still played host to people with such a passion for the written word!<br>That voice did not seem to belong to a child who had yet to read or write, nor did it sound like a researcher of Satyavada Life. And yet this must have been a person of some skill, for normal folk would not be able to delve this deep into the forest alone. Perhaps this person might even have some experience in dealing with machines in the forest.<br>Following a brief moment of consideration, Faruzan concluded that this was a student of suitable age, fitting direction, and excellent quality — someone worth taking on as a disciple for sure. So decided, she revealed her presence from behind a tree.<br>Having thought that there was no one about, Collei squeaked in surprise, the sound echoing through the woods.<br>Tighnari was quick to the rescue, however, and following a stammering explanation from Collei (supplemented with interjections from Tighnari), this most major of misunderstandings was cleared up.<br>With time, Faruzan would reacquaint herself with this young trainee Forest Ranger and get to know her better, even bringing her delicious food every time she visits Gandharva Ville.<br>However, Collei has realized, to her consternation, that the resolution of the misunderstanding has only made Madam Faruzan... more eager to take her on as a student.<br>Surely there must be lots of Akademiya students who \"respect their teachers and their teachings\" and \"devote themselves to diligence,\" no?<br>Perhaps even Faruzan has not realized that there is one other thing about Collei that has attracted her attention:<br>That despite having experienced inhuman suffering, she has nonetheless been able to gain the strength to face life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "生徒募集について…",
-                "Content": "真面目な話じゃが、ワシの生徒にならぬか？お前の状況に合った課題を用意して、他の誰よりも懇切丁寧に教えてやろう。現代における仕掛けの謎解きを重点的に、追加で関連する文献解読も伝授してやる…これら知識は今後の冒険に大いに役立つものじゃぞ。この経験者たるワシを信じられぬとは言わんよな？",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Even Faruzan herself cannot speak very articulately about the century in which she was trapped within the ruins, for her memories of it are very foggy.<br>The ruins' origin? Unknown. Its location? Unknown. All she remembers is that it was related to King Deshret's civilization and filled from wall to wall with mechanisms and secret inscriptions.<br>The mysterious power within the ruins had kept her body in a state of stasis, knowing neither hunger nor physical fatigue, yet not wholly able to shake off mental wear.<br>She expended all the writing material she had on hand, yet could not translate a single line of text; used up a lifetime's worth of knowledge, yet could not unlock a single device.<br>Lying amidst a mountain of manuscript paper, she stared blankly at the cipher-text on the ceiling.<br>They mocked her, these legacies of an ancient deity — scorned her ignorance and the pettiness of the modern person.<br>Did all she had studied and prided herself upon, did the painstaking research done by generations of scholars truly matter so little in the face of this ancient civilization?<br>Faruzan got up from the ground, picked up a piece of smashed stone, and continued carving upon the tiles.<br>As long as there was life, there was hope. What was unknown today could be learned tomorrow. Civilizations that existed could continue to evolve. Solutions unreached by the people of today would be uncovered by those who would come after.<br>Even if this was to be her grave, she would leave some deductions and trial-and-error records behind to grant the next unfortunate, trapped soul some chance of escape.<br>This was the spirit of scholarship — this was why researchers existed in the first place.<br>After who knows how long, the entire floor, as far as she could touch it, had been filled with the symbols of obscure deductions.<br>After that indeterminate time, her memories began to grow fuzzy and her consciousness faded, and she began to mutter words none could comprehend.<br>And at one point — she knew not when — she finally found a way to solve the enigma.<br>In her addled state, she did not yet realize that the true struggle still awaited her, beyond the walls of those ruins.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "謎解きの時間について…",
-                "Content": "この百年の間、繰り返し謎を解いてきたワシは、いつの間にか感覚が無になっておった。そう、時間の流れさえも感じられなくなるくらいにな…。じゃが、今は違う。謎を解く時、もうワシは独りで戸惑うことなどない。お前と一緒に碑文を書き写したり、文字を解読したり、仕掛けを解いたり…研究の一分一秒を、ゆっくりと味わえるようになるかもしれぬからじゃ。",
+                "Title": "Character Story 5",
+                "Content": "Faruzan would have to recuperate for quite some time after her escape to regain consciousness.<br>Seeing Sumeru vastly changed from what she remembered, Faruzan almost believed that she was still within the ruins, trapped in some kind of illusion-generated device.<br>It was not until someone from the Akademiya came to confirm her identity using past records within Akasha and explained the changes the world had undergone during this time that Faruzan began to slowly accept that time had indeed passed.<br>That researcher brought her a Kshahrewar book, and as she cracked it open, she found this written on the title page:<br>\"Much of the content in this book came from Madam Faruzan's treatises and manuscripts. We hope that her name will still be remembered by future generations of students when she returns.\"<br>As Faruzan read this text, organized by old friends of hers, she felt as if she could almost see her classmates again, talking and chatting about their futures. Yet this was already something from a century ago.<br>The people she knew, the people who knew her... they were all no longer here.<br>She had returned to Sumeru indeed, but it was as if she had drifted to some strange land instead.<br>Even wayfarers adrift may return to their home, but she had been left unmoored on time's ocean, and there was no returning to the past.<br>The poor researcher at her side was trying to pick and choose their words such that they might inquire as to what had happened to this senior from times past without touching any sore spots.<br>Faruzan closed her book in silence before speaking of those past events in an even tone.<br>\"—It was just a failed experiment. Such things happen to us researchers, don't they?\"<br>No matter the location, situation, or generation, time would never stop for Faruzan again.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "ワシの学術的な能力？ふん、過去の栄光を語らずとも、それについては神でさえ認めたことじゃ。なぜ生徒が集まらないかというと…それはワシの問題ではなく、学科の問題でもない。おそらく、きっかけがないからじゃろう…ワシが神の目を授かったのだって、あるきっかけがあったからじゃ。",
+                "Title": "Vairambhaka Gear",
+                "Content": "This multi-purpose ruin exploration auxiliary support terminal, code-named \"Vairambhaka,\" is one of the few projects that Faruzan was able to successfully secure funding for from the Akademiya following her return.<br>This device can perform escort, monster dispersal, sand-clearing, and various other tasks. As per her usual preferences, it also contains various components that can be pressed interactively to relieve boredom.<br>Unexpectedly, this travel essential actually wound up attracting the attention of a group of matra. They barged into her workshop without explanation and began to look the Vairambhaka up and down.<br>Upon discovering its many seemingly useless components, their suspicions were aroused further, and ignoring Faruzan's protests that they \"were just for stress relief,\" they planned on taking her latest work apart to examine it carefully.<br>Fortunately, the General Mahamatra, Cyno, arrived in time to stop them.<br>As it turned out, they suspected that Faruzan had been reticent about her mysterious disappearance on account of some nefarious secret.<br>They also believed that she had refused to join Kshahrewar so that she could use Haravatat's lack of expertise in mechanics to build something dangerous.<br>After all, few are the researchers who have not been seduced by the ominous knowledge that King Deshret's civilization had gained access to. As such, they came flocking the moment they heard that Faruzan was making some machine, as if to fight some terrible foe.<br>Cyno, armed with records related with Faruzan, was able to dispel their doubts one by one, before apologizing to Faruzan for his subordinates' trespass, leaving one of them to help clear up the mess.<br>Faruzan, who was just suffering from a lack of manpower right at that moment, was quite satisfied indeed with that arrangement. Quite liking this General Mahamatra's style, she invited Cyno to give this new machine a name.<br>Cyno thought for a moment before saying that since it could stir up strong winds and had a connection with the matra, she could call it the \"Great Vayuvyastra.\"<br>Faruzan's puzzlement at that could easily rival that which she had shown in the ruins belonging to King Deshret.<br>Fortunately, one of the matra came to her rescue, mentioning that Kshahrewar already possessed a machine with the same name, thus saving them all what would come if she were to inquire about the \"deeper meaning\" behind such a name.<br>Later, having done her own independent study into how that name was formed, Faruzan would come up with her own name for her newest work — and thus, the Vairambhaka Gear was born.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "シェアしたいこと · 妙論派",
-                "Content": "「クシャレワー学院は、これから先において唯一仕掛けを研究する能力を持つ学院である」…ふん、今となっては妙論派の宣言はあまりにも傲慢すぎる。ワシがスメールで謎解きしていた時、やつらはまだ積み木で遊んでおったかもしれんというのに。",
+                "Title": "Vision",
+                "Content": "Although she has forgotten how she solved that puzzle, Faruzan does have some vague impression about what happened to her as she left the ruins.<br>The first thing she felt was light, stinging her eyes till they shut and causing her to stagger back a little.<br>It was then followed by wind, whipping about her face and flowing across her shoulders like a searing, welcoming kiss.<br>Her eyes were closed, and yet she felt that she could see everything, and following the wind she took one step, and then another, toward newfound freedom after a century of being lost.<br>Such a long period of time would have changed the environment and eroded her memory, and she might have failed to find the way home.<br>Yet she followed the wind's guidance even in her semi-conscious state, and it led her swaying through the wilds, avoiding monsters and hazardous areas alike, until she was assaulted by a familiar yet foreign sensation.<br>As she collapsed, her stomach began to grumble.<br>\"Ah... Is that hunger? It's been a while, hasn't it...\"<br>She had solved the machine, escaped the ruins, but at the end, she had forgotten the most primal of needs!<br>The wind died down, and unable to continue on, Faruzan collapsed, falling into a deep sleep.\"<br>...<br>A sudden wind whipped about a merchant caravan traversing the lands at a leisurely pace, getting into one Sumpter Beast's eyes, causing it to turn away and stop advancing.<br>The merchant was about to pull it back into line, only to notice something glittering in the distance.<br>\"Hey, keep up with the group! What are you looking at, anyway? Treasure?\"<br>\"No, wait... That looks like a person over there, lying on the ground!\"<br>And in the distance, a Vision shone brightly at the side of an unconscious Faruzan.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Here's the Akademiya's Distinguished Scholar Award, this is the Sumeru Puzzlers' League Lifetime Achievement Award, and there's something from the Synopsium on Ruin Mechanisms... What do you think? Got any interest in becoming my student? Ahem, just as a note, I am from the Haravatat Darshan. You'll get lost if you try to find me in the halls of Kshahrewar.",
                 "Tips": []
             },
             {
-                "Title": "シェアしたいこと · 知論派",
-                "Content": "知論派の連中はいつも「知名度が低い」、「人気がない」といった理由でワシの研究費の申請を却下する。その基準じゃと、現在もっとも人数の少ない学派である知論派は、いっそハルヴァタット学院を閉鎖したほうがよいじゃろうな。",
+                "Title": "Chat: Rules",
+                "Content": "A hundred years have passed, yet there hasn't been any change to those dumb rules at the Akademiya...",
                 "Tips": []
             },
             {
-                "Title": "興味のあること…",
-                "Content": "ワシは大小さまざまな遺跡に足を運んだことがある。限られた古代の図版や文字を解読すると、「遺跡ドレイク」は実に素晴らしい機械だと分かるんじゃ。うむ…「機械」という二文字で括るべきではないかもしれぬな。古代より残る「生命」と言っても過言ではない…",
+                "Title": "Chat: Honorifics",
+                "Content": "Hm? What did you say? I'm old now, so every other phrase escapes my ears. Try calling me \"Madam Faruzan,\" and I'll see if I can pick that up.",
                 "Tips": []
             },
             {
-                "Title": "クラクサナリデビについて…",
-                "Content": "知論派の研究が妙論派で応用できるように…そもそも知識に仕切りなど存在しないものじゃ。すべての学者はクラクサナリデビ様に感謝しておる——教令院を、いや、この知恵の学術都市であるスメールを私欲の束縛から解放し、知識を求める人々に知恵の海を探求する機会を与えてくれたんじゃからな…",
+                "Title": "Chat: Conducting Research",
+                "Content": "Academic research isn't some kind of fad. Topics don't just go in and out of fashion.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "I haven't been a child for many, many years, so I don't see any reason to be excited about the rain.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Whoa! W—What? There's nothing wrong with being afraid of thunder even at an older age!",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "How beautiful... How awe-inspiring... Achoo! *sniffle* Yes, and very cold-inducing as well...",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "How cozy... A breezy, open environment really is the best.",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "Hey, how did we circle back here again...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Youngster, there's nothing quite like an enthusiastic greeting to start your morning! Try to remember now: What are you supposed to say?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "I'm starting to get hungry... How about we go get something from the Grand Bazaar? Anything goes as long as it's not overly \"innovative.\"",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Don't act so surprised — scholars of every generation pull all-nighters for their research. After all, the night offers a precious opportunity to contemplate ideas and topics in peace.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "This ancient text is making my head spin... Let's call it a night here and get some rest. I'll be heading to bed as well, so good night.",
+                "Tips": []
+            },
+            {
+                "Title": "About Faruzan: Senior Scholar",
+                "Content": "What is it that you'd like to learn more about? Different forms of pressure-based puzzle mechanisms? The base layer design of Elemental Monuments? Huh, wait... Did you forget to call me \"Madam Faruzan\" just now when you asked your question?",
+                "Tips": []
+            },
+            {
+                "Title": "About Faruzan: A Mentor's Struggles",
+                "Content": "I want my students to truly enjoy the study of ancient texts. If I can't find anyone like that, then I just won't take on any students! Ah, right, about finding someone to help me with my work... It's pretty reasonable for students to help their mentors when they have some free time, right? I mean, even I did that back in the day...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Student Recruitment",
+                "Content": "Serious question: why don't you become my student? I'll tailor research topics to your needs and thoroughly explain everything you need to know. We can focus on practical ways to unlock modern-age puzzle mechanisms, and build on that with some work on the deciphering of associated texts. I've walked the walk, so I can promise you that everything you'd learn would be a great boon for your future adventures. There's no reason not to trust me!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Solving Puzzles",
+                "Content": "When I was trapped, I spent so long solving puzzles that I became numb to even the flow of time. Now that I'm free again, I no longer have to face the puzzles of the world all on my own. Maybe we'll be able to spend some fun times together copying inscriptions, deciphering runes, and solving puzzles... Every minute should be savored.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Hmph. My illustrious resume aside, my intellectual capabilities have been acknowledged even by the Anemo Archon himself. As for why I still can't find any students... Well, it's not due to any faults on my part or that of my Darshan. Maybe it's a matter of timing? I also received my Vision at precisely an opportune moment, after all.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Kshahrewar",
+                "Content": "\"Going forward, Kshahrewar will be the only Darshan dedicated to the study of mechanisms\"... Hmph, if you ask me, the Kshahrewar scholars have gotten way ahead of themselves. When I was cracking puzzles all over Sumeru, they were still playing with rudimentary building blocks.",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Haravatat",
+                "Content": "Those geezers at Haravatat love to decline my funding requests with the excuse that my research's become too niche and impractical. By that logic, since we're still the Darshan with the lowest enrollment numbers, we might as well close our doors altogether.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "I've visited numerous ruins of all shapes and sizes and interpreted what scant texts and symbols I could find. Ruin Drakes are indeed mechanisms of the highest order. Hmm... perhaps \"mechanism\" isn't the best word for them. You could argue that they're antiquated \"living organisms\" that have managed to survive until the present day...",
+                "Tips": []
+            },
+            {
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "Knowledge is naturally something that cannot be limited or restrained. It's like how Kshahrewar can utilize Haravatat's research findings. All scholars will be grateful to Lesser Lord Kusanali for releasing the Akademiya— no, the entire City of Wisdom from the shackles of selfish desires. All who thirst for knowledge are now afforded the opportunity to search for treasures in the vast sea of knowledge.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "ティナリについて…",
-                "Content": "雨林の遺跡研究はワシにとって一番安心できるプロジェクトじゃ。さて、そのためにもティナリを呼ばんとな。歩く『雨林 · サバイバルガイド』を身近に置いておくと面白いからのう。ワシはティナリより年を重ねておるが、あやつが見てきたキノコは、ワシが食べてきたものよりよっぽど多いんじゃぞ。",
+                "Title": "About Tighnari",
+                "Content": "One of my favorite projects is researching rainforest ruins. Ah right, I should ask Tighnari to come with me next time. It's always fun to travel with the living copy of the Rainforest Survival Guide. I must say, even though I've been around for more than a hundred years, he's seen far more varieties of fungi than I've had the chance to taste...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "コレイについて…",
-                "Content": "コレイか…あの子は師を尊敬する上に、努力家で勉強熱心…本当に完璧な生徒じゃ！ああいう子に対しては、優しく励ましてやるべきなのに…ティナリのやつめ、あんな厳しくする必要があるんじゃろうか？ まったく…何とかしてあの子をワシのところに引き込まんと…オホン！いやいや…先輩として…今の若者の勉強環境をどうにか改善せねば、と言いたかったのじゃ…",
+                "Title": "About Collei",
+                "Content": "Ah, Collei... She's respectful toward her elders, diligent, and has a hard-working attitude — truly the perfect student! Children like her deserve all the affection and praise. Tighnari really has no reason to be as strict as he has been. Hmph... I need to find a way to win her over... Ahem! What I meant to say was, as a senior scholar, I should find ways to improve the learning environment of younger students.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "セノについて…",
-                "Content": "セノのジョークは現代の文字と言語で構成されたものじゃというのに、その文法や文意からワシは言葉に隠された意味を推し量ることができぬ…何？言葉通りそのまんまで、ただのダジャレに過ぎないじゃと？本当か…？なら、あのジョークはあまりにもつまらぬものじゃ…",
+                "Title": "About Cyno",
+                "Content": "Cyno's jokes are composed using modern words and language patterns, but I still struggle to decipher any hidden meaning from his grammar and prose... Huh? It's all just literal meanings and homophones? Really...? Then, those jokes don't have any substance at all...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "レイラについて…",
-                "Content": "あやつはワシを見ると、頭を下げてわざと回り道することが時々あるんじゃ。だが夜中に会うと、ちゃんと挨拶することもある…なんともよく分からぬのう。まあよい、ルタワヒスト学院に入れるガキどもはそのほとんどが天才じゃ。天才には天才なりの変わった癖があるもんじゃし、大目に見てやろう。",
+                "Title": "About Layla",
+                "Content": "Sometimes, she'll lower her head and keep her distance when she sees me. However, she's all smiles and greetings at night... I don't quite get her. Anyway, most kids in Rtawahist are geniuses. A quirk or two isn't anything to concern myself with.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "カーヴェについて…",
-                "Content": "カーヴェは素質のある子じゃ。あやつと仕掛けの構造原理について話し合ったことがあるんじゃが、何というか…ロマンある考えと芸術的な思想はいささか行き過ぎておるが、自分なりの考えを持っておるのはなかなかに珍しいことじゃ。あやつは苦しい生活を送っておると聞いた。ゆえに、いつか経費が手に入ったら、ご馳走してやると決めておるのじゃ…待っておるんじゃぞ。",
+                "Title": "About Kaveh",
+                "Content": "Kaveh's a good kid with great potential. I had a casual chat with him once about some principles of mechanism construction. Hmm, how should I put it... He's too much of an artsy romantic, but at least he has some original ideas, which is rare nowadays. I've heard that he's fallen on some hard times, so I'm planning to invite him out for a good meal once my funding gets approved. It'll happen soon, promise.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ニィロウについて…",
-                "Content": "覚えておるぞ、確か礼儀正しい少女じゃったな。グランドバザールに何度か通ったら、ワシのことを覚えてくれてのう。しかも、他のやつにワシとケンカしないよう忠告してくれた。あの子の言う通りじゃ、今の若者たちはみんなニィロウを見習うべきじゃろう。",
+                "Title": "About Nilou",
+                "Content": "I remember her; she's a courteous girl. I've only been to the Grand Bazaar a few times, but she's already remembered my name and face, and she's even tried to get the others to stop arguing with me. She really gets it! All youngsters should be more like her.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ファルザンを知る · 1",
-                "Content": "先輩であるこのワシの生い立ちは、そこらの文献にある資料よりも内容が長いぞ。百年も前から語らねばならぬからな…ほう、それでも聞きたいと？うむ、積極的に知識を求めるのは、学者にとって欠かせない素質じゃ。お前は合格じゃな。",
+                "Title": "More About Faruzan: I",
+                "Content": "Interested in my story? Well, Madam Faruzan's life started more than a hundred years ago, and her story covers as much ground as some major academic publications. Still curious? Good, willingness to learn is an indispensable trait for scholars. You've got one foot in the door.",
                 "Tips": []
             },
             {
-                "Title": "ファルザンを知る · 2",
-                "Content": "昔、仕掛けの謎を解くために膨大な量の文献を研究し、解読する必要があった。自慢じゃないが、お前が解いた仕掛けとは次元がまったく違うぞ。不服か？いいじゃろう、お前が難しいと思うものを選んで、見せてみい。解くのに三十分以上かかったら、ワシの負けでよいぞ。",
+                "Title": "More About Faruzan: II",
+                "Content": "Solving a truly ancient mechanical puzzle requires deciphering a deluge of ancient texts. I don't mean to boast, but they're probably on a completely different level from the ones you've solved on your adventures. Oh? Don't believe me? Then why don't you pick out some of the hardest ones you've done and show them to me? If I spend more than a half hour on any of them, it's your win.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ファルザンを知る · 3",
-                "Content": "あのキングデシェレト遺跡に迷い込まなかったら、ワシはスメールにもっと貢献できたじゃろう…だが幸い、過去の手稿と論文は無駄にならんかった。今では妙論派がそれに便乗し、そのすべてがギミック学の基礎となっておる。ふふん、じゃからワシは「先輩」という肩書きにふさわしいのじゃぞ。",
+                "Title": "More About Faruzan: III",
+                "Content": "If I didn't accidentally lose myself in that King Deshret ruin, I could have contributed even more to Sumeru... Thankfully, my manuscripts and treatises were still put to good use. Those freeloading Kshahrewar used them to establish the fundamentals of the study of mechanisms. Haha, I'm not called \"Madam Faruzan\" for nothing, you know.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ファルザンを知る · 4",
-                "Content": "学者たるもの、失敗を素直に受け入れ、結果に対する責任を負うべきである…ゆえに他人に同情などされとうない——今も昔もじゃ！それに、ワシは自力で最後の謎を解いて、あの悲惨なところから抜け出せた…ワシを同情するよりも、そこから刺激を得て、啓発されるべきじゃろう？",
+                "Title": "More About Faruzan: IV",
+                "Content": "As a scholar, I should have the courage to accept failure and shoulder all of its consequences. I never wanted anyone to pity me, whether it be back then or right now. Also, don't forget that I eventually managed to solve that final puzzle by my own power, and freed myself from that accursed place... Instead of pity, shouldn't people feel encouragement and inspiration from my story?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "ファルザンを知る · 5",
-                "Content": "ワシの研究領域の地位はもう昔ほどではない。知論派がワシの経費申請を通してくれなかったのも初めてではないんじゃ…妙論派からは何度も指導教員にならないかと誘われてきた。提示された条件は本当に魅力的なものじゃったよ——より高額な経費に、より多くの学生…じゃが、ワシは断った。なぜなら、誰も見向きもしない分野であろうと、責任を持って開拓し研究せねばならん。全人類の知恵を一歩前に押し進めることは、誰かがやらねばならぬことじゃからな。",
+                "Title": "More About Faruzan: V",
+                "Content": "My field of study is nowhere as esteemed as it used to be, and Haravatat has refused me funding more than once. Every now and then, Kshahrewar will try to invite me to teach under their banner, and the conditions they've offered me are truly out of this world. More students, a higher spending limit... I still turned them down, however. No matter what, someone has to keep studying niche topics, so we can expand the frontiers of humanity's knowledge.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "ファルザンの趣味…",
-                "Content": "オルモス港に潜み、どこからともなく「骨董品」を高値で売りつける悪徳商人と傭兵がおる。じゃが、それらはすべて古くて使えないガラクタばかりなんじゃ！ふん、ワシはそれを見かけるたびに暴きにいく。「骨董品の鑑定」においては、「俗世の七執政」を除いて誰にも負けぬと思うぞ。",
+                "Title": "Faruzan's Hobbies",
+                "Content": "Some greedy merchants and mercenaries try to hawk \"antiques\" of unknown origin in Port Ormos at exorbitant prices, but their goods are nothing more than secondhand trash. Hmph, I bust their scams whenever I catch sight of one. My skill in antiques appraisal is probably second only to the gods of the Seven.",
                 "Tips": []
             },
             {
-                "Title": "ファルザンの悩み…",
-                "Content": "百年前、ワシの一番の悩みは遺跡の碑文に書かれた情報を解読できぬことじゃったが…百年後の今、研究費が手に入らぬこと以上の悩みはない…はぁ！まったく難儀じゃのう…",
+                "Title": "Faruzan's Troubles",
+                "Content": "A hundred years ago, my greatest source of frustration was my inability to decipher the information engraved on ruin monuments. Now, nothing irritates me more than the struggle to get funding. Ugh, it's making my head hurt again...",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "生地を焼くと、とても香ばしくてのう！機会があったら作ってやるぞ、ワシ世代の作り方と味をお前に見せてやろう。この「古風製法」は、グランドバザールを歩き回っても見つけられぬぞ。",
+                "Title": "Favorite Food",
+                "Content": "You can improve the aroma of batter several times over if you bake it in the oven. Next time we're in the kitchen, I'll make some for you so you can get a taste of the flavors from my time. Since it'll be my super secret ancient recipe, I bet you won't find anything like it in the whole Grand Bazaar.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "えっと、何じゃったか…確か、パティサラプリンと言ったかのう。あれは一体誰が発明したんじゃ？プリンは米で作るもんじゃろう？最近の発想はどんどん奇抜になっておって訳が分からん。いや…遠慮するぞ、ワシは試しに食べる気などないからな。たとえそれがお前の作ったものだとしてもじゃ。",
+                "Title": "Least Favorite Food",
+                "Content": "There's a new dessert that they call Padisarah Pudding. Who decided to create it? Shouldn't puddings be made with rice? These culinary innovations are really getting out of hand. Thank you, but there's really no need to share it with me, even if you made it yourself.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "ん…んっ…ほう、多くの老舗の味よりも美味じゃ。もしや、料理界も絶えず進歩しておったのか？",
+                "Title": "Receiving a Gift: I",
+                "Content": "*munch* This is tastier than the food at most historic establishments. Could it be that the culinary arts haven't stopped improving?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "色、香り、味、どれを取っても申し分ないぞ。お前、もしや料理に関する本をよく読んでおるのか？",
+                "Title": "Receiving a Gift: II",
+                "Content": "The appearance, smell, and taste of this dish are all excellent. Do you read a lot of professional cooking books?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "うむ？これは何じゃ、晦渋な料理じゃのう。ワシに解読してほしいのか？",
+                "Title": "Receiving a Gift: III",
+                "Content": "Hm? This indescribable taste... Are you trying to get me to figure out what this is?",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう！お前におもちゃを作ってやったぞ。ほれ、受け取るがよい。これには小さなギミック装置が詰め込まれておる——ここにボタンとスティックがあって…横にホイールもあるぞ…手の上で適当に遊ぶとよい。もし壊れたらワシが直そう。子ども扱いしてるじゃと？冗談言うでない。喜びと安息というものは大人も子供も関係ない、誰しも必要なものじゃ。",
+                "Title": "Birthday",
+                "Content": "Happy birthday! Here's a small toy for you. It's an assembly of a number of miniature puzzle mechanisms — you can find a button and lever here, as well as a roller to the side. Just play with it however you want, and I'll take care of it if it breaks. Hmph, and don't think I'm treating you like a child. Everyone, regardless of age, could use a moment of happiness and relaxation.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "ほう、なかなか要領のいい若者じゃ。素材探しをパパっとこなすとはのう。",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Ha, aren't you an energetic youngster? So enthusiastic, even about collecting materials.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "ふむ？何かの仕掛けが解けたんじゃろうか？力がどんどん湧いてくるぞ。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Oh? Have you unlocked some kind of mechanism? A continuous current of power is streaming in.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "ほほう、頑張っておるようじゃな…安心せい、教え導き、守ってやるのが先輩の義務じゃ。お前を窮地に立たせはせん。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Huh, you're really putting a lot into this... Don't worry, it's my responsibility as your senior to guide and protect you. I won't let you go astray.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "知恵の海に果ては無く、百年の歳月をかけて目にできたのはほんの僅かな波のみじゃった…より深い学問と解けていない謎は、お前と一緒に取り掛かろう。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "The past one hundred years have only afforded me the glimpse of a spindrift floating upon the endless sea of wisdom. As for the fields and puzzles that remain to be studied and explored... It'll be up to you and I to reveal their secrets.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "後悔しても遅いぞ。",
+                "Title": "Elemental Skill: I",
+                "Content": "Too late for regrets.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "ワシに手を出すつもりか？",
+                "Title": "Elemental Skill: II",
+                "Content": "Dare to mess with me?",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "今に見ておれ。",
+                "Title": "Elemental Skill: III",
+                "Content": "We'll see about that.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "毘藍婆重機！",
+                "Title": "Elemental Burst: I",
+                "Content": "Gears of the storm!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "お前にやろう、受け取れ！",
+                "Title": "Elemental Burst: II",
+                "Content": "Have fun with this gift!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "真理は、循環する。",
+                "Title": "Elemental Burst: III",
+                "Content": "Truth repeats its course.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "骨董品が出土したと？なんじゃ…これか。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "A historical artifact? Hmph... never mind.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "来た甲斐があったのう。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "A find that was worth the trip.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "お前にやろう。ほれ、先輩への感謝の一言は？",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Here you go. \"Thank you, Madam Faruzan.\"",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "これしきのこと、初めてではないぞ！",
+                "Title": "Low HP: I",
+                "Content": "This isn't new!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "このような窮地…取るに足らぬ…",
+                "Title": "Low HP: II",
+                "Content": "This setback is nothing...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "ワシをなめるでない…",
+                "Title": "Low HP: III",
+                "Content": "Don't underestimate me...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "気を付けるんじゃ、死んではならん。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Careful, don't lose your life.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "こういう時は先輩を頼るがよい！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Watch and learn, youngster!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "謎は…まだ解けぬまま…",
+                "Title": "Fallen: I",
+                "Content": "The puzzle... is still unsolved...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "学徒の道に…終わりがあってはならん…",
+                "Title": "Fallen: II",
+                "Content": "A scholar's journey... shouldn't end...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "時間は…止まってくれんかった…",
+                "Title": "Fallen: III",
+                "Content": "Time... didn't stop for me...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "無礼者！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Wretched dastard!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "礼儀を知らんのか！",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "No sense of respect!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "やっぱり先輩の手助けが必要なんじゃろ？",
+                "Title": "Joining Party: I",
+                "Content": "Need the help of an elder, huh?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "体を動かすのは久しぶりじゃ。",
+                "Title": "Joining Party: II",
+                "Content": "Been a while since I've limbered up.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "分かった、若者に付き合ってやろう。",
+                "Title": "Joining Party: III",
+                "Content": "Sure, I'll hang out with you youngsters.",
                 "Tips": []
             }
         ]
@@ -440,8 +440,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "碧葉白花",
-                "Desc": "ファルザンの衣装。その素朴なデザインは、外のものに影響されない純粋さを表している。百年前の教令院で一時的に人気を博していたが、今はもうこれを着ている人はほぼいない。",
+                "Name": "Pristine Elegance",
+                "Desc": "Faruzan's outfit. The relatively plain yet elegant style represents her unfaltering purity. This style was very popular in the Akademiya a hundred years ago, but has now become an uncommon sight.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -449,9 +449,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108478,
             "JD": 108450,
-            "Name": "<b>古風な製法のデーツナン</b>",
-            "Eff": "選択したキャラを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。",
-            "Desc": "ファルザンのオリジナル料理。真っ黒な甘い焼き菓子がミントのような青緑色のソースの上に横たわっており、その姿は不思議な仕掛けのよう。あなたの躊躇いに気づいたのか、ファルザン先輩は胸を張って、自信満々にこう言った。「これは百年前のスメールの伝統的製法で作ったものじゃ。味は保証するぞ」——し、しかし…百年前のスメール人の好みとは、本当にこんなものだったのだろうか？",
+            "Name": "<b></b>",
+            "Eff": "Revives the selected character and restores 20% of Max HP, then restores an additional 1500 HP.",
+            "Desc": "Faruzan's specialty. The dark and sweet cake, lying as it does atop a minty-green sauce bed, almost looks like some enigmatic mechanism. Your hesitation must have somehow reached Faruzan, for she then straightened up to assertively reassure you that this was a traditional dish in Sumeru and that its flavor is guaranteed. But you can't help wondering... Is it really a \"traditional\" dish that catered to the tastes of Sumeru people a hundred years ago?",
             "Recipe": {
                 "101221": 2,
                 "110001": 1,
@@ -459,8 +459,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>ファルザン·封じられた秘密</b>",
-            "Desc": "名刺の飾り紋。<br>「と、とにかく、次は質問する前に先輩と呼ぶんじゃぞ！まったくもう…」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"A—Anyway! Next time, remember to refer to me as Madam Faruzan before you ask a question! Seriously...\"",
             "Pic": "UI_NameCardPic_Faruzan_P"
         }
     }

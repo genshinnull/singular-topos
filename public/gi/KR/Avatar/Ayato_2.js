@@ -4,460 +4,460 @@ var _AvatarFetterConfig_ = {
     "66": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "삼봉행 중 하나인 야시로 봉행 카미사토 가문의 가주, 카미사토 아야토의 이름은 이나즈마에 모르는 사람이 없다.<br>우아하고 마음씨가 착한 「백로공주」 아야카와 달리, 사람들은 오빠인 아야토에 대해서는 잘 알지 못한다.<br>사람들은 그가 막부의 높으신 분, 명문 귀족의 가주라는 것만 알고, 자세히 물으면 다들 우물쭈물 댈 뿐 답을 못 한다.<br>누군가는 「야시로 봉행은 축제나 행사를 개최할 때 언제나 빈틈없고, 항상 인근 주민들을 잘 돌봐주는데, 그 뒤에는 분명 봉행 어르신의 노고가 있을 거야」라고 말한다.<br>그러나 누군가는 「쯧, 정계에 말 못 할 일은 수두룩하지. 비리 하나 없이 높은 관직에 올랐을 리가 없다고」라며 멋대로 평가하기도 한다.<br>그러나 정작 카미사토 아야토 본인은 이러한 의견들을 신경 쓰지 않는 듯하다.<br>「전 그저… 쇼군님 휘하에서 성실히 일하며 소임을 다하는 공무원일 뿐입니다」",
+                "Title": "Character Details",
+                "Content": "As clan head of the Kamisato Clan, one of the great clans of the Tri-Commission, Kamisato Ayato is a household name in Inazuma.<br>However, people do not have quite the same clear impression of him as they do of the Shirasagi Himegimi, the elegant and kind Ayaka.<br>Most only know that he is an important figure in the Shogunate and the head of a famed noble house. But as for the details, there's little that they can say for sure.<br>Some people say that \"the Yashiro Commission's festivals and events are ever meticulous and have been full of consideration for the people. Surely the Commissioner's hand is in all such matters.\"<br>But others also say \"ah, but there is much to politics that should never see the light of day. And how could he have kept such a lofty position without a few tricks up his sleeve, hmm?\"<br>Ayato himself is unfazed by such comments.<br>\"Well, I consider myself merely a serious, dutiful public servant who owes his allegiance to the Almighty Shogun.\"",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "카미사토 아야토는 이나즈마 귀족 가문의 장남으로, 태어날 때부터 많은 사랑을 받았다.<br>일이 바쁜 부모는 언제나 곁에 있어 주지 못했지만, 그를 귀하게 키웠다. 평소 「도련님」을 둘러싸고 살뜰히 돌봐준 사람들은 언제나 넘쳐났다.<br>아야토는 나이를 먹고, 부모가 요구한 가문의 「후계자」 기준에 따라 복잡하고 엄격한 공부를 시작했다.<br>하지만 그의 아버지는 고된 정무와 가문을 다시 일으켜야 하는 부담 때문에 일찍이 돌아가셨다.<br>젊은 아야토는 가문의 지위가 위태로울 때 권력 투쟁에 뛰어들었다.<br>당시 풋내기 청년을 좋게 보는 사람은 아무도 없었다. 카미사토 아야토는 하루아침에 곱게 자란 귀공자에서 사람들 입에 오르는 「카미사토 가문의 불쌍한 도련님」과 정적이 비웃는 「풋내기」가 되었다.<br>하지만 시간은 그들이 틀렸다는 걸 증명했다.<br>뛰어난 담식과 탁월한 수단으로 결국 가주 자리를 이어받은 카미사토 아야토는 카미사토 가문의 몰락을 막고 가문의 지위를 굳혔다.<br>그는 고된 업무와 악의적인 기만, 어디에나 있는 모함을 일일이 해결하고, 심지어 자신이 이용할 수 있는 장점으로 바꾸었다.<br>시간이 흘러 야시로 봉행 카미사토 가문의 명성이 막부와 백성 사이에서 널리 퍼졌다.<br>지금의 카미사토 아야토는 이나즈마 최고의 명문 가문 카미사토 일족의 손색없는 「가주」이며, 사람들이 얘기하는 요직을 맡았다는 「야시로 봉행 어르신」이다",
+                "Title": "Character Story 1",
+                "Content": "Kamisato Ayato, as the eldest son of Inazuman nobility, was greatly loved from the moment he was born.<br>Though his parents were too busy to always spend time with him, they took good care of him, and in any case the \"young master\" never lacked for people around to look after his every need.<br>When he was somewhat older, he would, at his father's request, begin a complex and strict training regimen as the family successor.<br>But not all went as well as they might have hoped, and the pressures in the court and at home would weigh heavily on his father's health, resulting in an early passing.<br>The young Ayato was thus thrust into a battle for the survival of the clan's position.<br>In those days, none were impressed by this inexperienced youngster. Ayato went from being an elegant and refined princeling to \"the poor young master of the Kamisato Clan\" amongst the people, and \"that greenhorn\" amongst his political opponents.<br>Time, however, would prove these people wrong.<br>With extraordinary courage and some first-rate tactics, he did not leave the clan to languish. No, indeed, the Kamisato Clan's position would grow more stable than ever.<br>The heavy workload, malicious deceptions, and attempts to frame him at every turn he parried away, even turning them to his own advantage.<br>The passage of time has only increased the standing of the Yashiro Commission's Kamisato Clan in the Shogunate and with the people.<br>Today, Ayato is a clan head that a great house like the Kamisato Clan would be proud of, and a Yashiro Commissioner acknowledged by all.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "나루카미 제사 업무를 관장하고, 문화 오락 행사도 관리하는 야시로 봉행은 신과 민중을 담당하는 명실상부한 명문가다.<br>하지만 섭렵한 방면이 많을수록 업무도 고되다.<br>다행히 동생인 아야카가 오빠를 도와 가문의 일을 많이 분담한다. 야시로 봉행과 민간 사이의 교류는 대부분 아야카가 담당하기 때문에 카미사토 아야토가 정무에 힘을 더 많이 쏟을 수 있다.<br>막부 관료와 하는 교섭은 쉽지 않다. 각자 다른 봉행과 가문에 속해 있어 입장이 다르다. 업무에 연관된 인원이 많을수록 일을 성사시키기 힘들다.<br>이런 일을 능숙하게 처리하는 능력이 바로 아야토의 장점이다. 그는 사람은 이익에 따라 행동하며, 그 수요를 잡는다면 상대를 타협시킬 수 있다고 생각한다.<br>목표를 겨냥해 상대를 자신의 논리로 끌어들이고 겉치레 말로 인심을 쓰면, 대부분의 문제가 해결된다.<br>만약 고집불통인 상대를 만나면, 더 높은 세력으로 누르면 된다. 아무리 높은 지위와 오만한 태도라도 천광의 위엄을 흔들 수는 없지 않은가?<br>시간이 흘러 교양 있고 사리에 밝은 카미사토 가주는 막부에서 높은 명성을 얻었다.<br>「이 일은… 이 일은 까다로우니 야시로 봉행 어르신에게 묻는 게 어떤가?」<br>사람들은 종종 이렇게 말했다.<br>그러나 방법이 많은 아야토도 언제든지 도움을 제공하진 않는다.<br>첫째로는 모든 업무가 야시로 봉행과 연관 있지 않으며, 둘째로는 다른 세력의 보잘것없는 이익은 카미사토 가문을 끌어들일 가치가 없기 때문이다.<br>대부분 상황에서 아야토는 따듯한 차를 들고 미소를 띄며 겸손하게 부탁을 얼버무린다.<br>「아, 나가오카 님, 일단은 화내지 마시지요. 다들 쇼군님을 위한 마음뿐이니, 얘기를 나누면 함께 힘을 모아 해결할 수 있을 겁니다」",
+                "Title": "Character Story 2",
+                "Content": "The Yashiro Commission is in charge of ritual matters on Narukami Island, and must also attend to matters of cultural leisure in such a manner that deities and the people alike are pleased — and they do, honoring their commission.<br>But with greater responsibilities come greater amounts of work.<br>Fortunately, his sister Ayaka shares much of the clan's responsibilities, with most of the interactions between the Commission and the people falling to her, allowing Ayato to spend most of his time on matters of governance.<br>Dealing with Shogunate officials is no easy matter. People come from different Commissions and clans, and their perspectives are very different. Any single task grows harder as the number of people involved grows.<br>Ayato's great strength lies in his ability to handle such matters. The way he sees it, people are driven by interest. Find leverage, and the other side will cooperate.<br>Find some goal that will bring the other party around to your logic, then pacify them with a few choice platitudes for the occasion, and most problems can be resolved.<br>And when dealing with the stubborn, one merely needs to appeal to a higher power to bear — after all, what mortal could gainsay the light of heaven itself, no matter how high their status or arrogant their attitude?<br>Over time, the knowledgeable and decorous Kamisato clan head gained quite the name for himself in the Shogunate.<br>\"Hmm... this matter seems quite hard to handle. Should we ask the Yashiro Commissioner?\"<br>So people would often say.<br>However, while Ayato is indeed full of ways and means, he will not simply help at any given moment.<br>Firstly, not every task is related to the Yashiro Commission. Secondly, it is simply not worth it for the Kamisato Clan to get itself involved for the sake of others' petty profit.<br>Mostly, Ayato will simply tag along as a junior figure, teacup in hand, doing little more than smiling.<br>\"Ah, come now, Sir Nagaoka. We are all loyal servants of the Almighty Shogun. Nothing more to it. We just need to be open with each other, and I'm sure we can resolve this issue together.\"",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "신분과 일의 제한으로 카미사토 아야토는 모습을 자주 드러내지 않으며, 돌아다닐 시간도 거의 없다. 하지만 그가 새로운 것을 접하는 건 막지 못한다.<br>아침에 일어나 검술 연습을 할 때면, 문밖에서 두리번거리는 야에 출판사의 직원이 가끔 보인다. 또 야시로 봉행에 「업무 보고」를 하러 온 모양이다. 차라리 못 본 척해서 또 어떤 새로운 업무 땡땡이 이유를 생각해냈는지 듣고, 나중에 「우연히」 야에 궁사에게 얘기하는 게 나을지도 모른다.<br>천수각의 고집쟁이들과 회의할 때는 입을 급히 열지 않아도 된다. 나이가 지긋한 사람들이 작은 이익 때문에 얼굴 붉히며 싸우는 모습이 얼마나 재밌는지 모른다.<br>동네 쪽으로 걸어가니 특이한 먹거리 노점상이 생각난다. 노점상 주인에게 새로운 레시피가 생겼는지, 장사는 잘되는지 묻는 김에 음료도 사고, 괜찮으면 가족 것도 몇 잔 사 간다.<br>요즘 하나미자카 근처에 오니족 청년이 나타나는데 곤충 싸움 실력은 별로인 듯하다. 좋은 마음으로 조금 격려하고 기를 살려준다. 대화를 나눠 보니, 이 붉은 오니는 「아야토」라는 이름이 어떤 의미인지 모른다…. 그럼 더 좋다. 굳이 설명하지 않아도 되니까.<br>집으로 돌아가는 길에 진수의 숲을 지나가다 너구리 요괴에 놀아난 행인을 발견해 못 참고 환상을 간파한다. 너구리 요괴들이 이를 계기로 더 정교한 변신술을 연마하면, 나에게 고마워해야 할 것이다.<br>토마처럼 유능한 사람도 저녁 메뉴를 고민할 때가 있다. 지금이 바로 전골 게임을 제안할 수 있는 절호의 기회다! 아야카는 매번 가장 예상을 뒤엎는 식자재를 넣는다. 역시 우리 동생이다.<br>이런 일들이 바로 야시로 봉행 어르신이 한가한 일상 속에서 누리는 재미다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "집사와 가사 관리원 두 세력 덕분에, 카미사토 저택은 안과 밖 모두 깨끗하다. 단 한 곳을 제외하면 말이다.<br>카미사토 아야토의 책상은 사용하기만 하면 지저분해진다.<br>멋대로 펼쳐져 있거나 책상 위에 엎어 놓은 책과 크기가 제각각인 문서가 아무렇게 쌓여 있다. 사용한 붓과 먹도 정리하지 않고, 책상 아래에 바둑알이나 카드가 있을 때도 있다.<br>가주님의 업무가 끝날 때마다, 가신들은 서재 정리에 시간을 쏟는다.<br>가신들은 종종 어지럽게 놓인 종이 사이에서 작은 메모지를 발견한다. 자세히 보면 메모지의 글씨와 내용이 다 다르다.<br>「가주님, 가신이 생화를 가져왔습니다. 책상 구석에 꽃병을 놓을 곳을 정리했으니, 떨어뜨리지 않게 조심하세요.」<br>「가주님, 오늘 나루카미 다이샤의 무녀가 오셨습니다. 궁사님이 볼일이 있으셔서 찾으신답니다. 아주 중요한 일이라고 했습니다. 이도 일부 지역의 징용에 관한 일이니 자세한 대화는 신사에서 하자고 했습니다.」<br>「봉행 어르신, 『모모요』가 아직 시들지 않았습니다. 잎이 아직 자라고 있으니 안심하세요.」<br>「오빠, 전에 여행자와 함께 축제에 놀러 가서 새로운 레시피를 배웠어요. 여행자는 외국인이니까… 레시피를 개선해야 할까요?」<br>「가주님, 가신들이 말을 꺼내기 어려워해서 이 할멈이 얘기하겠습니다. 먹고 싶은 것이 있으시면 주방의 식자재를 건드리지 마시고 가사 관리원에게 맡기세요…. 어떻게 가주님이 요리를 하십니까? 다들 불편할 겁니다.」<br>카미사토 아야토는 일이 바빠서 늘 아침 일찍 나가서 밤늦게 돌아온다. 카미사토 저택의 사람들은 아야토를 못 만날 때 메모를 남겨 소통한다.<br>이는 아야토가 생각해낸 방법이다. 카미사토 가문은 작은 메모지들로 돌아간다.<br>다만 아쉽게도 이 방법 때문에 원래도 깨끗하지 않은 가주님의 책상이 더 어지러워졌다…. 하지만 상관없다. 이는 작은 희생일 뿐이다",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "이나즈마 사람들은 가끔 신에게 각종 떡갈나무의 잎을 바치고 기도한다.<br>하지만 이나즈마에는 크고 작은 의식이 너무 많아 규모가 작은 의식은 종종 무시된다.<br>시간이 오래 흘렀지만, 아야토는 여전히 어머니의 말을 기억하고 있다. 어머니의 말에 따르면 이런 떡갈나무는 늘 푸른 교목이지만, 침엽은 아니다.<br>잎이 크고 잎맥이 뚜렷하다. 새로운 잎이 자라도 기존의 잎이 떨어지지 않는다.<br>그래서 「번영」을 상징하며, 옛날에 종종 음식을 바칠 때 쓰는 식기로 사용되었다.<br>지금은 나뭇잎으로 음식을 담지 않지만, 떡갈나무의 잎을 바치는 습관은 남았다.<br>취미 때문인지 원래 아는 것이 많은 건지 모르겠지만, 어머니는 제례 얘기가 나오면 쉬지 않고 얘기했다.<br>「카미사토 가문은 대대손손 야시로 봉행을 관리하지. 아마 태생적으로 신을 수호하기 위해서 존재하는 게 아닐까.」<br>이에 대해 어린 아야토는 전적으로 동의하진 않았다.<br>아야토는 카미사토 가문은 카미사토 가문이고, 가족의 소유인 곳이라고 생각했다. 가문은 가족 때문에 존재하며, 신을 모시는 건 어쩌다 하게 된 일에 불과하다.<br>하지만 이런 말은 꺼낼 수 없다. 주제넘은 생각이기 때문이다. 그리고 어머니가 설명하는 모습이 너무 즐거워 보여 차마 끊을 수 없었다.<br>어머니가 아무리 오래 얘기해도 아야토는 어머니 앞에 앉아 있었다. 다리가 저려도 조용히 끝까지 들었다.<br>세월이 흐르고, 아야토의 시간은 검술과 책이 차지했다. 「수업」을 하는 사람은 어머니에서 아버지가 되었고, 내용도 제례 지식에서 가문 후계자 필수 수업으로 변경되었다.<br>아야토의 생활에서 가문의 책임이 차지하는 비중이 더 늘어났다. 「라이덴 쇼군」은 아이의 마음속 환상의 상징이 아닌 진짜 존재하는 신이 되었고, 이나즈마의 평화를 지키는 쇼군님이 되었다.<br>「카미사토 가문은 예전에 나루카미신의 은혜를 받아 지금까지 존재할 수 있었다. 그러니 카미사토 가문은 어떤 일이 있더라도 『영원』의 길을 지키며 쇼군님을 끝까지 따라야 한다.」<br>「이는 이미 정해진 약속이며, 거스를 수 없는 가문의 규칙이다. 명심하거라.」<br>아야토는 가훈을 읽어서 그 이유를 조금 알고 있었다. 카미사토 선조의 불찰로 국가 보물인 「뇌전오전」을 잃었다. 만약 야에 궁사가 쇼군님에게 너그러운 용서를 구하지 않았다면, 카미사토 가문은 다른 몰락 귀족처럼 사라졌을 것이다.<br>이는 쇼군님의 은혜이며, 신의 권속의 경고다.<br>그래서 카미사토 아야토도 아버지의 가르침을 소홀히 하지 않는다. 아야토는 가문의 신념을 지키는 것이 첫째지만, 이나즈마는 번개 신의 수호로 존재하며, 이나즈마가 평화로워야 가문이 오래 번창할 수 있다는 사실도 알고 있다.<br>이나즈마가 어떻게 변하든 카미사토 가문만은 위대하신 나루카미 쇼군에게 반기를 들면 안 된다.<br>다른 마음이 생겨도, 속에 깊이 숨겨야 한다.<br>어머니가 얘기한 것처럼 말이다.<br>신을 수호하는 떡갈나무의 오래된 가지는 여전하고, 새로운 가지가 자라났구나.<br>정원의 동백은 겨울에 굴하지 않고 추위 속에서 피어나더라",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "꿈의 나무 필통",
-                "Content": "카미사토 아야토도 자신이 어렸을 때 가장 따분해하던 서예 숙제가 지금은 오히려 여가를 보내는 좋은 방법이 될 줄은 몰랐다.<br>옛날에 꾸준히 열심히 연습한 예쁜 글씨는 카미사토 가문의 장남 신분에 어울리기 위해서다.<br>그러나 지금 가끔 시를 필사하는 건 머릿속을 정리하고, 조용히 생각할 시간을 갖기 위해서다.<br>물론 한가할 때 공무에 바쁜 척하면서, 만나기 싫은 사람을 거절하는 핑계로 쓸 때도 있다.<br>그래서 아야토의 생활을 책임지는 가신들은 가주님이 바둑과 서예를 좋아한다고 생각한다.<br>이 일이 사람들 입을 타고 널리 퍼져 명절이나 생일 때 아야토는 언제나 좋은 붓을 선물로 받는다.<br>심지어 외국에서 정교하고 비싼 깃펜을 구매해 봉행 어르신에게 선물로 주며 틈새를 공략하려는 사람도 많이 있다.<br>아야토는 딱히 해명하지 않고 문구를 수납할 정교한 필통을 주문했다.<br>원래 신기한 물건을 좋아하는 아야토는 다양한 새 붓으로 글씨를 쓰는 것을 나름 즐겼다.<br>그리고 출처도 각양각색인 선물에는 보통 선물한 사람의 정보가 담겨 있었고, 그 정보는 아야토가 그들을 파악하는 방법 중 하나가 되었다.<br>아야토는 붓을 수납하기 위해 필통을 구매했지만, 특별한 붓 세 자루만은 넣은 적 없다.<br>첫 번째 붓은 붓대가 가늘고 정교하며, 야시로 봉행 어르신 책상 바로 위에 놓여 있다. 마모된 흔적이 있지만 필기감이 가볍고 부드러워 공문 심의에 쓰기 좋다.<br>두 번째는 끝이 갈라진 애용했던 붓으로, 아야토가 어렸을 때 서예 연습을 하던 붓이다. 초보자에게 적합하며, 옛날에 토마와 아야카가 종종 빌려 가곤 했다.<br>세 번째는 비단 주머니에 담겨 골동품 나무 수납장 깊숙이 보관되어 있다. 고급 소재에 정교한 디자인의 붓은 아야토가 성인이 되던 날 어머니에게 받은 선물이다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "몇 년 전 어느 날 밤, 몸져누운 아버지가 갑자기 아야토를 앞으로 불렀다.<br>아버지는 고통에 지친 안색을 뒤로하고 진지한 모습이었지만, 눈빛에는 애정이 가득했다.<br>아버지가 기운을 차리며 아야토에게 물었다. 오늘 수행은 다 끝냈느냐? 저녁은 배불리 먹었느냐? 검술은 늘었느냐?<br>아야토가 질문에 일일이 대답하자, 아버지는 미소를 지으며 아주 만족한 듯이 고개를 끄덕였다. 하지만 아버지의 얼굴이 금세 근심에 싸였고, 할 말이 있는 듯했지만 입이 안 떨어지는 모습이었다.<br>한참을 망설인 뒤, 어머니의 우울한 시선을 마주하며, 아버지가 무겁게 입을 열었다.<br>「아야토… 명심하거라. 나중에 카미사토 가문이 어떻게 변하든, 넌 우리의 장남이고, 아야카의 오빠며, 카미사토 가문의 어엿한 후계자다.」<br>아버지에게 푹 쉬시라고 한 뒤, 아야토는 부모님에게 인사를 올리고 천천히 침실로 돌아갔다.<br>문을 열자, 책상 위에서 반짝이는 「신의 눈」이 보였다.<br>아야토는 어릴 적부터 「신의 눈」은 신의 시선을 의미하며, 사람들의 염원으로 탄생한다고 들었다.<br>그는 어려서부터 기둥이 되고 싶었다. 대업이 아닌, 가문의 오랜 번영과 가족의 평안을 지키기 위한 기둥 말이다.<br>「신의 눈」이 지금 이 순간 강림한 건… 아마도 아야토가 책임을 짊어질 순간이 왔다는 뜻이었다.<br>아야토는 가신을 불러 방에 불을 밝히지 않고, 차림새를 다듬은 뒤 책상 옆에 앉았다.<br>지금의 모든 상황이 밀물처럼 몰려와 머릿속을 가득 채웠다.<br>아버지는 위독하시고, 어머니의 건강도 좋지 않았다. 가문에는 지도자가 없고, 경쟁자들은 카미사토 가문의 지위와 권력을 넘본 지 오래다.<br>어린 여동생이 무사히 클 수 있게 지켜야 하며, 막부의 관리 사회는 암초가 가득한 바다 같아서, 신중하게 움직여야 한다….<br>대대로 이어진 「종말번대」는 절대로 포기할 수 없다. 카미사토 가문이 위태할 때 믿을 수 있는 가신은 얼마나 될까…<br>이방인 토마는 친구이자 인재지만, 카미사토 가문이 추락할 때 다른 마음을 품지 않을까….<br>모든 잡다한 일들이 아야토의 머릿속에서 점차 정리되었다. 정보망 중심에 있는 건 아야토의 변함없는 신념이었다.<br>미래를 위해서, 가문의 안전을 위해서, 수단과 방법을 가리지 않고, 방해하는 자는 대가를 감수하고 처리한다.<br>이날 밤, 불이 켜지지 않은 방에서 신의 눈만이 아야토와 함께한 유일한 빛이었다.<br>여명의 첫 번째 빛줄기가 책상에 쏟아지자, 어린 장남은 모든 일을 맞이할 준비를 끝냈다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "아야카에게 얘기 많이 들었습니다. 생각보다 일이 바빠서 이제야 인사 나누는군요. 카미사토 가문의 가주, 카미사토 아야토입니다. 잘 부탁해요",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 도련님",
-                "Content": "뭔가를 두고 온 것 같은데… 됐습니다, 생각나면 사람을 불러 가져오라고 하죠",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 마무리",
-                "Content": "미끼는 모두 던져두었으니… 음, 슬슬 거둘 때가 됐군요…",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 악취미",
-                "Content": "저를 막으려고 안절부절못하는 가신들의 모습을 생각하니 재밌어서 참을 수가 없군요. 하, 가끔 나와서 걷는 것도 좋네요",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "일단 비부터 피하죠. 걱정 마세요. 곧 우산을 가지고 올 겁니다",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "아야카는 어릴 적부터 천둥 번개를 무서워했습니다. 어머니가 천둥소리는 쇼군님이 이야기하는 거라고 말씀하신 이후론, 천둥이 칠 때마다 한껏 집중하더군요. 마치 쇼군님의 말을 알아듣기라도 한 것처럼요",
+                "Title": "Character Story 3",
+                "Content": "Being limited by his station and work, Ayato does not often appear in public, nor does he have much time for any sort of leisurely walk. However, these obstacles cannot hinder him from learning of new and interesting things.<br>Perhaps in the morning, he might spy one of the Yae Publishing House staff poking her head around the place, seemingly here to \"report for work.\" In which case, he may as well pretend not to notice, all the better to hear what new methods she has for skipping work... and then \"accidentally\" let slip his newfound knowledge to Guuji Yae.<br>In a meeting with those old fogeys at Tenshukaku, there is no need to speak too quickly. After all, watching grown people argue till they are red in the face over petty issues is quite amusing.<br>While walking through the streets, he might suddenly consider a certain unique snack stand. Going up to the owner, he'd ask if they are selling anything new, how business is going, buy a drink or two to try... and if he finds it interesting, he'll buy a few back for the rest of the household.<br>Lately, he also lent some encouragement to the young oni who frequents Hanamizaka due to the latter's bug-fighting troubles — out of the goodness of his heart, of course. He also discovered that this crimson oni did not know what the name \"Ayato\" signified... which was fine, of course. No need to explain such things.<br>On the way home, he might pass Chinju Forest and see passers-by having tricks played on them by the bake-danuki, in which case he will point the illusion out. If the bake-danuki should hone their changeling skills further on his account, why, they should thank him for the inspiration.<br>And of course, even one so talented as Thoma might sometimes struggle to think of what to make for dinner. Such occasions are perfect for a hot pot game! After all, Ayaka always puts the most unexpected things into the pot — and how proud he is of his sister for that!<br>Yes, these things are indeed the spice of the Yashiro Commissioner's life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "눈이 올 때…",
-                "Content": "오늘날의 설경은, 수년 전 그 눈보라와… 별반 다를 게 없군요",
-                "Tips": []
-            },
-            {
-                "Title": "햇살이 좋을 때…",
-                "Content": "여유롭게 햇볕을 쬘 시간은 많지 않죠",
-                "Tips": []
-            },
-            {
-                "Title": "바람이 불 때…",
-                "Content": "어떤 「돌발 상황」은 보기엔 사소해 보여도 최종적인 결과에 영향을 줄 수 있죠… 후후",
-                "Tips": []
-            },
-            {
-                "Title": "강풍이 불 때…",
-                "Content": "대다수 사람은 바람이 불면 눈을 뜰 수 없어 나아가지 못하지만, 그중에서 소수는 이 바람을 타고 나아갑니다",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침입니다. 검도 훈련으로 심신을 가다듬기 좋은 시간이죠. 그래서 보통 이때는 공무를 처리하지 않습니다. 어때요, 저와 겨뤄보실래요?",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "점심에 드시고 싶은 것이 있으면 미리 가신에게 말씀하세요. 당신은 제 귀빈이니 그들도 당신을 위해 최선을 다할 겁니다",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "이 시간에 절 찾아오셨으니, 좀 기다렸다가 같이 저녁 먹고 가요",
+                "Title": "Character Story 4",
+                "Content": "Between the butler and the housekeeper, the Kamisato estate is always spick and span, inside and out... except for one location.<br>Kamisato Ayato's table is always a terrible mess after he uses it.<br>Books are strewn about, open and even dumped face-down on the table, while documents of uneven size are stacked haphazardly. The ink on the inkstone is never really properly kept, and one might even sometimes find chess pieces or cards under the table.<br>Each time the clan head gets off work, the servants always need some time to clean his study up.<br>In the process, they discovered that assorted notes are often clipped between these pages. Upon closer inspection, they are written in different hands, and their content also varies.<br>\"Clan Head, the servants have sent a new batch of flowers. I have placed them in a flower vase in a corner of the table. Please take care not to knock it over again.\"<br>\"Clan Head, a shrine maiden from the Grand Narukami Shrine came over today, saying that the Lady Guuji wishes to see you. It seems important, as it involves the requisitioning of land in Ritou. She invites you to the Shrine to discuss the details.\"<br>\"Lord Commissioner, the Momoyo flowers have not withered. The branches grow yet. Do not worry.\"<br>\"Dear Brother, I learned a new recipe while attending festivities with the Traveler. Considering that {M#he}{F#she} is from another land, do you think... that I might need to make some changes to said recipe?\"<br>\"Clan Head, the servants have been reluctant to tell you this, so allow this old lady to say it. If you wish to eat something, please leave it to our housekeeper. Also, please refrain from using the ingredients in the kitchen... How could we make you cook for yourself, after all?\"<br>Ayato's work often sees him leaving home early and returning late. As such, the people of the Kamisato Estate will communicate with him through these means.<br>This was a method that Ayato came up with himself, and this is how the Kamisato household is run, via these small notes.<br>Unfortunately, their use has seen the clan head's already messy table become messier still... Oh well, just a small sacrifice. Nothing worth writing home about.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "굿나잇…",
-                "Content": "씻고 잘 준비할 시간인가? 난 아직 안 졸리니, 먼저 내려가 있어…. 아, 당신이군요? 오늘 업무만 마저 정리하면 되니까, 당신도 일찍 쉬세요",
-                "Tips": []
-            },
-            {
-                "Title": "카미사토 아야토 자신에 대해 · 대가",
-                "Content": "모든 일에는 대가가 따르는 법입니다. 평범한 사람들이 이룰 수 없는 것을 이루기 위해선 상상할 수 없는 대가를 치뤄야 하겠죠",
-                "Tips": []
-            },
-            {
-                "Title": "카미사토 아야토 자신에 대해 · 수단",
-                "Content": "전 수단을 가리지 않는 사람입니다. 어떤 방식이든 결과만 좋으면 상관없어요",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "우리에 대해 · 재미있는 이야기",
-                "Content": "하하, 당신이 텐료 봉행에서 한 재밌는 일을 들었습니다. 쿠죠 영감님이 머리를 쥐어뜯을 만큼 화나게 하는 사람은 정말 드문데, 직접 못 봐서 정말 아쉽군요…",
-                "Tips": [
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "우리에 대해 · 믿음",
-                "Content": "누군가를 믿는 건 쉽지 않은 일이죠. 특히 높은 사람일수록 더 그래요. 한 번의 실수로 목숨을 잃는 일도 적지 않거든요. 하지만 당신이 저에게 믿음을 줬으니, 저도 당신이 준 믿음을 저버리지 않겠습니다",
+                "Title": "Character Story 5",
+                "Content": "In Inazuma, people will sometimes pray to deities by offering certain kinds of cypress leaves.<br>But as such rituals lack scale, they are often forgotten amidst the many, both large and small, that are conducted throughout the land.<br>Though some time has passed, Ayato still remembers his mother mentioning that though these cypresses are evergreen, their leaves are not needle-like.<br>Instead, they have large, crisp leaves that will not wither and fall even when new ones grow.<br>As such, it is associated with the concept of \"prosperity,\" and was often used in ancient times as ritual plating for food offerings.<br>Today, people no longer use leaves as mats upon which to spread food, but the habit of offering cypress leaves persists nonetheless.<br>Perhaps it was just a hobby of hers, or perhaps she was just well-read in general, but whatever the case, his mother always had a great deal to say about festival affairs.<br>\"Perhaps the Kamisato Clan of the Yashiro Commission were born to protect the deities.\"<br>In his younger years, Ayato had not fully agreed with this statement.<br>He believed that the Kamisato Clan was the Kamisato Clan, and that it belonged to the family's members. That was the reason for its existence, and any service to the gods was a job, a matter of circumstance.<br>But such presumptuous words could never be said out loud, and in any case, Ayato could not bear to interrupt his mother when she looked so excited.<br>No matter how long she would go on, Ayato would always sit in front of her and listen in silence, even if his legs might fall asleep in the process.<br>With the passing of years, Ayato's days would be taken up by swordsmanship and books. The one giving the \"lessons\" was now his father, and the lesson content would turn from ritual affairs to matters that the clan's successor should be concerned with.<br>His duty to the clan would be something that would occupy yet more space in Ayato's life. Nor was the Raiden Shogun just a mere symbol as she was in his childhood. Now, she was the Ogosho, the mighty defender of Inazuma's eternal peace.<br>\"The Kamisato Clan stands today because of Narukami's mercy. As such, the Clan must defend the road to Eternity, and follow the Shogun eternally.\"<br>\"This was our agreement, and it is the unchanging rule of our clan. Remember this well.\"<br>As for the specifics of what happened, Ayato had already gleaned some of them from reading their ancestral teachings. It was the Kamisato elders' failings that had resulted in the nationally-important Raiden Gokaden to suffer great loss. If not for Guuji Yae's intervention on their behalf, causing the Shogun to show them mercy, the Kamisato Clan may have joined others in falling from grace and ceasing to exist.<br>This was the grace of Her Excellency, and at the same time, it was a warning from Her servant.<br>As such, Ayato never snubbed his father's teachings. Though he still believed in protecting his clan above all else, he also understood that Inazuma was sustained by the Electro Archon's protection. Only peace in Inazuma could guarantee the longevity and prosperity of the clan.<br>No matter how things might change in Inazuma, the Kamisato Clan alone would never betray the Almighty Narukami.<br>Even if his heart said differently, he could only bury it deep beneath well-maintained appearances.<br>Just as his mother said back then—<br>\"The divinely-protected cypress will sprout new leaves from ancient branches.<br>So, too, can the camellia in the courtyard remain fragrant even in the most bitter winter.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "「신의 눈」이라는 편리한 도구가 있는데, 당연히 잘 활용해야 하지 않겠습니까? 제 손에서 이렇게 빛나는 걸 보면, 얘도 기쁜 거겠죠",
+                "Title": "Yumemiru Pen Case",
+                "Content": "Even Kamisato Ayato himself could not have expected that calligraphy practice, which he had found most boring in his youth, would eventually become a favored pastime of his.<br>He had slogged through much penmanship practice to better play the part of the Kamisato Clan's eldest son.<br>But nowadays, he transcribes a few poems from time to time to clear his mind and think in silence.<br>Of course, this also lets him seem like he is busy with official business even while idle, all the better to avoid seeing some people and doing certain things.<br>With time's passing, it became agreed among the servants waiting on him that he not only liked to play chess but was also fond of calligraphy.<br>Such talk would spread widely via word of mouth. As such, Ayato often receives excellent brushes as gifts during festivals or birthdays.<br>Some of the more speculative have even bought him exquisite and expensive quill pens from overseas.<br>Ayato has never attempted to clarify this matter, but instead had a lovely wooden case made in which he stores such stationery.<br>He has always been interested in all things new, and trying out these new pens is indeed fun.<br>Moreover, these gifts often say much about the person who sent them. Such information thus becomes one of the means by which Ayato can get a handle on them.<br>That said, though he claims to have bought this case to store stationery, there are three pens that Ayato has never placed inside it.<br>One of them, slim and well-crafted, is placed on his desk. It shows signs of some wear and tear, but it writes well, and is used for writing petitions.<br>The second is stored in a drawer at the bottom, its fine tip having seen much loving use in the past when Ayato was practicing calligraphy. Its beginner-friendly nature also saw it borrowed quite often by Thoma and Ayaka back in the day.<br>As for the third, it is stored deep within a wooden cabinet used to store antiques, sealed within a silk bag. Excellent of make and design, it was presented to him by his mother during his adulthood ceremony.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "떨어진 꽃을 난로에 올려두면 뜨거운 열기 위에서 잠시나마 생기를 되찾고, 마지막에 불길보다도 찬란한 붉은 빛을 내뿜어요. 짧지만 후회 없는 삶이 아닐까요?",
+                "Title": "Vision",
+                "Content": "One night, many years ago, Ayato's gravely-ill father summoned him into his presence.<br>That night, his father seemed a little different from the illness-weathered figure he had become. His expression was solemn, and yet the concern in his eyes was all too clear.<br>Forcing himself to stay alert, he asked Ayato: was his training done? Had he eaten enough for dinner? How was his swordsmanship progressing?<br>As Ayato replied, his father nodded with a smile, seemingly satisfied. Yet, his expression would quickly darken, as if there was something he wanted to, but could not say.<br>After much hesitation, and under his wife's melancholic gaze, his father would finally speak, his voice heavy:<br>\"Ayato... Remember, no matter what happens to the Kamisato Clan in the future, you are our eldest son, Ayaka's elder brother... A successor the Kamisato Clan is proud to have.\"<br>After reminding his father to rest well, Ayato would take leave of his parents and return to his bedroom.<br>The moment he opened the door, he saw the shining Vision lying on his desk.<br>Ayato had heard since he was young that Visions are signs of the gods' favor, born of human wishes.<br>Since his youth, he had longed to become the family's pillar, not for any great work, but to ensure that the clan would prosper, and to protect them.<br>That this Vision should appear now... meant that, perhaps, the time had come for him to take up this burden.<br>So thinking, Ayato did not call for the servants to light the lamps. Instead, he merely sat down beside the table.<br>Many things flowed through his mind then like a tide:<br>His father was gravely ill, and his mother was also unwell. The clan was leaderless, and its competitors eyed its position and power hungrily, as they had for some time now.<br>His sister was still young, and he had to ensure that she grew up safely. The Shogunate courts were like a sea full of hidden reefs. One had to tread most carefully there...<br>They could not let go of the Shuumatsuban, command over which had passed down through the family for generations. As for the servants, some few might still be trusted should the Kamisato Clan's strength wane...<br>And as for Thoma, who had come from a different land, though he was a friend and useful ally both, would he consider other options should the Kamisato Clan truly fall?<br>These scattered thoughts would gradually straighten themselves out in Ayato's mind, and at their center was his still-unchanged conviction—<br>He would use any means at his disposal to secure the safety of his family and its future. Obstacles to that goal would be cleared away, no matter the cost.<br>That night, the Vision was the only light that accompanied him.<br>And when the first light of the next dawn alighted upon the desk, the young heir was already prepared to face the world.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Greetings. Ayaka has mentioned you on numerous occasions — alas, my schedule has been rather busier than anticipated recently, which belated our first meeting until today. Kamisato Ayato, head of the Kamisato Clan. Delighted to make your acquaintance.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "애완동물이라면, 음, 전 강아지가 더 좋아요. 자기중심적인 고양이도 나쁘지 않지만, 강아지만이 주인에게 복종하죠. 충실하고 솔직하니, 하하, 정말 사랑스럽군요",
+                "Title": "Chat: Spoiled",
+                "Content": "I'm sure I've forgotten something... Not to worry, I'll simply send someone to fetch it. As soon as I remember what it was.",
                 "Tips": []
             },
             {
-                "Title": "카미사토 아야카에 대해…",
-                "Content": "아야카의 능력을 믿지만, 그 애가 순수한 마음을 가지고 살았으면 좋겠어요. 권력 투쟁에 개입할 필요도, 세상의 어두운 면에 직면할 필요도 없이요. 그런 건 오빠인 제가 해결해야 할 일이니까요…. 저도 모르게 말이 많아졌네요. 우리 둘 사이의 비밀이라고 해두죠",
+                "Title": "Chat: Reel Them In",
+                "Content": "Everything's in place, and they've taken the bait... Yes. Now to start reeling them in...",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Perverse Pleasure",
+                "Content": "I have to stifle a smile every time I remember the look on my retainers' faces when I informed them of my plans today... Panic-stricken, but unable to muster the courage to say anything in opposition, hehe. Yes, this was a fine idea.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Let's take shelter for the time being. Don't worry, one of my people will be here with umbrellas momentarily.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Ayaka was always scared of thunder as a child — until one day, mother told her that the sound of thunder is the voice of the Almighty Shogun. After that, she would start focusing intensely every time she heard the sound of thunder, as if by concentrating hard enough, she'd be able to hear exactly what Her Excellency was saying.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "토마에 대해…",
-                "Content": "카미사토 가문에 대한 토마의 충성심은 의심할 필요가 없죠. 아주 오래전 그를 시험해 본 적이 있어요. 다가올 분쟁에 말려들고 싶지 않다면, 하루빨리 떠나는 것이 좋을 거라고요. 하지만 그는 끝까지 카미사토 가문에 남아주어 제 걱정을 덜어주었습니다. 지금 토마는 제가 완전히 신뢰하는 몇 없는 사람 중 하나입니다",
+                "Title": "When It Snows",
+                "Content": "This view reminds me of another time it snowed... that was a long time ago.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Opportunities to bask in the sunlight like this are few and far between.",
+                "Tips": []
+            },
+            {
+                "Title": "When It's Windy",
+                "Content": "Sometimes, what appears at first to be nothing but a passing breeze can ultimately be that which alters the course of events... Hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Most people hunker down against a strong headwind. Only a few people know how to utilize it to their advantage.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning. A little sword practice while the day is young is good for the body and mind. I tend to avoid having anything scheduled during these hours... What do you say? Fancy crossing blades with me?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "If there's anything in particular you'd like for lunch, just let one of my staff know in advance. As my honored guest, I'm sure they will do their utmost to accommodate you.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Given the hour of your call, perhaps you might stay for dinner?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "사유에 대해…",
-                "Content": "사유는 보기엔 좀 게을러 보이지만, 필요할 땐 늘 중요한 도움을 주죠. 당신이 가장 잘 알지 않나요?",
+                "Title": "Good Night",
+                "Content": "Ready to retire for the night, are we? Yes, go on then, you are excused. I'm not tired yet, so... Oh, it's you? Um, I have a few things to attend to. You should go and get some sleep.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayato: Price to Pay",
+                "Content": "Everything comes at a cost. And if you aspire to things that most could never dream of, then naturally, there will be an unimaginable price to pay.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayato: Methodology",
+                "Content": "I'm no stickler for doing things in a certain way. Whatever method you use, the important thing is that it delivers acceptable results.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "요이미야에 대해…",
-                "Content": "그… 성격 좋은 폭죽 가게 주인 말인가요? 카미사토 가문과 친한 편입니다. 아야카랑 비슷한 나이여서 그런지 서로 잘 맞는 편이더라고요. 아야카도 그녀의 호쾌하고 솔직한 말투를 개의치 않을 겁니다. 워낙 어릴 때부터 늘 자신의 진심을 지켜온 아이니까요",
+                "Title": "About Us: Most Entertaining",
+                "Content": "Hehe, I heard about the little job you pulled at the Tenryou Commission. Most entertaining... It takes a special kind of person to get old man Kujou riled up enough to start tearing his hair out. Ahh... Oh, to have been a fly on the wall.",
+                "Tips": [
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About Us: Trust",
+                "Content": "Trusting another person isn't easy, especially for someone of high status. Place your trust in the wrong person, and it can quite literally cost you your life. But you have placed your trust in me, and of course I will not let you down.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "A Vision is an eminently useful tool, so it only makes sense to put it to good use. Also, I like to think it's happiest in my possession because it has the chance to shine away in all its glory.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "라이덴 쇼군에 대해…",
-                "Content": "「영원」을 좇기 위해 쇼군님, 그리고 이나즈마는 작지 않은 대가를 치렀습니다. 상처는 아물 시간이 필요해요. 전 정세의 조율자로서 최선을 다할 겁니다",
+                "Title": "Something to Share",
+                "Content": "If you throw fallen flowers onto the stove, the searing heat infuses them with one final spark of vitality, and for a brief moment, they radiate a more glorious glow than the flames themselves... it was a short life they lived, but it was by no means a wasted one.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "When it comes to pets... Mm, yes, I'm definitely more of a dog person myself. Cats are very independent, which has its merits, but you'll only find obedience in dogs. They'll do whatever you tell them to. Hehe, what can I say — I suppose I find loyalty to be quite an attractive quality.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayaka",
+                "Content": "I am confident in Ayaka's abilities. But I want her to be able to hold on to her innocence. She shouldn't have to get personally involved in power struggles, or confront the darker side of life head-on. As her older brother, it's my job to shield her from all of that... Heh, just... between the two of us, of course. Sorry, that got a little more private a little more quickly than I'd intended.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Thoma",
+                "Content": "There is no doubt in my mind about Thoma's loyalty to the Kamisato Clan. A long time ago, partly to see where he stood, I advised him that he would be better off leaving if he didn't want to get drawn into the never-ending disputes that plague public life. Still, he chose to stay, and in all the time he's been with us, he's spared me much worry. There are very few people I trust completely these days, but Thoma is one of them.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sayu",
+                "Content": "She looks awfully idle the majority of the time, and yet when it counts, she always rises to the occasion and provides indispensable assistance. Of course, you'd know far more about that than me, wouldn't you?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yoimiya",
+                "Content": "Ah, the fireworks store owner. Yes, a most... spirited young lady. The Kamisato Clan is on rather close terms with her. She is around the same age as Ayaka, and the two get along very well. I trust her direct and outspoken disposition won't lead Ayaka astray. Ayaka has always been staunchly true to herself, ever since she was a young child.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "The cost of pursuing eternity has been great for the Almighty Shogun... and for all of Inazuma. These wounds will take time to heal, and as someone with a mediating role to play in the political process, I will be sure to fulfill that which is required of me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "야에 미코에 대해…",
-                "Content": "궁사님은 카미사토 가문의 은인이시지만, 저를 마음에 들어 하시진 않는 모양이에요. 절 「그 녀석」「그 녀석」하며 부르는 걸 많이 들어보셨겠죠. 업무가 겹쳐 가끔 만나는데, 각자 속내를 감추고는 있지만, 일할 땐 그래도 잘 맞는 편입니다. 이런 느낌이 싫진 않아요. 똑똑한 사람과 일하면 효율이 높아지니까요. 게다가… 아무리 절 싫어해도, 제가 없으면 그분의 「기묘한 아이디어」를 실현할 수 없다는 건 부정할 수 없을 겁니다",
+                "Title": "About Yae Miko",
+                "Content": "Lady Guuji has been kind to us in the Kamisato Clan, but she has never quite taken to me personally. I trust you'll have heard the way she refers to me... \"the Yashiro rascal\" and other such flattering monikers. We run into each other semi-regularly, given the overlap in our work, and despite whatever private thoughts we each may have, our working relationship is quite a harmonious one. I have no great objection to this state of affairs — working with intelligent people always makes things highly efficient. In any case... However objectionable she might find me, she would be forced to admit that without me, she would have no one to help execute her weird and wonderful ideas.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "쿠죠 사라에 대해…",
-                "Content": "쿠죠 영감님의 치밀한 계산 덕에 날카로운 검 한 자루가 탄생했어요. 안타깝게도 자신이 그 검의 주인이 될 수 없다는 건 계산하지 못했죠",
+                "Title": "About Kujou Sara",
+                "Content": "Old man Kujou capitalized on a golden opportunity to create a most formidable weapon indeed. The only flaw in his plan being, he is now no longer able to wield the weapon of his creation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "카에데하라 카즈하에 대해…",
-                "Content": "카에데하라 가문은 카미사토 가문의 부하였습니다. 카미사토 가문의 선조는 그들을 지키지 못했어요. 제 세대에도 그들을 보살필 의무가 있습니다. 그의 가업을 다시 일으키는 것을 돕진 못하지만, 텐료 봉행의 체포를 막아주는 것쯤은 해줄 수 있습니다",
+                "Title": "About Kaedehara Kazuha",
+                "Content": "Once upon a time, the Kaedehara Clan was a subordinate branch of the Kamisato Clan. My forebears may have failed to save his family from decline, but even today I have a duty to support him. Now, naturally, there is nothing I can do to restore his clan's former fortunes. But as for helping him avoid arrest by the Tenryou Commission, that is well within my capabilities...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "아라타키 이토에 대해…",
-                "Content": "그는 정말 재미있는 사람이에요. 온순한 귀신풍뎅이가 서로 싸우도록 만들다니. 그때 의도치 않게 알려준 것뿐인데, 바로 저와 호형호제할 줄은 몰랐어요…. 게다가 그는 아직도 이 「아야토 형님」의 정체를 모른답니다. 하하… 좋습니다. 순진한 사람이… 싫은 건 아니니까요",
+                "Title": "About Arataki Itto",
+                "Content": "Now he's an interesting case. Pitting docile Onikabuto against each other in battle... heh, that's a first... I was only speaking in polite platitudes when I gave him that little pep talk, but to my surprise he started calling me \"bro\"... To this day, he calls me \"my bro Ayato\" without the faintest idea of my true identity. It's quite alright by me, though, I have nothing against his... unique character.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "응광에 대해…",
-                "Content": "리월 칠성 「천권」님의 실력은 저도 익히 들었습니다. 그나저나, 한정판 「리월천년」을 가지고 있는데, 관심 있어요? 사람을 불러 가져오라고 할 테니 한 판 해보실래요?",
+                "Title": "About Ningguang",
+                "Content": "I have heard a thing or two about how Her Eminence, the Tianquan operates. On the subject, I also happen to have a limited-edition copy of Liyue Millennial, if you're interested? What do you say, shall I have someone fetch it, so we can play a game?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "카미사토 아야토에 대해 알기 · 첫 번째",
-                "Content": "제 이야기요? 때론 아는 게 너무 많아도 화를 부르는 법입니다. 비슷한 속담 들어본 적 있죠? 기회가 생기면 다음에 다시 얘기해 보죠",
+                "Title": "More About Kamisato Ayato: I",
+                "Content": "You want to know about me? Hmm. Things aren't always a case of the more you know, the better. Plenty of proverbs to corroborate that, as I'm sure you're aware. Maybe we'll have the chance to talk more next time.",
                 "Tips": []
             },
             {
-                "Title": "카미사토 아야토에 대해 알기 · 두 번째",
-                "Content": "취향이… 독특하다고요? 저에 대해 뭔가 오해하고 있는 것 같군요. 해명할 필요가 있겠어요. 전 사람들의 곤란한 표정을 보는 걸 즐길 뿐입니다. 이게 그렇게 이상한가요? 당신도 옆에 있는 작은 녀석을 놀린 적이 한두 번이 아니잖아요",
+                "Title": "More About Kamisato Ayato: II",
+                "Content": "Strange tastes, you say...? You seem to misunderstand me. Let me be quite clear: Most of the time, I simply enjoy watching people's facial contortions when they're put in an awkward position. Watching them squirm, you might say. Is that so strange? I would have thought you tease your little friend here on a regular basis for precisely that purpose, no?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "카미사토 아야토에 대해 알기 · 세 번째",
-                "Content": "삼봉행은 겉보기엔 평화롭지만, 실은 보이지 않는 암류가 요동치고 있죠. 그 늙은이들을 상대하는 건 딱히 유쾌한 일이 아니라 말 할 가치도 없습니다. 당신이 알아야 할 건… 과거엔 카미사토 가문의 안정을 위해, 지금은 이나즈마의 정세를 위해, 전 한 번도 카미사토 가문 가주의 이름에 먹칠한 적이 없다는 것입니다",
+                "Title": "More About Kamisato Ayato: III",
+                "Content": "The Tri-Commission may appear calm and well-run, but I can assure you it is quite tumultuous beneath the placid surface. There is no pleasure to be had in mixing with the powers that be. I shall spare you the details. Just know that... I have never done anything to dishonor the Kamisato Clan. Neither in the past, when I was working to bring stability to our clan, nor here in the present, where I am working for the sake of all of Inazuma.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "카미사토 아야토에 대해 알기 · 네 번째",
-                "Content": "종말번대? 당신에겐 말해도 괜찮겠죠. 카미사토 가문 가주의 직속 비밀 부대인데, 아버지께서 돌아가신 후 제가 이어받게 됐어요. 직접 나설 수 없는 일을 처리할 때 종말번대가 있어서 훨씬 편해요. 대부분 어릴 때부터 조직에서 자란 고아들입니다. 충성도가 높은 편이라 더 안심할 수 있어요",
+                "Title": "More About Kamisato Ayato: IV",
+                "Content": "You want to know about the Shuumatsuban? I suppose there's no harm in divulging a detail or two to you. It's a secret unit that reports directly to the head of the Kamisato Clan. Accordingly, after my father passed, it came to me. There are certain situations I cannot directly involve myself in, and in these cases, being able to rely on the Shuumatsuban is often instrumental in achieving a resolution. Most of its members are orphans whom we take in and raise from a young age. This way, loyalty is guaranteed to the greatest extent possible, and we are spared a great deal of worry.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "카미사토 아야토에 대해 알기 · 다섯 번째",
-                "Content": "종말번대 이외의 카드? 있긴 합니다. '교활한 토끼는 숨을 굴을 세 개나 파놓는다'는 말이 있잖아요. 하물며 인간은 어떻겠습니까? 다만, 제 비밀은 거의 다 말한 것 같으니, 이제 당신 이야기도 들어보죠. 아, 참… 티바트 대륙에서 여행한 이야기 말고 더 오래전 이야기를 들려줘요",
+                "Title": "More About Kamisato Ayato: V",
+                "Content": "Do I have other tricks up my sleeve beyond the Shuumatsuban? Well, naturally. If even the cunning bunny burrows thrice, then what of the cunning human? But anyway, I've shared enough of my secrets. I think it's time I heard your story. Oh, and... you can spare the part about traveling in Teyvat. Tell me about before that.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "카미사토 아야토의 취미…",
-                "Content": "취미라… 어릴 때는 있었는데, 지금은 매일 일만 하고 사니까, 말하지 않아도… 응? 공무를 취미로 삼는 사람이 있다고요? 음… 그건 참… 독특하네요",
+                "Title": "Kamisato Ayato's Hobbies",
+                "Content": "Hobbies... I had one or two as a child, but these days most of my time is taken up by my official duties, so they don't count... Hmm? Some people treat work as a hobby, you say? Goodness me. How very... exceptional.",
                 "Tips": []
             },
             {
-                "Title": "카미사토 아야토의 고민…",
-                "Content": "고민이요? 고민하게 만드는 일이 있다면 빨리 해결해야죠. 만약 고민하게 만드는 사람이 있다면… 후후…",
+                "Title": "Kamisato Ayato's Troubles",
+                "Content": "Troubles? Whenever something's troubling me, it must be dealt with swiftly and comprehensively. And whenever someone is troubling me... Hehe...",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식 · 개인 취향",
-                "Content": "새로운 것은 지루한 일상에 활력을 가져다주죠. 요즘 하나미자카 쪽에 새로 나온 다양한 재료의 밀크티가 괜찮던데, 한 번 시도해보세요. 음… 평소 식사 때는 딱히 좋아하는 음식이 없어요. 식단을 짜주는 부하가 있으니, 그저 주는 대로 먹을 뿐입니다",
+                "Title": "Favorite Food: Personal Preference",
+                "Content": "Variety is the spice of life. In that sense, the Milk Tea Medley they started serving over in Hanamizaka recently isn't half bad. You should try it sometime. Other than that... I don't have any particular preferences when it comes to the food I eat on a daily basis. I have dedicated staff to arrange my daily meal plan, and whatever they serve, I eat.",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식 · 새로운 시도",
-                "Content": "이제 당신이 좋아하는 것도 이야기해 줄래요? …그렇군요, 기억하겠습니다. 다음에 묻는다면 나도 이렇게 대답해야겠어요",
+                "Title": "Favorite Food: Trying New Things",
+                "Content": "You couldn't perchance tell me your own tastes, could you? ...Ah, I see. Okay, I've made a note of that. Now I know what to say the next time I get asked about it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "…아, 설탕 대신 소금을 넣어버렸어요. 짠맛이 나는 물방울 떡이라… 음, 괜찮네요. 토마한테 줘야겠어요",
+                "Title": "Least Favorite Food",
+                "Content": "Hmm... it looks like I mixed up my salt and my sugar. Savory Mizu Manjuu. Yes, this can work. I'll give them to Thoma.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "색다른 맛이군요. 하하, 제가 원하던 맛이에요…",
+                "Title": "Receiving a Gift: I",
+                "Content": "Very novel indeed. Haha, it meets my requirements perfectly...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "그랬군요. 이 요리를 이렇게 이해하셨다니…",
+                "Title": "Receiving a Gift: II",
+                "Content": "I see. So this is your take on this dish...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "제안 하나 드리자면, 다음번엔 이 요리를 전골 게임에 추가하는 게 어떨까요?",
+                "Title": "Receiving a Gift: III",
+                "Content": "Here's a suggestion: Try using this dish in the hot pot game next time you play.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "생일 축하해요! 야시로 봉행 일일 체험 한번 해보실래요?<br>공무는 제가 미리 처리해뒀으니, 권력이 주는 즐거움을 만끽하면 돼요. 제가 옆에 있는 한 가신들도 뭐라 할 수 없을 겁니다. 후후, 안심해요",
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Now, how would you like to be Yashiro Commissioner for a day, hmm? All the work has been handled already, so you can focus on simply enjoying the feeling of having an enormous amount of executive power at your fingertips. Don't worry, the retainers won't dare question it, I'll be with you the entire time, hehe.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "능력이 향상된 것 같군요. 참으로 좋은 일이네요…",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Did I just grow more competent? Goodness, how marvelous...",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "힘이란 건 역시 자신이 쥐고 있어야 마음이 놓이죠",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "At the end of the day, power is only a source of comfort when it is concentrated in one's own hands.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "후후, 누군가는 불안에 떨게 생겼군요…",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Hehe, I'm sure certain people are starting to grow rather nervous right about now...",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "가주가 된 후로 긴장을 푼 적이 거의 없어요. 하지만 당신과 함께한 시간은 조금 신기했습니다. 음… 마치 햇볕을 쬐는 기분이랄까요",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I've had very few chances to kick back and put my feet up since taking over leadership of the clan. But things have felt curiously different since having you around. Hmm... Yes, it feels rather like basking in the sun.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "물의 잔영",
+                "Title": "Elemental Skill: I",
+                "Content": "Be still.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "검의 그림자",
+                "Title": "Elemental Skill: II",
+                "Content": "Cascade.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "삼척의 추수(秋水)",
+                "Title": "Elemental Burst: I",
+                "Content": "Mind the deluge.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "흥… 잠들어라",
+                "Title": "Elemental Burst: II",
+                "Content": "Hmph... The depths beckon.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "카미사토류… 물의 영역!",
+                "Title": "Elemental Burst: III",
+                "Content": "Kamisato Art: Suiyuu!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "당신에게 필요한 것이면 됐습니다",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "All yours, should you have any use for them.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "이런 게 필요했습니까?",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Oh... so you collect these?",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "음… 품질이 나쁘지 않군요",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Mm, yes, very nice.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "재밌군…",
+                "Title": "Low HP: I",
+                "Content": "This is getting interesting...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "그렇다면 저도 진지하게 임하겠습니다",
+                "Title": "Low HP: II",
+                "Content": "Alright. Time to get serious.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "과연 승자는 누가 될까요?",
+                "Title": "Low HP: III",
+                "Content": "One of us has to go.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "일단 후퇴하세요",
+                "Title": "Ally at Low HP: I",
+                "Content": "Time to withdraw.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "무모한 행동은 금물입니다",
+                "Title": "Ally at Low HP: II",
+                "Content": "Pace yourself before you erase yourself.",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "빈틈을 보였군…",
+                "Title": "Fallen: I",
+                "Content": "But the plan... was watertight...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "시들지 않는 꽃은 없으니…",
+                "Title": "Fallen: II",
+                "Content": "I'm feeling a little washed-out...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "영원한 것은 없다…",
+                "Title": "Fallen: III",
+                "Content": "Such is life...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "겨우 이 정도인가?",
+                "Title": "Light Hit Taken: I",
+                "Content": "That's far enough.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "주제도 모르고…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "I may have overestimated myself...",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "오? 산책에 초대해 주신 건가요?",
+                "Title": "Joining Party: I",
+                "Content": "What's that? Join you for a walk? Why not.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "그럼, 일은 잠시 쉬도록 하죠",
+                "Title": "Joining Party: II",
+                "Content": "Very well, I shall put my official duties to one side for the moment.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "훗… 잠깐의 휴식으로 치자구요",
+                "Title": "Joining Party: III",
+                "Content": "Hmm... Well, this ought to be entertaining.",
                 "Tips": []
             }
         ]
@@ -469,8 +469,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "화려한 비단",
-                "Desc": "카미사토 아야토의 코스튬. 희귀한 원단으로 만들어진 기모노로, 원단의 무늬에서 마치 높은 산의 샘물처럼 무겁고 장엄한 기운이 뿜어져 나온다",
+                "Name": "Silk Splendor",
+                "Desc": "Kamisato Ayato's outfit. The kimono itself is made using uncommon fabrics, and its patterning recalls a mountain spring, giving off a feeling of calm and stability that matches its wearer.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -478,9 +478,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108387,
             "JD": 108299,
-            "Name": "<b>「고요한 정취」</b>",
-            "Eff": "파티 내 모든 캐릭터의 보호막 강화 효과가 35% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "카미사토 아야토의 특제 요리. 정교하고 우아한 플레이팅은 아야토의 과하지도, 모자라지도 않은 일 처리 방식과 무척 닮아 있다. 자세히 음미하면 오유정(烏有亭)의 맛과 똑같아서 무척 신기하다. 마지막으로 영롱한 동백꽃에 젓가락을 뻗어보지만 아야토가 막아선다… 「그건 검술 연습할 때 겸사겸사 만든 장식품입니다」",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Kamisato Ayato's specialty. The arrangement is exquisite and elegant, much like the manner in which Ayato handles all his affairs. Any more, and it would have been excessive. Any less, and it would have proved a sight squandered. As you sample the dish, you find that its flavor is identical to that of Uyuu Restaurant's — amazing. But as you reach your chopsticks for that crystalline camellia, Ayato stops you... \"That was something I made during sword practice. It's just a decoration.\"",
             "Recipe": {
                 "100093": 4,
                 "101211": 2,
@@ -489,8 +489,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>카미사토 아야토·잔물결</b>",
-            "Desc": "명함 스킨.<br>거울 같은 연못 위에 동백꽃이 비치고, 맑은 물이 물결친다",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>The camellia alights upon the mirrored pond, sending ripples throughout the water.",
             "Pic": "UI_NameCardPic_Ayato_P"
         }
     }

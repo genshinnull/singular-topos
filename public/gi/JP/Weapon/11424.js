@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素スキルと元素爆発のダメージ+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 。元素スキルが敵に命中した時、元素スキルの会心率+ <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color> 。元素爆発が敵に命中した時、元素爆発の会心率+ <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color> 。上記二つの効果はそれぞれ、継続時間10秒、最大4層まで重ね掛け可能、0.1秒毎に1回のみ発動できる。"
+                    " "
                 ]
             }
         }

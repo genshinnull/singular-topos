@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Фехтовальный стиль Фавония: Горничная",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Favonius Bladework - Maid",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "79.12%",
                                     "85.56%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "73.358%",
                                     "79.329%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "86.258%",
                                     "93.279%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "113.434%",
                                     "122.667%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "50.74%",
                                     "54.87%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "90.472%",
                                     "97.836%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,74 +224,74 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Бронефартук",
-                        "Desc": "Навык призывает каменную броню, которая наносит <color style='color:#FFE699;'>Гео урон</color> окружающим врагам и создаёт щит. Поглощаемый урон зависит от защиты Ноэлль.<br>Щит имеет следующие свойства:<br> ·  Попадания обычной и заряженной атакой Ноэлль имеют шанс восстановить HP всем членам отряда.<br> ·  Любой элементальный и физический урон поглощается на 150% эффективнее.<br><br>Количество восстанавливаемого HP зависит от защиты Ноэлль.<br><br><i>Ноэлль не только послушная горничная, но также и доблестный рыцарь.</i>",
+                        "Name": "Breastplate",
+                        "Desc": "Summons protective stone armor, dealing <color style='color:#FFE699;'>Geo DMG</color> to surrounding opponents and creating a shield. The shield's DMG Absorption scales based on Noelle's DEF.<br>The shield has the following properties:<br> · When Noelle's Normal and Charged Attacks hit a target, they have a certain chance to regenerate HP for all characters.<br> · Possesses 150% DMG Absorption efficiency against all Elemental and Physical DMG.<br><br>The amount of HP healed when regeneration is triggered scales based on Noelle's DEF.<br><br><i>Noelle is both a dutiful maid and a valiant knight.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Noel_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "120.0% защиты",
-                                    "129.0% защиты",
-                                    "138.0% защиты",
-                                    "150.0% защиты",
-                                    "159.0% защиты",
-                                    "168.0% защиты",
-                                    "180.0% защиты",
-                                    "192.0% защиты",
-                                    "204.0% защиты",
-                                    "216.0% защиты",
-                                    "228.0% защиты",
-                                    "240.0% защиты",
-                                    "255.0% защиты",
-                                    "270.0% защиты",
-                                    "285.0% защиты"
+                                    "120.0% DEF",
+                                    "129.0% DEF",
+                                    "138.0% DEF",
+                                    "150.0% DEF",
+                                    "159.0% DEF",
+                                    "168.0% DEF",
+                                    "180.0% DEF",
+                                    "192.0% DEF",
+                                    "204.0% DEF",
+                                    "216.0% DEF",
+                                    "228.0% DEF",
+                                    "240.0% DEF",
+                                    "255.0% DEF",
+                                    "270.0% DEF",
+                                    "285.0% DEF"
                                 ]
                             },
                             {
-                                "Desc": "Поглощение урона",
+                                "Desc": "DMG Absorption",
                                 "ParamLevelList": [
-                                    "160.0% защиты + 769.7851",
-                                    "172.0% защиты + 846.77429",
-                                    "184.0% защиты + 930.17926",
-                                    "200.0% защиты + 1020.0",
-                                    "212.0% защиты + 1116.23645",
-                                    "224.0% защиты + 1218.88879",
-                                    "240.0% защиты + 1327.95679",
-                                    "256.0% защиты + 1443.44067",
-                                    "272.0% защиты + 1565.34021",
-                                    "288.0% защиты + 1693.65552",
-                                    "304.0% защиты + 1828.38672",
-                                    "320.0% защиты + 1969.53357",
-                                    "340.0% защиты + 2117.09619",
-                                    "360.0% защиты + 2271.07471",
-                                    "380.0% защиты + 2431.46875"
+                                    "160.0% DEF+769.7851",
+                                    "172.0% DEF+846.77429",
+                                    "184.0% DEF+930.17926",
+                                    "200.0% DEF+1020.0",
+                                    "212.0% DEF+1116.23645",
+                                    "224.0% DEF+1218.88879",
+                                    "240.0% DEF+1327.95679",
+                                    "256.0% DEF+1443.44067",
+                                    "272.0% DEF+1565.34021",
+                                    "288.0% DEF+1693.65552",
+                                    "304.0% DEF+1828.38672",
+                                    "320.0% DEF+1969.53357",
+                                    "340.0% DEF+2117.09619",
+                                    "360.0% DEF+2271.07471",
+                                    "380.0% DEF+2431.46875"
                                 ]
                             },
                             {
-                                "Desc": "Объём лечения",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "21.28% защиты + 102.71802",
-                                    "22.876% защиты + 112.99125",
-                                    "24.472% защиты + 124.12057",
-                                    "26.6% защиты + 136.10602",
-                                    "28.196% защиты + 148.94756",
-                                    "29.792% защиты + 162.64519",
-                                    "31.92% защиты + 177.19893",
-                                    "34.048% защиты + 192.60878",
-                                    "36.176% защиты + 208.87473",
-                                    "38.304% защиты + 225.99677",
-                                    "40.432% защиты + 243.97491",
-                                    "42.56% защиты + 262.80917",
-                                    "45.22% защиты + 282.49954",
-                                    "47.88% защиты + 303.04599",
-                                    "50.54% защиты + 324.44855"
+                                    "21.28% DEF+102.71802",
+                                    "22.876% DEF+112.99125",
+                                    "24.472% DEF+124.12057",
+                                    "26.6% DEF+136.10602",
+                                    "28.196% DEF+148.94756",
+                                    "29.792% DEF+162.64519",
+                                    "31.92% DEF+177.19893",
+                                    "34.048% DEF+192.60878",
+                                    "36.176% DEF+208.87473",
+                                    "38.304% DEF+225.99677",
+                                    "40.432% DEF+243.97491",
+                                    "42.56% DEF+262.80917",
+                                    "45.22% DEF+282.49954",
+                                    "47.88% DEF+303.04599",
+                                    "50.54% DEF+324.44855"
                                 ]
                             },
                             {
-                                "Desc": "Шанс лечения",
+                                "Desc": "Healing Triggering Chance",
                                 "ParamLevelList": [
                                     "50.0%",
                                     "51.0%",
@@ -311,56 +311,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек.",
-                                    "24.0 сек."
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s",
+                                    "24.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Генеральная уборка",
-                        "Desc": "Ноэлль собирает силу камня вокруг своего меча и проводит атаку по врагам в большом радиусе, нанося им <color style='color:#FFE699;'>Гео урон</color>.<br>После этого Ноэлль получает следующие эффекты:<br> ·  Увеличивается радиус атак.<br> ·  Конвертирует урон от атак в <color style='color:#FFE699;'>Гео урон</color>, этот эффект не может быть отменён какой-либо элементальной инфузией.<br> · Сила атаки увеличивается пропорционально защите Ноэлль.<br><br><i>Бывают такие ситуации, когда метлы может оказаться недостаточно...</i>",
+                        "Name": "Sweeping Time",
+                        "Desc": "Gathering the strength of stone around her weapon, Noelle strikes the opponents surrounding her within a large AoE, dealing <color style='color:#FFE699;'>Geo DMG</color>.<br>Afterwards, Noelle gains the following effects:<br> · Larger attack AoE.<br> · Converts attack DMG to <color style='color:#FFE699;'>Geo DMG</color> that cannot be overridden by any other elemental infusion.<br> · Increased ATK that scales based on her DEF.<br><br><i>Sometimes, it's not just dust that needs sweeping...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Noel_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон от взрыва",
+                                "Desc": "Burst DMG",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "92.8%",
                                     "99.76%",
@@ -400,67 +400,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон",
+                                "Desc": "ATK Bonus",
                                 "ParamLevelList": [
-                                    "40.0% защиты",
-                                    "43.0% защиты",
-                                    "46.0% защиты",
-                                    "50.0% защиты",
-                                    "53.0% защиты",
-                                    "56.0% защиты",
-                                    "60.0% защиты",
-                                    "64.0% защиты",
-                                    "68.0% защиты",
-                                    "72.0% защиты",
-                                    "76.0% защиты",
-                                    "80.0% защиты",
-                                    "85.0% защиты",
-                                    "90.0% защиты",
-                                    "95.0% защиты"
+                                    "40.0% DEF",
+                                    "43.0% DEF",
+                                    "46.0% DEF",
+                                    "50.0% DEF",
+                                    "53.0% DEF",
+                                    "56.0% DEF",
+                                    "60.0% DEF",
+                                    "64.0% DEF",
+                                    "68.0% DEF",
+                                    "72.0% DEF",
+                                    "76.0% DEF",
+                                    "80.0% DEF",
+                                    "85.0% DEF",
+                                    "90.0% DEF",
+                                    "95.0% DEF"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "От всего сердца",
-                        "Desc": "Будучи в отряде, но не активным персонажем, Ноэлль активирует этот навык, когда HP активного персонажа падает ниже 30%:<br> ·  Создаёт щит для вашего персонажа, который длится 20 сек. и поглощает урон, равный 400% от защиты Ноэлль.<br> ·  Весь элементальный и физический урон поглощается на 150% эффективнее.<br> ·  Может возникнуть раз в 60 сек.",
+                        "Name": "Devotion",
+                        "Desc": "When Noelle is in the party but not on the field, this ability triggers automatically when your active character's HP falls below 30%:<br>Creates a shield for your active character that lasts for 20s and absorbs DMG equal to 400% of Noelle's DEF.<br>The shield has a 150% DMG Absorption effectiveness against all Elemental and Physical DMG.<br>This effect can only occur once every 60s.",
                         "Icon": "UI_Talent_S_Noel_05"
                     },
                     {
-                        "Name": "Вот и чистенько",
-                        "Desc": "Каждые 4 попадания обычными или заряженными атаками Ноэлль уменьшают время отката навыка <color style='color:#FFD780;'>Бронефартук</color> на 1 сек.<br>Одно попадание может засчитываться каждые 0,1 сек.",
+                        "Name": "Nice and Clean",
+                        "Desc": "Noelle will decrease the CD of <color style='color:#FFD780;'>Breastplate</color> by 1s for every 4 Normal or Charged Attack hits she scores on opponents.<br>One hit may be counted every 0.1s.",
                         "Icon": "UI_Talent_S_Noel_06"
                     },
                     {
-                        "Name": "Забота горничной",
-                        "Desc": "При приготовлении идеального блюда, повышающего защиту, имеет 12% шанс получить дополнительное блюдо.",
+                        "Name": "Maid's Knighthood",
+                        "Desc": "When a Perfect Cooking is achieved on a DEF-boosting dish, Noelle has a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_Cook_Defense"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Я прикрою!",
-                        "Desc": "Одновременное использование навыков <color style='color:#FFD780;'>Генеральная уборка</color> и <color style='color:#FFD780;'>Бронефартук</color> повышает шанс активации лечащей способности навыка Бронефартук на 100%.",
+                        "Name": "I Got Your Back",
+                        "Desc": "While <color style='color:#FFD780;'>Sweeping Time</color> and <color style='color:#FFD780;'>Breastplate</color> are both in effect, the chance of Breastplate's healing effects activating is increased to 100%.",
                         "Icon": "UI_Talent_S_Noel_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Горничная на ветру",
-                        "Desc": "Уменьшает потребление выносливости заряженной атаки Ноэлль на 20%, а также увеличивает урон на 15%.",
+                        "Name": "Combat Maid",
+                        "Desc": "Decreases the Stamina Consumption of Noelle's Charged Attacks by 20% and increases her Charged Attack DMG by 15%.",
                         "Icon": "UI_Talent_S_Noel_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Неуязвимая горничная",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Бронефартук</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Invulnerable Maid",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Breastplate</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Noel_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Всё будет чисто",
-                        "Desc": "Если оканчивается действие щита навыка <color style='color:#FFD780;'>Бронефартук</color> или щит оказывается разрушен, то окружающим врагам наносится <color style='color:#FFE699;'>Гео урон</color>, равный 400% от силы атаки.",
+                        "Name": "To Be Cleaned",
+                        "Desc": "When <color style='color:#FFD780;'>Breastplate</color>'s duration expires or it is destroyed by DMG, it will deal 400% of Noelle's ATK as <color style='color:#FFE699;'>Geo DMG</color> to surrounding opponents.",
                         "Icon": "UI_Talent_S_Noel_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Рыцарь метлы и щётки",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Генеральная уборка</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Favonius Sweeper Master",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sweeping Time</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Noel_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Пятновыводитель",
-                        "Desc": "Навык <color style='color:#FFD780;'>Генеральная уборка</color> увеличивает силу атаки на дополнительные 50% от защиты Ноэлль.<br>Также каждый побеждённый враг добавляет 1 сек. к длительности навыка, пока он активен. Макс. 10 сек.",
+                        "Name": "Must Be Spotless",
+                        "Desc": "<color style='color:#FFD780;'>Sweeping Time</color> increases Noelle's ATK by an additional 50% of her DEF.<br>Additionally, every opponent defeated during the skill's duration adds 1s to the duration, up to 10s.",
                         "Icon": "UI_Talent_S_Noel_04"
                     }
                 ]

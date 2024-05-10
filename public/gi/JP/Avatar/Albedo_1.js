@@ -34,14 +34,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 西風剣術 · 白",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Favonius Bladework - Weiss",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.739%",
                                     "39.73%",
@@ -61,7 +61,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.739%",
                                     "39.73%",
@@ -81,7 +81,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "47.455%",
                                     "51.317%",
@@ -101,7 +101,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "49.751%",
                                     "53.8%",
@@ -121,7 +121,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "62.074%",
                                     "67.127%",
@@ -141,7 +141,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "47.3%+60.2%",
                                     "51.15%+65.1%",
@@ -161,7 +161,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -181,7 +181,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -201,7 +201,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -223,14 +223,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "創生術 · 擬似陽華",
-                        "Desc": "陽華を錬成し、<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>陽華</color><br>陽華は以下の特性を持つ。<br> · 陽華を中心とするエリア内にいる敵がダメージを受けた時、陽華は刹那の花を生成し、敵に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与えるダメージ量はアルベドの防御力によって決まる。<br> · 刹那の花は2秒毎に1回のみ生成できる。<br> · キャラクターが陽華の上にいる時、陽華は岩元素の力を凝結し、キャラクターを一定の高さまで持ち上げる晶台を生成する。晶台は同時に最大1つまで存在可能。<br> · アルベド自身が創造した陽華は同時に最大1つまで存在可能。また、陽華は<color style='color:#FFE699;'>岩元素創造物</color>とみなされる。<br><br><color style='color:#FFD780;'>長押し</color><br>スキルの発動位置を調整できる。<br><br><i>この岩の花には奇妙な習性がある。大地から生まれ、天高く登り太陽になることを望む。それは、錬金術の目指す物と一致している。</i>",
+                        "Name": "Abiogenesis: Solar Isotoma",
+                        "Desc": "Albedo creates a Solar Isotoma using alchemy, which deals <color style='color:#FFE699;'>AoE Geo DMG</color> on appearance.<br><br><color style='color:#FFD780;'>Solar Isotoma</color><br>has the following properties:<br> · When opponents within the Solar Isotoma field take DMG, the Solar Isotoma will generate Transient Blossoms which deal <color style='color:#FFE699;'>AoE Geo DMG</color>. DMG dealt scales off Albedo's DEF. <br> · Transient Blossoms can only be generated once every 2s.<br> · When a character is located at the locus of the Solar Isotoma, the Solar Isotoma will accumulate Geo power to form a crystallized platform that lifts the character up to a certain height. Only one crystallized platform can exist at a time.<br> · Solar Isotoma is considered a <color style='color:#FFE699;'>Geo construct</color>. Only one Solar Isotoma created by Albedo himself can exist at a time. <br><br><color style='color:#FFD780;'>Hold</color> to designate the location of the skill.<br><br><i>This Geo bloom has an unusual property mirrored in the aim of alchemy. To rise from the earth, soar into the sky, and become the sun.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Albedo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -250,76 +250,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "刹那の花ダメージ",
+                                "Desc": "Transient Blossom DMG",
                                 "ParamLevelList": [
-                                    "133.6%防御力",
-                                    "143.62%防御力",
-                                    "153.64%防御力",
-                                    "167.0%防御力",
-                                    "177.02%防御力",
-                                    "187.04%防御力",
-                                    "200.4%防御力",
-                                    "213.76%防御力",
-                                    "227.12%防御力",
-                                    "240.48%防御力",
-                                    "253.84%防御力",
-                                    "267.2%防御力",
-                                    "283.9%防御力",
-                                    "300.6%防御力",
-                                    "317.3%防御力"
+                                    "133.6% DEF",
+                                    "143.62% DEF",
+                                    "153.64% DEF",
+                                    "167.0% DEF",
+                                    "177.02% DEF",
+                                    "187.04% DEF",
+                                    "200.4% DEF",
+                                    "213.76% DEF",
+                                    "227.12% DEF",
+                                    "240.48% DEF",
+                                    "253.84% DEF",
+                                    "267.2% DEF",
+                                    "283.9% DEF",
+                                    "300.6% DEF",
+                                    "317.3% DEF"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒"
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
                                 ]
                             },
                             {
-                                "Desc": "スキルクールタイム",
+                                "Desc": "Skill CD",
                                 "ParamLevelList": [
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "誕生式 · 大地の潮",
-                        "Desc": "アルベドの指示の下、岩晶が激しく爆発しアルベドの前方に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br>フィールド上にアルベド自身が創造した陽華が存在している場合、陽華のエリア内に7本の生滅の花を生成し、<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br><br>爆発と生滅の花によるダメージによって刹那の花が作られることはない。<br><br><i>白亜色の王子の命令の下、大地の創造物たちは激しく鼓動する。</i>",
+                        "Name": "Rite of Progeniture: Tectonic Tide",
+                        "Desc": "Under Albedo's command, Geo crystals surge and burst forth, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> in front of him.<br>If a Solar Isotoma created by Albedo himself is on the field, 7 Fatal Blossoms will be generated in the Solar Isotoma field, bursting violently into bloom and dealing <color style='color:#FFE699;'>AoE Geo DMG</color>.<br><br>Tectonic Tide DMG and Fatal Blossom DMG will not generate Transient Blossoms.<br><br><i>Under the Kreideprinz's command, the tectonic tide of creation seethes into life.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Albedo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "爆発ダメージ",
+                                "Desc": "Burst DMG",
                                 "ParamLevelList": [
                                     "367.2%",
                                     "394.74%",
@@ -339,47 +339,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "生滅の花ダメージ",
+                                "Desc": "Fatal Blossom DMG",
                                 "ParamLevelList": [
-                                    "1つにつき72.0%",
-                                    "1つにつき77.4%",
-                                    "1つにつき82.8%",
-                                    "1つにつき90.0%",
-                                    "1つにつき95.4%",
-                                    "1つにつき100.8%",
-                                    "1つにつき108.0%",
-                                    "1つにつき115.2%",
-                                    "1つにつき122.4%",
-                                    "1つにつき129.6%",
-                                    "1つにつき136.8%",
-                                    "1つにつき144.0%",
-                                    "1つにつき153.0%",
-                                    "1つにつき162.0%",
-                                    "1つにつき171.0%"
+                                    "72.0% each",
+                                    "77.4% each",
+                                    "82.8% each",
+                                    "90.0% each",
+                                    "95.4% each",
+                                    "100.8% each",
+                                    "108.0% each",
+                                    "115.2% each",
+                                    "122.4% each",
+                                    "129.6% each",
+                                    "136.8% each",
+                                    "144.0% each",
+                                    "153.0% each",
+                                    "162.0% each",
+                                    "171.0% each"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -403,56 +403,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "白亜色の気迫",
-                        "Desc": "<color style='color:#FFD780;'>創生術 · 擬似陽華</color>の刹那の花がHP50%未満の敵にダメージを与えた場合、ダメージ量+25%。",
+                        "Name": "Calcite Might",
+                        "Desc": "Transient Blossoms generated by <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> deal 25% more DMG to opponents whose HP is below 50%.",
                         "Icon": "UI_Talent_S_Albedo_05"
                     },
                     {
-                        "Name": "ホムンクルスの天智",
-                        "Desc": "<color style='color:#FFD780;'>誕生式 · 大地の潮</color>を発動した時、周囲のチーム全員の元素熟知を+125、継続時間10秒。",
+                        "Name": "Homuncular Nature",
+                        "Desc": "Using <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> increases the Elemental Mastery of nearby party members by 125 for 10s.",
                         "Icon": "UI_Talent_S_Albedo_06"
                     },
                     {
-                        "Name": "天才の気付き",
-                        "Desc": "武器突破素材を合成する時、10%の確率でアイテムを2倍獲得する。",
+                        "Name": "Flash of Genius",
+                        "Desc": "When Albedo crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "エデンの花",
-                        "Desc": "アルベドの<color style='color:#FFD780;'>創生術 · 擬似陽華</color>の刹那の花が放たれた時、アルベド自身の元素エネルギーが1.2回復する。",
+                        "Name": "Flower of Eden",
+                        "Desc": "Transient Blossoms generated by Albedo's <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> regenerate 1.2 Energy for Albedo.",
                         "Icon": "UI_Talent_S_Albedo_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "顕生の宇宙",
-                        "Desc": "<color style='color:#FFD780;'>創生術 · 擬似陽華</color>の刹那の花が放たれた時、アルベドに生滅カウントを付与する。継続時間30秒。<br> · <color style='color:#FFD780;'>誕生式 · 大地の潮</color>を発動する時、全ての生滅カウントを取り除く。取り除かれた数によって、誕生式 · 大地の潮の爆発ダメージと生滅の花のダメージがアップする。<br> · 生滅カウント1つにつき、アルベドの防御力30%分のダメージがアップする。<br>生滅カウントは最大4重まで。",
+                        "Name": "Opening of Phanerozoic",
+                        "Desc": "Transient Blossoms generated by <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> grant Albedo Fatal Reckoning for 30s:<br> · Unleashing <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> consumes all stacks of Fatal Reckoning. Each stack of Fatal Reckoning consumed increases the DMG dealt by Fatal Blossoms and Rite of Progeniture: Tectonic Tide's burst DMG by 30% of Albedo's DEF.<br> · This effect stacks up to 4 times.",
                         "Icon": "UI_Talent_S_Albedo_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "太陽の華",
-                        "Desc": "<color style='color:#FFD780;'>創生術 · 擬似陽華</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Grace of Helios",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Albedo_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "聖なる堕落",
-                        "Desc": "陽華のエリア内にいるキャラクターの落下攻撃ダメージ+30%。",
+                        "Name": "Descent of Divinity",
+                        "Desc": "Active party members within the Solar Isotoma field have their Plunging Attack DMG increased by 30%.",
                         "Icon": "UI_Talent_S_Albedo_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "太古の潮",
-                        "Desc": "<color style='color:#FFD780;'>誕生式 · 大地の潮</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Tide of Hadean",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Albedo_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "無垢なる土",
-                        "Desc": "陽華のエリア内にいるフィールド上のキャラクターが、結晶反応で生成されたシールド状態にある時、与えるダメージ+17%。",
+                        "Name": "Dust of Purification",
+                        "Desc": "Active party members within the Solar Isotoma field who are protected by a shield created by Crystallize have their DMG increased by 17%.",
                         "Icon": "UI_Talent_S_Albedo_04"
                     }
                 ]

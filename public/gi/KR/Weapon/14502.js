@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "이동 속도+10%. 필드에 있을 때 4초마다 원소 피해 보너스를 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  획득한다. 최대 중첩수: 4회. 캐릭터가 전투 불능이 되거나 교체될 때까지 지속된다"
+                    " "
                 ]
             }
         }

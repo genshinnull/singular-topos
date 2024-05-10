@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 不動流格闘術",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>強風が宿る強力な技で敵と格闘する。最大5段の連続攻撃を行い、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して砂撒脚を繰り出し、敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から強風の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。",
+                        "Name": "Normal Attack: Fudou Style Martial Arts",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 fisticuffs empowered by a mighty wind, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and performs a sweeping kick that deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the surging wind, Heizou plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.474%",
                                     "40.284%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.852%",
                                     "39.616%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "51.06%",
                                     "54.89%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "14.782%+16.261%+19.218%",
                                     "15.891%+17.48%+20.659%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "61.45%",
                                     "66.058%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack",
                                 "ParamLevelList": [
                                     "73.0%",
                                     "78.475%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "戮心拳",
-                        "Desc": "<color style='color:#FFD780;'>一回押し</color><br>疾風を駆使して戮心拳を前方に打ち出し、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>力を溜めて、より強力な一撃を繰り出す。溜めている間、戮心拳の威力をアップする「変格」効果を継続的に得る。元素スキルボタンを離した時、または力を溜め終わった時、前方に戮心拳を打ち出し、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>変格</color><br>次の戮心拳のダメージをアップさせる、最大4層まで。<br>「変格」効果を4層まで重ねると、「正論」効果が生み出され、次の戮心拳の与えるダメージがさらにアップし、影響範囲がより広くなる。<br><br><i>ただの力を込めた一撃にしか見えないが、犯人に罪を告白させ、悔い改めさせようという平蔵の思いが込められている。</i>",
+                        "Name": "Heartstopper Strike",
+                        "Desc": "<color style='color:#FFD780;'>Tap</color><br>Wields the swift winds to launch a Heartstopper Strike that deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Charges energy to unleash an even stronger blow. He will obtain the Declension effect while charging, which will increase the power of the Heartstopper Strike. When the skill button is released or the skill finishes charging, he will strike forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Declension</color><br>Increases the power of the next Heartstopper Strike. Max 4 stacks.<br>When you possess 4 Declension stacks, the Conviction effect will be produced, which will cause the next Heartstopper Strike to be even stronger and have a larger AoE.<br><br><i>This seemingly ordinary strike contains Heizou's desire for criminals to honestly confess and repent.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Heizo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "227.52%",
                                     "244.584%",
@@ -231,27 +231,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "変格によるダメージアップ",
+                                "Desc": "Declension DMG Bonus",
                                 "ParamLevelList": [
-                                    "56.88%/層",
-                                    "61.146%/層",
-                                    "65.412%/層",
-                                    "71.1%/層",
-                                    "75.366%/層",
-                                    "79.632%/層",
-                                    "85.32%/層",
-                                    "91.008%/層",
-                                    "96.696%/層",
-                                    "102.384%/層",
-                                    "108.072%/層",
-                                    "113.76%/層",
-                                    "120.87%/層",
-                                    "127.98%/層",
-                                    "135.09%/層"
+                                    "56.88%/stack",
+                                    "61.146%/stack",
+                                    "65.412%/stack",
+                                    "71.1%/stack",
+                                    "75.366%/stack",
+                                    "79.632%/stack",
+                                    "85.32%/stack",
+                                    "91.008%/stack",
+                                    "96.696%/stack",
+                                    "102.384%/stack",
+                                    "108.072%/stack",
+                                    "113.76%/stack",
+                                    "120.87%/stack",
+                                    "127.98%/stack",
+                                    "135.09%/stack"
                                 ]
                             },
                             {
-                                "Desc": "正論によるダメージアップ",
+                                "Desc": "Conviction DMG Bonus",
                                 "ParamLevelList": [
                                     "113.76%",
                                     "122.292%",
@@ -271,56 +271,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "変格継続時間",
+                                "Desc": "Declension Duration",
                                 "ParamLevelList": [
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒"
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "廻風蹴",
-                        "Desc": "空に跳ね上がり、不動流 · 真空弾を敵に蹴りつける。着弾時に爆発し、捕縛の風穴を生成する。近くの物体と敵を引き寄せ、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br>不動流 · 真空弾が<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>付着状態の敵に命中すると、敵に「廻風真眼」効果を与える。この効果はしばらくすると爆発して消え去るが、その際敵に付着していた元素の範囲ダメージを与える。<br>不動流 · 真空弾は最大4体の敵に「廻風真眼」効果を付与できる。また、1体の敵が同時に複数の元素による「廻風真眼」効果を受けることはない。<br><br><i>風元素を一ヶ所に集めて蹴り出す独特な技は、犯行がバレた犯人が逃げ出しても、その背中にしっかり命中する。</i>",
+                        "Name": "Windmuster Kick",
+                        "Desc": "Leaps into the air and uses the Fudou Style Vacuum Slugger and kicks his opponent. The Vacuum Slugger will explode upon hit and create an Arresting Windtunnel that pulls in nearby objects and opponents, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>When Vacuum Slugger hits opponents affected by <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, these opponents will be afflicted with Windmuster Iris. This Windmuster Iris will explode after a moment and dissipate, dealing AoE DMG of the corresponding aforementioned elemental type.<br>Vacuum Slugger can afflict a maximum of 4 opponents with the Windmuster Iris. A single opponent cannot be under the effect of Windmuster Irises of different elements at the same time.<br><br><i>A unique technique that gathers Anemo in one place before unleashing it all in one kick. Is always there in a pinch to land on some criminal's fleeing back.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Heizo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "不動流 · 真空弾ダメージ",
+                                "Desc": "Fudou Style Vacuum Slugger DMG",
                                 "ParamLevelList": [
                                     "314.688%",
                                     "338.29%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "廻風真眼ダメージ",
+                                "Desc": "Windmuster Iris DMG",
                                 "ParamLevelList": [
                                     "21.456%",
                                     "23.065%",
@@ -360,27 +360,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "反論稽古",
-                        "Desc": "鹿野院平蔵がフィールド上で拡散反応を起こした時、<color style='color:#FFD780;'>戮心拳</color>の「変格」効果を1層獲得する。この効果は0.1秒毎に1回のみ発動可能。",
+                        "Name": "Paradoxical Practice",
+                        "Desc": "When Shikanoin Heizou activates a Swirl reaction while on the field, he will gain 1 Declension stack for <color style='color:#FFD780;'>Heartstopper Strike</color>. This effect can be triggered once every 0.1s.",
                         "Icon": "UI_Talent_S_Heizo_05"
                     },
                     {
-                        "Name": "因由勘破",
-                        "Desc": "<color style='color:#FFD780;'>戮心拳</color>が敵に命中すると、チーム全員（鹿野院平蔵自身を除く）の元素熟知+80、継続時間10秒。",
+                        "Name": "Penetrative Reasoning",
+                        "Desc": "After Shikanoin Heizou's <color style='color:#FFD780;'>Heartstopper Strike</color> hits an opponent, increases all party members' (excluding Shikanoin Heizou) Elemental Mastery by 80 for 10s.",
                         "Icon": "UI_Talent_S_Heizo_06"
                     },
                     {
-                        "Name": "罪より前に",
-                        "Desc": "チーム内の自身のキャラクター全員がダッシュに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Pre-Existing Guilt",
+                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "通称少年事件簿",
-                        "Desc": "鹿野院平蔵が登場してから5秒間、通常攻撃の攻撃速度+15%、また<color style='color:#FFD780;'>戮心拳</color>の「変格」効果を1層獲得する。この効果は10秒毎に1回のみ発動可能。",
+                        "Name": "Named Juvenile Casebook",
+                        "Desc": "For 5s after Shikanoin Heizou takes the field, his Normal Attack SPD is increased by 15%. He also gains 1 Declension stack for <color style='color:#FFD780;'>Heartstopper Strike</color>. This effect can be triggered once every 10s.",
                         "Icon": "UI_Talent_S_Heizo_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "真相究明捜査集",
-                        "Desc": "<color style='color:#FFD780;'>廻風蹴</color>で生成した捕縛の風穴による引き寄せ効果が強化され、継続時間が延長され1秒になる。",
+                        "Name": "Investigative Collection",
+                        "Desc": "The pull effect of the Arresting Windtunnel created by <color style='color:#FFD780;'>Windmuster Kick</color> is enhanced, and its duration is increased to 1s.",
                         "Icon": "UI_Talent_S_Heizo_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "暗号隠語難問集",
-                        "Desc": "<color style='color:#FFD780;'>戮心拳</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Esoteric Puzzle Book",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Heartstopper Strike</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Heizo_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "荒唐無稽百物語",
-                        "Desc": "一回の<color style='color:#FFD780;'>廻風蹴</color>で発生した「廻風真眼」が初めて爆発する時、鹿野院平蔵自身の元素エネルギーを9回復する。その後、爆発するたびに追加で元素エネルギーを1.5回復する。<br>この方法により一回の<color style='color:#FFD780;'>廻風蹴</color>で回復できる元素エネルギーは、最大13.5まで。",
+                        "Name": "Tome of Lies",
+                        "Desc": "The first Windmuster Iris explosion in each <color style='color:#FFD780;'>Windmuster Kick</color> will regenerate 9 Elemental Energy for Shikanoin Heizou. Every subsequent explosion in that Windmuster Kick will each regenerate an additional 1.5 Energy for Heizou.<br>One <color style='color:#FFD780;'>Windmuster Kick</color> can regenerate a total of 13.5 Energy for Heizou in this manner.",
                         "Icon": "UI_Talent_S_Heizo_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "屏禁密室大図鑑",
-                        "Desc": "<color style='color:#FFD780;'>廻風蹴</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Secret Archive",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Windmuster Kick</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Heizo_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "奇想天外捕物帳",
-                        "Desc": "<color style='color:#FFD780;'>戮心拳</color>を発動する時、戮心拳の会心率が「変格」の層数ごとに4%アップする。「正論」効果が付与されている場合、戮心拳の会心ダメージは32%アップする。",
+                        "Name": "Curious Casefiles",
+                        "Desc": "Each Declension stack will increase the CRIT Rate of the <color style='color:#FFD780;'>Heartstopper Strike</color> unleashed by 4%. When Heizou possesses Conviction, this Heartstopper Strike's CRIT DMG is increased by 32%.",
                         "Icon": "UI_Talent_S_Heizo_04"
                     }
                 ]

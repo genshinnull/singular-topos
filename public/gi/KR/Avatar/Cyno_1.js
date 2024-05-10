@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 일곱 성인의 창술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하여 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Invoker's Spear",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "49.257%",
                                     "53.267%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.921%",
                                     "51.821%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "29.306%+29.306%",
                                     "31.692%+31.692%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "75.891%",
                                     "82.068%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "122.378%",
                                     "132.339%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "비밀스러운 의식 · 명계의 인도자",
-                        "Desc": "빠르게 돌진하여 경로상의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br>사이노가 원소폭발 「성스러운 의식 · 이리의 질주」의 길을 여는 사자 상태일 경우, <color style='color:#FFD780;'>명계 제사</color>로 전환하여 천둥의 힘을 발동해 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 주고, 길을 여는 사자의 지속 시간이 연장된다.<br><br><i>「너는 이 심판을 수락하거나 거부할 권리가 없어. 너와 나 모두… 이미 심판을 받고 있기 때문이지」</i>",
+                        "Name": "Secret Rite: Chasmic Soulfarer",
+                        "Desc": "Performs a swift thrust, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents along the path.<br><br>When Cyno is under the Pactsworn Pathclearer state triggered by Sacred Rite: Wolf's Swiftness, he will instead unleash a <color style='color:#FFD780;'>Mortuary Rite</color> that deals thunderous <color style='color:#FFACFF;'>AoE Electro DMG</color> and extends the duration of Pactsworn Pathclearer.<br><br><i>\"This judgment brooks no choice. There is no rejection or acceptance here... We have both long been bound up in this conviction.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Cyno_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "명계 제사 피해",
+                                "Desc": "Mortuary Rite DMG",
                                 "ParamLevelList": [
                                     "156.8%",
                                     "168.56%",
@@ -231,76 +231,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "길을 여는 사자 시간 연장",
+                                "Desc": "Pactsworn Pathclearer Duration Bonus",
                                 "ParamLevelList": [
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초"
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s"
                                 ]
                             },
                             {
-                                "Desc": "명계 제사 재사용 대기시간",
+                                "Desc": "Mortuary Rite CD",
                                 "ParamLevelList": [
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초",
-                                    "3.0초"
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "성스러운 의식 · 이리의 질주",
-                        "Desc": "신령을 소환하여 「길을 여는 사자」로 변신한다.<br><br><color style='color:#FFD780;'>길을 여는 사자</color><br>사이노의 일반 공격, 강공격과 낙하 공격이 주는 피해가 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#FFACFF;'>번개 원소 피해</color>로 전환된다.<br> · 사이노의 원소 마스터리 및 경직 저항력이 증가하고, 감전 반응 피해에 면역을 가지게 된다.<br><br>효과는 사이노의 퇴장과 함께 사라지며, 최대 18초 동안 지속된다.<br><br><i>고대 국가에서 전해져 내려온 비밀 의례는 대풍기관에게 있어 최후의 심판을 의미하기도 한다.</i><br><i>과거에나 지금에나, 폭풍우도 뱀도, 율령의 위엄을 흔들 수는 없다</i>",
+                        "Name": "Sacred Rite: Wolf's Swiftness",
+                        "Desc": "Calls upon a divine spirit to indwell him, morphing into the Pactsworn Pathclearer.<br><br><color style='color:#FFD780;'>Pactsworn Pathclearer</color><br>Cyno's Normal, Charged, and Plunging Attacks will be converted to <color style='color:#FFACFF;'>Electro DMG</color> that cannot be overridden.<br> · Cyno's Elemental Mastery and resistance to interruption will increase, and he gains immunity to Electro-Charged DMG.<br><br>This effect will be canceled when Cyno leaves the field and lasts a maximum of 18s.<br><br><i>The secret rituals passed down within the ancient nation are as a final judgment to the General Mahamatra.</i><br><i>Whether now or in the past, whether great storm or serpent, none shall shake the majesty of the law.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Cyno_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "78.283%",
                                     "84.655%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "82.469%",
                                     "89.181%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "104.634%",
                                     "113.15%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "51.694%+51.694%",
                                     "55.902%+55.902%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "130.845%",
                                     "141.495%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "101.05%",
                                     "109.275%",
@@ -420,27 +420,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -460,7 +460,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -480,67 +480,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "원소 마스터리 증가",
+                                "Desc": "Elemental Mastery Bonus",
                                 "ParamLevelList": [
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt",
-                                    "100.0pt"
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0"
                                 ]
                             },
                             {
-                                "Desc": "기본 지속 시간",
+                                "Desc": "Basic Duration",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -564,56 +564,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "낙하하는 깃털의 심판",
-                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 이리의 질주</color>의 길을 여는 사자 상태에서 사이노는 간헐적으로 「말로를 꿰뚫는 눈」 상태가 된다. 해당 상태에서 <color style='color:#FFD780;'>비밀스러운 의식 · 명계의 인도자</color> 발동 시 「판정」 효과를 발동해 이번 비밀스러운 의식 · 명계의 인도자가 주는 피해를 35% 증가시키고, 전방에 기근의 번개를 3줄기 발사하여 사이노 공격력의 100%에 해당하는 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>기근의 번개로 주는 피해는 원소전투 스킬의 피해로 간주한다",
+                        "Name": "Featherfall Judgment",
+                        "Desc": "When Cyno is in the Pactsworn Pathclearer state activated by <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, Cyno will enter the Endseer stance at intervals. If he activates <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color> while affected by this stance, he will activate the Judication effect, increasing the DMG of this Secret Rite: Chasmic Soulfarer by 35%, and firing off 3 Duststalker Bolts that deal 100% of Cyno's ATK as <color style='color:#FFACFF;'>Electro DMG.</color><br>Duststalker Bolt DMG is considered Elemental Skill DMG.",
                         "Icon": "UI_Talent_S_Cyno_05"
                     },
                     {
-                        "Name": "아홉 개 활의 통치자",
-                        "Desc": "사이노의 원소 마스터리에 기반하여 자신의 아래 공격의 피해량이 증가한다.<br> · 길을 여는 사자 상태에서의 일반 공격: 원소 마스터리의 150%<br> · 고유 특성 「낙하하는 깃털의 심판」의 기근의 번개: 원소 마스터리의 250%",
+                        "Name": "Authority Over the Nine Bows",
+                        "Desc": "Cyno's DMG values will be increased based on his Elemental Mastery as follows:<br> · Pactsworn Pathclearer's Normal Attack DMG is increased by 150% of his Elemental Mastery.<br> · Duststalker Bolt DMG from his Passive Talent Featherfall Judgment is increased by 250% of his Elemental Mastery.",
                         "Icon": "UI_Talent_S_Cyno_06"
                     },
                     {
-                        "Name": "침묵의 은혜",
-                        "Desc": "수메르에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다",
+                        "Name": "The Gift of Silence",
+                        "Desc": "Gains 25% more rewards when dispatched on a Sumeru Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Cyno_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "법례 · 굽어보는 어둠",
-                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 이리의 질주</color> 발동 후 사이노의 일반 공격의 공격 속도가 20% 증가한다. 지속 시간: 10초. <color style='color:#FFD780;'>비밀스러운 의식 · 명계의 인도자</color> 발동 시, 고유 특성 「낙하하는 깃털의 심판」의 「판정」 효과를 발동할 경우 해당 효과의 지속 시간이 갱신된다.<br>고유 특성 「낙하하는 깃털의 심판」을 해금해야 한다",
+                        "Name": "Ordinance: Unceasing Vigil",
+                        "Desc": "After using <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, Cyno's Normal Attack SPD will be increased by 20% for 10s. If the Judication effect of his Passive Talent Featherfall Judgment is triggered during <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color>, the duration of this increase will be refreshed.<br>You need to unlock the Passive Talent \"Featherfall Judgment.\"",
                         "Icon": "UI_Talent_S_Cyno_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "의례 · 귀혼 인도",
-                        "Desc": "사이노의 일반 공격이 적에게 명중하면 <color style='color:#FFACFF;'>번개 원소 피해</color> 보너스가 10% 증가한다. 지속 시간: 4초. 해당 효과는 0.1초마다 최대 1회 발동된다. 최대 중첩수: 5회",
+                        "Name": "Ceremony: Homecoming of Spirits",
+                        "Desc": "When Cyno's Normal Attacks hit opponents, his <color style='color:#FFACFF;'>Electro DMG Bonus</color> will increase by 10% for 4s. This effect can be triggered once every 0.1s. Max 5 stacks.",
                         "Icon": "UI_Talent_S_Cyno_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "율례 · 징벌 집행",
-                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 이리의 질주</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Precept: Lawful Enforcer",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Cyno_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "순례 · 금지령 집행",
-                        "Desc": "사이노가 <color style='color:#FFD780;'>성스러운 의식 · 이리의 질주</color>의 길을 여는 사자 상태일 때 감전, 초전도, 과부하, 활성, 촉진, 만개, 번개 원소 확산 반응을 발동하면, 근처에 있는 파티 내 모든 캐릭터(사이노 자신 제외)가 원소 에너지를 3pt 회복한다.<br>해당 효과는 1회의 <color style='color:#FFD780;'>성스러운 의식 · 이리의 질주</color>에서 최대 5회 발동한다",
+                        "Name": "Austerity: Forbidding Guard",
+                        "Desc": "When Cyno is in the Pactsworn Pathclearer state triggered by <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, after he triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl reaction, he will restore 3 Elemental Energy for all nearby party members (except himself.)<br>This effect can occur 5 times within one use of <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>.",
                         "Icon": "UI_Talent_S_Cyno_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "명례(冥禮) · 과거의 별빛",
-                        "Desc": "<color style='color:#FFD780;'>비밀스러운 의식 · 명계의 인도자</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Funerary Rite: The Passing of Starlight",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Cyno_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "범례 · 공정한 판정",
-                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 이리의 질주</color> 또는 고유 특성 「낙하하는 깃털의 심판」의 「판정」 발동 후, 사이노는 「이리의 번제」 효과를 4스택 획득한다. 사이노의 일반 공격이 적에게 명중 시, 1스택의 「이리의 번제」 효과를 소모해 기근의 번개 1줄기를 발사한다.<br>「이리의 번제」 지속 시간: 8초, 최대 중첩수: 8스택. 성스러운 의식 · 이리의 질주의 길을 여는 사자 상태가 끝나면 사라진다.<br>해당 방식으로 0.4초마다 최대 1줄기의 기근의 번개를 발사할 수 있다.<br>고유 특성 「낙하하는 깃털의 심판」을 해금해야 한다",
+                        "Name": "Raiment: Just Scales",
+                        "Desc": "After using <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color> or triggering the Judication effect of the Passive Talent \"Featherfall Judgment,\" Cyno will gain 4 stacks of the \"Day of the Jackal\" effect. When he hits opponents with Normal Attacks, he will consume 1 stack of \"Day of the Jackal\" to fire off one Duststalker Bolt.<br>\"Day of the Jackal\" lasts for 8s. Max 8 stacks. It will be canceled once Pactsworn Pathclearer ends.<br>A maximum of 1 Duststalker Bolt can be unleashed this way every 0.4s.<br>You must first unlock the Passive Talent \"Featherfall Judgment.\"",
                         "Icon": "UI_Talent_S_Cyno_04"
                     }
                 ]

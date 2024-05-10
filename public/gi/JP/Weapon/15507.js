@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素スキルと元素爆発が与えるダメージ+ <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 。通常攻撃、重撃、元素スキル、または元素爆発が敵に命中すると、12秒間継続する「白夜極星」効果を1層獲得する。「白夜極星」を1/2/3/4層有する時、キャラクターの攻撃力+ <color style='color:#99FFFFFF'>10/20/30/48%</color> / <color style='color:#99FFFFFF'>12.5/25/37.5/60%</color> / <color style='color:#99FFFFFF'>15/30/45/72%</color> / <color style='color:#99FFFFFF'>17.5/35/52.5/84%</color> / <color style='color:#99FFFFFF'>20/40/60/96%</color> 。通常攻撃、重撃、元素スキル、元素爆発による「白夜極星」効果はそれぞれ独立してカウントされる。"
+                    " "
                 ]
             }
         }

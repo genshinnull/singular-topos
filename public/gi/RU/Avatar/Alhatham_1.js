@@ -49,14 +49,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Абдуктивная аргументация",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Abductive Reasoning",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "49.526%",
                                     "53.557%",
@@ -76,7 +76,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "50.749%",
                                     "54.88%",
@@ -96,7 +96,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "34.179%+34.179%",
                                     "36.961%+36.961%",
@@ -116,7 +116,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "66.768%",
                                     "72.202%",
@@ -136,7 +136,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "83.851%",
                                     "90.676%",
@@ -156,7 +156,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "55.255%+55.255%",
                                     "59.752%+59.752%",
@@ -176,27 +176,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -216,7 +216,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -238,183 +238,183 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Универсалия: Совершенствование формы",
-                        "Desc": "Совершает рывок, по окончании которого наносит противникам поблизости <color style='color:#99FF88;'>Дендро урон</color> и создаёт Зеркало света.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания, в котором можно выбрать направление рывка аль-Хайтама.<br><br><color style='color:#FFD780;'>Зеркало света</color><br>При активации навыка аль-Хайтам создаёт 1 Зеркало света. Если в данный момент Зеркал света нет, он создаст 1 дополнительное Зеркало света. Зеркала света обладают следующими свойствами:<br> ·  Когда существуют Зеркала света, обычные атаки, заряженные атаки и атаки в падении аль-Хайтама конвертируются в <color style='color:#99FF88;'>Дендро урон</color>, который не может быть отменён другими инфузиями.<br> ·  Если такие атаки попадают по противнику, то Зеркала света выполняют Проекционный удар, наносящий <color style='color:#99FF88;'>Дендро урон по площади</color>, размер которого зависит от количества существующих Зеркал света.<br> ·  Одновременно может существовать до 3 Зеркал света.<br> ·  Со временем Зеркала света по очереди исчезают. Все зеркала исчезнут, если аль-Хайтам покинет поле боя.<br><br><i>«Истина по своей природе существует среди неопределённости, и даже величайшие умы не застрахованы от ошибок».</i>",
+                        "Name": "Universality: An Elaboration on Form",
+                        "Desc": "Rushes forward, dealing <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents when the rush ends, causing a Chisel-Light Mirror to form.<br>Holding this skill will cause it to behave differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode to adjust the direction of Alhaitham's rush attack.<br><br><color style='color:#FFD780;'>Chisel-Light Mirror</color><br>When this skill is unleashed, Alhaitham will generate 1 Chisel-Light Mirror. If there are no Mirrors at this time, he will generate 1 additional Mirror. Chisel-Light Mirrors will have the following properties:<br> · When he possesses Chisel-Light Mirrors, Alhaitham's Normal, Charged, and Plunging Attacks will be converted to <color style='color:#99FF88;'>Dendro DMG</color>. This cannot be overridden.<br> · When attacks of the aforementioned kind hit opponents, the Chisel-Light Mirrors will unleash a Projection Attack that deals <color style='color:#99FF88;'>AoE Dendro DMG</color> based on the number of Mirrors on the field.<br> · A total of 3 Chisel-Light Mirrors can exist at once.<br> · The Chisel-Light Mirrors will disappear one after the other over time, and will all disappear when Alhaitham leaves the field.<br><br><i>\"Truth inherently exists amidst uncertainty. Even the greatest of scholars are not immune to error.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Alhatham_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон рывка",
+                                "Desc": "Rush Attack DMG",
                                 "ParamLevelList": [
-                                    "193.6% силы атаки + 154.88% мастерства стихий",
-                                    "208.12% силы атаки + 166.496% мастерства стихий",
-                                    "222.64% силы атаки + 178.112% мастерства стихий",
-                                    "242.0% силы атаки + 193.6% мастерства стихий",
-                                    "256.52% силы атаки + 205.216% мастерства стихий",
-                                    "271.04% силы атаки + 216.832% мастерства стихий",
-                                    "290.4% силы атаки + 232.32% мастерства стихий",
-                                    "309.76% силы атаки + 247.808% мастерства стихий",
-                                    "329.12% силы атаки + 263.296% мастерства стихий",
-                                    "348.48% силы атаки + 278.784% мастерства стихий",
-                                    "367.84% силы атаки + 294.272% мастерства стихий",
-                                    "387.2% силы атаки + 309.76% мастерства стихий",
-                                    "411.4% силы атаки + 329.12% мастерства стихий",
-                                    "435.6% силы атаки + 348.48% мастерства стихий",
-                                    "459.8% силы атаки + 367.84% мастерства стихий"
+                                    "193.6% ATK+154.88% Elemental Mastery",
+                                    "208.12% ATK+166.496% Elemental Mastery",
+                                    "222.64% ATK+178.112% Elemental Mastery",
+                                    "242.0% ATK+193.6% Elemental Mastery",
+                                    "256.52% ATK+205.216% Elemental Mastery",
+                                    "271.04% ATK+216.832% Elemental Mastery",
+                                    "290.4% ATK+232.32% Elemental Mastery",
+                                    "309.76% ATK+247.808% Elemental Mastery",
+                                    "329.12% ATK+263.296% Elemental Mastery",
+                                    "348.48% ATK+278.784% Elemental Mastery",
+                                    "367.84% ATK+294.272% Elemental Mastery",
+                                    "387.2% ATK+309.76% Elemental Mastery",
+                                    "411.4% ATK+329.12% Elemental Mastery",
+                                    "435.6% ATK+348.48% Elemental Mastery",
+                                    "459.8% ATK+367.84% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "Интервал Проекционного удара",
+                                "Desc": "Projection Attack Interval",
                                 "ParamLevelList": [
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек.",
-                                    "1.6 сек."
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s",
+                                    "1.6s"
                                 ]
                             },
                             {
-                                "Desc": "Урон Проекционного удара 1 Зеркала",
+                                "Desc": "1-Mirror Projection Attack DMG",
                                 "ParamLevelList": [
-                                    "67.2% силы атаки + 134.4% мастерства стихий",
-                                    "72.24% силы атаки + 144.48% мастерства стихий",
-                                    "77.28% силы атаки + 154.56% мастерства стихий",
-                                    "84.0% силы атаки + 168.0% мастерства стихий",
-                                    "89.04% силы атаки + 178.08% мастерства стихий",
-                                    "94.08% силы атаки + 188.16% мастерства стихий",
-                                    "100.8% силы атаки + 201.6% мастерства стихий",
-                                    "107.52% силы атаки + 215.04% мастерства стихий",
-                                    "114.24% силы атаки + 228.48% мастерства стихий",
-                                    "120.96% силы атаки + 241.92% мастерства стихий",
-                                    "127.68% силы атаки + 255.36% мастерства стихий",
-                                    "134.4% силы атаки + 268.8% мастерства стихий",
-                                    "142.8% силы атаки + 285.6% мастерства стихий",
-                                    "151.2% силы атаки + 302.4% мастерства стихий",
-                                    "159.6% силы атаки + 319.2% мастерства стихий"
+                                    "67.2% ATK+134.4% Elemental Mastery",
+                                    "72.24% ATK+144.48% Elemental Mastery",
+                                    "77.28% ATK+154.56% Elemental Mastery",
+                                    "84.0% ATK+168.0% Elemental Mastery",
+                                    "89.04% ATK+178.08% Elemental Mastery",
+                                    "94.08% ATK+188.16% Elemental Mastery",
+                                    "100.8% ATK+201.6% Elemental Mastery",
+                                    "107.52% ATK+215.04% Elemental Mastery",
+                                    "114.24% ATK+228.48% Elemental Mastery",
+                                    "120.96% ATK+241.92% Elemental Mastery",
+                                    "127.68% ATK+255.36% Elemental Mastery",
+                                    "134.4% ATK+268.8% Elemental Mastery",
+                                    "142.8% ATK+285.6% Elemental Mastery",
+                                    "151.2% ATK+302.4% Elemental Mastery",
+                                    "159.6% ATK+319.2% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "Урон Проекционного удара 2 Зеркал",
+                                "Desc": "2-Mirror Projection Attack DMG",
                                 "ParamLevelList": [
-                                    "(67.2% силы атаки + 134.4% мастерства стихий) ×2",
-                                    "(72.24% силы атаки + 144.48% мастерства стихий) ×2",
-                                    "(77.28% силы атаки + 154.56% мастерства стихий) ×2",
-                                    "(84.0% силы атаки + 168.0% мастерства стихий) ×2",
-                                    "(89.04% силы атаки + 178.08% мастерства стихий) ×2",
-                                    "(94.08% силы атаки + 188.16% мастерства стихий) ×2",
-                                    "(100.8% силы атаки + 201.6% мастерства стихий) ×2",
-                                    "(107.52% силы атаки + 215.04% мастерства стихий) ×2",
-                                    "(114.24% силы атаки + 228.48% мастерства стихий) ×2",
-                                    "(120.96% силы атаки + 241.92% мастерства стихий) ×2",
-                                    "(127.68% силы атаки + 255.36% мастерства стихий) ×2",
-                                    "(134.4% силы атаки + 268.8% мастерства стихий) ×2",
-                                    "(142.8% силы атаки + 285.6% мастерства стихий) ×2",
-                                    "(151.2% силы атаки + 302.4% мастерства стихий) ×2",
-                                    "(159.6% силы атаки + 319.2% мастерства стихий) ×2"
+                                    "(67.2% ATK+134.4% Elemental Mastery)×2",
+                                    "(72.24% ATK+144.48% Elemental Mastery)×2",
+                                    "(77.28% ATK+154.56% Elemental Mastery)×2",
+                                    "(84.0% ATK+168.0% Elemental Mastery)×2",
+                                    "(89.04% ATK+178.08% Elemental Mastery)×2",
+                                    "(94.08% ATK+188.16% Elemental Mastery)×2",
+                                    "(100.8% ATK+201.6% Elemental Mastery)×2",
+                                    "(107.52% ATK+215.04% Elemental Mastery)×2",
+                                    "(114.24% ATK+228.48% Elemental Mastery)×2",
+                                    "(120.96% ATK+241.92% Elemental Mastery)×2",
+                                    "(127.68% ATK+255.36% Elemental Mastery)×2",
+                                    "(134.4% ATK+268.8% Elemental Mastery)×2",
+                                    "(142.8% ATK+285.6% Elemental Mastery)×2",
+                                    "(151.2% ATK+302.4% Elemental Mastery)×2",
+                                    "(159.6% ATK+319.2% Elemental Mastery)×2"
                                 ]
                             },
                             {
-                                "Desc": "Урон Проекционного удара 3 Зеркал",
+                                "Desc": "3-Mirror Projection Attack DMG",
                                 "ParamLevelList": [
-                                    "(67.2% силы атаки + 134.4% мастерства стихий) ×3",
-                                    "(72.24% силы атаки + 144.48% мастерства стихий) ×3",
-                                    "(77.28% силы атаки + 154.56% мастерства стихий) ×3",
-                                    "(84.0% силы атаки + 168.0% мастерства стихий) ×3",
-                                    "(89.04% силы атаки + 178.08% мастерства стихий) ×3",
-                                    "(94.08% силы атаки + 188.16% мастерства стихий) ×3",
-                                    "(100.8% силы атаки + 201.6% мастерства стихий) ×3",
-                                    "(107.52% силы атаки + 215.04% мастерства стихий) ×3",
-                                    "(114.24% силы атаки + 228.48% мастерства стихий) ×3",
-                                    "(120.96% силы атаки + 241.92% мастерства стихий) ×3",
-                                    "(127.68% силы атаки + 255.36% мастерства стихий) ×3",
-                                    "(134.4% силы атаки + 268.8% мастерства стихий) ×3",
-                                    "(142.8% силы атаки + 285.6% мастерства стихий) ×3",
-                                    "(151.2% силы атаки + 302.4% мастерства стихий) ×3",
-                                    "(159.6% силы атаки + 319.2% мастерства стихий) ×3"
+                                    "(67.2% ATK+134.4% Elemental Mastery)×3",
+                                    "(72.24% ATK+144.48% Elemental Mastery)×3",
+                                    "(77.28% ATK+154.56% Elemental Mastery)×3",
+                                    "(84.0% ATK+168.0% Elemental Mastery)×3",
+                                    "(89.04% ATK+178.08% Elemental Mastery)×3",
+                                    "(94.08% ATK+188.16% Elemental Mastery)×3",
+                                    "(100.8% ATK+201.6% Elemental Mastery)×3",
+                                    "(107.52% ATK+215.04% Elemental Mastery)×3",
+                                    "(114.24% ATK+228.48% Elemental Mastery)×3",
+                                    "(120.96% ATK+241.92% Elemental Mastery)×3",
+                                    "(127.68% ATK+255.36% Elemental Mastery)×3",
+                                    "(134.4% ATK+268.8% Elemental Mastery)×3",
+                                    "(142.8% ATK+285.6% Elemental Mastery)×3",
+                                    "(151.2% ATK+302.4% Elemental Mastery)×3",
+                                    "(159.6% ATK+319.2% Elemental Mastery)×3"
                                 ]
                             },
                             {
-                                "Desc": "Интервал исчезновения Зеркал света",
+                                "Desc": "Chisel-Light Mirror Removal Interval",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Особое поле: Взаимосвязь феноменов",
-                        "Desc": "Создаёт Особое связующее поле и наносит многократный <color style='color:#99FF88;'>Дендро урон по площади</color>.<br>Если во время активации навыка существуют Зеркала света, все зеркала израсходуются, увеличивая количество раз нанесения урона.<br>Через 2 сек. после активации этого навыка, если израсходованных зеркал 0/1/2/3, создаётся 3/2/1/0 новых Зеркал света соответственно.<br><br><i>«Учёный, который стремится к мудрости, должен быть готов видеть в каждом прочтённом слове врага. Только так можно избавиться от предрассудков».</i>",
+                        "Name": "Particular Field: Fetters of Phenomena",
+                        "Desc": "Creates a Particular Binding Field and deals multiple instances of <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br>If Chisel-Light Mirrors exist when this ability is unleashed, all such Mirrors will be consumed and increase the number of DMG instances dealt.<br>2s after this ability is unleashed, if 0/1/2/3 Mirrors were consumed, Alhaitham will generate 3/2/1/0 new Mirrors in turn.<br><br><i>\"If a researcher makes wisdom their goal, then they should be prepared to make an enemy of every word they read. Only then can they avoid bias.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Alhatham_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Однократный урон",
+                                "Desc": "Single-Instance DMG",
                                 "ParamLevelList": [
-                                    "121.6% силы атаки + 97.28% мастерства стихий",
-                                    "130.72% силы атаки + 104.576% мастерства стихий",
-                                    "139.84% силы атаки + 111.872% мастерства стихий",
-                                    "152.0% силы атаки + 121.6% мастерства стихий",
-                                    "161.12% силы атаки + 128.896% мастерства стихий",
-                                    "170.24% силы атаки + 136.192% мастерства стихий",
-                                    "182.4% силы атаки + 145.92% мастерства стихий",
-                                    "194.56% силы атаки + 155.648% мастерства стихий",
-                                    "206.72% силы атаки + 165.376% мастерства стихий",
-                                    "218.88% силы атаки + 175.104% мастерства стихий",
-                                    "231.04% силы атаки + 184.832% мастерства стихий",
-                                    "243.2% силы атаки + 194.56% мастерства стихий",
-                                    "258.4% силы атаки + 206.72% мастерства стихий",
-                                    "273.6% силы атаки + 218.88% мастерства стихий",
-                                    "288.8% силы атаки + 231.04% мастерства стихий"
+                                    "121.6% ATK+97.28% Elemental Mastery",
+                                    "130.72% ATK+104.576% Elemental Mastery",
+                                    "139.84% ATK+111.872% Elemental Mastery",
+                                    "152.0% ATK+121.6% Elemental Mastery",
+                                    "161.12% ATK+128.896% Elemental Mastery",
+                                    "170.24% ATK+136.192% Elemental Mastery",
+                                    "182.4% ATK+145.92% Elemental Mastery",
+                                    "194.56% ATK+155.648% Elemental Mastery",
+                                    "206.72% ATK+165.376% Elemental Mastery",
+                                    "218.88% ATK+175.104% Elemental Mastery",
+                                    "231.04% ATK+184.832% Elemental Mastery",
+                                    "243.2% ATK+194.56% Elemental Mastery",
+                                    "258.4% ATK+206.72% Elemental Mastery",
+                                    "273.6% ATK+218.88% Elemental Mastery",
+                                    "288.8% ATK+231.04% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "Базовое количество атак",
+                                "Desc": "Basic Attack Instances",
                                 "ParamLevelList": [
                                     "4.0",
                                     "4.0",
@@ -434,7 +434,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Количество атак 1 Зеркала света",
+                                "Desc": "1-Mirror Attack Instances",
                                 "ParamLevelList": [
                                     "6.0",
                                     "6.0",
@@ -454,7 +454,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Количество атак 2 Зеркал света",
+                                "Desc": "2-Mirror Attack Instances",
                                 "ParamLevelList": [
                                     "8.0",
                                     "8.0",
@@ -474,7 +474,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Количество атак 3 Зеркал света",
+                                "Desc": "3-Mirror Attack Instances",
                                 "ParamLevelList": [
                                     "10.0",
                                     "10.0",
@@ -494,27 +494,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -538,56 +538,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Коррекция по четырём причинам",
-                        "Desc": "Заряженные атаки или атаки в падении аль-Хайтама при попадании создают 1 Зеркало света. Этот эффект может возникнуть один раз в 12 сек.",
+                        "Name": "Four-Causal Correction",
+                        "Desc": "When Alhaitham's Charged or Plunging Attacks hit opponents, they will generate 1 Chisel-Light Mirror. This effect can be triggered once every 12s.",
                         "Icon": "UI_Talent_S_Alhatham_05"
                     },
                     {
-                        "Name": "Раскрытие тайн",
-                        "Desc": "Каждая единица мастерства стихий аль-Хайтама увеличивает урон его Проекционного удара и навыка <color style='color:#FFD780;'>Особое поле: Взаимосвязь феноменов</color> на 0,1%.<br>Бонус урона этих навыков, полученный таким образом, не может превышать 100%.",
+                        "Name": "Mysteries Laid Bare",
+                        "Desc": "Each point of Alhaitham's Elemental Mastery will increase the DMG dealt by Projection Attacks and <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> by 0.1%.<br>The DMG of both aforementioned abilities can be increased by a maximum of 100% this way.",
                         "Icon": "UI_Talent_S_Alhatham_06"
                     },
                     {
-                        "Name": "Закон редуктивной переопределённости",
-                        "Desc": "При создании материалов возвышения оружия имеет 10% шанс создать дополнительный предмет.",
+                        "Name": "Law of Reductive Overdetermination",
+                        "Desc": "When Alhaitham crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_S_Alhatham_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Интуиция",
-                        "Desc": "Когда Проекционный удар попадает по противнику, откат навыка <color style='color:#FFD780;'>Универсалия: Совершенствование формы</color> уменьшается на 1,2 сек. Эффект активируется не чаще одного раза в 1 сек.",
+                        "Name": "Intuition",
+                        "Desc": "When a Projection Attack hits an opponent, <color style='color:#FFD780;'>Universality: An Elaboration on Form</color>'s CD is decreased by 1.2s. This effect can be triggered once every 1s.",
                         "Icon": "UI_Talent_S_Alhatham_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Полемика",
-                        "Desc": "Когда аль-Хайтам создаёт Зеркало света, его мастерство стихий повышается на 50 ед. на 8 сек. Эффект может складываться до 4 раз. Длительность каждого уровня рассчитывается отдельно. Эффект срабатывает, даже если достигнуто максимальное количество Зеркал света.",
+                        "Name": "Debate",
+                        "Desc": "When Alhaitham generates a Chisel-Light Mirror, his Elemental Mastery will be increased by 50 for 8 seconds, max 4 stacks. Each stack's duration is counted independently. This effect can be triggered even when the maximum number of Chisel-Light Mirrors has been reached.",
                         "Icon": "UI_Talent_S_Alhatham_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Отрицание",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Универсалия: Совершенствование формы</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Negation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Universality: An Elaboration on Form</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Alhatham_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Толкование",
-                        "Desc": "Во время применения навыка <color style='color:#FFD780;'>Особое поле: Взаимосвязь феноменов</color> в зависимости от количества израсходованных и созданных в этот раз Зеркал света активируются следующие эффекты:<br> ·  Каждое израсходованное Зеркало света повышает мастерство стихий остальных членов отряда поблизости на 30 ед. на 15 сек.<br> ·  Каждое созданное Зеркало света даёт аль-Хайтаму 10% <color style='color:#99FF88;'>бонус Дендро урона</color> на 15 сек.<br><br>Существующие эффекты, описанные выше, будут сняты, если во время их действия повторно активировать Особое поле: Взаимосвязь феноменов.",
+                        "Name": "Elucidation",
+                        "Desc": "When <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> is unleashed, the following effects will become active based on the number of Chisel-Light Mirrors consumed and created this time around:<br> · Each Mirror consumed will increase the Elemental Mastery of all other nearby party members by 30 for 15s.<br> · Each Mirror generated will grant Alhaitham a 10% <color style='color:#99FF88;'>Dendro DMG Bonus</color> for 15s.<br><br>The pre-existing duration of the aforementioned effects will be cleared if you use Particular Field: Fetters of Phenomena again while they are in effect.",
                         "Icon": "UI_Talent_S_Alhatham_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Проницательность",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Особое поле: Взаимосвязь феноменов</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Sagacity",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Alhatham_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Структурирование",
-                        "Desc": "Аль-Хайтам получает следующие эффекты:<br> ·  Через 2 сек. после применения навыка <color style='color:#FFD780;'>Особое поле: Взаимосвязь феноменов</color> вне зависимости от числа израсходованных Зеркал света создаётся 3 Зеркала света.<br> ·  Если аль-Хайтам создаёт Зеркала света, когда достигнуто их максимальное количество, его шанс крит. попадания повысится на 10%, а крит. урон - на 70% на 6 сек. Если эффект во время его исходного действия активируется повторно, его остающаяся длительность увеличится на 6 сек.",
+                        "Name": "Structuration",
+                        "Desc": "Alhaitham gains the following effects:<br> ·  2 seconds after <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> is unleashed, he will generate 3 Chisel-Light Mirrors regardless of the number of mirrors consumed.<br> ·  If Alhaitham generates Chisel-Light Mirrors when their numbers have already maxed out, his CRIT Rate and CRIT DMG will increase by 10% and 70% respectively for 6s. If this effect is triggered again during its initial duration, the duration remaining will be increased by 6s.",
                         "Icon": "UI_Talent_S_Alhatham_04"
                     }
                 ]

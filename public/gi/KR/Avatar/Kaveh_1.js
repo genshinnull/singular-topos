@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 회전 측량",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>「메흐락」으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속적으로 소모해 빠른 속도로 연속 베기를 한다.<br>강공격 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Schematic Setup",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Uses Mehrak to perform up to 4 consecutive attacks.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "76.186%",
                                     "82.387%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "69.639%",
                                     "75.307%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "84.261%",
                                     "91.119%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "102.688%",
                                     "111.047%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "53.148%",
                                     "57.474%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "96.148%",
                                     "103.974%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "기예 발휘",
-                        "Desc": "「메흐락」의 측량 에너지를 공격에 사용한다. 방사형 스캔을 통해 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다. 또한 스캔 범위 내의 모든 풀 원핵을 즉시 폭발시킨다.<br><br><i>고대 과학을 기반으로 개조해 만든 「메흐락」에는 측량이 아닌 다른 기능이 숨어있을지도 모른다…</i>",
+                        "Name": "Artistic Ingenuity",
+                        "Desc": "Uses Mehrak's mapping ability for offensive purposes, initiating a radial scan that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>. It will also scan all Dendro Cores in its AoE and cause them to immediately burst.<br><br><i>Mehrak was created through the modification of ancient technology and may have some other functions apart from mapping work...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Kaveh_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "하늘 채색",
-                        "Desc": "「메흐락」의 힘을 완전히 해방하여 정육면체 모양의 측량 공간을 생성해 공간 안의 적에게 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 주고 범위 내의 모든 풀 원핵을 즉시 폭발시킨다. 또한 일정 시간 동안 카베의 전투력이 강화된다:<br> · 카베의 일반 공격, 강공격, 낙하 공격의 공격 범위가 증가하고 공격 피해가 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#99FF88;'>풀 원소 피해</color>로 전환된다.<br> · 파티 내 자신의 캐릭터가 개화 반응으로 생성한 풀 원핵 폭발로 주는 피해가 증가한다.<br> · 카베의 경직 저항력이 증가한다.<br>해당 효과는 카베가 퇴장하면 사라진다.<br><br><i>「모든 건축 양식은 건축가의 독특한 세계관을 담고 있다는 점에서, 건축은 인간의 응축된 기억이라고 할 수 있다」</i>",
+                        "Name": "Painted Dome",
+                        "Desc": "Completely unleashes Mehrak's energy and creates a cubic scanned space, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color> to all opponents within it, causing all Dendro Cores in its AoE to immediately burst, and granting Kaveh the following enhanced combat abilities for a specific duration:<br> · Increases Kaveh's Normal, Charged, and Plunging Attack AoE, and converts his attack DMG to <color style='color:#99FF88;'>Dendro DMG</color> that cannot be overridden.<br> · All Dendro Cores created by all your own party members through Bloom reactions will deal additional DMG when they burst.<br> · Increases Kaveh's resistance to interruption.<br>These effects will be canceled once Kaveh leaves the field.<br><br><i>\"Every building style includes the architect's unique worldview, and from this angle, one can say that the buildings themselves are coalescences of human memories.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Kaveh_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "풀 원핵 폭발 피해 보너스",
+                                "Desc": "Dendro Core Burst DMG Bonus",
                                 "ParamLevelList": [
                                     "27.488%",
                                     "29.55%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "건축가의 책임",
-                        "Desc": "풀 원핵이 주는 피해가(발화, 만개 포함) 카베에게 명중 시, 카베는 자신의 원소 마스터리 300%에 해당하는 HP를 회복한다. 해당 효과는 0.5초마다 최대 1회 발동된다",
+                        "Name": "An Architect's Undertaking",
+                        "Desc": "When DMG dealt by a Dendro Core (including DMG from Burgeon and Hyperbloom) hits Kaveh, Kaveh will regain HP equal to 300% of his Elemental Mastery. This effect can be triggered once every 0.5s.",
                         "Icon": "UI_Talent_S_Kaveh_05"
                     },
                     {
-                        "Name": "공예가의 기발함",
-                        "Desc": "<color style='color:#FFD780;'>하늘 채색</color> 지속 시간 동안 카베의 일반 공격, 강공격 또는 낙하 공격이 적에게 명중한 후 원소 마스터리가 25pt 증가한다. 해당 효과는 0.1초마다 최대 1회 발동되며, 최대 4스택 중첩된다.<br>하늘 채색 효과 종료 시 해당 효과는 사라진다",
+                        "Name": "A Craftsman's Curious Conceptions",
+                        "Desc": "During <color style='color:#FFD780;'>Painted Dome</color>, after Kaveh's Normal, Charged, or Plunging Attacks hit opponents, his Elemental Mastery will increase by 25. This effect can be triggered once every 0.1s. Max 4 stacks.<br>This effect will be canceled when Painted Dome's effects end.",
                         "Icon": "UI_Talent_S_Kaveh_06"
                     },
                     {
-                        "Name": "예산의 마술사",
-                        "Desc": "경관, 건축, 정원 유형의 장식 제작 시 100%의 확률로 일부 재료를 반환한다",
+                        "Name": "The Art of Budgeting",
+                        "Desc": "When Kaveh crafts Landscape, Building, and Courtyard-type Furnishings, he has a 100% chance to refund a portion of the materials used.",
                         "Icon": "UI_Talent_S_Yoimiya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "이완의 문",
-                        "Desc": "<color style='color:#FFD780;'>기예 발휘</color> 발동 후 3초 동안 카베의 <color style='color:#99FF88;'>풀 원소 내성</color>이 50% 증가하고 받는 치유 보너스가 25% 증가한다",
+                        "Name": "Sublime Salutations",
+                        "Desc": "Within 3s after using <color style='color:#FFD780;'>Artistic Ingenuity</color>, Kaveh's <color style='color:#99FF88;'>Dendro RES</color> and Incoming Healing Bonus will be increased by 50% and 25% respectively.",
                         "Icon": "UI_Talent_S_Kaveh_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "카라반사라의 길",
-                        "Desc": "<color style='color:#FFD780;'>하늘 채색</color> 지속 시간 동안 카베의 일반 공격의 공격 속도가 15% 증가한다",
+                        "Name": "Grace of Royal Roads",
+                        "Desc": "Kaveh's Normal Attack SPD increases by 15% during <color style='color:#FFD780;'>Painted Dome</color>.",
                         "Icon": "UI_Talent_S_Kaveh_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "두르 운타시의 제물",
-                        "Desc": "<color style='color:#FFD780;'>하늘 채색</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Profferings of Dur Untash",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Painted Dome</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaveh_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "아파다나의 연회",
-                        "Desc": "카베가 발동한 개화 반응으로 생성된 풀 원핵이 폭발 시 주는 피해가 60% 증가한다",
+                        "Name": "Feast of Apadana",
+                        "Desc": "Dendro Cores created from Bloom reactions Kaveh triggers will deal 60% more DMG when they burst.",
                         "Icon": "UI_Talent_S_Kaveh_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "낙쉐 로스탐의 신전",
-                        "Desc": "<color style='color:#FFD780;'>기예 발휘</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Treasures of Bonkhanak",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Artistic Ingenuity</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaveh_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "파이리데자의 이상",
-                        "Desc": "<color style='color:#FFD780;'>하늘 채색</color> 지속 시간 동안 카베의 일반 공격, 강공격 또는 낙하 공격이 적에게 명중 시 적의 위치에 파이리데자의 빛을 발동해 카베 공격력의 61.8%만큼 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 주고 영향 범위 내 모든 풀 원핵을 폭발시킨다. 해당 효과는 3초마다 최대 1회 발동한다",
+                        "Name": "Pairidaeza's Dreams",
+                        "Desc": "When Kaveh's Normal, Charged, or Plunging Attacks hit opponents during <color style='color:#FFD780;'>Painted Dome</color>, they will unleash Pairidaeza's Light upon the opponent's position, dealing 61.8% of Kaveh's ATK as <color style='color:#99FF88;'>AoE Dendro DMG</color> and causing all Dendro Cores within that AoE to burst. This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Kaveh_04"
                     }
                 ]

@@ -36,14 +36,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Свирепые кулаки стужи",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>Собрав в руках мороз, Ризли даёт волю <color style='color:#FFD780;'>Кулакам изгнания</color> и выполняет до 5 быстрых ударов, которые наносят <color style='color:#99FFFF;'>Крио урон</color>.<br>Кроме того, счётчик серии обычных ударов не сбрасывается в течение короткого времени после активации Стремительного ледяного клыка или завершения спринта.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Расходует определённое количество выносливости, подпрыгивает и выполняет удар <color style='color:#FFD780;'>Морозного кулака в прыжке</color>, который наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.",
+                        "Name": "Normal Attack: Forceful Fists of Frost",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Coalescing frost about his fist, Wriothesley will unleash powerful <color style='color:#FFD780;'>Repelling Fists</color>, performing up to 5 rapid attacks that deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br>Apart from this, Normal Attack combo count will not reset for a short time after using Icefang Rush or sprinting.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina to leap and unleash a <color style='color:#FFD780;'>Vaulting Fist</color>, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "53.36%",
                                     "57.703%",
@@ -63,7 +63,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "51.799%",
                                     "56.015%",
@@ -83,7 +83,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "67.223%",
                                     "72.694%",
@@ -103,7 +103,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "37.904%+37.904%",
                                     "40.989%+40.989%",
@@ -123,7 +123,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "90.742%",
                                     "98.128%",
@@ -143,7 +143,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "152.96%",
                                     "164.432%",
@@ -163,27 +163,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -203,7 +203,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -225,103 +225,103 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Стремительный ледяной клык",
-                        "Desc": "Быстро подстроив дыхание, темп и ритм, Ризли совершает рывок на короткое расстояние вперёд, входит в состояние <color style='color:#FFD780;'>Леденящего наказания</color> и наносит ещё более мощные и яростные атаки.<br><br><color style='color:#FFD780;'>Леденящее наказание</color><br> ·  Повышает сопротивление прерыванию Ризли.<br> · Когда HP Ризли выше 50%, Кулаки изгнания <color style='color:#FFD780;'>Свирепых кулаков стужи</color> наносят больше урона, а при попадании Ризли теряет определённое количество HP. HP таким образом теряется не чаще одного раза каждые 0,1 сек.<br>Этот эффект перестаёт действовать, когда Ризли покидает поле боя.<br><br><i>«Былого не изменить, но будущее в наших руках».<br>«Если не желаешь, чтобы мимолётные злодеяния поглотили твою судьбу, дорожи этим мгновением».</i>",
+                        "Name": "Icefang Rush",
+                        "Desc": "Adjusting his breathing, rhythm, and pace, Wriothesley sprints forward a short distance, entering the <color style='color:#FFD780;'>Chilling Penalty</color> state and unleashing more powerful attacks than before.<br><br><color style='color:#FFD780;'>Chilling Penalty</color><br> · Increases Wriothesley's interruption resistance<br> · When his HP is above 50%, it will enhance the Repelling Fists of <color style='color:#FFD780;'>Normal Attack: Forceful Fists of Frost</color> and increase its DMG. When such an attack hits, it will consume a fixed amount of Wriothesley's HP. HP can be lost this way once every 0.1s.<br>This effect will be canceled should Wriothesley leave the field.<br><br><i>\"Past convictions are past. It is our future choices that we must grasp.\"<br>\"Defy your fate, or else this glutton be, to pay your fate's due, by the crime and thee.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Wriothesley_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон усиленных Кулаков изгнания",
+                                "Desc": "Enhanced Repelling Fist DMG",
                                 "ParamLevelList": [
-                                    "143.169% от урона обычной атаки",
-                                    "145.755% от урона обычной атаки",
-                                    "148.339% от урона обычной атаки",
-                                    "151.7% от урона обычной атаки",
-                                    "154.285% от урона обычной атаки",
-                                    "156.87% от урона обычной атаки",
-                                    "160.231% от урона обычной атаки",
-                                    "163.591% от урона обычной атаки",
-                                    "166.952% от урона обычной атаки",
-                                    "170.312% от урона обычной атаки",
-                                    "173.672% от урона обычной атаки",
-                                    "177.033% от урона обычной атаки",
-                                    "180.394% от урона обычной атаки",
-                                    "183.754% от урона обычной атаки",
-                                    "187.115% от урона обычной атаки"
+                                    "143.169% Normal Attack DMG",
+                                    "145.755% Normal Attack DMG",
+                                    "148.339% Normal Attack DMG",
+                                    "151.7% Normal Attack DMG",
+                                    "154.285% Normal Attack DMG",
+                                    "156.87% Normal Attack DMG",
+                                    "160.231% Normal Attack DMG",
+                                    "163.591% Normal Attack DMG",
+                                    "166.952% Normal Attack DMG",
+                                    "170.312% Normal Attack DMG",
+                                    "173.672% Normal Attack DMG",
+                                    "177.033% Normal Attack DMG",
+                                    "180.394% Normal Attack DMG",
+                                    "183.754% Normal Attack DMG",
+                                    "187.115% Normal Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "Потребление HP",
+                                "Desc": "HP Cost",
                                 "ParamLevelList": [
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP",
-                                    "4.5% макс. HP"
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP",
+                                    "4.5% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек."
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Укус чернозлатого волка",
-                        "Desc": "Активирует свои боксёрские перчатки и выполняет Удар наледи, нанося перед собой многократный <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Архэ: Усия</color><br>После завершения Удара наледи на позицию противника нисходит Клинок бурных вод и наносит <color style='color:#99FFFF;'>Крио урон</color> усии.<br><br><i>Есть вещи, перед которыми даже герцог крепости Меропид бессилен. Это, например, запутанная бумажная работа, пустяковые обязанности надзирателя, или даже... дети, которые обклеивают его боксёрские перчатки симпатичными, но трудноудаляемыми наклейками.</i>",
+                        "Name": "Darkgold Wolfbite",
+                        "Desc": "Activating his boxing gloves, Wriothesley strikes out with an icy straight, then uses Icicle Impact to cause multiple instances of <color style='color:#99FFFF;'>AoE Cryo DMG</color> in a frontal area.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>After Icicle Impact ends, a Surging Blade will descend upon the opponent's position, dealing Ousia-aligned <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>There are some things that even the Duke of the Fortress of Meropide can do little about — for example, complicated paperwork, the trivialities of a supervisor, or even... little kids pasting a whole host of cute but difficult-to-remove stickers on his boxing gloves.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Wriothesley_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "127.2%×5",
                                     "136.74%×5",
@@ -341,7 +341,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Клинка бурных вод",
+                                "Desc": "Surging Blade DMG",
                                 "ParamLevelList": [
                                     "42.4%",
                                     "45.58%",
@@ -361,47 +361,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Откат Клинка бурных вод",
+                                "Desc": "Surging Blade CD",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -425,56 +425,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Да восторжествует справедливость",
-                        "Desc": "Когда HP Ризли ниже 60%, он получает Благодатное взыскание. Его следующая заряженная атака <color style='color:#FFD780;'>Свирепыми кулаками стужи</color> усиливается до Взыскания: Морозный кулак в прыжке. Она не потребляет выносливость, наносит увеличенный на 50% урон, а попадания по противнику восстанавливают HP Ризли в размере 30% от его макс. HP.<br>Благодатное взыскание можно получить таким способом не более 1 раза каждые 5 сек.",
+                        "Name": "There Shall Be a Plea for Justice",
+                        "Desc": "When Wriothesley's HP is less than 60%, he will obtain a Gracious Rebuke. The next Charged Attack of his <color style='color:#FFD780;'>Normal Attack: Forceful Fists of Frost</color> will be enhanced to become Rebuke: Vaulting Fist. It will not consume Stamina, will deal 50% increased DMG, and after hitting will restore HP for Wriothesley equal to 30% of his Max HP.<br>You can gain a Gracious Rebuke this way once every 5s.",
                         "Icon": "UI_Talent_S_Wriothesley_05"
                     },
                     {
-                        "Name": "Да придёт час расплаты за грехи",
-                        "Desc": "Когда текущее HP Ризли увеличивается или снижается, пока он находится в состоянии Леденящего наказания <color style='color:#FFD780;'>Стремительного ледяного клыка</color>, Леденящее наказание получает один уровень Указа об обвинении. Эффект складывается до 5 раз. Каждый уровень эффекта повышает силу атаки Ризли на 6%.",
+                        "Name": "There Shall Be a Reckoning for Sin",
+                        "Desc": "When Wriothesley's current HP increases or decreases, if he is in the Chilling Penalty state conferred by <color style='color:#FFD780;'>Icefang Rush</color>, Chilling Penalty will gain one stack of Prosecution Edict. Max 5 stacks. Each stack will increase Wriothesley's ATK by 6%.",
                         "Icon": "UI_Talent_S_Wriothesley_06"
                     },
                     {
-                        "Name": "Милость герцога",
-                        "Desc": "При создании материалов возвышения оружия имеет 10% шанс создать дополнительный предмет.",
+                        "Name": "The Duke's Grace",
+                        "Desc": "When Wriothesley crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Держать злодеев в страхе",
-                        "Desc": "Благодатное взыскание пассивного таланта Да восторжествует справедливость меняется:<br>Пока HP Ризли меньше 60% или он пребывает в состоянии Леденящего наказания <color style='color:#FFD780;'>Стремительного ледяного клыка</color>, когда по противнику попадает пятый удар Кулаков изгнания, Ризли получает Благодатное взыскание. Один эффект Благодатного взыскания можно получить 1 раз в 2,5 сек.<br><br>Кроме того, Взыскание: Морозный кулак в прыжке получает следующие усиления:<br> ·  Увеличение урона повышается до 200%.<br> ·  Попадания по врагу в состоянии Леденящего наказания продлевают его на 4 сек. Каждое Леденящее наказание можно продлить таким способом только один раз.<br><br>Требуется разблокировать пассивный талант «Да восторжествует справедливость».",
+                        "Name": "Terror for the Evildoers",
+                        "Desc": "The Gracious Rebuke from the Passive Talent \"There Shall Be a Plea for Justice\" is changed to this:<br>When Wriothesley's HP is less than 60% or while he is in the Chilling Penalty state caused by <color style='color:#FFD780;'>Icefang Rush</color>, when the fifth attack of Repelling Fists hits, it will create a Gracious Rebuke. 1 Gracious Rebuke effect can be obtained every 2.5s.<br><br>Additionally, Rebuke: Vaulting Fist will obtain the following enhancement:<br> · The DMG Bonus gained will be further increased to 200%.<br> · When it hits while Wriothesley is in the Chilling Penalty state, that state's duration is extended by 4s. 1 such extension can occur per 1 Chilling Penalty duration.<br><br>You must first unlock the Passive Talent \"There Shall Be a Plea for Justice.\"",
                         "Icon": "UI_Talent_S_Wriothesley_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Заковать высокомерных в кандалы",
-                        "Desc": "Во время использования <color style='color:#FFD780;'>Укуса чернозлатого волка</color> каждый уровень Указа об обвинении пассивного таланта Да придёт час расплаты за грехи увеличивает урон этого навыка на 40%.<br>Требуется разблокировать пассивный талант «Да придёт час расплаты за грехи».",
+                        "Name": "Shackles for the Arrogant",
+                        "Desc": "When using <color style='color:#FFD780;'>Darkgold Wolfbite</color>, each Prosecution Edict stack from the Passive Talent \"There Shall Be a Reckoning for Sin\" will increase said ability's DMG dealt by 40%.<br>You must first unlock the Passive Talent \"There Shall Be a Reckoning for Sin.\"",
                         "Icon": "UI_Talent_S_Wriothesley_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Наказать алчных и бесчестных",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Свирепые кулаки стужи</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Punishment for the Frauds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Forceful Fists of Frost</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wriothesley_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Принести спасение страждущим",
-                        "Desc": "HP, восстанавливаемое Ризли Взысканием: Морозный кулак в прыжке увеличивается до 50% от его макс. HP. Требуется разблокировать пассивный талант «Да восторжествует справедливость».<br>Кроме того, когда Ризли получает лечение с избытком, активируются разные эффекты в зависимости от того, на поле боя Ризли или нет. Если он на поле боя, его скорость атаки увеличивается на 20% на 4 сек. Если он не на поле, скорость атаки всех ваших персонажей увеличивается на 10% на 6 сек. Эти два эффекта увеличения скорости атаки не суммируются.",
+                        "Name": "Redemption for the Suffering",
+                        "Desc": "The HP restored to Wriothesley through Rebuke: Vaulting Fist will be increased to 50% of his Max HP. You must first unlock the Passive Talent \"There Shall Be a Plea for Justice.\"<br>Additionally, when Wriothesley is healed, if the amount of healing overflows, the following effects will occur depending on whether he is on the field or not. If he is on the field, his ATK SPD will be increased by 20% for 4s. If he is off-field, all of your own party members' ATK SPD will be increased by 10% for 6s. These two methods of increasing ATK SPD cannot stack.",
                         "Icon": "UI_Talent_S_Wriothesley_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Помиловать несправедливо обвинённых",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Укус чернозлатого волка</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Mercy for the Wronged",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Darkgold Wolfbite</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wriothesley_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Лелеять невинных",
-                        "Desc": "Увеличивает шанс крит. попадания Взыскания: Морозный кулак в прыжке на 10%, а его крит. урон - на 80%. Кроме того, дополнительно выпускает сосульку, которая наносит 100% первоначального <color style='color:#99FFFF;'>Крио Урона</color>. Этот урон считается уроном заряженной атаки.<br>Требуется разблокировать пассивный талант «Да восторжествует справедливость».",
+                        "Name": "Esteem for the Innocent",
+                        "Desc": "The CRIT Rate of Rebuke: Vaulting Fist will be increased by 10%, and its CRIT DMG by 80%. When unleashed, it will also create an additional icicle that deals 100% of Rebuke: Vaulting Fist's Base DMG as <color style='color:#99FFFF;'>Cryo DMG</color>. DMG dealt this way is regarded as Charged Attack DMG.<br>You must first unlock the Passive Talent \"There Shall Be a Plea for Justice.\"",
                         "Icon": "UI_Talent_S_Wriothesley_04"
                     }
                 ]

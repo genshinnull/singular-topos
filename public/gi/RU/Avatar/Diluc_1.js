@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Закалённый меч",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Комбо-атака, на которую непрерывно тратится выносливость.<br>После комбо-атаки проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Tempered Sword",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "89.698%",
                                     "97.0%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "87.634%",
                                     "94.767%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "98.814%",
                                     "106.857%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "133.988%",
                                     "144.894%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "68.8%",
                                     "74.4%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "124.7%",
                                     "134.85%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "89.505%",
                                     "96.791%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "178.973%/223.547%",
                                     "193.54%/241.742%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Огненный натиск",
-                        "Desc": "Совершает рубящий удар мечом, наносящий <color style='color:#FF9999;'>Пиро урон</color> врагам впереди.<br><br>Этот навык можно активировать 3 раза подряд.<br>Если не активировать его слишком долго, навык уходит в откат.<br><br><i>Меч Дилюка - это символ справедливости, храбрости и чувства долга.</i>",
+                        "Name": "Searing Onslaught",
+                        "Desc": "Performs a forward slash that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br><br>This skill can be consecutively used 3 times.<br>Enters CD if not cast again within a short period.<br><br><i>The slashes represent the values that Diluc holds dear: one for justice, one for courage, and one for duty.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Diluc_01_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "94.4%",
                                     "101.48%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "97.6%",
                                     "104.92%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "128.8%",
                                     "138.46%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Рассвет",
-                        "Desc": "Окружая себя языками пламени, Дилюк отбрасывает окружающих врагов и наносит им <color style='color:#FF9999;'>Пиро урон</color>. Затем, собравшись на оружии, его пламя превращается в стремящегося вперёд феникса, который наносит большой <color style='color:#FF9999;'>Пиро урон</color> всем врагам на своём пути. В конце своего пути феникс взрывается, нанося огромный <color style='color:#FF9999;'>Пиро урон по площади</color>.<br>Собравшееся пламя наделяет оружие Дилюка <color style='color:#FF9999;'>инфузией Пиро</color>.<br><br><i>Мы погружаемся во тьму лишь для того, чтобы озарить её ярким светом. Узри же предрассветный столп искр, вспыхнувший на излёте ночи.</i>",
+                        "Name": "Dawn",
+                        "Desc": "Releases intense flames to knock back nearby opponents, dealing <color style='color:#FF9999;'>Pyro DMG</color>. The flames then converge into the weapon, summoning a Phoenix that flies forward and deals massive <color style='color:#FF9999;'>Pyro DMG</color> to all opponents in its path. The Phoenix explodes upon reaching its destination, causing a large amount of <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>The searing flames that run down his blade cause it to be infused with <color style='color:#FF9999;'>Pyro</color>.<br><br><i>The only reason to walk in the darkness is to light it up. Behold, that fleeing light in the dead of night is the herald of the coming dawn.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Diluc_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Рубящий урон",
+                                "Desc": "Slashing DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Периодический урон",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "60.0%",
                                     "64.5%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон от взрыва",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность инфузии",
+                                "Desc": "Infusion Duration",
                                 "ParamLevelList": [
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек."
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Беспощадность",
-                        "Desc": "Уменьшает стоимость заряженной атаки Дилюка на 50%, а длительность увеличена на 3 сек.",
+                        "Name": "Relentless",
+                        "Desc": "Diluc's Charged Attack Stamina Cost is decreased by 50%, and its duration is increased by 3s.",
                         "Icon": "UI_Talent_S_Diluc_05"
                     },
                     {
-                        "Name": "Благословение феникса",
-                        "Desc": "Увеличивает длительность <color style='color:#FF9999;'>инфузии Пиро</color> навыка <color style='color:#FFD780;'>Рассвет</color> на 4 сек. В течение действия этого эффекта Дилюк также получает 20% <color style='color:#FF9999;'>бонус Пиро урона</color>.",
+                        "Name": "Blessing of Phoenix",
+                        "Desc": "The <color style='color:#FF9999;'>Pyro Infusion</color> provided by <color style='color:#FFD780;'>Dawn</color> lasts for 4s longer. Additionally, Diluc gains 20% <color style='color:#FF9999;'>Pyro DMG Bonus</color> during the duration of this effect.",
                         "Icon": "UI_Talent_S_Diluc_06"
                     },
                     {
-                        "Name": "Наследие солнца",
-                        "Desc": "При ковке двуручного оружия возвращает 15% затраченной руды.",
+                        "Name": "Tradition of the Dawn Knight",
+                        "Desc": "Refunds 15% of the ore used when crafting Claymore-type weapons.",
                         "Icon": "UI_Talent_Forge_Claymore"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Раскалённая месть",
-                        "Desc": "Увеличивает урон Дилюка против врагов с HP выше 50% на 15%.",
+                        "Name": "Conviction",
+                        "Desc": "Diluc deals 15% more DMG to opponents whose HP is above 50%.",
                         "Icon": "UI_Talent_S_Diluc_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Тлеющий уголёк",
-                        "Desc": "Когда Дилюк получает урон, его сила атаки увеличивается на 10%, а скорость атаки - на 5%. Длится 10 сек.<br>Может складываться до 3 раз и возникнуть раз в 1,5 сек.",
+                        "Name": "Searing Ember",
+                        "Desc": "When Diluc takes DMG, his ATK increases by 10% and his ATK SPD increases by 5%. Lasts for 10s.<br>This effect can stack up to 3 times and can only occur once every 1.5s.",
                         "Icon": "UI_Talent_S_Diluc_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Стальное пламя",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Огненный натиск</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Fire and Steel",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Searing Onslaught</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diluc_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Палящая комета",
-                        "Desc": "Ритмичная активация навыка <color style='color:#FFD780;'>Огненный натиск</color> увеличивает наносимый им урон.<br>Активация навыка <color style='color:#FFD780;'>Огненный натиск</color> через 2 сек. после предыдущего удара увеличивает урон следующего удара на 40% в течение 2 сек.",
+                        "Name": "Flowing Flame",
+                        "Desc": "Casting <color style='color:#FFD780;'>Searing Onslaught</color> in rhythm greatly increases damage dealt.<br>2s after casting <color style='color:#FFD780;'>Searing Onslaught</color>, casting the next Searing Onslaught in the combo deals 40% additional DMG. This effect lasts for 2s.",
                         "Icon": "UI_Talent_S_Diluc_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Феникс, предвестник зари",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Рассвет</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Phoenix, Harbinger of Dawn",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dawn</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diluc_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Клинок, освещающий тьму",
-                        "Desc": "После активации навыка <color style='color:#FFD780;'>Огненный натиск</color> в течение 6 сек. увеличивает скорость и наносимый урон двух следующих обычных атак на 30%.<br>Также навык Огненный натиск больше не прерывает серию обычных атак.",
+                        "Name": "Flaming Sword, Nemesis of the Dark",
+                        "Desc": "After casting <color style='color:#FFD780;'>Searing Onslaught</color>, the next 2 Normal Attacks within the next 6s will have their DMG and ATK SPD increased by 30%.<br>Additionally, Searing Onslaught will not interrupt the Normal Attack combo.",
                         "Icon": "UI_Talent_S_Diluc_04"
                     }
                 ]

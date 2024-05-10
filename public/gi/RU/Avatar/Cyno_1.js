@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Копьё призывателя",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Invoker's Spear",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "49.257%",
                                     "53.267%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.921%",
                                     "51.821%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "29.306%+29.306%",
                                     "31.692%+31.692%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "75.891%",
                                     "82.068%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "122.378%",
                                     "132.339%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Тайный обряд: Переправляющий души",
-                        "Desc": "Совершает выпад вперёд, нанося противникам на пути <color style='color:#FFACFF;'>Электро урон</color>.<br><br>Если Сайно находится в состоянии Поклявшегося прокладывать путь, вызванном Священным обрядом: Проворство шакала, то вместо выпада он активирует <color style='color:#FFD780;'>Ритуал погребения</color>, который низвергает силу молний и наносит <color style='color:#FFACFF;'>Электро урон по площади</color>, а также продлевает действие Поклявшегося прокладывать путь.<br><br><i>«Решение принято, и тебе ни отвергнуть, ни принять его... Давно уж мы с тобой связаны этим долгом».</i>",
+                        "Name": "Secret Rite: Chasmic Soulfarer",
+                        "Desc": "Performs a swift thrust, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents along the path.<br><br>When Cyno is under the Pactsworn Pathclearer state triggered by Sacred Rite: Wolf's Swiftness, he will instead unleash a <color style='color:#FFD780;'>Mortuary Rite</color> that deals thunderous <color style='color:#FFACFF;'>AoE Electro DMG</color> and extends the duration of Pactsworn Pathclearer.<br><br><i>\"This judgment brooks no choice. There is no rejection or acceptance here... We have both long been bound up in this conviction.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Cyno_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Ритуала погребения",
+                                "Desc": "Mortuary Rite DMG",
                                 "ParamLevelList": [
                                     "156.8%",
                                     "168.56%",
@@ -231,76 +231,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Продление Поклявшегося прокладывать путь",
+                                "Desc": "Pactsworn Pathclearer Duration Bonus",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек."
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката Ритуала погребения",
+                                "Desc": "Mortuary Rite CD",
                                 "ParamLevelList": [
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек."
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Священный обряд: Проворство шакала",
-                        "Desc": "Взывает к богам и принимает форму Поклявшегося прокладывать путь.<br><br><color style='color:#FFD780;'>Поклявшийся прокладывать путь</color><br>Конвертирует урон от обычных атак, заряженных атак и атак в падении в <color style='color:#FFACFF;'>Электро урон</color>, который не может быть отменён другими инфузиями.<br> ·  Мастерство стихий и сопротивление прерыванию Сайно увеличиваются, и он получает иммунитет к урону от реакции Заряжен.<br><br>Эффект длится максимум 18 сек. и исчезает, если Сайно покидает поле боя.<br><br><i>Тайные обряды древнего государства являются для генерала махаматры окончательным и бесповоротным решением.</i><br><i>Ни прошлому с настоящим, ни бурям и гигантским змеям не под силу поколебать величие закона.</i>",
+                        "Name": "Sacred Rite: Wolf's Swiftness",
+                        "Desc": "Calls upon a divine spirit to indwell him, morphing into the Pactsworn Pathclearer.<br><br><color style='color:#FFD780;'>Pactsworn Pathclearer</color><br>Cyno's Normal, Charged, and Plunging Attacks will be converted to <color style='color:#FFACFF;'>Electro DMG</color> that cannot be overridden.<br> · Cyno's Elemental Mastery and resistance to interruption will increase, and he gains immunity to Electro-Charged DMG.<br><br>This effect will be canceled when Cyno leaves the field and lasts a maximum of 18s.<br><br><i>The secret rituals passed down within the ancient nation are as a final judgment to the General Mahamatra.</i><br><i>Whether now or in the past, whether great storm or serpent, none shall shake the majesty of the law.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Cyno_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "78.283%",
                                     "84.655%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "82.469%",
                                     "89.181%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "104.634%",
                                     "113.15%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "51.694%+51.694%",
                                     "55.902%+55.902%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "130.845%",
                                     "141.495%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "101.05%",
                                     "109.275%",
@@ -420,27 +420,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -460,7 +460,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -480,67 +480,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Повышение мастерства стихий",
+                                "Desc": "Elemental Mastery Bonus",
                                 "ParamLevelList": [
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед."
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0"
                                 ]
                             },
                             {
-                                "Desc": "Базовая длительность",
+                                "Desc": "Basic Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -564,56 +564,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Суд пера",
-                        "Desc": "Во время действия Поклявшегося прокладывать путь <color style='color:#FFD780;'>Священного обряда: Проворство шакала</color> Сайно периодически входит в состояние Свидетеля истины. Активация <color style='color:#FFD780;'>Тайного обряда: Переправляющий души</color> в этом состоянии вызывает эффект Вынесения приговора, который повышает урон текущего Тайного обряда: Переправляющий души на 35% и выпускает 3 Молнии бедствия, наносящие <color style='color:#FFACFF;'>Электро урон</color> в 100% от силы атаки Сайно.<br>Урон Молний бедствия считается уроном элементального навыка.",
+                        "Name": "Featherfall Judgment",
+                        "Desc": "When Cyno is in the Pactsworn Pathclearer state activated by <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, Cyno will enter the Endseer stance at intervals. If he activates <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color> while affected by this stance, he will activate the Judication effect, increasing the DMG of this Secret Rite: Chasmic Soulfarer by 35%, and firing off 3 Duststalker Bolts that deal 100% of Cyno's ATK as <color style='color:#FFACFF;'>Electro DMG.</color><br>Duststalker Bolt DMG is considered Elemental Skill DMG.",
                         "Icon": "UI_Talent_S_Cyno_05"
                     },
                     {
-                        "Name": "Повелитель девяти луков",
-                        "Desc": "Увеличивает следующие показатели урона Сайно в зависимости от его мастерства стихий:<br> ·  Урон обычной атаки в состоянии Поклявшегося прокладывать путь увеличивается на 150% от его мастерства стихий.<br> ·  Урон Молний бедствия пассивного таланта Суд пера увеличивается на 250% от его мастерства стихий.",
+                        "Name": "Authority Over the Nine Bows",
+                        "Desc": "Cyno's DMG values will be increased based on his Elemental Mastery as follows:<br> · Pactsworn Pathclearer's Normal Attack DMG is increased by 150% of his Elemental Mastery.<br> · Duststalker Bolt DMG from his Passive Talent Featherfall Judgment is increased by 250% of his Elemental Mastery.",
                         "Icon": "UI_Talent_S_Cyno_06"
                     },
                     {
-                        "Name": "Милостивый дар молчания",
-                        "Desc": "На 25% увеличивает награду экспедиций в Сумеру длительностью 20 ч.",
+                        "Name": "The Gift of Silence",
+                        "Desc": "Gains 25% more rewards when dispatched on a Sumeru Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Cyno_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Завет: Беспрестанное бдение",
-                        "Desc": "После активации <color style='color:#FFD780;'>Священного обряда: Проворство шакала</color> скорость обычной атаки Сайно повышается на 20% на 10 сек. Если во время действия <color style='color:#FFD780;'>Тайного обряда: Переправляющий души</color> активируется Вынесение приговора пассивного таланта Суд пера, длительность этого эффекта обновится.<br>Требуется разблокировать пассивный талант «Суд пера».",
+                        "Name": "Ordinance: Unceasing Vigil",
+                        "Desc": "After using <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, Cyno's Normal Attack SPD will be increased by 20% for 10s. If the Judication effect of his Passive Talent Featherfall Judgment is triggered during <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color>, the duration of this increase will be refreshed.<br>You need to unlock the Passive Talent \"Featherfall Judgment.\"",
                         "Icon": "UI_Talent_S_Cyno_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Церемония: Проводы душ",
-                        "Desc": "Попадание Сайно по врагу обычной атакой увеличивает <color style='color:#FFACFF;'>бонус Электро урона</color> на 10% на 4 сек. Эффект может возникнуть не чаще 1 раза в 0,1 сек. и складывается до 5 раз.",
+                        "Name": "Ceremony: Homecoming of Spirits",
+                        "Desc": "When Cyno's Normal Attacks hit opponents, his <color style='color:#FFACFF;'>Electro DMG Bonus</color> will increase by 10% for 4s. This effect can be triggered once every 0.1s. Max 5 stacks.",
                         "Icon": "UI_Talent_S_Cyno_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Указ: Исполнение наказания",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Священный обряд: Проворство шакала</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Precept: Lawful Enforcer",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Cyno_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Строгая мера: Страж запрета",
-                        "Desc": "Сайно, активируя реакции Заряжен, Сверхпроводник, Перегрузка, Стимуляция, Обострение, Вегетация или Электро Рассеивание во время действия Поклявшегося прокладывать путь <color style='color:#FFD780;'>Священного обряда: Проворство шакала</color>, восстанавливает 3 ед. энергии всем членам отряда поблизости (кроме самого Сайно).<br>Эффект активируется до 5 раз во время действия одного и того же <color style='color:#FFD780;'>Священного обряда: Проворство шакала</color>.",
+                        "Name": "Austerity: Forbidding Guard",
+                        "Desc": "When Cyno is in the Pactsworn Pathclearer state triggered by <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, after he triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl reaction, he will restore 3 Elemental Energy for all nearby party members (except himself.)<br>This effect can occur 5 times within one use of <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>.",
                         "Icon": "UI_Talent_S_Cyno_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Погребение: Уходящий свет звёзд",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Тайный обряд: Переправляющий души</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Funerary Rite: The Passing of Starlight",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Cyno_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Церемония пера: Весы справедливости",
-                        "Desc": "Использование <color style='color:#FFD780;'>Священного обряда: Проворство шакала</color> или активация Вынесения приговора пассивного навыка Суд пера наделяет Сайно 4 уровнями Жертвоприношения шакала. Попав обычной атакой, Сайно расходует 1 уровень Жертвоприношения шакала и выпускает одну Молнию бедствия.<br>Жертвоприношение шакала длится 8 сек. и складывается до 8 раз. С завершением Поклявшегося прокладывать путь Священного обряда: Проворство шакала эффект полностью исчезает.<br>Молнию бедствия таким образом можно выпустить не чаще одного раза в 0,4 сек.<br>Требуется разблокировать пассивный талант «Суд пера».",
+                        "Name": "Raiment: Just Scales",
+                        "Desc": "After using <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color> or triggering the Judication effect of the Passive Talent \"Featherfall Judgment,\" Cyno will gain 4 stacks of the \"Day of the Jackal\" effect. When he hits opponents with Normal Attacks, he will consume 1 stack of \"Day of the Jackal\" to fire off one Duststalker Bolt.<br>\"Day of the Jackal\" lasts for 8s. Max 8 stacks. It will be canceled once Pactsworn Pathclearer ends.<br>A maximum of 1 Duststalker Bolt can be unleashed this way every 0.4s.<br>You must first unlock the Passive Talent \"Featherfall Judgment.\"",
                         "Icon": "UI_Talent_S_Cyno_04"
                     }
                 ]

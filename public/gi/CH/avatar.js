@@ -55,8 +55,8 @@ var __AvatarInfoConfig = [
         },
         "NA": [
             "Sethos",
-            "Clorinde",
-            "Sigewinne"
+            "Sigewinne",
+            "Clorinde"
         ],
         "NW": [
             15513,
@@ -66,9 +66,10 @@ var __AvatarInfoConfig = [
         "NR": [],
         "VS": [
             "1",
-            "2"
+            "2",
+            "3"
         ],
-        "Note": "4.7v2"
+        "Note": "4.7v3"
     },
     {
         "_name": "Clorinde",
@@ -114,7 +115,7 @@ var __AvatarInfoConfig = [
             "Custom": 0.192,
             "Norm": 26191
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 98,
         "_CV": {
             "_CH": "？？？",
@@ -167,7 +168,7 @@ var __AvatarInfoConfig = [
             "Custom": 96.0,
             "Norm": 19020
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 97,
         "_CV": {
             "_CH": "？？？",
@@ -220,7 +221,7 @@ var __AvatarInfoConfig = [
             "Custom": 0.288,
             "Norm": 21424
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 95,
         "_CV": {
             "_CH": "？？？",
@@ -4867,7 +4868,7 @@ var _WeaponConfig = [
     {
         "_id": "15513",
         "Name": "白雨心弦",
-        "Desc": "",
+        "Desc": "传说中的精灵之弓。无论是在舞台上还是战场上，都能轻而易举地拨动听者的心弦。",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4895,7 +4896,7 @@ var _WeaponConfig = [
         "Extra": [],
         "Story": 195513,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "15512",
@@ -5197,7 +5198,7 @@ var _WeaponConfig = [
     {
         "_id": "15426",
         "Name": "筑云",
-        "Desc": "",
+        "Desc": "解析昔日拱卫天衡的仙家机关后，由玉衡星委托黑岩厂锻造的实验型制式兵器。",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5225,7 +5226,7 @@ var _WeaponConfig = [
         "Extra": [],
         "Story": 195426,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "15425",
@@ -9421,7 +9422,7 @@ var _WeaponConfig = [
     {
         "_id": "11515",
         "Name": "赦罪",
-        "Desc": "",
+        "Desc": "曾经弃绝一切的骗徒使用过的刺剑，过去主要是他伪装身份活动时用的道具。",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9449,7 +9450,7 @@ var _WeaponConfig = [
         "Extra": [],
         "Story": 191515,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "11514",
@@ -12970,7 +12971,7 @@ var index_weapon = {
     "ARCDANGE": 0,
     "15513": 0,
     "白雨心弦": 0,
-    "POURINGHEARTSTRINGS": 0,
+    "SILVERSHOWERHEARTSTRINGS": 0,
     "PLEDGE": 1,
     "15512": 1,
     "最初的大魔术": 1,
@@ -13010,7 +13011,7 @@ var index_weapon = {
     "ULTIMATUM": 10,
     "15426": 10,
     "筑云": 10,
-    "CLOUDWEAVER": 10,
+    "CLOUDFORGED": 10,
     "VORPAL": 154,
     "15425": 11,
     "静谧之曲": 11,

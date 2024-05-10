@@ -2064,14 +2064,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 솔직한 거절",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Blunt Refusal",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "93.519%",
                                     "101.131%",
@@ -2091,7 +2091,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "86.506%",
                                     "93.548%",
@@ -2111,27 +2111,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
-                                    "34.886%*3",
-                                    "37.725%*3",
-                                    "40.565%*3",
-                                    "44.622%*3",
-                                    "47.461%*3",
-                                    "50.706%*3",
-                                    "55.168%*3",
-                                    "59.631%*3",
-                                    "64.093%*3",
-                                    "68.96%*3",
-                                    "73.828%*3",
-                                    "78.696%*3",
-                                    "83.564%*3",
-                                    "88.432%*3",
-                                    "93.3%*3"
+                                    "34.886%×3",
+                                    "37.725%×3",
+                                    "40.565%×3",
+                                    "44.622%×3",
+                                    "47.461%×3",
+                                    "50.706%×3",
+                                    "55.168%×3",
+                                    "59.631%×3",
+                                    "64.093%×3",
+                                    "68.96%×3",
+                                    "73.828%×3",
+                                    "78.696%×3",
+                                    "83.564%×3",
+                                    "88.432%×3",
+                                    "93.3%×3"
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "133.432%",
                                     "144.292%",
@@ -2151,7 +2151,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -2171,7 +2171,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -2191,47 +2191,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -2251,7 +2251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -2273,14 +2273,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "결정 축포",
-                        "Desc": "파티 내 캐릭터가 결정 반응으로 생성된 결정 조각을 획득할 시 나비아가 「결정 파편」을 1개 획득한다. 「결정 파편」은 최대 6개까지 획득할 수 있고, 발동할 때마다 보유한 「결정 파편」의 지속 시간이 갱신된다.<br>발동 시 나비아는 모든 「결정 파편」을 소모해 우아하면서도 치명적인 우산총을 펼치고, 적을 꿰뚫는 「장미탄」을 여러 발 발사해 명중한 적에게 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>0/1/2/3개 또는 그 이상의 「결정 파편」 소모 시, 각각 「장미탄」을 5/7/9/11개씩 발사한다. 동일한 적에게 명중한 「장미탄」이 많을수록 해당 적에게 주는 피해가 증가한다. 「장미탄」 11개가 모두 명중하면 기존의 200%에 해당하는 피해를 준다.<br>또한, 「결정 파편」을 3개 넘게 소모할 경우, 3개를 초과한 「결정 파편」 1개당 이번 사격으로 주는 피해가 추가로 15% 증가한다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 상태로 진입해 결정 반응으로 생성된 주변의 결정 조각을 지속적으로 획득하고 홀드 종료 시 짧은 터치와 동일한 「장미탄」을 발사한다.<br><br>초기 사용 가능 횟수: 2회.<br><br><color style='color:#FFD780;'>아르케의 힘: 우시아</color><br>일정 시간마다 나비아가 우산총으로 사격 시 솟구치는 칼날을 소환해 우시아 성질의 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br><br><i>「거리를 유지해야 할 사람과 적당한 거리를 두는 건 사교 예절 중의 하나야. 하지만 그것도 여러 가지 방법이 있지…」</i>",
+                        "Name": "Ceremonial Crystalshot",
+                        "Desc": "When a character in the party obtains an Elemental Shard created from the Crystallize reaction, Navia will gain 1 Crystal Shrapnel stack. Navia can have up to 6 stacks of Crystal Shrapnel at once. Each time Crystal Shrapnel gain is triggered, the duration of the Crystal Shrapnel stacks you already have will be reset.<br>When she fires, Navia will consume all Crystal Shrapnel stacks and open her elegant yet lethal Gunbrella, firing multiple Rosula Shardshots that can penetrate opponents, dealing <color style='color:#FFE699;'>Geo DMG</color> to opponents hit.<br>When 0/1/2/3 or more stacks of Crystal Shrapnel are consumed, 5/7/9/11 Rosula Shardshots will be fired respectively. The more Rosula Shardshots that strike a single opponent, the greater the DMG dealt to them. When all 11 Rosula Shardshots strike, 200% of the original amount of DMG is dealt.<br>In addition, when more than 3 stacks of Crystal Shrapnel are consumed, every stack consumed beyond those 3 will increase the DMG dealt by this Gunbrella attack by an additional 15%.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode, continually collecting nearby Elemental Shards created by Crystallize reactions. When released, fire Rosula Shardshots with the same effect as when the skill is Tapped.<br><br>Two initial charges.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, when Navia fires her Gunbrella, a Surging Blade will be summoned, dealing Ousia-aligned <color style='color:#FFE699;'>Geo DMG</color>.<br><br><i>\"Maintaining the appropriate distance with those whom distance should be maintained is an essential part of etiquette. Naturally, there are also many ways to do this...\"</i>",
                         "Num": 2,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Navia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "장미탄 기초 피해",
+                                "Desc": "Rosula Shardshot Base DMG",
                                 "ParamLevelList": [
                                     "394.8%",
                                     "424.41%",
@@ -2300,27 +2300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "결정 파편 지속 시간",
+                                "Desc": "Crystal Shrapnel Duration",
                                 "ParamLevelList": [
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초",
-                                    "300.0초"
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s",
+                                    "300.0s"
                                 ]
                             },
                             {
-                                "Desc": "솟구치는 칼날 피해",
+                                "Desc": "Surging Blade DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -2340,56 +2340,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "솟구치는 칼날 간격",
+                                "Desc": "Surging Blade Interval",
                                 "ParamLevelList": [
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초",
-                                    "7.0초"
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초"
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "창공을 울리는 포성",
-                        "Desc": "가시 장미회 보스의 명령으로 화려한 「금장미 대포」를 소환한 후 전방의 적을 향해 맹렬히 포격해 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 주고, 일정 시간 동안 지속적으로 「지원 포격」을 진행해 간헐적으로 주변에 있는 적에게 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>포격이 적에게 명중 시, 나비아가 「결정 파편」을 1개 획득한다. 해당 효과는 2.4초마다 최대 1회 발동된다.<br><br><i>「가시 장미회의 예식 대포는 회담의 성공을 미리 축하하기 위해 회담이 시작하기 전에 쏘지. 오해하지 마, 위협하려는 건 전혀 아니니까」</i>",
+                        "Name": "As the Sunlit Sky's Singing Salute",
+                        "Desc": "On the orders of the President of the Spina di Rosula, call for a magnificent Rosula Dorata Salute. Unleashes a massive cannon bombardment on opponents in front of her, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> and providing Cannon Fire Support for a duration afterward, periodically dealing <color style='color:#FFE699;'>Geo DMG</color> to nearby opponents.<br>When cannon attacks hit opponents, Navia will gain 1 stack of Crystal Shrapnel. This effect can be triggered up to once every 2.4s.<br><br><i>\"The Spina di Rosula's salute is a preemptive celebration of the successful conclusion of our negotiations and is fired just before talks begin. Don't misunderstand, it isn't in any way, shape, or form some kind of threat.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Navia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "75.2%",
                                     "80.84%",
@@ -2409,7 +2409,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지원 포격 피해",
+                                "Desc": "Cannon Fire Support DMG",
                                 "ParamLevelList": [
                                     "43.15%",
                                     "46.386%",
@@ -2429,47 +2429,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지원 포격 지속 시간",
+                                "Desc": "Cannon Fire Support Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2493,56 +2493,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "비밀 유통 경로",
-                        "Desc": "<color style='color:#FFD780;'>결정 축포</color> 발동 후 4초 동안 나비아의 일반 공격, 강공격, 낙하 공격이 주는 피해가 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#FFE699;'>바위 원소 피해</color>로 전환되고 나비아의 일반 공격, 강공격, 낙하 공격이 주는 피해가 40% 증가한다",
+                        "Name": "Undisclosed Distribution Channels",
+                        "Desc": "For 4s after using <color style='color:#FFD780;'>Ceremonial Crystalshot</color>, the DMG dealt by Navia's Normal Attacks, Charged Attacks, and Plunging Attacks will be converted into <color style='color:#FFE699;'>Geo DMG</color> which cannot be overridden by other Elemental infusions, and the DMG dealt by Navia's Normal Attacks, Charged Attacks, and Plunging Attacks will be increased by 40%.",
                         "Icon": "UI_Talent_S_Navia_05"
                     },
                     {
-                        "Name": "상호 협력망",
-                        "Desc": "파티 내 <color style='color:#FF9999;'>불 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#80C0FF;'>물 원소</color> 캐릭터가 1명 존재할 때마다 나비아의 공격력이 20% 증가한다. 최대 중첩수: 2스택",
+                        "Name": "Mutual Assistance Network",
+                        "Desc": "For each <color style='color:#FF9999;'>Pyro</color>/<color style='color:#FFACFF;'>Electro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#80C0FF;'>Hydro</color> party member, Navia gains 20% increased ATK. This effect can stack up to 2 times.",
                         "Icon": "UI_Talent_S_Navia_06"
                     },
                     {
-                        "Name": "꼼꼼한 거래",
-                        "Desc": "폰타인에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다",
+                        "Name": "Painstaking Transaction",
+                        "Desc": "Gains 25% more rewards when dispatched on a Fontaine Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Navia_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "숙녀의 거리감 수칙",
-                        "Desc": "<color style='color:#FFD780;'>결정 축포</color> 발동 시, 「결정 파편」을 1개 소모할 때마다 나비아가 원소 에너지를 3pt 회복한다. 또한, <color style='color:#FFD780;'>창공을 울리는 포성</color>의 재사용 대기시간이 1초 감소한다. 해당 방식으로 원소 에너지를 최대 9pt 회복하며 「창공을 울리는 포성」의 재사용 대기시간이 최대 3초 감소한다",
+                        "Name": "A Lady's Rules for Keeping a Courteous Distance",
+                        "Desc": "Each stack of Crystal Shrapnel consumed when Navia uses <color style='color:#FFD780;'>Ceremonial Crystalshot</color> will restore 3 Energy to her and decrease the CD of <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> by 1s. Up to 9 Energy can be gained this way, and the CD of \"As the Sunlit Sky's Singing Salute\" can be decreased by up to 3s.",
                         "Icon": "UI_Talent_S_Navia_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "통솔자의 승승장구",
-                        "Desc": "<color style='color:#FFD780;'>결정 축포</color> 발동 시, 「결정 파편」을 1개 소모할 때마다 이번 결정 축포의 치명타 확률이 12% 증가한다. 해당 방식으로 결정 축포의 치명타 확률은 최대 36% 증가한다.<br>또한, 결정 축포 사격이 적에게 명중 시 명중한 적의 주변에 <color style='color:#FFD780;'>창공을 울리는 포성</color>의 「지원 포격」을 1회 발사한다. 결정 축포를 발동할 때마다 지원 포격을 최대 1회 발사할 수 있으며, 해당 방식으로 발동한 지원 포격은 원소폭발 피해로 간주한다",
+                        "Name": "The President's Pursuit of Victory",
+                        "Desc": "Each stack of Crystal Shrapnel consumed will increase the CRIT Rate of this <color style='color:#FFD780;'>Ceremonial Crystalshot</color> instance by 12%. CRIT Rate can be increased by up to 36% in this way.<br>In addition, when Ceremonial Crystalshot hits an opponent, one Cannon Fire Support shot from <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> will strike near the location of the hit. Up to one instance of Cannon Fire Support can be triggered each time Ceremonial Crystalshot is used, and DMG dealt by said Cannon Fire Support this way is considered Elemental Burst DMG.",
                         "Icon": "UI_Talent_S_Navia_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "경영자의 넓은 시야",
-                        "Desc": "<color style='color:#FFD780;'>결정 축포</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Businesswoman's Broad Vision",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ceremonial Crystalshot</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Navia_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "맹세자의 엄격함",
-                        "Desc": "<color style='color:#FFD780;'>창공을 울리는 포성</color>이 적에게 명중 시, 해당 적의 <color style='color:#FFE699;'>바위 원소 내성</color>이 20% 감소한다. 지속 시간: 8초",
+                        "Name": "The Oathsworn Never Capitulate",
+                        "Desc": "When <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> hits an opponent, that opponent's <color style='color:#FFE699;'>Geo RES</color> will be decreased by 20% for 8s.",
                         "Icon": "UI_Talent_S_Navia_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "협상가의 단호함",
-                        "Desc": "<color style='color:#FFD780;'>창공을 울리는 포성</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Negotiator's Resolute Negotiations",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Navia_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "보스의 기민한 수완",
-                        "Desc": "<color style='color:#FFD780;'>결정 축포</color> 발동 시, 「결정 파편」을 3개 넘게 소모하면 3개를 초과한 「결정 파편」 1개당 이번 결정 축포의 치명타 피해가 45% 증가한다. 또한, 3개를 초과한 「결정 파편」은 발동 후 반환된다",
+                        "Name": "The Flexible Finesse of the Spina's President",
+                        "Desc": "If more than 3 stacks of Crystal Shrapnel are consumed when using <color style='color:#FFD780;'>Ceremonial Crystalshot</color>, each stack consumed beyond the first 3 increases the CRIT DMG of that Ceremonial Crystalshot by 45%, and any stacks consumed beyond the first 3 are returned to Navia.",
                         "Icon": "UI_Talent_S_Navia_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "HP+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。元素スキルが敵に命中すると、継続時間20秒の「壮大な詩篇」効果が発動する。「壮大な詩篇」：装備したキャラクターのHP上限の <color style='color:#99FFFFFF'>0.12%</color> / <color style='color:#99FFFFFF'>0.15%</color> / <color style='color:#99FFFFFF'>0.18%</color> / <color style='color:#99FFFFFF'>0.21%</color> / <color style='color:#99FFFFFF'>0.24%</color> を基準に元素熟知がアップする、この効果は0.3秒ごとに1回のみ発動でき、最大3層まで重ね掛け可能。3層まで重ねた時、または3層の継続時間がリセットされた時、装備したキャラクターのHP上限の <color style='color:#99FFFFFF'>0.2%</color> / <color style='color:#99FFFFFF'>0.25%</color> / <color style='color:#99FFFFFF'>0.3%</color> / <color style='color:#99FFFFFF'>0.35%</color> / <color style='color:#99FFFFFF'>0.4%</color> を基準に、周囲にいるチーム全員の元素熟知がアップする、継続時間20秒。"
+                    " "
                 ]
             }
         }

@@ -1693,14 +1693,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Ткущий клинок",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх быстрых ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости на два быстрых взмаха мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Weaving Blade",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "49.41%",
                                     "53.432%",
@@ -1720,7 +1720,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "46.834%",
                                     "50.646%",
@@ -1740,7 +1740,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "30.417%+30.417%",
                                     "32.892%+32.892%",
@@ -1760,7 +1760,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "75.123%",
                                     "81.237%",
@@ -1780,7 +1780,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "54.309%+54.309%",
                                     "58.729%+58.729%",
@@ -1800,27 +1800,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -1840,7 +1840,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -1862,110 +1862,110 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Порхание хасодэ",
-                        "Desc": "С лёгкостью развевающихся шелков совершает выпад вперёд, по окончании которого призывает рядом с собой куклу-автоматона Тамото и выполняет восходящий удар, нанося противникам поблизости <color style='color:#FFE699;'>Гео урон по площади</color>, пропорциональный силе атаки и защите Тиори.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания, в котором можно выбрать направление рывка.<br><br><color style='color:#FFD780;'>Тамото</color><br> ·  Периодически атакует врагов поблизости, нанося <color style='color:#FFE699;'>Гео урон по площади</color>, пропорциональный силе атаки и защите Тиори.<br> ·  Пока она активна, если поблизости существует или создаётся <color style='color:#FFE699;'>Гео конструкция</color>, то рядом с вашим активным персонажем призывается ещё одна Тамото. Таким образом можно призвать только 1 дополнительную куклу-автоматона Тамото, причём время её существования рассчитывается отдельно.<br><br><i>«Сакуры цветы<br>Покрывают рукава,<br>Пьянит аромат».</i>",
+                        "Name": "Fluttering Hasode",
+                        "Desc": "Dashes nimbly forward with silken steps. Once this dash ends, Chiori will summon the automaton doll \"Tamoto\" beside her and sweep her blade upward, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> to nearby opponents based on her ATK and DEF.<br>Holding the Skill will cause it to behave differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode to adjust the dash direction.<br><br><color style='color:#FFD780;'>Tamoto</color><br> ·  Will slash at nearby opponents at intervals, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> based on Chiori's ATK and DEF.<br> ·  While active, if there are nearby <color style='color:#FFE699;'>Geo Construct(s)</color> or <color style='color:#FFE699;'>Geo Construct(s)</color> are created nearby, an additional Tamoto will be summoned next to your active character. Only 1 additional Tamoto can be summoned in this manner, and its duration is independently counted.<br><br><i>\"Sakura red dyes the brocade, the fragrance suffuses the sleeves, the orioles intoxicated.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Chiori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Тамото",
+                                "Desc": "Tamoto DMG",
                                 "ParamLevelList": [
-                                    "82.08% силы атаки + 102.6% защиты",
-                                    "88.236% силы атаки + 110.295% защиты",
-                                    "94.392% силы атаки + 117.99% защиты",
-                                    "102.6% силы атаки + 128.25% защиты",
-                                    "108.756% силы атаки + 135.945% защиты",
-                                    "114.912% силы атаки + 143.64% защиты",
-                                    "123.12% силы атаки + 153.9% защиты",
-                                    "131.328% силы атаки + 164.16% защиты",
-                                    "139.536% силы атаки + 174.42% защиты",
-                                    "147.744% силы атаки + 184.68% защиты",
-                                    "155.952% силы атаки + 194.94% защиты",
-                                    "164.16% силы атаки + 205.2% защиты",
-                                    "174.42% силы атаки + 218.025% защиты",
-                                    "184.68% силы атаки + 230.85% защиты",
-                                    "194.94% силы атаки + 243.675% защиты"
+                                    "82.08% ATK+102.6% DEF",
+                                    "88.236% ATK+110.295% DEF",
+                                    "94.392% ATK+117.99% DEF",
+                                    "102.6% ATK+128.25% DEF",
+                                    "108.756% ATK+135.945% DEF",
+                                    "114.912% ATK+143.64% DEF",
+                                    "123.12% ATK+153.9% DEF",
+                                    "131.328% ATK+164.16% DEF",
+                                    "139.536% ATK+174.42% DEF",
+                                    "147.744% ATK+184.68% DEF",
+                                    "155.952% ATK+194.94% DEF",
+                                    "164.16% ATK+205.2% DEF",
+                                    "174.42% ATK+218.025% DEF",
+                                    "184.68% ATK+230.85% DEF",
+                                    "194.94% ATK+243.675% DEF"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Тамото",
+                                "Desc": "Tamoto Duration",
                                 "ParamLevelList": [
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек.",
-                                    "17.0 сек."
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s",
+                                    "17.0s"
                                 ]
                             },
                             {
-                                "Desc": "Интервал атак Тамото",
+                                "Desc": "Tamoto Attack Interval",
                                 "ParamLevelList": [
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек.",
-                                    "3.6 сек."
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s",
+                                    "3.6s"
                                 ]
                             },
                             {
-                                "Desc": "Урон восходящего удара",
+                                "Desc": "Upward Sweep Attack DMG",
                                 "ParamLevelList": [
-                                    "149.28% силы атаки + 186.6% защиты",
-                                    "160.476% силы атаки + 200.595% защиты",
-                                    "171.672% силы атаки + 214.59% защиты",
-                                    "186.6% силы атаки + 233.25% защиты",
-                                    "197.796% силы атаки + 247.245% защиты",
-                                    "208.992% силы атаки + 261.24% защиты",
-                                    "223.92% силы атаки + 279.9% защиты",
-                                    "238.848% силы атаки + 298.56% защиты",
-                                    "253.776% силы атаки + 317.22% защиты",
-                                    "268.704% силы атаки + 335.88% защиты",
-                                    "283.632% силы атаки + 354.54% защиты",
-                                    "298.56% силы атаки + 373.2% защиты",
-                                    "317.22% силы атаки + 396.525% защиты",
-                                    "335.88% силы атаки + 419.85% защиты",
-                                    "354.54% силы атаки + 443.175% защиты"
+                                    "149.28% ATK+186.6% DEF",
+                                    "160.476% ATK+200.595% DEF",
+                                    "171.672% ATK+214.59% DEF",
+                                    "186.6% ATK+233.25% DEF",
+                                    "197.796% ATK+247.245% DEF",
+                                    "208.992% ATK+261.24% DEF",
+                                    "223.92% ATK+279.9% DEF",
+                                    "238.848% ATK+298.56% DEF",
+                                    "253.776% ATK+317.22% DEF",
+                                    "268.704% ATK+335.88% DEF",
+                                    "283.632% ATK+354.54% DEF",
+                                    "298.56% ATK+373.2% DEF",
+                                    "317.22% ATK+396.525% DEF",
+                                    "335.88% ATK+419.85% DEF",
+                                    "354.54% ATK+443.175% DEF"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек."
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             }
                         ],
@@ -1973,54 +1973,54 @@ var _AvatarSkillPConfig_ = {
                         "Icon3": "Skill_S_Chiori_03"
                     },
                     {
-                        "Name": "Хиёку: Парные клинки",
-                        "Desc": "Обнажив парные клинки, Тиори режет с мастерством искусного портного, нанося <color style='color:#FFE699;'>Гео урон по площади</color>, пропорциональный её силе атаки и защите.<br><br><i>«Освой один принцип, и перед тобой откроются все пути».</i>",
+                        "Name": "Hiyoku: Twin Blades",
+                        "Desc": "Twin blades leave their sheaths as Chiori slices with the clean cuts of a master tailor, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> based on her ATK and DEF.<br><br><i>\"Master one principle, and the path to all others shall open to you.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chiori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "256.32% силы атаки + 320.4% защиты",
-                                    "275.544% силы атаки + 344.43% защиты",
-                                    "294.768% силы атаки + 368.46% защиты",
-                                    "320.4% силы атаки + 400.5% защиты",
-                                    "339.624% силы атаки + 424.53% защиты",
-                                    "358.848% силы атаки + 448.56% защиты",
-                                    "384.48% силы атаки + 480.6% защиты",
-                                    "410.112% силы атаки + 512.64% защиты",
-                                    "435.744% силы атаки + 544.68% защиты",
-                                    "461.376% силы атаки + 576.72% защиты",
-                                    "487.008% силы атаки + 608.76% защиты",
-                                    "512.64% силы атаки + 640.8% защиты",
-                                    "544.68% силы атаки + 680.85% защиты",
-                                    "576.72% силы атаки + 720.9% защиты",
-                                    "608.76% силы атаки + 760.95% защиты"
+                                    "256.32% ATK+320.4% DEF",
+                                    "275.544% ATK+344.43% DEF",
+                                    "294.768% ATK+368.46% DEF",
+                                    "320.4% ATK+400.5% DEF",
+                                    "339.624% ATK+424.53% DEF",
+                                    "358.848% ATK+448.56% DEF",
+                                    "384.48% ATK+480.6% DEF",
+                                    "410.112% ATK+512.64% DEF",
+                                    "435.744% ATK+544.68% DEF",
+                                    "461.376% ATK+576.72% DEF",
+                                    "487.008% ATK+608.76% DEF",
+                                    "512.64% ATK+640.8% DEF",
+                                    "544.68% ATK+680.85% DEF",
+                                    "576.72% ATK+720.9% DEF",
+                                    "608.76% ATK+760.95% DEF"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек.",
-                                    "13.5 сек."
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -2044,56 +2044,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Сшито на заказ",
-                        "Desc": "В зависимости от действия, которое вы совершаете в короткий промежуток времени после восходящего удара навыка <color style='color:#FFD780;'>Порхание хасодэ</color>, возникают разные эффекты: нажатие кнопки элементального навыка активирует Узорную ткань, тогда как обычная атака активирует Покрой.<br><br><color style='color:#FFD780;'>Узорная ткань</color><br> ·  Следующий персонаж вашего отряда становится активным.<br> ·  Все персонажи вашего отряда получают эффект Поймав мгновение: при попадании обычной атаки, заряженной атаки или атаки в падении вашего активного персонажа по противнику поблизости кукла-автоматон Тамото инициирует совместную атаку, которая на позиции поражённого противника наносит <color style='color:#FFE699;'>Гео урон по площади</color>, равный 100% урона восходящего удара навыка Порхание хасодэ. Этот урон считается уроном элементального навыка.<br> ·  Эффект Поймав мгновение действует 8 сек. Кукла-автоматон может инициировать 1 совместную атаку раз в 2 сек., причём во время действия одного и того же эффекта Поймав мгновение может быть выполнено до 2 совместных атак.<br><br><color style='color:#FFD780;'>Покрой</color><br> ·  Тиори на 5 сек. получает <color style='color:#FFE699;'>инфузию Гео</color>.<br><br>Если Тиори, будучи активным персонажем, в течение короткого промежутка времени после выполнения восходящего удара Порхания хасодэ не использует элементальный навык или обычную атаку, то активируется эффект Покроя.",
+                        "Name": "Tailor-Made",
+                        "Desc": "Gain different effects depending on the next action you take within 1s after using <color style='color:#FFD780;'>Fluttering Hasode</color>'s upward sweep, during which Chiori is uninterruptible. If you Press the Elemental Skill, you will trigger the Tapestry effect. If you Press your Normal Attack, the Tailoring effect will be triggered instead.<br><br><color style='color:#FFD780;'>Tapestry</color><br> ·  Switches to the next character in your roster.<br> ·  Grants all your party members \"Seize the Moment\": When your active party member's Normal Attacks, Charged Attacks, and Plunging Attacks hit an opponent, \"Sode\" will execute a coordinated attack, dealing 100% of Fluttering Hasode's upward sweep DMG as <color style='color:#FFE699;'>AoE Geo DMG</color> at the opponent's location. DMG dealt this way is considered Elemental Skill DMG.<br> ·  \"Seize the Moment\" lasts 8s, and 1 of \"Sode\"'s coordinated attack can be unleashed every 2s. 2 such coordinated attacks can occur per \"Seize the Moment\" effect duration.<br><br><color style='color:#FFD780;'>Tailoring</color><br> ·  Chiori gains <color style='color:#FFE699;'>Geo infusion</color> for 5s.<br><br>When on the field, if Chiori does not either Press her Elemental Skill or use a Normal Attack within a short time after using Fluttering Hasode's upward sweep, the Tailoring effect will be triggered by default.",
                         "Icon": "UI_Talent_S_Chiori_05"
                     },
                     {
-                        "Name": "Украшенная парча",
-                        "Desc": "Когда член отряда поблизости создаёт <color style='color:#FFE699;'>Гео конструкцию</color>, Тиори на 20 сек. получает 20% <color style='color:#FFE699;'>бонус Гео урона</color>.",
+                        "Name": "The Finishing Touch",
+                        "Desc": "When a nearby party member creates a <color style='color:#FFE699;'>Geo Construct</color>, Chiori will gain 20% <color style='color:#FFE699;'>Geo DMG Bonus</color> for 20s.",
                         "Icon": "UI_Talent_S_Chiori_06"
                     },
                     {
-                        "Name": "Изящные очертания",
-                        "Desc": "Если на любом персонаже отряда надет не костюм по умолчанию или экипирован планер, который не является Крыльями новичка, то все персонажи вашего отряда получают эффект Стремительного шага: их скорость передвижения увеличивается на 10%.<br>В подземельях, Витой Бездне и Подземельях наказания этот эффект не действует. Эффект Стремительного шага не суммируется.",
+                        "Name": "Brocaded Collar's Beauteous Silhouette",
+                        "Desc": "When any party member is wearing an outfit apart from their default outfit, or is wearing a wind glider other than the Wings of First Flight, your party members will obtain the Swift Stride effect: Movement SPD is increased by 10%.<br>This effect does not take effect in Domains, Trounce Domains, and the Spiral Abyss. Swift Stride does not stack.",
                         "Icon": "UI_Talent_S_Chiori_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Шесть знаний шёлка",
-                        "Desc": "Площадь атак куклы-автоматона Тамото навыка <color style='color:#FFD780;'>Порхание хасодэ</color> увеличивается на 50%.<br>Кроме того, если в отряде есть персонажи <color style='color:#FFE699;'>Гео</color> помимо Тиори, после завершения выпада Порхания хасодэ активируются следующие эффекты:<br> ·  Призывает ещё одну Тамото. Одновременно может существовать только 1 дополнительная кукла-автоматон Тамото, призванная Тиори этим способом либо с помощью Гео конструкции.<br> ·  Активирует пассивный талант «Украшенная парча». Требуется разблокировать пассивный талант Украшенная парча.",
+                        "Name": "Six Paths of Sage Silkcraft",
+                        "Desc": "The AoE of the automaton doll \"Tamoto\" summoned by <color style='color:#FFD780;'>Fluttering Hasode</color> is increased by 50%.<br>Additionally, if there is a <color style='color:#FFE699;'>Geo</color> party member other than Chiori, Fluttering Hasode will trigger the following after the dash is completed:<br> ·  Summon an additional Tamoto. Only one additional Tamoto can exist at the same time, whether summoned by Chiori this way or through the presence of a Geo Construct.<br> ·  Triggers the Passive Talent \"The Finishing Touch.\" This effect requires you to first unlock the Passive Talent \"The Finishing Touch.\"",
                         "Icon": "UI_Talent_S_Chiori_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Пять цветов ткани",
-                        "Desc": "В течение 10 сек. после применения навыка <color style='color:#FFD780;'>Хиёку: Парные клинки</color> раз в 3 сек. рядом с вашим активным персонажем будет призываться простая кукла-автоматон Кину. Простая кукла-автоматон Кину будет атаковать врагов поблизости, нанося <color style='color:#FFE699;'>Гео урон по площади</color>, равный 170% урона куклы-автоматона Тамото. Этот урон считается уроном элементального навыка.<br>Выполнив 1 атаку или просуществовав 3 сек., простая кукла-автоматон Кину покидает поле боя.",
+                        "Name": "In Five Colors Dyed",
+                        "Desc": "For 10s after using <color style='color:#FFD780;'>Hiyoku: Twin Blades</color>, a simplified automaton doll, \"Kinu,\" will be summoned next to your active character every 3s. Kinu will attack nearby opponents, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> equivalent to 170% of Tamoto's DMG. DMG dealt this way is considered Elemental Skill DMG.<br>Kinu will leave the field after 1 attack or after lasting 3s.",
                         "Icon": "UI_Talent_S_Chiori_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Четыре украшения парчи",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Порхание хасодэ</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Four Brocade Embellishments",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fluttering Hasode</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chiori_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Три любезности портного",
-                        "Desc": "В течение 8 сек. после активации последующего эффекта пассивного таланта Сшито на заказ попадание обычных атак, заряженных атак и атак в падении вашего активного персонажа по противнику поблизости призывают рядом с ним простую куклу-автоматона Кину. Таким способом можно призвать 1 простую куклу-автоматона Кину раз в 1 сек., но не более 3 раз в течение одного и того же эффекта Поймав мгновение или Покрой пассивного таланта Сшито на заказ. Этот эффект может возникнуть раз в 15 сек.<br>Требуется разблокировать пассивный талант Сшито на заказ.",
+                        "Name": "A Tailor's Three Courtesies",
+                        "Desc": "For 8s after triggering either follow-up effect of the Passive Talent \"Tailor-Made,\" when your current active character's Normal, Charged, or Plunging Attacks hit a nearby opponent, a simplified automaton doll, \"Kinu,\" will be summoned near this opponent. You can summon 1 Kinu every 1s in this way, and up to 3 Kinu may be summoned this way during each instance of \"Tailor-Made\"'s Seize the Moment or Tailoring effect. The above effect can be triggered up to once every 15s.<br>Must unlock the Passive Talent \"Tailor-Made\" first.",
                         "Icon": "UI_Talent_S_Chiori_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Два шёлковых пера",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Хиёку: Парные клинки</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Two Silken Plumules",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hiyoku: Twin Blades</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chiori_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Следуя единому принципу",
-                        "Desc": "Активация последующего эффекта пассивного таланта Сшито на заказ сокращает откат навыка самой Тиори <color style='color:#FFD780;'>Порхание хасодэ</color> на 12 сек. Требуется разблокировать пассивный талант Сшито на заказ.<br>Кроме того, урон обычных атак Тиори увеличивается на 235% от её собственной защиты.",
+                        "Name": "Sole Principle Pursuit",
+                        "Desc": "The DMG dealt by Chiori's Normal Attacks is increased by an amount equal to 235% of her DEF.<br>If the Passive \"Tailor-Made\" is unlocked, after triggering any follow-up effect of \"Tailor-Made,\" the CD of <color style='color:#FFD780;'>Fluttering Hasode</color> is decreased by 12s.",
                         "Icon": "UI_Talent_S_Chiori_04"
                     }
                 ]

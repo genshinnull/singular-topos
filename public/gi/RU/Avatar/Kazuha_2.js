@@ -4,471 +4,471 @@ var _AvatarFetterConfig_ = {
     "47": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "При первой встрече большинство принимает Каэдэхара Кадзуху за юнгу флота Южного Креста. В конце концов, этот мирный молодой человек в свободное время любит читать стихи, а разговоры ведёт неторопливо. Кто бы мог подумать, что он возглавляет списки разыскиваемых сёгунатом Инадзумы? Даже когда Бэй Доу с её тонким знанием людей решила принять его в команду, то понятия не имела, что он обращается с мечом с мастерством бывалого воина. Быть может, лишения и невзгоды сгладили острые грани юноши, или это сдержанность, что удерживает его клинок в ножнах.",
+                "Title": "Character Details",
+                "Content": "Most people who meet Kaedehara Kazuha for the first time might be inclined to assume that he is just a trainee sailor with the Crux Fleet.<br>After all, he is a gentle soul who enjoys reciting poetry when idle, and who speaks to everyone in a leisurely manner. Who could tell that he is a wanted man throughout Inazuma?<br>Even Beidou, ever the good judge of character, could not tell that Kazuha could wield a sword with the skill of a seasoned warrior when she first decided to take him in.<br>Who knows if it was the storms of life that smoothed out his rough edges, or if his natural restraint has kept his edge sheathed.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Южный Крест, вооружённый флот Ли Юэ, уже многие годы ходит по морям, и его матросы уже давно привыкли к причудам чужих краёв. Поэтому никого не удивляет, что на флагмане флота, «Алькоре», служит выходец из другой страны. Его взяли на борт, когда «Алькор» стоял в инадзумском порту на острове Рито. Капитан Бэй Доу и этот молодой человек подружились, а когда он поднялся на корабль, Бэй Доу сказала команде: «Этот парень некоторое время побудет с нами. Позаботьтесь о нём». Матросы доверяли суждениям Бэй Доу, а потрясающее умение инадзумца предсказывать погоду перевешивало его скрытность о своём прошлом, поэтому они приняли его. Тем не менее любопытство матросов не угасало, и под разными предлогами они частенько расспрашивали его о пережитом. «Говорят, в Инадзуме делают отменные мечи, и чем ты важнее, тем круче у тебя меч. А как насчёт твоего?» «...» Кадзуха всегда отмалчивался. Не получив ответов, моряки в конечном счёте сдались, пока однажды старпом Чжун Цзо не получил неожиданный ответ на свою случайную жалобу. «Слышь, инадзумец? А ты ведь ещё нам даже имени своего не сказал. И как нам тебя называть?» - моряк мозолистой ладонью вытер со лба пот. «Меня зовут Каэдэхара Кадзуха. Вы оказали мне честь, приняв меня, и я перед вами в долгу. Поэтому зовите меня просто Кадзуха».",
+                "Title": "Character Story 1",
+                "Content": "The Crux, an armed fleet from Liyue, spends much of the year on the high seas, and its sailors are quite used to the vagaries of life in other nations. So they were more curious than surprised when an outlander began serving as a sailor on their flagship, the Alcor.<br>The sailor in question was picked up when the Alcor docked at the Inazuman port of Ritou.<br>Beidou had made friends with this young man, and when he came on board, she told her crew, \"This guy's gonna be staying with us for a while. Take care of him, now.\"<br>The sailors trusted Beidou's judgment and admired the newcomer for his martial prowess, not to mention his ability to predict the weather, so they were happy to overlook his reticence to discuss his past, and welcomed him aboard.<br>Still, their curiosity did not abate, and they would often find all sorts of excuses to try and ply him for information about his experiences.<br>\"I've heard that they make some sweet blades there in Inazuma and that the bigger the fish you are, the swankier the sword. So, uh... how's yours measure up?\"<br>\"...\"<br>Kazuha would remain silent in the face of all such queries.<br>Over time, after countless attempts to garner a response proved futile, the sailors would simply give up asking.<br>Eventually, it was an off-the-cuff remark from Chief Mate, Juza, just a few days later that finally managed to elicit a reply.<br>\"Hey, Inazuma boy. What are the lads supposed to call you if they don't even know your name?\"<br>The young sailor wiped the sweat from his brow with his callused hands.<br>\"My name is Kaedehara Kazuha, a wandering samurai. I am in your debt for taking me in, so just call me 'Kazuha.'\"",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Кадзуха родился не в семье простолюдинов, но в знатном древнем роду - он последний сын клана Каэдэхара. Даже среди знатных семейств Инадзумы имя Каэдэхара гремело громче других. Но судьба изменчива, и к тому времени, когда Кадзуха стал наследником, род уже был разорён. Предотвратить его падение молодой хозяин Кадзуха был не в силах. Но, невзирая на это бессилие, когда деньги от дома покрыли долги, а прислуга была распущена, он вздохнул с облегчением: воспользоваться этой возможностью и стать вольным скитальцем было совсем недурно. Всю жизнь Кадзуха мечтал бродить по горам и лесам, ведь он восхищался красотой и естественностью природы ещё с детства. Для Кадзухи природа никогда не была немой - чувства и настроения она выражала особым языком. Когда вдруг стихает ветер и всё кругом замирает, значит, вот-вот зайдётся в рыданиях небо. А внезапная дрожь на пруду есть знак надвигающегося землетрясения. Такой самобытной поэтичностью наделила Кадзуху природа, а роскошь его никогда не привлекала. И раз родовое бремя больше его не тяготило, можно было отправиться налегке по белу свету. Так Кадзуха, словно подхваченный ветром лист, начал своё путешествие.",
+                "Title": "Character Story 2",
+                "Content": "Kazuha was not born a commoner. He hails from an Inazuman noble house of old, the last son of the Kaedehara Clan.<br>Inazuma City is home to many illustrious clans, and the Kaedehara name was once one of the most renowned among them. But fortune is fickle, and the Kaedeharas' fortunes had already collapsed by the time they were Kazuha's to inherit.<br>As the young master of the house, Kazuha could do nothing but watch as his family's future crumbled around him. But as helpless as this made him feel, when the moment came that the home was officially repossessed and the last attendant was finally dismissed, he breathed a sigh of relief: As far as he was concerned, this was a golden opportunity to begin leading a free and wandering life.<br>He had always longed to roam the mountains and forests, and had held a deep admiration for the beauty and authenticity of nature since his youth.<br>To Kazuha, nature had never been silent. It had always spoken to him, conveying its feelings in its own unique language.<br>When the wind ceases to speak and the world falls silent, that is the calm before the skies begin to weep. When silent springs suddenly leap into activity, it is the omen of a great earthquake.<br>These are the unique poetics that nature has bestowed upon him, and Kazuha was never one to be preoccupied with luxury anyway — so if the burden of family responsibility should drop from his shoulders, why not go wandering, and travel light?<br>Thus did Kazuha strike out on his journey, like a falling leaf in the yard carried away by the wind.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "Каждый странник должен быть в чём-нибудь хорош. Конёк Кадзухи - предсказывать погоду. С тех пор, как Кадзуха покинул Инадзуму, он повсюду странствовал. Теперь всё было по-другому: небо, земля, да горы с морями стали ему родным домом. В прогулках под плывущими облаками с музыкой вод и ветров он обрёл счастье. Всё увиденное и услышанное в пути было наполнено новизной. В таком расположении духа Кадзуха шёл к горе на юге. Стояло дождливое раннее лето, и горные тропы превратились в вязкую грязь. Заходило солнце. Кадзуха отправился искать убежище от дождя и в конце тропы увидел соломенную хижину. Бродячий купец, с которым ему случилось познакомиться по пути, увидел её и радостно воскликнул: «Кадзуха, смотри! Теперь нам есть где заночевать!» Кадзуха не ответил, но внимательно прислушался и только потом молвил: «Если хочешь знать моё мнение... лучше туда не ходить». Купец, не желая стоять под дождём, оставил Кадзуху и устремился к хижине. На стук открыла миловидная женщина, которая предложила ему укрыться от дождя, а ещё ароматного чаю, горячей еды и даже ночлег. Быть может, еда была так хороша, что стоило купцу поесть, как он сразу сомлел и уснул. Когда он проснулся, крыши над головой не было, глаза слепило солнце и рядом стоял и улыбался один лишь Кадзуха. Едва купец открыл рот, как его тут же вырвало пожёванными листьями и грязью. Ну а вместо мягкой, тёплой постели под ним была мокрая земля. Кадзуха рассмеялся и пояснил: «Ветер рядом с жилищем обычно тише. Но на этой горе звук ветра неизменный. А ещё эта хижина будто с неба упала. Мне кажется, над тобой подшутил бакэ-дануки. Ох, в следующий раз будь осторожнее и прислушивайся к ветру».",
+                "Title": "Character Story 3",
+                "Content": "All travelers who outdoors roam need some skill to call their own. For Kazuha, this is his ability to read the sounds of nature.<br>After leaving Inazuma City, Kazuha wandered here and there. Things were different now: all of nature was his treasured home, and the sounds of wind and water beneath the sight of drifting clouds set his heart at ease.<br>All that he saw on the road filled him with curiosity. It was in this state of mind that Kazuha arrived at a mountain in the south.<br>It was early summer, and the frequent and heavy rainfall had turned the mountain roads to mud. Seeing that night was soon to fall, Kazuha decided to find somewhere to shelter from the rain. No sooner had he had this thought than he turned around to see a small straw hut at the far end of the road.<br>The traveling merchant with whom he was traveling at that time whooped for joy at the sight of the hut: \"Kazuha, look! We'll have a roof over our heads tonight!\"<br>But Kazuha did not speak. He paused and listened intently for a long while before he finally replied: \"If you were to ask my opinion... it may be best to stay away.\"<br>But the merchant did not wish to remain in the rain. He left Kazuha and made his way to the house.<br>Upon knocking at the door, the traveling merchant was met by a lovely woman who offered him shelter, tea, food, and even bedding for the night.<br>Perhaps it was the excellent food, but the merchant quickly became drowsy and fell asleep immediately after finishing his meal.<br>When he awoke the following morning, there was no roof over his head. The bright sunlight pierced his eyes, and all he could see was Kazuha standing nearby, looking down at him and smiling.<br>Before the merchant could speak, he vomited a great pile of leaves and mud. And as for the bedding upon which he had slept so soundly, ah, it too was mud.<br>Kazuha smiled and said: \"The wind is weaker where there are houses. Yet here stood a hut, and there was no change in the mountain breeze. I think you might have been the victim of a bake-danuki's prank. Never mind. Next time, listen more closely to the wind and tread with care.\"",
                 "Tips": [
-                    "Уровень дружбы 4"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "История персонажа 4",
-                "Content": "В странствиях Кадзуха повстречал самых разных друзей. С одним из них он стал особенно близок, и некоторое время они странствовали вместе. Но цели их путешествий были разные, и однажды им предстояло расстаться. Случайные прохожие, они понимали друг друга так, будто их свела сама судьба. Они бы на время расстались, но обязательно встретились бы вновь. По крайней мере, так считал Кадзуха. Но произошло нечто, что не оставило и следа от его беззаботности - сёгун Райдэн лично огласила указ об охоте на Глаза Бога и поклялась отнять их все. Обладатели Глаз Бога, даже Кадзуха, пришли в смятение, сменили свои имена на чужие, а дни и ночи проводили в убежищах. И тогда до Кадзухи дошла поразительная новость: кто-то осмелился на дворцовую дуэль. Это был не кто иной, как друг Кадзухи. Проигравшего в такой дуэли ожидало наказание великого сёгуна, но даже столь великая опасность не поколебала его решимости столкнуться с могущественным соперником и показать всем, что означает храбрость. Но объявлять дуэль в такое время... Если он проиграет, безжалостные молнии сёгуна поглотят его жизнь. Даже неизменно безмятежный Кадзуха более не мог сохранять спокойствие. Он обнажил меч и вихрем ворвался в Тэнсюкаку, но уже было слишком поздно... От меча друга остались одни осколки, а его Глаз Бога стал пустой оболочкой. С горечью в сердце Кадзуха был вынужден спасаться бегством, а сёгунат заклеймил его как опасного преступника. С тех пор Кадзуха беспрестанно сражался, более не зная покоя. Кадзуха нисколько не боялся боя, но из-за постоянных сражений сделался растерянным и опустошённым. Он не сожалел, что попытался спасти своего друга, и не обвинял его, что тот оставил его в одиночестве, только... «Неужели единственный способ отстаивать идеалы - постоянно сражаться с другими?»",
+                "Title": "Character Story 4",
+                "Content": "Kazuha made many friends during his travels. One of them was particularly close to his heart, and for a time, the two journeyed together.<br>But they too would part, for their destinations were different.<br>To have met merely by chance and then form such a strong bond, there must be a fated connection between them... so, although they would part ways for now, surely they would meet again. Or so Kazuha thought.<br>But something happened soon thereafter that would shatter his calm disposition — the Almighty Shogun promulgated the Vision Hunt Decree and swore to retrieve all Visions.<br>All who wielded them, including Kazuha, were stricken with panic, concealing their identities and going into hiding.<br>It was then that Kazuha received shocking news: Someone had dared to call for a \"duel before the throne,\" and that someone was none other than Kazuha's dear friend.<br>The defeated party in a duel before the throne would face punishment at the hand of the Shogun herself. His friend was prepared to risk all to come before the throne, partly for the chance to fight against a strong foe, but also to demonstrate the meaning of courage to all.<br>And yet, to call for this challenge now, of all times... Kazuha feared that his punishment, should he fail, would be absolute: The Almighty Shogun would unleash her lightning upon him in its full fury, and it would surely take his life.<br>Even the normally calm Kazuha could not restrain himself. He drew his sword and stormed into Tenshukaku like a whirlwind... But alas, he arrived too late.<br>His friend's sword lay shattered in pieces, his Vision now an empty husk. Now a wanted man himself, Kazuha fled with grief in his heart.<br>From that moment on, the days of peaceful wanderings were over, and Kazuha's life became an unending series of battles.<br>Kazuha did not fear battle, of course, but the constant fighting left him feeling lost and perplexed.<br>He did not regret having set out on his doomed rescue mission, nor did he begrudge his friend for leaving him, but he could not help but think...<br>\"Is this endless conflict truly the only way to assert one's ideals?\"",
                 "Tips": [
-                    "Уровень дружбы 5",
-                    "Завершите главу «Осенний ветер, багряные листья»"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Autumn Winds, Scarlet Leaves\""
                 ]
             },
             {
-                "Title": "История персонажа 5",
-                "Content": "Теперь флот Южного Креста - дом Кадзухи, и вместе они ходят по морям. Иногда его всё ещё находят неприятности, но с поддержкой флотских справляться с ними куда проще. В вороньем гнезде «Алькора», взирая на лазурное море и синее небо, он нашёл время для осмысления пережитого в тревожном прошлом. «Каждый самурай желает прожить пламенную жизнь, снискав наивысшей славы с мечом в руках. Но всегда найдутся те, кого низменные желания уведут с пути человечности и справедливости. Боги жаловали нам, смертным, плоть, кровь и своё покровительство не для того, чтобы мы друг друга изничтожали. Клинок в моих руках должен не губить, но спасать. Таков мой путь самурая, и я буду придерживаться его до последнего издыхания». Эти мысли вдохновили Кадзуху записать несколько строк в качестве максимы, чтобы возвращаться к ней в будущем... но тут снизу донёсся раздражённый окрик: «Эй, Кадзуха, довольно любоваться облаками! Спустись-ка и помоги тут!» Ладно, это рулевой Хай Лун зовёт. Максиме придётся подождать.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Оболочка Глаза Бога",
-                "Content": "Кадзуха с огромным удивлением узнал, что в той великой битве Глаз Бога засиял на несколько мгновений. Везде и всюду он искал того, кто мог бы зажечь этот Глаз Бога вновь, но его огонёк неожиданно ожил для самого Кадзухи. Казалось, будто это ему помогал покойный друг. Оболочка Глаза Бога не только доказала это, но и принесла Кадзухе множество судьбоносных встреч: ему помогали люди из сопротивления, его спасла и приняла на корабль Бэй Доу, а ещё он встретился с {F#легендарной Путешественницей}{M#легендарным Путешественником}... Жизнь была полна тягостных скитаний, но были и ни с чем не сравнимые встречи. Его жизнь походила на путь через горы: иногда идти было невыносимо, но порой было достаточно протянуть руку, чтобы прикоснуться к облакам.",
-                "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Всевидящий бог, бренный мир»."
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Рассветный туман вуалью лёг на горные кручи, а по узкой тропе шёл один Кадзуха. Кругом царила тишина, и ни трепет крыльев, ни стрекот насекомых не смел её нарушить. Волны и те словно задремали. Остался лишь угасающий шёпот ветра. Кадзуха высунул язык - на вкус воздух оказался мрачным и душным. Он знал: пойдёт дождь. Он пристально посмотрел вперёд и вдали увидел струйку дыма да несколько соломенных хижин. Значит, этой ночью у него мог бы быть ночлег. Когда он сказал хозяину хижины, что пойдёт проливной дождь, тот сначала не поверил, но едва дошло до полудня, как хлынул ливень. Поражённый умением путника хозяин радушно предложил кров и еду. Ночью всё ещё было холодно. Кадзуха закутался в одеяло и под шум бивших по листьям капель невольно погрузился в раздумья. С тех пор как клан Каэдэхара оказался разорён, а Кадзуха отправился в странствия, он побывал на множестве островов и познал уйму трудностей, что поджидают любого путника. Чтобы перебраться с одного острова Инадзумы на другой, часто требовалось преодолевать море. Кадзуха в одиночку переплывал на маленьком, медленном челноке, и ветра с грозами делали его путь ещё труднее и опаснее. Но путь этот, где небо и земля - дом, а всё живое - друзья, был полон бесконечного очарования. «Пустому» сердцу весь мир будет «пустой», а если сердце «чистое», то и всё под небесами будет «чистым». С клинком в руке и справедливостью в сердце он мог пройти свой путь с песней и без страха взирать на опасности. Разобравшись таким образом в своих чувствах, Кадзуха уснул глубоким сном. А на следующий день он проснулся под щебетание птиц и с сияющим Глазом Бога в руке.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "«Подхваченный ветром, омытый грозой, с мечом, хоть босой, но вернусь я домой». Меня зовут Каэдэхара Кадзуха. Я скиталец, странствующий по всему свету. Раз уж мы с тобой путешественники, давай я составлю тебе компанию.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Природа",
-                "Content": "Какой очаровательный вид... Его одного достаточно, чтобы сделать из любого человека странника.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Мелодия",
-                "Content": "Кругом листва, а я как раз знаю подходящую мелодию. Хочешь, сыграю?",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Искусство меча",
-                "Content": "Куда бы не унесли меня ветра путешествий, память о доме остаётся со мной. Этот меч... единственное, что связывает меня с родиной.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Прогулки под ливнем проясняют сознание. Но после дождя стоит побыстрее просушить одежду.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "В сравнении с теми грозами, которые я повидал в море, это ещё ничего.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Обожаю снег. Всё затихает, и никто не потревожит мой сон.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Яркое солнце и синее небо радуют сердце.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Пение птиц на рассвете - дар природы. Отправляемся в путь. Наше странствие начинается.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Полуденное солнце навевает дрёму. Поищем место для привала?",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Я смотрю на луну и прислушиваюсь к ветру. В чаше вино, а на сердце покой... Чудесного тебе вечера.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Ветер затих... Замолчал мир. Сейчас лучшее время, чтобы как следует отдохнуть. До завтра.",
-                "Tips": []
-            },
-            {
-                "Title": "О Кадзухе: Плавание",
-                "Content": "Вообще, не каждую ночь на море волны и ветер. В ясную погоду луна освещает водную рябь, а косяки рыб кружат близ корабля. В такие мгновения, когда я сижу на носу и смотрю вдаль, чувствую, что это странствие того стоило... Жаль только, что матросы орут свои песни. Разве им не нужно спать?",
-                "Tips": []
-            },
-            {
-                "Title": "О Кадзухе: Самурайское благородство",
-                "Content": "Когда-то клан Каэдэхара был знаменитым самурайским кланом. Жаль, что по наследию мне не досталось ничего, кроме титула. Но мне довольно и этого. Самураю нужна не роскошная жизнь, а поэзия, вино и меч.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Выход в море",
-                "Content": "Выйдем вместе в море, когда выдастся погожий денёк?",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Приятная беседа",
-                "Content": "Мне нравятся искренние люди, потому что с ними можно говорить без стеснения. Если у тебя есть что сказать, говори без утайки. Я слушаю все голоса природы, включая и твой.",
+                "Title": "Character Story 5",
+                "Content": "The Crux Fleet became Kazuha's new home, and he drifted on the ocean wherever it took him.<br>Trouble still found him from time to time, but no issue was insurmountable with the support of the Crux crew.<br>From his vantage point on the Alcor's crow's nest, gazing out at the azure sea and sky, he finally had the space to think over the tumultuous events of his past and what it all meant to him.<br>\"Every samurai wishes to live their life with passion and to claim the greatest reputation possible using the sword in their hands.\"<br>\"But there will always be those whose base desires lead them astray from the path of justice and virtue, and whose blades leave an endless trail of enmity in their wake.\"<br>\"Surely the heavens did not give us fleshly forms and the gods did not watch over our lives all so that we might take up arms against one another.\"<br>\"Then, this sword I wield is not meant to slay, but to save...\"<br>\"Yes, this shall be my path as a samurai, and I shall defend it all my days.\"<br>As he reached the conclusion of his thoughts, Kazuha was suddenly inspired to pen down a few verses to serve as a maxim for himself thereafter... but before he could get started, he was interrupted by an irate voice from down below:<br>\"Hey, Kazuha, quit gawking at the sky — get down here and lend a hand!\"<br>It seemed the maxim would have to wait for another day. Whatever the helmsman, Sea Drake, needed help with clearly couldn't wait.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Глаз Бога...",
-                "Content": "Мне видится, что Глаз Бога - доказательство силы, а не её источник. Он символизирует волю смертных идти вперёд, а самураи в этих устремлениях полагаются на свои клинки.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся: Бамбуковые мечи",
-                "Content": "О, ты хочешь научиться искусству фехтования? Посмотрим... Вот, возьми. Это один из бамбуковых мечей, которые я только что сделал. С ними мы сможем потренироваться без опасений, что кто-нибудь поранится.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся: Кленовые листья",
-                "Content": "«Горная тропка укрыта листами цвета огня, клич печальный оленя доносят ветра до меня» ...Я очень люблю кленовые листья. Печально, что случается так много прощаний, когда они становятся красными.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Не кричите, чайки! Отныне я вновь странник.",
-                "Tips": []
-            },
-            {
-                "Title": "О Бэй Доу...",
-                "Content": "Я обязан Бэй Доу жизнью. Она приняла меня, когда я бежал из Инадзумы, и в наиболее трудный этап моей жизни наделила меня храбростью вернуться. Она - боевой товарищ, которому мы с командой можем доверять.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Горо...",
-                "Content": "Когда я был в розыске, сопротивление много мне помогало. Знакомство с генералом Горо было мимолётным, но он произвёл на меня неизгладимое впечатление. Он говорит всё, как на духу. Он переносит радости и невзгоды вместе с подчинёнными и готов отдать жизнь ради друзей. Мы с ним отлично поладили.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кудзё Сара: Отношение...",
-                "Content": "Она нанесла моему другу поражение на дворцовой дуэли, и я признаю её силу. Но она использует эту силу, чтобы выполнять грязную работу своей хозяйки, беспрестанно бросая войска клана Кудзё на поиски и изъятие Глаз Бога. Этого я простить не могу.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кудзё Сара: Новые взгляды...",
-                "Content": "Вот как... Оказывается, у неё есть свои идеалы, за которые она сражается. Любопытно, сможет ли клан Кудзё после этих смутных времён вернуться к былому процветанию?",
+                "Title": "Vision Shell",
+                "Content": "Kazuha was just as surprised as everybody else when the Vision briefly lit up during that great battle.<br>For in all the time that he had spent searching high and low trying to find someone who might rekindle it, never had he imagined that he could be the one to cause its light to shine once more. It was almost as if his late friend were lending him his aid from behind the scenes.<br>This empty shell of a Vision not only proved this, but had also brought him many fateful encounters along the way:<br>He had been aided by the resistance, saved and taken in by Captain Beidou, and he had even met the fabled Traveler...<br>In life there were seasons of hopelessness and desperation, but there were also moments of great serendipity.<br>His journey was like the rise and fall of a mountain path — at times, the struggle was all but too much to bear, but there would always be moments when he would touch the clouds.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "О сёгуне Райдэн...",
-                "Content": "С тех пор как я покинул Инадзуму, я часто задавался вопросом: не из-за той дворцовой дуэли ненавижу ли я сёгуна Райдэн? Не из-за смертельного удара, который она нанесла моему другу? Я долго об этом размышлял, и пришёл к выводу, что нет. Мой друг принял благородную смерть в дуэли, и в действиях сёгуна не было несправедливости. Моё негодование вызвано Охотой на Глаза Бога. Никто не смеет лишать другого человека надежды и мечтаний. Даже божество.",
+                "Title": "Vision",
+                "Content": "The morning mist covered the mountains like a blanket as Kazuha trod a small trail alone.<br>The world was silent. Not a single feather flapped, and not a single cicada sang.<br>Even the roiling waves seemed to have fallen into slumber, leaving just the faint whisper of the wind audible against the silence. Kazuha stuck out his tongue — the air tasted heavy and gloomy.<br>This told him that it would soon rain.<br>He peered into the distance and spotted a plume of smoke up ahead. Below it were several straw huts. Tonight, it seemed, he would have a roof over his head.<br>He informed the owner of the house that a storm was coming. At first, he was met with skepticism, but come noon the rains arrived right on cue.<br>In awe of this wanderer's skill, the master of the house eagerly offered him lodging.<br>The storm raged into the night. Kazuha held his quilt close, and as he listened to the onslaught of rain against the autumn leaves, his mind began to wander.<br>In the time since the Kaedehara Clan's fortune had faded away and he had set off on his journey, Kazuha had traveled across many of Inazuma's islands and had become intimately acquainted with the plight of the wanderer.<br>Moving between islands usually necessitated traveling by sea. Kazuha would make these trips alone, in a small, slow boat, making things all the more perilous when he had to battle against strong headwinds or violent thunderstorms...<br>And yet, there was limitless fascination to be found in this same journey of his, where the vast sky and boundless earth was his home, and all living things that inhabited them were his friends.<br>If one's heart is empty, all under heaven is empty.<br>But if one's heart is pure, all under heaven is pure.<br>With his sword in his hand and his chosen path in his heart, he could go on his way with a song on his lips and with nothing to fear, no matter the perils he may face.<br>Kazuha slept soundly that night, his mind at rest having made peace with his feelings.<br>The next day, he awoke to the sound of birds... and a shining Vision lying upon his chest.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "\"Come driving rain or winds that churn, I shall return, by blade alone, armed, if barefoot, to my home...\" I am Kaedehara Kazuha, a wanderer who roams the land. Since we are both travelers, let us journey together for a time.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Nature",
+                "Content": "This scenery is wonderful... Surely enough to convince anyone to become a wanderer.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Playing a Tune",
+                "Content": "There are leaves around — and I know just the tune to accompany them, if you wish to hear it.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Bladework",
+                "Content": "Wherever in this world I roam, I carry memories of my home... This blade... It is the last link I have to the land of my birth.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Taking a stroll in the middle of a downpour certainly rouses the spirit... but it's best to dry your clothes as soon as possible after the rain stops.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Compared to the storms I've encountered out at sea, this is really quite tame.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "I love it when it snows. The world falls completely silent... and I can sleep undisturbed.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Clear weather all around brightens the heart.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "The birdsong at daybreak is nature's gift to us. Let us go. Our journey begins anew.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "...The midday sun has a way of making one yearn for a moment of sleep. What say we find ourselves a place to rest?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "I gaze up at the moon and lend my ear to the gentle breeze, with wine in my cup and peace in my heart... Have a wonderful evening.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "The wind has ceased... The world is silent, so now is the best time to rest well. See you tomorrow.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kaedehara Kazuha: Sailing",
+                "Content": "In truth, not every night out at sea is filled with wind and waves. When the weather is clear, the moonlight flows over the rippling water, and schools of fish circle the ship's hull. At moments like that, when I look out into the distance from the prow, I feel like this journey is worth it... The only thing that takes away from that feeling is the sailors' singing. They're so loud... don't they need to sleep?",
+                "Tips": []
+            },
+            {
+                "Title": "About Kaedehara Kazuha: Samurai Nobility",
+                "Content": "The Kaedehara Clan was once a famed samurai clan. It's a pity that by the time the noble name passed to me, the title itself was all that was left. But it is enough for me. A samurai has no need of a lavish life — we find all that we need in wine, song, and the blade in our hands.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Going Out to Sea",
+                "Content": "What say you join me out at sea someday when the weather's fine?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Frank Speech",
+                "Content": "I like frank people, because we can freely speak our minds to one another. There is no need to hide anything that you wish to say. I hear the voices of all things in nature, and that includes yours.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "As I see it, a Vision is the proof of one's strength, not the source of it. It symbolizes the mortal desire to always keep moving forward, but in this endeavor, we samurai place our faith in our blades alone.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Bamboo Blades",
+                "Content": "Ah, you'd like to learn the art of the sword? Let me see... Alright — here, take this. It's a bamboo blade I just made. With these, we can practice sparring without having to worry about getting injured.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Maple Leaves",
+                "Content": "\"On this mountain path, where the red leaves lifeless lie... My heart calls for a companion, echoing the deer's cry...\" Hm... I do love maple leaves, but it is a shame that so many goodbyes seem to happen when they turn red.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Farewell, dear gulls, please calm your cries. From this day forth, I am a wanderer once more.",
+                "Tips": []
+            },
+            {
+                "Title": "About Beidou",
+                "Content": "I owe Beidou my life. She took me in when I fled from Inazuma and gave me the courage to return there at the most difficult time of my life. She is a comrade in whom I and all the other sailors can place our trust.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Gorou",
+                "Content": "When I was a wanted man, the resistance gave me a lot of help. The time I spent with Gorou was brief, but he left a deep impression on me. He's the type of person who says whatever's on his mind. He shares the highs and lows of his subordinates, and is never afraid to draw his sword for the sake of a friend. That's the kind of person I can really get along with.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kujou Sara",
+                "Content": "She defeated my friend in a duel before the throne, which I accept as proof of her great strength. But she uses that strength to serve as an oppressor's lackey, leading the Kujou Clan's troops to relentlessly seek out and confiscate Visions. This... I cannot forgive.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kujou Sara: Changing Perspective",
+                "Content": "I see... So she does have her own ideals that she is fighting for. But I have to wonder: can the Kujou family flourish as they did before once this storm has passed?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "I've asked myself this question many times since leaving Inazuma. Do I simply resent the Raiden Shogun because of what happened in that duel? Because of the lethal stroke she dealt my dear friend? I've thought about this a good long time, and I believe the answer is no. My friend died an honorable death in that duel, and the Shogun was not unjustified in her conduct. My dissatisfaction with her has its roots in the Vision Hunt Decree. No one has the right to rob another of their hopes and dreams — not even a god.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Autumn Winds, Scarlet Leaves\""
                 ]
             },
             {
-                "Title": "О Камисато Аяке...",
-                "Content": "Уверен, все в Инадзуме слышали имя «Сирасаги Химэгими». Старшая дочь клана Камисато близка к совершенству, хоть и наши пути не пересекались. Интересно, какого она мнения о сегодняшней Инадзуме?",
+                "Title": "About Kamisato Ayaka",
+                "Content": "I'm sure everyone living in Inazuma has heard of the \"Shirasagi Himegimi.\" The lady of the Kamisato Clan is as perfect as a person can be, though our paths have seldom crossed. I wonder what she thinks of the state of Inazuma today?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Ёимии...",
-                "Content": "В прошлый раз, когда она поручила капитану Бэй Доу доставить фейерверки в Ли Юэ, мне пришлось разгружать всё самому. Какие они тяжёлые! Вряд ли кто-нибудь ещё делает такие же огромные фейерверки, как она.",
+                "Title": "About Yoimiya",
+                "Content": "The last time she commissioned Captain Beidou to ship fireworks to Liyue, I unloaded the shipment myself. They were so heavy! I doubt that anyone besides her could make such huge fireworks.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Сангономии Кокоми...",
-                "Content": "Когда я был в сопротивлении, меня окружали бойцы, которые равнялись на госпожу Сангономию. Она любит своих солдат, редко вступает в кровопролитные бои и всегда побеждает с минимальными потерями. Я слышал, что ей также пришлось возглавить правительство и взять на себя внешние связи острова Ватацуми. Она очень занята...",
+                "Title": "About Sangonomiya Kokomi",
+                "Content": "During my time with the Resistance, there was no one among our ranks who wouldn't look up to Her Excellency. As someone with a great passion for military matters, victory at all costs isn't really part of her ethos. She'd always try to limit the casualties to the minimum while planning her next move. By some accounts, it also seems that she seeks to take charge of both internal and foreign affairs for Watatsumi Island. Wouldn't that be too much to expect of herself though?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "О Сиканоине Хэйдзо...",
-                "Content": "Пусть вас не обманывает его веселый нрав. Как только он берётся за дело, его неугомонная энергия превращается в острую сосредоточенность. Это достойно восхищения.",
+                "Title": "About Shikanoin Heizou",
+                "Content": "Don't be deceived by his happy-go-lucky disposition. As soon as he gets working on a case, that restless energy he carries around turns into a razor-sharp focus. It's quite remarkable to witness.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Кадзухе I",
-                "Content": "Хочешь узнать обо мне больше? Как видишь, я всего лишь странствующий самурай, которого можно было повстречать где угодно.",
+                "Title": "About Kaedehara Kazuha: I",
+                "Content": "You'd like to know more about me, you say? Well, as you see, I am but a wandering samurai that you could have run into just about anywhere.",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Кадзухе II",
-                "Content": "У меня очень острый слух. Я слышу, как несётся по горам ветер, как расходятся облака, как в лесу грызут яблоки лисята, как крабы выдувают пузырьки... Это дар природы. Он позволяет мне почуять опасность задолго до её наступления.",
+                "Title": "About Kaedehara Kazuha: II",
+                "Content": "I have a very keen sense of hearing. My ears pick up all sorts of sounds: the wind through the mountain passes, the parting clouds, the sound of foxes chewing on apples in the forest, the sound of crabs blowing bubbles... This is nature's favor, it allows me to sense danger long before it draws near.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Кадзухе III",
-                "Content": "В детстве я обожал дождь. Звуки его убаюкивали меня, погружая в беспечный сон. А теперь, когда я вырос, мои чувства стали... неоднозначными. Мне, конечно же, нравится слушать дождь, но когда надвигаются тёмные тучи, я не могу не посетовать: «Найдётся ли сегодня добрый человек, который приютит меня на ночь?» Слушать дождь в мокрой одежде не очень приятно. Особенно портит настроение насморк.",
+                "Title": "About Kaedehara Kazuha: III",
+                "Content": "I used to love the rain when I was small. The sound of it would lull me into a peaceful sleep. But since I've grown older, my feelings have become more... complicated. I still like to listen to the rain today, but whenever I see the storm clouds start to gather, my heart sinks and I can't help but wonder: \"Hm... will some nice person let me stay the night today?\" Listening to the rain in drenched clothes is hardly peaceful — hehe... nothing can be when you're constantly interrupting yourself by sneezing.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Кадзухе IV",
-                "Content": "Я никогда не задерживаюсь подолгу в одном и том же месте. Если задержусь, ослабнет моя связь с природой, а меч затупится. Я, пока могу, буду плавать в дальние края и встречать разных людей.",
+                "Title": "About Kaedehara Kazuha: IV",
+                "Content": "I never stay in a single place for very long. Stagnancy dulls both my connection with nature and the blade I wield. While I am still able to, I want to travel far and wide and meet all sorts of different people.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Кадзухе V",
-                "Content": "Не переживай. Если однажды наши пути разойдутся, мы обязательно встретимся вновь в каком-нибудь уголке мира. Не так-то просто разделить людей, связанных судьбой.",
+                "Title": "About Kaedehara Kazuha: V",
+                "Content": "Don't worry — even if the day comes for us to go our separate ways, I am certain that we will meet again, in some corner of the world. The fate that brings people together is not a cord so easily cut.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Кадзухи...",
-                "Content": "Мне нравится дремать на нагретом полуденным солнцем камне, а затем проснуться и идти куда глаза глядят. Пока мой меч со мной, я могу отправиться куда угодно.",
+                "Title": "Kaedehara Kazuha's Hobbies",
+                "Content": "I like falling asleep on a warm rock that's been soaking in the mid-afternoon sun, then waking up and continuing on my journey with no particular aim in mind. So long as I have my blade by my side, there is nowhere I cannot go.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Кадзухи...",
-                "Content": "Пред бурей звуки природы превращаются в гомон. У меня самого начинает жужжать в ушах. Ночью же я ворочаюсь и никак не могу уснуть. Это ещё та головная боль...",
+                "Title": "Kaedehara Kazuha's Troubles",
+                "Content": "The sounds of nature turn into a clamor of noise during stormy weather. It becomes a constant buzz in my ears. If it happens at night, I end up tossing and turning all night long without getting a wink of sleep. It's quite the headache...",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Еда, которую проще всего добыть в плавании - рыба. Каждый морской странник должен уделить особое внимание тому, как приготовить рыбное блюдо вкусно. При случае мне хотелось бы угостить тебя моими творениями.",
+                "Title": "Favorite Food",
+                "Content": "The most easily obtainable food source when you're out at sea is, of course, fish. So it goes without saying that a seafaring adventurer must give careful consideration to how to cook a tasty fish-based meal... If the chance arises, I'd like you to try some of my cooking.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Мне не нравится еда, приготовленная абы как. По-моему, даже самую обычную рыбу при запекании следует доводить до совершенства. Трапезой должно наслаждаться. Разве можно довольствоваться чем попало?",
+                "Title": "Least Favorite Food",
+                "Content": "I am not particularly fond of food that is thrown together in a hurry without much care and attention. The way I see it, if your meal consists of a single fish, you should grill it to perfection. Eating is supposed to be an enjoyable experience, so how can we stand to be so slapdash about it?",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Способность сделать рыбу настолько вкусной является доказательством твоего выдающегося кулинарного мастерства.",
+                "Title": "Receiving a Gift: I",
+                "Content": "That you can make fish taste as delicious as this is proof of your outstanding culinary prowess.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Твои блюда не только утоляют голод, но и успокаивают душу.",
+                "Title": "Receiving a Gift: II",
+                "Content": "Your cooking not only fills the stomach, it also soothes my soul.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Возможно, тебе стоит отдохнуть? Уставший повар готовит безвкусные блюда.",
+                "Title": "Receiving a Gift: III",
+                "Content": "Perhaps you should get some rest? A weary mind is a recipe for flavorless food.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Ах... Я узнал, что у тебя сегодня день рождения, и написал тебе хайку. К сожалению, оно не блещет. За несколько вечеров я сочинил только две строки. Их я тебе сначала и зачитаю.<br><br>Рассвет пылает.<br>Идём под небом чужим<br><br>...Постой, ничего не говори, ко мне пришло вдохновение.<br><br>Со старым другом.<br><br>Что скажешь? С днём рождения. Поедим сегодня... чего-нибудь сладкого.",
+                "Title": "Birthday",
+                "Content": "I heard it was your birthday, so I wrote a haiku for you. Unfortunately, I'm not the most talented in this area, and after trying for several evenings, I was still only able to come up with the first two lines... I guess I'll just share what I've got so far, then. \"Sun and moon rejoice / Birds of dawn sing songs anew\"... Wait, don't say a word, I think the final line is coming to me... Yes, how about... \"Far from home, with you.\" Anyway, Happy Birthday. Let's go and get you some cake, shall we?",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Мой клинок становится острее.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "My blade grows keener.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Снежинки падают на землю так тихо, почти неслышно... Но теперь мои чувства как никогда остры, и я смогу услышать и это.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "The sound of snow as it lands on the ground is so faint as to be practically nonexistent... But now, my senses are sharper than ever, and I believe I should be able to discern it.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Могуч морской вал. Достичь новых вершин силы хочу и я.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "The waves rise high out in the open seas. I, too, must reach new heights of strength.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Когда странствуешь по свету, огорчения и невзгоды непременно будут ходить за тобой. Вот только мне кажется, что после знакомства с тобой и мой дух, и боевые навыки выросли. Уверен, отныне в моей жизни будет ещё больше свободы.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "As one travels the world, sorrows and frustrations are bound to journey with you. But I find that I've grown since meeting you, both in martial arts and in strength of character. I am confident that I will be more at ease in life from this point forth.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Ци!",
+                "Title": "Elemental Skill: I",
+                "Content": "Tch!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Хи-и!",
+                "Title": "Elemental Skill: II",
+                "Content": "Huh!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Танцую с ветром!",
+                "Title": "Elemental Skill: III",
+                "Content": "Wind strider!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык IV",
-                "Content": "Лечу, оседлав ветер!",
+                "Title": "Elemental Skill: IV",
+                "Content": "Into the wind.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык V",
-                "Content": "Ветер меня знает.",
+                "Title": "Elemental Skill: V",
+                "Content": "The wind knows me.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык VI",
-                "Content": "Мы с природой едины!",
+                "Title": "Elemental Skill: VI",
+                "Content": "One with nature!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Облака скрылись... Зов птицы!",
+                "Title": "Elemental Burst: I",
+                "Content": "Clouds hide... the bird's call!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Едины с ветром и облаками!",
+                "Title": "Elemental Burst: II",
+                "Content": "As one with wind and cloud.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Падшие листья... украшают полог ночи.",
+                "Title": "Elemental Burst: III",
+                "Content": "Fallen leaves... adorn my night.",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Время действовать.",
+                "Title": "Sprint Start: I",
+                "Content": "Time to go.",
                 "Tips": []
             },
             {
-                "Title": "Запуск планера I",
-                "Content": "Ветер указывает путь.",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "I follow the wind.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Это вызывает у меня улыбку.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Brings a smile to my face.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Судьбоносное подношение.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "A fateful offering.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Кто сказал, что в бродячей жизни нет никаких преимуществ?",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Who says there aren't benefits to a life of wandering?",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Ха, недурно.",
+                "Title": "Low HP: I",
+                "Content": "Huh, not bad...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Мне нужно сохранять спокойствие.",
+                "Title": "Low HP: II",
+                "Content": "I must remain calm.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Нужно сосредоточиться!",
+                "Title": "Low HP: III",
+                "Content": "Stay focused!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Мой черёд помочь тебе!",
+                "Title": "Ally at Low HP: I",
+                "Content": "My turn to aid you!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Я тебя прикрою.",
+                "Title": "Ally at Low HP: II",
+                "Content": "I've got your back.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Столько сожалений...",
+                "Title": "Fallen: I",
+                "Content": "So many regrets...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Больше... никогда...",
+                "Title": "Fallen: II",
+                "Content": "Never... again...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Это... конец...",
+                "Title": "Fallen: III",
+                "Content": "This is... the end...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Какая... мелочь.",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "It's...fine.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Эй, не так сильно!",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "That hurt!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Возьмешь меня с собой?",
+                "Title": "Joining Party: I",
+                "Content": "Want me to come along?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Ладно, пора в путь!",
+                "Title": "Joining Party: II",
+                "Content": "Alright, let's head off.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Звучит неплохо.",
+                "Title": "Joining Party: III",
+                "Content": "Sounds good to me.",
                 "Tips": []
             }
         ]
@@ -480,8 +480,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Листопад",
-                "Desc": "Наряд Каэдэхары Кадзухи. Облачение ронина, украшенное орнаментом из кленовых листьев.",
+                "Name": "Falling Leaves",
+                "Desc": "Kaedehara Kazuha's outfit. The maple leaf patterns are the hallmark of this wandering samurai's clothes.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -489,17 +489,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108301,
             "JD": 108269,
-            "Name": "<b>Всепогодная красота</b>",
-            "Eff": "Восстанавливает выбранному персонажу 16% HP + 1350 HP.",
-            "Desc": "Особое блюдо Каэдэхары Кадзухи. Приготовлено из рыбы, подсушенной за ночь на корабле. Кадзуха уверяет, что это самая обыкновенная рыба, но этот вкус... Наверное, это и есть определение свободной, всеобъемлющей природы.",
+            "Name": "<b></b>",
+            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
+            "Desc": "Kaedehara Kazuha's specialty. Made from fish that have been dried on the ship. Kazuha claims that they were completely ordinary fish. But this flavor... this must surely be the definition of free, all-embracing nature, no?",
             "Recipe": {
                 "100084": 1,
                 "100075": 1
             }
         },
         "Namecard": {
-            "Name": "<b>Любование клёном</b>",
-            "Desc": "Именная карта.<br>«Звучит песня сосен, колышутся красные листья».",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"The pine-song ripples as red leaves billow.\"",
             "Pic": "UI_NameCardPic_Kazuha_P"
         }
     }

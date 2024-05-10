@@ -41,14 +41,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · ラピッドファイア",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、氷霜の寒気が矢先に付着する。寒気に満ちた矢は敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Rapid Fire",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "21.12%+23.76%",
                                     "22.56%+25.38%",
@@ -68,7 +68,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "43.12%",
                                     "46.06%",
@@ -88,7 +88,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "52.8%",
                                     "56.4%",
@@ -108,7 +108,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "65.648%",
                                     "70.124%",
@@ -128,7 +128,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "狙い撃ち",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -148,7 +148,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "フルチャージ狙い撃ち",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -168,7 +168,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -188,7 +188,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -210,14 +210,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "凍てついた大地",
-                        "Desc": "目標方向へ氷の爆弾を投げる、命中後に爆発し<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。爆発後、氷の爆弾は複数の冷凍爆弾に分裂する。冷凍爆弾は敵に触れる、または一定時間後に爆発し、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>氷の爆弾または冷凍爆弾が敵に命中すると、敵の攻撃力がダウンし、アーロイに「コイル」効果を1層与える。<br>コイル効果は0.1秒毎に最大1層獲得可能。<br><br><color style='color:#FFD780;'>コイル</color><br> · 層数を基準に、アーロイの通常攻撃ダメージをアップさせる。<br> · コイルを4層所有する時、アーロイのコイル効果は全てクリアされ、「アイスラッシュ」を獲得する。通常攻撃ダメージをさらにアップさせ、通常攻撃が<color style='color:#99FFFF;'>氷元素ダメージ</color>に変化する。<br><br>アイスラッシュ状態継続時間中、アーロイはコイル効果を獲得できなくなる。<br>戦闘状態が解除されてから30秒後、コイル効果はクリアされる。<br><br><i>採石場の方がずっと寒いぞ。</i>",
+                        "Name": "Frozen Wilds",
+                        "Desc": "Aloy throws a Freeze Bomb in the targeted direction that explodes on impact, dealing <color style='color:#99FFFF;'>Cryo DMG</color>. After it explodes, the Freeze Bomb will split up into many Chillwater Bomblets that explode on contact with opponents or after a short delay, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When a Freeze Bomb or Chillwater Bomblet hits an opponent, the opponent's ATK is decreased and Aloy receives 1 Coil stack.<br>Aloy can gain up to 1 Coil stack every 0.1s.<br><br><color style='color:#FFD780;'>Coil</color><br> · Each stack increases Aloy's Normal Attack DMG.<br> · When Aloy has 4 Coil stacks, all stacks of Coil are cleared. She then enters the Rushing Ice state, which further increases the DMG dealt by her Normal Attacks and converts her Normal Attack DMG to <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br>While in the Rushing Ice state, Aloy cannot obtain new Coil stacks.<br>Coil effects will be cleared 30s after Aloy leaves combat.<br><br><i>You think that's cold? Guess you've never been to The Cut.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Aloy_01",
                         "ParamDesc": [
                             {
-                                "Desc": "氷の爆弾ダメージ",
+                                "Desc": "Freeze Bomb DMG",
                                 "ParamLevelList": [
                                     "177.6%",
                                     "190.92%",
@@ -237,7 +237,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "冷凍爆弾ダメージ",
+                                "Desc": "Chillwater Bomblet DMG",
                                 "ParamLevelList": [
                                     "40.0%",
                                     "43.0%",
@@ -257,7 +257,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "攻撃力ダウン",
+                                "Desc": "ATK Decrease",
                                 "ParamLevelList": [
                                     "12.0%",
                                     "12.0%",
@@ -277,27 +277,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "攻撃力ダウン継続時間",
+                                "Desc": "ATK Decrease Duration",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "コイル通常攻撃ダメージアップ",
+                                "Desc": "Coil Normal Attack DMG Bonus",
                                 "ParamLevelList": [
                                     "5.845%/11.69%/17.535%",
                                     "6.195%/12.39%/18.585%",
@@ -317,7 +317,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "アイスラッシュ通常攻撃ダメージアップ",
+                                "Desc": "Rushing Ice Normal Attack DMG Bonus",
                                 "ParamLevelList": [
                                     "29.225%",
                                     "30.975%",
@@ -337,56 +337,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "アイスラッシュ継続時間",
+                                "Desc": "Rushing Ice Duration",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "ドーンプロフェシー",
-                        "Desc": "目標方向へ氷元素に満ちた動力源を投げ、弓矢で爆発させることにより<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><i>ゼロドーンの本質は希望なのか、絶滅への道なのかはもはや重要ではなくなった。アーロイは既に自分の世界を救っている。この世界の運命は、他の強者に任せよう。</i>",
+                        "Name": "Prophecies of Dawn",
+                        "Desc": "Aloy throws a Power Cell filled with Cryo in the targeted direction, then detonates it with an arrow, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>Whether \"Zero Dawn\" referred to hope or extinction no longer matters. Aloy has already saved her world, and the fate of this one is still being forged by its own heroes.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Aloy_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "359.2%",
                                     "386.14%",
@@ -406,27 +406,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -450,56 +450,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "戦闘オーバーライド",
-                        "Desc": "アーロイが<color style='color:#FFD780;'>凍てついた大地</color>のコイル効果を獲得した時、アーロイの攻撃力+16%、周囲にいるチーム内他のキャラクターの攻撃力+8%、持続時間10秒。",
+                        "Name": "Combat Override",
+                        "Desc": "When Aloy receives the Coil effect from <color style='color:#FFD780;'>Frozen Wilds</color>, her ATK is increased by 16%, while nearby party members' ATK is increased by 8%. This effect lasts 10s.",
                         "Icon": "UI_Talent_S_Aloy_05"
                     },
                     {
-                        "Name": "強打",
-                        "Desc": "アーロイは<color style='color:#FFD780;'>凍てついた大地</color>のアイスラッシュ状態にある時、1秒毎に<color style='color:#99FFFF;'>氷元素ダメージ</color>+3.5%、この方法での<color style='color:#99FFFF;'>氷元素ダメージ</color>アップ効果は35%まで。",
+                        "Name": "Strong Strike",
+                        "Desc": "When Aloy is in the Rushing Ice state conferred by <color style='color:#FFD780;'>Frozen Wilds</color>, her <color style='color:#99FFFF;'>Cryo DMG Bonus</color> increases by 3.5% every 1s. A maximum <color style='color:#99FFFF;'>Cryo DMG Bonus</color> increase of 35% can be gained in this way.",
                         "Icon": "UI_Talent_S_Aloy_06"
                     },
                     {
-                        "Name": "まあまあ落ち着け",
-                        "Desc": "アーロイがチーム内にいる時、チーム内の自身のキャラクターが鳥肉、獣肉、冷製鮮肉をドロップする動物に近づいても気付かれにくくなる。",
+                        "Name": "Easy Does It",
+                        "Desc": "When Aloy is in the party, animals who produce Fowl, Raw Meat, or Chilled Meat will not be startled when party members approach them.",
                         "Icon": "UI_Talent_S_Aloy_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "異界の星",
-                        "Desc": "この者の星空を灯す時は、まだ訪れていない。",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 2,
-                        "Name": "異界の星",
-                        "Desc": "この者の星空を灯す時は、まだ訪れていない。",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 3,
-                        "Name": "異界の星",
-                        "Desc": "この者の星空を灯す時は、まだ訪れていない。",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 4,
-                        "Name": "異界の星",
-                        "Desc": "この者の星空を灯す時は、まだ訪れていない。",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 5,
-                        "Name": "異界の星",
-                        "Desc": "この者の星空を灯す時は、まだ訪れていない。",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 6,
-                        "Name": "異界の星",
-                        "Desc": "この者の星空を灯す時は、まだ訪れていない。",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     }
                 ]

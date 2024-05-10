@@ -57,14 +57,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 사형장으로의 초대",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 적에게 돌진하여 베기 공격을 한다.<br>홀드 유지 시, 아를레키노의 스태미나 소모를 대가로 최대 5초 동안 빠르게 이동한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다.<br><br><color style='color:#FFD780;'>붉은 죽음의 무도회</color><br>아를레키노가 보유한 생명의 계약이 HP 최대치의 30% 이상일 시, 아를레키노가 붉은 죽음의 무도회 상태에 진입한다: 일반 공격, 강공격, 낙하 공격이 주는 피해가 다른 원소 부여 효과로 대체할 수 없는 <color style='color:#FF9999;'>불 원소 피해</color>로 전환된다.<br>붉은 죽음의 무도회 상태에서 아를레키노의 일반 공격이 적에게 명중 시, 이번 공격으로 주는 피해가 증가한다. 증가량은 아를레키노의 공격력에 현재 생명의 계약의 일정 비율을 곱한 값에 해당하고, 현재 생명의 계약의 7.5%를 소모한다. 0.03초마다 해당 방식으로 생명의 계약을 최대 1회 소모한다. 해당 방식으로 생명의 계약을 소모할 시, 원소전투 스킬 「재가 된 만상」의 재사용 대기시간이 0.8초 감소한다",
+                        "Name": "Normal Attack: Invitation to a Beheading",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina, dashing toward a nearby opponent and cleaving once.<br>Continuously holding this button will cause Arlecchino to consume Stamina and engage in up to 5s of high-speed movement.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.<br><br><color style='color:#FFD780;'>Masque of the Red Death</color><br>When Arlecchino has a Bond of Life equal to or greater than 30% of her Max HP, she will enter the \"Masque of the Red Death\" state, where her Normal, Charged, and Plunging Attacks will be converted to deal <color style='color:#FF9999;'>Pyro DMG</color>. This cannot be overridden.<br>When in the \"Masque of the Red Death\" state, Arlecchino's Normal Attacks will deal extra DMG to opponents on hit that scales off her ATK multiplied by a certain ratio of her current Bond of Life percentage. This will consume 7.5% of said current Bond of Life. Her Bond of Life can be consumed this way every 0.03s. When her Bond of Life is consumed in this manner, All Is Ash's CD will decrease by 0.8s.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "붉은 죽음의 무도회 증가량",
+                                "Desc": "Masque of the Red Death Increase",
                                 "ParamLevelList": [
                                     "120.4%",
                                     "130.2%",
@@ -84,7 +84,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "47.5%",
                                     "51.367%",
@@ -104,7 +104,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "52.106%",
                                     "56.347%",
@@ -124,7 +124,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "65.386%",
                                     "70.708%",
@@ -144,7 +144,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "37.145%+37.145%",
                                     "40.169%+40.169%",
@@ -164,7 +164,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "69.982%",
                                     "75.678%",
@@ -184,7 +184,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6단 공격 피해",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "85.378%",
                                     "92.328%",
@@ -204,7 +204,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "90.816%",
                                     "98.208%",
@@ -224,47 +224,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "빠른 이동 스태미나 소모",
+                                "Desc": "High-Speed Movement Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -284,7 +284,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -306,14 +306,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "재가 된 만상",
-                        "Desc": "달의 핏빛화염으로 주변의 적들에게 <color style='color:#FF9999;'>불 원소 피해</color>를 주고, 그중 1기의 적에게 돌진 베기로 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>상술한 공격이 적에게 명중 시, 그 대상에게 핏값을 부여한다.<br><br><color style='color:#FFD780;'>핏값</color><br> · 핏값은 5초마다 적에게 1회의 <color style='color:#FF9999;'>불 원소 피해</color>를 주고, 최대 2회의 피해를 준다. 해당 피해는 원소전투 스킬 피해로 간주한다. 핏값 지속 시간: 30초.<br> · 아를레키노가 강공격 또는 원소폭발 「떠오르는 재액의 달」 발동 시, 주변에 있는 핏값을 회수 및 제거한다. 회수한 핏값 1개당 아를레키노에게 HP 최대치의 65%에 해당하는 생명의 계약을 부여한다.<br> · 원소전투 스킬 발동 후 35초 동안, 핏값으로 아를레키노에게 최대 HP 최대치의 145%에 해당하는 생명의 계약을 부여할 수 있다. 지속 시간 동안 다시 원소전투 스킬을 발동하면, 지속 시간과 핏값으로 부여할 수 있는 생명의 계약 최대치가 처음부터 다시 계산된다.<br><br><i>그녀는 대지에 떨어진 고독한 밀알이 모두 다 이삭으로 자라나는 것이 아니라, 조용히 썩어 버릴 수도 있다고 생각한다. 그녀는 자신을 방해하는 모든 것이 재가 되면, 그 재를 꽃의 양분으로 사용할 것이다</i>",
+                        "Name": "All Is Ash",
+                        "Desc": "Summons forth Balemoon Bloodfire, dealing <color style='color:#FF9999;'>Pyro DMG</color> to multiple nearby opponents and performing a dash-cleave against one of them, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>Opponents hit by the aforementioned attack will have a Blood-Debt Directive applied to them.<br><br><color style='color:#FFD780;'>Blood-Debt Directive</color><br> ·  Lasts 30s. Every 5s, it will deal 1 instance of <color style='color:#FF9999;'>Pyro DMG</color> to the opponent. Max 2 instances. This DMG will be considered Elemental Skill DMG.<br> ·  When Arlecchino uses a Charged Attack or her Elemental Burst, Balemoon Rising, she will absorb and clear nearby Blood-Debt Directives. Each Directive absorbed grants her a Bond of Life worth 65% of her Max HP.<br> ·  The maximum value of the Bond of Life she can be granted through Blood-Debt Directives within 35s after using her Elemental Skill is 145% of her Max HP. Using the Elemental Skill again during this duration will restart the count on duration and the limit on the value of Bond of Life she may gain from Blood-Debt Directives.<br><br><i>As she sees it, not every grain of wheat that falls upon the earth will grow into an ear, while those who obstruct her, once burned to ashes, can certainly be used to nourish flowers.</i>",
                         "Num": 1,
                         "Lock": 12.0,
                         "Icon": "Skill_S_Arlecchino_01",
                         "ParamDesc": [
                             {
-                                "Desc": "가시 피해",
+                                "Desc": "Spike DMG",
                                 "ParamLevelList": [
                                     "14.84%",
                                     "15.953%",
@@ -333,7 +333,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "베기 피해",
+                                "Desc": "Cleave DMG",
                                 "ParamLevelList": [
                                     "133.56%",
                                     "143.577%",
@@ -353,7 +353,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "핏값 피해",
+                                "Desc": "Blood-Debt Directive DMG",
                                 "ParamLevelList": [
                                     "31.8%",
                                     "34.185%",
@@ -373,36 +373,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초"
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "떠오르는 재액의 달",
-                        "Desc": "아를레키노가 달의 핏빛화염 날개를 흔들어 주변의 핏값을 회수하고 제거해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준 다음, 원소전투 스킬 「재가 된 만상」의 재사용 대기시간을 초기화하고 자신의 HP를 회복한다. 회복량은 아를레키노의 생명의 계약과 공격력에 기반한다.<br><br><i>티바트 상식에 따르면, 연금술과 점성술 한정으로 만월을 제외한 달의 위상은 액운의 은유이다.<br>그녀는 꿈속에서 여러 번 이 붉은 달을 보았는데, 과연 이는 액운의 징조였을까? 그렇다. 하지만 그 비참한 운명은 그녀를 화나게 한 사람의 몫이었다</i>",
+                        "Name": "Balemoon Rising",
+                        "Desc": "Arlecchino's great wings of Balemoon Bloodfire beat, absorbing and clearing Blood-Debt Directives around her, and dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> before clearing the CD of All Is Ash and healing her. The healing is based on her Bond of Life value and ATK.<br><br><i>It is commonly believed throughout Teyvat that moon phases other than the full moon are mere metaphors of ill-omen, used only by those who practice alchemy and astrology.<br>She saw this crimson moon in her dreams many times. Were those portents of disaster? Indeed they were, but the destined catastrophes belonged to those who enraged her.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Arlecchino_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "370.4%",
                                     "398.18%",
@@ -422,47 +422,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "회복량",
+                                "Desc": "Amount of HP Restored",
                                 "ParamLevelList": [
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%",
-                                    "생명의 계약의 150.0%+공격력의 150.0%"
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK",
+                                    "150.0% Bond of Life+150.0% ATK"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -486,56 +486,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "고통만이 갚을 수 있고",
-                        "Desc": "<color style='color:#FFD780;'>핏값</color>의 성질:<br> · 핏값을 보유한 적 처치 시, 아를레키노에게 HP 최대치의 130%에 해당하는 생명의 계약을 부여한다.<br> · 부여 후 5초가 지나면 핏값 · 결산으로 승급한다. 핏값 · 결산 회수 시 아를레키노에게 HP 최대치의 130%에 해당하는 생명의 계약을 부여한다.<br>상술한 방식으로 생명의 계약 부여 시, 부여되는 생명의 계약의 상한은 기존 <color style='color:#FFD780;'>재가 된 만상</color>의 상한을 초과할 수 없다",
+                        "Name": "Agony Alone May Be Repaid",
+                        "Desc": "<color style='color:#FFD780;'>Blood-Debt Directives</color> have the following characteristics:<br> ·  When defeating an opponent with a Directive, Arlecchino will be granted a Life Bond worth 130% of her Max HP.<br> ·  5s after a Directive is applied, it will be upgraded to a Blood-Debt Due. When absorbed, it will instead grant Arlecchino a Bond of Life worth 130%.<br>A Bond of Life created in the aforementioned ways cannot exceed the original limit on the value of Bonds of Life obtained through <color style='color:#FFD780;'>All Is Ash</color>.",
                         "Icon": "UI_Talent_S_Arlecchino_05"
                     },
                     {
-                        "Name": "힘만이 지킬 수 있으며",
-                        "Desc": "1000pt를 초과하는 아를레키노의 공격력을 기반으로, 공격력 100pt마다 아를레키노에게 모든 원소 내성과 물리 내성을 1% 부여한다. 해당 방식으로 아를레키노의 모든 원소 내성과 물리 내성은 최대 20% 증가한다",
+                        "Name": "Strength Alone Can Defend",
+                        "Desc": "Arlecchino gains 1% All Elemental and Physical RES for every 100 ATK she has in excess of 1,000. The maximum RES increase she can gain this way for each is 20%.",
                         "Icon": "UI_Talent_S_Arlecchino_06"
                     },
                     {
-                        "Name": "재액의 달만이 알 수 있다",
-                        "Desc": "전투 상태에서 아를레키노는 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 40% 획득하고, <color style='color:#FFD780;'>떠오르는 재액의 달</color>로만 HP를 회복할 수 있다",
+                        "Name": "The Balemoon Alone May Know",
+                        "Desc": "While in combat, Arlecchino gains a 40% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and can only be healed through <color style='color:#FFD780;'>Balemoon Rising</color>.",
                         "Icon": "UI_Talent_S_Arlecchino_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "「모든 원한과 빚은 내가 갚고…」",
-                        "Desc": "붉은 죽음의 무도회의 증가량이 100% 더 증가한다. 또한 붉은 죽음의 무도회 상태에서 일반 공격 시, 아를레키노의 경직 저항력이 증가한다",
+                        "Name": "\"All Reprisals and Arrears Are Mine to Bear...\"",
+                        "Desc": "Masque of the Red Death is further enhanced, the value of the increase is 100%. Additionally, Arlecchino's interruption resistance is increased when she performs Normal Attacks while affected by the Masque of the Red Death.",
                         "Icon": "UI_Talent_S_Arlecchino_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "「모든 상벌은 내가 내릴 것이다…」",
-                        "Desc": "<color style='color:#FFD780;'>핏값</color> 부여 시, 바로 핏값 · 결산이 된다.<br>아를레키노가 핏값 · 결산 회수 시 전방에 달의 핏빛화염을 소환해 아를레키노 공격력의 900%에 해당하는 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 해당 효과는 10초마다 최대 1회 발동한다.<br>고유 특성 「고통만이 갚을 수 있고」를 해금해야 한다",
+                        "Name": "\"All Rewards and Retribution, Mine to Bestow...\"",
+                        "Desc": "<color style='color:#FFD780;'>Blood-Debt Directives</color> are now already Blood-Debt Due when first applied.<br>When Arlecchino absorbs such a Due, she unleashes Balemoon Bloodfire in front of her, dealing 900% of her ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>. This effect can trigger once every 10s.<br>You must first unlock the Passive Talent \"Agony Alone May Be Repaid.\"",
                         "Icon": "UI_Talent_S_Arlecchino_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "「우리의 새 가족이 되었으니…」",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격 · 사형장으로의 초대</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "\"You Shall Become a New Member of Our Family...\"",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Invitation to a Beheading</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Arlecchino_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "「앞으로 사이좋게 지내거라…」",
-                        "Desc": "아를레키노가 핏값 회수 성공 시, <color style='color:#FFD780;'>떠오르는 재액의 달</color>의 재사용 대기시간이 2초 감소한다. 또한 아를레키노가 원소 에너지를 15pt 회복한다. 해당 효과는 10초마다 최대 1회 발동된다",
+                        "Name": "\"You Shall Love and Protect Each Other Henceforth...\"",
+                        "Desc": "When Arlecchino successfully absorbs a Blood-Debt Directive, <color style='color:#FFD780;'>Balemoon Rising</color>'s CD will decrease by 2s and 15 Energy will be restored to her. This effect can occur once every 10s.",
                         "Icon": "UI_Talent_S_Arlecchino_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "「고독한 우리는 망자와 다름없으나…」",
-                        "Desc": "<color style='color:#FFD780;'>떠오르는 재액의 달</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "\"For Alone, We Are as Good as Dead...\"",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Balemoon Rising</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Arlecchino_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "「앞으로 우리는 새 생명을 누리리라」",
-                        "Desc": "<color style='color:#FFD780;'>떠오르는 재액의 달</color>이 주는 피해가 아를레키노 공격력에 현재 생명의 계약의 700%를 곱한 값만큼 증가한다.<br><color style='color:#FFD780;'>재가 된 만상</color> 발동 후 20초 동안 아를레키노의 일반 공격과 원소폭발의 치명타 확률이 10%, 치명타 피해가 70% 증가한다. 해당 효과는 15초마다 최대 1회 발동된다",
+                        "Name": "\"From This Day On, We Shall Delight in New Life Together.\"",
+                        "Desc": "The DMG of <color style='color:#FFD780;'>Balemoon Rising</color> is increased by Arlecchino's ATK multiplied by 700% of Arlecchino's current Life Bond percentage.<br>For 20s after Arlecchino uses <color style='color:#FFD780;'>All Is Ash</color>, both her Normal Attacks and Elemental Burst gain 10% increased CRIT Rate and 70% increased CRIT DMG. This effect can be triggered up to once every 15s.",
                         "Icon": "UI_Talent_S_Arlecchino_04"
                     }
                 ]

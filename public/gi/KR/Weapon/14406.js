@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소폭발 발동 후 6초 동안 2초마다 원소 에너지를 <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color> pt 회복한다. 파티 내 모든 캐릭터의 HP를 2초마다 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4.5%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>5.5%</color> / <color style='color:#99FFFFFF'>6%</color>  회복한다"
+                    " "
                 ]
             }
         }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Форма воды",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Запускает до трёх иллюзорных рыбок, которые наносят <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>После прочтения краткого заклинания, на которое тратится определённое количество выносливости, наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию воды, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>.",
+                        "Name": "Normal Attack: The Shape of Water",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive attacks that take the form of swimming fish, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Kokomi plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "68.376%",
                                     "73.504%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "61.538%",
                                     "66.154%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "94.306%",
                                     "101.379%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "148.32%",
                                     "159.444%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,34 +164,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Клятва курагэ",
-                        "Desc": "Призывает созданного из воды Бакэ-курагэ, который может лечить союзников.<br>Использование этого навыка накладывает на Сангономию Кокоми статус <color style='color:#80C0FF;'>Мокрый</color>.<br><br><color style='color:#FFD780;'>Бакэ-курагэ</color><br>Наносит <color style='color:#80C0FF;'>Гидро урон</color> окружающим противникам и периодически лечит активных персонажей поблизости. Объём лечения зависит от макс. HP Сангономии Кокоми.<br><br><i>Для поддержания оптимальной рабочей эффективности Кокоми требуется своевременно «освежиться».</i>",
+                        "Name": "Kurage's Oath",
+                        "Desc": "Summons a \"Bake-Kurage\" created from water that can heal her allies.<br>Using this skill will apply the <color style='color:#80C0FF;'>Wet</color> status to Sangonomiya Kokomi.<br><br><color style='color:#FFD780;'>Bake-Kurage</color><br>Deals <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and heals nearby active characters at fixed intervals. This healing is based on Kokomi's Max HP.<br><br><i>Kokomi needs timely \"refreshment\" in order to maintain optimal work efficiency</i>.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Kokomi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Лечение",
+                                "Desc": "Regeneration",
                                 "ParamLevelList": [
-                                    "4.4% макс. HP + 423.7063",
-                                    "4.73% макс. HP + 466.08282",
-                                    "5.06% макс. HP + 511.99072",
-                                    "5.5% макс. HP + 561.43",
-                                    "5.83% макс. HP + 614.40063",
-                                    "6.16% макс. HP + 670.90265",
-                                    "6.6% макс. HP + 730.9361",
-                                    "7.04% макс. HP + 794.50085",
-                                    "7.48% макс. HP + 861.59705",
-                                    "7.92% макс. HP + 932.22455",
-                                    "8.36% макс. HP + 1006.38348",
-                                    "8.8% макс. HP + 1084.07373",
-                                    "9.35% макс. HP + 1165.29541",
-                                    "9.9% макс. HP + 1250.04846",
-                                    "10.45% макс. HP + 1338.33289"
+                                    "4.4% Max HP+423.7063",
+                                    "4.73% Max HP+466.08282",
+                                    "5.06% Max HP+511.99072",
+                                    "5.5% Max HP+561.43",
+                                    "5.83% Max HP+614.40063",
+                                    "6.16% Max HP+670.90265",
+                                    "6.6% Max HP+730.9361",
+                                    "7.04% Max HP+794.50085",
+                                    "7.48% Max HP+861.59705",
+                                    "7.92% Max HP+932.22455",
+                                    "8.36% Max HP+1006.38348",
+                                    "8.8% Max HP+1084.07373",
+                                    "9.35% Max HP+1165.29541",
+                                    "9.9% Max HP+1250.04846",
+                                    "10.45% Max HP+1338.33289"
                                 ]
                             },
                             {
-                                "Desc": "Урон волн",
+                                "Desc": "Ripple DMG",
                                 "ParamLevelList": [
                                     "109.19%",
                                     "117.38%",
@@ -211,196 +211,196 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время присутствия",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Вознесение нереиды",
-                        "Desc": "Сила Ватацуми нисходит на поле боя, наносит <color style='color:#80C0FF;'>Гидро урон</color> окружающим противникам и облачает Кокоми в Церемониальное одеяние, сотканное из текущих вод Сангономии.<br><br><color style='color:#FFD780;'>Церемониальное одеяние</color><br> ·  Урон обычной атаки, заряженной атаки и Бакэ-курагэ элементального навыка Сангономии Кокоми увеличивается пропорционально её макс. HP.<br> ·  При попадании обычной или заряженной атакой Кокоми восстанавливает HP всем окружающим членам отряда. Количество восстановленного HP пропорционально макс. HP Кокоми.<br> ·  Повышает сопротивление прерыванию Сангономии Кокоми и позволяет ей двигаться по водной поверхности.<br><br>Эффекты пропадают, когда Сангономия Кокоми покидает бой.<br><br><i>Чистый свет сливается в одежды вокруг её превосходительства Сангономии Кокоми, отражая её великолепный силуэт.</i>",
+                        "Name": "Nereid's Ascension",
+                        "Desc": "Summons the might of Watatsumi, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents, before robing Kokomi in a Ceremonial Garment made from the flowing waters of Sangonomiya.<br><br><color style='color:#FFD780;'>Ceremonial Garment</color><br> · Sangonomiya Kokomi's Normal Attack, Charged Attack and Bake-Kurage DMG are increased based on her Max HP.<br> · When her Normal and Charged Attacks hit opponents, Kokomi will restore HP for all nearby party members, and the amount restored is based on her Max HP.<br> · Increases Sangonomiya Kokomi's resistance to interruption and allows her to walk on the water's surface.<br><br>These effects will be cleared once Sangonomiya Kokomi leaves the field.<br><br><i>Clear light coalesces into robes around Her Excellency, Sangonomiya Kokomi, reflecting her magnificent form.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kokomi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "10.416% макс. HP",
-                                    "11.197% макс. HP",
-                                    "11.978% макс. HP",
-                                    "13.02% макс. HP",
-                                    "13.801% макс. HP",
-                                    "14.582% макс. HP",
-                                    "15.624% макс. HP",
-                                    "16.666% макс. HP",
-                                    "17.707% макс. HP",
-                                    "18.749% макс. HP",
-                                    "19.79% макс. HP",
-                                    "20.832% макс. HP",
-                                    "22.134% макс. HP",
-                                    "23.436% макс. HP",
-                                    "24.738% макс. HP"
+                                    "10.416% Max HP",
+                                    "11.197% Max HP",
+                                    "11.978% Max HP",
+                                    "13.02% Max HP",
+                                    "13.801% Max HP",
+                                    "14.582% Max HP",
+                                    "15.624% Max HP",
+                                    "16.666% Max HP",
+                                    "17.707% Max HP",
+                                    "18.749% Max HP",
+                                    "19.79% Max HP",
+                                    "20.832% Max HP",
+                                    "22.134% Max HP",
+                                    "23.436% Max HP",
+                                    "24.738% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Повышение урона обычной атаки",
+                                "Desc": "Normal Attack DMG Bonus",
                                 "ParamLevelList": [
-                                    "4.84% макс. HP",
-                                    "5.203% макс. HP",
-                                    "5.566% макс. HP",
-                                    "6.05% макс. HP",
-                                    "6.413% макс. HP",
-                                    "6.776% макс. HP",
-                                    "7.26% макс. HP",
-                                    "7.744% макс. HP",
-                                    "8.228% макс. HP",
-                                    "8.712% макс. HP",
-                                    "9.196% макс. HP",
-                                    "9.68% макс. HP",
-                                    "10.285% макс. HP",
-                                    "10.89% макс. HP",
-                                    "11.495% макс. HP"
+                                    "4.84% Max HP",
+                                    "5.203% Max HP",
+                                    "5.566% Max HP",
+                                    "6.05% Max HP",
+                                    "6.413% Max HP",
+                                    "6.776% Max HP",
+                                    "7.26% Max HP",
+                                    "7.744% Max HP",
+                                    "8.228% Max HP",
+                                    "8.712% Max HP",
+                                    "9.196% Max HP",
+                                    "9.68% Max HP",
+                                    "10.285% Max HP",
+                                    "10.89% Max HP",
+                                    "11.495% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Повышение урона заряженной атаки",
+                                "Desc": "Charged Attack DMG Bonus",
                                 "ParamLevelList": [
-                                    "6.776% макс. HP",
-                                    "7.284% макс. HP",
-                                    "7.792% макс. HP",
-                                    "8.47% макс. HP",
-                                    "8.978% макс. HP",
-                                    "9.486% макс. HP",
-                                    "10.164% макс. HP",
-                                    "10.842% макс. HP",
-                                    "11.519% макс. HP",
-                                    "12.197% макс. HP",
-                                    "12.874% макс. HP",
-                                    "13.552% макс. HP",
-                                    "14.399% макс. HP",
-                                    "15.246% макс. HP",
-                                    "16.093% макс. HP"
+                                    "6.776% Max HP",
+                                    "7.284% Max HP",
+                                    "7.792% Max HP",
+                                    "8.47% Max HP",
+                                    "8.978% Max HP",
+                                    "9.486% Max HP",
+                                    "10.164% Max HP",
+                                    "10.842% Max HP",
+                                    "11.519% Max HP",
+                                    "12.197% Max HP",
+                                    "12.874% Max HP",
+                                    "13.552% Max HP",
+                                    "14.399% Max HP",
+                                    "15.246% Max HP",
+                                    "16.093% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Бонус урона Бакэ-курагэ",
+                                "Desc": "Bake-Kurage DMG Bonus",
                                 "ParamLevelList": [
-                                    "7.096% макс. HP",
-                                    "7.628% макс. HP",
-                                    "8.161% макс. HP",
-                                    "8.87% макс. HP",
-                                    "9.403% макс. HP",
-                                    "9.935% макс. HP",
-                                    "10.644% макс. HP",
-                                    "11.354% макс. HP",
-                                    "12.064% макс. HP",
-                                    "12.773% макс. HP",
-                                    "13.483% макс. HP",
-                                    "14.193% макс. HP",
-                                    "15.08% макс. HP",
-                                    "15.967% макс. HP",
-                                    "16.854% макс. HP"
+                                    "7.096% Max HP",
+                                    "7.628% Max HP",
+                                    "8.161% Max HP",
+                                    "8.87% Max HP",
+                                    "9.403% Max HP",
+                                    "9.935% Max HP",
+                                    "10.644% Max HP",
+                                    "11.354% Max HP",
+                                    "12.064% Max HP",
+                                    "12.773% Max HP",
+                                    "13.483% Max HP",
+                                    "14.193% Max HP",
+                                    "15.08% Max HP",
+                                    "15.967% Max HP",
+                                    "16.854% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Лечение/удар",
+                                "Desc": "HP Regeneration Per Hit",
                                 "ParamLevelList": [
-                                    "0.808% макс. HP + 77.03738",
-                                    "0.869% макс. HP + 84.74218",
-                                    "0.929% макс. HP + 93.08906",
-                                    "1.01% макс. HP + 102.078",
-                                    "1.071% макс. HP + 111.70901",
-                                    "1.131% макс. HP + 121.98209",
-                                    "1.212% макс. HP + 132.89723",
-                                    "1.293% макс. HP + 144.45445",
-                                    "1.374% макс. HP + 156.65373",
-                                    "1.454% макс. HP + 169.49507",
-                                    "1.535% макс. HP + 182.97849",
-                                    "1.616% макс. HP + 197.10397",
-                                    "1.717% макс. HP + 211.87152",
-                                    "1.818% макс. HP + 227.28113",
-                                    "1.919% макс. HP + 243.33281"
+                                    "0.808% Max HP+77.03738",
+                                    "0.869% Max HP+84.74218",
+                                    "0.929% Max HP+93.08906",
+                                    "1.01% Max HP+102.078",
+                                    "1.071% Max HP+111.70901",
+                                    "1.131% Max HP+121.98209",
+                                    "1.212% Max HP+132.89723",
+                                    "1.293% Max HP+144.45445",
+                                    "1.374% Max HP+156.65373",
+                                    "1.454% Max HP+169.49507",
+                                    "1.535% Max HP+182.97849",
+                                    "1.616% Max HP+197.10397",
+                                    "1.717% Max HP+211.87152",
+                                    "1.818% Max HP+227.28113",
+                                    "1.919% Max HP+243.33281"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -424,61 +424,61 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Шкатулка тамакуси",
-                        "Desc": "Активация навыка <color style='color:#FFD780;'>Вознесение нереиды</color> в то время, когда на поле боя есть собственный Бакэ-курагэ Сангономии Кокоми, обновляет длительность этого Бакэ-курагэ.",
+                        "Name": "Tamakushi Casket",
+                        "Desc": "If Sangonomiya Kokomi's own Bake-Kurage is on the field when she uses <color style='color:#FFD780;'>Nereid's Ascension</color>, the Bake-Kurage's duration will be refreshed.",
                         "Icon": "UI_Talent_S_Kokomi_05"
                     },
                     {
-                        "Name": "Песнь о жемчуге",
-                        "Desc": "Когда Сангономия Кокоми облачена в Церемониальное одеяние навыка <color style='color:#FFD780;'>Вознесение нереиды</color>, бонус урона обычной и заряженной атаки, пропорциональный макс. HP Сангономии Кокоми, увеличивается ещё на 15% от её бонуса лечения.",
+                        "Name": "Song of Pearls",
+                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, the Normal and Charged Attack DMG Bonus Sangonomiya Kokomi gains based on her Max HP will receive a further increase based on 15% of her Healing Bonus.",
                         "Icon": "UI_Talent_S_Kokomi_06"
                     },
                     {
-                        "Name": "Принцесса Ватацуми",
-                        "Desc": "Уменьшает потребление выносливости собственных персонажей во время плавания на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Princess of Watatsumi",
+                        "Desc": "Decreases swimming Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Swim"
                     },
                     {
-                        "Name": "Безупречная стратегия",
-                        "Desc": "Увеличивает бонус лечения Сангономии Кокоми на 25%, но понижает её шанс крит. попадания на 100%.",
+                        "Name": "Flawless Strategy",
+                        "Desc": "Sangonomiya Kokomi has a 25% Healing Bonus, but a 100% decrease in CRIT Rate.",
                         "Icon": "UI_Talent_S_Kokomi_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "У края воды",
-                        "Desc": "Когда Сангономия Кокоми облачена в Церемониальное одеяние навыка <color style='color:#FFD780;'>Вознесение нереиды</color>, последний удар её обычной атаки создаёт плавающую рыбу, которая наносит <color style='color:#80C0FF;'>Гидро урон</color>, равный 30% от её макс. HP.<br>Этот урон не считается уроном обычной атаки.",
+                        "Name": "At Water's Edge",
+                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, the final Normal Attack in Sangonomiya Kokomi's combo will unleash a swimming fish to deal 30% of her Max HP as <color style='color:#80C0FF;'>Hydro DMG</color>.<br>This DMG is not considered Normal Attack DMG.",
                         "Icon": "UI_Talent_S_Kokomi_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Волны моря облаков",
-                        "Desc": "Сангономия Кокоми получает следующие бонусы лечения по отношению к персонажам, HP которых равно или меньше 50%:<br> ·  Бакэ-курагэ навыка <color style='color:#FFD780;'>Клятва курагэ</color>: 4,5% от макс. HP.<br> ·  Обычные и заряженные атаки навыка <color style='color:#FFD780;'>Вознесение нереиды</color>: 0,6% от макс. HP.",
+                        "Name": "The Clouds Like Waves Rippling",
+                        "Desc": "Sangonomiya Kokomi gains the following Healing Bonuses with regard to characters with 50% or less HP via the following methods:<br> · <color style='color:#FFD780;'>Kurage's Oath</color> Bake-Kurage: 4.5% of Kokomi's Max HP.<br> · <color style='color:#FFD780;'>Nereid's Ascension</color> Normal and Charged Attacks: 0.6% of Kokomi's Max HP.",
                         "Icon": "UI_Talent_S_Kokomi_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Лунный челн средь вод",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Вознесение нереиды</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Moon, A Ship O'er the Seas",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nereid's Ascension</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kokomi_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Луна взирает на ручьи",
-                        "Desc": "Когда Сангономия Кокоми облачена в Церемониальное одеяние навыка <color style='color:#FFD780;'>Вознесение нереиды</color>, скорость её обычной атаки увеличивается на 10%, а попадания обычной атакой восстанавливают ей 0,8 ед. энергии.<br>Этот эффект может возникнуть только раз в 0,2 сек.",
+                        "Name": "The Moon Overlooks the Waters",
+                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, Sangonomiya Kokomi's Normal Attack SPD is increased by 10%, and Normal Attacks that hit opponents will restore 0.8 Energy for her.<br>This effect can occur once every 0.2s.",
                         "Icon": "UI_Talent_S_Kokomi_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Все реки впадают в море",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Клятва курагэ</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "All Streams Flow to the Sea",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kurage's Oath</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kokomi_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Санго иссин",
-                        "Desc": "Когда Сангономия Кокоми облачена в Церемониальное одеяние навыка <color style='color:#FFD780;'>Вознесение нереиды</color>, она получает 40% <color style='color:#80C0FF;'>бонус Гидро урона</color> на 4 сек. после того, как её обычные или заряженные атаки лечат персонажа с HP, равным или выше 80%.",
+                        "Name": "Sango Isshin",
+                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, Sangonomiya Kokomi gains a 40% <color style='color:#80C0FF;'>Hydro DMG Bonus</color> for 4s when her Normal and Charged Attacks heal, or would heal, any party member with 80% or more HP.",
                         "Icon": "UI_Talent_S_Kokomi_04"
                     }
                 ]

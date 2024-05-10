@@ -4,442 +4,442 @@ var _AvatarFetterConfig_ = {
     "35": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Ци Ци можно простить вечное отсутствие эмоций на лице, ведь она - зомби. Ци Ци каждый день занимается гимнастикой, поэтому не подумайте, что она неповоротливый зомби. У Ци Ци очень плохая память, из-за этого людям она кажется ещё более холодной. Не стоит судить о возрасте Ци Ци по её внешности, ведь её внешний облик сохранился с момента её смерти. Все зомби подчиняются приказам, но по некоторым причинам Ци Ци сама себе отдаёт приказы, и сама же им подчиняется.",
+                "Title": "Character Details",
+                "Content": "Due to being a zombie, Qiqi lacks facial expression. She hopes that's okay.<br>She may look like a zombie, but she's surprisingly limber due to a strict calisthenics regimen.<br>Her memory is poor. She forgets easily, and that is partly why she can seem cold to others.<br>Her appearance is forever frozen at the point of her passing, so estimates of her age are unreliable.<br>Zombies require orders to act, but due to some reason or another, Qiqi is presently giving herself orders.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Как правило, зомби передвигаются неуклюжими рывками, поскольку околевшие конечности большего не позволяют.<br>Поэтому, чтобы сохранять привычную гибкость тела, Ци Ци постоянно выполняет гимнастические упражнения.<br>Хозяйка ритуального бюро «Ваншэн» в семьдесят седьмом поколении, Ху Тао, смысла в этой затее не видит. Каждый раз при встрече с Ци Ци она говорит: «Давай я тебя похороню, и нам обеим станет легче».<br>Ци Ци покоиться под двумя метрами земли, конечно же, неохота. Таким образом, ей приходится упражняться ночью, когда все спят.<br>Телесная оболочка Ци Ци бессмертна, но вот с памятью просто беда.<br>Если она перестанет подкреплять свои впечатления о ком-нибудь, то полностью забудет о нём максимум через три дня.<br>Но это не всегда плохо. Человеку с душевными ранами забытьё приносит спасительное облегчение.<br>Та, кого Ци Ци должна помнить больше остальных, не только крайне докучлива, так ещё и каждый день мелькает у неё перед глазами.<br>Ввиду этого проблема плохой памяти Ци Ци не заботит.",
+                "Title": "Character Story 1",
+                "Content": "Usually, zombies are cold and stiff, which forces them to locomote by hopping about.<br>As such, Qiqi keeps up a calisthenics regimen to retain a human-like form.<br>The 77th-generation Director of the Wangsheng Funeral Parlor, Hu Tao, doesn't see the point of all this. Whenever she meets Qiqi, she will say: \"It would be easier if you just let me bury you.\"<br>Qiqi, of course, has no wish to be buried, and so conducts her exercises at night when no one's about.<br>Qiqi's memory falls far behind those of non-undead disposition.<br>If she does not continue to reinforce her impressions of someone, she will completely forget them in three days tops.<br>But who knows, this might be a good thing — for a person with painful memories, forgetting may, in fact, be a form of release.<br>The person Qiqi must remember most... not only does this person have a very punch-able face, but she also shows up every single day.<br>As such, Qiqi isn't too concerned about her poor memory.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Ци Ци хоть маленькая, но очень сильная и боевитая нежить. Низкий рост нисколько ей не мешает, но, напротив, позволят двигаться с поражающей быстротой.<br>В бою Ци Ци освобождается от привычного ей самоконтроля и возвращается в состояние зомби, от чего ещё больше прибавляет в силе и скорости.<br>«Ты труп».<br>С каменным лицом отбившись от врагов, Ци Ци вновь берёт каждый мускул под контроль и приходит в свой обычный вид.<br>Когда она в одиночку ходила за травами, то часто попадалась Похитителям сокровищ.<br>С маленькой девочкой справиться проще простого, ведь так?<br>Но кто бы мог подумать, что неприметная малышка отдубасит всю банду?<br>Мораль такова: не судите людей по их виду. Или, раз уж на то пошло, зомби.",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "Обычно зомби не могут ничего сделать без приказа того, кто их пробудил. Ци Ци, однако, в строгом смысле слова пробуждена не была.<br>Так она стала редким зомби, которые подчинены сами себе.<br>С простыми заданиями, вроде «побить врагов», проблем у Ци Ци не возникает.<br>В случае более сложной цепочки, как, например, «пойти к Заоблачному пределу и на крутом обрыве собрать травы», Ци Ци часто застревает под скалой и после многочисленных неудач всё продолжает карабкаться.<br>Остановить действие приказа можно одним простым способом: приобнять Ци Ци и сказать что-нибудь вроде «ты мне очень нравишься».<br>Бай Чжу при этом не хватает искренности, от чего страдает результат.<br>Возможно, однажды появится человек, который понимает, что такие слова на ветер не бросают, и бережно снимет связывающие Ци Ци приказы...<br>Как отреагирует Ци Ци тогда?",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Это древняя история, которая давно стёрлась из памяти смертных.<br>Простая девушка по имени Ци Ци собирала травы и случайно забрела в царство Адептов. Подвернув ногу, она быстро спряталась в пещере, чтобы передохнуть.<br>Пока она перевязывала ногу, до неё доносились звуки, смертным не принадлежащие. Но она и предположить не могла, что после громогласного гула окажется в вечной ловушке на грани жизни и смерти.<br>Адепты или демоны, добро или зло... Она понимала только, что была простой, невинной смертной, очутившейся между двух огней.<br>Возможно, она получила Глаз Бога на краю гибели и тем самым положила конец войне Адептов и демонов по воле небес.<br>Адепты всем сердцем не желали допустить её смерти, и каждый из них вложил в тело Ци Ци частичку своей бессмертной силы, чтобы воскресить её.<br>Ци Ци ожила, но необузданная сила Адептов, что бурлила в ней, повергла её в безумие.<br>Чтобы прекратить это возмущение, Творец Гор с сожалением заточил несчастную девушку в янтаре.",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Через сотни лет янтарную глыбу с Ци Ци обнаружили и передали на захоронение в ритуальное бюро «Ваншэн».<br>Горная дорога была крута, и янтарь подбрасывало на каждом ухабе. К тому же после стольких лет печать на Ци Ци почти рассеялась.<br>Однажды ночью Ци Ци очнулась, тихо разбила янтарную скорлупу и сбежала.<br>Следуя старой прижизненной привычке собирать травы, она направилась в горный лес.<br>По дороге ей случайно встретился Бай Чжу, хозяин хижины «Бубу», и взял её к себе.<br>Бай Чжу обладал великим даром врачевателя, но благородство и отвага были ему чужды.<br>Несмотря на это он решил её приютить, даже учитывая её проблемы с памятью и неспособность рассортировать травы.<br>Терпимость Бай Чжу к Ци Ци, похоже, каким-то образом связана с его личными целями.<br>Ци Ци была негибкой, но вовсе не медлительной, и это она поняла давно. Что, впрочем, близко к сердцу она не принимала.<br>Возможно, она слишком многого натерпелась, или очень долго пробыла в одиночестве... Но она искренне дорожит его заботой, какими бы его истинные мотивы ни были.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "«Домашнее руководство по нежити»",
-                "Content": "Ци Ци постоянно носит с собой нечто похожее на блокнот.<br>Ци Ци полагается на него с тем, чтобы дырявая, как дуршлаг, память не помешала нормальному ходу жизни.<br>Заметки в нём ведутся изящным каллиграфическим почерком, который был в ходу сотни лет назад.<br>Первая страница посвящена гимнастическим упражнениям.<br>Далее следуют описания различных трав, и несколько приказов.<br>Ци Ци отдаёт приказы сама себе, и во избежание запинок расписывает их очень подробно.<br>Дела на каждый день изложены так же обстоятельно.<br>Недавно она добавила раздел по «упражнениям для мозга» и «укреплению памяти».<br>Теперь этот блокнот вполне можно назвать руководством обо всём для «чайников».<br>Но если Ци Ци однажды позабудет заглянуть даже в него... Вот тогда пиши пропало.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Глаз Бога был дарован Ци Ци в последние мгновения её жизни.<br>Она хотела остановить время, вернуться в полные радости дни.<br>Она боялась смерти, жаждала жить, тосковала по родным... Всё это застыло в ледяном орнаменте Крио.<br>«Было бы здорово, если бы я могла заморозить время...»<br>При этих мыслях на глазах умирающей девочки навернулись слёзы и упали на внезапно появившийся Глаз Бога.<br>Просветлённые Адепты признали это явление подлинной формой озарения - тоска смертных по прошлому была своеобразным желанием его защищать.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Я Ци Ци, я зомби... Ээ, чего дальше говорить?",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Разговоры с собой",
-                "Content": "Эй, знаешь что? Эээ... я тоже. О чём это я...",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Страх жары",
-                "Content": "Хочу куда-нибудь попрохладней.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Тренировка",
-                "Content": "Один, два, три, четыре... Два... Два, три, четыре...",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Опять зонтик забыла.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Хочу снеговика слепить... Поможешь?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Не стоило выходить из дома.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует ветер...",
-                "Content": "Прохладненький, очень хорошо.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Хватай... хватай меня... А то меня сдует...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Утром нужно проверить дневник. Дневник знает, что нужно делать утром.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Вспомнила... Забыла разложить лекарства для господина Бая.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Добрый вечер. Как прошёл твой день? Мой - хорошо. Кажется... Но я не помню...",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Ты иди отдыхай, а мне ещё надо гимнастику сделать. ...Не подглядывай.",
-                "Tips": []
-            },
-            {
-                "Title": "О Ци Ци...",
-                "Content": "А, ты мне?.. Извини, я не помню...",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Память",
-                "Content": "Я много что забываю, но... в этом нет ничего страшного.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Тренировка памяти",
-                "Content": "Я теперь делаю много упражнений на память, так что я тебя не забуду, не волнуйся.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "Глаз Бога не может остановить время, но теперь я могу защитить дорогих мне людей.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся...",
-                "Content": "На самом деле, моё физическое состояние намного лучше, чем у господина Бая...",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Иногда к аптеке прилетает стайка зябликов. Маленькая такая стайка.",
-                "Tips": []
-            },
-            {
-                "Title": "О Бай Чжу...",
-                "Content": "Никак не запомню, как выглядит господин Бай, но это ничего...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Ху Тао...",
-                "Content": "Жара, фальшивая улыбка и смерть... Ненавижу Ху Тао.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Сяо: Имя",
-                "Content": "Хм, звучит как что-то антикварное...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Сяо: Память",
-                "Content": "Я его уже видела?..",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Синь Янь...",
-                "Content": "...Кто?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Яо Яо...",
-                "Content": "Милая... Похожа на зяблика.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О малышке Мин...",
-                "Content": "Вечером... иногда такое ощущение, что кто-то делает гимнастику вместе со мной... Или кажется?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Узнать больше о Ци Ци I",
-                "Content": "Что такое?",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше о Ци Ци II",
-                "Content": "Гимнастика позволяет мне сохранять подвижность, как у нормальных людей. Но стоит перестать и всё станет как раньше...",
+                "Title": "Character Story 2",
+                "Content": "Qiqi is very petite indeed, but is in fact a very powerful zombie. Her short stature is hardly any impediment, but is instead good for high-speed movement.<br>In combat, Qiqi will unleash the self-control that she usually maintains, allowing her body to return to an undead state, increasing her strength and speed.<br>\"You're dead.\"<br>Once she has stoically defeated her enemies, Qiqi will once again get her muscles under control, returning to her normal state.<br>She has been threatened in the past by Treasure Hoarders while picking herbs by herself.<br>Now, a little girl, all by herself, seems like an easy target, no?<br>Who would have thought that this girl could send a whole crew flying?<br>This is why we should always remember never to judge a person based on appearances. Or a zombie, for that matter.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Ци Ци III",
-                "Content": "Некоторые люди пытаются меня использовать, некоторые - боятся. Но ты... совсем {M#другой}{F#другая}.",
+                "Title": "Character Story 3",
+                "Content": "Zombies mostly require orders from the person who awakens them to move. But strictly speaking, Qiqi has never been awakened.<br>As such, she counts as a very rare case of a zombie that gives itself orders.<br>If these orders are simple ones like \"defeat the enemy,\" Qiqi has no problem fulfilling them.<br>But when faced with complex instructions such as \"go to Jueyun Karst, climb the sheer rock faces and pick herbs,\" Qiqi sometimes winds up stuck below the cliffs, unable to give up no matter how many times she tries and fails to scale the cliff.<br>The method to cancel her orders is very simple — hug Qiqi from behind, tell her something like \"I love you the most,\" and the orders will dissipate, just like that.<br>Unfortunately, there's just no element of sincerity when Baizhu does it, leading to greatly reduced results.<br>Perhaps someday, someone will come along who understands that such words cannot be spoken lightly, and who slowly but carefully releases the hold that Qiqi's orders have over her...<br>What will Qiqi's response be then?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Ци Ци IV",
-                "Content": "С первой нашей встречи у меня появилось ощущение тепла. Не той жары, от которой мне нехорошо, а что-то другое. Тепло в моём сердце. Спасибо тебе... Я очень рада. Жаль, что я знаю только {M#нынешнего}{F#нынешнюю} тебя. Если я тебя забуду... то мы... нет, я прикажу себе помнить тебя.",
+                "Title": "Character Story 4",
+                "Content": "This ancient story has long been forgotten by mortals.<br>An ordinary herb-picking lass named Qiqi lost her way and trespassed the realm of the adepti. Injuring her right leg in a fall, she hurriedly hid in a cavern to rest.<br>Even occupied as she was in bandaging her wound, she could hear sounds that did not belong to the mortal plane. But she could have never expected that with a huge crash, she would forever be trapped between life and death.<br>Whether adepti or demons, just or wicked, all understood that she was an innocent mortal caught in the crossfire.<br>Or perhaps it was by the will of heaven that she received a Vision in her dying moments, and so ended this contention between adepti and demon.<br>The adepti could not bear to let her die, and each imparted to her a portion of their strength, meaning to breathe life back into her body.<br>Qiqi did indeed awaken and live again, but went into a berserk state, unable to control the adepti energy raging through her.<br>Seeking to end the disturbance, Mountain Shaper had no choice but to seal the hapless maiden in amber.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Ци Ци V",
-                "Content": "Раньше я только хотела продолжать жить, хотя и не знала, зачем мне это... Но теперь я, кажется, знаю. Я хочу жить с тобой. Мы можем быть вместе всю жизнь?.. До самой смерти?.. Да или нет? Да? Правда? Хорошо! Я буду тебя защищать!",
+                "Title": "Character Story 5",
+                "Content": "After hundreds of years, Qiqi was discovered by humans, still trapped in the amber, and was brought to Wangsheng Funeral Parlor for burial.<br>The mountain roads were treacherous, however, and the amber was bumped about. Coupled with the passing of many years, the seal on Qiqi was all but spent.<br>She awakened in the middle of the night, broke the amber in secret, and fled.<br>Following the herb-picking habits of her previous life, Qiqi headed right for the hills.<br>By chance, she met Baizhu, the boss of Bubu Pharmacy, on the way, and he took her in.<br>Now, Baizhu was a doctor of great skill, but he was hardly a man of high caliber or great courage.<br>Even so, he took her in, never mind that her memory was so poor that she could not even sort herbs out.<br>It does seem that his acceptance of Qiqi has something to do with his own personal pursuits.<br>Qiqi is stiff, but not slow, and has long realized this. However, she does not take it to heart.<br>Perhaps she has seen too much, or been alone for too long... But what remains true is that she treasures his concern, even if there is some other motive behind it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Ци Ци...",
-                "Content": "Хочу завести домашнее животное... типа зяблика.",
+                "Title": "A Home-and-Away Handbook of Practical Wisdom for the Undead",
+                "Content": "Qiqi carries something with her that looks like a notebook.<br>Qiqi's memory is very poor, so it is an object of irreplaceable importance if she is to smoothly go about her daily life.<br>The words within are written in a centuries-old style, and are very elegant indeed.<br>The first page is an instructional on calisthenics.<br>Moving past that, one finds the descriptions of various herbs and some \"orders.\"<br>Qiqi needs to give herself orders, so she has very precise instructions to ensure smooth transition.<br>She has also dutifully written down all the things she needs to do in a day.<br>Recently, she has also added a section on \"brain training\" and \"mnemonic methods.\"<br>At this point, it has become a true \"dummy's guide\" on just about anything.<br>But if the day ever comes when Qiqi also forgets to look at her notebook... there would truly be nothing for it then.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Qiqi's Vision was given to her in the last moment of her life.<br>She wanted to stop the clock from turning. She wanted to live happily again.<br>She feared death. She wanted to live. She missed her family... These feelings coalesced at last into \"ice.\"<br>\"If only I could freeze time... How wonderful would that be?\"<br>As she thought thus, tears fell from the moribund girl's eyes upon the Vision that had appeared before her.<br>The mighty and illuminated adepti all acknowledged this as a legitimate form of \"illumination\" — the yearning of humanity for bygone days is, after all, a desire to protect that past.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I am Qiqi. I am a zombie. And I... forgot what comes next.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Ци Ци...",
-                "Content": "Не знаю почему, но от жары мне как-то неприятно в теле...",
+                "Title": "Chat: Talking to Herself",
+                "Content": "Hey, do you know what? Uhh... neither do I. I... already forgot.",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Мне нравится кокосовое молоко. Но... я не чувствую вкуса.",
+                "Title": "Chat: Afraid of Heat",
+                "Content": "Let's go somewhere cooler.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Извини, я не знаю...",
+                "Title": "Chat: Training",
+                "Content": "One, two, three, four. Two, two, three, four...",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Холодненькое. Нравится. Но вкуса нет...",
+                "Title": "When It Rains",
+                "Content": "I forgot my umbrella again.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Эм...",
+                "Title": "When It Snows",
+                "Content": "I want to build a snowman. Will you help?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "I should have stayed indoors today.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Язык горит...",
+                "Title": "When It's Windy",
+                "Content": "The wind is... frigid. I like it.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Счастливых тебе воскрешений! Вот тебе мешочек с целебными травами. {M#Удивлён}{F#Удивлена}, что я вспомнила? Когда ты мне сказал{F#а}, я записала, а потом каждый день смотрела. Теперь это не сотрётся у меня из памяти.",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Hold my hand please. This wind could blow me away.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning means it's time to check my diary. Because my diary reminds me what I'm supposed to do in the morning.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "О, я стала сильнее?.. А как это? Объясни, пожалуйста. Спасибо.",
+                "Title": "Good Afternoon",
+                "Content": "I just remembered something. I forgot to help Dr. Baizhu prepare medications.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening. How was your day? My day was... fine, I think. But I can't remember.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "It's time for you to sleep now. I will do my stretches. ...Do not watch me, please.",
+                "Tips": []
+            },
+            {
+                "Title": "About Qiqi",
+                "Content": "Did you ask me something? Sorry... I forgot.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Memory",
+                "Content": "I have a poor memory for most things. But as far as I know, that doesn't matter.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Memory Training",
+                "Content": "I started memory training exercises recently. So don't worry, I won't forget who you are.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "My Vision can't turn back time. But at least it gives me the power to protect the people that matter most.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "I may be a corpse, but I am in a much better physical condition than Dr. Baizhu.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Sometimes I see finches near the pharmacy. A nice little group of finches.",
+                "Tips": []
+            },
+            {
+                "Title": "About Baizhu",
+                "Content": "I can never remember Dr. Baizhu's face. But I don't mind.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Hu Tao",
+                "Content": "Warm. Fake smile. Death. I despise Hu Tao.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiao: Name",
+                "Content": "Sounds like a historical artifact to me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiao: Memory",
+                "Content": "Remind me, have I met him before?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xinyan",
+                "Content": "...Who?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yaoyao",
+                "Content": "Cute. Like a nice little finch.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Dusky Ming",
+                "Content": "On some nights, I almost feel like someone is doing stretches together with me. But maybe I just have an overactive imagination.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: I",
+                "Content": "What's going on?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Qiqi: II",
+                "Content": "I perform stretches regularly to help me maintain the same range of movement as a normal human being. But as soon as I stop doing them, the rigor mortis starts to set in again.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: III",
+                "Content": "Some people want to take advantage of me. Others are terrified of me. But you... You are not like any of those people.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: IV",
+                "Content": "Since we first met, I have had a warm feeling inside. Not the kind of warmth that makes me feel rotten. The other kind of warm. The one that happens inside my heart. Thank you. I am happy. Sadly I only recognize the current you. If I forget you... No. I will order myself to remember you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: V",
+                "Content": "In the past, my only thought was: I must stay alive. Even though I didn't know what to live for. But now, I think I know. I want to live with you. I want to ask, can we always stay together, for the rest of life, until death? Yes or no? Yes? Is that your real answer? Good, excellent. I promise to always protect you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Qiqi's Hobbies",
+                "Content": "I want to have a pet. For example, a nice little finch.",
+                "Tips": []
+            },
+            {
+                "Title": "Qiqi's Troubles",
+                "Content": "I don't know why, but high temperatures make me feel... disgusting.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "I like coconut milk... But, I don't know what it tastes like.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Sorry, I have no idea.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Cold. I like it. But, no flavor...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Huh...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "It's burning my tongue...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Many happy returns. Here is a bag of herbal medicine for you. You must be very surprised that I remembered? Let me explain. Last time you told me, I wrote your birthday down on a piece of paper. If I look at something once a day, it eventually goes into my long-term memory, and it will stay there forever.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Now, I have more power. But... what does that mean? Please explain. Thank you.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "А, поняла. Если стать сильнее, то нужно больше усилий, чтобы контролировать силу.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Ah, I understand. When I get stronger, I need to put more effort into controlling my strength.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Раньше я не понимала, как это - стать сильнее. Но теперь... я хочу стать ещё немного сильнее.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "In the past, I did not understand the idea of being stronger than I already was. Now that I understand it well, I wish I was just a little stronger still.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Это всё благодаря тебе. Спасибо... Можно попросить тебя кое о чём? Отныне... я буду тебя защищать. Можно?",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "All of this is because of you. Thank you very much. Can you make me a promise? From now on, please, let me protect you. Do you accept? Yes or no?",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Круговорот жизни.",
+                "Title": "Elemental Skill: I",
+                "Content": "Wheel of life.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Жизнь продолжается.",
+                "Title": "Elemental Skill: II",
+                "Content": "Life goes on.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Иди.",
+                "Title": "Elemental Skill: III",
+                "Content": "Go.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык IV",
-                "Content": "Восстань.",
+                "Title": "Elemental Skill: IV",
+                "Content": "Rise.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Приказы отданы. Приказы получены.",
+                "Title": "Elemental Burst: I",
+                "Content": "Orders given. Orders received.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Священное имя: Хранитель Фортуны",
+                "Title": "Elemental Burst: II",
+                "Content": "Sacred name: Fortune Preserver.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Открываю шкатулку Искусства Адепта.",
+                "Title": "Elemental Burst: III",
+                "Content": "Opening box of Adepti tricks.",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Быстрее? Ладно, быстрее.",
+                "Title": "Sprint Start: I",
+                "Content": "Faster? Okay, faster.",
                 "Tips": []
             },
             {
-                "Title": "Запуск планера I",
-                "Content": "А?",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Uh... Huh...",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Красиво.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Ooh, pretty.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Сундук... Хм... Нам нравятся сундуки?",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Treasure chests... hmm... do we like treasure chests?",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Разве секунду назад здесь ничего не было?..",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wasn't there something in here a second ago...?",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Ох...",
+                "Title": "Low HP: I",
+                "Content": "Ow.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "О нет...",
+                "Title": "Low HP: II",
+                "Content": "Oh no...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Мне надо жить дальше...",
+                "Title": "Low HP: III",
+                "Content": "I must live on...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Опасно.",
+                "Title": "Ally at Low HP: I",
+                "Content": "Danger.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Стой. Позволь мне.",
+                "Title": "Ally at Low HP: II",
+                "Content": "Stop. Let me do it.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Я не хочу... снова... в заточение...",
+                "Title": "Fallen: I",
+                "Content": "Don't want... to be sealed... back up...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Холодно... Как холодно...",
+                "Title": "Fallen: II",
+                "Content": "Cold... So cold...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Нет...",
+                "Title": "Fallen: III",
+                "Content": "No...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Пустяки.",
+                "Title": "Light Hit Taken: I",
+                "Content": "I didn't feel that.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Ух ты!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Wow.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Ой...",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Oh...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Я здесь.",
+                "Title": "Joining Party: I",
+                "Content": "I'm here.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Что происходит?",
+                "Title": "Joining Party: II",
+                "Content": "What's happening?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Я захвачу... свою тетрадь.",
+                "Title": "Joining Party: III",
+                "Content": "I will... bring my notebook.",
                 "Tips": []
             }
         ]
@@ -451,8 +451,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Грёзы морозного лета",
-                "Desc": "Наряд Ци Ци. Талисманы, которые покрывают этот костюм травника, приносят ей умиротворение.",
+                "Name": "Summerchill Dreams",
+                "Desc": "Qiqi's outfit. A herb gatherer's garment that brings her great peace of mind due to the attached talismans.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -460,9 +460,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108140,
             "JD": 108133,
-            "Name": "<b>Блюдо без будущего</b>",
-            "Eff": "Увеличивает шанс крит. попадания и крит. урон всех членов отряда на 20% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
-            "Desc": "Особое блюдо Ци Ци. Ряды аккуратно нарезанных овощей выглядят вкусно и экзотично. Как рассказывает господин Бай Чжу, Ци Ци потратила немало времени на приготовление этого блюда. Но всё же вы боитесь прикасаться к нему палочками, поскольку помните что вкусовые рецепторы Ци Ци не работают.",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Qiqi's specialty. The neat rows of ingredients seem at once exotic and delicious, and Baizhu says that Qiqi has spent a long time creating this dish. Still, once one considers that Qiqi has no sense of taste, just putting chopsticks to the food is going to take some courage.",
             "Recipe": {
                 "100061": 3,
                 "100084": 3,
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Вестник стужи</b>",
-            "Desc": "Именная карта.<br>Нужно заморозить... лекарства господина Бая... кокосовое молоко... и Ху Тао...",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>What should be kept in the fridge? Dr. Baizhu's herbs, coconut milk... and Hu Tao.",
             "Pic": "UI_NameCardPic_Qiqi_P"
         }
     }

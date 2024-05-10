@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Классика иглоукалывания",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов перед собой, наносящих <color style='color:#99FF88;'>Дендро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#99FF88;'>Дендро урон по площади</color> впереди, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив силу Дендро, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#99FF88;'>Дендро урон по площади</color>.",
+                        "Name": "Normal Attack: The Classics of Acupuncture",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks that deal <color style='color:#99FF88;'>Dendro DMG</color> to opponents in front of him.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#99FF88;'>AoE Dendro DMG</color> to opponents in front of him after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the might of Dendro, Baizhu plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.37%",
                                     "40.173%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.425%",
                                     "39.157%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
-                                    "22.542% ×2",
-                                    "24.232% ×2",
-                                    "25.923% ×2",
-                                    "28.177% ×2",
-                                    "29.868% ×2",
-                                    "31.558% ×2",
-                                    "33.812% ×2",
-                                    "36.067% ×2",
-                                    "38.321% ×2",
-                                    "40.575% ×2",
-                                    "42.829% ×2",
-                                    "45.083% ×2",
-                                    "47.901% ×2",
-                                    "50.719% ×2",
-                                    "53.536% ×2"
+                                    "22.542%×2",
+                                    "24.232%×2",
+                                    "25.923%×2",
+                                    "28.177%×2",
+                                    "29.868%×2",
+                                    "31.558%×2",
+                                    "33.812%×2",
+                                    "36.067%×2",
+                                    "38.321%×2",
+                                    "40.575%×2",
+                                    "42.829%×2",
+                                    "45.083%×2",
+                                    "47.901%×2",
+                                    "50.719%×2",
+                                    "53.536%×2"
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "54.138%",
                                     "58.198%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "121.04%",
                                     "130.118%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Универсальная диагностика",
-                        "Desc": "Управляет Летучим духом, который летает и атакует противников поблизости, нанося <color style='color:#99FF88;'>Дендро урон</color>.<br>Если дух выполнит 3 атаки или рядом не будет противников, он возвращается и восстанавливает HP всех персонажей поблизости пропорционально макс. HP Бай Чжу.<br><br><i>Врачевателям, способным отличить истинные признаки болезни от ложных, под силу вылечить хворь ещё до проявления её симптомов.</i>",
+                        "Name": "Universal Diagnosis",
+                        "Desc": "Controls a Gossamer Sprite that cruises and attacks nearby opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color>.<br>After it performs 3 attacks or if there are no opponents nearby, the Sprite will return, healing all nearby party members based on Baizhu's Max HP.<br><br><i>Those in the medical field who can read true signs of illness from false ones may even cure people before any symptoms can show.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Baizhuer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "79.2%",
                                     "85.14%",
@@ -211,116 +211,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "8.0% макс. HP + 770.37549",
-                                    "8.6% макс. HP + 847.42377",
-                                    "9.2% макс. HP + 930.8927",
-                                    "10.0% макс. HP + 1020.78235",
-                                    "10.6% макс. HP + 1117.09265",
-                                    "11.2% макс. HP + 1219.82361",
-                                    "12.0% макс. HP + 1328.97534",
-                                    "12.8% макс. HP + 1444.54773",
-                                    "13.6% макс. HP + 1566.54077",
-                                    "14.4% макс. HP + 1694.95459",
-                                    "15.2% макс. HP + 1829.78906",
-                                    "16.0% макс. HP + 1971.04419",
-                                    "17.0% макс. HP + 2118.71997",
-                                    "18.0% макс. HP + 2272.81641",
-                                    "19.0% макс. HP + 2433.33374"
+                                    "8.0% Max HP+770.37549",
+                                    "8.6% Max HP+847.42377",
+                                    "9.2% Max HP+930.8927",
+                                    "10.0% Max HP+1020.78235",
+                                    "10.6% Max HP+1117.09265",
+                                    "11.2% Max HP+1219.82361",
+                                    "12.0% Max HP+1328.97534",
+                                    "12.8% Max HP+1444.54773",
+                                    "13.6% Max HP+1566.54077",
+                                    "14.4% Max HP+1694.95459",
+                                    "15.2% Max HP+1829.78906",
+                                    "16.0% Max HP+1971.04419",
+                                    "17.0% Max HP+2118.71997",
+                                    "18.0% Max HP+2272.81641",
+                                    "19.0% Max HP+2433.33374"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Целостное восстановление",
-                        "Desc": "Входит в состояние Пульсирующей ясности и создаёт Бесшовный щит, который поглощает <color style='color:#99FF88;'>Дендро урон</color> с 250% эффективностью.<br>В этом состоянии Бай Чжу создаёт новый Бесшовный щит каждые 2,5 сек.<br><br>Бесшовный щит восстанавливает HP вашего активного персонажа пропорционально макс. HP Бай Чжу и атакует противников, высвобождая Призрачные артерии, которые наносят <color style='color:#99FF88;'>Дендро урон</color>, в следующих ситуациях:<br> ·  Когда персонаж находится под защитой Бесшовного щита и создаётся новый Бесшовный щит.<br> ·  Когда время действия Бесшовного щита завершается или его разбивают.<br><br><i>Если вы сможете понять небо и землю, защитить внутреннюю сущность от внешнего воздействия и сохранить ясность разума, для вас препятствий не останется.</i>",
+                        "Name": "Holistic Revivification",
+                        "Desc": "Enters the Pulsing Clarity state, creating a Seamless Shield that absorbs <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness.<br>While in this state, Baizhu will generate a new Seamless Shield every 2.5s.<br><br>The Seamless Shield will heal your own active character based on Baizhu's Max HP and attack opponents by unleashing Spiritveins, dealing <color style='color:#99FF88;'>Dendro DMG</color> under the following circumstances:<br> · When a character is under the protection of a Seamless Shield and a new Seamless Shield is generated.<br> · When the Seamless Shield's effects expire, or when it is shattered.<br><br><i>If you can perceive the heavens and the earth, defend against malignant auras with the flow of qi, and keep your mind clear, surely nothing can hinder you.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_E_Baizhuer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Поглощение урона Бесшовного щита",
+                                "Desc": "Seamless Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "0.8% макс. HP + 77.03752",
-                                    "0.86% макс. HP + 84.74235",
-                                    "0.92% макс. HP + 93.08924",
-                                    "1.0% макс. HP + 102.0782",
-                                    "1.06% макс. HP + 111.70923",
-                                    "1.12% макс. HP + 121.98233",
-                                    "1.2% макс. HP + 132.89749",
-                                    "1.28% макс. HP + 144.45473",
-                                    "1.36% макс. HP + 156.65404",
-                                    "1.44% макс. HP + 169.49541",
-                                    "1.52% макс. HP + 182.97885",
-                                    "1.6% макс. HP + 197.10435",
-                                    "1.7% макс. HP + 211.87193",
-                                    "1.8% макс. HP + 227.28157",
-                                    "1.9% макс. HP + 243.3333"
+                                    "0.8% Max HP+77.03752",
+                                    "0.86% Max HP+84.74235",
+                                    "0.92% Max HP+93.08924",
+                                    "1.0% Max HP+102.0782",
+                                    "1.06% Max HP+111.70923",
+                                    "1.12% Max HP+121.98233",
+                                    "1.2% Max HP+132.89749",
+                                    "1.28% Max HP+144.45473",
+                                    "1.36% Max HP+156.65404",
+                                    "1.44% Max HP+169.49541",
+                                    "1.52% Max HP+182.97885",
+                                    "1.6% Max HP+197.10435",
+                                    "1.7% Max HP+211.87193",
+                                    "1.8% Max HP+227.28157",
+                                    "1.9% Max HP+243.3333"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Бесшовного щита",
+                                "Desc": "Seamless Shield Duration",
                                 "ParamLevelList": [
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек."
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "Лечение Бесшовного щита",
+                                "Desc": "Seamless Shield Healing",
                                 "ParamLevelList": [
-                                    "5.2% макс. HP + 500.74408",
-                                    "5.59% макс. HP + 550.82544",
-                                    "5.98% макс. HP + 605.08026",
-                                    "6.5% макс. HP + 663.50854",
-                                    "6.89% макс. HP + 726.11023",
-                                    "7.28% макс. HP + 792.88538",
-                                    "7.8% макс. HP + 863.83398",
-                                    "8.32% макс. HP + 938.95605",
-                                    "8.84% макс. HP + 1018.25153",
-                                    "9.36% макс. HP + 1101.72046",
-                                    "9.88% макс. HP + 1189.36292",
-                                    "10.4% макс. HP + 1281.17871",
-                                    "11.05% макс. HP + 1377.16797",
-                                    "11.7% макс. HP + 1477.33069",
-                                    "12.35% макс. HP + 1581.66687"
+                                    "5.2% Max HP+500.74408",
+                                    "5.59% Max HP+550.82544",
+                                    "5.98% Max HP+605.08026",
+                                    "6.5% Max HP+663.50854",
+                                    "6.89% Max HP+726.11023",
+                                    "7.28% Max HP+792.88538",
+                                    "7.8% Max HP+863.83398",
+                                    "8.32% Max HP+938.95605",
+                                    "8.84% Max HP+1018.25153",
+                                    "9.36% Max HP+1101.72046",
+                                    "9.88% Max HP+1189.36292",
+                                    "10.4% Max HP+1281.17871",
+                                    "11.05% Max HP+1377.16797",
+                                    "11.7% Max HP+1477.33069",
+                                    "12.35% Max HP+1581.66687"
                                 ]
                             },
                             {
-                                "Desc": "Урон Призрачной артерии",
+                                "Desc": "Spiritvein DMG",
                                 "ParamLevelList": [
                                     "97.064%",
                                     "104.344%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Пульсирующей ясности",
+                                "Desc": "Pulsing Clarity Duration",
                                 "ParamLevelList": [
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек."
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Вечный круговорот стихий",
-                        "Desc": "Бай Чжу получает различные эффекты в зависимости от текущего HP вашего активного персонажа:<br> ·  Если его HP ниже 50%, Бай Чжу получает 20% бонус лечения.<br> ·  Если его HP равно или выше 50%, Бай Чжу получает 25% <color style='color:#99FF88;'>бонус Дендро урона</color>.",
+                        "Name": "Five Fortunes Forever",
+                        "Desc": "Baizhu gains different effects according to the current HP of your current active character:<br> · When their HP is less than 50%, Baizhu gains 20% Healing Bonus.<br> · When their HP is equal to or more than 50%, Baizhu gains 25% <color style='color:#99FF88;'>Dendro DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Baizhuer_05"
                     },
                     {
-                        "Name": "Всё рождено землёй",
-                        "Desc": "Персонажи, получившие лечение <color style='color:#FFD780;'>Бесшовного щита</color>, наделяются эффектом Год зелёного благодеяния: каждые 1000 ед. макс. HP Бай Чжу (до 50 000 ед. макс.) увеличивают на 6 сек. урон вызываемых этими персонажами реакций Горение, Бутонизация, Вегетация и Цветение на 2%, а реакций Обострение и Разрастание на 0,8%.",
+                        "Name": "All Things Are of the Earth",
+                        "Desc": "Characters who are healed by <color style='color:#FFD780;'>Seamless Shields</color> will gain the Year of Verdant Favor effect: Each 1,000 Max HP that Baizhu possesses that does not exceed 50,000 will increase the Burning, Bloom, Hyperbloom, and Burgeon reaction DMG dealt by these characters by 2%, and will increase the DMG Bonus provided by Aggravate and Spread by 0.8%. This effect lasts 6s.",
                         "Icon": "UI_Talent_S_Baizhuer_06"
                     },
                     {
-                        "Name": "Польза трав",
-                        "Desc": "Когда Бай Чжу находится в отряде, взаимодействие с некоторыми подбираемыми предметами восстанавливает HP своего активного персонажа пропорционально 2,5% макс. HP Бай Чжу.",
+                        "Name": "Herbal Nourishment",
+                        "Desc": "When Baizhu is in the party, interacting with certain harvestable items will heal your current active character for 2.5% of Baizhu's Max HP.",
                         "Icon": "UI_Talent_S_Baizhuer_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Пристальное наблюдение",
-                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Универсальная диагностика</color> на 1.",
+                        "Name": "Attentive Observation",
+                        "Desc": "<color style='color:#FFD780;'>Universal Diagnosis</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Baizhuer_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Острая проницательность",
-                        "Desc": "Когда атаки вашего активного персонажа попадают по противнику поблизости, Бай Чжу вызывает Летучего духа: Разрез.<br>Летучий дух: Разрез выполняет 1 атаку и возвращается. Он наносит <color style='color:#99FF88;'>Дендро урон</color>, равный 250% от силы атаки Бай Чжу, и восстанавливает HP размером 20% от лечения Летучего духа <color style='color:#FFD780;'>Универсальной диагностики</color>.<br>Этот урон считается уроном элементального навыка.<br>Эффект активируется не чаще одного раза в 5 сек.",
+                        "Name": "Incisive Discernment",
+                        "Desc": "When your own active character hits a nearby opponent with their attacks, Baizhu will unleash a Gossamer Sprite: Splice.<br>Gossamer Sprite: Splice will initiate 1 attack before returning, dealing 250% of Baizhu's ATK as <color style='color:#99FF88;'>Dendro DMG</color> and healing for 20% of <color style='color:#FFD780;'>Universal Diagnosis</color>'s Gossamer Sprite's normal healing.<br>DMG dealt this way is considered Elemental Skill DMG.<br>This effect can be triggered once every 5s.",
                         "Icon": "UI_Talent_S_Baizhuer_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Стабилизация восьми аспектов",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Целостное восстановление</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "All Aspects Stabilized",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Holistic Revivification</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Baizhuer_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Древнее искусство восприятия",
-                        "Desc": "На 15 сек. после применения <color style='color:#FFD780;'>Целостного восстановления</color> мастерство стихий всех членов отряда поблизости увеличивается на 80 ед.",
+                        "Name": "Ancient Art of Perception",
+                        "Desc": "For 15s after <color style='color:#FFD780;'>Holistic Revivification</color> is used, Baizhu will increase all nearby party members' Elemental Mastery by 80.",
                         "Icon": "UI_Talent_S_Baizhuer_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Сокрытые токи",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Универсальная диагностика</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Hidden Ebb and Flow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Universal Diagnosis</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Baizhuer_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Устранение зловредной энергии",
-                        "Desc": "Повышает урон Призрачных артерий навыка <color style='color:#FFD780;'>Целостное восстановление</color> на 8% от макс. HP Бай Чжу.<br>Кроме того, попадание <color style='color:#FFD780;'>Летучего духа</color> или Летучего духа: Разрез по противнику с вероятностью 100% создаёт Бесшовный щит навыка <color style='color:#FFD780;'>Целостность выздоровления</color>. Этот эффект может быть вызван каждым Летучим духом или Летучим духом: Разрез только один раз.",
+                        "Name": "Elimination of Malicious Qi",
+                        "Desc": "Increases the DMG dealt by <color style='color:#FFD780;'>Holistic Revivification</color>'s Spiritveins by 8% of Baizhu's Max HP.<br>Additionally, when a <color style='color:#FFD780;'>Gossamer Sprite</color> or Gossamer Sprite: Splice hits opponents, there is a 100% chance of generating one of <color style='color:#FFD780;'>Holistic Revivification</color>'s Seamless Shields. This effect can only be triggered once by each Gossamer Sprite or Gossamer Sprite: Splice.",
                         "Icon": "UI_Talent_S_Baizhuer_04"
                     }
                 ]

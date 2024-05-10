@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 百煉の剣",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、素早い連続斬撃を発動する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Tempered Sword",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "89.698%",
                                     "97.0%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "87.634%",
                                     "94.767%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "98.814%",
                                     "106.857%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "133.988%",
                                     "144.894%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "連続重撃ダメージ",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "68.8%",
                                     "74.4%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃終了ダメージ",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "124.7%",
                                     "134.85%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "最大継続時間",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "89.505%",
                                     "96.791%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "178.973%/223.547%",
                                     "193.54%/241.742%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "逆焔の刃",
-                        "Desc": "前方に向かって大剣を振り、<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br>最大連続で3回使用可能。<br>短時間内に連続で使用しなかった場合、クールタイムに入る。<br><br><i>斬撃はそれぞれ、ディルックの持つ正義、勇気、そして責任を象徴している。</i>",
+                        "Name": "Searing Onslaught",
+                        "Desc": "Performs a forward slash that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br><br>This skill can be consecutively used 3 times.<br>Enters CD if not cast again within a short period.<br><br><i>The slashes represent the values that Diluc holds dear: one for justice, one for courage, and one for duty.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Diluc_01_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "94.4%",
                                     "101.48%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "97.6%",
                                     "104.92%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "128.8%",
                                     "138.46%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "黎明",
-                        "Desc": "烈焔の力を爆発させ、周囲の敵をノックバックし、<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。その後、烈焔を大剣に集め、前方に飛行する炎の鳥を出し、経路上の敵に大量の<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。炎の鳥は進行経路の終着点で爆発し、大量の<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>武器に凝集した烈焔により、ディルックは<color style='color:#FF9999;'>炎元素付与</color>状態を獲得する。<br><br><i>暗闇を歩くのは、光を求めるため。夜に輝く炎の光は、黎明の証である。</i>",
+                        "Name": "Dawn",
+                        "Desc": "Releases intense flames to knock back nearby opponents, dealing <color style='color:#FF9999;'>Pyro DMG</color>. The flames then converge into the weapon, summoning a Phoenix that flies forward and deals massive <color style='color:#FF9999;'>Pyro DMG</color> to all opponents in its path. The Phoenix explodes upon reaching its destination, causing a large amount of <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>The searing flames that run down his blade cause it to be infused with <color style='color:#FF9999;'>Pyro</color>.<br><br><i>The only reason to walk in the darkness is to light it up. Behold, that fleeing light in the dead of night is the herald of the coming dawn.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Diluc_01",
                         "ParamDesc": [
                             {
-                                "Desc": "斬撃ダメージ",
+                                "Desc": "Slashing DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続ダメージ",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "60.0%",
                                     "64.5%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "爆発ダメージ",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素付与継続時間",
+                                "Desc": "Infusion Duration",
                                 "ParamLevelList": [
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "ノンストップ",
-                        "Desc": "重撃のスタミナ消費-50%、最大継続時間+3秒。",
+                        "Name": "Relentless",
+                        "Desc": "Diluc's Charged Attack Stamina Cost is decreased by 50%, and its duration is increased by 3s.",
                         "Icon": "UI_Talent_S_Diluc_05"
                     },
                     {
-                        "Name": "溶融の翼",
-                        "Desc": "<color style='color:#FFD780;'>黎明</color>による<color style='color:#FF9999;'>炎元素付与</color>状態の継続時間+4秒、さらに効果継続中にディルックの与える<color style='color:#FF9999;'>炎元素ダメージ</color>+20%。",
+                        "Name": "Blessing of Phoenix",
+                        "Desc": "The <color style='color:#FF9999;'>Pyro Infusion</color> provided by <color style='color:#FFD780;'>Dawn</color> lasts for 4s longer. Additionally, Diluc gains 20% <color style='color:#FF9999;'>Pyro DMG Bonus</color> during the duration of this effect.",
                         "Icon": "UI_Talent_S_Diluc_06"
                     },
                     {
-                        "Name": "アカツキの伝統",
-                        "Desc": "両手剣を鍛造する時、消費した鉱石の15%が返還される。",
+                        "Name": "Tradition of the Dawn Knight",
+                        "Desc": "Refunds 15% of the ore used when crafting Claymore-type weapons.",
                         "Icon": "UI_Talent_Forge_Claymore"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "罪の裁断",
-                        "Desc": "HPが50%を超えている敵に対して、ディルックの与えるダメージ+15%。",
+                        "Name": "Conviction",
+                        "Desc": "Diluc deals 15% more DMG to opponents whose HP is above 50%.",
                         "Icon": "UI_Talent_S_Diluc_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "灼熱余燼",
-                        "Desc": "ディルックがダメージを受けると、攻撃力+10%、攻撃速度+5%、継続時間10秒。<br>最大3重まで。1.5秒毎に1回のみ発動可能。",
+                        "Name": "Searing Ember",
+                        "Desc": "When Diluc takes DMG, his ATK increases by 10% and his ATK SPD increases by 5%. Lasts for 10s.<br>This effect can stack up to 3 times and can only occur once every 1.5s.",
                         "Icon": "UI_Talent_S_Diluc_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "鋼鉄の熾焔",
-                        "Desc": "<color style='color:#FFD780;'>逆焔の刃</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Fire and Steel",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Searing Onslaught</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diluc_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "流火焼灼",
-                        "Desc": "<color style='color:#FFD780;'>逆焔の刃</color>を一定の時間間隔で発動すると、ダメージが大幅にアップする。<br><color style='color:#FFD780;'>逆焔の刃</color>発動2秒後、次の逆焔の刃のダメージ+40%、継続時間2秒。",
+                        "Name": "Flowing Flame",
+                        "Desc": "Casting <color style='color:#FFD780;'>Searing Onslaught</color> in rhythm greatly increases damage dealt.<br>2s after casting <color style='color:#FFD780;'>Searing Onslaught</color>, casting the next Searing Onslaught in the combo deals 40% additional DMG. This effect lasts for 2s.",
                         "Icon": "UI_Talent_S_Diluc_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "朝を告げる炎の鳥",
-                        "Desc": "<color style='color:#FFD780;'>黎明</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Phoenix, Harbinger of Dawn",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dawn</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diluc_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "闇を清算する炎の剣",
-                        "Desc": "<color style='color:#FFD780;'>逆焔の刃</color>発動後、6秒以内の2回の通常攻撃の攻撃速度+30%、攻撃ダメージ+30%。<br>逆焔の刃によって通常攻撃のコンボ数がリセットされることはなくなる。",
+                        "Name": "Flaming Sword, Nemesis of the Dark",
+                        "Desc": "After casting <color style='color:#FFD780;'>Searing Onslaught</color>, the next 2 Normal Attacks within the next 6s will have their DMG and ATK SPD increased by 30%.<br>Additionally, Searing Onslaught will not interrupt the Normal Attack combo.",
                         "Icon": "UI_Talent_S_Diluc_04"
                     }
                 ]

@@ -4,461 +4,461 @@ var _AvatarFetterConfig_ = {
     "16": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "詩と酒の城として、モンドの造酒業は全大陸に名を馳せていた。<br>「アカツキワイナリー」のオーナーであるディルックは、モンドの造酒業の半数を握っている。それはつまり、金の流通と酒場に流れる情報も握っているということだ。<br>ある意味、彼はモンドの無冠の王と言えるかもしれない。",
+                "Title": "Character Details",
+                "Content": "As the city of ballads and wines, Mondstadt's alcohol industry is renowned all over Teyvat.<br>As owner of the Dawn Winery, Diluc is essentially in charge of half the industry. This means he has a huge stream of revenue and an entire network of information, in the form of tavern patrons' gossip, right at his fingertips.<br>In a way, he is the uncrowned king of Mondstadt.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "モンドの空気は常に酒の香りが漂っている。<br>その香りの源を辿るとディルックの「アカツキワイナリー」に行きつく。<br>木でできた看板には、ワイナリーの名前が書かれており、その下に小さく「始まりから終わりまで忘れない」と書かれている。<br>人々はこの言葉を、ワイナリーの酒は最初から最後まで美味しい、まるで朝日の光のように希望に満ちていると解釈している。<br>そして、実務に励む西風騎士たちはそれを見て、ワイナリーとモンドが助け合った歴史を思い出す。<br>ワイナリーでは時折、パーティーが開催される。そして酒が進むにつれ、未だ独身の貴公子に、娘を紹介しようとする人も少なくないが、その多くは周りにからかわれるだけだった。<br>「ディルック様が仕事と結婚したおかげで、我々は美味い酒が飲めるんだ！」<br>相手が誰であろうと、どのような用件であろうと、ディルックの対応はいつも完璧だ。<br>色々な意味で、ディルックは完全無欠な紳士である。<br>",
+                "Title": "Character Story 1",
+                "Content": "The scent of wine always lingers in the air in Mondstadt.<br>If one were to follow the scent to its source, one would invariably arrive at Diluc's Dawn Winery.<br>A wooden plaque proudly announces the winery’s name, and beneath it is written the winery's motto:<br>\"Shine True.\"<br>Most interpret this to mean that the wines are brewed for consistency of taste, with time-honored techniques and that same healthy dose of sunny optimism that the dawn brings.<br>Meanwhile, the more pragmatic Knights of Favonius are reminded of the long history of mutual support between the winery and the city.<br>The winery holds festivities from time to time. These events are routinely attended by enthusiastic fathers, eager to introduce their wonderful daughters to the young and single winery master.<br>This is all highly entertaining to the other guests, who watch on and comment, mockingly:<br>\"We'd much rather Master Diluc stays married to the winery, given how good this wine is!\"<br>Diluc deals impeccably with all situations, no matter who or what comes his way.<br>Diluc is a fine young gentleman in every conceivable respect.<br>",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "ディルックは、過去を口にすることを嫌う。<br>「もしディルック様が、まだ騎士団にいたらいいのにな」<br>ベテラン騎士は酔っぱらうと、時にそう嘆いてしまう。<br>それはかなり昔のことだ。ディルックの父親、ワイナリーの先代オーナークリプスは、息子にモンドを守る騎士になってほしいと願っていた。<br>父親の願いを叶えるべく、ディルックはラグヴィンド家の家訓の元、自分を厳しく鍛えた。騎士団の試練を通過し、モンドを守ると誓いを立て、ディルックは騎士となった。そして、最年少の騎兵隊隊長として抜擢される。<br>数え切れないほどの任務と見回りの中で、モンドの人々はこの情熱に満ちた騎兵隊長ディルックのことを知った。<br>どんなに大変な任務でも、騎士の気概と熱意は色あせない。どんなに難しい挑戦を前にしても、鋭い剣のように最前線で活躍する。仲間と民衆の笑顔と称賛は、赤髪の少年の決意をより固くした。<br>しかし、最も大切なのはやはり——<br>「よくやった。さすが私の子だ」<br>父親の褒め言葉は、ディルックの胸に炎を灯すように、彼に前進する力をくれた。<br>「信念」は彼の心の中で熱く燃え続ける。<br>——あの時のディルックはそのような少年だった。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "「人生は、時に一瞬で変わる。」<br>ディルックの騎士人生は、父親のその言葉によって終わりを告げた。<br>あの日、恐ろしい魔物が彼と父親の馬車を襲った。<br>あまりにも突然で、西風騎士団に連絡する余裕すらなかった。そして、強大過ぎる魔物を前にして、若き騎兵隊隊長はなす術がなかった。<br>この遭遇戦の結末は、ディルックの予想を超えた——神に認められなかった父親が、騎士になれなかった父親が、見たことのない不吉な力を操り、魔物を倒した。そしてその後、彼は邪な力の反動により、ディルックの腕の中で死んでしまった。<br>悲しみと疑惑を抱え、西風騎士団に戻ったディルックが、当時の督察長から受けたのは「真実を隠せ」という命令だった。<br>騎士団の名誉を守るため、父親の死は「不幸な事故」として発表しなければならないと。<br>この馬鹿げた命令を聞いた時、ディルックは弁解しようとすら思わなかった。<br>世界は信念のある人を裏切らないと、父親は言った。<br>しかし、それならなぜ、自分の信念は西風騎士団にとって何の価値もないのか？そして父親は…最期、「信念」をどう捉えたのだろうか？<br>ディルックは「神の目」を含めた全てのものを捨て、騎士団を辞めた。<br>彼は父親の仇を取り、そして、父親が使ったあの邪な力が、一体どこから来たのかを究明すると誓った。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "騎士の肩書きと「神の目」を捨てた後、ディルックはワイナリーの業務をメイド長に任せ、一人でモンドを出た。七国を巡る旅の中で、ディルックは自身の求める秘密に徐々に近づいた。<br>全ての手がかりは「ファデュイ」——巨獣のような大組織に繋がっている。彼らは「神の目」の模造品「邪眼」を密かに作り出した。それは、使い手を侵食するものであり、父親を殺した元凶でもある。<br>父がこんなものを探し求めたのは、正義を貫く力を手に入れたかったからだろうか？<br>今となっては、ディルックにそれを知るすべはない。しかし真実を全て知る前に、退きたくはなかった。<br>荒野で生きる鷹のように、ディルックは殺戮と狩りの旅を続けた。数え切れないほどの戦いの中で、体が傷だらけになっても、彼の気持ちが揺らぐことはなかった。そして、彼の実力も戦いの中で磨かれ続けた。<br>しかし「ファデュイ」の11人の執行官も只者ではない。ディルックが何度もファデュイの拠点を破壊した後、執行官が彼の元にやってきた。<br>生死の境をさまよった彼を、北大陸から来た地下情報網の観察者が助けた。観察者曰く、自分はディルックを長い間「観察」し、そのやり方を認めているとのことだ。<br>命拾いしたディルックは長い怒りから目覚め、自分のやり方を見直すことにした。その後、彼はその地下情報網に加入した。<br>騎士団に入った頃のように、ディルックは最も真剣な態度で全てに臨み、自身の天賦の才で情報網の上層部に近づいていった。<br>地下情報網では、自ら名誉や身分、名前すら捨てた戦士はいくらでもいる。彼らと長く過ごしたディルックは、父親の死で打ち砕かれた信念を取り戻すことはできるのか…？",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "「始まりから終わりまで忘れない」——この言葉の背後の物語については、たくさんの見解がある。だが、ディルックにとってそれは一つの単純な意味だった。<br>「すべての罪悪を駆逐する。<br>凡庸の人生だが使命を忘れるな、真のアカツキはまだ来ていない」<br>ディルックの一人旅は3年も続いた。<br>4年後、青年になったディルックはモンドに戻り、家業を継ぎ、「アカツキワイナリー」の新たなオーナーとなった。<br>4年の間に、イロックは反逆者と認定され、騎士団に粛清された。大団長ファルカは遠征し、新しい副団長ジンが「代理団長」を務めることとなった。<br>「アカツキワイナリー」のオーナーの帰還は、モンドの一大事になるはずだったが、今回はそうでもなかった。<br>それは、当時のモンド人の注目の的は全て、裏でモンドを護る謎の「守護者」に奪われていたからだ。<br>その者は、時折漂う焦げた匂いと夜に閃く赤い影しか確認されていない。<br>モンド人をずっと困らせた魔物が死体となって、荒野で発見された。指名手配の盗賊が、神像に吊り上げられていた。西風騎士団全員で出動し、倒そうとしたアビスの魔術師がすでに死んでいた…<br>酒の肴として、この守護者の実績はモンド人の間に広がっていった。そして最近、彼に呼び名がつけられた——「闇夜の英雄」。<br>傍から見ると、ディルックはこの英雄に好意を抱いていないらしい。この名前を聞く度に、彼は思わず眉間にしわを寄せた。<br>酒造組合会のエルザーは、真実を知るごく一部の者だ。彼は一度、密かにディルックに聞いたことがある。「闇夜の英雄」に対する嫌悪は、騎士団に疑われないための演技か？<br>ディルックはいつものように眉間にしわを寄せ、仕方なく答えた。<br>「名前のセンスがひどすぎるんだ」",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "アカツキワイナリーのアップルサイダー",
-                "Content": "モンドの酒造業を取り仕切るディルックは、酒が好きではない。<br>ディルックのリクエストに応じて、「アカツキワイナリー」は数々のノンアルコールドリンクを開発した。それは、酒以外のドリンクを飲みたいモンド人から大好評を得た。<br>特に「アップルサイダー」と名付けられたフルーツ味のドリンクは、毎月の売上が蒲公英酒に匹敵する程である。<br>ディルックは酒に対して強いこだわりを持っているため、一般に流通している酒を人前では飲まないと思う人がいる。<br>また、酒がディルックに亡き父を連想させるため、飲まないのだと言う人もいる。<br>度重なる質問に、ディルックはこう説明した。アルコールを摂取すると眩暈が起き、「日常の仕事」に支障をきたすから。<br>しかし、ワイナリーのオーナーにも関わらず、日常の生活でも酒を一滴も飲まない理由とは一体何なのだろうか？",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "クリプスの人生には、2つの悔いが残っている。1つは騎士になれなかったこと。もう1つは「神の目」を授からなかったこと。<br>そのため、ディルックが「神の目」を手に入れた瞬間、彼は自分と父の理想がやっと神に認められたと思った——自分はやっと、父の期待に応えられた。<br>数年後、ディルックの父は暗い日に亡くなった。「神の目」の中に燃える期待と理想は、あの夜の大雨に消された。<br>善良な正直者でも、何の前触れもなく亡くなる。正義を守ることとは、所詮こんなものか？<br>「神の目」は騎士になることと同じだ。何の役にも立たず、大切なものも守れず、ただ見捨てられる。<br>自分の弱さに気づいた時、「神の目」は邪眼のような厄介物になった。<br>偽りの美名は必要ない。彼が欲しがったのは、全てを燃え尽くす炎と揺るぎない信念であった。信念だけが、真相を探究する人を呼び起こせる。炎だけが、正義を封印する氷を溶かせるからだ。<br>モンドに戻った後、「神の目」もディルックのそばに戻った。洗練されたディルックは、父の意志を継いだ英雄になった。毎晩、彼はモンドのために裏で戦っている。<br>彼は過去を語らないが、否定もしない。<br>人生の道に迷う人にとって、「神の目」は神から授かった導きの灯りかもしれない。<br>だが、強い信念を持つ人にとって、「神の目」は力の延長、意志の具現化、経歴の勲章と過去を振り返る標識である。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「闇夜の英雄のアリバイ」をクリアする"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "モンドのディルック、約束通り参上。無駄話ならご遠慮願いたい。何か大事をなそうとしているなら興味はある。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · リラックス",
-                "Content": "たまにはノンビリするのも悪くないな。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 騎士団",
-                "Content": "騎士団のやつらに相手をさせるべきだな。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 仕事",
-                "Content": "組合会には、まだ仕事が残っているんだ。君は休むといい。僕は仕事に戻ろう。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 準備",
-                "Content": "事前に準備をし、先んじて攻撃をしかけるべきだ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 計画",
-                "Content": "休息時に、次の計画を練ろう。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 注意",
-                "Content": "如何なる行動にもリスクはつきものだ。君も気を付けたほうがいい。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日 · 傘",
-                "Content": "僕に傘は不要だ。君は好きにすればいい。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日 · 浄化",
-                "Content": "雨か。残念ながらあの者たちの穢れた心までは綺麗にできないだろうな。",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "自分の道を信じてさえいれば、天気が晴れか雨かなんてどうでもいいんだよ。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "吹きすさぶ風の音は犯罪の痕跡を隠すのに使われるだろう。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "挨拶はよそう。昨夜は無事でよかった。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "裏メニューを試してみたいのか？",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "夜が来た。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "うん、また今度。最後まで見送らせてもらうよ。",
-                "Tips": []
-            },
-            {
-                "Title": "ディルック自身について…",
-                "Content": "「闇夜の英雄」の伝説？面白い噂だね。",
-                "Tips": []
-            },
-            {
-                "Title": "需要について…",
-                "Content": "用があるなら言えよ。費用精算についてはエルザーに聞いてくれ。",
-                "Tips": []
-            },
-            {
-                "Title": "証明について…",
-                "Content": "君はもう自分の決意を証明してくれたよ。じゃあ、今度は僕の意志を見てもらおう。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "目の前の道が見えない人にとって、「神の目」は神へのしるべになる。だが、信仰心を抱く者にとって、それは単なる飾りに過ぎない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "僕は時々「エンジェルズシェア」に行って自分でカクテルを作るんだ。酒場は…情報が集まる場所だからね。",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "……フクロウだよ。暗闇の中で目を輝かせ、周りを観察する猛禽。最善のタイミングでのみ行動を起こし、絶対に失敗をしない。",
-                "Tips": []
-            },
-            {
-                "Title": "ガイアについて…",
-                "Content": "ガイアか……。あの男の言うことは半分しか信用できないんだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "リサは騎士団で最も頼りになる人物の一人だよ。彼女がその気になればの話だけどね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ジンについて · 敵",
-                "Content": "無意味な雑事はジンの最大の敵だ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ジンについて · 責任",
-                "Content": "彼女の誰にも勝る責任感は、かえって彼女自身の本当の役割を分からなくさせている。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "モナについて…",
-                "Content": "モンドの土地には風神の恵みがある。だから、占星術師による収穫予想はいらないと思うが。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディオナについて…",
-                "Content": "ディオナは僕に堅い態度を取る、それに僕自身も彼女と交流する機会に恵まれてこなかった。家族の恨みが…ん？違う？単に酒が嫌いだと？このモンドに酒の嫌いなバーテンダーがいるとはな。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ファルカについて…",
-                "Content": "大団長ファルカ、彼の立場は理解できるが、彼のやり方は認められない。いや…言い過ぎたな、僕はとうに西風騎士団ではない。忘れてくれ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "エウルアについて…",
-                "Content": "彼女のことは話に聞いたことがある。独自の理念を貫き、そして一族の束縛から抜け出そうとする彼女は称賛に値する人物だと僕は思う。それなのに…西風騎士団に入ってしまうとは。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディルックを知る · 1",
-                "Content": "何かご用かな？",
-                "Tips": []
-            },
-            {
-                "Title": "ディルックを知る · 2",
-                "Content": "うん、騎士団のことか？フン…言うことはないな、目指す先が違うだけだ。",
+                "Title": "Character Story 2",
+                "Content": "Diluc avoids talking about the past.<br>\"If only Diluc were still a member of the Knights...\"<br>After a few drinks, senior knights will say words to this effect with a sigh.<br>They refer to events from a long time ago, back when Diluc's father, Master Crepus, was still the owner of the winery. Master Crepus' wish was for his son to become the most esteemed knight of all and safeguard Mondstadt, the City of Freedom.<br>As per his father’s wishes, Diluc trained rigorously to make himself worthy of the Ragnvindr name. Sure enough, he passed the Knights of Favonius' trials, swore the oath of protection to Mondstadt, and entered their ranks. Before long, he received an early promotion which saw him become the youngest-ever Cavalry Captain.<br>Over the course of his missions and patrols, the denizens of Mondstadt gradually came to know this young and passionate Cavalry Captain.<br>No matter what the missions demanded from him, he always maintained his composure and his passion. No matter how big the challenge before him, his boundless courage always led him to the front line. The praise he received from his comrades and citizens spurred him on.<br>But the words of praise he valued most of all were:<br>\"Good job. Now, that's my son.\"<br>His father's words fueled the fire inside his heart and served as his greatest motivation.<br>His faith was an unquenchable fire that burned strong and bright inside him.<br>Diluc was so young back then.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ディルックを知る · 3",
-                "Content": "執事以外の人とチェスをする機会はそうそうないんだ。せっかく時間があるんだ、一局どうかな。",
+                "Title": "Character Story 3",
+                "Content": "\"Sometimes, life can change in an instant.\"<br>The day that Crepus spoke these words to Diluc would turn out to be the latter's last as a Knight of Favonius.<br>For on that day, a horrific monster attacked the transport fleet he and his father were traveling with.<br>There was no time for Diluc to send for help. The monster was stronger than any foe the young Cavalry Captain had ever encountered, and overpowered him.<br>Diluc could never have anticipated the way this battle would end: His father, who had been denied admittance into the Knights and who was shunned by the gods, defeated the monster with an unknown evil power — before that same power backfired, mortally wounding Crepus himself. Crepus died shortly after in his son's arms.<br>With a heavy heart, Diluc returned to the Knights' headquarters, only to receive an unthinkable order from Inspector Eroch: \"Conceal the truth.\"<br>Eroch insisted that the incident must be portrayed as an unfortunate accident in order to maintain the reputation of the Knights of Favonius in the eyes of the public.<br>Such was the sheer outrageousness of this request that Diluc did not think it was even worth trying to argue.<br>Diluc's father had once said to him that the world would never turn its back on the faithful.<br>But now, the Knights of Favonius trampled on his faith like it was nothing. He couldn't help but wonder: What was his father's view on faith in his final moments?<br>Diluc resigned from the Knights that day and left everything behind, including his Vision.<br>He swore to avenge his father's death, and to find the source of that occult power which had caused his father's demise.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ディルックを知る · 4",
-                "Content": "チェックメイト。……だけど、僕をここまで追い詰めるなんて、大したものだよ。",
+                "Title": "Character Story 4",
+                "Content": "After Diluc resigned and discarded his Vision, he handed the running of the Dawn Winery over to the head housemaid and left Mondstadt altogether.<br>Diluc traveled all across the seven nations of Teyvat in search of the truth.<br>All clues pointed toward a behemoth of an organization: The Fatui. He learned that they made counterfeit Visions in secret, calling them \"Delusions.\" A Delusion could amplify the power of its bearer to its extreme, but also carried the risk of backfiring. That was what had caused his father's death.<br>Was it possible that his father could have obtained such a sacrilegious item in order to do good?<br>Diluc knew he may never know the full truth, but that could never stop him from pursuing it.<br>Like an eagle scouring the wilderness, he set off on his hunt for the truth. Determination burned like fire in his heart, unfathomable enigmas and unending battles could not sway him from his course. He pressed on relentlessly, scarred but undeterred, like a fiery tornado burning through the dense fog of mystery.<br>The Fatui's rulers, the Harbingers, monitored Diluc's progress from the shadows. The prowess with which he laid waste to numerous Fatui strongholds caught their attention and forced them to take action.<br>Diluc narrowly escaped death at the hands of the Harbingers thanks to a third-party observer from the north, who was part of a vast underground intelligence network. The observer claimed to have been watching Diluc for some time, and approved of his methods.<br>After his close encounter with death, Diluc took a long hard look at his past and the anger he had harbored for so long. Acknowledging his shortcomings, he decided to join the underground intelligence network.<br>Just like when he first joined the Knights of Favonius, Diluc committed himself fully to his work. His talents and skills saw him rise steadily through the ranks into the upper echelons of the network.<br>The network was made up of volunteers, and many of its members had willingly given up their prior positions and reputations to join. Some had even abandoned their names.<br>Could working with these new comrades finally restore the faith he once clung to? The faith that had been all but destroyed in the events surrounding his father's death?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "ディルックを知る · 5",
-                "Content": "君、なかなかやるな。チェスでも戦闘でも、いつも僕に驚きをもたらしてくれる。…うん…こんな協力関係は僕にとって新鮮で珍しい…では、今後も共に行こう、「我が友」よ。",
+                "Title": "Character Story 5",
+                "Content": "\"Shine True.\" The background to this motto is hotly contested, but to Diluc it has one simple, clear meaning.<br>\"Evil cannot go unpunished.<br>Never settle for mediocrity. Never forget that the dawn will one day come.\"<br>Diluc's solitary sojourn lasted for three years.<br>Four years on, Diluc had returned to Mondstadt and taken over as head of the family winery, now a young man.<br>In the space of these four years, Eroch had been purged from the Knights of Favonius after being shown to be a traitor, while Grand Master Varka had left on an expedition, leaving Master Jean to assume the role of Acting Grand Master.<br>The return of the Dawn Winery's master should have been a momentous occasion for Mondstadt, but strangely it went completely unnoticed.<br>The reason? Mondstadt's citizens were far too busy pondering the mysterious case of an unknown \"Guardian of Mondstadt.\"<br>All that was known about the anonymous guardian was that the smell of burning would follow in his wake, and that a flash of red flames would reveal his silhouette for but a moment in the darkness of the night, before he disappeared in an instant.<br>The bodies of monsters that had plagued Mondstadt for an age now lay dead in the wilderness... Mondstadt's most wanted thieves suddenly appeared bound and gagged, hanging from their feet in the statue plaza... All the Knights of Favonius were dispatched to reckon, once and for all, with the Abyss Mage behind countless crimes in the city, but they arrived only to discover that he had long since been killed...<br>Aided by wine-fueled conversations, word of the mysterious guardian spread swiftly, and he came to be known as the \"Darknight Hero.\"<br>In public, Diluc appeared to hold this hero in contempt, his face curling up in disgust every time the name was uttered.<br>Elzer of the Mondstadt Wine Guild was one of the select few who was in the know, and once queried Diluc about this: Was his disapproval of the Darknight Hero just an act, intended to throw the knights off his trail and protect his anonymity?<br>But Diluc simply frowned once more, and curtly replied: \"It's just a stupid name.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "ディルックの趣味…",
-                "Content": "ウチの別邸にある芸術品？あれは僕の物じゃない。亡き父が趣味で集めていた物さ。",
+                "Title": "Dawn Winery's Apple Cider",
+                "Content": "Diluc may hold the whole wine industry in the palm of his hand, but he himself is not fond of wine.<br>At Diluc's request, the Dawn Winery developed several alcohol-free beverages, a decision which was met with resounding approval from those in Mondstadt who could not drink alcohol but still wanted to partake in the drinking culture.<br>One of those alcohol-free beverages is Mondstadt's Apple Cider, the success of which is on a par with Dandelion Wine in terms of monthly sales volumes.<br>Some think that Diluc must have such high standards when it comes to wine that he is never seen drinking the mediocre-quality beverages that are available to the public.<br>Others think that drinking wine must surely remind him of his father, and that that is why he does not touch it.<br>When pressed about his drinking habits, he responds by saying that alcohol clouds his thoughts, and consuming it would impact his day-to-day work.<br>But the thing that people don't understand is: What kind of day-to-day work does a winery master do, if it requires him to never touch a drop of alcohol?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Crepus had two regrets in life. One was never becoming a knight, and the other was never obtaining a Vision.<br>For this reason, in the moment that Diluc received his Vision, he took it as a recognition by the gods of his and his father's shared ambition — finally, he could make his father proud.<br>Just a few years later, his father died on a dark and gloomy day. The hopes and dreams that burned bright in Diluc's Vision were extinguished in the torrential rain that fell on that night.<br>No matter how upright and good-hearted a person may be, death will still come to them without warning.<br>Is this where the tale of justice ends? Just like that?<br>It seemed to him that his Vision and his status as a knight were both equally ineffectual at enabling him to protect the things that he treasured most. It was time to discard them both, he decided.<br>When he recognized his own powerlessness, his Vision became but a burden, of no greater service than a Delusion.<br>Empty titles were of no interest to him. He sought after ardent flames that would burn brighter than any other, and an unshakable resolve. Only a firm resolve can drive the truth-seeker forward, and only ardent flames can vanquish the ice that freezes the hand of justice.<br>On the day that Diluc returned to Mondstadt, he took up his Vision once more. The events of his years away had purged him of his childish immaturity, and turned him into a hero ready to shoulder his father's will once more. Each night, from the shadows, he fought for Mondstadt.<br>He did not discuss the past. But he did not deny the past, either.<br>To the lost, perhaps a Vision is a beacon of light given by the gods to help them find the path forward.<br>But to those with conviction, a Vision is simply an extension of their strength, a medium for channeling their willpower, a tribute to the experiences that have shaped them, and a testament to the story of their life so far.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Darknight Hero's Alibi\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Diluc, of Mondstadt. Not interested in idle chit-chat. If you have things you want to get done, let me know.",
                 "Tips": []
             },
             {
-                "Title": "ディルックの悩み…",
-                "Content": "本当に倒すべき敵、罪を育む「闇」自身は、剣以外の方法で断ち切らなければいけない……",
+                "Title": "Chat: Relax",
+                "Content": "Guess we can rest a bit.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "僕のグラスの中身が何の酒かって？ただのブドウジュースだよ。僕はいつもこれを飲むんだ。",
+                "Title": "Chat: Knights of Favonius",
+                "Content": "You should really bring the Knights of Favonius with you next time.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "僕はお酒が嫌いなんだ。いや…はぁ、酒の味が好きじゃないんだ。",
+                "Title": "Chat: Wine Guild",
+                "Content": "I still have a lot to do at the Guild. How about you take a rest while I go back?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "とてもよくできている。忘れられない味だ。",
+                "Title": "Chat: Preparation",
+                "Content": "We should prepare while we can, then make a preemptive strike against the enemy.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "調理した者のこだわりを感じる。悪くない一品だ。",
+                "Title": "Chat: Planning",
+                "Content": "Let's take a moment to rest and plan our next move.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "…ありがとう。",
+                "Title": "Chat: Warning",
+                "Content": "Every course of action has its risks. Be careful.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう。今日は君の大事な日だね。君の願いを聞かせてくれ、僕にできることなら、考えよう。",
+                "Title": "When It Rains: Umbrella",
+                "Content": "I don't need an umbrella, but you can use one if you need.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "目標を達成するために、力が必要だ。",
+                "Title": "When It Rains: Cleansing",
+                "Content": "Rain... If only it could cleanse the corrupt souls of this world.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Listen, as long as you stick to your own path, it doesn't matter what Mother Nature throws at you.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Some use the wind's whistling to drown out the sound of their crimes.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "No need for small talk. All that matters is that you were safe last night.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Would you like to try the secret menu?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Night has fallen.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Alright, see you next time. I'll make sure you leave safely.",
+                "Tips": []
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "The legend of the \"Darknight Hero\"? An interesting rumor.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Needs",
+                "Content": "Just say the word if you need anything. For reimbursements, ask Elzer.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Proof",
+                "Content": "You have already proven your determination. Well then, it is now time for you to witness my resolve.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Visions are a light in the sea of darkness that surrounds those who have lost their way. But for those who have faith, they are little more than badges of conviction.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Occasionally I'll work the bar at Angel's Share. The tavern is known for being the center of information in Mondstadt.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "What? Why do you ask? ...It's an owl, quietly watching its prey from the darkness, waiting for the perfect moment to strike... Flawless.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kaeya",
+                "Content": "Kaeya? You can only trust half of what he says... at best.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "I believe Lisa has the potential to become the most reliable of the knights. If she's willing.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean: Enemies",
+                "Content": "Trifling matters can become Jean's greatest enemy.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean: Responsibilities",
+                "Content": "Her unparalleled sense of responsibility is the sole reason why she still hasn't found her true calling.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mona",
+                "Content": "The land of Mondstadt, by the Anemo Archon's grace, is bountiful. I see no need for the harvest forecasts of astrologers.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diona",
+                "Content": "Diona's attitude towards me is... how should I put it? Rather rigid. I've yet to find the opportunity to speak with her properly. I'm not sure if it's an issue with my family line or— Oh? It's not? She simply despises alcohol? Huh... I never thought I'd come across another bartender like myself in Mondstadt.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Varka",
+                "Content": "Grand Master Varka... While I understand his disposition, I can make no sense of his actions. ...I—I've said too much already. I've long since left the Knights of Favonius. Forget I said anything.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Eula",
+                "Content": "Ah, yes... I've heard about her. She has her own convictions. Her determination to liberate herself from the shackles of her clan is praiseworthy. But, she's... joined the Knights of Favonius.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Diluc: I",
+                "Content": "You have business to attend to?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Diluc: II",
+                "Content": "Huh? Knights of Favonius? ...I have nothing to say about them. We have different views is all.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Diluc: III",
+                "Content": "It's been a long while since I played chess with anyone but my butler. I just so happen to have a moment. Care to play a round?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Diluc: IV",
+                "Content": "Checkmate! ...Still, it's been a while since someone tested me this much.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Diluc: V",
+                "Content": "Not bad. Be it chess or combat, you always seem to surprise me. Hm, working with you is quite the novelty. So... I look forward to continuing to work with you, partner.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Diluc's Hobbies",
+                "Content": "The artwork in the manor? It's not mine. It's a collection that belonged to my late father.",
+                "Tips": []
+            },
+            {
+                "Title": "Diluc's Troubles",
+                "Content": "The darkness that seethes with evil, full of demons that must be vanquished, will take more than a blade to be torn asunder.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "You want to know what's in my glass? It's... grape juice. My drink of choice.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I don't like alcohol. It's just... I don't like how it feels in my mouth...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Exquisite. Unforgettable flavors.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "I can see the chef put their heart into this one. A fine dish.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "...Umm, thanks.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy birthday. This is an important day for you. So tell me, what is it you wish for? If it is within my power to bestow it upon you, I will give it my consideration.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Power is necessary if we are to meet our objectives.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "この先に何があるかなんて、あまり考えないんだ。<br>たとえ、誰が僕の前に立ちはだかろうとも、僕は前へ進まなければならないから。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "What lies in wait for us? I rarely stop to think about it.<br>No matter what dares to stand in my way, I must press forward.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "力が強くなった…だがまだ足りない、これだけでは力の探求に過ぎない。<br>「黎明」が訪れる前に、「暗闇」を照らす人が必要なんだ…",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I've become stronger... Though it is still not enough, I will always face the darkness.<br>For dawn to come, there must be those who dare to pierce the darkness with their light.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "罪を消すために、僕はひとりで長い夜を歩かなければならないと思っていた。<br>しかし君のおかげで、僕はまた間違っていたと気付けた。礼を言うよ、「我が友」よ。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I used to believe... if I was to stamp out evil, I would have to walk alone in darkness. However, seeing your perseverance, I know I was wrong. Friend... I owe you my thanks.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "フン。",
+                "Title": "Elemental Skill: I",
+                "Content": "Hmph.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "はっ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Hah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "はあー！",
+                "Title": "Elemental Skill: III",
+                "Content": "Haah!——",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "ふっ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Huh!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "はぁっ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Hyah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "てあっ！",
+                "Title": "Elemental Skill: III",
+                "Content": "Haah!—",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "判決を、下す！",
+                "Title": "Elemental Burst: I",
+                "Content": "Your verdict is...!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "火炎よ、燃やし尽くせ。",
+                "Title": "Elemental Burst: II",
+                "Content": "Burn!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "裁きを、受けよ！",
+                "Title": "Elemental Burst: III",
+                "Content": "Time for — retribution!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "今ここに——清算す！",
+                "Title": "Elemental Burst: I",
+                "Content": "Flames, purge!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "烈炎——一切を焼尽せよ！",
+                "Title": "Elemental Burst: II",
+                "Content": "Lay waste to the wicked!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "暁よ——ここに！",
+                "Title": "Elemental Burst: III",
+                "Content": "Dawn, break forth!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "ふんっ、あるだけマシだな。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Hmph, better than nothing.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "悪くない。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I suppose this will do.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "少しずつ集めるといい。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "We'll need more where that came from.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "これしきのこと…",
+                "Title": "Low HP: I",
+                "Content": "Is that all you've got?",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "チクショウ…",
+                "Title": "Low HP: II",
+                "Content": "Darn you!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "後悔させてやる。",
+                "Title": "Low HP: III",
+                "Content": "You will pay for that!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "…気をつけてくれ。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Careful!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "調子が悪いなら休んだ方がいい。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Don't burn yourself out! Retreat!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "計画が…失敗したのか…",
+                "Title": "Fallen: I",
+                "Content": "Where did I go wrong...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "敗者には…言い訳の余地もない…",
+                "Title": "Fallen: II",
+                "Content": "There can be no excuse... for defeat...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "火が消えるのか…",
+                "Title": "Fallen: III",
+                "Content": "My flame... has been... extinguished...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "チクショウ…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Urgh!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "行こうか。",
+                "Title": "Joining Party: I",
+                "Content": "Let's go.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "任務の目標は…",
+                "Title": "Joining Party: II",
+                "Content": "What's our objective?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "さっさと終わらせるぞ。",
+                "Title": "Joining Party: III",
+                "Content": "Let's finish this, swiftly.",
                 "Tips": []
             }
         ]
@@ -470,15 +470,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340004,
-                "Name": "レッドデッド·オブ·ナイト",
-                "Desc": "ディルックが隠密行動をする際に着る衣装の一つ。それはまるで、影の中で燃える炎のよう。敵の目に焼き付いた深紅の残痕は、彼らに消えることのない悪夢を植え付ける。",
+                "Name": "Red Dead of Night",
+                "Desc": "One of the outfits Diluc wears during covert actions, it resembles a flame dancing in the shadows. The crimson red traces it leaves behind at the edges of the enemy's vision will scar their nightmares forever.",
                 "Icon": "UI_AvatarIcon_DilucCostumeFlamme",
                 "Quality": 5
             },
             {
                 "ID": 0,
-                "Name": "闇夜の灯火",
-                "Desc": "ディルックの衣装。品格を持ち合わせながらも、控えめで気取らない貴族の装い。",
+                "Name": "Darknight Blaze",
+                "Desc": "Diluc's outfit. A smart and tasteful suit fit for a nobleman.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -486,9 +486,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108058,
             "JD": 108057,
-            "Name": "<b>「モンドの過去」</b>",
-            "Eff": "チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "ディルックのオリジナル料理。まずは目で綺麗な盛り付けを楽しむ。柔らかいステーキが口の中で融けていく。えっ…旦那様にこんな得意料理があったとは知らなかった。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Diluc's specialty. Feast your eyes and then your stomach upon this delicacy as the soft ribs melt in your mouth. Who knew Diluc was able to cook this well?",
             "Recipe": {
                 "100061": 3,
                 "100080": 3,
@@ -497,8 +497,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>ディルック·燃焼</b>",
-            "Desc": "名刺の飾り紋。<br>クリプス様が生前よく鷹の絵を描いていた。しかし彼は想像もできなかった、自分が育てた人間がこんな灼熱の燃える鷹になるとは。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Master Crepus painted many eagles during his lifetime, but he never could've foreseen creating an eagle with such fire.",
             "Pic": "UI_NameCardPic_Diluc_P"
         }
     }

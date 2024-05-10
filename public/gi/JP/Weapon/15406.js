@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "重撃が弱点に命中した場合、移動速度+10%、攻撃力+ <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>63%</color> / <color style='color:#99FFFFFF'>72%</color> 、継続時間10秒。"
+                    " "
                 ]
             }
         }

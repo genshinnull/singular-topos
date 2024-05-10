@@ -432,19 +432,14 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108679,
             "JD": 108396,
-            "Name": "<b>바비큐 향기 좋은 롤업KR0Q</b>",
-            "Eff": "파티 내 모든 캐릭터의 공격력이 114pt 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "세토스의 특제 요리, 밀전병은 쫄깃해서 씹히는 맛이 좋고 향신료를 듬뿍 친 바비큐는 천하의 별미다. 어디서도 쉽게 맛볼 수 없는 맛이 미각을 사로잡는다. 아직 더 많은 것을 원한다는 사실을 알아차린 듯한 청년이 윙크하며 말한다. 「비법 레시피에요. 다른 곳에서는 맛볼 수 없죠.」",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' ATK by 114 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Sethos's specialty. A subtle coarseness gives the pastry a satisfying, chewy texture. The grilled meat is seasoned in a way that makes it stand out from the usual recipes you'd find in a market, its delicious novelty taking your taste buds by storm. Sensing your desire for more, the unaffected youth sitting to one side gives you a wink and says: \"Secret recipe — you won't find it anywhere else.\"",
             "Recipe": {
                 "100061": 2,
                 "110001": 2,
                 "110014": 1
             }
-        },
-        "Namecard": {
-            "Name": "<b>???</b>",
-            "Desc": "???",
-            "Pic": "UI_NameCardPic_Sethos_P"
         }
     }
 }

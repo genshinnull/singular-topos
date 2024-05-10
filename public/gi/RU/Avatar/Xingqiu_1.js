@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Стиль Гухуа",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех противников на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Guhua Style",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "46.612%",
                                     "50.406%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.644%",
                                     "51.522%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "28.552%+28.552%",
                                     "30.876%+30.876%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "55.986%",
                                     "60.543%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "35.862%+35.862%",
                                     "38.781%+38.781%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "47.3%+56.158%",
                                     "51.15%+60.729%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Гухуа: Завеса дождя",
-                        "Desc": "Син Цю выполняет два удара мечом, которые наносят <color style='color:#80C0FF;'>Гидро урон</color>. В то же время, активация навыка создаёт максимальное количество Мечей дождя, которые вращаются вокруг вашего персонажа.<br>Мечи дождя имеют следующие свойства:<br> ·  Понижают получаемый персонажем урон, но каждая полученная атака уничтожает один меч;<br> ·  Повышают устойчивость к прерыванию атак;<br> ·  20% <color style='color:#80C0FF;'>бонуса Гидро урона</color> Син Цю конвертируются в количество поглощаемого урона.<br><br>Таким способом макс. количество поглощаемого урона может быть увеличено до 24%.<br>Начальное макс. количество Мечей дождя равно трём.<br>Активация этого навыка накладывает на персонажа статус <color style='color:#80C0FF;'>Мокрый</color>.<br><br><i>«Легче убить дракона, чем сражаться с дождём».</i>",
+                        "Name": "Guhua Sword: Fatal Rainscreen",
+                        "Desc": "Xingqiu performs twin strikes with his sword, dealing <color style='color:#80C0FF;'>Hydro DMG</color>. At the same time, this ability creates the maximum number of Rain Swords, which will orbit your active character.<br>The Rain Swords have the following properties:<br> · When a character takes DMG, the Rain Sword will shatter, reducing the amount of DMG taken.<br> · Increases the character's resistance to interruption.<br><br>20% of Xingqiu's <color style='color:#80C0FF;'>Hydro DMG Bonus</color> will be converted to additional DMG Reduction for the Rain Swords.<br><br>The maximum amount of additional DMG Reduction that can be gained this way is 24%.<br>The initial maximum number of Rain Swords is 3.<br>Using this ability applies the <color style='color:#80C0FF;'>Wet</color> status onto the character.<br><br><i>\"Easier to slay a rain dragon than to sever the rain.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Xingqiu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "168.0%+191.2%",
                                     "180.6%+205.54%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Отношение понижения урона",
+                                "Desc": "Damage Reduction Ratio",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "21.0%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек.",
-                                    "21.0 сек."
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s",
+                                    "21.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Гухуа: Радужная стойка",
-                        "Desc": "Активирует Радужную стойку и позволяет сражаться с помощью макс. количества Мечей дождя.<br><br><color style='color:#FFD780;'>Радужная стойка:</color><br> · Обычные атаки вашего персонажа дополняются атаками Мечей дождя, которые наносят <color style='color:#80C0FF;'>Гидро урон</color>;<br> ·  Количество Мечей дождя остаётся постоянным на всё время действия навыка.<br><br><i>«Радужная стойка» - одна из древнейших тайных техник школы Гухуа.</i>",
+                        "Name": "Guhua Sword: Raincutter",
+                        "Desc": "Initiate Rainbow Bladework and fight using an illusory sword rain, while creating the maximum number of Rain Swords.<br><br><color style='color:#FFD780;'>Rainbow Bladework</color><br> · Your active character's Normal Attacks will trigger consecutive sword rain attacks, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br> · Rain Swords will remain at the maximum number throughout the ability's duration.<br><br><i>The \"Way of the Rain Cutter\" is one of the esoteric secret techniques of the Guhua Sect.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Xingqiu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Меча дождя",
+                                "Desc": "Sword Rain DMG",
                                 "ParamLevelList": [
                                     "54.272%",
                                     "58.342%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Секрет текущей воды",
-                        "Desc": "При уничтожении или окончании действия Мечей дождя, восстанавливает HP активного персонажа на 6% от макс. HP Син Цю.",
+                        "Name": "Hydropathic",
+                        "Desc": "When a Rain Sword is shattered or when its duration expires, it regenerates the current character's HP based on 6% of Xingqiu's Max HP.",
                         "Icon": "UI_Talent_S_Xingqiu_05"
                     },
                     {
-                        "Name": "Красивый почерк",
-                        "Desc": "Даёт Син Цю 20% <color style='color:#80C0FF;'>бонус Гидро урона</color>.",
+                        "Name": "Blades Amidst Raindrops",
+                        "Desc": "Xingqiu gains a 20% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Xingqiu_06"
                     },
                     {
-                        "Name": "Всплеск вдохновения",
-                        "Desc": "При создании материалов повышения талантов Син Цю имеет 25% шанс восстановить часть использованных материалов.",
+                        "Name": "Flash of Genius",
+                        "Desc": "When Xingqiu crafts Character Talent Materials, he has a 25% chance to refund a portion of the crafting materials used.",
                         "Icon": "UI_Talent_Combine_Talent"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Запах дождя по утрам",
-                        "Desc": "Увеличивает макс. количество Мечей дождя на 1.",
+                        "Name": "The Scent Remained",
+                        "Desc": "Increases the maximum number of Rain Swords by 1.",
                         "Icon": "UI_Talent_S_Xingqiu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Радужное небо",
-                        "Desc": "Увеличивает длительность навыка <color style='color:#FFD780;'>Гухуа: Радужная стойка</color> на 3 сек;<br>Понижает на 15% <color style='color:#80C0FF;'>Гидро сопротивление</color> противников, получивших урон от Мечей Дождя, на 4 сек.",
+                        "Name": "Rainbow Upon the Azure Sky",
+                        "Desc": "Extends the duration of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color> by 3s.<br>Decreases the <color style='color:#80C0FF;'>Hydro RES</color> of opponents hit by sword rain attacks by 15% for 4s.",
                         "Icon": "UI_Talent_S_Xingqiu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Стихоплетение",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Гухуа: Радужная стойка</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Weaver of Verses",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xingqiu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Укротитель зла",
-                        "Desc": "Увеличивает урон навыка <color style='color:#FFD780;'>Гухуа: Завеса дождя</color> на 50% во время действия навыка <color style='color:#FFD780;'>Гухуа: Радужная стойка</color>.",
+                        "Name": "Evilsoother",
+                        "Desc": "Throughout the duration of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color>, the DMG dealt by <color style='color:#FFD780;'>Guhua Sword: Fatal Rainscreen</color> is increased by 50%.",
                         "Icon": "UI_Talent_S_Xingqiu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Объятья дождя",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Гухуа: Завеса дождя</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Embrace of Rain",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guhua Sword: Fatal Rainscreen</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xingqiu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Собрание сочинений",
-                        "Desc": "Каждые две атаки Мечей Дождя навыка <color style='color:#FFD780;'>Гухуа: Радужная стойка</color> увеличивают урон следующей атаки Мечей Дождя. При попадании этой атаки восстанавливается 3 ед. энергии Син Цю.",
+                        "Name": "Hence, Call Them My Own Verses",
+                        "Desc": "Activating 2 of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color>'s sword rain attacks greatly enhances the third sword rain attack. On hit, the third sword rain attack also regenerates 3 Energy for Xingqiu.",
                         "Icon": "UI_Talent_S_Xingqiu_04"
                     }
                 ]

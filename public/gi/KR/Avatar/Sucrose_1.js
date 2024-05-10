@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 약식 풍령 작성",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>풍령으로 최대 4번 공격해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 짧은 영창 후 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>풍령의 힘을 모은 후 지면을 강타해 경로상의 적을 공격하고 착지 시 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: Wind Spirit Creation",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks using Wind Spirits, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the power of her Wind Spirits, Sucrose plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "33.464%",
                                     "35.974%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "30.616%",
                                     "32.912%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "38.448%",
                                     "41.332%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "47.918%",
                                     "51.511%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "120.16%",
                                     "129.172%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "풍령 작성 · 육삼공팔",
-                        "Desc": "소형 풍령을 소환해 적과 물체를 풍령이 있는 위치로 끌어당긴 후 공중으로 띄우고 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><i>말하기 쑥스럽지만 실패한 실험에서도 실용적인 기술이 탄생해요. 저의 손에서 탄생한 원소 생명은 쉽게 꺼진다고 하지만 모험에서 분명 도움이 될 거예요</i>",
+                        "Name": "Astable Anemohypostasis Creation - 6308",
+                        "Desc": "Creates a small Wind Spirit that pulls opponents and objects towards its location, launches opponents within its AoE, and deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><i>This is a little embarrassing, but though the elemental lifeforms birthed through this procedure dissipate very rapidly, they are incredibly useful when adventuring. Even failed experiments can have practical applications.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sucrose_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "211.2%",
                                     "227.04%",
@@ -211,36 +211,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "금기 · 풍령 작성 · 칠오 동구 이형",
-                        "Desc": "설탕이 불안정한 플라스크를 던져 대형의 바람 정령을 생성한다.<br>존재하는 동안 대형의 바람 정령은 주변의 적과 물체를 지속해서 끌어당긴 후 공중으로 띄우고 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>원소 전환</color><br>바람 정령 스킬을 발동하는 동안 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>에 닿으면 상응하는 원소 속성을 획득하고 추가로 해당 속성 피해를 준다.<br>원소 전환은 스킬이 발동되는 동안 1회만 발생한다.<br><br><i>설탕은 예전에 불안정 상태의 무상의 바람마다 이름을 붙여주고 싶었다. 그러나 얼마 안 지나 무상의 바람의 대대로 이어져 온 계보가 토끼 백작의 893세를 초과하면서 그 생각을 접었다</i>",
+                        "Name": "Forbidden Creation - Isomer 75 / Type II",
+                        "Desc": "Sucrose hurls an unstable concoction that creates a Large Wind Spirit.<br>While it persists, the Large Wind Spirit will continuously pull in surrounding opponents and objects, launch nearby opponents, and deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If the Wind Spirit comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> energy, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>Sucrose used to give names to her volatile Anemo Hypostases, but their line of heirs quickly grew to surpass Baron Bunny the 893rd.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sucrose_01",
                         "ParamDesc": [
                             {
-                                "Desc": "지속 피해",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "148.0%",
                                     "159.1%",
@@ -260,7 +260,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "부가 원소 피해",
+                                "Desc": "Additional Elemental DMG",
                                 "ParamLevelList": [
                                     "44.0%",
                                     "47.3%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "촉매 치환술",
-                        "Desc": "설탕이 원소 확산 반응 발동 후 파티 내 모든 대응하는 원소 타입 캐릭터(설탕 자신을 포함하지 않음)의 원소 마스터리가 50pt 증가한다. 지속 시간: 8초",
+                        "Name": "Catalyst Conversion",
+                        "Desc": "When Sucrose triggers a Swirl reaction, all characters in the party with the matching element (excluding Sucrose) have their Elemental Mastery increased by 50 for 8s.",
                         "Icon": "UI_Talent_S_Sucrose_05"
                     },
                     {
-                        "Name": "작은 혜풍",
-                        "Desc": "<color style='color:#FFD780;'>풍령 작성 · 육삼공팔</color> 혹은 <color style='color:#FFD780;'>금기 · 풍령 작성 · 칠오 동구 이형</color>이 적에게 명중 시 설탕의 원소 마스터리의 20%를 기반으로 파티 내 모든 캐릭터(설탕 자신 제외)에게 원소 마스터리 보너스를 제공한다. 지속 시간: 8초",
+                        "Name": "Mollis Favonius",
+                        "Desc": "When <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> or <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> hits an opponent, increases all party members' (excluding Sucrose) Elemental Mastery by an amount equal to 20% of Sucrose's Elemental Mastery for 8s.",
                         "Icon": "UI_Talent_S_Sucrose_06"
                     },
                     {
-                        "Name": "불안정한 발견",
-                        "Desc": "캐릭터와 무기 육성 소재 합성 시 10%의 확률로 생산량의 2배를 획득한다",
+                        "Name": "Astable Invention",
+                        "Desc": "When Sucrose crafts Character and Weapon Enhancement Materials, she has a 10% chance to obtain double the product.",
                         "Icon": "UI_Talent_Combine_Material"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "쌓아 올린 진공 영역",
-                        "Desc": "<color style='color:#FFD780;'>풍령 작성 · 육삼공팔</color>의 사용 가능 횟수가 1회 증가한다",
+                        "Name": "Clustered Vacuum Field",
+                        "Desc": "<color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Sucrose_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "불속박형 베트",
-                        "Desc": "<color style='color:#FFD780;'>금기 · 풍령 작성 · 칠오 동구 이형</color>의 스킬 지속 시간을 2초 연장한다",
+                        "Name": "Beth: Unbound Form",
+                        "Desc": "The duration of <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> is increased by 2s.",
                         "Icon": "UI_Talent_S_Sucrose_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "실수하지 않는 소녀",
-                        "Desc": "<color style='color:#FFD780;'>풍령 작성 · 육삼공팔</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Flawless Alchemistress",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sucrose_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "연금의 편집증",
-                        "Desc": "설탕의 일반 공격 혹은 강공격이 적에게 누적 7회 명중하면, <color style='color:#FFD780;'>풍령 작성 · 육삼공팔</color>의 재사용 대기시간이 랜덤으로 1~7초 감소한다.<br>0.1초마다 최대 1회 카운트된다",
+                        "Name": "Alchemania",
+                        "Desc": "Sucrose will reduce the CD of <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> by 1-7s for every 7 Normal or Charged Attack hits she scores against opponents.<br>One hit may be counted every 0.1s.",
                         "Icon": "UI_Talent_S_Sucrose_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "진지한 보통병",
-                        "Desc": "<color style='color:#FFD780;'>금기 · 풍령 작성 · 칠오 동구 이형</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Caution: Standard Flask",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sucrose_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "혼돈의 엔트로피",
-                        "Desc": "<color style='color:#FFD780;'>금기 · 풍령 작성 · 칠오 동구 이형</color>에 원소 전환이 발생하면 파티 내 모든 캐릭터는 스킬이 지속되는 동안 대응하는 원소 피해 보너스를 20% 획득한다",
+                        "Name": "Chaotic Entropy",
+                        "Desc": "If <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> triggers an Elemental Absorption, all party members gain a 20% Elemental DMG Bonus for the corresponding absorbed element during its duration.",
                         "Icon": "UI_Talent_S_Sucrose_04"
                     }
                 ]

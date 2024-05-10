@@ -5426,8 +5426,8 @@ var _items = [
         {
             "_id": 210204,
             "R": 4,
-            "Name": "Travel Notes: Kaleidoscopic Theater",
-            "Desc": "Namecard.<br>\"Victory is but a mere trick of the player's imagination. Silence is the chessboard's true endgame. As such, the lone fair deed is to play, and to forfeit is the sole sin.\" \"Hey, why don't you play a few less wargames?\"",
+            "Name": "Travel Notes: Simulnation",
+            "Desc": "Namecard.<br>\"Victory is but a mere trick of the player's imagination. Silence is the chessboard's true endgame. As such, the one virtuous deed is to play, and to forfeit is the sole sin.\" \"Hey, why don't you play a few less wargames?\"",
             "Src": [
                 "BP Reward"
             ],
@@ -5440,7 +5440,7 @@ var _items = [
             "Name": "Achievement: Poetic Pages",
             "Desc": "Namecard.<br>The dreams someone weaves into being are false, but they nonetheless point toward something real. There must be an eternity forged from \"memory\" at the end of this path.",
             "Src": [
-                "Reward for completing all achievements under \"Imaginarium Theater: Series I\""
+                "Reward for completing all achievements under \"Imaginarium Theater: The First Folio\""
             ],
             "Icon": "UI_NameCardIcon_RoleCombat",
             "Pic": "UI_NameCardPic_RoleCombat_P"

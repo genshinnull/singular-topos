@@ -4,508 +4,508 @@ var _AvatarFetterConfig_ = {
     "51": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "エウルアは西風騎士団で「遊撃小隊隊長」という席に就いている。<br>彼女は常に小隊を率い、魔物やアビス教団を退治しているため、モンド城に帰ってくることは滅多にない。<br>「波花騎士」の称号を持つエウルアは、剣術に長けているだけでなく、知略と胆力をも兼ね備えた人物だ。ファルカ大団長にもその高い実力を認められており、彼女は「蒲公英騎士」に匹敵するほど優秀な騎士と評価されている。<br>二人の力ある騎士がモンドを守護していることは、実に喜ばしいこと。しかし、エウルアとジンの間には大きな違いがあった。<br>エウルアは、旧貴族であるローレンス家の末裔なのだ。彼女にはモンドを闇に堕とし入れた罪人の血が流れている。<br>特殊な出自であるため、エウルアに対するモンド人からの評判は極めて悪い。ローレンス家は旧モンドの愚かさと暴政を象徴する一族、心の底に潜む痛みを思い出させる存在である。<br>エウルアが表舞台に立つということは、人々の古傷を再び広げるのと同じこと。旧貴族を憎んでいる人々は、彼女に恨みをぶつけてきた。<br>しかし、そんなエウルアが選んだのは騎士の道。しかも、隊長格にまで昇進する。<br>城内で向けられる様々な疑いのまなざしに対して、自分の目的は全て「復讐」のためだと隠さず主張する彼女。人々はその包み隠さない振る舞いに恐れ、一時は騎士団の内部を探る「スパイ」だと思い込んでいた。<br>だが、西風騎士団の代理団長であるジンはそのように思ったことなど一度もない。エウルアの話をすると、ジンがとても友好的な態度で彼女と接していることが分かる。<br>「噂を信じてはいけない。人々は本当の波花騎士を理解していないだけだ。」",
+                "Title": "Character Details",
+                "Content": "Eula's role within the Knights of Favonius is Captain of the Reconnaisance Company.<br>The nature of her work means that she rarely sets foot in the city — she spends most of her time out in the wild, leading her team of scouts as they hunt down Abyss Order operatives and other monsters.<br>Known as the Spindrift Knight, Eula wields her blade with consummate skill, but perhaps more importantly, she is well-versed in strategy and possesses great courage and excellent intuition. Grand Master Varka had nothing but the highest praise for her, even declaring once that she was the Dandelion Knight's equal on the battlefield.<br>On the face of it, to have two such outstanding knights attending to the defense of Mondstadt in a single generation should be a cause for nothing but celebration. But dig a little deeper and there is a fundamental difference between Jean and Eula.<br>For Eula is a descendant of the once-aristocratic Lawrence Clan. The blood that flows through her veins once flowed through those of Mondstadt's oppressors during one of the darkest periods of the city's history.<br>Consequently, Eula has been viewed with contempt by the citizens of Mondstadt since birth. The Lawrence name stands for a legacy of depravity and despotism that stains Mondstadt's past and scars the minds of its citizens even to this day.<br>So, whenever Eula appears, old wounds resurface. People despise the aristocracy, and this does no favors for her reputation.<br>However, Eula is strong-willed and in spite of everything, she joined the Knights of Favonius and rose to the rank of Captain.<br>When people in the city voiced their reservations, she would respond head-on, claiming that her chosen course of action was out of a desire for \"vengeance.\" This matter-of-fact confession would alarm them all the more and has convinced everyone that she joined the Knights of Favonius only to serve as a mole for the former aristocracy.<br>One person who sees things differently is Acting Grand Master Jean. In fact, she speaks rather fondly of Eula.<br>\"The rumors are all groundless. The Spindrift Knight is simply misunderstood, that's all.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "罪人ローレンス家の出身、旧貴族の末裔、同時にモンドでも指折りの剣術の達人。<br>罪深き血筋と高い剣術の腕を兼ね備えた人物、それがエウルアだ。<br>いつ反乱を起こすのか、何を奪われるのか…モンドの住民にとって、この遊撃小隊隊長は嵐の夜に揺れる波のように予想のつかない存在である。<br>ただ他人からそのように扱われることに対し、エウルアは無関心で冷淡。もし目の前で嫌疑をかけられれば、彼女はこのように返す──「いい度胸ね…この恨み、覚えておくわ。」<br>根深い恨みに苛まれる彼女は、いつも城外の任務を請け負っている。たまにモンド城内に戻って来ると、大剣を持ったまま西風騎士団本部へとまっすぐ向かう。<br>ある日、二人の新人衛兵がそんな彼女を見かけ、慌てふためいた。しかし止めることもできず、彼女がジン団長の執務室に入って行くのを黙って見届けてしまう。<br>ただ奇妙なことにいくら時間が経っても、執務室から戦いの気配は感じられなかった。<br>衛兵たちは心配し、騎兵隊長のガイアと図書館司書のリサに助けを求めた。<br>「あの遊撃隊長がまた勢いよく代理団長のところに？」<br>「あら、お茶会かしら？そういうことならわたくしも早く行かないと。」<br>リサは足早に執務室へ、ガイアは二人の衛兵を外に連れ出し笑いながら説明した。<br>「ジンには人を見る目がある、お前たちもそれは知っているだろう。俺たち西風騎士団が見るのは、出自よりも能力だ。だからジンはわざわざ時間を作って、遊撃小隊隊長と剣術を切磋琢磨し合っている。それは騎士団のためであり、過去の怨念のためだ。賢いと思わないか？」<br>「は、はぁ…そういうことでしたか…」「お茶とは、切磋琢磨という意味だったんですね…」<br>このようなことが、ほぼ毎月起こる。しかし、怨念を終わらすため剣術を磨き合っている割には、音が全くしないのは一体どういうことであろうか？",
+                "Title": "Character Story 1",
+                "Content": "On the one hand, she is a descendant of the disgraced Lawrence Clan, the scion of a corrupt aristocracy. On the other, she is one of the top two sword fighters in Mondstadt.<br>In other words, Eula is equal parts tainted blood and superior swordsmanship.<br>There is no knowing when she might strike, nor what she might take from you... In the eyes of the citizens of Mondstadt, the Reconnaissance Captain is as unpredictable and tumultuous as the waves on a stormy sea.<br>Eula responds with a cold haughtiness to accusations of this nature. To any who dare insinuate such things to her face, she replies, \"How dare you. Hmph, I will remember this.\"<br>She is consumed by the desire to avenge herself, but is often on the move far away from the city. Sometimes upon her return to Mondstadt, she will brandish her greatsword and march straight to the Knights of Favonius headquarters.<br>On one occasion, two fresh recruits standing guard on their first day on patrol watched just such a scene play out before their eyes. Alarmed and unsure how to respond, they ultimately did not dare to intervene. Instead, they simply watched on helplessly while Eula made a beeline for Master Jean's office.<br>Much to their surprise, however, hours passed and no sound of a struggle was heard from within.<br>Still worried, the guards raised their concerns to Cavalry Captain Kaeya and Librarian Lisa as they were passing by.<br>\"The Reconnaissance Captain is back again? When you saw her, was she marching towards Jean's office with her sword in hand, looking like she wanted to settle a score?\"<br>\"Goodness, I must head there straight away. How can they have a tea break without me?\"<br>Lisa hurried to Jean's office the moment she finished speaking. Meanwhile, Kaeya took the two guards outside and explained to them whilst trying to suppress a fit of the giggles:<br>\"We all know that the Acting Grand Master is a good judge of character, don't we? The Knights of Favonius are interested in a person's ability, not their family history. That's why she gives up her time to spar with the Reconnaissance Captain. In doing so, she can preserve the dignity of the Knights of Favonius while also providing a way of settling old grievances. Quite brilliant, don't you think?\"<br>\"Ohh... S—So that's how it is...\" \"...So 'tea break' is code for 'sparring'...?\"<br>This kind of thing occurs almost on a monthly basis. But... if they're engaged in some sort of strange sparring ritual in there for the sake of settling old grievances and honing their fighting skills... How come they don't make a ton of noise?",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "実際のところ、エウルアは危険な人物ではない。そのイメージは先入観によるもので、むしろエウルアは弱者の立場にあるとも言える。<br>たとえば、雑貨店であれば彼女に物を売ってくれず、レストランであれば彼女の注文を雑に扱うといったように。それだけではない、彼女の担当エリアの住民が協力を拒否し、騎士の仕事が上手く進まないこともある。<br>そういった問題から揉めごとに発展することもあるが、彼女はいつも力強い口調でこう言い返す──「この恨み覚えておくわ、いつか必ず返すから。」と。不思議なことに、それを言うとトラブルがすぐに収まる、まるで魔法のような言葉だ。<br>ただそう言いながらも、エウルアがモンドの人々を傷つけたことなど一度もない。彼女は常に規則を遵守するよう心がけているのだ。彼女の態度は冷淡に見えるものの、その言動や振る舞いは真っすぐとしたもの。<br>エウルアの普段の行動を見て、文句を言う理由を失った人々は次第に彼女への恐怖心も薄れていった。彼女の「恨みを覚える」という言葉は、自然と「そこまで」という警告の言葉となったようだ。<br>西風騎士団を滅ぼすかもしれないエウルア、旧貴族のスパイかもしれないエウルア…騎士団の新入りからすれば、エウルアは恐ろしい存在である。<br>ジン団長の言づてを伝えるため、新入りの騎士がエウルアのもとを訪れると、よく冷たい一言が返ってくる──「モンドの罪人の末裔を働かせるなんて、君たちもまだまだ努力が足りないわね。」<br>厳しい口調でそう言うが、彼女はどのような任務も完璧に遂行してくる。そして、言づてを伝えた新入りの騎士も彼女の実力を認めるのだ。エウルアは飛ぶ鳥を落とす勢いで昇進していき、たった数年で「遊撃小隊」の隊長となった。<br>冷たく無愛想な波花騎士、騎士団と敵対関係にある旧貴族、付き合いにくい危険人物…果たして、どれが本当の彼女なのだろうか？<br>言づてを伝えた帰り道、新入りの騎士は遊撃小隊エウルアの行動を振り返ってみた。<br>彼女が他人に目をやる時、優しく、心強い表情を見せるのはなぜなのか？これほど真面目な人ならば、頼りにしてもいいのではないかと、その騎士は考えるようになるのであった。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "モンドは自由と喜びに満ちた都。ここでは罪人の末裔でも友人を作ることができる。<br>エウルアと民衆の間には、頼れる橋渡し役がいる、それが偵察騎士アンバーだ。<br>人に好かれるアンバーといる時、店主は通常価格でエウルアに物を売ってくれる。店主の機嫌が良い時は、アンバーとの雑談が長引いてしまうこともあるが、隣にいるエウルアは社交的な振る舞いを見せる。<br>お人好しのアンバーはエウルアとよく一緒に出かけ、必要があれば代わりに日用品などを彼女の家に届ける。<br>また遊撃隊長が積み上げてきた数々の功績は、アンバーが皆に伝えたものだ。民衆がその功績を耳にすると、誰もが驚きを隠せないといった表情をする。<br>週末の早朝、アンバーは木箱を積み上げて作った講壇の上で、エウルアの新たな功績を伝える──「先日、西風騎士団の遊撃小隊隊長がドーンマンポートで一人の女性を救出しました。そして調査の結果、港に潜伏していたアビス教団を発見し、一網打尽にしたんです。救出した女性は璃月でも有名な法律家で、後日騎士団は璃月の和記庁から感謝の手紙を…」<br>歴史がもたらす偏見を変えたのはアンバーの努力のおかげかもしれない、もしくはエウルア自身の騎士としての行いがモンド人の長年抱いていた恐怖心を晴らしたのだろう。ここ数年、民衆のほとんどは彼女に対し敵意を持たなくなった。騎士団のメンバーも、彼女の活躍を目の当たりにし感嘆を漏らす。<br>エウルアが率いる「遊撃小隊」の隊員達も彼女の味方であり、強き後ろ盾となってモンドを守っている。<br>これらの変化を一番嬉しく思っているのはアンバーだ。なにせ、エウルアが騎士団に入るずっと前から二人は知り合いなのである。祖父の弟子であったエウルアを、アンバーは心の底から信頼している。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "普段は冷たく鋭いエウルア、そんな彼女だが優れた料理の腕前を持っている。<br>遊撃小隊の隊員が「騎士団で最高の兵糧」と自慢するほどだ。彼らの懐には常に月の形をしたパイが入っている。この携帯食は絶妙な味をしており、食べた者は皆必ず絶賛する。<br>小隊の専属料理人がこの携帯食を開発する際、エウルアの作ったデザートを参考にし、長時間焼くことでパイの歯ごたえを高めたそうだ。元のレシピにあった長期保存に向かない材料を変更することで、コストを下げると同時に保存期間を延ばしたという。<br>これほど手を加えられていてもパイの味は美味しい。遊撃小隊の隊員はそれを食べながらふと思った——隊長が作ったオリジナルのパイは、どれほど美味しいのだろうか？<br>それほどまでの腕を持つに至った理由は、図書館の古い本の中に記されている——遥か昔に没落したローレンス家だが、今も支配階級に戻ることを望んでいる。その偉大なる時を迎えるため、跡継ぎとなる子供には異常とも呼べるような厳しい英才教育を施してきた。<br>「貴族の義務」とは、あらゆる面で完璧でなくてはならない。所作、礼儀、学問だけでなく、そこには料理や家事も含まれている。<br>ローレンス家ではこのように考えられてきた——「解放後のモンドは礼儀と品位に欠けている。我ら一族がいずれ権力を取り戻しても、適任となる召使いを見つけられないかもしれない。俗世の泥沼にはまらぬよう、注意せねば。」<br>ローレンス家に仕える料理の先生は非常に厳しい人物である。生地を作る際、小麦粉を小さじ半分間違えたり、塩が多すぎたり、焼き上げのタイミングが二秒遅れたりしただけで、叱責と罰を招くおそれがある。エウルアにとって、他人から羨ましがられるような料理の腕も、古いしきたりに従っただけの無駄な結果に過ぎない。<br>彼女に認められた…いや、彼女に「恨みを持たれ、世話を焼くも素直になれず、いつも近くをうろうろとしている者」のみが、彼女の手作り料理を味わうことができるだろう。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "伝統的な礼儀作法の他に、旧貴族が「第二の魂」として尊重するものが芸術である。<br>祭礼の舞——名門貴族が自身の高貴さを誇示する儀式はまさにその魂の結晶、権力の頂点に位置する最も輝かしい宝石だ。<br>民衆の間で伝わる話によれば、旧貴族が力でモンドを統治する前、大貴族たちがこの祭礼の舞を作ったという。<br>ローレンス家を表す第三幕「輝く燭光」は、祭礼の舞の中でも一番重要な部分だ。舞人は地位の高い者が担うことになっており、通常は一族の長女が務める。<br>舞を完璧なものとするため、ローレンス家は一流の踊り手を教師として雇ってきた。つま先から体の端々へと流れる血は栄光の証、舞人は誇りを胸に踊る。<br>この古き伝統は長い年月を経てもなお脈絡と受け継がれ、ローレンス家が民衆から追放されて久しい今日まで守られてきた。<br>しかし、華麗な舞を踊るのに相応しい盛大な饗宴と優雅な舞台を失った今、かつてほど「祭礼の舞」は高貴なものではなくなった。舞に対する要求も次第に低くなり、教師の指導も厳しいものから緩いものになっていった。ローレンス家は己が無力をついに痛感した、こうして舞の練習は時間が余った時にのみ行うものとし、必修科目から外されることになる。<br>時が経つにつれて、この舞が背負ってきた悪しき色彩は薄れ、そして今は美しい舞のみが残った。<br>辛く苦しい他の鍛錬と比べ、舞の練習はローレンス家長女のエウルアにとって唯一息抜きができた時間だ。<br>今のエウルアは芸術とは無縁に見える。他の人が見ても、「波花騎士」と舞を結び付けるのは難しいだろう。<br>だが舞が持つ独特な芸術、言葉では表現しきれない律動の美しさは、エウルアの剣術に引き継がれている。<br>大剣を振るう優雅な姿は、まるで月の光のように穢れなく、遠く手の届かない存在だ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "「堅氷」と「波花」",
-                "Content": "エウルアはローレンス家の家紋「堅氷の印」を所持している。これは一族の武力を象徴する至高の証であり、モンド開拓時代初期、まだローレンス家が没落していなかった時の意志を表したものでもある——この印は高潔で炎を恐れず、冷静で揺るぎないことを意味した。<br>過去千年の間、「堅氷の印」を受け継ぐ試練を通過した者はごく僅かである。この家紋は一族の希望と共に継承されてきた。<br>エウルアが試練を受けたのはまだ幼い頃のこと。だが、彼女はいとも容易く試練を突破し、「堅氷の印」を授かった。この誇りを背負い彼女は一族の屋敷を離れ、家族との連絡を最小限に留めるようになった。<br>彼女の氷の剣は、まさにその実力を表している。吹雪のように冷たく、あらゆるものを足止めさせる。<br>冷たく透き通った、氷のように輝く彼女。しかし、彼女の称号は氷のイメージとはほど遠い「波花騎士」。人々がこの称号を聞けば、水元素の使い手だと勘違いするだろう。<br>この称号の由来は彼女の戦い方が関係している。<br>エウルアは精巧な骨笛を持っており、それを吹くことでまるで本物の波が打ち寄せるかのような音が辺りに響き渡るのだ。<br>彼女が率いる小隊の勤務エリアは海岸の隣。そのため波の音は戦略の幅を広げ、敵の判断をかく乱させることができた。さらに知力の低い魔物であれば津波と誤認させ、四方に散り散りにさせることも可能にした。<br>このような技術を用いて、エウルアは少数で多数の敵を制してきた。他に類を見ないこの戦術こそが、「波花騎士」の称号を賜った所以である。また、エウルアが波を選んだのには、彼女なりの理由も存在する。<br>「波花」よりも「堅氷騎士」の方が彼女のイメージとして想像しやすいだろう。<br>それでも、冷たく堅苦しい堅氷より、踊る波花の方が彼女は好きなのだ…<br>波であれば珊瑚や砂浜を優しく抱きしめることができる。<br>厳しく鎖で束縛するのではなく、自由に打ち寄せる波こそが彼女の憧れなのである。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "「恨み」の根底には何があるのか。<br>悲惨な境遇？それとも不幸な出来事？<br>「復讐」で何を成せるのか。<br>正しき地位を取り戻す？それとも憎き相手に苦痛を与える？<br>一族の栄光を取り戻し、民衆の畏敬を勝ち取り、再び支配者として頂点に君臨する…しかし、エウルアの胸の内では、そんなこと全てどうでもよかった。<br>彼女は過去の屈辱を直接受けたわけではない、むしろ一族の重圧の方が彼女を苦しめていた。枷を取り除こうにも、人々に認められるのは決して容易いことではない。<br>恨みと復讐、それは彼女にとってただの惰性であり、争いを避ける合図と盾に過ぎなかった。<br>特殊な身分と立場を持つ自分は批判の言葉をどう無視し、どのような価値観を重視すべきなのか…<br>どう戦えば、重く苦しい血統と決着をつけられるのか…<br>様々な悩みを心に抱えながら、彼女は世に忘れられた年老いた偵察騎士に弟子入りした。そこで広い心と堅実であることがいかに大切かを学んだ。<br>恨みや復讐よりも、家族や他人よりも、まずは「自分自身」を見つけなければならないことを学んだ。<br>「自分」らしい生き方、「自分」を守るすべ、「自分」の目標…<br>恨みや復讐を口にしてきた彼女だが、その根の善良さと打たれ強さは本物だ。<br>エウルアだけの優しい復讐の道。彼女がその道を見出した瞬間、神の目が静かに現れた。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "西風騎士団遊撃小隊隊長、「波花騎士」エウルア · ローレンスよ…そう、ローレンス。私は罪人の末裔、いずれ騎士団を裏切る者。今、彼らへの復讐の計画を立てている最中なの。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 騎士の仕来たり",
-                "Content": "騎士と貴族の仕来たりは似ているわ。ただ、騎士は小難しいところが簡略化されているの。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 剣技",
-                "Content": "私と西風剣術について学びたい？一人前になった君に復讐するのも、悪くないわね。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 貴族の仕来たり",
-                "Content": "貴族たちの古い仕来たりなんて…聞き流してちょうだい。いつか私みたいに、何百条もの仕来たりを暗記させられても、本気にしてなくていいから。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "早く傘の下に入りなさい！君が病気になって体を壊したら、復讐する相手がいなくなっちゃうじゃない。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "厄介な天気ね。雷の音は感知能力に影響を与えるわ。",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "良い眺めね！高い所に登れば、敵の位置が一目瞭然だわ。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "起きなさい！日の出前の2時間は、徹夜した哨兵が一番疲れている時間帯よ、絶好のチャンスなんだから！",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "眠くなったところを襲われないためにも、お昼は穀物よりも肉類ね。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "「柔らかな風と共に、夜を過ごさんことを」…旧貴族の挨拶の中では珍しく耳触りのいい言葉よ。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "骨笛の子守唄が聞きたい？永遠に目が覚めなくなるけど…こういう復讐の仕方はつまらないわ。",
-                "Tips": []
-            },
-            {
-                "Title": "エウルア自身について · 騎士",
-                "Content": "敵の内部に潜入すれば、簡単に復讐ができるでしょ？だから騎士団に入ったの。",
-                "Tips": []
-            },
-            {
-                "Title": "エウルア自身について · 態度",
-                "Content": "西風騎士団に入ったからには、基本の職務くらい全うするわ。じゃないと、毎日ダラダラと過ごしている人以下になっちゃうじゃない。たとえ罪人でも、そんな恥はかけないわ！",
-                "Tips": []
-            },
-            {
-                "Title": "エウルア自身について · 遊撃",
-                "Content": "遊撃騎士の役目は、自由に攻撃を仕掛けたり、敵の側面から攻撃して牽制したりすること。ルールが少なくて、私にぴったり！",
-                "Tips": []
-            },
-            {
-                "Title": "エウルア自身について · 舞踊",
-                "Content": "ローレンス家の伝統は、なにもすべてが無駄という訳ではないの。少なくとも「祭礼の舞」は、純潔と高貴で私の心を落ち着かせ、数々の慰めをくれた…この何年もの間、私はそれを忘れず、すべてのステップを体に刻み込んだ…だから、私だけの「西風剣術」を学びたいのなら、まずはこの舞から始めないといけないってことよ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "共通性について…",
-                "Content": "私たちって、実は少し似ていると思わない？<br>ほら、モンドからすれば二人とも「外来者」でしょ。ただ、君は私と違って皆に歓迎されているけど、私はいつも警戒されて、敵意を向けられる…",
-                "Tips": []
-            },
-            {
-                "Title": "復讐について…",
-                "Content": "君と私はこれからも因縁深いかたき同士になっていくと思う。面倒だから、いつの日かまとめて清算しない？10年後か、20年後か…安心して、私がちゃんと覚えておくから。でもそれまで、無事でいてよね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "「罪人の末裔」、この称号は決していいものじゃない。だから、私自身のやり方で復讐を続けないと、そこから脱出することはできないの。そして、復讐するためには力が必要、「神の目」を手に入れたのも、必然だったというわけね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと · 骨笛",
-                "Content": "私の骨笛には色んな音色があるの。敵を惑わせることもできて、とても実用的でね。よくこれを使って波の音を奏でているから、「波花騎士」の称号もこれが由来ってわけ。でも、骨笛が璃月のものだということは誰も気にしていないみたい。それもそのはずよね、モンドから忌み嫌われている罪人が、人々に忘れ去られた璃月人の教えを受けていることなんて、誰も探究する気が起きないもの…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと · 酒の飲み方",
-                "Content": "本来はね、熟成した蒲公英酒には銀の盃を使うべきなの。12分間冷ました後に氷を入れて、氷の6分目のところにお酒がくるように調整する。でもそんな面倒な事、私は御免だわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "霧氷花よ。その花から作られる粉末は、骨笛の音色をより透き通るようにする効果があるの。どうして霧氷花は数が少ないのかしら…",
-                "Tips": []
-            },
-            {
-                "Title": "アンバーについて…",
-                "Content": "アンバーはいつも自分勝手なのよ。私が騎士団に入った日も、私の宿舎を掃除してくれたり、私を連れて色んな所に見学に行ったり…まるで私が妹に世話をされている姉みたいで。そんなのみっともないじゃない！この恨み、全部覚えておくから！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ジンについて…",
-                "Content": "代理団長か、彼女と私の一族は宿敵同士なの。でも彼女は、仕事とプライベートを分けられる人で、私の実力を認めている。私を騎士団に誘って、チャンスもたくさんくれた。だから彼女への復讐には、見苦しくない敗北を与えようと考えているわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "面倒な女、彼女の頭脳には何千…いえ、何万冊もの本が詰まっている。彼女はローレンス家の悪しき歴史を、日付まではっきりと暗記しているわ。彼女なら、あの人の行方が分かるかもしれないけど、そんなことを頼むのは気が引けるわね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "バーバラについて…",
-                "Content": "一体どんな秘訣があれば、あんなに人から好かれるのかしら。もし彼女から何か学べたら…いや、やっぱりなし。「アイドル」と「罪人の末裔」なんて、どう考えても噛み合わないもの。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ファルカについて…",
-                "Content": "大団長、チッ…彼はとても真っ直ぐな性格をしていて、つまらないことや噂も気にしない。まっ、典型的な良い人ではあるわ。彼とは一度剣を交わしたことがあるけど、引き分けに終わった。けど、あの気楽な表情におちゃらけた態度、きっと手を抜いていたんだわ…私を軽く見ていたのよ！この恨み、絶対に忘れないわ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ウェンティについて…",
-                "Content": "あの吟遊詩人が歌っているのを聞いたことがあるわ。ローレンス家のことを今まで聞いたこともないような口調で面白おかしく語っていた。私ですら笑いを堪えきれなかったの…この恨み、絶対に忘れない！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "レザーについて…",
-                "Content": "礼儀にこだわる必要もなく、他人の目も気にせず、一族の責任なんてものもない…彼の生き方は、楽でいいと思う。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "スクロースについて…",
-                "Content": "あの錬金術師…前にアビス教団の拠点に潜入できる装置をくれたことがあるの。でも結局爆発しちゃって、その場で13体ものヒルチャール暴徒に囲まれたわ…後から彼女に落とし前をつけに行ったんだけど、申し訳なさそうに慌てていたし、壁にはずらりと並んだ失敗記録も貼ってあって…何も言えなかった。まあ体が汚れてみっともなかっただけで、傷を負わなかったからいいけど。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディルックについて…",
-                "Content": "私には気が合わない人が騎士団に何人かいる、そして彼も騎士団のことが気に食わない。理論上、私たちは同じ立場にいる。でも彼のそっけない感じ、なんだか代理団長よりも面倒な人みたい。私は関わり合いたくないわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディオナについて…",
-                "Content": "彼女のこと？不思議なバーテンダーよね、この私と気が合うなんて。彼女はモンドの酒造業を潰すためにバーで働いていて、私は騎士団に復讐するために騎士団にいる。こんな奇妙な縁があるのね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "煙緋について · 出会い",
-                "Content": "話せば長くなるけど…ある日、アビス教団の危険物を追跡していたら、たまたま彼女を救出したの。当時、教団の危険物は一般の貨物を装って、ドーンマンポートから璃月港まで運ばれていた。彼女はその商船の顧問を担当していて、貨物に問題があることに気付いて、独自に調査していたらしいけど、結局危険な状態に陥ってしまった。私たちの到着があと数分遅れていたら、大変なことになっていたわね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "煙緋について · 見解",
-                "Content": "それ以来ずっと連絡を取っているの。彼女の賢いところ、結構好きなのよ。規則を大切にはしているけど、融通も利いてね、騎士団の人たちも彼女から学んだらいいのに…それに彼女なら、私が探しているあの人を見つけられるかも…私への恩返しとしてね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ミカについて · 交流",
-                "Content": "ミカが遊撃小隊に配属された時、彼も他と同じように何日もしないで辞めていくものだと思っていたわ。けれど、彼は何も言わずに任務を完璧にこなした。それどころか、使い走りの任務をすべて自分から引き受け、他の人とコミュニケーションが必要になることは、私の代わりにしてくれたの…ふんっ、どうしてみんな私の世話をしたがるのよ。まったく、いったい誰から学んだのかしら…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ミカについて · 帰還",
-                "Content": "今回ミカが遠征隊から戻ってきたけど、性格に変化はなかったわ。でも、実力のほうは格段に増していた。どうやら大団長はきちんとみんなを鍛えていたようね…ん？彼自身もそれに気付いていない？それは彼が鈍いからでしょ…それか、謙虚なのよ。私の小隊の一員なんだから、成長したことなんて一目でわかったわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "エウルアを知る · 1",
-                "Content": "罪人の経歴なんて、知っても得しないわよ？どうせ何をやったって敵視されるし、危険人物と見なされてしまう。これでも今は大分ましになったのよ、騎士団に入っていなかった頃は、鹿狩りもモンドショップも私に物を売ってくれなかった。だから、野外で狩りをしては、食料を自分で調達していたの。",
-                "Tips": []
-            },
-            {
-                "Title": "エウルアを知る · 2",
-                "Content": "腰を低くして、謙虚でいれば許されるかもしれないって、そう人から勧められたけど、それって「罪人」になったことがないから言えるのよ。「罪人」は簡単に許される存在じゃない。だったら、正々堂々と正面から復讐した方が格好がつくでしょ。私が負けたら、きちんと言うことを聞く。逆に私が勝ったら、私の要求を満たしてもらう…例えば、うん、ちゃんと物を売ってくれるとか。",
+                "Title": "Character Story 2",
+                "Content": "In truth, Eula is nothing like the fearsome predator many imagine her to be. On the contrary, constantly being met with prejudice at every turn means she is often the victim.<br>At one time, shops would refuse to sell her their goods, restaurants would put no care and attention into her orders, and the citizens on her patrol route would refuse to cooperate with her. So, Eula's work is fraught with difficulties.<br>When conflict arises, Eula fights back with a sternly worded threat to indicate that she will remember this grievance and make the offending party pay for it one day. It seems to work like a magic spell, because as soon as these words are uttered, the conflict ceases immediately without ever having to escalate to the level of an all-out confrontation.<br>Funnily enough, although people always have their guard up around Eula, she is a law-abiding citizen and has never harmed another Mondstadter in her life. She may come across as having a somewhat frosty demeanor, but she is entirely scrupulous in her speech and conduct.<br>No one can ever find fault with her actions, and as people gradually get to know her, their morbid fear of her will dissipate. They will also start to realize her threats of vengeance are nothing more than a figure of speech that simply serve as a verbal warning in the moment.<br>Eula, who may or may not be working to bring down the Knights of Favonius from the inside... Eula, who may or may not be an aristocrat mole... New recruits in the Knights of Favonius find her the most difficult person to deal with.<br>When Jean sends a new recruit to track down Eula in the wilds and deliver a new set of verbal orders, they always receive the same response: \"If you have to resort to tasking the descendant of your former oppressors with doing your work, then perhaps you are not as strong as I thought.\"<br>But despite the antagonism in her words, she will complete her newly assigned tasks to perfection. The new recruit is invariably forced to admit that with her abilities, it is no wonder she was able to achieve a captaincy within just a few years of joining the Knights.<br>Everyone knows Eula as the frosty and antagonistic Spindrift Knight, the aristocrat who has a score to settle with the Knights of Favonius, an openly hostile and potentially dangerous individual... but is this really the truth of who she is?<br>On the way back, the new recruit thinks back over Eula's every action.<br>\"What was that kind and resilient look I saw in her eyes when she wasn't looking at me? She seems to take her work seriously... So, surely she can be relied on after all?\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "エウルアを知る · 3",
-                "Content": "西風騎士団は結構まともね、少なくとも個人の「身分」よりも「才能」を重視するもの。<br>過去に何度か騎士団の精鋭たちと勝負をしたことがあるんだけど、実力でねじ伏せたわ。そしたら、入団の誘いが来たというわけ。騎士団で仕事ができれば、復讐も簡単にできるし、生活も改善される、こんないいことってないでしょ？",
+                "Title": "Character Story 3",
+                "Content": "Mondstadt is a city of freedom and happiness where even the descendants of a disgraced former ruling class can find true friends.<br>Fortunately, there is one person whom Eula can rely on to be her spokesperson to the Mondstadt masses, and that person is Outrider Amber.<br>Everybody loves Amber, so when she is around, shopkeepers will sell their wares to Eula at the normal price. If they're in an especially good mood, they may even exchange a few words with her during the process. It is at moments like this that Eula shows her most agreeable side.<br>Because of this, and because Amber is just so nice, she'll often accompany Eula on trips out, or even run all her errands for her and deliver the goods straight to her home.<br>Amber is also the reason that the city folk end up hearing all about the Reconnaissance Captain's accomplishments out in the field. Each time Amber informs them of Eula's long list of achievements in battle, they can't help but let out a little gasp of surprise.<br>Early one weekend morning, Amber stood atop a makeshift stage of wooden crates and began announcing Eula's latest highlights: \"Recently, the Knights of Favonius Reconnaissance Captain saved the life of a woman at Dornman Port. After further investigation with this woman's close cooperation, she then proceeded to successfully capture all the Abyss Order operatives hiding in the vicinity of the port. The woman in question was a renowned legal expert from Liyue, and the Knights of Favonius have since received official correspondence from the Liyue Communications Office thanking the Reconnaissance Captain for her deeds...\"<br>Whether because Amber's persistent efforts have overcome historical prejudices or because Eula's achievements as a knight have quelled the long-standing fear in people's hearts, Eula's life has changed noticeably in recent years. Most of the city folk are no longer openly hostile towards her, and she has won over the members of the Knights of Favonius with her consistent results in the field.<br>As for the members of the Reconnaissance Company under her leadership, they support her unconditionally. They always have her back when they head out to Mondstadt's outskirts to defend the peace of their nation.<br>Of course, the person who has always tirelessly rooted for Eula, and who is now the most delighted to see people's attitudes towards her change, is Amber. They had been friends for a long time before Eula ever joined the Knights of Favonius, and as the beloved mentee of Amber's grandfather, the first Outrider, Eula has her complete trust.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "エウルアを知る · 4",
-                "Content": "ローレンス家は没落してから汚名を背負うことになったの。それまでは栄光に満ち溢れていたけど、そんなことは皆忘れてしまったかのよう。大団長からは、騎士として上手くやっているし、ローレンス家の栄光を取り戻すとまではいかなくても、偏見に対し正面から立ち向かえているって言われたわ。この言い方、結構私好みなのよね。",
+                "Title": "Character Story 4",
+                "Content": "One might not expect this from her frosty attitude and sharp tongue, but Eula is a talented chef.<br>The Reconnaissance Company today prides itself on having the best field rations in the Knights of Favonius. One staple of their inventory is a moon-shaped pie. Though a field ration, this wonderfully delicious and highly portable food is loved by all who try it.<br>The Reconnaissance Company's designated chef once admitted that when developing this item, she was inspired by the captain's own baked goods. She extended the baking time to make the crust tougher and also substituted a few highly perishable ingredients with ones that last longer, reducing the cost while significantly prolonging the shelf life.<br>Even after such a major change to the recipe, the pie still tasted delicious. So, whenever the scouts are snacking, they can't help but wonder: If this is the field ration version, how delicious must the captain's original recipe taste?<br>The answer to this question is buried deep within the pages of a dusty old book in the library. The Lawrence Clan may have been overthrown a long time ago, but they have never given up hope of one day rising again and reclaiming their place as the ruling class. So that they are always prepared for this monumental moment, their offspring are subjected to an educational regime so unbelievably harsh that it is considered borderline abusive.<br>\"Noble obligations\" must be performed to absolute perfection in every possible sense, and these obligations cover etiquette, ritual, and study as well as cooking and other domestic chores.<br>In the eyes of the Lawrence Clan, \"Post-liberation Mondstadt lacks etiquette and taste. When the day comes for our clan to seize power once more, there shall be none who are qualified to be our servants. We must be cautious. We must never stoop to the level of the commoners and set foot in the quagmire of vulgarity.\"<br>The Lawrence Clan's culinary arts teacher was particularly strict. If your dough was missing a half-spoonful of flour, or if your condiment was a few grains of salt short, or if you were two seconds late removing something from the oven, you were likely to be both scolded and disciplined. As far as Eula is concerned, the haute cuisine revered by the aristocrats is just another worthless consequence of people dogmatically following outdated rules.<br>For this reason, the only kind of person who Eula will permit to try her own home baking is someone who she... respects...? No, that would be taking it too far. Rather, it should be someone who she grudgingly accepts \"will keep following me around and bothering me, seemingly undeterred by my warnings, despite having crossed me many times to date.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "エウルアを知る · 5",
-                "Content": "もし一族の人がまだそんなことに捉われていて、モンドに手を出そうとしているのなら…彼らとローレンス家の名は、この私が直々に抹殺する——これが私が唯一行いたいと思う、「一族の役目」かな。そのあとは、適当に苗字を変えるわ。そうだ、君が付けてもいいわよ！",
+                "Title": "Character Story 5",
+                "Content": "Besides traditional etiquette, art is the second most highly prized asset to the aristocrats, known as the \"second soul.\"<br>The \"Dance of Sacrifice\" — a ritual used by illustrious families to display their nobility — is thought of as the crystallized form of this soul, the prize gem in the ruler's scepter.<br>Folklore holds that Mondstadt's most illustrious clans jointly created the Dance of Sacrifice long before the aristocracy's reign of bloodshed began.<br>The third act, which represents the Lawrence Clan, is a solo dance known as \"Flickering Candlelight.\" The most important part of the Dance of Sacrifice, it was performed by the most senior dancer, who was typically the eldest daughter of the clan.<br>The Lawrence Clan would summon top dancers to serve as tutors for the eldest daughter and ensure it was performed to perfection. Bleeding toes were seen as a point of pride and a rite of passage for every dancer.<br>This ancient ceremony was a continuous tradition for so long that even today, long after being expelled by the people of Mondstadt, the Lawrence Clan still honors it.<br>However, without the grand banquet and the gorgeous stage that once featured prominently in ceremonial performances, the Dance of Sacrifice is now far from the grandiose affair it once was. Furthermore, the stringent requirements regarding the dancer's posture and movements have also been relaxed due to the lack of tutors. In the end, the Lawrence Clan reluctantly decided that it could no longer be a mandatory part of the curriculum, and they relegated it to an artistic pastime.<br>Over time, the negative connotations and elitist expectations associated with this dance have faded away, and today it survives simply as a graceful dance.<br>As the eldest daughter of the present-day Lawrence Clan, Eula found it to be a relaxing pastime in her youth and a welcome respite from her other grueling courses of study.<br>Today, Eula appears to have put her artistic pursuits behind her. At least, no one pictures dancing when they think of the Spindrift Knight.<br>Nevertheless, a distinctly dance-like aesthetic can be observed in Eula's bladework, along with an elegant rhythm and musicality that are difficult to capture in words.<br>As her greatsword rises and falls and sways to and fro, her distinctive and graceful poise is like that of a dancer under the moonlight: faraway, immaculate, and sublime.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "エウルアの趣味…",
-                "Content": "涼しくなるようなことが好きね。キンキンに冷えたお酒とかドリンクを飲んだり、峡谷の峠に座って風にあたったり、ドラゴンスパインの湖に飛び込んで浸かったり。湖のそばを歩いていたら、私に氷水の中に引きずり込まれる、なんてこともあるかもね。",
+                "Title": "Glaciers and Waves",
+                "Content": "Eula is the bearer of the Lawrence family crest, the \"Glacial Seal.\" It is the highest martial symbol of the clan and represents the spirit of the Lawrence Clan in the early days of Mondstadt before their fall from grace: cold and unsullied, undaunted by any flame, composed and unshaken in all circumstances.<br>Few among their number have passed the clan's trials in a thousand years, and the hopes of the clan are passed down from one seal-bearer to the next.<br>Eula was still quite young when she underwent the trial but she passed with ease, taking up the seal in the process. Then she departed with that badge of honor in her possession and has barely contacted the clan since.<br>Her icy sword is a manifestation of the strength represented by the seal, striking with the cold, brutal force of a relentless blizzard and driving her foes into retreat.<br>Yet, sharp and bright as ice as she is, she has the title of \"Spindrift Knight,\" a name that leads many who hear it to assume that she manipulates Hydro instead of Cryo.<br>There is a story behind that misunderstanding — the story of a habit.<br>Eula carries an exquisitely crafted bone whistle with her at all times. Each time she blows it, the vivid sound of ocean waves rings out loud and clear, far and wide.<br>Since the area her company is in charge of borders the sea, reproducing the sound of waves can be an excellent means of disturbing the enemy's judgment, or of deceiving less intelligent monsters into believing that a tsunami is inbound, causing them to flee in panic.<br>Using this unique combat tactic has helped Eula emerge victorious against larger forces than her own on numerous occasions, and has also earned her the moniker of \"Spindrift Knight.\"<br>Of course, a bone whistle is capable of imitating many other sounds, and Eula has her reasons for imitating the ocean waves.<br>It would seem that something akin to the \"Glacier Knight\" should suit her better.<br>But perhaps Eula herself prefers the rolling waves to the cold and unyielding ice...<br>Roaming freely across the world, gentle but firm with the reefs and sands in their dominion...<br>Yes, she yearns not to be sharp and rigid like ice, but to be free and unbound like the ocean spray.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Where do \"grievances\" come from?<br>Dire straits in the present? Or the misfortunes of the past?<br>And what does \"vengeance\" mean?<br>To right wrongs and rebalance the scales of justice in one's favor? Or to drive one's foes into a pit of agony?<br>\"Restore the clan's former glory, win the respect of the common folk, stand once more at the apex of rulership\"... These things were utterly unimportant to Eula.<br>She had never experienced the great humiliation of her clan — and all the torment she had endured in life had been at their own hands. She attempted to free herself from their shackles, yet struggled to obtain recognition from the outside world.<br>Her talk of grievances and vengeance was but a habit, a signal, a shield.<br>For someone in her unique circumstances and position, what remarks should she just laugh off, and what ideas should she hold onto?<br>How should she fight this battle to break free, once and for all, from the great burden of her bloodline?<br>It was with all these questions and more circling around in her mind that Eula came under the tutelage of a long-forgotten old outrider. From him, she learned an open-mindedness and down-to-earth persistence that she had never previously encountered.<br>Before grappling with grievances and vengeance, before questions of clan and outsider, she first had to discover herself.<br>Her survival mechanism... her means of self-preservation... her grit and determination...<br>She may articulate it in terms of \"grievances\" and \"vengeance,\" but nothing can change what it is at its core: something both strong and kind.<br>Eula finally found herself on a gentle path of revenge that was hers alone... and the moment she set foot on that path, there it appeared before her — her Vision.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Captain Eula Lawrence, Spindrift Knight, Knights of Favonius Reconnaissance Company. I extend to you my greetings. Huh? What's that...? Yes, Lawrence, the evil aristocrats of historical infamy. Oh, we're still very much evil. Just look at me, I'm infiltrating the inner ranks of the Knights of Favonius, all as part of a diabolical plan to exact our revenge and reclaim our former glory!",
                 "Tips": []
             },
             {
-                "Title": "エウルアの悩み…",
-                "Content": "酒場の客が多くて、相席をする時かな。ローレンス家の人だと知った途端、威張ってくる人や挑発する人、意地悪をする人があちこちからやってくるの。もう、そんなんじゃお酒も飲めなくなるじゃない。",
+                "Title": "Chat: Etiquette",
+                "Content": "Knights and aristocrats share the same cultural heritage, but the knights had enough sense to do away with all the superfluous detail.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "手作りのお菓子を作るのが好きよ。と言っても甘いものじゃなくて、トマトアスピック入りエッグロールを冷やしたものね。冷えたラズベリーのミントカクテルにとても合うの。でもやっぱり、私のお菓子を食べて笑顔になってくれることが一番嬉しいかな。",
+                "Title": "Chat: Bladework",
+                "Content": "You want to learn some Favonius Bladework? Heh, alright then, I'll teach you... Oh yes, I'll teach you, alright, mark my words...",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "濃厚なスープは受け付けないわ。重い口当たりと、満腹感があるから運動と戦闘に影響が出るし、持ち運ぶのも面倒。私の天敵ね！",
+                "Title": "Chat: Rules",
+                "Content": "Aristocratic etiquette is all just for show... Just smile and nod along! I was forced to learn all of the rules by heart, but even I don't take them that seriously.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "へぇ？これって私への挑戦かしら。受けて立つわ。",
+                "Title": "When It Rains",
+                "Content": "Quick, under the umbrella, or you'll get soaked! You can't risk catching a cold, because it might turn into something more serious, and if that happens... Well, I can't go avenging my clan by picking on the sick now, can I?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "まあまあね…君も食べてみたら？",
+                "Title": "When Thunder Strikes",
+                "Content": "This weather is a hindrance. The thunder drowns out all other sounds, hampering my perception of the surrounding environment.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "まったく君って人は…私への復讐かしら？",
+                "Title": "When the Sun Is Out",
+                "Content": "Visibility is excellent! If we head to higher ground, we can do a full recon of enemy activity in the area.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "今日は記念すべき日ね。君の成長は年齢だけに限らない。特製の骨笛を君にあげるわ、私の吹き方を学んでちょうだい。私が君に復讐する時が来たら、その骨笛を吹いてね。そうしたら私を足止めできて、時間稼ぎにもなるし、面白くなると思うわ。",
+                "Title": "Good Morning",
+                "Content": "Rise and shine! The two-hour period before sunrise is the perfect time to strike, because the sentries are getting drowsy towards the end of their long night shift.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "戦闘スキルが大幅に向上したわね…でも、まだ満足してはいけない。騎士団には非常に勤勉な人がたくさんいる。彼らを倒して復讐を果たしたいのなら、よりもっと前に進まないと！",
+                "Title": "Good Afternoon",
+                "Content": "Go easy on the grains at lunch and fill up on lean meat instead. If you get drowsy in the afternoon, anyone who's looking for an opportunity to take you down will make their move.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "\"May the gentle breeze softly send thee into a sweet sleep.\" ...One of a select few aristocratic pleasantries that's actually quite lovely.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Would you like to hear a lullaby on the bone whistle? It'll send you into a deep and everlasting sleep... Hmm, no. When it comes to my revenge, far more imaginative means of retribution are in order...",
+                "Tips": []
+            },
+            {
+                "Title": "About Eula: The Knights",
+                "Content": "The easiest way to destroy your enemy is to take them down from the inside, right? That's why I joined the Knights of Favonius.",
+                "Tips": []
+            },
+            {
+                "Title": "About Eula: Bearing",
+                "Content": "Since I'm a genuine Knight of Favonius, I fulfill my duties like any other self-respecting individual would. Look, I may be a descendant of a disgraced ruling elite, but I'm not a total degenerate!",
+                "Tips": []
+            },
+            {
+                "Title": "About Eula: Scout",
+                "Content": "The role of a scout is to hunt down enemy troops, or fend off the enemy in side skirmishes away from the main battle. There aren't a whole lot of rules, which suits my style very well indeed!",
+                "Tips": []
+            },
+            {
+                "Title": "About Eula: Dance",
+                "Content": "Not all customs of the Lawrence Clan are despicable. At least the \"Dance of Sacrifice\" is pure and noble. It puts my mind at ease and gives me comfort. It's been years, but it's still dear to me. My body remembers every step that I... Well anyway, to end this digression, those who wish to master my signature \"Favonius Bladework\" technique have to pass my dance class first.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Commonality",
+                "Content": "We're not so different, you and I. We're both outsiders in Mondstadt. Difference is, Mondstadt welcomes you with open arms, but they treat me with hostility and suspicion...",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Feud",
+                "Content": "Our feud is for the long term, so rather than get payback on a piecemeal basis, I think I'll make things easier for myself and wait for a day when I can settle the score once and for all. It could be in ten years, could even be twenty... But don't worry, I won't forget. In the meantime, I'll need you to take good care of yourself and have a happy, healthy life, okay?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "\"Descendant of a depraved dynasty\" isn't the most flattering reputation to have. The only way I can shake it for good is if I keep avenging my kin in my own way. Those who desire vengeance need power first, so it makes sense that I would get a Vision.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Bone Whistle",
+                "Content": "My bone whistle makes a versatile range of sounds, which comes in handy for confusing the enemy. I often use it to imitate the sound of the sea, which is where I get my title of \"Spindrift Knight\" — this despite the fact that the bone whistle is actually a Liyue tradition... But then again, no one seems to look too closely into that kind of thing. I'm mean, they took me on, and I'm an exile of Mondstadt trained by an outcast of Liyue...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Wine-Tasting",
+                "Content": "Technically, aged Dandelion Wine should be poured into a silver goblet and allowed to breathe for 12 minutes, then you're supposed to add ice cubes, ideally so 60% of the ice is submerged beneath the wine. I refuse to do all that though, it's not worth the hassle.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Why do Mist Flowers have to be so rare? The powder they produce works wonders for the bone whistle. It gives it a crisper, clearer sound.",
+                "Tips": []
+            },
+            {
+                "Title": "About Amber",
+                "Content": "Amber's someone who thinks for herself. On the day I first joined the Knights, she cleaned my dormitory and gave me a tour of the headquarters, and she's helped me with a myriad of other things in the time since. Now, everyone looks at me like the older sibling who needs the younger sibling to do everything for them! Hmph. For this, she must pay!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "The Acting Grand Master's family and mine are sworn enemies. But she draws a clear line between professional and personal matters. She saw I was capable, admitted me into the Knights, and gave me lots of opportunities. So, when the time comes for vengeance, I'll afford her a reasonably soft landing.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "She's so annoying. She must have read thousands of books... could even be tens of thousands. Meaning, she can effortlessly recall any number of vile tales about the Lawrence Clan's corruption off the top of her head, accurate down to the exact date. Logically speaking, she'd be the perfect person to talk to about someone I'd like to track down, but... swallowing my pride would be too great a challenge.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Barbara",
+                "Content": "Everyone loves her. What's her secret? Maybe I could learn a thing or two from her... Hmm, or maybe not. I can't imagine a \"Shining Idol\" would want anything to do with a descendant of a depraved dynasty.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Varka",
+                "Content": "Hmph, the Grand Master... He doesn't like to beat around the bush and has no care for rumors or trivial matters. A good guy, I guess. I sparred with him once, which ended in a tie, but his relaxed expression and leisurely attitude clearly indicated that he had been holding back the whole time... Such indignity! I will not let it go!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Venti",
+                "Content": "I heard that bard sing a few songs about the Lawrence Clan... They were lighthearted and funny stories that mocked the clan in a way I've never heard anyone else do. Even I couldn't help but burst out laughing... And for this, he must pay!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Razor",
+                "Content": "Free from social mores and other people's opinions, and no family obligations... Must be an easy life!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sucrose",
+                "Content": "The alchemist... She once gave me a piece of equipment and told me it would help me infiltrate an Abyss Order camp undetected. In reality, it caused a huge explosion that completely blew my cover and before I knew it I was being accosted by 13 mitachurls... Afterwards, I marched straight back there, intending to make her pay for what she had done, but when I saw how panicked and sheepish she looked, and watched her post her results on the wall with the word \"Fail,\" I couldn't bring myself to go through with it... After all, I didn't get hurt, just a little disheveled... and a little humiliated.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "I don't get along with some of the knights, and he doesn't think much of them in general, so you'd think that would make us allies. But the way he always acts so aloof — he's even worse than Acting Grand Master Jean. I want nothing to do with him.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diona",
+                "Content": "Diona? She's a miracle worker when it comes to making cocktails, and to my surprise, we get along really well. She infiltrated a tavern with the hopes of tearing down the wine industry, while I infiltrated the knights to exact my revenge on them. A kindred spirit it seems...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yanfei: Encounter",
+                "Content": "This one's a long story... We ended up saving her life once when we were tracking down a batch of dangerous cargo that belonged to the Abyss Order. The Abyss Order had packed it up like regular cargo and wanted it shipped from Dornman Port to Liyue Harbor. She was acting as a consultant for the merchant vessel, where she discovered something in the cargo — and then began to investigate, putting herself in grave danger. Had we arrived just a few minutes later, it's likely she wouldn't have been so fortunate.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yanfei: Assessment",
+                "Content": "We've kept in touch ever since. I like how smart she is. She knows the rules, but she also knows how to be flexible and act according to the situation. A few of the Knights would do well to take a leaf out of her book... Also, with her smarts, maybe she could help me track someone down that I've been looking for... She does owe me a favor from last time, after all.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mika: Communication",
+                "Content": "When Mika was assigned to the Reconnaissance Company, I thought that he'd only last a few days, just like the others before him. But he surprised me. He never made a peep, but he completed all of his tasks quite admirably. He even volunteered to run errands for me, and assist with communication... Hmph... I don't know who is going around telling people that I need looking after...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mika: Returning",
+                "Content": "Mika's personality hasn't changed one bit since he's been out with the expedition, though his abilities have improved significantly. The Grand Master is clearly making sure nobody neglects their training... Hmm? Mika's unaware of his own improvement? It must be one of his blind spots... or perhaps he's just being humble. Either way, things like this don't escape me. I know my team.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Eula: I",
+                "Content": "The life of a Lawrence doesn't include much worth talking about... Basically, whatever you say, whatever you do, people will always despise you and treat you like a potential threat to society. It's nowhere near as bad as it used to be, though. Before I'd joined the Knights, good grief... I couldn't even buy groceries. Even Good Hunter and Mondstadt General Goods wouldn't take my money. I literally had to go out and hunt my own food and cook it over a campfire if I wanted to eat dinner.",
+                "Tips": []
+            },
+            {
+                "Title": "More About Eula: II",
+                "Content": "People tell me that if I just spoke more softly, or was more polite, or acted more deferentially, others may find it easier to forgive me, but the only reason they think that way is because they've never been branded a pariah before. There is no easy path to redemption when you're a social pariah. I'm more inclined to stop tiptoeing around everyone all the time and just get out there and make them respect me the old-fashioned way! As in, we square off and if they win, I humbly accept my punishment, but if they lose, they must acquiesce to my demands... Such as... Well, I mean, if I want to buy a loaf of bread, take my darn money, for crying out loud!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Eula: III",
+                "Content": "The Knights of Favonius are actually fairly reasonable, at the very least they reward merit and not social status. The reason they invited me to join their ranks is because I'd sparred with some of their crack troops and won through my own sheer skill. Being an insider in the organization will make getting revenge much easier, as it removes many of life's complications, so what's not to love?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Eula: IV",
+                "Content": "The name Lawrence only became a social stigma after the clan fell from grace. It was once an honor to be called a Lawrence, but unfortunately, most people have forgotten about that part of history. The Grand Master says that I am performing rather well as a knight, and that if it's not enough to restore the honor of the Lawrence name, it's certainly a strong rebuttal against the one-sided opinions so many people throw around. I'm quite satisfied with that appraisal.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Eula: V",
+                "Content": "If my family members refuse to change their corrupt ways, or worse, continue to cause active harm in Mondstadt... I should be the one to end them, along with the Lawrence name itself. For once, it'd be a family obligation I'd actually enjoy. And once the deed was done, I'd be free to pick any name I wanted. Or even let you pick one for me!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Eula's Hobbies",
+                "Content": "I'm into all sorts of cool things. Sipping a nice cold drink, sitting in a canyon feeling the biting wind howl past my face, or diving into the lake at the foot of Dragonspine... Waiting for you to stroll by unsuspectingly, so I can sneak up behind you and drag you down into the icy depths...",
+                "Tips": []
+            },
+            {
+                "Title": "Eula's Troubles",
+                "Content": "Sometimes, when it's busy in the tavern, they ask me to share a table with other customers. But once they find out that I'm a Lawrence, suddenly everyone gets indignant and provocative, and starts trying to bait me out in some way. I just want to have a drink, is that too much to ask!?",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "I like making my own treats. Not always your typical sweet treats, though. For example, a Chilled Tomato and Aspic Jelly Egg Roll pairs very nicely with an ice-cold glass of Berry & Mint Punch. The most important thing is that they leave the people who like eating them with big smiles on their faces.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I can't stand a rich broth. The flavor is too overpowering, it's so filling you can't train or fight afterward, and also, it doesn't really work as field rations... Simply put, broth and I are sworn enemies!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Oh? Are you putting me to the test? Challenge accepted.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Eh, not that great... How about you try it?",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "The nerve on you, are you exacting revenge?",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Today is a day worth observing, though you shouldn't mark your development in age alone. Accept my gift of a bone whistle, and allow me to teach you its secrets. When your day of reckoning comes, see how long you can fend me off with it... It'll make the whole thing much more exciting.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "My fighting skills just got a whole lot stronger... But I shouldn't get too conceited just yet. There are some truly formidable knights among our ranks, and I must outperform them immeasurably if I wish to defeat them and avenge my clan!",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "中々悪くないわね。今の私の実力なら、代理団長にも勝てる気がする！",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Good! With this much power, I daresay even the Acting Grand Master herself would be no match for me!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "おかしいわ…君と一緒にいると、力の成長がとても速い…どうやら君とかたき同士になったのは幸運なことらしいね、これからもついていくわ…",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "How strange... In the time I've spent with you, my strength seems to have improved exceptionally quickly. I suppose I was rather fortunate to make an enemy of you. I'd better dig my teeth in to make sure you can't get away!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "よし！この堅氷の力はもうコントロールできる。代理団長どころか、大団長ですら私を止められないわ！さっそく計画を立てて、進撃開始よ。西風騎士団を倒した後は、君だからね。逃がさないから、おとなしく私のそばにいて、すべてを見届けなさい。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Excellent! The unstoppable power of an immovable glacier dwells within me now and no grand master, acting or otherwise, can stand in my way! There is no time to delay. I must devise my plan, and unleash my attack! Once I have crushed the Knights of Favonius beneath my heel, my next target... is you. Don't try to run. Stand beside me and witness all that must come to pass.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "喚きなさい。",
+                "Title": "Elemental Skill: I",
+                "Content": "Beg for mercy.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "結霜せよ。",
+                "Title": "Elemental Skill: II",
+                "Content": "Shudder!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "粉々よ。",
+                "Title": "Elemental Skill: III",
+                "Content": "Crush!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "ジャッジメント！",
+                "Title": "Elemental Skill: IV",
+                "Content": "I condemn you!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 5",
-                "Content": "砕け散れ！",
+                "Title": "Elemental Skill: V",
+                "Content": "Rack and ruin!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 6",
-                "Content": "目には目を。",
+                "Title": "Elemental Skill: VI",
+                "Content": "Eye for an eye!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "氷浪のように唸れ——",
+                "Title": "Elemental Burst: I",
+                "Content": "Flood of frost!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "霜降の怨！",
+                "Title": "Elemental Burst: II",
+                "Content": "Freeze to the core!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "堅氷、怨を絶つ！",
+                "Title": "Elemental Burst: III",
+                "Content": "Vengeance will be mine!",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "早く。",
+                "Title": "Sprint Start: I",
+                "Content": "More speed.",
                 "Tips": []
             },
             {
-                "Title": "風の翼を広げる · 1",
-                "Content": "視界が開けたわね。",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Time to scout!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "新たな発見ね。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "What do we have here...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "だいたい役に立ちそうね。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I can put these to good use.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "罪人にも幸運な時ってあるのね…",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Ha, at least good luck doesn't discriminate by clan.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "不利な状況ね…",
+                "Title": "Low HP: I",
+                "Content": "The odds are against us...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "迎え撃つわ…",
+                "Title": "Low HP: II",
+                "Content": "Let us cross swords...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "やるわね。",
+                "Title": "Low HP: III",
+                "Content": "Well met!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "私に任せなさい！",
+                "Title": "Ally at Low HP: I",
+                "Content": "I'll take it from here!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "距離を取りなさい！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Disengage, that's an order!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "情けない最後ね…",
+                "Title": "Fallen: I",
+                "Content": "What a sorry sight...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "まだ…やれる…",
+                "Title": "Fallen: II",
+                "Content": "I'll be back... with a vengeance...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "これが、罪人の末路…",
+                "Title": "Fallen: III",
+                "Content": "Guess I got my comeuppance...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "中々。",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Touché!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "やるね。",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Good grief...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "遊撃騎士、行動に移る。",
+                "Title": "Joining Party: I",
+                "Content": "Ready for reconnaissance.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "先鋒は私が。",
+                "Title": "Joining Party: II",
+                "Content": "I'll scout ahead.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "計画は立てたの？",
+                "Title": "Joining Party: III",
+                "Content": "What's your battle plan?",
                 "Tips": []
             }
         ]
@@ -517,8 +517,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "高らかな波の舞い",
-                "Desc": "エウルアの衣装。鋭さの中にもエレガントさを感じさせる騎士の服装。",
+                "Name": "Wavecrest Waltz",
+                "Desc": "Eula's outfit. Consummate elegance shines through in this neat and smart knight's uniform.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,9 +526,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108245,
             "JD": 108166,
-            "Name": "<b>荒波パイ</b>",
-            "Eff": "チーム全員のシールド強化+40%、防御力+282、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "エウルアのオリジナル料理。月のような形は、伝統に反抗したものなのか、もしくは彼女の「目には目を」の精神の表れなのかもしれない。黄金色の皮の中には、塩味と新鮮なスモークの風味が漂う。こんなに美味しいものを作れる人は、彼女以外にいないだろう…しかし、このような褒め言葉は彼女に聞かれない方がいい。「恨み」を覚えられるからだ。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Shield Strength by 40% and DEF by 282 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Eula's specialty. It's hard to say if the unorthodox, non-full-moon shape is meant to flout tradition or express her \"tooth for a tooth\" ethos. A rich, savory, and smoky flavor emanates from beneath the golden outer crust, unlikely to be reproducible by anybody else in Mondstadt. Best not to tell her all this, though, lest she add it to her list of personal vendettas.",
             "Recipe": {
                 "100061": 4,
                 "100062": 4,
@@ -537,8 +537,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>エウルア·氷印</b>",
-            "Desc": "名刺の飾り紋。<br>冷酷な心は、自分を守るためのカモフラージュ。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>A cold heart is but a shell to protect oneself.",
             "Pic": "UI_NameCardPic_Eula_P"
         }
     }

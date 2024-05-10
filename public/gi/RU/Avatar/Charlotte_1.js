@@ -2473,14 +2473,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Съёмка в холодных тонах",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Шарлотта наводит на цель свою особую камеру - Господина Верите, и производит до 3 атак, которые наносят <color style='color:#99FFFF;'>Крио урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости, и после недолгой подготовки размещает Господина Верите, который наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Собирает силу Крио и стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Архэ: Пневма</color><br>После заряженной атаки, с некоторым интервалом, появляется пронзающая врагов Игла дыхания душ, которая наносит <color style='color:#99FFFF;'>Крио урон</color> пневмы по площади.",
+                        "Name": "Normal Attack: Cool-Color Capture",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Taking aim at targets using Monsieur Verite, her custom Kamera, Charlotte performs up to 3 consecutive attacks, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina, and after a moment's preparation, will deploy Monsieur Verite to deal <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the power of Cryo, Charlotte plunges toward the ground, dealing DMG to all opponents in her path and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> upon landing.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, upon using a Charged Attack, Charlotte will cause a Spiritbreath Thorn to descend and pierce opponents, dealing Pneuma-aligned <color style='color:#99FFFF;'>AoE Cryo DMG</color>.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "49.846%",
                                     "53.584%",
@@ -2500,7 +2500,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "43.375%",
                                     "46.628%",
@@ -2520,7 +2520,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "64.601%",
                                     "69.446%",
@@ -2540,7 +2540,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "100.512%",
                                     "108.05%",
@@ -2560,27 +2560,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -2600,7 +2600,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -2620,7 +2620,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Иглы дыхания душ",
+                                "Desc": "Spiritbreath Thorn DMG",
                                 "ParamLevelList": [
                                     "11.168%",
                                     "12.006%",
@@ -2640,36 +2640,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Интервал урона Иглы дыхания душ",
+                                "Desc": "Spiritbreath Thorn DMG Interval",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Съёмка: Композиция точки замерзания",
-                        "Desc": "Полагаясь на острое чутьё первоклассного репортёра, Шарлотта использует своё умение фотографии, чтобы добиться разных эффектов в зависимости от того, было ли совершено быстрое или долгое нажатие навыка.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Делает фотографию с помощью Господина Верите, нанося <color style='color:#99FFFF;'>Крио урон по площади</color> врагам перед собой, и накладывает Скоростной силуэт на макс. 5 врагов. Во время действия этого эффекта, он периодически наносит противникам <color style='color:#99FFFF;'>Крио урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Открывает видоискатель Господина Верите и переходит в режим композиции, в котором по мере удержания кнопки видоискатель увеличивается, пока не будет достигнуто состояние Великого кадра. В этом состоянии Шарлотта может свободно перемещаться и менять направление движения.<br>Когда удерживание прекращается, Господин Верите наносит <color style='color:#99FFFF;'>Крио урон</color> всем противникам, которые захвачены видоискателем, и накладывает на них тот же эффект Скоростного силуэта, что и быстрое нажатие. Если вы отпустите кнопку после достижения Великого кадра, то вместо этого накладывается Сфокусированное впечатление, которое длится дольше и наносит больше урона, но также увеличивает время отката.<br>Режим композиции длится макс. 15 сек., и в нём можно выделить до 5 противников.<br><br><i>«Фотожурналистика требует простых кадров с сильной темой, но самое главное - умение запечатлеть момент!»</i>",
+                        "Name": "Framing: Freezing Point Composition",
+                        "Desc": "Using the keen instincts of an ace reporter, Charlotte uses her photography skills to produce different effects based on whether the ability is Tapped or Held.<br><br><color style='color:#FFD780;'>Tap</color><br>Takes a snapshot using Monsieur Verite, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> to opponents in front of her and applying Snappy Silhouette to a maximum of 5 opponents. During this effect's duration, it will deal <color style='color:#99FFFF;'>Cryo DMG</color> to affected opponents at intervals.<br><br><color style='color:#FFD780;'>Hold</color><br>Popping Monsieur Verite's viewfinder open, Charlotte enters Composition Mode, and during this time, the viewfinder will expand as you hold until you reach a Finisher Frame state. In this state, Charlotte can move and change direction freely.<br>When the hold state ends, Monsieur Verite will deal <color style='color:#99FFFF;'>Cryo DMG</color> to all opponents locked on within the viewfinder, and apply the same Snappy Silhouette as Tap Mode does to them. If you unleash this ability only after reaching Finisher Frame, you will instead apply Focused Impression, which lasts longer and deals more DMG, although the Skill CD will be longer.<br>Composition Mode lasts a maximum of 15s and allows a maximum of 5 opponents to be selected.<br><br><i>\"Press photography requires simple shots with exceptional theming, but most of all, you need to have a knack for capturing the moment!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Charlotte_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон быстрого нажатия фото",
+                                "Desc": "Photo DMG (Press)",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -2689,7 +2689,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия фото",
+                                "Desc": "Photo DMG (Hold)",
                                 "ParamLevelList": [
                                     "139.2%",
                                     "149.64%",
@@ -2709,7 +2709,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Скоростного силуэта",
+                                "Desc": "\"Snappy Silhouette\" Mark DMG",
                                 "ParamLevelList": [
                                     "39.2%",
                                     "42.14%",
@@ -2729,47 +2729,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Интервал активации Скоростного силуэта",
+                                "Desc": "\"Snappy Silhouette\" Mark Trigger Interval",
                                 "ParamLevelList": [
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек."
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Скоростного силуэта",
+                                "Desc": "\"Snappy Silhouette\" Mark Duration",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон Сфокусированного впечатления",
+                                "Desc": "\"Focused Impression\" Mark DMG",
                                 "ParamLevelList": [
                                     "40.6%",
                                     "43.645%",
@@ -2789,116 +2789,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Интервал Сфокусированного впечатления",
+                                "Desc": "\"Focused Impression\" Mark Trigger Interval",
                                 "ParamLevelList": [
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек.",
-                                    "1.5 сек."
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s",
+                                    "1.5s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Сфокусированного впечатления",
+                                "Desc": "\"Focused Impression\" Mark Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката активации Великого кадра",
+                                "Desc": "Finisher Frame Cast CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Стоп-кадр: Всестороннее подтверждение",
-                        "Desc": "Шарлотта создаёт вывеску «Паровой птицы», концентрируя лёд, и создаёт Место происшествия, которое наносит <color style='color:#99FFFF;'>Крио урон по площади</color> и восстанавливает HP всем членам отряда поблизости пропорционально силе атаки Шарлотты.<br><br><color style='color:#FFD780;'>Место происшествия</color><br> · Во время действия способности Господин Верите периодически наносит <color style='color:#99FFFF;'>Крио урон</color> противникам в зоне действия.<br> · Постоянно восстанавливает HP активным персонажам в зоне действия пропорционально силе атаки Шарлотты.<br><br><i>«Слушать историю с разных сторон, чтобы воссоздать истинную картину происходящего - ключ к хорошему репортажу... Так и находится хороший подход к статье!»</i>",
+                        "Name": "Still Photo: Comprehensive Confirmation",
+                        "Desc": "Condensing ice to create The Steambird's signature, Charlotte creates a Newsflash Field that will deal <color style='color:#99FFFF;'>AoE Cryo DMG</color> and restores HP for all nearby party members based on Charlotte's ATK.<br><color style='color:#FFD780;'>Newsflash Field</color><br> · While the ability is active, Monsieur Verite will deal <color style='color:#99FFFF;'>Cryo DMG</color> at intervals to opponents within its AoE.<br> · Will continuously restore HP to active character(s) within its AoE based on Charlotte's ATK.<br><br><i>\"Hearing stories from multiple perspectives to recreate what really happened is key to a good report... I mean, that's how you can pick the best angle for your article!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Charlotte_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Лечение при активации",
+                                "Desc": "Cast Healing",
                                 "ParamLevelList": [
-                                    "256.573% силы атаки + 1608.48633",
-                                    "275.816% силы атаки + 1769.3573",
-                                    "295.059% силы атаки + 1943.63416",
-                                    "320.717% силы атаки + 2131.31689",
-                                    "339.96% силы атаки + 2332.40576",
-                                    "359.203% силы атаки + 2546.90039",
-                                    "384.86% силы атаки + 2774.80103",
-                                    "410.518% силы атаки + 3016.10742",
-                                    "436.175% силы атаки + 3270.81982",
-                                    "461.832% силы атаки + 3538.93823",
-                                    "487.49% силы атаки + 3820.4624",
-                                    "513.147% силы атаки + 4115.39258",
-                                    "545.219% силы атаки + 4423.72852",
-                                    "577.29% силы атаки + 4745.4707",
-                                    "609.362% силы атаки + 5080.61865"
+                                    "256.573% ATK+1608.48633",
+                                    "275.816% ATK+1769.3573",
+                                    "295.059% ATK+1943.63416",
+                                    "320.717% ATK+2131.31689",
+                                    "339.96% ATK+2332.40576",
+                                    "359.203% ATK+2546.90039",
+                                    "384.86% ATK+2774.80103",
+                                    "410.518% ATK+3016.10742",
+                                    "436.175% ATK+3270.81982",
+                                    "461.832% ATK+3538.93823",
+                                    "487.49% ATK+3820.4624",
+                                    "513.147% ATK+4115.39258",
+                                    "545.219% ATK+4423.72852",
+                                    "577.29% ATK+4745.4707",
+                                    "609.362% ATK+5080.61865"
                                 ]
                             },
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "77.616%",
                                     "83.437%",
@@ -2918,27 +2918,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Периодическое восстановление HP камерой",
+                                "Desc": "Kamera Continuous Regeneration",
                                 "ParamLevelList": [
-                                    "9.216% силы атаки + 57.4471",
-                                    "9.907% силы атаки + 63.19261",
-                                    "10.598% силы атаки + 69.41691",
-                                    "11.52% силы атаки + 76.12",
-                                    "12.211% силы атаки + 83.30189",
-                                    "12.902% силы атаки + 90.96256",
-                                    "13.824% силы атаки + 99.10204",
-                                    "14.746% силы атаки + 107.7203",
-                                    "15.667% силы атаки + 116.81735",
-                                    "16.589% силы атаки + 126.3932",
-                                    "17.51% силы атаки + 136.44783",
-                                    "18.432% силы атаки + 146.98126",
-                                    "19.584% силы атаки + 157.9935",
-                                    "20.736% силы атаки + 169.48451",
-                                    "21.888% силы атаки + 181.45432"
+                                    "9.216% ATK+57.4471",
+                                    "9.907% ATK+63.19261",
+                                    "10.598% ATK+69.41691",
+                                    "11.52% ATK+76.12",
+                                    "12.211% ATK+83.30189",
+                                    "12.902% ATK+90.96256",
+                                    "13.824% ATK+99.10204",
+                                    "14.746% ATK+107.7203",
+                                    "15.667% ATK+116.81735",
+                                    "16.589% ATK+126.3932",
+                                    "17.51% ATK+136.44783",
+                                    "18.432% ATK+146.98126",
+                                    "19.584% ATK+157.9935",
+                                    "20.736% ATK+169.48451",
+                                    "21.888% ATK+181.45432"
                                 ]
                             },
                             {
-                                "Desc": "Урон камеры",
+                                "Desc": "Kamera DMG",
                                 "ParamLevelList": [
                                     "6.468%",
                                     "6.953%",
@@ -2958,47 +2958,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Места происшествия",
+                                "Desc": "Newsflash Field Duration",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -3022,56 +3022,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Момент удара",
-                        "Desc": "Когда противник, отмеченный Сфокусированным впечатлением, повержен, откат <color style='color:#FFD780;'>Съёмки: Композиция точки замерзания</color> уменьшается на 2 сек. Откат элементального навыка этим способом можно снизить не более 4 раз в 12 сек.",
+                        "Name": "Moment of Impact",
+                        "Desc": "When opponents marked by \"Focused Impression\" are defeated, <color style='color:#FFD780;'>Framing: Freezing Point Composition</color>'s CD will be decreased by 2s. This CD decrease can be triggered 4 times every 12s.",
                         "Icon": "UI_Talent_S_Charlotte_05"
                     },
                     {
-                        "Name": "Многостороннее исследование",
-                        "Desc": "Когда в отряде, кроме самой Шарлотты, есть 1/2/3 персонажа из Фонтейна, Шарлотта получает 5%/10%/15% бонус лечения. Когда в отряде есть 1/2/3 персонажа не из Фонтейна, Шарлотта получает 5%/10%/15% бонус Крио урона.",
+                        "Name": "Diversified Investigation",
+                        "Desc": "When the party contains 1/2/3 Fontainians other than herself, Charlotte gains a 5%/10%/15% Healing Bonus. When the party contains 1/2/3 non-Fontainians, Charlotte gains a 5%/10%/15% Cryo DMG Bonus.",
                         "Icon": "UI_Talent_S_Charlotte_06"
                     },
                     {
-                        "Name": "Затвор от первого лица",
-                        "Desc": "Когда Шарлотта активирует Зум-объектив особого анализа, долгое нажатие элементального навыка Съёмка: Композиция точки замерзания больше не активирует изначальные эффекты, но фотографии теперь можно делать особенным способом...",
+                        "Name": "First-Person Shutter",
+                        "Desc": "After activating the Special Analysis Zoom Lens, Charlotte's \"Framing: Freezing Point Composition\" Hold Mode cannot trigger its original effects, but instead enables her to take photos in a rather unique manner...",
                         "Icon": "UI_Talent_S_Charlotte_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Точность как обязательство",
-                        "Desc": "После того как <color style='color:#FFD780;'>Стоп-кадр: Всестороннее подтверждение</color> исцеляет персонажа, он помечается Верификацией, которая исцеляет его раз в 2 сек. на 80% от силы атаки Шарлотты. Этот эффект длится 6 сек.",
+                        "Name": "A Need to Verify Facts",
+                        "Desc": "After <color style='color:#FFD780;'>Still Photo: Comprehensive Confirmation</color> heals a character, it will mark them with Verification, which will heal them once every 2s for 80% of Charlotte's ATK. This effect lasts 6s.",
                         "Icon": "UI_Talent_S_Charlotte_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Стремление к истине как долг",
-                        "Desc": "При использовании <color style='color:#FFD780;'>Съёмки: Композиция точки замерзания</color>, когда Господин Верите поражает 1/2/3 (или более) противников, собственная сила атаки Шарлотты увеличивается на 10%/20%/30% на 12 сек.",
+                        "Name": "A Duty to Pursue Truth",
+                        "Desc": "When using <color style='color:#FFD780;'>Framing: Freezing Point Composition</color>, when Monsieur Verite hits 1/2/3 (or more) opponents, Charlotte's own ATK will be increased by 10%/20%/30% for 12s.",
                         "Icon": "UI_Talent_S_Charlotte_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Независимость как необходимость",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Стоп-кадр: Всестороннее подтверждение</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "An Imperative to Independence",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Still Photo: Comprehensive Confirmation</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Charlotte_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Мотивация как долг",
-                        "Desc": "Когда <color style='color:#FFD780;'>Стоп-кадр: Всестороннее подтверждение</color> попадает по противнику, отмеченному Скоростным силуэтом или Сфокусированным впечатлением, он наносит на 10% больше урона и восстанавливает Шарлотте 2 ед. энергии. Это восстановление может быть вызвано до 5 раз каждые 20 сек.",
+                        "Name": "A Responsibility to Oversee",
+                        "Desc": "When <color style='color:#FFD780;'>Still Photo: Comprehensive Confirmation</color> hits an opponent marked by Snappy Silhouette or Focused Impression, it will deal 10% more DMG and restore 2 Energy to Charlotte. This restoration can be triggered 5 times every 20s.",
                         "Icon": "UI_Talent_S_Charlotte_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Интуиция как принцип",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Съёмка: Композиция точки замерзания</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "A Principle of Conscience",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Framing: Freezing Point Composition</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Charlotte_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Любопытство как суть",
-                        "Desc": "Когда обычные или заряженные атаки активного персонажа попадают по противнику, отмеченному Сфокусированным впечатлением <color style='color:#FFD780;'>Съёмки: Композиция точки замерзания</color>, Господин Верите инициирует совместную атаку, которая наносит <color style='color:#99FFFF;'>Крио урон по площади</color> в размере 180% от силы атаки Шарлотты и исцеляет активных персонажей в зоне действия навыка в размере 42% от силы атаки Шарлотты. Этот эффект может возникнуть один раз в 6 сек. Этот урон и исцеление считаются нанесёнными взрывом стихии Шарлотты.",
+                        "Name": "A Summation of Interest",
+                        "Desc": "When the active character's Normal and Charged Attacks hit an opponent marked by <color style='color:#FFD780;'>Framing: Freezing Point Composition</color>'s Focused Impression, Monsieur Verite will initiate a coordinated attack that deals 180% of Charlotte's ATK as <color style='color:#99FFFF;'>AoE Cryo DMG</color> and heals active character(s) within the AoE for 42% of Charlotte's ATK. This effect can be triggered once every 6s and both DMG and healing dealt in this way will be considered as having been done by Charlotte's Elemental Burst.",
                         "Icon": "UI_Talent_S_Charlotte_04"
                     }
                 ]

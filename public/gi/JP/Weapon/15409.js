@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "通常攻撃と重撃が命中時、50%の確率で風の目を生成し、近くの敵を吸い寄せる。0.5秒毎に敵に攻撃力の <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> のダメージを与える。継続時間4秒、 <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>13</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color> 秒毎に1回のみ発動可能。"
+                    " "
                 ]
             }
         }

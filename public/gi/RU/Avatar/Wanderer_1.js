@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Юбан мэйгэн",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До трёх выстрелов клинками ветра, наносящих <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, на которое тратится определённое количество выносливости. Накапливает давление ветра перед собой и наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию ветра, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.",
+                        "Name": "Normal Attack: Yuuban Meigen",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 attacks using wind blades, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina, gathers a build up of high wind pressure, and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the power of Anemo, the Wanderer plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "68.714%",
                                     "74.307%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "65.016%",
                                     "70.308%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "47.644%+47.644%",
                                     "51.522%+51.522%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "132.08%",
                                     "141.986%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ханэга: Песнь ветра",
-                        "Desc": "Сосредотачивает силу ветров, чтобы освободиться от оков земли. Наносит <color style='color:#80FFD7;'>Анемо урон</color> по площади и подпрыгивает, переходя в состояние Избранника ветра.<br><br><color style='color:#FFD780;'>Избранник ветра</color><br>В этом состоянии Странник не может совершать атаки в падении. Обычные и заряженные атаки превращаются в Куго: Фусёдан и Куго: Тофукай, их урон и зона поражения увеличиваются. Их урон считается уроном обычной и заряженной атаки соответственно. Куго: Тофукай не расходует выносливость.<br>В этом состоянии Странник парит, а его передвижение приобретает следующие характеристики:<br> ·  Для поддержания парения потребляется куго-рёку.<br> ·  При выполнении спринта он дополнительно расходует куго-рёку и совершает ускорение в воздухе. При удержании спринта постоянно расходуется куго-рёку, поддерживая быстрое перемещение. Этот эффект заменяет обычный спринт.<br> ·  Выполняя прыжок, он дополнительно расходует куго-рёку и увеличивает высоту парения. При удержании прыжка постоянно расходуется куго-рёку и увеличивается высота парения.<br><br>Когда куго-рёку заканчивается, это состояние прерывается.<br>Повторная активация во время действия Избранника ветра также завершает это состояние.<br><br><i>«Невесомыми кругами танцует мир, являя секреты, которые существуют только в цветах».</i>",
+                        "Name": "Hanega: Song of the Wind",
+                        "Desc": "Concentrates the power of the winds to break free from the shackles of the earth, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> before leaping into the air and entering the Windfavored state.<br><br><color style='color:#FFD780;'>Windfavored</color><br>The Wanderer cannot perform Plunging Attacks in this state. When he uses Normal and Charged Attacks, they will be converted into Kuugo: Fushoudan and Kuugo: Toufukai respectively; the DMG they deal and their AoE will be increased, and their DMG will be considered Normal and Charged Attack DMG respectively. Kuugo: Toufukai will not consume Stamina.<br>The Wanderer will hover persistently during this time. While this state is active, the Wanderer's movements gain the following properties:<br> · Persistently consumes Kuugoryoku Points to maintain this hovering state.<br> · When sprinting, additional Kuugoryoku Points will be consumed for the Wanderer to accelerate mid-air. Holding sprint will cause persistent Kuugoryoku Point consumption to maintain speed. This effect will replace his default sprint.<br> · Jumping expends extra Kuugoryoku Points to increase hovering height. Holding jump will cause persistent Kuugoryoku Point consumption to keep increasing hovering height.<br><br>Running out of Kuugoryoku Points will end the Windfavored state.<br>A second cast during the duration of Windfavored will also end it.<br><br><i>\"The world dances in a weightless whirl, presenting a secret that can only be found in the flowers.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Wanderer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "95.2%",
                                     "102.34%",
@@ -191,96 +191,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Куго: Фусёдан",
+                                "Desc": "Kuugo: Fushoudan DMG",
                                 "ParamLevelList": [
-                                    "132.983% от урона обычной атаки",
-                                    "134.958% от урона обычной атаки",
-                                    "136.933% от урона обычной атаки",
-                                    "139.5% от урона обычной атаки",
-                                    "141.475% от урона обычной атаки",
-                                    "143.45% от урона обычной атаки",
-                                    "146.018% от урона обычной атаки",
-                                    "148.585% от урона обычной атаки",
-                                    "151.153% от урона обычной атаки",
-                                    "153.72% от урона обычной атаки",
-                                    "156.288% от урона обычной атаки",
-                                    "158.855% от урона обычной атаки",
-                                    "161.423% от урона обычной атаки",
-                                    "163.99% от урона обычной атаки",
-                                    "166.558% от урона обычной атаки"
+                                    "132.983% Normal Attack DMG",
+                                    "134.958% Normal Attack DMG",
+                                    "136.933% Normal Attack DMG",
+                                    "139.5% Normal Attack DMG",
+                                    "141.475% Normal Attack DMG",
+                                    "143.45% Normal Attack DMG",
+                                    "146.018% Normal Attack DMG",
+                                    "148.585% Normal Attack DMG",
+                                    "151.153% Normal Attack DMG",
+                                    "153.72% Normal Attack DMG",
+                                    "156.288% Normal Attack DMG",
+                                    "158.855% Normal Attack DMG",
+                                    "161.423% Normal Attack DMG",
+                                    "163.99% Normal Attack DMG",
+                                    "166.558% Normal Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "Урон Куго: Тофукай",
+                                "Desc": "Kuugo: Toufukai DMG",
                                 "ParamLevelList": [
-                                    "126.386% от урона заряженной атаки",
-                                    "127.966% от урона заряженной атаки",
-                                    "129.546% от урона заряженной атаки",
-                                    "131.6% от урона заряженной атаки",
-                                    "133.18% от урона заряженной атаки",
-                                    "134.76% от урона заряженной атаки",
-                                    "136.814% от урона заряженной атаки",
-                                    "138.868% от урона заряженной атаки",
-                                    "140.922% от урона заряженной атаки",
-                                    "142.976% от урона заряженной атаки",
-                                    "145.03% от урона заряженной атаки",
-                                    "147.084% от урона заряженной атаки",
-                                    "149.138% от урона заряженной атаки",
-                                    "151.192% от урона заряженной атаки",
-                                    "153.246% от урона заряженной атаки"
+                                    "126.386% Charged Attack DMG",
+                                    "127.966% Charged Attack DMG",
+                                    "129.546% Charged Attack DMG",
+                                    "131.6% Charged Attack DMG",
+                                    "133.18% Charged Attack DMG",
+                                    "134.76% Charged Attack DMG",
+                                    "136.814% Charged Attack DMG",
+                                    "138.868% Charged Attack DMG",
+                                    "140.922% Charged Attack DMG",
+                                    "142.976% Charged Attack DMG",
+                                    "145.03% Charged Attack DMG",
+                                    "147.084% Charged Attack DMG",
+                                    "149.138% Charged Attack DMG",
+                                    "151.192% Charged Attack DMG",
+                                    "153.246% Charged Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "Исходная куго-рёку",
+                                "Desc": "Initial Kuugoryoku Points",
                                 "ParamLevelList": [
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед.",
-                                    "100.0 ед."
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0",
+                                    "100.0"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Кёгэн: Пять церемониальных актов",
-                        "Desc": "Сжимает атмосферу в одной точке и создаёт вакуум, уничтожающий все страдания, и наносит многократный <color style='color:#80FFD7;'>Анемо урон по площади</color>.<br>Если персонаж находится в состоянии Избранника ветра навыка Ханэга: Песнь ветра, активация этого навыка завершит его.<br><br><i>«Станет ясным небо, в котором, покачиваясь на ветру, плывут теням подобные грёзы о прошлом и настоящем».</i>",
+                        "Name": "Kyougen: Five Ceremonial Plays",
+                        "Desc": "Compresses the atmosphere into a singular vacuum that grinds all troubles away, dealing multiple instances of <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>If the character is in the Windfavored state due to the skill \"Hanega: Song of the Wind,\" Windfavored state will end after casting.<br><br><i>\"Bright be the narrowed gaze of the sky, casting its sight on dreams both past and present, like radiance washing over dust on the winds.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Wanderer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "147.2%×5",
                                     "158.24%×5",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Цветок нефрита",
-                        "Desc": "Если <color style='color:#FFD780;'>Ханэга: Песнь ветра</color> входит в контакт с <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> или <color style='color:#FFACFF;'>Электро</color> во время активации, в зависимости от элемента текущее состояние Избранника ветра получает соответствующие усиления:<br> ·  <color style='color:#80C0FF;'>Гидро</color>: максимум куго-рёку повышается на 20 ед.<br> ·  <color style='color:#FF9999;'>Пиро</color>: сила атаки повышается на 30%.<br> ·  <color style='color:#99FFFF;'>Крио</color>: шанс крит. попадания повышается на 20%.<br> ·  <color style='color:#FFACFF;'>Электро</color>: попадания обычной и заряженной атакой восстанавливают 0,8 ед. энергии. Восстанавливать энергию таким образом можно раз в 0,2 сек.<br><br>Одновременно может существовать 2 таких усиления.",
+                        "Name": "Jade-Claimed Flower",
+                        "Desc": "If <color style='color:#FFD780;'>Hanega: Song of the Wind</color> comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> when it is unleashed, this instance of the Windfavored state will obtain buffs according to the contacted element(s):<br> · <color style='color:#80C0FF;'>Hydro</color>: Kuugoryoku Point cap increases by 20.<br> · <color style='color:#FF9999;'>Pyro</color>: ATK increases by 30%.<br> · <color style='color:#99FFFF;'>Cryo</color>: CRIT Rate increases by 20%.<br> · <color style='color:#FFACFF;'>Electro</color>: When Normal and Charged Attacks hit an opponent, 0.8 Energy will be restored. Energy can be restored this way once every 0.2s.<br><br>You can have up to 2 different kinds of these buffs simultaneously.",
                         "Icon": "UI_Talent_S_Wanderer_05"
                     },
                     {
-                        "Name": "Бури грёз",
-                        "Desc": "Когда Странник в состоянии <color style='color:#FFD780;'>Избранника ветра</color> попадает по врагу Куго: Фусёдан или Куго: Тофукай, есть 16% шанс получить эффект Сошествие: ускорение в воздухе во время действия этого же состояния Избранника ветра прервёт этот эффект, данное ускорение в воздухе не будет расходовать куго-рёку и Странник произведёт залп выстрелов из 4 стрел ветра, каждая из которых наносит <color style='color:#80FFD7;'>Анемо урон</color>, равный 35% силы атаки.<br>Если Куго: Фусёдан или Куго: Тофукай не активировали этот эффект, шанс его активации следующим попаданием возрастает на 12%. Шанс активации возникает не чаще одного раза в 0,1 сек.",
+                        "Name": "Gales of Reverie",
+                        "Desc": "When the Wanderer hits opponents with Kuugo: Fushoudan or Kuugo: Toufukai in his <color style='color:#FFD780;'>Windfavored</color> state, he has a 16% chance to obtain the Descent effect: The next time the Wanderer accelerates in mid-air while in this instance of the Windfavored state, this effect will be removed, this acceleration instance will not consume any Kuugoryoku Points, and he will fire off 4 wind arrows that deal 35% of his ATK as <color style='color:#80FFD7;'>Anemo DMG</color> each.<br>For each Kuugo: Fushoudan and Kuugo: Toufukai that does not produce this effect, the next attack of those types will have a 12% increased chance of producing it. The calculation of the effect production is done once every 0.1s.",
                         "Icon": "UI_Talent_S_Wanderer_06"
                     },
                     {
-                        "Name": "Струны кружащих ветров",
-                        "Desc": "При возвышении стрелкового оружия и катализаторов тратится на 50% меньше моры.",
+                        "Name": "Strum the Swirling Winds",
+                        "Desc": "Mora expended when ascending Bows and Catalysts is decreased by 50%.",
                         "Icon": "UI_Talent_S_Wanderer_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Сёбан: Пышный плюмаж",
-                        "Desc": "У Странника в состоянии <color style='color:#FFD780;'>Избранника ветра</color> скорость атак Куго: Фусёдан и Куго: Тофукай увеличивается на 10%.<br>Кроме того, стрелы ветра пассивного таланта Бури грёз наносят дополнительные 25% урона от силы атаки. Требуется разблокировать пассивный талант Бури грёз.",
+                        "Name": "Shoban: Ostentatious Plumage",
+                        "Desc": "When in the <color style='color:#FFD780;'>Windfavored</color> state, the Attack SPD of the Wanderer's Kuugo: Fushoudan and Kuugo: Toufukai is increased by 10%.<br>Additionally, the wind arrows fired by the Passive Talent \"Gales of Reverie\" will deal an additional 25% of his ATK as DMG. You must unlock the Passive Talent \"Gales of Reverie\" first.",
                         "Icon": "UI_Talent_S_Wanderer_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Нибан: Остров среди белых волн",
-                        "Desc": "Когда Странник находится в состоянии <color style='color:#FFD780;'>Избранника ветра</color>, урон навыка <color style='color:#FFD780;'>Кёгэн: Пять церемониальных актов</color> при его использовании увеличится на 4% за каждую единицу разницы между текущим и максимальным показателем куго-рёку.<br>Увеличить урон навыка Кёгэн: Пять церемониальных актов таким способом можно максимум на 200%.",
+                        "Name": "Niban: Isle Amidst White Waves",
+                        "Desc": "When in the <color style='color:#FFD780;'>Windfavored</color> state, <color style='color:#FFD780;'>Kyougen: Five Ceremonial Plays</color> will see its DMG increased by 4% per point of difference between the max amount of Kuugoryoku Points contrasted with Kuugoryoku's present capacity when using this skill.<br>Through this method, you can increase Kyougen: Five Ceremonial Plays's DMG by a maximum of 200%.",
                         "Icon": "UI_Talent_S_Wanderer_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Самбан: Кусэмай лунного цветка",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Кёгэн: Пять церемониальных актов</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Sanban: Moonflower Kusemai",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kyougen: Five Ceremonial Plays</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wanderer_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Ёмбан: По течению к весне",
-                        "Desc": "Если во время применения навыка <color style='color:#FFD780;'>Ханэга: Песнь ветра</color> активируется пассивный талант Цветок нефрита, кроме усилений соответствующих элементов персонаж получит 1 случайное неактивированное усиление. Одновременно может существовать 3 соответствующих элементальных усиления.<br>Требуется разблокировать пассивный талант Цветок нефрита.",
+                        "Name": "Yonban: Set Adrift into Spring",
+                        "Desc": "When casting <color style='color:#FFD780;'>Hanega: Song of the Wind</color>, should the Passive Talent \"Jade-Claimed Flower\" be triggered, the character will gain buffs in correspondence to the contacted Elemental Type(s), and also obtain a random untriggered buff. A maximum of 3 such corresponding elemental buffs can exist simultaneously.<br>You must unlock the Passive Talent \"Jade-Claimed Flower\" first.",
                         "Icon": "UI_Talent_S_Wanderer_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Мацубан: Древний свет из другого края",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ханэга: Песнь ветра</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Matsuban: Ancient Illuminator From Abroad",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hanega: Song of the Wind</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Wanderer_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Сюгэн: Печальное колыхание занавеса",
-                        "Desc": "Попадание Странника атакой Куго: Фусёдан по врагу, когда он находится в состоянии <color style='color:#FFD780;'>Избранника ветра</color>, производит следующие эффекты:<br> ·  В месте попадания совершает дополнительный удар Куго: Фусёдан, который наносит 40% от изначального урона. Этот урон считается уроном обычной атаки.<br> ·  Если куго-рёку меньше 40 ед., восстанавливает 4 ед. куго-рёку Странника. Восстанавливать куго-рёку подобным образом можно не чаще 1 раза в 0,2 сек. Эффект активируется до 5 раз во время действия одного и того же состояния Избранника ветра.",
+                        "Name": "Shugen: The Curtains' Melancholic Sway",
+                        "Desc": "When the Wanderer actively hits an opponent with Kuugo: Fushoudan while in the <color style='color:#FFD780;'>Windfavored</color> state, the following effects will occur:<br> · Deals an additional instance of Kuugo: Fushoudan at the position hit, dealing 40% of the attack's original DMG. This DMG will be considered Normal Attack DMG.<br> · When the Wanderer falls below 40 Kuugoryoku Points, restores 4 Points to him. Kuugoryoku Points can be restored in this manner once every 0.2s. This restoration can occur up to 5 times within one Windfavored duration.",
                         "Icon": "UI_Talent_S_Wanderer_04"
                     }
                 ]

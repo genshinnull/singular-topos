@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Исток",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости и наносит восходящий удар.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Origin",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform an upward slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "39.646%",
                                     "42.873%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "39.732%",
                                     "42.966%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "49.88%",
                                     "53.94%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "28.982%+28.982%",
                                     "31.341%+31.341%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "65.446%",
                                     "70.773%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "99.588%",
                                     "107.694%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Превосходство: Зловещее знамение",
-                        "Desc": "Сёгун Райдэн приоткрывает своё Царство и наносит окружающим врагам <color style='color:#FFACFF;'>Электро урон</color>, после чего даёт всем окружающим членам отряда Глаз грозового наказания.<br><br><color style='color:#FFD780;'>Глаз грозового наказания</color><br> ·  Когда персонажи с этим усилением атакуют и наносят урон противнику, Глаз грозового наказания проводит совместную атаку и наносит на месте врага <color style='color:#FFACFF;'>Электро урон по площади</color>.<br> ·  Глаз грозового наказания увеличивает урон взрыва стихии персонажа в зависимости от стоимости энергии взрыва стихии во время действия Глаза грозового наказания.<br><br>Глаз грозового наказания может провести только одну совместную атаку на отряд в течение 0,9 сек.<br>Совместные атаки, вызванные персонажами, которых контролируете не вы, наносят 20% от обычного урона.<br><br><i>Существа великой божественной силы могут влиять на всё, за чем наблюдают. Электро Архонт же может управлять самими звёздами для защиты своих слуг и обрушить грозовой приговор на своих врагов.</i>",
+                        "Name": "Transcendence: Baleful Omen",
+                        "Desc": "The Raiden Shogun unveils a shard of her Euthymia, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents, and granting nearby party members the Eye of Stormy Judgment.<br><br><color style='color:#FFD780;'>Eye of Stormy Judgment</color><br> · When characters with this buff attack and deal DMG to opponents, the Eye will unleash a coordinated attack, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> at the opponent's position.<br> · Characters who gain the Eye of Stormy Judgment will have their Elemental Burst DMG increased based on the Energy Cost of the Elemental Burst during the Eye's duration.<br><br>The Eye can initiate one coordinated attack every 0.9s per party.<br>Coordinated attacks generated by characters not controlled by you deal 20% of the normal DMG.<br><br><i>Beings of great divinity might affect all that they survey, and the Electro Archon can manipulate the very inauspicious stars themselves to defend her retainers and bring a thundering sentence down on their foes.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shougun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "117.2%",
                                     "125.99%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон совместной атаки",
+                                "Desc": "Coordinated ATK DMG",
                                 "ParamLevelList": [
                                     "42.0%",
                                     "45.15%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек.",
-                                    "25.0 сек."
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s"
                                 ]
                             },
                             {
-                                "Desc": "Бонус урона взрыва стихии",
+                                "Desc": "Elemental Burst DMG Bonus",
                                 "ParamLevelList": [
-                                    "0.22% / ед. энергии",
-                                    "0.23% / ед. энергии",
-                                    "0.24% / ед. энергии",
-                                    "0.25% / ед. энергии",
-                                    "0.26% / ед. энергии",
-                                    "0.27% / ед. энергии",
-                                    "0.28% / ед. энергии",
-                                    "0.29% / ед. энергии",
-                                    "0.3% / ед. энергии",
-                                    "0.3% / ед. энергии",
-                                    "0.3% / ед. энергии",
-                                    "0.3% / ед. энергии",
-                                    "0.3% / ед. энергии",
-                                    "0.3% / ед. энергии",
-                                    "0.3% / ед. энергии"
+                                    "0.22% Per Energy",
+                                    "0.23% Per Energy",
+                                    "0.24% Per Energy",
+                                    "0.25% Per Energy",
+                                    "0.26% Per Energy",
+                                    "0.27% Per Energy",
+                                    "0.28% Per Energy",
+                                    "0.29% Per Energy",
+                                    "0.3% Per Energy",
+                                    "0.3% Per Energy",
+                                    "0.3% Per Energy",
+                                    "0.3% Per Energy",
+                                    "0.3% Per Energy",
+                                    "0.3% Per Energy",
+                                    "0.3% Per Energy"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Тайное искусство: Мусо синсэцу",
-                        "Desc": "Собрав несметные истины и бесчисленные мечты, сёгун Райдэн проводит атаку Мусо но хитотати и наносит <color style='color:#FFACFF;'>Электро урон по площади</color>, после чего ещё некоторое время использует Мусо иссин в бою. Урон, наносимый атаками Мусо но хитотати и Мусо иссин, увеличивается в зависимости от количества потраченных при активации навыка уровней Решимости Чакры вожделения.<br><br><color style='color:#FFD780;'>Мусо иссин</color><br>В этом состоянии сёгун Райдэн использует в бою свой меч, а её обычные атаки, заряженные атаки и атаки в падении получают <color style='color:#FFACFF;'>инфузию Электро</color>, которая не может быть отменена какой-либо другой элементальной инфузией. Когда эти атаки попадают по противнику, сёгун Райдэн восстанавливает энергию всем окружающим членам отряда. Энергия может восстановиться таким способом только раз в 1 сек., и этот эффект может быть активирован до 5 раз во время действия навыка.<br>В этом состоянии повышается сопротивление прерыванию сёгуна Райдэн, и она получает иммунитет к урону от реакции <color style='color:#FFACFF;'>Заряжен</color>. Когда Мусо иссин активен, урон обычной атаки, заряженной атаки и атаки в падении будет считаться уроном взрыва стихии.<br><br>Эффект навыка Мусо иссин исчезает, когда сёгун Райдэн покидает бой.<br><br><color style='color:#FFD780;'>Чакра вожделения</color><br>Когда окружающие члены отряда (кроме самого сёгуна Райдэн) используют взрыв стихии, сёгун Райдэн накапливает уровни Решимости пропорционально стоимости энергии этих взрывов стихии.<br>Решимость может складываться до 60 раз.<br><br>Полученная с помощью Чакры вожделения Решимость сбрасывается через 300 сек. после того, как сёгун Райдэн покидает бой.<br><br><i>Это новая тайная техника сёгуна Райдэн. Она оставила идеал «мусо» - «забвение» - и приняла новый идеал, название которого читается так же, но значит «мечта» - теперь сёгун несёт на своих плечах мечты и стремления всех людей. И «синсэцу» может означать как «истину», так и что-то «новое» - Инадзума открывает для себя новую главу...</i>",
+                        "Name": "Secret Art: Musou Shinsetsu",
+                        "Desc": "Gathering truths unnumbered and wishes uncounted, the Raiden Shogun unleashes the Musou no Hitotachi and deals <color style='color:#FFACFF;'>AoE Electro DMG</color>, using Musou Isshin in combat for a certain duration afterward. The DMG dealt by Musou no Hitotachi and Musou Isshin's attacks will be increased based on the number of Chakra Desiderata's Resolve stacks consumed when this skill is used.<br><br><color style='color:#FFD780;'>Musou Isshin</color><br>While in this state, the Raiden Shogun will wield her tachi in battle, while her Normal, Charged, and Plunging Attacks will be infused with <color style='color:#FFACFF;'>Electro DMG</color>, which cannot be overridden. When such attacks hit opponents, she will regenerate Energy for all nearby party members. Energy can be restored this way once every 1s, and this effect can be triggered 5 times throughout this skill's duration.<br>While in this state, the Raiden Shogun's resistance to interruption is increased, and she is immune to <color style='color:#FFACFF;'>Electro-Charged</color> reaction DMG.<br>While Musou Isshin is active, the Raiden Shogun's Normal, Charged, and Plunging Attack DMG will be considered Elemental Burst DMG.<br><br>The effects of Musou Isshin will be cleared when the Raiden Shogun leaves the field.<br><br><color style='color:#FFD780;'>Chakra Desiderata</color><br>When nearby party members (excluding the Raiden Shogun herself) use their Elemental Bursts, the Raiden Shogun will build up Resolve stacks based on the Energy Cost of these Elemental Bursts.<br>The maximum number of Resolve stacks is 60.<br><br>The Resolve gained by Chakra Desiderata will be cleared 300s after the Raiden Shogun leaves the field.<br><br><i>This is the Raiden Shogun's new secret technique. Abandoning the void-like \"Musou,\" she now shoulders a new \"Musou\" — the dreams and ambitions of all. Just as \"shinsetsu,\" \"the truth,\" also means \"the new,\" so too has Inazuma entered a new chapter.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shougun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Базовый урон Мусо но хитотати",
+                                "Desc": "Musou no Hitotachi Base DMG",
                                 "ParamLevelList": [
                                     "400.8%",
                                     "430.86%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Бонус Решимости",
+                                "Desc": "Resolve Bonus",
                                 "ParamLevelList": [
-                                    "3.888%/0.726% силы атаки за каждый уровень",
-                                    "4.18%/0.781% силы атаки за каждый уровень",
-                                    "4.471%/0.835% силы атаки за каждый уровень",
-                                    "4.86%/0.908% силы атаки за каждый уровень",
-                                    "5.152%/0.962% силы атаки за каждый уровень",
-                                    "5.443%/1.017% силы атаки за каждый уровень",
-                                    "5.832%/1.089% силы атаки за каждый уровень",
-                                    "6.221%/1.162% силы атаки за каждый уровень",
-                                    "6.61%/1.235% силы атаки за каждый уровень",
-                                    "6.998%/1.307% силы атаки за каждый уровень",
-                                    "7.387%/1.38% силы атаки за каждый уровень",
-                                    "7.776%/1.452% силы атаки за каждый уровень",
-                                    "8.262%/1.543% силы атаки за каждый уровень",
-                                    "8.748%/1.634% силы атаки за каждый уровень",
-                                    "9.234%/1.725% силы атаки за каждый уровень"
+                                    "3.888% Initial/0.726% ATK DMG Per Stack",
+                                    "4.18% Initial/0.781% ATK DMG Per Stack",
+                                    "4.471% Initial/0.835% ATK DMG Per Stack",
+                                    "4.86% Initial/0.908% ATK DMG Per Stack",
+                                    "5.152% Initial/0.962% ATK DMG Per Stack",
+                                    "5.443% Initial/1.017% ATK DMG Per Stack",
+                                    "5.832% Initial/1.089% ATK DMG Per Stack",
+                                    "6.221% Initial/1.162% ATK DMG Per Stack",
+                                    "6.61% Initial/1.235% ATK DMG Per Stack",
+                                    "6.998% Initial/1.307% ATK DMG Per Stack",
+                                    "7.387% Initial/1.38% ATK DMG Per Stack",
+                                    "7.776% Initial/1.452% ATK DMG Per Stack",
+                                    "8.262% Initial/1.543% ATK DMG Per Stack",
+                                    "8.748% Initial/1.634% ATK DMG Per Stack",
+                                    "9.234% Initial/1.725% ATK DMG Per Stack"
                                 ]
                             },
                             {
-                                "Desc": "Накопление уровней Решимости",
+                                "Desc": "Resolve Stacks Gained",
                                 "ParamLevelList": [
-                                    "0.15 / ед. энергии",
-                                    "0.16 / ед. энергии",
-                                    "0.16 / ед. энергии",
-                                    "0.17 / ед. энергии",
-                                    "0.17 / ед. энергии",
-                                    "0.18 / ед. энергии",
-                                    "0.18 / ед. энергии",
-                                    "0.19 / ед. энергии",
-                                    "0.19 / ед. энергии",
-                                    "0.2 / ед. энергии",
-                                    "0.2 / ед. энергии",
-                                    "0.2 / ед. энергии",
-                                    "0.2 / ед. энергии",
-                                    "0.2 / ед. энергии",
-                                    "0.2 / ед. энергии"
+                                    "0.15 Per Energy Consumed",
+                                    "0.16 Per Energy Consumed",
+                                    "0.16 Per Energy Consumed",
+                                    "0.17 Per Energy Consumed",
+                                    "0.17 Per Energy Consumed",
+                                    "0.18 Per Energy Consumed",
+                                    "0.18 Per Energy Consumed",
+                                    "0.19 Per Energy Consumed",
+                                    "0.19 Per Energy Consumed",
+                                    "0.2 Per Energy Consumed",
+                                    "0.2 Per Energy Consumed",
+                                    "0.2 Per Energy Consumed",
+                                    "0.2 Per Energy Consumed",
+                                    "0.2 Per Energy Consumed",
+                                    "0.2 Per Energy Consumed"
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.737%",
                                     "47.788%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "43.956%",
                                     "46.953%",
@@ -420,7 +420,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "53.822%",
                                     "57.491%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "30.888%+30.976%",
                                     "32.994%+33.088%",
@@ -460,7 +460,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "73.944%",
                                     "78.985%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "61.6%+74.36%",
                                     "65.8%+79.43%",
@@ -500,27 +500,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -540,7 +540,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -560,7 +560,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Восстановление энергии Мусо иссин",
+                                "Desc": "Musou Isshin Energy Restoration",
                                 "ParamLevelList": [
                                     "1.6",
                                     "1.7",
@@ -580,47 +580,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Мусо иссин",
+                                "Desc": "Musou Isshin Duration",
                                 "ParamLevelList": [
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек.",
-                                    "7.0 сек."
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s",
+                                    "7.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "90.0",
                                     "90.0",
@@ -644,61 +644,61 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Бесчисленные мечты",
-                        "Desc": "Когда окружающие члены отряда получают элементальные сферы или частицы, <color style='color:#FFD780;'>Чакра вожделения</color> получает 2 уровня Решимости.<br>Этот эффект может возникнуть один раз в 3 сек.",
+                        "Name": "Wishes Unnumbered",
+                        "Desc": "When nearby party members gain Elemental Orbs or Particles, <color style='color:#FFD780;'>Chakra Desiderata</color> gains 2 Resolve stacks.<br>This effect can occur once every 3s.",
                         "Icon": "UI_Talent_S_Shougun_05"
                     },
                     {
-                        "Name": "Просветлённая",
-                        "Desc": "Каждый 1% свыше 100% восстановления энергии сёгуна Райдэн даёт ей следующие эффекты:<br> ·  Увеличивает восстановление энергии от <color style='color:#FFD780;'>Мусо иссин</color> на 0,6%.<br> ·  Увеличивает <color style='color:#FFACFF;'>бонус Электро урона</color> на 0,4%.",
+                        "Name": "Enlightened One",
+                        "Desc": "Each 1% above 100% Energy Recharge that the Raiden Shogun possesses grants her:<br> · 0.6% greater Energy restoration from <color style='color:#FFD780;'>Musou Isshin</color><br> · 0.4% <color style='color:#FFACFF;'>Electro DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Shougun_06"
                     },
                     {
-                        "Name": "暂缺",
-                        "Desc": "无法参与料理",
+                        "Name": "",
+                        "Desc": "",
                         "Icon": ""
                     },
                     {
-                        "Name": "Хранитель всего сущего",
-                        "Desc": "При возвышении одноручного и древкового оружия тратится на 50% меньше моры.",
+                        "Name": "All-Preserver",
+                        "Desc": "Mora expended when ascending Swords and Polearms is decreased by 50%.",
                         "Icon": "UI_Talent_S_Shougun_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Зловещая надпись",
-                        "Desc": "<color style='color:#FFD780;'>Чакра вожделения</color> набирает Решимость ещё быстрее. Когда <color style='color:#FFACFF;'>Электро</color> персонажи используют свой взрыв стихии, получаемая Решимость увеличивается на 80%. Когда персонажи других элементальных типов используют свой взрыв стихии, получаемая Решимость увеличивается на 20%.",
+                        "Name": "Ominous Inscription",
+                        "Desc": "<color style='color:#FFD780;'>Chakra Desiderata</color> will gather Resolve even faster. When <color style='color:#FFACFF;'>Electro</color> characters use their Elemental Bursts, the Resolve gained is increased by 80%. When characters of other Elemental Types use their Elemental Bursts, the Resolve gained is increased by 20%.",
                         "Icon": "UI_Talent_S_Shougun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Разрушитель стали",
-                        "Desc": "Атаки сёгуна Райдэн в состоянии Мусо иссин навыка <color style='color:#FFD780;'>Тайное искусство: Мусо синсэцу</color> и Мусо но хитотати игнорируют 60% от защиты противника.",
+                        "Name": "Steelbreaker",
+                        "Desc": "While using Musou no Hitotachi and in the Musou Isshin state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color>, the Raiden Shogun's attacks ignore 60% of opponents' DEF.",
                         "Icon": "UI_Talent_S_Shougun_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Синкагэ минувших дней",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Тайное искусство: Мусо синсэцу</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Shinkage Bygones",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shougun_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Клятва истинности",
-                        "Desc": "Когда состояние <color style='color:#FFD780;'>Мусо иссин</color> навыка <color style='color:#FFD780;'>Тайное искусство: Мусо синсэцу</color> заканчивается, все окружающие члены отряда (кроме сёгуна Райдэн) получают 30% бонус силы атаки на 10 сек.",
+                        "Name": "Pledge of Propriety",
+                        "Desc": "When the <color style='color:#FFD780;'>Musou Isshin</color> state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color> expires, all nearby party members (excluding the Raiden Shogun) gain 30% bonus ATK for 10s.",
                         "Icon": "UI_Talent_S_Shougun_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Нисхождение сёгуна",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Превосходство: Зловещее знамение</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Shogun's Descent",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Transcendence: Baleful Omen</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shougun_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Хранитель желаний",
-                        "Desc": "В состоянии <color style='color:#FFD780;'>Мусо иссин</color> навыка <color style='color:#FFD780;'>Тайное искусство: Мусо синсэцу</color> атаки сёгуна Райдэн, урон которых считается уроном взрыва стихии, при попадании уменьшают время отката взрывов стихии всех окружающих членов отряда (кроме самого сёгуна Райдэн) на 1 сек.<br>Этот эффект может активироваться только раз в 1 сек. до 5 раз за время действия состояния Мусо иссин.",
+                        "Name": "Wishbearer",
+                        "Desc": "While in the <color style='color:#FFD780;'>Musou Isshin</color> state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color>, attacks by the Raiden Shogun that are considered part of her Elemental Burst will decrease all nearby party members' (not including the Raiden Shogun herself) Elemental Burst CD by 1s when they hit opponents.<br>This effect can trigger once every 1s and can trigger a total of 5 times during Musou Isshin's duration.",
                         "Icon": "UI_Talent_S_Shougun_04"
                     }
                 ]

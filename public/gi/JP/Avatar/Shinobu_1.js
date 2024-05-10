@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 忍流飛刃斬り",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Shinobu's Shadowsword",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "48.762%",
                                     "52.731%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "44.548%",
                                     "48.174%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "59.34%",
                                     "64.17%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "76.11%",
                                     "82.305%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "55.633%+66.765%",
                                     "60.162%+72.2%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "越祓雷草の輪",
-                        "Desc": "越祓草輪を編み、一定のHPを消費して周囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>越祓草輪</color><br>フィールド上のキャラクターと共に移動する。1.5秒毎に周囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、範囲内のフィールド上キャラクターのHPを回復する。回復量は久岐忍のHP上限によって決まる。<br><br>スキル発動によるHP消費によって、久岐忍の残りHPが20%を下回ることはない。<br><br><i>腰に鳴草の輪を結び、邪祟を祓わん。</i>",
+                        "Name": "Sanctifying Ring",
+                        "Desc": "Creates a Grass Ring of Sanctification at the cost of part of her HP, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents.<br><br><color style='color:#FFD780;'>Grass Ring of Sanctification</color><br>Follows your current active character around. Deals <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents every 1.5s and restores HP for active character(s) within the ring's AoE based on Kuki Shinobu's Max HP.<br><br>The HP consumption from using this skill can only bring her to 20% HP.<br><br>\"<i>Band the Naku Weed into a loop around your waist, and it shall exorcise evil.</i>\"",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shinobu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "75.712%",
                                     "81.39%",
@@ -211,27 +211,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "越祓草輪治療量",
+                                "Desc": "Grass Ring of Sanctification Healing",
                                 "ParamLevelList": [
-                                    "3.0%HP上限+288.89081",
-                                    "3.225%HP上限+317.78391",
-                                    "3.45%HP上限+349.08475",
-                                    "3.75%HP上限+382.79337",
-                                    "3.975%HP上限+418.90976",
-                                    "4.2%HP上限+457.43387",
-                                    "4.5%HP上限+498.36575",
-                                    "4.8%HP上限+541.70538",
-                                    "5.1%HP上限+587.45282",
-                                    "5.4%HP上限+635.60797",
-                                    "5.7%HP上限+686.1709",
-                                    "6.0%HP上限+739.14154",
-                                    "6.375%HP上限+794.52002",
-                                    "6.75%HP上限+852.30621",
-                                    "7.125%HP上限+912.50012"
+                                    "3.0% Max HP+288.89081",
+                                    "3.225% Max HP+317.78391",
+                                    "3.45% Max HP+349.08475",
+                                    "3.75% Max HP+382.79337",
+                                    "3.975% Max HP+418.90976",
+                                    "4.2% Max HP+457.43387",
+                                    "4.5% Max HP+498.36575",
+                                    "4.8% Max HP+541.70538",
+                                    "5.1% Max HP+587.45282",
+                                    "5.4% Max HP+635.60797",
+                                    "5.7% Max HP+686.1709",
+                                    "6.0% Max HP+739.14154",
+                                    "6.375% Max HP+794.52002",
+                                    "6.75% Max HP+852.30621",
+                                    "7.125% Max HP+912.50012"
                                 ]
                             },
                             {
-                                "Desc": "越祓草輪ダメージ",
+                                "Desc": "Grass Ring of Sanctification DMG",
                                 "ParamLevelList": [
                                     "25.24%",
                                     "27.133%",
@@ -251,156 +251,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "スキル消費",
+                                "Desc": "Activation Cost",
                                 "ParamLevelList": [
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP"
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "御詠鳴神刈山祭",
-                        "Desc": "退邪の刃を地面に突き刺し、邪悪なるものを祓う結界を前方に張って、その中にいる敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を継続的に与える。ダメージ量は久岐忍のHP上限によって決まる。<br>発動時、久岐忍のHPが50%以下の際、結界の継続時間が延びる。<br><br><i>元々は雑草を刈り、来年の豊作を祈るための祈祷術である。忍は巫女をやめた後も、この術を忘れなかった。</i>",
+                        "Name": "Gyoei Narukami Kariyama Rite",
+                        "Desc": "Stabs an evil-excoriating blade into the ground, creating a field that cleanses the area of all that is foul, dealing continuous <color style='color:#FFACFF;'>Electro DMG</color> to opponents within its AoE based on Shinobu's Max HP.<br>If Shinobu's HP is less than or equal to 50% when this skill is used, the field will last longer.<br><br><i>This was originally a technique used in weeding and in ritual prayers for the yearly harvest, but Shinobu has not forgotten it, though her career as a shrine maiden may have ended.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shinobu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1回のダメージ",
+                                "Desc": "Single Instance DMG",
                                 "ParamLevelList": [
-                                    "3.605%HP上限",
-                                    "3.875%HP上限",
-                                    "4.145%HP上限",
-                                    "4.506%HP上限",
-                                    "4.776%HP上限",
-                                    "5.047%HP上限",
-                                    "5.407%HP上限",
-                                    "5.768%HP上限",
-                                    "6.128%HP上限",
-                                    "6.489%HP上限",
-                                    "6.849%HP上限",
-                                    "7.21%HP上限",
-                                    "7.66%HP上限",
-                                    "8.111%HP上限",
-                                    "8.561%HP上限"
+                                    "3.605% Max HP",
+                                    "3.875% Max HP",
+                                    "4.145% Max HP",
+                                    "4.506% Max HP",
+                                    "4.776% Max HP",
+                                    "5.047% Max HP",
+                                    "5.407% Max HP",
+                                    "5.768% Max HP",
+                                    "6.128% Max HP",
+                                    "6.489% Max HP",
+                                    "6.849% Max HP",
+                                    "7.21% Max HP",
+                                    "7.66% Max HP",
+                                    "8.111% Max HP",
+                                    "8.561% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "合計ダメージ",
+                                "Desc": "Total DMG",
                                 "ParamLevelList": [
-                                    "25.234%/43.258%HP上限",
-                                    "27.126%/46.502%HP上限",
-                                    "29.019%/49.746%HP上限",
-                                    "31.542%/54.072%HP上限",
-                                    "33.435%/57.316%HP上限",
-                                    "35.327%/60.561%HP上限",
-                                    "37.85%/64.886%HP上限",
-                                    "40.374%/69.212%HP上限",
-                                    "42.897%/73.538%HP上限",
-                                    "45.421%/77.864%HP上限",
-                                    "47.944%/82.189%HP上限",
-                                    "50.467%/86.515%HP上限",
-                                    "53.621%/91.922%HP上限",
-                                    "56.776%/97.33%HP上限",
-                                    "59.93%/102.737%HP上限"
+                                    "25.234%/43.258% Max HP",
+                                    "27.126%/46.502% Max HP",
+                                    "29.019%/49.746% Max HP",
+                                    "31.542%/54.072% Max HP",
+                                    "33.435%/57.316% Max HP",
+                                    "35.327%/60.561% Max HP",
+                                    "37.85%/64.886% Max HP",
+                                    "40.374%/69.212% Max HP",
+                                    "42.897%/73.538% Max HP",
+                                    "45.421%/77.864% Max HP",
+                                    "47.944%/82.189% Max HP",
+                                    "50.467%/86.515% Max HP",
+                                    "53.621%/91.922% Max HP",
+                                    "56.776%/97.33% Max HP",
+                                    "59.93%/102.737% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒",
-                                    "2.0秒/3.5秒"
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "檻を破る志",
-                        "Desc": "久岐忍のHPが50%以下の時、与える治療効果+15%。",
+                        "Name": "Breaking Free",
+                        "Desc": "When Shinobu's HP is not higher than 50%, her Healing Bonus is increased by 15%.",
                         "Icon": "UI_Talent_S_Shinobu_05"
                     },
                     {
-                        "Name": "安心の処",
-                        "Desc": "久岐忍の元素熟知を基準に、<color style='color:#FFD780;'>越祓雷草の輪</color>は以下の強化を得る。<br> · アップする治療量：元素熟知の75%。<br> · アップするダメージ量：元素熟知の25%。",
+                        "Name": "Heart's Repose",
+                        "Desc": "<color style='color:#FFD780;'>Sanctifying Ring</color>'s abilities will be boosted based on Shinobu's Elemental Mastery:<br> · Healing amount will be increased by 75% of Elemental Mastery.<br> · DMG dealt is increased by 25% of Elemental Mastery.",
                         "Icon": "UI_Talent_S_Shinobu_06"
                     },
                     {
-                        "Name": "永き刻の祈り",
-                        "Desc": "稲妻で20時間かかる探索任務を完了した時、獲得する報酬+25%。",
+                        "Name": "Protracted Prayers",
+                        "Desc": "Gains 25% more rewards when dispatched on an Inazuma Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Shinobu_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "捨て去りし憐憫の心",
-                        "Desc": "<color style='color:#FFD780;'>御詠鳴神刈山祭</color>の影響範囲+50%。",
+                        "Name": "To Cloister Compassion",
+                        "Desc": "<color style='color:#FFD780;'>Gyoei Narukami Kariyama Rite</color>'s AoE is increased by 50%.",
                         "Icon": "UI_Talent_S_Shinobu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "捨て去りし僥倖の心",
-                        "Desc": "<color style='color:#FFD780;'>越祓草輪</color>の継続時間+3秒。",
+                        "Name": "To Forsake Fortune",
+                        "Desc": "<color style='color:#FFD780;'>Grass Ring of Sanctification</color>'s duration is increased by 3s.",
                         "Icon": "UI_Talent_S_Shinobu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "捨て去りし苦痛の心",
-                        "Desc": "<color style='color:#FFD780;'>越祓雷草の輪</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "To Sequester Sorrow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sanctifying Ring</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shinobu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "捨て去りし閉鎖の心",
-                        "Desc": "久岐忍自身の<color style='color:#FFD780;'>越祓草輪</color>を受けたキャラクターの通常攻撃、重撃、落下攻撃が敵に命中すると、雷草が敵の位置に落ち、久岐忍のHP上限の9.7%を基準に<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br>5秒毎に1回のみ発動可能。",
+                        "Name": "To Sever Sealing",
+                        "Desc": "When the Normal, Charged, or Plunging Attacks of the character affected by Shinobu's <color style='color:#FFD780;'>Grass Ring of Sanctification</color> hit opponents, a Thundergrass Mark will land on the opponent's position and deal <color style='color:#FFACFF;'>AoE Electro DMG</color> based on 9.7% of Shinobu's Max HP.<br>This effect can occur once every 5s.",
                         "Icon": "UI_Talent_S_Shinobu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "捨て去りし阿諛の心",
-                        "Desc": "<color style='color:#FFD780;'>御詠鳴神刈山祭</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "To Cease Courtesies",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Gyoei Narukami Kariyama Rite</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shinobu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "捨て去りし軟弱な心",
-                        "Desc": "久岐忍が戦闘不能に至るダメージを受けた時、このダメージで戦闘不能にならない。この効果は久岐忍のHPが1の時に自動で発動され、60秒毎に1回のみ発動できる。<br>また、久岐忍のHPが25%以下になると15秒間、自身の元素熟知+150、60秒毎に1回のみ発動できる。",
+                        "Name": "To Ward Weakness",
+                        "Desc": "When Kuki Shinobu takes lethal DMG, this instance of DMG will not take her down. This effect will automatically trigger when her HP reaches 1 and will trigger once every 60s.<br>When Shinobu's HP drops below 25%, she will gain 150 Elemental Mastery for 15s. This effect will trigger once every 60s.",
                         "Icon": "UI_Talent_S_Shinobu_04"
                     }
                 ]

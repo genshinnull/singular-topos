@@ -4,438 +4,438 @@ var _AvatarFetterConfig_ = {
     "41": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "В Тейвате все заняты своим делом: торговцы меняют товар, рыцари патрулируют города, а фермеры возделывают землю. Но если кто-то спросит Мону, загадочного и горделивого астролога, чем она занята, то она ответит, что отрабатывает долг, который называется «жизнь». Но она будет всеми силами отрицать свою «бедность», оправдывая её так: «Чересчур роскошный блеск может скрывать простые истины. Чересчур вкусная еда может скрывать её истинную ценность. Нужно жить простой жизнью, тогда можно увидеть истины этого мира». Таким образом, скромный образ жизни открывает видение истины... По мнению Моны. В Тейвате все заняты своим делом, и даже таинственный астролог не отличается от них. Ох, наверное, только барды круглыми днями валяют дурака.",
+                "Title": "Character Details",
+                "Content": "Teyvat is a place where people of all sorts go about their business. Merchants move products, knights patrol, and farmers till the land.<br>But if one were to ask Mona — the enigmatic and prideful astrologist — what she busies herself with, she will reply by saying that she is servicing a debt known as \"life.\"<br>She will, however, vigorously deny being \"poor,\" giving the following explanation:<br>\"Beautiful veneers may obscure simple truths.<br>Exquisite food may mask its nutritional value.<br>One lives simply, all the better to expose this world's truths.\"<br>A frugal lifestyle, therefore, is a form of training to access the truth... Or so Mona will insist.<br>Teyvat is a place where people of all sorts go about their business, and even an enigmatic astrologist must look to hers.<br>—That said, it seems like bards might be the exception to this rule.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Недавно учительница Моны, пожилой, но искусный астролог, поручила ей одно важное задание. В Мондштадте жил её закадычный враг, и Моне нужно было забрать у наследника этого человека секретный сундучок. «Если ты посмеешь подсмотреть, что там внутри... Тебе несдобровать». Такое вот напутствие перед выходом получила Мона. К удивлению Моны наследником тем оказался не кто иной, как Рыцарь Искорка Кли. Сундучок тот был на месте, но после шаловливых ручек Кли и серии «происшествий»... Мона, сама того не желая, разгадала тайну сундучка. «Всё, мне конец. Внутри дневник её юных лет. Если я так и вернусь, старуха меня прикончит». Моне ничего не оставалось, как поселиться в Мондштадте и начать бедную, но насыщенную жизнь.",
+                "Title": "Character Story 1",
+                "Content": "Recently, Mona's teacher, an old but highly skilled female astrologist, has entrusted a very important task to her.<br>Her teacher has an erstwhile rival-friend in Mondstadt, and she wanted Mona to retrieve a highly confidential box from that person's successor.<br>\"If you dare look inside that box... Well, you'll see.\"<br>That was the warning Mona received before departing.<br>To Mona's surprise, this successor was none other than the Spark Knight, Klee.<br>The box was still extant, but due to Klee's actions and a series of accidents... Mona unwittingly unraveled the enigma behind the box.<br>\"I—I'm done for. The thing inside this was the dark history of her youth... she will kill me if I go back like this...\"<br>Mona was thus forced to stay in Mondstadt, beginning a bitterly frugal but bountifully fulfilling existence.",
                 "Tips": [
-                    "Уровень дружбы 2",
-                    "Завершите главу «Что говорят звёзды этого мира»"
+                    "Unlocks at Friendship Lv. 2",
+                    "Complete \"Beyond This World's Stars\""
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "В астрологии Мона использует гидромантию. Однажды она пояснила лежащий в её основе принцип: «В звёздном небе очерчена судьба каждого, и хоть отражение на воде лишь иллюзия, через него тем не менее открывается истина». Хоть этот принцип не понимал никто, убедительность Моны заставляла в него поверить. Пусть даже иногда и без особого желания... Её предсказания крайне точны, а результаты гадания всегда подаются безо лжи и утайки. «Ваш сын говорит, что отличился. Это неправда». «У вас с ним нет шансов. Скоро он от вас уйдёт». Людям показывается голая правда, какой бы неприглядной или пугающей она ни была. Мона никому не делает исключений, и поэтому может казаться, что человеческие чувства ей чужды. Но изредка, глубокой и ясной ночью её можно увидеть на высоком склоне горы. Мона любуется ночным небом. Звёзды так близко, что кажется, до них можно дотянуться рукой. Она тихонько напевает никому не известную мелодию, а лицо её лучится нежностью.",
+                "Title": "Character Story 2",
+                "Content": "Mona's astrology utilizes hydromancy, and she once explained the underlying principles thusly:<br>\"It is people's fate that shines in the night sky, and though its reflection in water is but an illusion, it reveals the truth nonetheless.\"<br>No one else can quite comprehend this principle, but Mona's ability convinces people to believe in it anyway.<br>Albeit, sometimes grudgingly...<br>Her astrological readings are exceptionally precise, and she will neither lie nor hold anything back when revealing the results of her readings.<br>\"Your son says that he's made it. That's a lie.\"<br>\"You've got no chance with him. In fact, he will soon leave you.\"<br>The cold, hard truth is laid bare before people' eyes, complete with all the grisly details that they would rather remained buried.<br>Mona will make no exceptions to this, and as such she can seem completely lacking in human emotion.<br>But sometimes, on a clear night, she can be seen on a high mountain slope.<br>There, Mona gazes up at the stars in the sky — so close, she feels, that she could almost reach out and touch them — with gentle eyes, humming an unknown tune to herself.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "Не имея источника средств на исследовательские работы, астролог Мона постоянно прозябает у черты бедности. Однажды, чтобы сэкономить на еде, она целый месяц питалась одними грибами. Если бы не случайная материальная помощь, ей пришлось бы ещё хуже. Вообще-то у Моны есть кое-какие сбережения. Даже если она останется без дохода, то всё равно сможет ограничить траты на съестное. Но куда деваются остальные мора? Если вы заглянете в её исследовательский кабинет, то поймёте, что все эти астрологические приборы и материалы сами по себе там не появились. На самом деле, ценность их велика - книги из Ли Юэ, астролябия из Сумеру... Чего только стоит одна доставка! Вот и неудивительно, что Мона живёт в отчаянной нищете. Чтобы заработать на пропитание, она согласилась вести колонку в «Паровой птице». Гонорары за неё стали крупнейшим стабильным источником прибытка Моны. Казалось бы, теперь Мона могла с нищетой попрощаться. Но разве жаждущий знаний астролог остановится на достигнутом? Получив гонорар, Мона тут же тратит его на астрологические материалы, и ей вновь приходится возвращаться к нищете. Повторяется это каждый месяц. Мона переживает из-за моры и по сей день.",
+                "Title": "Character Story 3",
+                "Content": "Having never studied the art of finance, the astrologist Mona is always hovering around the poverty line.<br>In order to save on food expenses, she once ate mushrooms for an entire month straight. If not for some relief funds coming from time to time, she would have had trouble eking out a living.<br>Mona does in fact have some money set aside. Even though she must eventually run dry without an income, she can slow the bleeding by scrimping in the food department.<br>So where does the rest of the Mora go? Well, if you've ever had a look inside her lab, then know that the big pile of astrology-related apparatus and tools in there didn't come out of thin air.<br>In fact, all of them come with a hefty price tag — books from Liyue, an astrolabe from Sumeru... The shipping fees alone are impressive.<br>That Mona should be in abject poverty comes, therefore, as no surprise.<br>In order to support herself, Mona eventually took up a commercial contract — her contributions to a column about constellations in The Steambird have become her most stable income source.<br>Now having a monthly income, Mona could have left her life of poverty. But how could an astrologist's pursuit of knowledge end here?<br>Whenever she gets paid, Mona will immediately shell out on more astrology-related resources, returning to a state of destitution once more.<br>This process plays out every month.<br>Today, too, is another day Mona worries over Mora.",
                 "Tips": [
-                    "Уровень дружбы 4"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "История персонажа 4",
-                "Content": "Иногда Мона встречается с Кли и Альбедо, чтобы, главным образом, бесплатно с ними пообедать, а ещё обменяться последними достижениями в своей области с Альбедо. Двоим исследователям мировых принципов и ученикам известных мастеров в порядке вещей равняться друг на друга. Мона всеми силами старается защищать образ своей учительницы в глазах Альбедо. В то же время в её привычку вошло над «этой старухой» язвить. «Ты говоришь, что являешься преемницей замечательной школы, но также заявляешь, что твоя наставница - старая дурында. И вот какой из этих характеристик мне верить?» Альбедо не мог удержаться, чтобы не задать этот вопрос. Но Мона и в самом деле никогда особо над ним не размышляла. Подперев подбородок ладонью, она задумалась. «Хм, наставница передала мне выдающиеся знания, но мне она не ровня. Известна ли ей стоимость яиц, сливочного масла или пшена? В этом отношении я давно её превзошла».",
+                "Title": "Character Story 4",
+                "Content": "Mona will sometimes meet up with Klee and Albedo, her primary reason being to get a free meal.<br>Secondary to that is to exchange pointers with Albedo.<br>Since they are both people who seek to unveil the principles of the world, and both are accomplished students of famed masters, aligning themselves with one another and working together is perfectly normal.<br>Mona staunchly defends her teacher's image in front of Albedo.<br>However, she also often complains about \"that old hag.\"<br>\"You speak of your illustrious lineage, yet you also refer to your master as a 'hag' and a 'stubborn dimwit.' Which of these descriptions is accurate?\"<br>Albedo could not help but ask this question — and when he did, Mona promptly realized that she had never given it much thought herself.<br>Stroking her chin, she pondered this paradox deeply for a moment, before responding:<br>\"Hmph. The techniques passed down to me are exceptional, of course, but my teacher is not my equal.<br>Does she know the market rates for eggs, butter, or wheat? In this regard, I have already far surpassed her.\"",
                 "Tips": [
-                    "Уровень дружбы 5",
-                    "Завершите главу «Что говорят звёзды этого мира»"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Beyond This World's Stars\""
                 ]
             },
             {
-                "Title": "История персонажа 5",
-                "Content": "Будучи подмастерьем, Мона обнаружила, что тонкие абстрактные принципы, доносимые до неё наставницей, поясняли закономерности существования и действия абсолютно всего. Этим закономерностям подчинялись человеческие сердца, и при достаточных способностях к подсчётам можно было разгадать тайны бесконечно сложного мира. Раньше Мона так и считала. Но когда ей пришлось зарабатывать на жизнь самой, и дни заполнил серый быт, её стали одолевать сомнения. В достатке жили далеко не все. Некоторые день ото дня голодали и ходили в обносках, мало чем отличаясь от попрошаек. Таким и был искатель приключений, разделивший свою еду с Моной, когда та, понукаемая голодом, искала грибы и ягоды. «Здесь, вдали от дома, мы должны друг другу помогать». Об этом в так называемых принципах мироздания не говорилось ни слова. Ей довелось повстречать ещё много подобного: честность вора, милосердие разбойника, отвагу труса, доброту злодея... Она начала сомневаться, но, наконец, почувствовала под ногами твёрдую землю. Оставшись наедине со своими мыслями под звёздным небом, она поняла, сколько в её исследовании было упущено. Возможно, на исследование законов вселенной уйдёт оставшаяся часть её жизни.",
+                "Title": "Character Story 5",
+                "Content": "During her apprenticeship, Mona found that the subtle abstractions of her master's teachings could explain the laws that governed the existence of all things.<br>Human hearts were guided by these laws, and if one had great enough powers of calculation, all the mysteries of the world could be understood.<br>Mona once believed this to be true.<br>But when she had to strike out on her own and live day-to-day, she found herself doubting.<br>Not everyone lived wealthy and comfortable lives. Some neither had food nor warm clothes, living no differently from beggars.<br>And it was just such an adventurer who, when meeting Mona while she was out looking for fruits and vegetables to fill her stomach, shared half their food with her.<br>\"Out here, we've gotta have each other's backs.\"<br>This was not something inscribed on these so-called principles of the world. And many other such things she encountered on her journey — the honesty of a thief, a robber's change of heart, a coward's courage, the good deeds of a wicked person...<br>Mona began to have some doubts, but she also felt like she finally had her feet on solid ground.<br>When she was again alone with her thoughts under the stars, she marveled that her research had been so full of holes.<br>Perhaps she would have to continue researching the world's principles for the rest of her life.",
                 "Tips": [
-                    "Уровень дружбы 6"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "«Беседы об астрологии»",
-                "Content": "Основная газета Кур-де-Фонтейна «Паровая птица» пестрится разнообразными рубриками, доносящими до читателя последние новости и сплетни со всех семи королевств. Колонка, которую ведёт Мона, называется «Беседы об астрологии» и предназначена для любителей и профессионалов астрологии. Возможность эта подвернулась ей совершенно случайно. Во время кругосветного путешествия бывший автор колонки услышал об одном странном астрологе, и, будучи человеком увлечённым, не мог не попытаться его отыскать. Их переписка произвела на него неизгладимое впечатление. Так уж совпало, что он как раз собирался отойти от дел, и, видя, что с морой у Моны туго, порекомендовал её главному редактору. С выходом первого материала Моны, «Основ астрологии», некогда лёгкий и увлекательный стиль колонки круто изменился. Теперь каждое издание было посвящено движению светил и другим не менее загадочным предметам. Колонка изобиловала цитатами, толкованиями и даже набросками звёздных карт. Главред, было, переживал, что такой академичный подход старая аудитория может не принять, пока в газету не стали поступать горы писем примерно следующего содержания: «Это просто великолепно! Много чего мне не понятно, но читать очень интересно. Отныне я верный поклонник Астрологиста Моны Мегистус!» Когда главный редактор заверил, что её статьи будут печататься и дальше, Мона с облегчением вздохнула. Первый гонорар Мона решила отметить покупкой звёздного глобуса, на который давно положила глаз.",
+                "Title": "All Things Astrological",
+                "Content": "The Court of Fontaine's mainline newspaper, The Steambird, has many a featured section that contains all sorts of news and gossip drawn from every corner of the seven nations.<br>The section Mona contributes to is known as \"All Things Astrological,\" and it is a column specifically targeted at hobbyists and professionals. That she had this opportunity at all was pure chance.<br>When the previous contributing author was traveling the world, he heard tell of a strange astrologist, and his hobbyist's curiosity compelled him to seek her out.<br>Their correspondence left him deeply impressed.<br>As it happened, he was also looking to retire, and seeing that Mona was strapped for Mora, reached out to help her by recommending her to the editor-in-chief of The Steambird.<br>When Mona released her first column, \"An Introduction to Astrology,\" the column, heretofore known for being easy reading, experienced a massive shift in tone.<br>Most of each issue was dedicated to discussing the movement of celestial bodies and other difficult (and obscure) topics. Academic quotations, dense footnotes and even the occasional hand-drawn star maps abounded in these writings.<br>The editor-in-chief could not help but feel worried that this approach was too academic. Would it find acceptance with long-time readers? As it turned out, there was no need to fret. The publishing house received a great many letters that read something like this:<br>\"Wow, this is amazing. I don't really get it, but this is super interesting. Consider me a fan of Astrologist Mona Megistus.\"<br>After getting approval to continue submitting manuscripts, Mona could finally heave a sigh of relief.<br>Now, how best to celebrate... Ah yes. Perhaps she should use her first paycheck to purchase that latest-edition celestial globe she'd had her eye on for a while now...",
                 "Tips": [
-                    "Уровень дружбы 4"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Глаз Бога",
-                "Content": "Для Моны признание небес - Глаз Бога - особого значения не имеет. Не то чтобы управляющей силой стихии артефакт был совсем бесполезен... Как ни крути, силой обладать хорошо, но на фоне «высшей мудрости» понятие «грубой силы» беспомощно меркнет. Богам тоже приходится подчиняться законам вселенной, и Мона лишь ищет сокрытую в глубине безбрежного звёздного неба мировую истину. К Глазу Бога, считавшемуся признанием богов и источником могущества, Мона никакого благоговения не испытывала. Хоть он в руках её никакого применения не находил, она очень им дорожила. Подаренный наставницей, он должен был помогать Моне в обучении, и был единственным свидетельством тех времён, когда она была её ученицей. Мона хранит эти далёкие воспоминания с особым тщанием. Она носит это средство обучения с собой повсюду, как и любая другая девушка носила бы свои украшения. Но ровно до тех пор, пока в него не снизошёл её собственный Глаз Бога...",
+                "Title": "Vision",
+                "Content": "To Mona, that her Vision was sent to her from the gods doesn't mean a great deal.<br>This is not to say that possessing an external focus for elemental power is not useful.<br>Having power is always a good thing, but when compared to lofty \"truth,\" \"martial prowess\" is such a pathetically small concept.<br>The gods, too, are bound by the rules of this world. Mona seeks the final truth of the world, hidden amidst the sea of stars.<br>As such, she does not have any reverence for her Vision, which the people of this world consider to be a sign of divine favor and the source of all power.<br>Nonetheless, this item that serves no practical use in her hands is something that she treasures greatly.<br>It was gifted to her by her teacher as a teaching aid, and it is the only evidence of their time together as master and pupil.<br>She preserves these distant memories with great care. This exquisitely-made teaching aid thus accompanied her everywhere, like an accessory worn by any other maiden.<br>Until one day, when a Vision of her very own would quietly indwell this old teaching aid...",
                 "Tips": [
-                    "Уровень дружбы 6"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Привет...",
-                "Content": "Меня зовут Астрологист Мона Мегистус и это означает «великий астролог Мона». Если тебе нужны предсказания, то запомнить моё имя - это базовая вежливость... И надо произнести его с первой попытки!",
+                "Title": "Hello",
+                "Content": "I am Astrologist Mona Megistus, meaning \"The Great Astrologist Mona.\" If it is divination you seek from me, then I ask you respect my name by learning it wholly, here and now.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Гадание",
-                "Content": "Суть гадания - верно предсказать уже установленную судьбу. Приукрашивание ведёт лишь к недопониманию.",
+                "Title": "Chat: Astrology",
+                "Content": "Divination is about precisely foretelling one's written destiny. Over-embellishing that fate only leads to misconception.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Жизнь",
-                "Content": "Астролог должен избавиться от мирских желаний. Только ведя простую жизнь, можно постичь суть мира.",
+                "Title": "Chat: Life",
+                "Content": "Astrologers must rid themselves of material desires. Only by ridding oneself of clutter can one see the true world around them.",
                 "Tips": []
             },
             {
-                "Title": "Поболтаем: Судьба",
-                "Content": "Судьбу нельзя изменить, ей нельзя противиться, её можно только принять. Поэтому она называется судьбой.",
+                "Title": "Chat: Fate",
+                "Content": "Fate is called as such, for it cannot be changed, nor can it be reversed. It can only but be accepted.",
                 "Tips": []
             },
             {
-                "Title": "Когда идёт дождь...",
-                "Content": "Какой сильный дождь... Не только звёзд не видно, но и вода вся рябью покрылась.",
+                "Title": "When It Rains",
+                "Content": "With rain this heavy, not only are the stars clouded, so too is my scryglass hazy.",
                 "Tips": []
             },
             {
-                "Title": "Когда гремит гром...",
-                "Content": "С какого звёздного неба падают эти молнии?",
+                "Title": "When Thunder Strikes",
+                "Content": "Which of the starry skies do these thunderbolts fall from?",
                 "Tips": []
             },
             {
-                "Title": "Когда идёт снег...",
-                "Content": "Чистая вода из растаявшего снега лучше всего подходит для гидромантии.",
+                "Title": "When It Snows",
+                "Content": "The pure waters of melted snow are optimal for hydromancy.",
                 "Tips": []
             },
             {
-                "Title": "Когда светит солнце...",
-                "Content": "Не нужно быть астрологом, чтобы понять, что погода хорошая.",
+                "Title": "When the Sun Is Out",
+                "Content": "One need not scry to know today's weather will be good.",
                 "Tips": []
             },
             {
-                "Title": "Доброе утро...",
-                "Content": "Ты {M#пришёл}{F#пришла} не вовремя, утренняя звезда только что пропала... Завтракать? Я уже позавтракала.",
+                "Title": "Good Morning",
+                "Content": "Your arrival is untimely. The morning star has just waned... Breakfast? No, I—I've already eaten.",
                 "Tips": []
             },
             {
-                "Title": "Добрый день...",
-                "Content": "Уже полдень, пора обедать. А? Я... я только салат поем. Вести простую жизнь - один из обетов астролога!",
+                "Title": "Good Afternoon",
+                "Content": "Noon is upon us, we should eat. Hm? I... I will have a salad, for simplicity is the way of the astrologer.",
                 "Tips": []
             },
             {
-                "Title": "Добрый вечер...",
-                "Content": "Наступает ночь, скоро можно будет приступать к гаданию... Так, а вчерашнюю колонку я дописала или нет...",
+                "Title": "Good Evening",
+                "Content": "Nightfall has arrived. I will soon be able to begin my divination. Ah... Did I finish writing my astrology column last night...?",
                 "Tips": []
             },
             {
-                "Title": "Спокойной ночи...",
-                "Content": "Уже так поздно, а я так и не написала колонку в завтрашнюю газету... Что? Спать идёшь? Эх... Тоже спать хочу...",
+                "Title": "Good Night",
+                "Content": "It's already so late, and I'm no further along on finishing tomorrow's astrology column. What? You're off to sleep? *sigh* I wish I could sleep now too...",
                 "Tips": []
             },
             {
-                "Title": "О Моне...",
-                "Content": "Работа астролога - показывать людям, что судьба для них приготовила. Этим я и занимаюсь. Но некоторые люди не желают принимать правду.",
+                "Title": "About Mona",
+                "Content": "The work of the astrologer is to show people what fate has in store for them, and that's exactly what I do. There will always be those, however, who are unable to accept what they are told.",
                 "Tips": []
             },
             {
-                "Title": "О нас: Работа",
-                "Content": "Почему я веду колонку в газете, а не зарабатываю деньги гаданием? Я никогда не использовала гидромантию ради моры - не для этого я её изучала.",
+                "Title": "About Us: Work",
+                "Content": "Why do I write reports rather than using my divination to earn Mora? I would never use hydromancy for the sake of Mora, nor did I learn hydromancy for that purpose.",
                 "Tips": []
             },
             {
-                "Title": "О нас: Моё предназначение",
-                "Content": "Не знаю. Астролог может предсказать свою судьбу только в случае крайней необходимости. Старуха говорила, что это может привести к противоречию в судьбе. Очень опасно.",
+                "Title": "About Us: My Fate",
+                "Content": "I don't know. Unless left with no other choice, astrologers do not foretell their own fate. The elders of my art warned against it, for it can turn fate in on itself, which is incredibly dangerous.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "О нас: Твоё предназначение",
-                "Content": "Ты не из этого мира, поэтому я не могу предсказать твою судьбу. Но я знаю, что тебе предстоит ещё долгий путь.",
+                "Title": "About Us: Your Fate",
+                "Content": "As you are not from this world, I am unable to give you a prediction. All I can tell you is that your journey is far from over.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Глаз Бога: Отрицание",
-                "Content": "Когда я получила Глаз Бога, та старуха фальшиво так мне сказала: «Пусть вечно твоё сердце стремится к истине». В итоге эта штука оказалась абсолютно бесполезна для гидромантии, только водой меня окатило.",
+                "Title": "About the Vision: Disdain",
+                "Content": "When I first received my Vision, the elderly woman that gave it to me, she put on this air and said \"May your heart of truth be with you.\" And yet this thing does nothing for my hydromancy, all it does is get me wet.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Глаз Бога: Цена",
-                "Content": "Хотя в качестве брошки этот Глаз Бога вполне ничего. В конце концов, хоть раз эта жадная старуха дала мне что-то для учёбы.",
+                "Title": "About the Vision: Value",
+                "Content": "That said, a Vision doesn't hurt to have as a little accessory. It is, after all, the one useful study tool that miserly old lady ever gave me, in a rare act of generosity.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Давай поделимся...",
-                "Content": "Ты слышал{F#а} о созвездиях? Астрологи считают, что в них отражаются судьбы тех, у кого есть Глаз Бога. Прошлое, настоящее, будущее - всё в них показано.",
+                "Title": "Something to Share",
+                "Content": "Do you know about constellations? Astrologers believe that the patterns of the stars map out the destiny of Vision bearers — past, present, and future, everything is written in the stars.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Интересные вещи...",
-                "Content": "А этот твой спутник, она откуда? Как я ни старалась, так и не нашла следов её судьбы. ...А?! Ты тоже не знаешь?",
+                "Title": "Interesting Things",
+                "Content": "This... travel companion of yours — do you know anything of her origins? No matter what, I cannot seem to discern a single shred of information regarding this floating fairy's fate.<br>...Oh? So you don't know where she comes from, either?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Джинн...",
-                "Content": "Действующий магистр Ордо Фавониус? Она ещё слишком молода для той ответственности, что предначертана ей её созвездием, Благородной Львицей. Лев рано покинул прайд, но она ещё растёт и рано или поздно унаследует честь прайда.",
+                "Title": "About Jean",
+                "Content": "You mean the Acting Grand Master of the Knights of Favonius? Her constellation is Leo Minor, which represents strength and responsibility shouldered too young... Though the lioness has been separated from her pride for a long time, she grows from strength to strength, and the day will come when she is ready to return as its glorious leader.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Об Альбедо...",
-                "Content": "Альбедо? Ах... я так ему завидую. Как это прекрасно: не заботиться ни о чём, кроме своих исследований. Если бы у старухи с головой было чуть получше, то я бы тоже смогла так жить...",
+                "Title": "About Albedo",
+                "Content": "Albedo? Ah... I envy his ability to solely focus on his research without getting bogged down in mundane worldly affairs. What a wonderful life! If that batty old lady hadn't had one too many screws loose, perhaps that's the life I'd be living by now myself...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Кли...",
-                "Content": "Ты о дочке Алисы? Она живёт в Ордо Фавониус и за ней приглядывает Альбедо... Как бы сказать... Созвездие Четырёхлистного Клевера не зря символизирует удачу. Я ей даже завидую... Хотя, если бы я была такой удачливой, то и старуху бы я, скорее всего, не встретила...",
+                "Title": "About Klee",
+                "Content": "Ah yes, Alice's daughter. She's in the custody of the Knights of Favonius, and Albedo looks after her too. She's blessed to have Trifolium as her constellation, which represents good luck. I'm slightly envious... *smirk*<br>Although, if I'd been blessed with good luck, I suppose I never would have had the great honor of running into that old woman, would I...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Дилюке...",
-                "Content": "Дилюк Рагнвиндр. Его созвездие, Мудрая Сова, символизирует бдительность в ночи. Как одинокий страж в дозоре, он жаждет яркую зарю, но предназначен тьме. Погоди-ка, или сова означает богатство?",
+                "Title": "About Diluc",
+                "Content": "Diluc Ragnvindr. His constellation, Noctua, represents vigilance in the darkness of night... A lone guardian keeping watch, longing for the splendor of dawn, yet destined to solitude in the dark days preceding its arrival.<br>...Or, wait, maybe Noctua's the one tied to wealth...?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Кэйе...",
-                "Content": "Кэйа Альберих? Созвездие Павлиньего Пера - символ величия, но прекрасная занавесь скрывает страшную правду. Он думает, что порвал с прошлым, но когда судьба нагонит его, ему придётся сделать выбор.",
+                "Title": "About Kaeya",
+                "Content": "Kaeya Alberich? He's a Pavo Ocellus. Destined for greatness and grandeur... and to hide ugly realities behind a layer of charm and elegance. He believes he has made a clean break with his past, but one day fate will catch up with him. When it does, he will have a major decision to make.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Лизе...",
-                "Content": "Песочные Часы. Символ знания, времени и равноценного обмена. С каждой песчинкой время - можно даже сказать, жизнь - безвозвратно уходит. Остановить течение песка можно только положив часы на бок. Хмм... Короче, надо стать ленивым.",
+                "Title": "About Lisa",
+                "Content": "A Tempus Fugit... The constellation derives its name from the hourglass, and stands for knowledge and time — or rather, the trade-off between them. As each grain of sand falls down, a moment of time — of life, even, dies for good. To stop the unrelenting flow of sand, one would have to turn the hourglass on its side. But once the sand comes to rest, it remains motionless forever... Hmm, maybe \"becomes lazy\" is more accurate than \"comes to rest,\" in this case.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Венти...",
-                "Content": "Венти? Бард, который целыми днями ничего не делает? А он-то тебя чем заинтересовал? Ладно, я посмотрю... А?! В чаше... ничего не видно... и этот ветер... Я даже глаза открыть не могу! Моя шляпа! Мою одежду сейчас сдует! Хватит! Я больше не буду! Не буду!",
+                "Title": "About Venti",
+                "Content": "Venti? The bard that sits around doing nothing all day? What's so interesting about him? Sure, I guess I can take a look...<br>Huh, that's weird, the scryglass, it's... I can't see a thing... this wind... I can't... open my eyes! No, my hat! Ah! My clothes, stop! The wind's going to strip all my clothes off! Make it stop, make it stop! ...Alright, alright! I'll never do this again!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Моне I",
-                "Content": "То есть... хочешь просто поболтать? Хм, я обычно не трачу время на такое, да и свою колонку я ещё не дописала... Хотя с тобой можно и поговорить. Хе-хе, сменить обстановку, так сказать.",
+                "Title": "More About Mona: I",
+                "Content": "You want to chat... for fun? Oh... I don't usually have spare time for such activities, especially when I have so many columns left to write... Then again, since it's you, it might be worth it. Hehe, a change of pace once in a while isn't such a bad thing.",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Моне II",
-                "Content": "Доход от гадания?.. Деньгами нельзя... Астрологию нельзя мерить вещами! Пойми, что моя гидромантия - единственный во всём Тейвате способ познать истинную судьбу! Ни морой, ни драгоценностями Судьбу не измерить! Так что не задавай больше дурацких вопросов!",
+                "Title": "More About Mona: II",
+                "Content": "Income? From astrology...? You can't use... things like Mora to determine the value of astrology! You need to understand: hydromancy is the one and only means of discerning people's true destiny in the whole of Teyvat! No matter how much Mora or gems you might have, the value of fate is quite simply incalculable! Perhaps not the smartest question you might have had for me...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Моне III",
-                "Content": "Гадание? Даже если объясню, всё равно не поймёшь. Хм, хотя... почему бы и не попробовать. Моя гидромантия основана на трактовании образа звёзд в воде. Лживое небо отражается в обманчивой воде и порождает истину мира. Это единственный достойный результат старухиных исследований.",
+                "Title": "More About Mona: III",
+                "Content": "You want me to explain how astrology works? I'm not sure you'd understand even if I told you. But since you ask... The method I use is called hydromancy. The art of inferring fate from the illusory reflection of the stars on the water's surface. The inverted reflection in the water is an image of the heavens from within which the truth of our world can be observed. ...It is the one and only success story of that old lady's research endeavors.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Моне IV",
-                "Content": "Астрологист Мона Мегистус - это имя мы придумали вместе со старухой. Она говорила, что в написании сокрыт хороший смысл. Но потом она стала называть меня «Мэгги», а это, в отличие от нормального «Мона», похоже на детское имя... Так! Нельзя меня так называть! Это неприлично! Если бы знала... никогда бы не рассказала!",
+                "Title": "More About Mona: IV",
+                "Content": "Mona Megistus, the Astrologist — we came up with that name together, the old lady and me. She said it had a nice ring to it... But then she started calling me 'Meg' for short, which is obviously unnecessary, because clearly 'Mona' is already suffice for a shorter name— No! You are NOT allowed to call me that, it's embarrassing! Gah! I knew I shouldn't have told you!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Моне V",
-                "Content": "У гадателей есть правило: излагать судьбу, не давать советов. Иначе можно запутаться в чужой судьбе. Но на тебя это правило уже не распространяется. Наши судьбы давно уже переплетены.",
+                "Title": "More About Mona: V",
+                "Content": "The golden rule all fortune-tellers abide by is: never offer advice. Only state the results of the divination. Otherwise, you risk your fate becoming tangled up with that of your subject. But for you, I will make an exception to this rule — because our fates have been intertwined from the beginning.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Моны...",
-                "Content": "Моё хобби? Смотреть на звёзды. В этом слишком реальном мире каждый должен иногда смотреть на звёзды. Не говоря уже о том, что я астролог.",
+                "Title": "Mona's Hobbies",
+                "Content": "My hobby? Stargazing! In this all-too-real world in which we live, we all need to look up from the dust once in a while and fix our gaze on the stars, in a spirit of wonder... That, plus the whole thing about me being an astrologer.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Моны...",
-                "Content": "Надо оплатить ремонт приборов, предоплату за звёздный глобус внести, подписка на научный альманах заканчивается, за квартиру скоро платить... Что же важнее... Всё же за звёздный глобус надо заплатить, а то, если раскупят, будет ужасно...",
+                "Title": "Mona's Troubles",
+                "Content": "*sigh* The equipment repair bill is due, and so is the final payment for that celestial globe I ordered... Also, I still need to renew my journal subscriptions, not to mention pay the rent... Hmm, which one to prioritize? ...Ah, I'll pay off the celestial globe first. If I leave it any longer, they'll sell out, and then I'll never get my hands on one...",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Салат. Салат - это лучшая еда на свете. Стоит дёшево, готовить легко, живот набивает. Да и есть удобно, когда работаешь над колонкой или чинишь приборы. У кого вообще есть время на готовку?",
+                "Title": "Favorite Food",
+                "Content": "Salad. Salad is by far the best food in the world. Cheap to buy, easy to whip up, filling, and it's the most convenient thing there is when you're working on a column or fixing some equipment — I mean, who's got time for a proper dinner anyway?",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Эти вот все... дорогие, затейливые блюда. Лично я считаю, что потворствовать себе во всех мимолётных желаниях - пошло и просто опасно.",
+                "Title": "Least Favorite Food",
+                "Content": "You know, all those... overpriced, fancy foods. Personally, I think it's uncivilized and, frankly, dangerous to splash out and indulge yourself every time you have a little hunger pang.",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "О, замечательно... Кто бы мог подумать, что знакомство с тобой принесёт столько пользы.",
+                "Title": "Receiving a Gift: I",
+                "Content": "Ah, so satisfied... Who would have thought knowing you would bear so many benefits.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Давай проясним... Мне точно не придётся платить... за всё это?",
+                "Title": "Receiving a Gift: II",
+                "Content": "Just to be clear... you're sure I don't have to pay... for any of this?",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Не хочу придираться, просто... я что-то не наелась.",
+                "Title": "Receiving a Gift: III",
+                "Content": "I don't mean to nitpick, or anything, it's just... I haven't quite eaten enough.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днём рождения. В этом мешочке - совет, который поможет в трудную минуту. Не открывай пока. В этом году он сам откроется в подходящий момент.",
+                "Title": "Birthday",
+                "Content": "Happy Birthday. Here's my gift to you — it's a bag containing some words of advice that may help you through tough patches. ...No, don't open it yet. During the year ahead, this bag will open itself when the right time comes.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Так предначертано судьбой, я долго этого ждала.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "This was ordained by fate! Long had I foreseen it.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "...Ещё ближе на шаг, где же истина мира?",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "...One step closer. Maybe soon I shall finally uncover the truth of this world?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Лживое небо знает о судьбах под звёздами.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "My scryglass has long since preordained all that will take place beneath the stars it reflects.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "В водном отражении восходит утренняя звезда.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "In the reflection of the water, I see the ascension of the morning star.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Да откроется мне воля рока!",
+                "Title": "Elemental Skill: I",
+                "Content": "Let me scry!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Тени судьбы!",
+                "Title": "Elemental Skill: II",
+                "Content": "Shadows of fate!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Проникни в тайны фортуны!",
+                "Title": "Elemental Skill: III",
+                "Content": "Delve into destiny!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Судьба настигла тебя.",
+                "Title": "Elemental Burst: I",
+                "Content": "Fate is upon you.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Так предначертано небесами!",
+                "Title": "Elemental Burst: II",
+                "Content": "Written in the stars!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Определено волей рока!",
+                "Title": "Elemental Burst: III",
+                "Content": "Decided by destiny!",
                 "Tips": []
             },
             {
-                "Title": "Запуск планера I",
-                "Content": "Как отчётливо сейчас видны звёзды.",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Scry the sky!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Мора нам бы не помешала...",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "We could do with some more fortune...",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Этого хватит на еду и арендную плату!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "This should cover food and rent for a while!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Находить сокровища довольно волнующе!",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Ah, finding treasure is pretty exhilarating!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Перед глазами словно пелена...",
+                "Title": "Low HP: I",
+                "Content": "My vision is clouded...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Какой гнусный удел...",
+                "Title": "Low HP: II",
+                "Content": "Odius fate...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Об этом не было пророчеств!",
+                "Title": "Low HP: III",
+                "Content": "This was not foretold!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Не искушай судьбу.",
+                "Title": "Ally at Low HP: I",
+                "Content": "Do not tempt fate.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Это не твой удел.",
+                "Title": "Ally at Low HP: II",
+                "Content": "This is not your destiny.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Звезды тускнеют...",
+                "Title": "Fallen: I",
+                "Content": "The stars... are fading...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Судьбы... не избежать...",
+                "Title": "Fallen: II",
+                "Content": "Destiny cannot be... denied.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Настал час... моей расплаты...",
+                "Title": "Fallen: III",
+                "Content": "My reckoning... has come...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Проклятие!",
+                "Title": "Light Hit Taken: I",
+                "Content": "Curses.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Прочь от меня!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Leave my space!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Это судьба.",
+                "Title": "Joining Party: I",
+                "Content": "This is destiny.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Иначе быть не могло.",
+                "Title": "Joining Party: II",
+                "Content": "This is how it must be.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Так было предначертано небесами.",
+                "Title": "Joining Party: III",
+                "Content": "It is as the stars foretold.",
                 "Tips": []
             }
         ]
@@ -447,15 +447,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340008,
-                "Name": "Встреча звёзд и луны",
-                "Desc": "Наряд Моны. Приобретён специально для встречи с астрологическим «предначертанным мгновением» благодаря купону с 30% скидкой, который Мона получила за покупку звёздного глобуса.",
+                "Name": "Pact of Stars and Moon",
+                "Desc": "Mona's outfit. A costume made specifically to encompass the astrological concept of \"the destined moment,\" thanks to the 30% discount ticket she got from the celestial globe refund.",
                 "Icon": "UI_AvatarIcon_MonaCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Круговорот звёзд",
-                "Desc": "Наряд Моны. Лёгкое платье астролога, в котором ради хорошего качества и умеренной цены поскупились на материале.",
+                "Name": "Flowing Fate",
+                "Desc": "Mona's outfit. A light astrologist's outfit that does away with superfluous fabric to provide top quality at an affordable price.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -463,9 +463,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108114,
             "JD": 108030,
-            "Name": "<b>Высшая мудрость (Жизнь)</b>",
-            "Eff": "Увеличивает шанс крит. попадания всех членов отряда на 16% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
-            "Desc": "Особое блюдо Моны. Замечательное блюдо от замечательного астролога. Его величайшее достоинство состоит в том, с какой лёгкостью он может утолить ваш голод.",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' CRIT Rate by 16% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Mona's specialty. A great work from a great astrologer. Its greatest aspect lies with its cost-effectiveness in filling one's stomach.",
             "Recipe": {
                 "100018": 2,
                 "100001": 2,
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Звёздная гладь</b>",
-            "Desc": "Именная карта.<br>Опустив свой взгляд на водную гладь, где отражалось звёздное небо, девушка размышляла о радостях и невзгодах жизни.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>A girl gazes down at the stars' reflection on the water, pondering the joys and sorrows of life.",
             "Pic": "UI_NameCardPic_Mona_P"
         }
     }

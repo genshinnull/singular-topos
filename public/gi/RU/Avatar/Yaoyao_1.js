@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Вращающееся копьё",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Toss 'N' Turn Spear",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "51.001%",
                                     "55.153%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.443%",
                                     "51.304%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "31.377%+32.946%",
                                     "33.931%+35.627%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "77.931%",
                                     "84.275%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.66%",
                                     "121.83%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Небесное скопление редьки",
-                        "Desc": "Призывает на поле боя Бросающего Юэгуя - особый механизм, изобретение некоего Адепта, которое помогает Яо Яо справиться с неприятностями.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания, в котором можно выбрать направление бросков.<br><br><color style='color:#FFD780;'>Бросающий Юэгуй</color><br>Бросает Редьку белого нефрита, которая при попадании в противников или персонажей взрывается, нанося противникам в определённой области <color style='color:#99FF88;'>Дендро урон</color> и восстанавливая HP персонажам в этой же области пропорционально макс. HP Яо Яо. Если Редька белого нефрита не попадает в противника или персонажа, она остаётся на месте попадания и взрывается, если её коснётся персонаж или противник или истечёт время её действия.<br>Цели для Редьки из белого нефрита выбираются в соответствии с обстановкой поблизости:<br> ·  Если у всех персонажей рядом более 70% HP, целью для бросков станет ближайший противник.<br> ·  Если у персонажей рядом 70% HP или менее, в качестве цели будет выбран персонаж рядом с наименьшим количеством HP. Если количество HP персонажей выше 70%, но ниже 100%, а противников рядом нет, броски также совершаются в персонажей. В противном случае броски совершаются в случайном направлении.<br><br>Одновременно может существовать не более 2 Бросающих Юэгуев.<br><br><i>«Врач без дела остаётся, если редька продаётся! Нет, всех болезней редька не лечит, но есть её полезно, это факт!»</i>",
+                        "Name": "Raphanus Sky Cluster",
+                        "Desc": "Calls upon \"Yuegui: Throwing Mode,\" a special device created by a certain adeptus to help Yaoyao solve her problems.<br>This skill will be used differently in Holding Mode.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode to adjust the throw direction.<br><br><color style='color:#FFD780;'>Yuegui: Throwing Mode</color><br>Throws out White Jade Radishes that will explode upon hitting characters or opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> to opponents within a certain AoE, and healing characters within that same AoE based on Yaoyao's Max HP. If a radish does not hit either an opponent or a character, the radish will remain where it is and explode on contact with a character or opponent, or will explode after its duration expires.<br>Yuegui: Throwing Mode will choose its radish-throw targets.<br> · If all nearby characters have more than 70% HP remaining, then it will throw the radish at a nearby opponent.<br> · If nearby characters have 70% or less HP remaining, it will throw a radish at the character with the lowest HP percentage remaining. If no opponents exist nearby, Yuegui will also throw White Jade Radishes at characters if they all have more than 70% HP and less than 100% HP remaining. Otherwise, it will throw radishes into the area at random.<br><br>A maximum of 2 instances of Yuegui: Throwing Mode can exist at any one time.<br><br><i>\"A radish a day keeps trouble away! ... Oh, this isn't about a radish's medical properties, exactly, but it does have some health benefits, yeah!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yaoyao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Редьки белого нефрита",
+                                "Desc": "White Jade Radish DMG",
                                 "ParamLevelList": [
                                     "29.92%",
                                     "32.164%",
@@ -211,96 +211,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение Редьки белого нефрита",
+                                "Desc": "White Jade Radish Healing",
                                 "ParamLevelList": [
-                                    "1.714% макс. HP + 165.07991",
-                                    "1.843% макс. HP + 181.59019",
-                                    "1.971% макс. HP + 199.47635",
-                                    "2.143% макс. HP + 218.73834",
-                                    "2.271% макс. HP + 239.37621",
-                                    "2.4% макс. HP + 261.38992",
-                                    "2.571% макс. HP + 284.77948",
-                                    "2.743% макс. HP + 309.54492",
-                                    "2.914% макс. HP + 335.68619",
-                                    "3.086% макс. HP + 363.20334",
-                                    "3.257% макс. HP + 392.09634",
-                                    "3.429% макс. HP + 422.3652",
-                                    "3.643% макс. HP + 454.00992",
-                                    "3.857% макс. HP + 487.03049",
-                                    "4.071% макс. HP + 521.42694"
+                                    "1.714% Max HP+165.07991",
+                                    "1.843% Max HP+181.59019",
+                                    "1.971% Max HP+199.47635",
+                                    "2.143% Max HP+218.73834",
+                                    "2.271% Max HP+239.37621",
+                                    "2.4% Max HP+261.38992",
+                                    "2.571% Max HP+284.77948",
+                                    "2.743% Max HP+309.54492",
+                                    "2.914% Max HP+335.68619",
+                                    "3.086% Max HP+363.20334",
+                                    "3.257% Max HP+392.09634",
+                                    "3.429% Max HP+422.3652",
+                                    "3.643% Max HP+454.00992",
+                                    "3.857% Max HP+487.03049",
+                                    "4.071% Max HP+521.42694"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Бросающего Юэгуя",
+                                "Desc": "Yuegui: Throwing Mode Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Редьки белого нефрита",
+                                "Desc": "White Jade Radish Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Сошествие лунной яшмы",
-                        "Desc": "По велению некоего Адепта в чрезвычайной ситуации высвобождает всю силу Юэгуя, нанося противникам поблизости <color style='color:#99FF88;'>Дендро урон</color>, и входит во всепобеждающее (в некотором смысле) состояние Наследия Адептов.<br><br><color style='color:#FFD780;'>Наследие Адептов</color><br> ·  Создаваемая Редька белого нефрита преобразуется для нанесения урона или лечения в соответствии с характеристиками данного навыка. Когда она взрывается, то восстанавливает HP всем персонажам поблизости, а наносимый <color style='color:#99FF88;'>Дендро урон</color> считается уроном взрыва стихии.<br> ·  Периодически призывает Прыгающих Юэгуев до тех пор, пока их количество не достигнет лимита. Прыгающий Юэгуй ведёт себя так же, как Бросающий Юэгуй, призываемый элементальным навыком Небесное скопление редьки. Одновременно может существовать не более 3 Прыгающих Юэгуев.<br> ·  Повышает скорость передвижения Яо Яо на 15%.<br> ·  <color style='color:#99FF88;'>Дендро сопротивление</color> Яо Яо увеличивается. <br><br>Если Яо Яо покинет поле боя, состояние Наследия Адептов прервётся. С завершением этого состояния все Прыгающие Юэгуи исчезнут.<br><br><i>«Который из них Юэгуй? Да все они тут Юэгуи!»</i>",
+                        "Name": "Moonjade Descent",
+                        "Desc": "At the enjoinment of a certain adeptus, Yuegui's full potential can be unleashed in an emergency, dealing <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents and entering an (in some sense) unsurpassed Adeptal Legacy state.<br><br><color style='color:#FFD780;'>Adeptal Legacy</color><br> · White Jade Radishes generated will be changed to heal and deal DMG according to this skill. Explosions will heal all nearby party members, and the <color style='color:#99FF88;'>Dendro DMG</color> that they deal will be viewed as Elemental Burst DMG instead.<br> · Summons \"Yuegui: Jumping Mode\" at intervals until their limit has been reached. The behavior of this version of Yuegui is the same as that of \"Yuegui: Throwing Mode\" in the Elemental Skill, Raphanus Sky Cluster. A maximum of 3 Yuegui: Jumping Mode can exist at any one time.<br> · Yaoyao's Movement SPD is increased by 15%.<br> · Yaoyao's <color style='color:#99FF88;'>Dendro RES</color> will be increased.<br><br>The Adeptal Legacy state will end once Yaoyao is off-field, and all remaining Yuegui: Jumping Mode will be cleared once this state ends.<br><br><i>\"Eh? Which one of these is actually Yuegui, you ask? Aren't they all Yuegui?\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Yaoyao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "114.56%",
                                     "123.152%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Редьки белого нефрита Наследия Адептов",
+                                "Desc": "Adeptal Legacy White Jade Radish DMG",
                                 "ParamLevelList": [
                                     "72.16%",
                                     "77.572%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение Редьки белого нефрита Наследия Адептов",
+                                "Desc": "Adeptal Legacy White Jade Radish Healing",
                                 "ParamLevelList": [
-                                    "2.017% макс. HP + 194.21231",
-                                    "2.168% макс. HP + 213.63625",
-                                    "2.319% макс. HP + 234.67883",
-                                    "2.521% макс. HP + 257.34009",
-                                    "2.672% макс. HP + 281.62",
-                                    "2.823% макс. HP + 307.51859",
-                                    "3.025% макс. HP + 335.0358",
-                                    "3.227% макс. HP + 364.17169",
-                                    "3.429% макс. HP + 394.92627",
-                                    "3.63% макс. HP + 427.29947",
-                                    "3.832% макс. HP + 461.29135",
-                                    "4.034% макс. HP + 496.90189",
-                                    "4.286% макс. HP + 534.1311",
-                                    "4.538% макс. HP + 572.97894",
-                                    "4.79% макс. HP + 613.4455"
+                                    "2.017% Max HP+194.21231",
+                                    "2.168% Max HP+213.63625",
+                                    "2.319% Max HP+234.67883",
+                                    "2.521% Max HP+257.34009",
+                                    "2.672% Max HP+281.62",
+                                    "2.823% Max HP+307.51859",
+                                    "3.025% Max HP+335.0358",
+                                    "3.227% Max HP+364.17169",
+                                    "3.429% Max HP+394.92627",
+                                    "3.63% Max HP+427.29947",
+                                    "3.832% Max HP+461.29135",
+                                    "4.034% Max HP+496.90189",
+                                    "4.286% Max HP+534.1311",
+                                    "4.538% Max HP+572.97894",
+                                    "4.79% Max HP+613.4455"
                                 ]
                             },
                             {
-                                "Desc": "Дендро сопротивление",
+                                "Desc": "Dendro RES Bonus",
                                 "ParamLevelList": [
                                     "50.0%",
                                     "50.0%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Наследия Адептов",
+                                "Desc": "Adeptal Legacy Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Звёздная россыпь",
-                        "Desc": "Находясь в состоянии Наследия Адептов навыка <color style='color:#FFD780;'>Сошествие лунной яшмы</color>, Яо Яо во время спринта, прыжков или бега постоянно бросает во врагов поблизости Редьку белого нефрита. Таким способом можно метать 1 редьку раз в 0,6 сек.",
+                        "Name": "Starscatter",
+                        "Desc": "While affected by the Adeptal Legacy state caused by <color style='color:#FFD780;'>Moonjade Descent</color>, Yaoyao will constantly throw White Jade Radishes at nearby opponents when she is sprinting, jumping, or running. She can throw 1 White Jade Radish this way once every 0.6s.",
                         "Icon": "UI_Talent_S_Yaoyao_05"
                     },
                     {
-                        "Name": "Забота о ближнем",
-                        "Desc": "Когда <color style='color:#FFD780;'>Редька белого нефрита</color> взрывается, то восстанавливает HP персонажам в области её действия каждую 1 сек. пропорционально 0,8% от макс. HP Яо Яо. Эффект длится 5 сек.",
+                        "Name": "In Others' Shoes",
+                        "Desc": "When <color style='color:#FFD780;'>White Jade Radishes</color> explode, active characters within their AoE will regain HP every 1s based on 0.8% of Yaoyao's Max HP. This effect lasts 5s.",
                         "Icon": "UI_Talent_S_Yaoyao_06"
                     },
                     {
-                        "Name": "Догоняя на цыпочках",
-                        "Desc": "Когда Яо Яо в отряде, ваши персонажи не будут при приближении спугивать кристальных бабочек и некоторые другие типы животных.<br>Существа, на которых действует этот навык, указаны в подразделе «Прочие» раздела «Существа / Фауна» меню Архив.",
+                        "Name": "Tailing on Tiptoes",
+                        "Desc": "When Yaoyao is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.<br>Check the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
                         "Icon": "UI_Talent_S_Yaoyao_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Наставничество Адепта",
-                        "Desc": "Когда <color style='color:#FFD780;'>Редька белого нефрита</color> взрывается, активные персонажи в области её действия получают 15% <color style='color:#99FF88;'>бонус Дендро урона</color> на 8 сек., а также восстанавливают 15 ед. выносливости. Восстанавливать выносливость таким образом можно 1 раз в 5 сек.",
+                        "Name": "Adeptus' Tutelage",
+                        "Desc": "When <color style='color:#FFD780;'>White Jade Radishes</color> explode, active characters within their AoE will gain 15% <color style='color:#99FF88;'>Dendro DMG Bonus</color> for 8s and have 15 Stamina restored to them. This form of Stamina Restoration can only be triggered every 5s.",
                         "Icon": "UI_Talent_S_Yaoyao_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Беспорочность",
-                        "Desc": "Если взрывы Редьки белого нефрита наносят противникам урон, когда Яо Яо пребывает в состоянии Наследия Адептов навыка <color style='color:#FFD780;'>Сошествие лунной яшмы</color>, то она восстанавливает 3 ед. энергии. Восстанавливать энергию таким образом можно 1 раз в 0,8 сек.",
+                        "Name": "Innocent",
+                        "Desc": "While affected by the Adeptal Legacy state caused by <color style='color:#FFD780;'>Moonjade Descent</color>, if White Jade Radish explosions hit opponents, 3 Energy will be restored to Yaoyao. This form of Energy regeneration can occur once every 0.8s.",
                         "Icon": "UI_Talent_S_Yaoyao_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Верность и доброта",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Небесное скопление редьки</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Loyal and Kind",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Raphanus Sky Cluster</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yaoyao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Дружелюбие",
-                        "Desc": "После активации <color style='color:#FFD780;'>Небесного скопления редьки</color> или <color style='color:#FFD780;'>Сошествия лунной яшмы</color> мастерство стихий Яо Яо увеличивается пропорционально 0,3% от её макс. HP на 8 сек. Таким образом к мастерству стихий может прибавиться до 120 ед.",
+                        "Name": "Winsome",
+                        "Desc": "After using <color style='color:#FFD780;'>Raphanus Sky Cluster</color> or <color style='color:#FFD780;'>Moonjade Descent</color>, Yaoyao's Elemental Mastery will be increased based on 0.3% of her Max HP for 8s. The maximum Elemental Mastery she can gain this way is 120.",
                         "Icon": "UI_Talent_S_Yaoyao_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Сострадательность",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Сошествие лунной яшмы</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Compassionate",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Moonjade Descent</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yaoyao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Благодетельность",
-                        "Desc": "С каждым третьим броском Редьки белого нефрита <color style='color:#FFD780;'>Бросающий Юэгуй</color> дополнительно бросает 1 Мегаредьку, которая обладает большей зоной поражения и следующими эффектами при взрыве:<br> ·  Наносит <color style='color:#99FF88;'>Дендро урон по площади</color>, равный 75% от силы атаки Яо Яо.<br> ·  Восстанавливает HP активного персонажа пропорционально 7,5% от макс. HP Яо Яо.<br><br>Каждый Бросающий Юэгуй может бросить до 2 Мегаредек.",
+                        "Name": "Beneficent",
+                        "Desc": "For every 2 White Jade Radishes <color style='color:#FFD780;'>Yuegui: Throwing Mode</color> throws out, the next throw will also release a Mega Radish that will have a larger AoE than the standard White Jade Radish and have the following effects upon exploding:<br> · Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> based on 75% of Yaoyao's ATK.<br> · Restores HP for the active character based on 7.5% of Yaoyao's Max HP.<br><br>Every Yuegui: Throwing Mode can throw out a maximum of 2 Mega Radishes.",
                         "Icon": "UI_Talent_S_Yaoyao_04"
                     }
                 ]

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 岩雨",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大6段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に疾行し、行動経路上と終着点に雨のような岩槍を投下する。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Rain of Stone",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, causing stone spears to fall along his path.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "30.769%",
                                     "33.274%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "31.152%",
                                     "33.687%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "38.576%",
                                     "41.716%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "42.939%",
                                     "46.434%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "10.75%×4",
                                     "11.625%×4",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6段ダメージ",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "54.497%",
                                     "58.932%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "111.026%",
                                     "120.063%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "地心",
-                        "Desc": "山脈の中、大地の上、盤石の間に岩の力が宿っている。しかしこの力を自由に扱える者は少ない。<br><br><color style='color:#FFD780;'>一回押し</color><br>大地の至るところにある岩元素を積み上げ、岩柱を生成する。<br><br><color style='color:#FFD780;'>長押し</color><br>付近の岩元素を爆発させ、下記の効果を発動する。<br> · 岩柱が数の上限に達していない場合、岩柱を生成する。<br> · 玉璋シールドを生成する。シールドのダメージ吸収量は鍾離のHP上限によって決まる。<br> · <color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br> · 周りに<color style='color:#FFE699;'>岩元素</color>を持つターゲットがいる場合、最大2つのターゲットの<color style='color:#FFE699;'>岩元素</color>を大量に消耗させる。この効果によるダメージは発生しない。<br><br><color style='color:#FFD780;'>岩柱</color><br>岩柱が生成された時、<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br>また、岩柱が存在している間、周囲の他の<color style='color:#FFE699;'>岩元素創造物</color>と一定時間の間隔で原岩共鳴をし、持続的に周囲の敵に<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>岩柱は<color style='color:#FFE699;'>岩元素創造物</color>と見なされ、攻撃を防ぐことができ、登ることもできる。<br>鍾離自身が生成した「岩柱」は同時に最大1つまで存在可能。<br><br><color style='color:#FFD780;'>玉璋シールド</color><br>全元素ダメージと物理ダメージに150%の吸収効果がある。<br>玉璋シールドに守られたキャラクターは、付近範囲内の敵の全元素耐性と物理耐性-20%。この効果は重ねがけ不可。<br><br><i>岩の堅きこと、物に於いて陥さざる無きなり。</i>",
+                        "Name": "Dominus Lapidis",
+                        "Desc": "Every mountain, rock and inch of land is filled with the power of Geo, but those who can wield such powers freely are few and far between.<br><br><color style='color:#FFD780;'>Press</color><br>Commands the power of earth to create a Stone Stele.<br><br><color style='color:#FFD780;'>Hold</color><br>Causes nearby Geo energy to explode, causing the following effects:<br> · If their maximum number hasn't been reached, creates a Stone Stele.<br> · Creates a shield of jade. The shield's DMG Absorption scales based on Zhongli's Max HP.<br> · Deals <color style='color:#FFE699;'>AoE Geo DMG</color>.<br> · If there are nearby targets with the <color style='color:#FFE699;'>Geo element</color>, it will drain a large amount of <color style='color:#FFE699;'>Geo element</color> from a maximum of 2 such targets. This effect does not cause DMG.<br><br><color style='color:#FFD780;'>Stone Stele</color><br>When created, deals <color style='color:#FFE699;'>AoE Geo DMG</color>.<br>Additionally, it will intermittently resonate with other nearby <color style='color:#FFE699;'>Geo constructs</color>, dealing <color style='color:#FFE699;'>Geo DMG</color> to nearby opponents.<br>The Stone Stele is considered a <color style='color:#FFE699;'>Geo construct</color> that can both be climbed and used to block attacks.<br>Only one Stele created by Zhongli himself may initially exist at any one time.<br><br><color style='color:#FFD780;'>Jade Shield</color><br>Possesses 150% DMG Absorption against all Elemental and Physical DMG.<br>Characters protected by the Jade Shield will decrease the Elemental RES and Physical RES of opponents in a small AoE by 20%. This effect cannot be stacked.<br><br><i>A true master of stone may carve jade and shape gold.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Zhongli_01",
                         "ParamDesc": [
                             {
-                                "Desc": "岩柱ダメージ/共鳴ダメージ",
+                                "Desc": "Stone Stele/Resonance DMG",
                                 "ParamLevelList": [
                                     "16.0%/32.0%",
                                     "17.2%/34.4%",
@@ -251,27 +251,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "一回押しクールタイム",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "長押しダメージ",
+                                "Desc": "Hold DMG",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "シールド基礎吸収量",
+                                "Desc": "Shield Base Absorption",
                                 "ParamLevelList": [
                                     "1232.41077",
                                     "1355.66907",
@@ -311,76 +311,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "シールド追加吸収量",
+                                "Desc": "Additional Shield Absorption",
                                 "ParamLevelList": [
-                                    "12.8%HP上限",
-                                    "13.76%HP上限",
-                                    "14.72%HP上限",
-                                    "16.0%HP上限",
-                                    "16.96%HP上限",
-                                    "17.92%HP上限",
-                                    "19.2%HP上限",
-                                    "20.48%HP上限",
-                                    "21.76%HP上限",
-                                    "23.04%HP上限",
-                                    "24.32%HP上限",
-                                    "25.6%HP上限",
-                                    "27.2%HP上限",
-                                    "28.8%HP上限",
-                                    "30.4%HP上限"
+                                    "12.8% Max HP",
+                                    "13.76% Max HP",
+                                    "14.72% Max HP",
+                                    "16.0% Max HP",
+                                    "16.96% Max HP",
+                                    "17.92% Max HP",
+                                    "19.2% Max HP",
+                                    "20.48% Max HP",
+                                    "21.76% Max HP",
+                                    "23.04% Max HP",
+                                    "24.32% Max HP",
+                                    "25.6% Max HP",
+                                    "27.2% Max HP",
+                                    "28.8% Max HP",
+                                    "30.4% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "シールド継続時間",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "長押しクールタイム",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "天星",
-                        "Desc": "巨大な星岩を落下させ、落下範囲内の敵に大量の<color style='color:#FFE699;'>岩元素ダメージ</color>を与え、<color style='color:#FFE699;'>石化</color>状態にする。<br><br><color style='color:#FFD780;'>石化</color><br><color style='color:#FFE699;'>石化</color>状態の敵は行動不能になる。<br><br><i>蒼天の星岩を落とし、暗闇の運命を照らす。</i>",
+                        "Name": "Planet Befall",
+                        "Desc": "Brings a falling meteor down to earth, dealing massive <color style='color:#FFE699;'>Geo DMG</color> to opponents caught in its AoE and applying the <color style='color:#FFE699;'>Petrification</color> status to them.<br><br><color style='color:#FFD780;'>Petrification</color><br>Opponents affected by the <color style='color:#FFE699;'>Petrification</color> status cannot move.<br><br><i>The falling meteor punishes the unjust.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Zhongli_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "401.08%",
                                     "444.44%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "石化時間",
+                                "Desc": "Petrification Duration",
                                 "ParamLevelList": [
-                                    "3.1秒",
-                                    "3.2秒",
-                                    "3.3秒",
-                                    "3.4秒",
-                                    "3.5秒",
-                                    "3.6秒",
-                                    "3.7秒",
-                                    "3.8秒",
-                                    "3.9秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒",
-                                    "4.0秒"
+                                    "3.1s",
+                                    "3.2s",
+                                    "3.3s",
+                                    "3.4s",
+                                    "3.5s",
+                                    "3.6s",
+                                    "3.7s",
+                                    "3.8s",
+                                    "3.9s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "岩の宸断",
-                        "Desc": "玉璋シールドはダメージを受けた際に防御効果を発動する。<br>玉璋シールドに守られたキャラクターのシールド強化+5%。<br>シールドが消えるまで、最大5回強度を上げることができる。",
+                        "Name": "Resonant Waves",
+                        "Desc": "When the Jade Shield takes DMG, it will Fortify:<br> · Fortified characters have 5% increased Shield Strength.<br>Can stack up to 5 times, and lasts until the Jade Shield disappears.",
                         "Icon": "UI_Talent_S_Zhongli_05"
                     },
                     {
-                        "Name": "贅沢な食饌",
-                        "Desc": "HP上限を基準に、鍾離の下記攻撃のダメージが増加する。<br> · 通常攻撃、重撃と落下攻撃のダメージ増加量：HP上限の1.39%<br> · <color style='color:#FFD780;'>地心</color>の岩柱、共鳴と長押しダメージ増加量：HP上限の1.9%<br> · <color style='color:#FFD780;'>天星</color>ダメージ増加量：HP上限の33%",
+                        "Name": "Dominance of Earth",
+                        "Desc": "Zhongli deals bonus DMG based on his Max HP:<br> · Normal Attack, Charged Attack, and Plunging Attack DMG is increased by 1.39% of Max HP.<br> · <color style='color:#FFD780;'>Dominus Lapidis'</color> Stone Stele, resonance, and hold DMG is increased by 1.9% of Max HP.<br> · <color style='color:#FFD780;'>Planet Befall's</color> DMG is increased by 33% of Max HP.",
                         "Icon": "UI_Talent_S_Zhongli_06"
                     },
                     {
-                        "Name": "結晶推命",
-                        "Desc": "長柄武器を鍛造する時、消費した鉱石の15%が返還される。",
+                        "Name": "Arcanum of Crystal",
+                        "Desc": "Refunds 15% of the ore used when crafting Polearm-type weapons.",
                         "Icon": "UI_Talent_Forge_Pole"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "岩、天下の骨なり",
-                        "Desc": "<color style='color:#FFD780;'>地心</color>の岩柱が同時に最大2つまで存在可能になる。",
+                        "Name": "Rock, the Backbone of Earth",
+                        "Desc": "Increases the maximum number of Stone Steles created by <color style='color:#FFD780;'>Dominus Lapidis</color> that may exist simultaneously to 2.",
                         "Icon": "UI_Talent_S_Zhongli_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "石、玉の揺りかご",
-                        "Desc": "<color style='color:#FFD780;'>天星</color>落下時、近くにいる出場中のキャラクターに玉璋シールドを付与する。",
+                        "Name": "Stone, the Cradle of Jade",
+                        "Desc": "<color style='color:#FFD780;'>Planet Befall</color> grants nearby characters on the field a Jade Shield when it descends.",
                         "Icon": "UI_Talent_S_Zhongli_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "圭璋、闇の中で輝く",
-                        "Desc": "<color style='color:#FFD780;'>地心</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Jade, Shimmering through Darkness",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dominus Lapidis</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Zhongli_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "黄玉、破れぬ堅さ",
-                        "Desc": "<color style='color:#FFD780;'>天星</color>の影響範囲+20%。<br>さらに天星の石化効果の継続時間+2秒。",
+                        "Name": "Topaz, Unbreakable and Fearless",
+                        "Desc": "Increases <color style='color:#FFD780;'>Planet Befall</color>'s AoE by 20% and increases the duration of Planet Befall's Petrification effect by 2s.",
                         "Icon": "UI_Talent_S_Zhongli_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "璧、天理を守る",
-                        "Desc": "<color style='color:#FFD780;'>天星</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Lazuli, Herald of the Order",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Planet Befall</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Zhongli_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "金、天地の恵み",
-                        "Desc": "玉璋シールドがダメージを受けた時、そのダメージ量の40%分のHPを回復する。<br>一回の回復上限はキャラクターのHP上限の8%。",
+                        "Name": "Chrysos, Bounty of Dominator",
+                        "Desc": "When the Jade Shield takes DMG, 40% of that incoming DMG is converted to HP for the current character.<br>A single instance of regeneration cannot exceed 8% of that character's Max HP.",
                         "Icon": "UI_Talent_S_Zhongli_04"
                     }
                 ]

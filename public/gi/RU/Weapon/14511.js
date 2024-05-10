@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Другие члены отряда предоставляют экипированному этим оружием персонажу усиления в зависимости от того, совпадают их элементы, или нет. Если элементы совпадают, мастерство стихий повышается на <color style='color:#99FFFFFF'>32</color> / <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>56</color> / <color style='color:#99FFFFFF'>64</color>  ед. Если не совпадают, экипированный этим оружием персонаж получает <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22%</color> / <color style='color:#99FFFFFF'>26%</color>  бонус урона своего элемента. Данные эффекты складываются до 3 раз. Вдобавок мастерство стихий всех персонажей отряда поблизости (кроме экипированного этим оружием персонажа) увеличивается на <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>42</color> / <color style='color:#99FFFFFF'>44</color> / <color style='color:#99FFFFFF'>46</color> / <color style='color:#99FFFFFF'>48</color>  единиц. Если этим оружием обладают и другие члены отряда, эффект суммируется."
+                    " "
                 ]
             }
         }

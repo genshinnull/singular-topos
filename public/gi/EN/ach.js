@@ -344,7 +344,7 @@ var _AchievementGroup = [
     },
     {
         "_id": 50,
-        "Name": "Imaginarium Theater: The First Collection",
+        "Name": "Imaginarium Theater: The First Folio",
         "Num": 10,
         "Reward": 90
     }

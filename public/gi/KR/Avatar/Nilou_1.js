@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 현월의 춤",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 3번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 1회의 회전 참격을 가한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Dance of Samser",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive sword strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform a twirling slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "50.307%",
                                     "54.402%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "45.439%",
                                     "49.138%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "70.354%",
                                     "76.081%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "50.224%+54.438%",
                                     "54.312%+58.869%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -164,243 +164,243 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "칠역의 춤",
-                        "Desc": "「사뿐한 회전」 상태를 발동해, 닐루의 HP 최대치에 기반하여 자신의 주변에 있는 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br>사뿐한 회전 상태에서 닐루가 일반 공격 또는 원소전투 스킬을 발동 시, 각각 「검의 춤」 및 「선회의 춤」으로 전환되고, 주는 피해가 다른 원소 부여 효과로 대체될 수 없는 원소전투 스킬 피해인 <color style='color:#80C0FF;'>물 원소 피해</color>로 전환된다.<br><br>해당 상태에서 닐루의 세 번째 춤은 사뿐한 회전 상태를 종료시키고, 세 번째 춤의 유형에 따라 아래의 효과를 발동한다.<br> · 검의 춤: 1줄기의 물의 달을 발동해, 물의 달에 닿은 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고, 닐루에게 기도의 달 상태를 부여한다. 이런 상태에서 닐루가 일반 공격을 가하면 일반 공격이 검의 춤으로 전환되고, 최후의 일격에 물의 달을 발동한다.<br> · 선회의 춤: 1줄기의 정화의 수륜을 발동하여 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고, 현재 자신의 필드 위 캐릭터와 동행하는 평정의 물안개를 생성하여 범위 내의 적에게 지속적으로 <color style='color:#80C0FF;'>습기</color> 효과를 부여한다.<br><br>사뿐한 회전 또는 기도의 달 상태에서 닐루는 강공격을 사용할 수 없다. 해당 상태들은 닐루 퇴장 시 사라진다.<br><br><i>「물 위를 사뿐사뿐 걷는 그녀의 발놀림에 일렁이는 물결이 햇빛을 반사하며 반짝인다」</i>",
+                        "Name": "Dance of Haftkarsvar",
+                        "Desc": "Enters the Pirouette state, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents based on Nilou's Max HP.<br>While she is in the Pirouette state, Nilou's Normal Attacks and Elemental Skill will cause her to enter the Sword Dance and Whirling Steps stances respectively, causing DMG she deals to be converted to <color style='color:#80C0FF;'>Hydro DMG</color> that cannot be overridden and that is considered Elemental Skill DMG.<br><br>In these stances, Nilou's third dance step will end Pirouette, and has the following effects based on the type of said dance step:<br> · Sword Dance: unleashes a Luminous Illusion that deals <color style='color:#80C0FF;'>Hydro DMG</color> to opponents it touches and grants Nilou the Lunar Prayer effect. This effect converts Nilou's Normal Attacks into Sword Dance techniques, and her final hit will unleash a Luminous Illusion.<br> · Whirling Steps: Nilou unleashes a Whirling Water Wheel that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> and creates a Tranquility Aura that follows your active character around and applies <color style='color:#80C0FF;'>Wet</color> to opponents within its AoE.<br><br>Nilou is unable to perform Charged Attacks when under the effect of Pirouette or Lunar Prayer. These effects will be removed once she leaves the field.<br><br><i>\"Daintily her toes touch the water's face, and the light that ripples forth equals even the seven heavens.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Nilou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 3.339%",
-                                    "HP 최대치의 3.589%",
-                                    "HP 최대치의 3.84%",
-                                    "HP 최대치의 4.174%",
-                                    "HP 최대치의 4.424%",
-                                    "HP 최대치의 4.674%",
-                                    "HP 최대치의 5.008%",
-                                    "HP 최대치의 5.342%",
-                                    "HP 최대치의 5.676%",
-                                    "HP 최대치의 6.01%",
-                                    "HP 최대치의 6.344%",
-                                    "HP 최대치의 6.678%",
-                                    "HP 최대치의 7.095%",
-                                    "HP 최대치의 7.513%",
-                                    "HP 최대치의 7.93%"
+                                    "3.339% Max HP",
+                                    "3.589% Max HP",
+                                    "3.84% Max HP",
+                                    "4.174% Max HP",
+                                    "4.424% Max HP",
+                                    "4.674% Max HP",
+                                    "5.008% Max HP",
+                                    "5.342% Max HP",
+                                    "5.676% Max HP",
+                                    "6.01% Max HP",
+                                    "6.344% Max HP",
+                                    "6.678% Max HP",
+                                    "7.095% Max HP",
+                                    "7.513% Max HP",
+                                    "7.93% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "검의 춤/선회의 춤 1단 공격 피해",
+                                "Desc": "Sword Dance/Whirling Steps 1-Hit DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 4.553%/3.262%",
-                                    "HP 최대치의 4.894%/3.507%",
-                                    "HP 최대치의 5.235%/3.751%",
-                                    "HP 최대치의 5.691%/4.077%",
-                                    "HP 최대치의 6.032%/4.322%",
-                                    "HP 최대치의 6.373%/4.567%",
-                                    "HP 최대치의 6.829%/4.893%",
-                                    "HP 최대치의 7.284%/5.219%",
-                                    "HP 최대치의 7.739%/5.545%",
-                                    "HP 최대치의 8.195%/5.872%",
-                                    "HP 최대치의 8.65%/6.198%",
-                                    "HP 최대치의 9.105%/6.524%",
-                                    "HP 최대치의 9.674%/6.932%",
-                                    "HP 최대치의 10.243%/7.339%",
-                                    "HP 최대치의 10.812%/7.747%"
+                                    "4.553%/3.262% Max HP",
+                                    "4.894%/3.507% Max HP",
+                                    "5.235%/3.751% Max HP",
+                                    "5.691%/4.077% Max HP",
+                                    "6.032%/4.322% Max HP",
+                                    "6.373%/4.567% Max HP",
+                                    "6.829%/4.893% Max HP",
+                                    "7.284%/5.219% Max HP",
+                                    "7.739%/5.545% Max HP",
+                                    "8.195%/5.872% Max HP",
+                                    "8.65%/6.198% Max HP",
+                                    "9.105%/6.524% Max HP",
+                                    "9.674%/6.932% Max HP",
+                                    "10.243%/7.339% Max HP",
+                                    "10.812%/7.747% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "검의 춤/선회의 춤 2단 공격 피해",
+                                "Desc": "Sword Dance/Whirling Steps 2-Hit DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 5.144%/3.961%",
-                                    "HP 최대치의 5.53%/4.258%",
-                                    "HP 최대치의 5.916%/4.555%",
-                                    "HP 최대치의 6.431%/4.951%",
-                                    "HP 최대치의 6.816%/5.248%",
-                                    "HP 최대치의 7.202%/5.545%",
-                                    "HP 최대치의 7.717%/5.941%",
-                                    "HP 최대치의 8.231%/6.337%",
-                                    "HP 최대치의 8.746%/6.733%",
-                                    "HP 최대치의 9.26%/7.129%",
-                                    "HP 최대치의 9.775%/7.525%",
-                                    "HP 최대치의 10.289%/7.921%",
-                                    "HP 최대치의 10.932%/8.416%",
-                                    "HP 최대치의 11.575%/8.911%",
-                                    "HP 최대치의 12.218%/9.406%"
+                                    "5.144%/3.961% Max HP",
+                                    "5.53%/4.258% Max HP",
+                                    "5.916%/4.555% Max HP",
+                                    "6.431%/4.951% Max HP",
+                                    "6.816%/5.248% Max HP",
+                                    "7.202%/5.545% Max HP",
+                                    "7.717%/5.941% Max HP",
+                                    "8.231%/6.337% Max HP",
+                                    "8.746%/6.733% Max HP",
+                                    "9.26%/7.129% Max HP",
+                                    "9.775%/7.525% Max HP",
+                                    "10.289%/7.921% Max HP",
+                                    "10.932%/8.416% Max HP",
+                                    "11.575%/8.911% Max HP",
+                                    "12.218%/9.406% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "물의 달/수륜 피해",
+                                "Desc": "Luminous Illusion/Water Wheel DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 7.169%/5.062%",
-                                    "HP 최대치의 7.706%/5.441%",
-                                    "HP 최대치의 8.244%/5.821%",
-                                    "HP 최대치의 8.961%/6.327%",
-                                    "HP 최대치의 9.499%/6.707%",
-                                    "HP 최대치의 10.036%/7.086%",
-                                    "HP 최대치의 10.753%/7.592%",
-                                    "HP 최대치의 11.47%/8.099%",
-                                    "HP 최대치의 12.187%/8.605%",
-                                    "HP 최대치의 12.904%/9.111%",
-                                    "HP 최대치의 13.621%/9.617%",
-                                    "HP 최대치의 14.338%/10.123%",
-                                    "HP 최대치의 15.234%/10.756%",
-                                    "HP 최대치의 16.13%/11.389%",
-                                    "HP 최대치의 17.026%/12.021%"
+                                    "7.169%/5.062% Max HP",
+                                    "7.706%/5.441% Max HP",
+                                    "8.244%/5.821% Max HP",
+                                    "8.961%/6.327% Max HP",
+                                    "9.499%/6.707% Max HP",
+                                    "10.036%/7.086% Max HP",
+                                    "10.753%/7.592% Max HP",
+                                    "11.47%/8.099% Max HP",
+                                    "12.187%/8.605% Max HP",
+                                    "12.904%/9.111% Max HP",
+                                    "13.621%/9.617% Max HP",
+                                    "14.338%/10.123% Max HP",
+                                    "15.234%/10.756% Max HP",
+                                    "16.13%/11.389% Max HP",
+                                    "17.026%/12.021% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "사뿐한 회전 지속 시간",
+                                "Desc": "Pirouette Duration",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "기도의 달 지속 시간",
+                                "Desc": "Lunar Prayer Duration",
                                 "ParamLevelList": [
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "평정의 물안개 지속 시간",
+                                "Desc": "Tranquility Aura Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "수련의 춤 · 먼 꿈속 샘물 소리",
-                        "Desc": "머나먼 꿈속 샘물 소리의 춤을 추면 아득한 곳의 수련이 피어나 닐루의 HP 최대치에 기반해 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고, 명중한 적에게 「영원한 침식」 상태를 부여한다.<br>짧은 시간이 지난 후, 영원한 침식 상태인 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><i>「비록 먼 꿈을 본 적은 없지만, 이 춤만이 그 꿈같은 장면을 그려낼 수 있어」</i>",
+                        "Name": "Dance of Abzendegi: Distant Dreams, Listening Spring",
+                        "Desc": "Begins the dance of faraway dreams and springs that hear, causing a Lotus of Distant Waters to bloom, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Nilou's Max HP and applying the Lingering Aeon effect to all opponents hit.<br>After an interval, opponents affected by Lingering Aeon will take <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><i>\"We have never witnessed that distant dream, but this dance can bring it to life.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Nilou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 18.432%",
-                                    "HP 최대치의 19.814%",
-                                    "HP 최대치의 21.197%",
-                                    "HP 최대치의 23.04%",
-                                    "HP 최대치의 24.422%",
-                                    "HP 최대치의 25.805%",
-                                    "HP 최대치의 27.648%",
-                                    "HP 최대치의 29.491%",
-                                    "HP 최대치의 31.334%",
-                                    "HP 최대치의 33.178%",
-                                    "HP 최대치의 35.021%",
-                                    "HP 최대치의 36.864%",
-                                    "HP 최대치의 39.168%",
-                                    "HP 최대치의 41.472%",
-                                    "HP 최대치의 43.776%"
+                                    "18.432% Max HP",
+                                    "19.814% Max HP",
+                                    "21.197% Max HP",
+                                    "23.04% Max HP",
+                                    "24.422% Max HP",
+                                    "25.805% Max HP",
+                                    "27.648% Max HP",
+                                    "29.491% Max HP",
+                                    "31.334% Max HP",
+                                    "33.178% Max HP",
+                                    "35.021% Max HP",
+                                    "36.864% Max HP",
+                                    "39.168% Max HP",
+                                    "41.472% Max HP",
+                                    "43.776% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "영원한 침식 피해",
+                                "Desc": "Lingering Aeon DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 22.528%",
-                                    "HP 최대치의 24.218%",
-                                    "HP 최대치의 25.907%",
-                                    "HP 최대치의 28.16%",
-                                    "HP 최대치의 29.85%",
-                                    "HP 최대치의 31.539%",
-                                    "HP 최대치의 33.792%",
-                                    "HP 최대치의 36.045%",
-                                    "HP 최대치의 38.298%",
-                                    "HP 최대치의 40.55%",
-                                    "HP 최대치의 42.803%",
-                                    "HP 최대치의 45.056%",
-                                    "HP 최대치의 47.872%",
-                                    "HP 최대치의 50.688%",
-                                    "HP 최대치의 53.504%"
+                                    "22.528% Max HP",
+                                    "24.218% Max HP",
+                                    "25.907% Max HP",
+                                    "28.16% Max HP",
+                                    "29.85% Max HP",
+                                    "31.539% Max HP",
+                                    "33.792% Max HP",
+                                    "36.045% Max HP",
+                                    "38.298% Max HP",
+                                    "40.55% Max HP",
+                                    "42.803% Max HP",
+                                    "45.056% Max HP",
+                                    "47.872% Max HP",
+                                    "50.688% Max HP",
+                                    "53.504% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "꽃보라가 맴도는 정원",
-                        "Desc": "파티 내 모든 캐릭터의 원소 타입이 <color style='color:#99FF88;'>풀 원소</color>와 <color style='color:#80C0FF;'>물 원소</color> 캐릭터로 이루어져 있고, 최소 1명의 풀 원소 캐릭터와 1명의 물 원소 캐릭터가 있는 경우,<br>닐루의 <color style='color:#FFD780;'>칠역의 춤</color>의 세 번째 춤이 완료될 때, 근처에 있는 모든 캐릭터에게 30초 동안 지속되는 「황금잔의 선물」 효과를 부여한다.<br>황금잔의 선물 효과를 부여받은 캐릭터가 <color style='color:#99FF88;'>풀 원소 공격</color>을 받으면 근처에 있는 모든 캐릭터의 원소 마스터리가 100pt 증가한다. 지속 시간: 10초. 또한, 개화 반응 발동 시 풀 원핵 대신 「풍요의 핵」을 생성한다.<br>풍요의 핵은 풀 원핵에 비해 생성 후 더 빠르게 폭발하고, 더 넓은 영향 범위를 가진다.<br>풍요의 핵은 만개 및 발화 반응을 발동할 수 없고, 풀 원핵과 최대 수량을 공유한다. 풍요의 핵의 공격은 개화 반응의 풀 원핵의 공격으로 간주한다.<br>파티 내 캐릭터의 원소 타입이 고유 특성 발동 조건을 만족하지 않을 경우 이미 존재하는 황금잔의 선물 효과가 사라진다",
+                        "Name": "Court of Dancing Petals",
+                        "Desc": "When all characters in the party are all <color style='color:#99FF88;'>Dendro</color> or <color style='color:#80C0FF;'>Hydro</color>, and there are at least one Dendro character and one Hydro character:<br>The completion of the third dance step of Nilou's <color style='color:#FFD780;'>Dance of Haftkarsvar</color> will grant all nearby characters the Golden Chalice's Bounty for 30s.<br>Characters under the effect of Golden Chalice's Bounty will increase the Elemental Mastery of all nearby characters by 100 for 10s whenever they are hit by <color style='color:#99FF88;'>Dendro attacks</color>. Also, triggering the Bloom reaction will create Bountiful Cores instead of Dendro Cores.<br>Such Cores will burst very quickly after being created, and they have larger AoEs.<br>Bountiful Cores cannot trigger Hyperbloom or Burgeon, and they share an upper numerical limit with Dendro Cores. Bountiful Core DMG is considered DMG dealt by Dendro Cores produced by Bloom.<br>Should the party not meet the conditions for this Passive Talent, any existing Golden Chalice's Bounty effects will be canceled.",
                         "Icon": "UI_Talent_S_Nilou_05"
                     },
                     {
-                        "Name": "춤추는 영원의 꿈",
-                        "Desc": "닐루의 HP 최대치가 30,000을 넘어갈 때 초과하는 HP 최대치 1,000pt마다 「황금잔의 선물」 상태의 캐릭터가 발동하는 풍요의 핵으로 가하는 피해를 9% 증가시킨다.<br>이러한 방식을 통해 풍요의 핵으로 가하는 피해는 최대 400%까지 증가할 수 있다",
+                        "Name": "Dreamy Dance of Aeons",
+                        "Desc": "Every 1,000 points of Nilou's Max HP above 30,000 will cause the DMG dealt by Bountiful Cores created by characters affected by Golden Chalice's Bounty to increase by 9%.<br>The maximum increase in Bountiful Core DMG that can be achieved this way is 400%.",
                         "Icon": "UI_Talent_S_Nilou_06"
                     },
                     {
-                        "Name": "백옥련 잔",
-                        "Desc": "모험류 요리를 완벽 요리하면 12%의 확률로 생산량의 2배를 획득한다",
+                        "Name": "White Jade Lotus",
+                        "Desc": "When Perfect Cooking is achieved on Food with Adventure-related effects, there is a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_S_Yunjin_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "반월의 춤",
-                        "Desc": "<color style='color:#FFD780;'>칠역의 춤</color>이 아래의 강화 효과를 획득한다:<br> · 물의 달로 주는 피해 65% 증가<br> · 평정의 물안개 지속 시간 6초 증가",
+                        "Name": "Dance of the Waning Moon",
+                        "Desc": "<color style='color:#FFD780;'>Dance of Haftkarsvar</color> will be enhanced as follows:<br> · Luminous Illusion DMG is increased by 65%.<br> · The Tranquility Aura's duration is extended by 6s.",
                         "Icon": "UI_Talent_S_Nilou_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "별하늘의 꽃비",
-                        "Desc": "「황금잔의 선물」 효과를 부여받은 캐릭터가 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 준 후, 해당 적의 <color style='color:#80C0FF;'>물 원소 내성</color>이 35% 감소한다. 지속 시간: 10초. 개화 반응을 발동하여 적에게 피해를 준 후, 해당 적의 <color style='color:#99FF88;'>풀 원소 내성</color>이 35% 감소한다. 지속 시간: 10초.<br>고유 특성 「꽃보라가 맴도는 정원」을 해금해야 한다",
+                        "Name": "The Starry Skies Their Flowers Rain",
+                        "Desc": "After characters affected by the Golden Chalice's Bounty deal <color style='color:#80C0FF;'>Hydro DMG</color> to an opponent, that opponent's <color style='color:#80C0FF;'>Hydro RES</color> will be decreased by 35% for 10s. After a triggered Bloom reaction deals DMG to opponents, their <color style='color:#99FF88;'>Dendro RES</color> will be decreased by 35% for 10s.<br>You need to have unlocked the \"Court of Dancing Petals\" Talent.",
                         "Icon": "UI_Talent_S_Nilou_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "매혹적인 수련의 그림자",
-                        "Desc": "<color style='color:#FFD780;'>수련의 춤 · 먼 꿈속 샘물 소리</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Beguiling Shadowstep",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dance of Abzendegi: Distant Dreams, Listening Spring</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Nilou_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "잔물결의 음절",
-                        "Desc": "<color style='color:#FFD780;'>칠역의 춤</color>의 사뿐한 회전 상태에서 세 번째 춤이 적에게 명중한 후 닐루의 원소 에너지를 15pt 회복하고, 닐루의 <color style='color:#FFD780;'>수련의 춤 · 먼 꿈속 샘물 소리</color>로 주는 피해가 50% 증가한다. 지속 시간: 8초",
+                        "Name": "Fricative Pulse",
+                        "Desc": "After the third dance step of <color style='color:#FFD780;'>Dance of Haftkarsvar</color>'s Pirouette hits opponents, Nilou will gain 15 Elemental Energy, and DMG from her <color style='color:#FFD780;'>Dance of Abzendegi: Distant Dreams, Listening Spring</color> will be increased by 50% for 8s.",
                         "Icon": "UI_Talent_S_Nilou_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "선회하는 유광",
-                        "Desc": "<color style='color:#FFD780;'>칠역의 춤</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Twirling Light",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dance of Haftkarsvar</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Nilou_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "서리를 멎게 하는 현악",
-                        "Desc": "HP 최대치의 1,000pt당 닐루의 치명타 확률이 0.6%만큼 증가하고 치명타 피해가 1.2%만큼 증가한다.<br>해당 방식으로 닐루의 치명타 확률이 최대 30%까지 증가하고, 치명타 피해는 최대 60%까지 증가한다",
+                        "Name": "Frostbreaker's Melody",
+                        "Desc": "For every 1,000 points of Max HP, Nilou's CRIT Rate and CRIT DMG will increase by 0.6% and 1.2% respectively.<br>The maximum increase in CRIT Rate and CRIT DMG via this method is 30% and 60% respectively.",
                         "Icon": "UI_Talent_S_Nilou_04"
                     }
                 ]

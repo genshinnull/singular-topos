@@ -34,14 +34,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 페보니우스 검술 · 백",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Favonius Bladework - Weiss",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.739%",
                                     "39.73%",
@@ -61,7 +61,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.739%",
                                     "39.73%",
@@ -81,7 +81,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "47.455%",
                                     "51.317%",
@@ -101,7 +101,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "49.751%",
                                     "53.8%",
@@ -121,7 +121,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "62.074%",
                                     "67.127%",
@@ -141,7 +141,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "47.3%+60.2%",
                                     "51.15%+65.1%",
@@ -161,27 +161,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -201,7 +201,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -223,14 +223,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "창생법 · 모조 태양꽃",
-                        "Desc": "태양꽃을 생성해 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>태양꽃</color><br>태양꽃은 아래의 특성을 가진다:<br> · 태양꽃을 중심으로 한 영역에서 적이 피해를 받으면 태양꽃은 찰나의 꽃을 피워내 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 주며, 해당 피해는 알베도 방어력의 영향을 받는다.<br> · 찰나의 꽃은 2초마다 1회만 생성된다.<br> · 캐릭터가 태양꽃 위에 있으면, 태양꽃은 바위 원소의 힘을 모아 캐릭터를 일정 높이까지 들어 올리는 크리스탈 플랫폼을 만든다. 크리스탈 플랫폼은 동시에 1개만 존재할 수 있다.<br> · 알베도가 만들어 낸 동시에 1개만 존재할 수 있는 태양꽃은 <color style='color:#FFE699;'>바위 원소 창조물</color>로 간주한다.<br><br><color style='color:#FFD780;'>홀드</color><br>태양꽃이 생성되는 위치를 조정할 수 있다.<br><br><i>이러한 바위 꽃은 연금술의 목적과 일치하는 독특한 특징을 가지고 있다. 대지에서 태어났지만, 하늘 높이 올라가서 태양이 되고 싶어 한다</i>",
+                        "Name": "Abiogenesis: Solar Isotoma",
+                        "Desc": "Albedo creates a Solar Isotoma using alchemy, which deals <color style='color:#FFE699;'>AoE Geo DMG</color> on appearance.<br><br><color style='color:#FFD780;'>Solar Isotoma</color><br>has the following properties:<br> · When opponents within the Solar Isotoma field take DMG, the Solar Isotoma will generate Transient Blossoms which deal <color style='color:#FFE699;'>AoE Geo DMG</color>. DMG dealt scales off Albedo's DEF. <br> · Transient Blossoms can only be generated once every 2s.<br> · When a character is located at the locus of the Solar Isotoma, the Solar Isotoma will accumulate Geo power to form a crystallized platform that lifts the character up to a certain height. Only one crystallized platform can exist at a time.<br> · Solar Isotoma is considered a <color style='color:#FFE699;'>Geo construct</color>. Only one Solar Isotoma created by Albedo himself can exist at a time. <br><br><color style='color:#FFD780;'>Hold</color> to designate the location of the skill.<br><br><i>This Geo bloom has an unusual property mirrored in the aim of alchemy. To rise from the earth, soar into the sky, and become the sun.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Albedo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -250,76 +250,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "찰나의 꽃 피해",
+                                "Desc": "Transient Blossom DMG",
                                 "ParamLevelList": [
-                                    "방어력의 133.6%",
-                                    "방어력의 143.62%",
-                                    "방어력의 153.64%",
-                                    "방어력의 167.0%",
-                                    "방어력의 177.02%",
-                                    "방어력의 187.04%",
-                                    "방어력의 200.4%",
-                                    "방어력의 213.76%",
-                                    "방어력의 227.12%",
-                                    "방어력의 240.48%",
-                                    "방어력의 253.84%",
-                                    "방어력의 267.2%",
-                                    "방어력의 283.9%",
-                                    "방어력의 300.6%",
-                                    "방어력의 317.3%"
+                                    "133.6% DEF",
+                                    "143.62% DEF",
+                                    "153.64% DEF",
+                                    "167.0% DEF",
+                                    "177.02% DEF",
+                                    "187.04% DEF",
+                                    "200.4% DEF",
+                                    "213.76% DEF",
+                                    "227.12% DEF",
+                                    "240.48% DEF",
+                                    "253.84% DEF",
+                                    "267.2% DEF",
+                                    "283.9% DEF",
+                                    "300.6% DEF",
+                                    "317.3% DEF"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초"
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
                                 ]
                             },
                             {
-                                "Desc": "스킬 재사용 대기시간",
+                                "Desc": "Skill CD",
                                 "ParamLevelList": [
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초",
-                                    "4.0초"
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "탄생식 · 대지의 파동",
-                        "Desc": "바위 수정은 알베도의 지시에 따라 폭발해 알베도 전방에 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br>필드 위에 알베도가 만든 태양꽃이 존재할 경우, 태양꽃 영역 안에 생멸의 꽃 7송이가 맹렬하게 피어나면서 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br><br>버스트 피해와 생멸의 꽃 피해는 찰나의 꽃을 만들어 낼 수 없다.<br><br><i>백악색 왕자의 명령에 따라, 대지의 창조물이 용솟음친다</i>",
+                        "Name": "Rite of Progeniture: Tectonic Tide",
+                        "Desc": "Under Albedo's command, Geo crystals surge and burst forth, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> in front of him.<br>If a Solar Isotoma created by Albedo himself is on the field, 7 Fatal Blossoms will be generated in the Solar Isotoma field, bursting violently into bloom and dealing <color style='color:#FFE699;'>AoE Geo DMG</color>.<br><br>Tectonic Tide DMG and Fatal Blossom DMG will not generate Transient Blossoms.<br><br><i>Under the Kreideprinz's command, the tectonic tide of creation seethes into life.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Albedo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "버스트 피해",
+                                "Desc": "Burst DMG",
                                 "ParamLevelList": [
                                     "367.2%",
                                     "394.74%",
@@ -339,47 +339,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "생멸의 꽃 피해",
+                                "Desc": "Fatal Blossom DMG",
                                 "ParamLevelList": [
-                                    "꽃마다 72.0%",
-                                    "꽃마다 77.4%",
-                                    "꽃마다 82.8%",
-                                    "꽃마다 90.0%",
-                                    "꽃마다 95.4%",
-                                    "꽃마다 100.8%",
-                                    "꽃마다 108.0%",
-                                    "꽃마다 115.2%",
-                                    "꽃마다 122.4%",
-                                    "꽃마다 129.6%",
-                                    "꽃마다 136.8%",
-                                    "꽃마다 144.0%",
-                                    "꽃마다 153.0%",
-                                    "꽃마다 162.0%",
-                                    "꽃마다 171.0%"
+                                    "72.0% each",
+                                    "77.4% each",
+                                    "82.8% each",
+                                    "90.0% each",
+                                    "95.4% each",
+                                    "100.8% each",
+                                    "108.0% each",
+                                    "115.2% each",
+                                    "122.4% each",
+                                    "129.6% each",
+                                    "136.8% each",
+                                    "144.0% each",
+                                    "153.0% each",
+                                    "162.0% each",
+                                    "171.0% each"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -403,56 +403,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "백악색의 위압",
-                        "Desc": "<color style='color:#FFD780;'>창생법 · 모조 태양꽃</color>의 찰나의 꽃이 HP가 50% 미만인 적에게 주는 피해가 25% 증가한다",
+                        "Name": "Calcite Might",
+                        "Desc": "Transient Blossoms generated by <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> deal 25% more DMG to opponents whose HP is below 50%.",
                         "Icon": "UI_Talent_S_Albedo_05"
                     },
                     {
-                        "Name": "병 속 인간의 지혜",
-                        "Desc": "<color style='color:#FFD780;'>탄생식 · 대지의 파동</color> 발동 시 주변의 파티 내 캐릭터의 원소 마스터리가 125pt 증가한다. 지속 시간: 10초",
+                        "Name": "Homuncular Nature",
+                        "Desc": "Using <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> increases the Elemental Mastery of nearby party members by 125 for 10s.",
                         "Icon": "UI_Talent_S_Albedo_06"
                     },
                     {
-                        "Name": "천재의 발견",
-                        "Desc": "무기 돌파 소재 합성 시 10%의 확률로 생산량의 2배를 획득한다",
+                        "Name": "Flash of Genius",
+                        "Desc": "When Albedo crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "에덴의 꽃",
-                        "Desc": "알베도의 <color style='color:#FFD780;'>창생법 · 모조 태양꽃</color>으로 생성된 찰나의 꽃이 피어날 때, 알베도 자신의 원소 에너지가 1.2pt 회복된다",
+                        "Name": "Flower of Eden",
+                        "Desc": "Transient Blossoms generated by Albedo's <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> regenerate 1.2 Energy for Albedo.",
                         "Icon": "UI_Talent_S_Albedo_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "현생의 누대",
-                        "Desc": "<color style='color:#FFD780;'>창생법 · 모조 태양꽃</color>의 찰나의 꽃이 피어날 때 알베도에게 생멸 카운트 효과를 부여한다. 지속 시간: 30초<br> · <color style='color:#FFD780;'>탄생식 · 대지의 파동</color>을 발동하면 모든 생멸 카운트 효과를 지우고, 지운 스택이 많을수록 탄생식 · 대지의 파동의 버스트 피해와 생멸의 꽃으로 주는 피해가 증가한다.<br> · 생멸 카운트가 1스택 쌓일 때마다 피해가 알베도 방어력의 30%만큼 증가한다.<br> · 최대 중첩수: 4회",
+                        "Name": "Opening of Phanerozoic",
+                        "Desc": "Transient Blossoms generated by <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> grant Albedo Fatal Reckoning for 30s:<br> · Unleashing <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> consumes all stacks of Fatal Reckoning. Each stack of Fatal Reckoning consumed increases the DMG dealt by Fatal Blossoms and Rite of Progeniture: Tectonic Tide's burst DMG by 30% of Albedo's DEF.<br> · This effect stacks up to 4 times.",
                         "Icon": "UI_Talent_S_Albedo_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "태양의 꽃",
-                        "Desc": "<color style='color:#FFD780;'>창생법 · 모조 태양꽃</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Grace of Helios",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Albedo_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "신성의 추락",
-                        "Desc": "태양꽃 범위 안에 있는 현재 필드 위 캐릭터의 낙하 공격 피해가 30% 증가한다",
+                        "Name": "Descent of Divinity",
+                        "Desc": "Active party members within the Solar Isotoma field have their Plunging Attack DMG increased by 30%.",
                         "Icon": "UI_Talent_S_Albedo_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "명왕누대의 파동",
-                        "Desc": "<color style='color:#FFD780;'>탄생식 · 대지의 파동</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Tide of Hadean",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Albedo_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "무구의 흙",
-                        "Desc": "태양꽃 범위 안에 있는 현재 필드 위 캐릭터가 결정 반응으로 생성된 보호막의 보호를 받고 있을 경우 주는 피해가 17% 증가한다",
+                        "Name": "Dust of Purification",
+                        "Desc": "Active party members within the Solar Isotoma field who are protected by a shield created by Crystallize have their DMG increased by 17%.",
                         "Icon": "UI_Talent_S_Albedo_04"
                     }
                 ]

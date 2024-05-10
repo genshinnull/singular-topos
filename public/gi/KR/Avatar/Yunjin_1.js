@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 구름을 스치는 격투",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Cloud-Grazing Strike",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.506%",
                                     "43.803%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "40.248%",
                                     "43.524%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "22.962%+27.52%",
                                     "24.831%+29.76%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "23.994%+28.81%",
                                     "25.947%+31.155%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "67.338%",
                                     "72.819%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,123 +204,123 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "선운개상",
-                        "Desc": "운 선생의 무술극 자세는 실제로 적을 막을 수 있다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>구름을 가르는 기세로 장창을 휘둘러 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>선회하는 구름의 기세로 차지한 후 보호막을 생성한다. 피해 흡수량은 운근 HP 최대치의 영향을 받으며, 모든 원소 피해와 물리 피해에 대해 150%의 흡수 효과가 있다. 보호막은 원소전투 스킬이 종료될 때까지 지속된다.<br>스킬 버튼에서 손을 떼거나 지속 시간 종료 또는 보호막이 파괴되면, 장창을 휘둘러 축적한 힘을 방출해 공격하고 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>차지 시간에 따라 발동 상태가 1단 차지와 2단 차지로 나뉜다.<br><br><i>무대 위 화려한 순간 뒤엔 무대 아래에서 쌓은 수년의 노력이 있다</i>",
+                        "Name": "Opening Flourish",
+                        "Desc": "Ms. Yun may just be acting out fights on stage, but her skills with the spear are real enough to defend against her foes.<br><br><color style='color:#FFD780;'>Press</color><br>Flourishes her polearm in a cloud-grasping stance, dealing <color style='color:#FFE699;'>Geo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Takes up the Opening Flourish stance and charges up, forming a shield. DMG Absorption is based on Yun Jin's Max HP and has 150% effectiveness against all Elemental DMG and Physical DMG. The shield lasts until she finishes unleashing her Elemental Skill.<br>When the skill is released, when its duration ends, or when the shield breaks, Yun Jin will unleash the charged energy as an attack, dealing <color style='color:#FFE699;'>Geo DMG</color>.<br>Based on the time spent charging, it will either unleash an attack at Charge Level 1 or Level 2.<br><br><i>One glorious moment on-stage, a decade of preparation behind it.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yunjin_01",
                         "ParamDesc": [
                             {
-                                "Desc": "짧은 터치 피해",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
-                                    "방어력의 149.12%",
-                                    "방어력의 160.304%",
-                                    "방어력의 171.488%",
-                                    "방어력의 186.4%",
-                                    "방어력의 197.584%",
-                                    "방어력의 208.768%",
-                                    "방어력의 223.68%",
-                                    "방어력의 238.592%",
-                                    "방어력의 253.504%",
-                                    "방어력의 268.416%",
-                                    "방어력의 283.328%",
-                                    "방어력의 298.24%",
-                                    "방어력의 316.88%",
-                                    "방어력의 335.52%",
-                                    "방어력의 354.16%"
+                                    "149.12% DEF",
+                                    "160.304% DEF",
+                                    "171.488% DEF",
+                                    "186.4% DEF",
+                                    "197.584% DEF",
+                                    "208.768% DEF",
+                                    "223.68% DEF",
+                                    "238.592% DEF",
+                                    "253.504% DEF",
+                                    "268.416% DEF",
+                                    "283.328% DEF",
+                                    "298.24% DEF",
+                                    "316.88% DEF",
+                                    "335.52% DEF",
+                                    "354.16% DEF"
                                 ]
                             },
                             {
-                                "Desc": "1단 차지 피해",
+                                "Desc": "Charge Level 1 DMG",
                                 "ParamLevelList": [
-                                    "방어력의 260.96%",
-                                    "방어력의 280.532%",
-                                    "방어력의 300.104%",
-                                    "방어력의 326.2%",
-                                    "방어력의 345.772%",
-                                    "방어력의 365.344%",
-                                    "방어력의 391.44%",
-                                    "방어력의 417.536%",
-                                    "방어력의 443.632%",
-                                    "방어력의 469.728%",
-                                    "방어력의 495.824%",
-                                    "방어력의 521.92%",
-                                    "방어력의 554.54%",
-                                    "방어력의 587.16%",
-                                    "방어력의 619.78%"
+                                    "260.96% DEF",
+                                    "280.532% DEF",
+                                    "300.104% DEF",
+                                    "326.2% DEF",
+                                    "345.772% DEF",
+                                    "365.344% DEF",
+                                    "391.44% DEF",
+                                    "417.536% DEF",
+                                    "443.632% DEF",
+                                    "469.728% DEF",
+                                    "495.824% DEF",
+                                    "521.92% DEF",
+                                    "554.54% DEF",
+                                    "587.16% DEF",
+                                    "619.78% DEF"
                                 ]
                             },
                             {
-                                "Desc": "2단 차지 피해",
+                                "Desc": "Charge Level 2 DMG",
                                 "ParamLevelList": [
-                                    "방어력의 372.8%",
-                                    "방어력의 400.76%",
-                                    "방어력의 428.72%",
-                                    "방어력의 466.0%",
-                                    "방어력의 493.96%",
-                                    "방어력의 521.92%",
-                                    "방어력의 559.2%",
-                                    "방어력의 596.48%",
-                                    "방어력의 633.76%",
-                                    "방어력의 671.04%",
-                                    "방어력의 708.32%",
-                                    "방어력의 745.6%",
-                                    "방어력의 792.2%",
-                                    "방어력의 838.8%",
-                                    "방어력의 885.4%"
+                                    "372.8% DEF",
+                                    "400.76% DEF",
+                                    "428.72% DEF",
+                                    "466.0% DEF",
+                                    "493.96% DEF",
+                                    "521.92% DEF",
+                                    "559.2% DEF",
+                                    "596.48% DEF",
+                                    "633.76% DEF",
+                                    "671.04% DEF",
+                                    "708.32% DEF",
+                                    "745.6% DEF",
+                                    "792.2% DEF",
+                                    "838.8% DEF",
+                                    "885.4% DEF"
                                 ]
                             },
                             {
-                                "Desc": "보호막 흡수량",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 12.0%+1155.43225",
-                                    "HP 최대치의 12.9%+1270.99158",
-                                    "HP 최대치의 13.8%+1396.18079",
-                                    "HP 최대치의 15.0%+1531.0",
-                                    "HP 최대치의 15.9%+1675.4491",
-                                    "HP 최대치의 16.8%+1829.5282",
-                                    "HP 최대치의 18.0%+1993.23718",
-                                    "HP 최대치의 19.2%+2166.57617",
-                                    "HP 최대치의 20.4%+2349.54492",
-                                    "HP 최대치의 21.6%+2542.1438",
-                                    "HP 최대치의 22.8%+2744.37256",
-                                    "HP 최대치의 24.0%+2956.2312",
-                                    "HP 최대치의 25.5%+3177.71997",
-                                    "HP 최대치의 27.0%+3408.83838",
-                                    "HP 최대치의 28.5%+3649.58691"
+                                    "12.0% Max HP+1155.43225",
+                                    "12.9% Max HP+1270.99158",
+                                    "13.8% Max HP+1396.18079",
+                                    "15.0% Max HP+1531.0",
+                                    "15.9% Max HP+1675.4491",
+                                    "16.8% Max HP+1829.5282",
+                                    "18.0% Max HP+1993.23718",
+                                    "19.2% Max HP+2166.57617",
+                                    "20.4% Max HP+2349.54492",
+                                    "21.6% Max HP+2542.1438",
+                                    "22.8% Max HP+2744.37256",
+                                    "24.0% Max HP+2956.2312",
+                                    "25.5% Max HP+3177.71997",
+                                    "27.0% Max HP+3408.83838",
+                                    "28.5% Max HP+3649.58691"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초"
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "절벽을 깎는 깃발",
-                        "Desc": "<color style='color:#FFE699;'>바위 원소 범위 피해</color>를 주고, 근처 파티 내 모든 캐릭터에게 「비운의 깃발」을 부여한다.<br><br><color style='color:#FFD780;'>비운의 깃발</color><br>적에게 일반 공격 피해를 주면 운근의 방어력을 기반으로 주는 피해가 증가한다.<br><br>「비운의 깃발」 효과는 지속 시간 종료 또는 일정 횟수 발동 후 사라진다.<br>일반 공격 1회로 동시에 다수의 적에게 명중 시, 명중한 적의 수에 따라 발동 횟수를 소모한다. 파티 내에 「비운의 깃발」을 보유한 캐릭터의 발동 횟수는 따로 계산된다.<br><br><i>「북소리가 울리고 칼과 창이 전장을 가르면, 가인은 깃발을 잡는 대장군으로 변신한다.」</i><br><i>「붉은 융단에 악기 소리가 울려 퍼지니, 그녀가 요마를 소탕하는 자태를 보아라」</i>",
+                        "Name": "Cliffbreaker's Banner",
+                        "Desc": "Deals <color style='color:#FFE699;'>AoE Geo DMG</color> and grants all nearby party members a Flying Cloud Flag Formation.<br><br><color style='color:#FFD780;'>Flying Cloud Flag Formation</color><br>When Normal Attack DMG is dealt to opponents, Bonus DMG will be dealt based on Yun Jin's current DEF.<br><br>The effects of this skill will be cleared after a set duration or after being triggered a specific number of times.<br>When one Normal Attack hits multiple opponents, the effect is triggered multiple times according to the number of opponents hit. The number of times that the effect is triggered is counted independently for each member of the party with Flying Cloud Flag Formation.<br><br><i>As the drums resound, as swords and halberds weave and clash, the doyenne is transformed into a mighty general.</i><br><i>As the instruments on stage strum in unison, lo, see how she vanquishes these demons!</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Yunjin_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "244.0%",
                                     "262.3%",
@@ -340,87 +340,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "피해량 증가",
+                                "Desc": "DMG Increase",
                                 "ParamLevelList": [
-                                    "방어력의 32.16%",
-                                    "방어력의 34.572%",
-                                    "방어력의 36.984%",
-                                    "방어력의 40.2%",
-                                    "방어력의 42.612%",
-                                    "방어력의 45.024%",
-                                    "방어력의 48.24%",
-                                    "방어력의 51.456%",
-                                    "방어력의 54.672%",
-                                    "방어력의 57.888%",
-                                    "방어력의 61.104%",
-                                    "방어력의 64.32%",
-                                    "방어력의 68.34%",
-                                    "방어력의 72.36%",
-                                    "방어력의 76.38%"
+                                    "32.16% DEF",
+                                    "34.572% DEF",
+                                    "36.984% DEF",
+                                    "40.2% DEF",
+                                    "42.612% DEF",
+                                    "45.024% DEF",
+                                    "48.24% DEF",
+                                    "51.456% DEF",
+                                    "54.672% DEF",
+                                    "57.888% DEF",
+                                    "61.104% DEF",
+                                    "64.32% DEF",
+                                    "68.34% DEF",
+                                    "72.36% DEF",
+                                    "76.38% DEF"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "적용 횟수",
+                                "Desc": "Trigger Quota",
                                 "ParamLevelList": [
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회",
-                                    "30.0회"
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "본심 유지",
-                        "Desc": "피격 시 발동하는 <color style='color:#FFD780;'>선운개상</color>이 홀드 2단 차지 형식으로 발동된다",
+                        "Name": "True to Oneself",
+                        "Desc": "Using <color style='color:#FFD780;'>Opening Flourish</color> at the precise moment when Yun Jin is attacked will unleash its Level 2 Charged (Hold) form.",
                         "Icon": "UI_Talent_S_Yunjin_05"
                     },
                     {
-                        "Name": "전통 타파",
-                        "Desc": "파티 내에 1/2/3/4가지 원소 타입의 캐릭터 존재 시, <color style='color:#FFD780;'>「비운의 깃발」</color>이 제공하는 일반 공격 피해 증가 효과의 수치가 각각 운근 방어력의 2.5%/5%/7.5%/11.5%만큼 추가된다",
+                        "Name": "Breaking Conventions",
+                        "Desc": "The Normal Attack DMG Bonus granted by <color style='color:#FFD780;'>Flying Cloud Flag Formation</color> is further increased by 2.5%/5%/7.5%/11.5% of Yun Jin's DEF when the party contains characters of 1/2/3/4 Elemental Types, respectively.",
                         "Icon": "UI_Talent_S_Yunjin_06"
                     },
                     {
-                        "Name": "담백한 식단",
-                        "Desc": "모험류 요리를 완벽 요리하면 12%의 확률로 생산량의 2배를 획득한다",
+                        "Name": "Light Nourishment",
+                        "Desc": "When Perfect Cooking is achieved on Food with Adventure-related effects, there is a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_S_Yunjin_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "노련한 승마술",
-                        "Desc": "<color style='color:#FFD780;'>선운개상</color>의 재사용 대기시간이 18% 감소한다",
+                        "Name": "Thespian Gallop",
+                        "Desc": "<color style='color:#FFD780;'>Opening Flourish's</color> CD is decreased by 18%.",
                         "Icon": "UI_Talent_S_Yunjin_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "다양한 소품",
-                        "Desc": "<color style='color:#FFD780;'>「절벽을 깎는 깃발」</color> 발동 후, 주변의 파티 내 모든 캐릭터가 일반 공격으로 주는 피해가 15% 증가한다. 지속 시간: 12초",
+                        "Name": "Myriad Mise-En-Scène",
+                        "Desc": "After <color style='color:#FFD780;'>Cliffbreaker's Banner</color> is unleashed, all nearby party members' Normal Attack DMG is increased by 15% for 12s.",
                         "Icon": "UI_Talent_S_Yunjin_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "장군의 몸동작",
-                        "Desc": "<color style='color:#FFD780;'>절벽을 깎는 깃발</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Seafaring General",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Cliffbreaker's Banner</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yunjin_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "승당의 경지",
-                        "Desc": "운근이 결정 반응을 발동하면 방어력이 20% 증가한다. 지속 시간: 12초",
+                        "Name": "Flower and a Fighter",
+                        "Desc": "When Yun Jin triggers the Crystallize Reaction, her DEF is increased by 20% for 12s.",
                         "Icon": "UI_Talent_S_Yunjin_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "걸출한 명배우",
-                        "Desc": "<color style='color:#FFD780;'>선운개상</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Famed Throughout the Land",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Opening Flourish</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yunjin_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "장엄하고 익살스러운 노랫소리",
-                        "Desc": "<color style='color:#FFD780;'>「비운의 깃발」</color> 상태에 있는 캐릭터의 일반 공격의 공격 속도가 12% 증가한다",
+                        "Name": "Decorous Harmony",
+                        "Desc": "Characters under the effects of the <color style='color:#FFD780;'>Flying Cloud Flag Formation</color> have their Normal ATK SPD increased by 12%.",
                         "Icon": "UI_Talent_S_Yunjin_04"
                     }
                 ]

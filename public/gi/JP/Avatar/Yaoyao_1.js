@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 顛撲連撃槍",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Toss 'N' Turn Spear",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "51.001%",
                                     "55.153%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.443%",
                                     "51.304%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "31.377%+32.946%",
                                     "33.931%+35.627%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "77.931%",
                                     "84.275%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.66%",
                                     "121.83%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "祥雲団々落清白",
-                        "Desc": "とある仙人特製の仕掛け——「月桂 · 投擲型」を出撃させて、ヨォーヨの悩みを解消してもらう。<br>長押しによって攻撃方法が変わる。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、投擲方向を調整する。<br><br><color style='color:#FFD780;'>月桂 · 投擲型</color><br>白玉大根を投げて、キャラクターまたは敵に命中すると爆発し、一定範囲内の敵に<color style='color:#99FF88;'>草元素ダメージ</color>を与える。同時に、その範囲内にいるキャラクターのHPを回復する、回復量はヨォーヨのHP上限によって決まる。敵およびキャラクターに命中しなかった場合、白玉大根は命中した位置に残り、キャラクターまたは敵に触れた時、あるいは継続時間終了時に爆発する。<br>月桂 · 投擲型は近くの状況に応じて、白玉大根の投擲目標を選択する。<br> · 周囲のキャラクター全員のHPが70%を超えている場合、近くの敵1体に向けて投擲する。<br> · 周囲にHP70%以下のキャラクターがいる場合、そのうちHPの割合が最も低いキャラクターに向けて投擲する。周囲に敵が存在せず、かつ周囲のキャラクター全員のHPが70%を超えており100%未満の場合、キャラクターに向けて投擲する。そうでない場合、周囲に向けてランダムに投擲する。<br><br>月桂 · 投擲型は同時に最大2体まで存在可能。<br><br><i>「大根が市場に出回って、医者いらず！あっ、大根がなんでも治せるってわけじゃないの。でも、たくさん食べたほうがいいのは確かだよ！」</i>",
+                        "Name": "Raphanus Sky Cluster",
+                        "Desc": "Calls upon \"Yuegui: Throwing Mode,\" a special device created by a certain adeptus to help Yaoyao solve her problems.<br>This skill will be used differently in Holding Mode.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode to adjust the throw direction.<br><br><color style='color:#FFD780;'>Yuegui: Throwing Mode</color><br>Throws out White Jade Radishes that will explode upon hitting characters or opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> to opponents within a certain AoE, and healing characters within that same AoE based on Yaoyao's Max HP. If a radish does not hit either an opponent or a character, the radish will remain where it is and explode on contact with a character or opponent, or will explode after its duration expires.<br>Yuegui: Throwing Mode will choose its radish-throw targets.<br> · If all nearby characters have more than 70% HP remaining, then it will throw the radish at a nearby opponent.<br> · If nearby characters have 70% or less HP remaining, it will throw a radish at the character with the lowest HP percentage remaining. If no opponents exist nearby, Yuegui will also throw White Jade Radishes at characters if they all have more than 70% HP and less than 100% HP remaining. Otherwise, it will throw radishes into the area at random.<br><br>A maximum of 2 instances of Yuegui: Throwing Mode can exist at any one time.<br><br><i>\"A radish a day keeps trouble away! ... Oh, this isn't about a radish's medical properties, exactly, but it does have some health benefits, yeah!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yaoyao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "白玉大根のダメージ",
+                                "Desc": "White Jade Radish DMG",
                                 "ParamLevelList": [
                                     "29.92%",
                                     "32.164%",
@@ -211,96 +211,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "白玉大根の回復量",
+                                "Desc": "White Jade Radish Healing",
                                 "ParamLevelList": [
-                                    "1.714%HP上限+165.07991",
-                                    "1.843%HP上限+181.59019",
-                                    "1.971%HP上限+199.47635",
-                                    "2.143%HP上限+218.73834",
-                                    "2.271%HP上限+239.37621",
-                                    "2.4%HP上限+261.38992",
-                                    "2.571%HP上限+284.77948",
-                                    "2.743%HP上限+309.54492",
-                                    "2.914%HP上限+335.68619",
-                                    "3.086%HP上限+363.20334",
-                                    "3.257%HP上限+392.09634",
-                                    "3.429%HP上限+422.3652",
-                                    "3.643%HP上限+454.00992",
-                                    "3.857%HP上限+487.03049",
-                                    "4.071%HP上限+521.42694"
+                                    "1.714% Max HP+165.07991",
+                                    "1.843% Max HP+181.59019",
+                                    "1.971% Max HP+199.47635",
+                                    "2.143% Max HP+218.73834",
+                                    "2.271% Max HP+239.37621",
+                                    "2.4% Max HP+261.38992",
+                                    "2.571% Max HP+284.77948",
+                                    "2.743% Max HP+309.54492",
+                                    "2.914% Max HP+335.68619",
+                                    "3.086% Max HP+363.20334",
+                                    "3.257% Max HP+392.09634",
+                                    "3.429% Max HP+422.3652",
+                                    "3.643% Max HP+454.00992",
+                                    "3.857% Max HP+487.03049",
+                                    "4.071% Max HP+521.42694"
                                 ]
                             },
                             {
-                                "Desc": "月桂 · 投擲型の継続時間",
+                                "Desc": "Yuegui: Throwing Mode Duration",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "白玉大根の継続時間",
+                                "Desc": "White Jade Radish Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "玉顆珊々月中落",
-                        "Desc": "とある仙人の言いつけに従い、緊急時に月桂の潜在能力をすべて解放し、周囲の敵に<color style='color:#99FF88;'>草元素ダメージ</color>を与え、向かうところ敵なし（ある意味）の「桂子仙機」状態に入る。<br><br><color style='color:#FFD780;'>桂子仙機</color><br> · 生成された白玉大根の与えるダメージ及び回復量が、このスキルのステータス詳細を参照するようになる。爆発時に周囲チーム全員のHPを回復し、与える<color style='color:#99FF88;'>草元素ダメージ</color>が元素爆発ダメージと見なされるようになる。<br> · 最大数に達するまで、周期的に「月桂 · 跳躍型」を召喚する。月桂 · 跳躍型は元素スキル「祥雲団々落清白」によって召喚された月桂 · 投擲型と同じ行動パターンを持つ。月桂 · 跳躍型は同時に最大3体まで存在可能。<br> · ヨォーヨの移動速度+15%。<br> · ヨォーヨの<color style='color:#99FF88;'>草元素耐性</color>を上昇させる。<br><br>桂子仙機状態は退場時に解除される。桂子仙機状態終了時、残っている月桂 · 跳躍型はクリアされる。<br><br><i>「この子とその子、どっちが月桂か分からない？変なの、ここにいるみんなが月桂なんだよ！」</i>",
+                        "Name": "Moonjade Descent",
+                        "Desc": "At the enjoinment of a certain adeptus, Yuegui's full potential can be unleashed in an emergency, dealing <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents and entering an (in some sense) unsurpassed Adeptal Legacy state.<br><br><color style='color:#FFD780;'>Adeptal Legacy</color><br> · White Jade Radishes generated will be changed to heal and deal DMG according to this skill. Explosions will heal all nearby party members, and the <color style='color:#99FF88;'>Dendro DMG</color> that they deal will be viewed as Elemental Burst DMG instead.<br> · Summons \"Yuegui: Jumping Mode\" at intervals until their limit has been reached. The behavior of this version of Yuegui is the same as that of \"Yuegui: Throwing Mode\" in the Elemental Skill, Raphanus Sky Cluster. A maximum of 3 Yuegui: Jumping Mode can exist at any one time.<br> · Yaoyao's Movement SPD is increased by 15%.<br> · Yaoyao's <color style='color:#99FF88;'>Dendro RES</color> will be increased.<br><br>The Adeptal Legacy state will end once Yaoyao is off-field, and all remaining Yuegui: Jumping Mode will be cleared once this state ends.<br><br><i>\"Eh? Which one of these is actually Yuegui, you ask? Aren't they all Yuegui?\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Yaoyao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "114.56%",
                                     "123.152%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "桂子仙機白玉大根のダメージ",
+                                "Desc": "Adeptal Legacy White Jade Radish DMG",
                                 "ParamLevelList": [
                                     "72.16%",
                                     "77.572%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "桂子仙機白玉大根の回復量",
+                                "Desc": "Adeptal Legacy White Jade Radish Healing",
                                 "ParamLevelList": [
-                                    "2.017%HP上限+194.21231",
-                                    "2.168%HP上限+213.63625",
-                                    "2.319%HP上限+234.67883",
-                                    "2.521%HP上限+257.34009",
-                                    "2.672%HP上限+281.62",
-                                    "2.823%HP上限+307.51859",
-                                    "3.025%HP上限+335.0358",
-                                    "3.227%HP上限+364.17169",
-                                    "3.429%HP上限+394.92627",
-                                    "3.63%HP上限+427.29947",
-                                    "3.832%HP上限+461.29135",
-                                    "4.034%HP上限+496.90189",
-                                    "4.286%HP上限+534.1311",
-                                    "4.538%HP上限+572.97894",
-                                    "4.79%HP上限+613.4455"
+                                    "2.017% Max HP+194.21231",
+                                    "2.168% Max HP+213.63625",
+                                    "2.319% Max HP+234.67883",
+                                    "2.521% Max HP+257.34009",
+                                    "2.672% Max HP+281.62",
+                                    "2.823% Max HP+307.51859",
+                                    "3.025% Max HP+335.0358",
+                                    "3.227% Max HP+364.17169",
+                                    "3.429% Max HP+394.92627",
+                                    "3.63% Max HP+427.29947",
+                                    "3.832% Max HP+461.29135",
+                                    "4.034% Max HP+496.90189",
+                                    "4.286% Max HP+534.1311",
+                                    "4.538% Max HP+572.97894",
+                                    "4.79% Max HP+613.4455"
                                 ]
                             },
                             {
-                                "Desc": "草元素耐性アップ",
+                                "Desc": "Dendro RES Bonus",
                                 "ParamLevelList": [
                                     "50.0%",
                                     "50.0%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "桂子仙機の継続時間",
+                                "Desc": "Adeptal Legacy Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "天星零落",
-                        "Desc": "<color style='color:#FFD780;'>玉顆珊々月中落</color>の桂子仙機状態中、ヨォーヨがダッシュ、ジャンプ、またはダッシュしたままの状態にある時、近くの敵に白玉大根を投げ続ける。この方法で投げられる白玉大根は0.6秒毎に1本のみ。",
+                        "Name": "Starscatter",
+                        "Desc": "While affected by the Adeptal Legacy state caused by <color style='color:#FFD780;'>Moonjade Descent</color>, Yaoyao will constantly throw White Jade Radishes at nearby opponents when she is sprinting, jumping, or running. She can throw 1 White Jade Radish this way once every 0.6s.",
                         "Icon": "UI_Talent_S_Yaoyao_05"
                     },
                     {
-                        "Name": "先意承問",
-                        "Desc": "<color style='color:#FFD780;'>白玉大根</color>爆発時、影響範囲内にいるフィールド上キャラクターのHPを1秒毎に1度だけ回復する。回復量はヨォーヨのHP上限の0.8%に相当する。継続時間5秒。",
+                        "Name": "In Others' Shoes",
+                        "Desc": "When <color style='color:#FFD780;'>White Jade Radishes</color> explode, active characters within their AoE will regain HP every 1s based on 0.8% of Yaoyao's Max HP. This effect lasts 5s.",
                         "Icon": "UI_Talent_S_Yaoyao_06"
                     },
                     {
-                        "Name": "爪立ち · 躡景足跡",
-                        "Desc": "チーム内にヨォーヨがいる時、チーム内の自身のキャラクターが晶蝶などの一部生物に近づいても気付かれなくなる。<br>効果のある生物は図鑑の「生物誌-野生生物」の「その他」分類から確認できる。",
+                        "Name": "Tailing on Tiptoes",
+                        "Desc": "When Yaoyao is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.<br>Check the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
                         "Icon": "UI_Talent_S_Yaoyao_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "瑶閣賜物",
-                        "Desc": "<color style='color:#FFD780;'>白玉大根</color>爆発時、影響範囲内にいるフィールド上キャラクターの<color style='color:#99FF88;'>草元素ダメージ</color>+15%、継続時間8秒。また、スタミナを15ポイント回復する。この方法によるスタミナの回復は、5秒毎に1回のみ可能。",
+                        "Name": "Adeptus' Tutelage",
+                        "Desc": "When <color style='color:#FFD780;'>White Jade Radishes</color> explode, active characters within their AoE will gain 15% <color style='color:#99FF88;'>Dendro DMG Bonus</color> for 8s and have 15 Stamina restored to them. This form of Stamina Restoration can only be triggered every 5s.",
                         "Icon": "UI_Talent_S_Yaoyao_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "正思無邪",
-                        "Desc": "<color style='color:#FFD780;'>玉顆珊々月中落</color>の桂子仙機状態にある時、白玉大根の爆発が敵に命中すると、ヨォーヨの元素エネルギーを3ポイント回復する。この方法による元素エネルギーの回復は、0.8秒毎に1回のみ可能。",
+                        "Name": "Innocent",
+                        "Desc": "While affected by the Adeptal Legacy state caused by <color style='color:#FFD780;'>Moonjade Descent</color>, if White Jade Radish explosions hit opponents, 3 Energy will be restored to Yaoyao. This form of Energy regeneration can occur once every 0.8s.",
                         "Icon": "UI_Talent_S_Yaoyao_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "懇々善道",
-                        "Desc": "<color style='color:#FFD780;'>祥雲団々落清白</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Loyal and Kind",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Raphanus Sky Cluster</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yaoyao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "愛嬌悠々",
-                        "Desc": "<color style='color:#FFD780;'>祥雲団々落清白</color>、または<color style='color:#FFD780;'>玉顆珊々月中落</color>を発動後、ヨォーヨのHP上限の0.3%を基にヨォーヨの元素熟知をアップする、継続時間8秒。この方法でアップできる元素熟知は最大120までとなる。",
+                        "Name": "Winsome",
+                        "Desc": "After using <color style='color:#FFD780;'>Raphanus Sky Cluster</color> or <color style='color:#FFD780;'>Moonjade Descent</color>, Yaoyao's Elemental Mastery will be increased based on 0.3% of her Max HP for 8s. The maximum Elemental Mastery she can gain this way is 120.",
                         "Icon": "UI_Talent_S_Yaoyao_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "惻隠本義",
-                        "Desc": "<color style='color:#FFD780;'>玉顆珊々月中落</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Compassionate",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Moonjade Descent</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yaoyao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "慈恵仁心",
-                        "Desc": "<color style='color:#FFD780;'>月桂 · 投擲型</color>が白玉大根を2回投げるたびに、次の投擲で「超スゴイ！大根」を追加で1本投げる。白玉大根と比べて、「超スゴイ！大根」は爆発時により広い影響範囲を持つ。また爆発時に以下の効果を発動する。<br> · ヨォーヨの攻撃力の75%を基準に、<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。<br> · ヨォーヨのHP上限の7.5%を基準に、範囲内にいるフィールド上キャラクターのHPを回復する。<br><br>月桂 · 投擲型1体につき、「超スゴイ！大根」は最大2回まで投げられる。",
+                        "Name": "Beneficent",
+                        "Desc": "For every 2 White Jade Radishes <color style='color:#FFD780;'>Yuegui: Throwing Mode</color> throws out, the next throw will also release a Mega Radish that will have a larger AoE than the standard White Jade Radish and have the following effects upon exploding:<br> · Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> based on 75% of Yaoyao's ATK.<br> · Restores HP for the active character based on 7.5% of Yaoyao's Max HP.<br><br>Every Yuegui: Throwing Mode can throw out a maximum of 2 Mega Radishes.",
                         "Icon": "UI_Talent_S_Yaoyao_04"
                     }
                 ]

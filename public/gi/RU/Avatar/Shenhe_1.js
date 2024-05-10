@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Пронзая звёзды",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Dawnstar Piercer",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.258%",
                                     "46.779%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "40.248%",
                                     "43.524%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "53.32%",
                                     "57.66%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "26.316%+26.316%",
                                     "28.458%+28.458%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "65.618%",
                                     "70.959%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "110.673%",
                                     "119.682%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Призыв духа",
-                        "Desc": "Иней застывшего серебра изгоняет всех демонов.<br>Накладывает эффект Ледяное перо на всех окружающих членов отряда и наносит разное количество <color style='color:#99FFFF;'>Крио урона</color> в зависимости от того, была ли использована форма быстрого или долгого нажатия навыка.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Бросается вперёд вместе с Духом талисмана, нанося <color style='color:#99FFFF;'>Крио урон</color> противникам на пути.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Приказывает Духу талисмана нанести <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Ледяное перо:</color><br>Когда обычные атаки, заряженные атаки, атаки в падении, элементальные навыки или взрывы стихии наносят противникам <color style='color:#99FFFF;'>Крио урон</color>, то наносимый урон увеличивается в зависимости от текущей силы атаки Шэнь Хэ.<br><br>Эффект Ледяное перо будет снят по окончании его действия или после израсходования определённого количества зарядов. Долгое нажатие даст большую продолжительность и большее количество зарядов, чем быстрое.<br><br>Когда <color style='color:#99FFFF;'>Крио урон</color> от одного удара наносится одновременно нескольким противникам, заряды будут расходоваться в зависимости от количества поражённых противников. Количество зарядов Ледяного пера каждого члена отряда подсчитывается отдельно.<br><br><i>Велика сила духов. В бою слава их ждёт. По приказу богини устремятся вперёд!</i>",
+                        "Name": "Spring Spirit Summoning",
+                        "Desc": "The frosted dew, silvery and dense, shall exorcise all demons.<br>Grants all nearby party members the Icy Quill effect and deals <color style='color:#99FFFF;'>Cryo DMG</color> in different ways based on whether it is pressed or held.<br><br><color style='color:#FFD780;'>Press</color><br>Rushes forward together with a Talisman Spirit, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents along the path.<br><br><color style='color:#FFD780;'>Hold</color><br>Commands the Talisman Spirit to deal <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Icy Quill</color><br>When Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents, the DMG dealt is increased based on Shenhe's current ATK.<br><br>The Icy Quill's effects will be cleared once its duration ends or after being triggered a certain number of times. When held rather than pressed, the Icy Quill's effect lasts longer and can be triggered more times.<br>When one <color style='color:#99FFFF;'>Cryo DMG</color> instance strikes multiple opponents, the effect is triggered multiple times based on the number of opponents hit. The number of times the effect is triggered is calculated independently for each party member with the Icy Quill.<br><br><i>The power of the spirits is no falsehood. Burdened with her orders, the divine maiden hurries on!</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shenhe_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон быстрого нажатия",
+                                "Desc": "Press Skill DMG",
                                 "ParamLevelList": [
                                     "139.2%",
                                     "149.64%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия",
+                                "Desc": "Hold Skill DMG",
                                 "ParamLevelList": [
                                     "188.8%",
                                     "202.96%",
@@ -251,116 +251,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Повышение урона",
+                                "Desc": "DMG Bonus",
                                 "ParamLevelList": [
-                                    "45.656% силы атаки",
-                                    "49.08% силы атаки",
-                                    "52.504% силы атаки",
-                                    "57.07% силы атаки",
-                                    "60.494% силы атаки",
-                                    "63.918% силы атаки",
-                                    "68.484% силы атаки",
-                                    "73.05% силы атаки",
-                                    "77.615% силы атаки",
-                                    "82.181% силы атаки",
-                                    "86.746% силы атаки",
-                                    "91.312% силы атаки",
-                                    "97.019% силы атаки",
-                                    "102.726% силы атаки",
-                                    "108.433% силы атаки"
+                                    "45.656% ATK",
+                                    "49.08% ATK",
+                                    "52.504% ATK",
+                                    "57.07% ATK",
+                                    "60.494% ATK",
+                                    "63.918% ATK",
+                                    "68.484% ATK",
+                                    "73.05% ATK",
+                                    "77.615% ATK",
+                                    "82.181% ATK",
+                                    "86.746% ATK",
+                                    "91.312% ATK",
+                                    "97.019% ATK",
+                                    "102.726% ATK",
+                                    "108.433% ATK"
                                 ]
                             },
                             {
-                                "Desc": "Длительность эффекта быстрого/долгого нажатия",
+                                "Desc": "Press/Hold Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек.",
-                                    "10.0 сек. / 15.0 сек."
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Количество зарядов эффекта при быстром/долгом нажатии",
+                                "Desc": "Press/Hold Trigger Quota",
                                 "ParamLevelList": [
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз",
-                                    "5.0 раз / 7.0 раз"
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0"
                                 ]
                             },
                             {
-                                "Desc": "Откат быстрого нажатия",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Откат долгого нажатия",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Таинство освобождения",
-                        "Desc": "Высвобождает силу Духа талисмана, позволяет ему свободно бродить в этом мире, нанося <color style='color:#99FFFF;'>Крио урон по площади</color>.<br>Дух талисмана создаёт поле, внутри которого снижается <color style='color:#99FFFF;'>Крио сопротивление</color> и физ. сопротивление противников, а также им периодически наносится <color style='color:#99FFFF;'>Крио урон</color>.<br><br><i>Путь Адепта основывается не на мистике и воображении. Только наблюдая за изменениями, происходящими в небесах и на земле, и понимая причинно-следственные связи, можно постичь суть мироздания.</i>",
+                        "Name": "Divine Maiden's Deliverance",
+                        "Desc": "Unleashes the power of the Talisman Spirit, allowing it to roam free in this plane, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br>The Talisman Spirit then creates a field that decreases the <color style='color:#99FFFF;'>Cryo RES</color> and Physical RES of opponents within it. It also deals periodic <color style='color:#99FFFF;'>Cryo DMG</color> to opponents within the field.<br><br><i>The way of the adepti is not defined only by the mysterious and fantastical. Only by observing the changes in the heavens and the earth, and understanding the laws of cause and effect in this realm, may its essence be understood.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shenhe_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "100.8%",
                                     "108.36%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Понижение сопротивления",
+                                "Desc": "RES Decrease",
                                 "ParamLevelList": [
                                     "6.0%",
                                     "7.0%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Периодический урон",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "33.12%",
                                     "35.604%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Божественная заповедь",
-                        "Desc": "У активного персонажа в области навыка <color style='color:#FFD780;'>Таинство освобождения</color> <color style='color:#99FFFF;'>бонус Крио урона</color> увеличивается на 15%.",
+                        "Name": "Deific Embrace",
+                        "Desc": "An active character within the field created by <color style='color:#FFD780;'>Divine Maiden's Deliverance</color> gains 15% <color style='color:#99FFFF;'>Cryo DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Shenhe_05"
                     },
                     {
-                        "Name": "Печать духовного единения",
-                        "Desc": "После того как Шэнь Хэ использует навык <color style='color:#FFD780;'>Призыв духа</color>, все окружающие члены отряда получают следующие эффекты:<br> ·  Быстрое нажатие: урон элементального навыка и взрыва стихии увеличивается на 15% в течение 10 сек.<br> ·  Долгое нажатие: урон обычной атаки, заряженной атаки и атаки в падении увеличивается на 15% в течение 15 сек.",
+                        "Name": "Spirit Communion Seal",
+                        "Desc": "After Shenhe uses <color style='color:#FFD780;'>Spring Spirit Summoning</color>, she will grant all nearby party members the following effects:<br> ·  Press: Elemental Skill and Elemental Burst DMG increased by 15% for 10s.<br> ·  Hold: Normal, Charged, and Plunging Attack DMG increased by 15% for 15s.",
                         "Icon": "UI_Talent_S_Shenhe_06"
                     },
                     {
-                        "Name": "Своевременное прибытие",
-                        "Desc": "На 25% увеличивает награду экспедиций в Ли Юэ длительностью 20 ч.",
+                        "Name": "Precise Comings and Goings",
+                        "Desc": "Gains 25% more rewards when dispatched on a Liyue Expedition for 20 hours.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Душевная чистота",
-                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Призыв духа</color> на 1.",
+                        "Name": "Clarity of Heart",
+                        "Desc": "<color style='color:#FFD780;'>Spring Spirit Summoning</color> can be used 1 more time.",
                         "Icon": "UI_Talent_S_Shenhe_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Духовная концентрация",
-                        "Desc": "Длительность эффекта навыка <color style='color:#FFD780;'>Таинство освобождения</color> увеличивается на 6 сек. Активные члены отряда, находящиеся в области навыка, наносят на 15% больше крит. <color style='color:#99FFFF;'>Крио урона</color>.",
+                        "Name": "Centered Spirit",
+                        "Desc": "<color style='color:#FFD780;'>Divine Maiden's Deliverance</color> lasts for 6 seconds longer. Active characters within the skill's field deal 15% increased <color style='color:#99FFFF;'>Cryo</color> CRIT DMG.",
                         "Icon": "UI_Talent_S_Shenhe_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Уход от мира",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Призыв духа</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Seclusion",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spring Spirit Summoning</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shenhe_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Прозрение",
-                        "Desc": "Когда персонажи под действием вызванного Шэнь Хэ эффекта <color style='color:#FFD780;'>Ледяное перо</color> запускают бонусы урона Ледяного пера, Шэнь Хэ получает один уровень эффекта Мантра морозных небес:<br> ·  Когда Шэнь Хэ использует навык <color style='color:#FFD780;'>Призыв духа</color>, эффект Мантра морозных небес сбрасывается, а урон от использования навыка Призыв духа в этот раз увеличивается на 5% за каждый из накопленных уровней эффекта Мантра морозных небес.<br> ·  Может складываться до 50 раз, длится 60 сек.",
+                        "Name": "Insight",
+                        "Desc": "When characters under the effect of <color style='color:#FFD780;'>Icy Quill</color> applied by Shenhe trigger its DMG Bonus effects, Shenhe will gain a Skyfrost Mantra stack:<br> ·  When Shenhe uses <color style='color:#FFD780;'>Spring Spirit Summoning</color>, she will consume all stacks of Skyfrost Mantra, increasing the DMG of that Spring Spirit Summoning by 5% for each stack consumed.<br> ·  Max 50 stacks. Stacks last for 60s.",
                         "Icon": "UI_Talent_S_Shenhe_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Обретение божественности",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Таинство освобождения</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Divine Attainment",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Divine Maiden's Deliverance</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shenhe_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Забытое таинство",
-                        "Desc": "Когда персонажи вызывают эффект <color style='color:#FFD780;'>Ледяное перо</color> нанесением урона обычной или заряженной атакой, количество действующих уровней эффекта Ледяное перо не уменьшается.",
+                        "Name": "Mystical Abandon",
+                        "Desc": "When characters trigger <color style='color:#FFD780;'>Icy Quill</color>'s effects using Normal and Charged Attack DMG, it does not count toward the Trigger Quota.",
                         "Icon": "UI_Talent_S_Shenhe_04"
                     }
                 ]

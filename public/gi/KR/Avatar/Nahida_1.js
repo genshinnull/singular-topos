@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 마음에 비친 형상",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>전방을 향해 최대 4번 공격해 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해, 짧은 영창 후 전방 구역에 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>풀 원소의 힘을 모아, 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: Akara",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks that deal <color style='color:#99FF88;'>Dendro DMG</color> to opponents in front of her.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#99FF88;'>AoE Dendro DMG</color> to opponents in front of her after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the might of Dendro, Nahida plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.305%",
                                     "43.328%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.974%",
                                     "39.748%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "45.874%",
                                     "49.315%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "58.406%",
                                     "62.787%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "너른 헤아림",
-                        "Desc": "자신의 근처에 초목의 업보를 시전해 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 주고, 명중한 최대 8명의 적에게 스칸다 씨앗을 새긴다.<br>홀드 시 다른 방식으로 발동한다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 상태에 진입해 일정 범위 내의 일정한 수량의 적을 선택한다. 해당 상태에서 나히다의 경직 저항력이 증가한다.<br>홀드가 종료될 때 선택한 적에게 <color style='color:#99FF88;'>풀 원소 피해</color>를 주고 스칸다 씨앗을 새긴다.<br>조준 상태는 최대 5초간 지속되며, 최대 8명의 적을 선택할 수 있다.<br><br><color style='color:#FFD780;'>스칸다 씨앗</color><br>스칸다 씨앗 상태의 적은 일정 거리 내에서 서로 연결된다.<br>스칸다 씨앗 상태의 적에게 원소 반응을 일으키거나, 해당 적이 풀 원핵(발화, 만개 포함)으로 주는 피해를 받은 경우, 나히다의 공격력과 원소 마스터리에 기반해 해당 적 및 연결된 모든 적에게 삼업의 정화를 발동하고, <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br>짧은 시간 동안 삼업의 정화를 최대 1회 발동한다.<br><br><i>초목의 신은 허공에 만물의 실상을 비추었고, 세 가지 인연의 기원과 절멸을 밝히었다</i>",
+                        "Name": "All Schemes to Know",
+                        "Desc": "Sends forth karmic bonds of wood and tree from her side, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color> and marking up to 8 opponents hit with the Seed of Skandha.<br>When held, this skill will trigger differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode, which will allow you to select a limited number of opponents within a limited area. During this time, Nahida's resistance to interruption will be increased.<br>When released, this skill deals <color style='color:#99FF88;'>Dendro DMG</color> to these opponents and marks them with the Seed of Skandha.<br>Aiming Mode will last up to 5s and can select a maximum of 8 opponents.<br><br><color style='color:#FFD780;'>Seed of Skandha</color><br>Opponents who have been marked by the Seed of Skandha will be linked to one another up till a certain distance.<br>After you trigger Elemental Reactions on opponents who are affected by the Seeds of Skandha or when they take DMG from Dendro Cores (including Burgeon and Hyperbloom DMG), Nahida will unleash Tri-Karma Purification on the opponents and all connected opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> based on her ATK and Elemental Mastery.<br>You can trigger at most 1 Tri-Karma Purification within a short period of time.<br><br><i>Lo, the god of grass and trees shines her ultimate truth into the void, illuminating the origin and destruction of the three karmas.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Nahida_01",
                         "ParamDesc": [
                             {
-                                "Desc": "짧은 터치 피해",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "98.4%",
                                     "105.78%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "홀드 피해",
+                                "Desc": "Hold DMG",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -231,276 +231,276 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "삼업의 정화 피해",
+                                "Desc": "Tri-Karma Purification DMG",
                                 "ParamLevelList": [
-                                    "공격력의 103.2%+원소 마스터리의 206.4%",
-                                    "공격력의 110.94%+원소 마스터리의 221.88%",
-                                    "공격력의 118.68%+원소 마스터리의 237.36%",
-                                    "공격력의 129.0%+원소 마스터리의 258.0%",
-                                    "공격력의 136.74%+원소 마스터리의 273.48%",
-                                    "공격력의 144.48%+원소 마스터리의 288.96%",
-                                    "공격력의 154.8%+원소 마스터리의 309.6%",
-                                    "공격력의 165.12%+원소 마스터리의 330.24%",
-                                    "공격력의 175.44%+원소 마스터리의 350.88%",
-                                    "공격력의 185.76%+원소 마스터리의 371.52%",
-                                    "공격력의 196.08%+원소 마스터리의 392.16%",
-                                    "공격력의 206.4%+원소 마스터리의 412.8%",
-                                    "공격력의 219.3%+원소 마스터리의 438.6%",
-                                    "공격력의 232.2%+원소 마스터리의 464.4%",
-                                    "공격력의 245.1%+원소 마스터리의 490.2%"
+                                    "103.2% ATK+206.4% Elemental Mastery",
+                                    "110.94% ATK+221.88% Elemental Mastery",
+                                    "118.68% ATK+237.36% Elemental Mastery",
+                                    "129.0% ATK+258.0% Elemental Mastery",
+                                    "136.74% ATK+273.48% Elemental Mastery",
+                                    "144.48% ATK+288.96% Elemental Mastery",
+                                    "154.8% ATK+309.6% Elemental Mastery",
+                                    "165.12% ATK+330.24% Elemental Mastery",
+                                    "175.44% ATK+350.88% Elemental Mastery",
+                                    "185.76% ATK+371.52% Elemental Mastery",
+                                    "196.08% ATK+392.16% Elemental Mastery",
+                                    "206.4% ATK+412.8% Elemental Mastery",
+                                    "219.3% ATK+438.6% Elemental Mastery",
+                                    "232.2% ATK+464.4% Elemental Mastery",
+                                    "245.1% ATK+490.2% Elemental Mastery"
                                 ]
                             },
                             {
-                                "Desc": "삼업의 정화 발동 간격",
+                                "Desc": "Tri-Karma Purification Trigger Interval",
                                 "ParamLevelList": [
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초"
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "스칸다 씨앗 지속 시간",
+                                "Desc": "Seed of Skandha Duration",
                                 "ParamLevelList": [
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초",
-                                    "25.0초"
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s",
+                                    "25.0s"
                                 ]
                             },
                             {
-                                "Desc": "짧은 터치 재사용 대기시간",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "홀드 재사용 대기시간",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "마음이 그리는 환상",
-                        "Desc": "꿈의 전당을 구현해 「마야의 전당」 영역을 생성한다.<br><br>영역을 펼쳤을 때, 파티 내 다음과 같은 원소 타입의 캐릭터가 있으면 각각 상응하는 효과가 발생한다.<br> · <color style='color:#FF9999;'>불 원소</color>: 나히다가 마야의 전당 안에 있는 경우, 원소전투 스킬 「너른 헤아림」의 삼업의 정화로 주는 피해가 증가한다.<br> · <color style='color:#FFACFF;'>번개 원소</color>: 나히다가 마야의 전당 안에 있는 경우, 원소전투 스킬 「너른 헤아림」의 삼업의 정화 발동 간격이 감소한다.<br> · <color style='color:#80C0FF;'>물 원소</color>: 마야의 전당의 지속 시간이 연장된다.<br><br>영역을 펼쳤을 때, 앞서 언급한 원소 타입의 캐릭터가 최소 2명이 존재할 경우, 발생하는 효과가 더욱 강해진다.<br><br>나히다가 대기 상태일 때도, 해당 파티가 마야의 전당 안에 있으면 앞서 설명한 효과를 획득할 수 있다.<br><br><i>지혜의 신이 보기엔, 삼라만상도 결국 뒤집힌 환상으로 이루어진 마야의 꿈에 불과할지도 모른다</i>",
+                        "Name": "Illusory Heart",
+                        "Desc": "Manifests the Court of Dreams and expands the Shrine of Maya.<br><br>When the Shrine of Maya field is unleashed, the following effects will be separately unleashed based on the Elemental Types present within the party.<br> · <color style='color:#FF9999;'>Pyro</color>: While Nahida remains within the Shrine of Maya, the DMG dealt by Tri-Karma Purification from \"All Schemes to Know\" is increased.<br> · <color style='color:#FFACFF;'>Electro</color>: While Nahida remains within the Shrine of Maya, the interval between each Tri-Karma Purification from \"All Schemes to Know\" is decreased.<br> · <color style='color:#80C0FF;'>Hydro</color>: The Shrine of Maya's duration is increased.<br><br>If there are at least 2 party members of the aforementioned Elemental Types present when the field is deployed, the aforementioned effects will be increased further.<br><br>Even if Nahida is not on the field, these bonuses will still take effect so long as party members are within the Shrine of Maya.<br><br><i>Perhaps all that dwell under the bowers of trees are naught but a fleeting upside-down dream in the eyes of the God of Wisdom.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Nahida_01",
                         "ParamDesc": [
                             {
-                                "Desc": "불 원소: 피해 증가",
+                                "Desc": "Pyro: DMG Bonus",
                                 "ParamLevelList": [
-                                    "캐릭터 1명 14.88%",
-                                    "캐릭터 1명 15.996%",
-                                    "캐릭터 1명 17.112%",
-                                    "캐릭터 1명 18.6%",
-                                    "캐릭터 1명 19.716%",
-                                    "캐릭터 1명 20.832%",
-                                    "캐릭터 1명 22.32%",
-                                    "캐릭터 1명 23.808%",
-                                    "캐릭터 1명 25.296%",
-                                    "캐릭터 1명 26.784%",
-                                    "캐릭터 1명 28.272%",
-                                    "캐릭터 1명 29.76%",
-                                    "캐릭터 1명 31.62%",
-                                    "캐릭터 1명 33.48%",
-                                    "캐릭터 1명 35.34%"
+                                    "1 Character 14.88%",
+                                    "1 Character 15.996%",
+                                    "1 Character 17.112%",
+                                    "1 Character 18.6%",
+                                    "1 Character 19.716%",
+                                    "1 Character 20.832%",
+                                    "1 Character 22.32%",
+                                    "1 Character 23.808%",
+                                    "1 Character 25.296%",
+                                    "1 Character 26.784%",
+                                    "1 Character 28.272%",
+                                    "1 Character 29.76%",
+                                    "1 Character 31.62%",
+                                    "1 Character 33.48%",
+                                    "1 Character 35.34%"
                                 ]
                             },
                             {
-                                "Desc": "불 원소: 피해 증가",
+                                "Desc": "Pyro: DMG Bonus",
                                 "ParamLevelList": [
-                                    "캐릭터 2명 22.32%",
-                                    "캐릭터 2명 23.994%",
-                                    "캐릭터 2명 25.668%",
-                                    "캐릭터 2명 27.9%",
-                                    "캐릭터 2명 29.574%",
-                                    "캐릭터 2명 31.248%",
-                                    "캐릭터 2명 33.48%",
-                                    "캐릭터 2명 35.712%",
-                                    "캐릭터 2명 37.944%",
-                                    "캐릭터 2명 40.176%",
-                                    "캐릭터 2명 42.408%",
-                                    "캐릭터 2명 44.64%",
-                                    "캐릭터 2명 47.43%",
-                                    "캐릭터 2명 50.22%",
-                                    "캐릭터 2명 53.01%"
+                                    "2 Characters 22.32%",
+                                    "2 Characters 23.994%",
+                                    "2 Characters 25.668%",
+                                    "2 Characters 27.9%",
+                                    "2 Characters 29.574%",
+                                    "2 Characters 31.248%",
+                                    "2 Characters 33.48%",
+                                    "2 Characters 35.712%",
+                                    "2 Characters 37.944%",
+                                    "2 Characters 40.176%",
+                                    "2 Characters 42.408%",
+                                    "2 Characters 44.64%",
+                                    "2 Characters 47.43%",
+                                    "2 Characters 50.22%",
+                                    "2 Characters 53.01%"
                                 ]
                             },
                             {
-                                "Desc": "번개 원소: 발동 간격 감소",
+                                "Desc": "Electro: Trigger Interval Decrease",
                                 "ParamLevelList": [
-                                    "캐릭터 1명 0.248초",
-                                    "캐릭터 1명 0.2666초",
-                                    "캐릭터 1명 0.2852초",
-                                    "캐릭터 1명 0.31초",
-                                    "캐릭터 1명 0.3286초",
-                                    "캐릭터 1명 0.3472초",
-                                    "캐릭터 1명 0.372초",
-                                    "캐릭터 1명 0.3968초",
-                                    "캐릭터 1명 0.4216초",
-                                    "캐릭터 1명 0.4464초",
-                                    "캐릭터 1명 0.4712초",
-                                    "캐릭터 1명 0.496초",
-                                    "캐릭터 1명 0.527초",
-                                    "캐릭터 1명 0.558초",
-                                    "캐릭터 1명 0.589초"
+                                    "1 Character 0.248s",
+                                    "1 Character 0.2666s",
+                                    "1 Character 0.2852s",
+                                    "1 Character 0.31s",
+                                    "1 Character 0.3286s",
+                                    "1 Character 0.3472s",
+                                    "1 Character 0.372s",
+                                    "1 Character 0.3968s",
+                                    "1 Character 0.4216s",
+                                    "1 Character 0.4464s",
+                                    "1 Character 0.4712s",
+                                    "1 Character 0.496s",
+                                    "1 Character 0.527s",
+                                    "1 Character 0.558s",
+                                    "1 Character 0.589s"
                                 ]
                             },
                             {
-                                "Desc": "번개 원소: 발동 간격 감소",
+                                "Desc": "Electro: Trigger Interval Decrease",
                                 "ParamLevelList": [
-                                    "캐릭터 2명 0.372초",
-                                    "캐릭터 2명 0.3999초",
-                                    "캐릭터 2명 0.4278초",
-                                    "캐릭터 2명 0.465초",
-                                    "캐릭터 2명 0.4929초",
-                                    "캐릭터 2명 0.5208초",
-                                    "캐릭터 2명 0.558초",
-                                    "캐릭터 2명 0.5952초",
-                                    "캐릭터 2명 0.6324초",
-                                    "캐릭터 2명 0.6696초",
-                                    "캐릭터 2명 0.7068초",
-                                    "캐릭터 2명 0.744초",
-                                    "캐릭터 2명 0.7905초",
-                                    "캐릭터 2명 0.837초",
-                                    "캐릭터 2명 0.8835초"
+                                    "2 Characters 0.372s",
+                                    "2 Characters 0.3999s",
+                                    "2 Characters 0.4278s",
+                                    "2 Characters 0.465s",
+                                    "2 Characters 0.4929s",
+                                    "2 Characters 0.5208s",
+                                    "2 Characters 0.558s",
+                                    "2 Characters 0.5952s",
+                                    "2 Characters 0.6324s",
+                                    "2 Characters 0.6696s",
+                                    "2 Characters 0.7068s",
+                                    "2 Characters 0.744s",
+                                    "2 Characters 0.7905s",
+                                    "2 Characters 0.837s",
+                                    "2 Characters 0.8835s"
                                 ]
                             },
                             {
-                                "Desc": "물 원소: 지속 시간 연장",
+                                "Desc": "Hydro: Duration Extension",
                                 "ParamLevelList": [
-                                    " 캐릭터 1명 3.344초",
-                                    " 캐릭터 1명 3.5948초",
-                                    " 캐릭터 1명 3.8456초",
-                                    " 캐릭터 1명 4.18초",
-                                    " 캐릭터 1명 4.4308초",
-                                    " 캐릭터 1명 4.6816초",
-                                    " 캐릭터 1명 5.016초",
-                                    " 캐릭터 1명 5.3504초",
-                                    " 캐릭터 1명 5.6848초",
-                                    " 캐릭터 1명 6.0192초",
-                                    " 캐릭터 1명 6.3536초",
-                                    " 캐릭터 1명 6.688초",
-                                    " 캐릭터 1명 7.106초",
-                                    " 캐릭터 1명 7.524초",
-                                    " 캐릭터 1명 7.942초"
+                                    "1 Character 3.344s",
+                                    "1 Character 3.5948s",
+                                    "1 Character 3.8456s",
+                                    "1 Character 4.18s",
+                                    "1 Character 4.4308s",
+                                    "1 Character 4.6816s",
+                                    "1 Character 5.016s",
+                                    "1 Character 5.3504s",
+                                    "1 Character 5.6848s",
+                                    "1 Character 6.0192s",
+                                    "1 Character 6.3536s",
+                                    "1 Character 6.688s",
+                                    "1 Character 7.106s",
+                                    "1 Character 7.524s",
+                                    "1 Character 7.942s"
                                 ]
                             },
                             {
-                                "Desc": "물 원소: 지속 시간 연장",
+                                "Desc": "Hydro: Duration Extension",
                                 "ParamLevelList": [
-                                    "캐릭터 2명 5.016초",
-                                    "캐릭터 2명 5.3922초",
-                                    "캐릭터 2명 5.7684초",
-                                    "캐릭터 2명 6.27초",
-                                    "캐릭터 2명 6.6462초",
-                                    "캐릭터 2명 7.0224초",
-                                    "캐릭터 2명 7.524초",
-                                    "캐릭터 2명 8.0256초",
-                                    "캐릭터 2명 8.5272초",
-                                    "캐릭터 2명 9.0288초",
-                                    "캐릭터 2명 9.5304초",
-                                    "캐릭터 2명 10.032초",
-                                    "캐릭터 2명 10.659초",
-                                    "캐릭터 2명 11.286초",
-                                    "캐릭터 2명 11.913초"
+                                    "2 Characters 5.016s",
+                                    "2 Characters 5.3922s",
+                                    "2 Characters 5.7684s",
+                                    "2 Characters 6.27s",
+                                    "2 Characters 6.6462s",
+                                    "2 Characters 7.0224s",
+                                    "2 Characters 7.524s",
+                                    "2 Characters 8.0256s",
+                                    "2 Characters 8.5272s",
+                                    "2 Characters 9.0288s",
+                                    "2 Characters 9.5304s",
+                                    "2 Characters 10.032s",
+                                    "2 Characters 10.659s",
+                                    "2 Characters 11.286s",
+                                    "2 Characters 11.913s"
                                 ]
                             },
                             {
-                                "Desc": "기본 지속 시간",
+                                "Desc": "Base Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초",
-                                    "13.5초"
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s",
+                                    "13.5s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "정선으로 포용한 명론",
-                        "Desc": "<color style='color:#FFD780;'>마음이 그리는 환상</color> 발동 시, 마야의 전당이 아래 효과를 획득한다:<br>파티 내 원소 마스터리가 가장 높은 캐릭터의 원소 마스터리의 25%만큼, 영역 안에 있는 현재 필드 위 캐릭터의 원소 마스터리가 증가한다.<br>해당 방식으로 원소 마스터리가 최대 250pt 증가한다",
+                        "Name": "Compassion Illuminated",
+                        "Desc": "When unleashing <color style='color:#FFD780;'>Illusory Heart</color>, the Shrine of Maya will gain the following effects:<br>The Elemental Mastery of the active character within the field will be increased by 25% of the Elemental Mastery of the party member with the highest Elemental Mastery.<br>You can gain a maximum of 250 Elemental Mastery in this manner.",
                         "Icon": "UI_Talent_S_Nahida_05"
                     },
                     {
-                        "Name": "지혜로 깨우친 지론",
-                        "Desc": "나히다의 원소 마스터리가 200pt를 초과하면, 초과한 원소 마스터리 1pt마다 <color style='color:#FFD780;'>너른 헤아림</color>의 삼업의 정화가 주는 피해가 0.1% 증가하고, 치명타 확률이 0.03% 증가한다.<br>해당 방식을 통해 삼업의 정화가 주는 피해는 최대 80% 증가하고, 치명타 확률은 최대 24% 증가한다",
+                        "Name": "Awakening Elucidated",
+                        "Desc": "Each point of Nahida's Elemental Mastery beyond 200 will grant 0.1% Bonus DMG and 0.03% CRIT Rate to Tri-Karma Purification from <color style='color:#FFD780;'>All Schemes to Know</color>.<br>A maximum of 80% Bonus DMG and 24% CRIT Rate can be granted to Tri-Karma Purification in this manner.",
                         "Icon": "UI_Talent_S_Nahida_06"
                     },
                     {
-                        "Name": "마음을 따르는 수행",
-                        "Desc": "나히다는 <color style='color:#FFD780;'>너른 헤아림</color>을 통해 일정 범위에 있는 일부 채집물과 상호작용을 할 수 있다.<br>어쩌면 다른 효과가 있을지도 모른다…",
+                        "Name": "On All Things Meditated",
+                        "Desc": "Nahida can use <color style='color:#FFD780;'>All Schemes to Know</color> to interact with some harvestable items within a fixed AoE.<br>This skill may even have some other effects...",
                         "Icon": "UI_Talent_S_Nahida_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "지혜를 머금은 씨앗",
-                        "Desc": "<color style='color:#FFD780;'>마야의 전당</color>을 펼치고 파티 내 특정 원소 타입의 캐릭터 수량을 계산할 때, 불 원소, 번개 원소, 물 원소 캐릭터를 각 1명씩 추가로 집계한다",
+                        "Name": "The Seed of Stored Knowledge",
+                        "Desc": "When the <color style='color:#FFD780;'>Shrine of Maya</color> is unleashed and the Elemental Types of the party members are being tabulated, the count will add 1 to the number of Pyro, Electro, and Hydro characters respectively.",
                         "Icon": "UI_Talent_S_Nahida_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "올곧은 선견의 뿌리",
-                        "Desc": "나히다 자신이 새긴 <color style='color:#FFD780;'>스칸다 씨앗</color> 상태의 적은 다음과 같은 효과의 영향을 받는다.<br> · 받은 연소, 개화, 만개, 발화 반응 피해가 치명타를 발생시킬 수 있다. 치명타 확률은 20%, 치명타 피해는 100%로 고정된다.<br> · 활성, 촉진, 발산 반응의 영향을 받은 후 8초 동안 방어력이 30% 감소한다",
+                        "Name": "The Root of All Fullness",
+                        "Desc": "Opponents that are marked by <color style='color:#FFD780;'>Seeds of Skandha</color> applied by Nahida herself will be affected by the following effects:<br> · Burning, Bloom, Hyperbloom, and Burgeon Reaction DMG they receive can score CRIT Hits. CRIT Rate and CRIT DMG are fixed at 20% and 100% respectively.<br> · Within 8s of being affected by Quicken, Aggravate, Spread, DEF is decreased by 30%.",
                         "Icon": "UI_Talent_S_Nahida_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "감화된 성취의 싹",
-                        "Desc": "<color style='color:#FFD780;'>너른 헤아림</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "The Shoot of Conscious Attainment",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>All Schemes to Know</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Nahida_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "추론으로 드러난 줄기",
-                        "Desc": "근처에 <color style='color:#FFD780;'>너른 헤아림</color>의 스칸다 씨앗 상태에 있는 적이 1/2/3/4명 혹은 더 많을 시, 나히다의 원소 마스터리가 100/120/140/160pt 증가한다",
+                        "Name": "The Stem of Manifest Inference",
+                        "Desc": "When 1/2/3/4 (or more) nearby opponents are affected by <color style='color:#FFD780;'>All Schemes to Know</color>'s Seeds of Skandha, Nahida's Elemental Mastery will be increased by 100/120/140/160.",
                         "Icon": "UI_Talent_S_Nahida_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "깨달음을 주는 잎",
-                        "Desc": "<color style='color:#FFD780;'>마음이 그리는 환상</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "The Leaves of Enlightening Speech",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Illusory Heart</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Nahida_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "달변으로 맺은 열매",
-                        "Desc": "<color style='color:#FFD780;'>마음이 그리는 환상</color> 발동 후, 나히다의 일반 공격 혹은 강공격이 <color style='color:#FFD780;'>너른 헤아림</color>의 스칸다 씨앗 상태의 적에게 명중 시, 해당 적 및 연결된 모든 적에게 삼업의 정화 · 업의 사면을 발동하고 나히다 공격력의 200%, 원소 마스터리의 400%에 기반해 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br>삼업의 정화 · 업의 사면이 주는 피해는 원소전투 스킬 피해로 간주되며, 0.2초마다 최대 1회 발동된다.<br>해당 효과는 최대 10초간 지속되며 나히다가 삼업의 정화 · 업의 사면을 6회 발동하면 사라진다",
+                        "Name": "The Fruit of Reason's Culmination",
+                        "Desc": "When Nahida hits an opponent affected by <color style='color:#FFD780;'>All Schemes to Know</color>'s Seeds of Skandha with Normal or Charged Attacks after unleashing <color style='color:#FFD780;'>Illusory Heart</color>, she will use Tri-Karma Purification: Karmic Oblivion on this opponent and all connected opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> based on 200% of Nahida's ATK and 400% of her Elemental Mastery.<br>DMG dealt by Tri-Karma Purification: Karmic Oblivion is considered Elemental Skill DMG and can be triggered once every 0.2s.<br>This effect can last up to 10s and will be removed after Nahida has unleashed 6 instances of Tri-Karma Purification: Karmic Oblivion.",
                         "Icon": "UI_Talent_S_Nahida_04"
                     }
                 ]

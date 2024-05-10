@@ -3,7 +3,7 @@
 var relic_story_cache_ = {
     "15012": [
         {
-            "Desc": "大昔の時代の司祭が使用していた冠。昔、風はよく冠の隙間を通っていた。",
+            "Desc": "A tiara worn by those tasked with offering sacrifices in ancient times. Wind once freely flowed through the various openings in the headdress.",
             "Story": [
                 ""
             ],

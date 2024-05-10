@@ -501,7 +501,7 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "달빛",
+                "Name": "Moonglare",
                 "Desc": "Arlecchino's outfit. The ancient balemoon rises once more from dreams, casting a cold, crimson candescence that cocoons her completely. With this moonlight as her witness, she shall drink deep of life's chalice until her jagged fate comes to an end.",
                 "Icon": "",
                 "Quality": 0
@@ -510,9 +510,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108674,
             "JD": 108541,
-            "Name": "<b>난롯불의 궤적</b>",
-            "Eff": "선택한 캐릭터 HP 최대치의 40%를 회복하고 추가로 HP를 2350pt 회복한다",
-            "Desc": "아를레키노의 특제 요리. 조미료가 첨가되지 않은 생고기가 가져다주는 신선한 충격이 혀 위에서 힘찬 교향곡을 연주한다. 뒷맛은 매우 깔끔해서, 만든 사람의 특정 시기 일처리 스타일과 똑 닮았다…",
+            "Name": "<b></b>",
+            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
+            "Desc": "Arlecchino's specialty. The raw meat, bereft of any excessive seasoning, brings a rush of both blood and brutal freshness, engraving an elegant ensemble of flavors on your tongue. The final aftertaste is cleaner and neater still, a mirror reflection of how its maker handles certain situations...",
             "Recipe": {
                 "100061": 3,
                 "100062": 3,
@@ -521,7 +521,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>???</b>",
+            "Name": "<b></b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Arlecchino_P"
         }

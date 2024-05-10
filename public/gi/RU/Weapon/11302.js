@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Увеличивает шанс крит. попадания на <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>17,5%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24,5%</color> / <color style='color:#99FFFFFF'>28%</color>  при HP выше 90%."
+                    " "
                 ]
             }
         }

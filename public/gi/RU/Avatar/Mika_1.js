@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Копьё Фавония: Проход стрелы",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти атак с помощью арбалета и копья.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Spear of Favonius - Arrow's Passage",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes using his crossbow and spear.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.263%",
                                     "46.785%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.502%",
                                     "44.88%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.503%",
                                     "58.94%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "27.615%+27.615%",
                                     "29.862%+29.862%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "70.874%",
                                     "76.643%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.746%",
                                     "121.923%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед.",
-                                    "25.0 ед."
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Вихрь звёздного инея",
-                        "Desc": "Атакует противников из арбалета и наделяет всех персонажей из вашего отряда поблизости Ветром духа, который повышает их скорость атаки, когда они активны.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Быстрое нажатие</color><br>Выпускает пронзающую врагов стрелу потока инея, которая наносит <color style='color:#99FFFF;'>Крио урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания и выпускает в зафиксированного в качестве цели врага Сигнал ледяной звезды, который наносит <color style='color:#99FFFF;'>Крио урон</color>. При попадании Сигнал ледяной звезды взлетает в воздух и разрывается Осколками ледяной звезды, которые поражают до 3 других противников и наносят <color style='color:#99FFFF;'>Крио урон</color>.<br><br><i>Сияют звёзды на заиндевелом небе.</i>",
+                        "Name": "Starfrost Swirl",
+                        "Desc": "Mika uses his crossbow to attack, granting all nearby characters in your party Soulwind. When characters in the Soulwind state are on the field, their ATK SPD will be increased.<br>Will take effect in different ways if Tapped or Held.<br><br><color style='color:#FFD780;'>Tap</color><br>Fires a Flowfrost Arrow that can pierce through opponents, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to enemies it comes into contact with.<br><br><color style='color:#FFD780;'>Hold</color><br>Goes into Aiming Mode, locking on to an opponent and firing a Rimestar Flare at them, dealing <color style='color:#99FFFF;'>Cryo DMG</color>. When the Rimestar Flare hits, it will rise before exploding, launching Rimestar Shards into a maximum of 3 other opponents, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>Stars burst 'neath the frosted skies.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Mika_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон стрелы потока инея",
+                                "Desc": "Flowfrost Arrow DMG",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Сигнала ледяной звезды",
+                                "Desc": "Rimestar Flare DMG",
                                 "ParamLevelList": [
                                     "84.0%",
                                     "90.3%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Осколка ледяной звезды",
+                                "Desc": "Rimestar Shard DMG",
                                 "ParamLevelList": [
                                     "25.2%",
                                     "27.09%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Бонус скорости атаки",
+                                "Desc": "ATK SPD Bonus",
                                 "ParamLevelList": [
                                     "13.0%",
                                     "14.0%",
@@ -291,156 +291,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Ветра духа",
+                                "Desc": "Soulwind Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Песнь небесного пера",
-                        "Desc": "Вдохновляет товарищей по отряду молебнами рыцарского ордена и восстанавливает HP всем окружающим членам отряда, наделяя их статусом Орлиного пера. Размер восстанавливаемого HP зависит от макс. HP Мики.<br><br><color style='color:#FFD780;'>Орлиное перо</color><br>Когда обычные атаки активных персонажей со статусом Орлиного пера поражают противников, Мика восстанавливает их HP пропорционально собственному макс. HP.<br>Персонажи с этим статусом могут восстанавливать HP таким образом только один раз за определённый промежуток времени.<br><br><i>«В трудные времена не теряйте надежды, а в хорошие - бдительности, ибо белое перо выведет заблудших на правильный путь».</i>",
+                        "Name": "Skyfeather Song",
+                        "Desc": "Derives the ability to spur his teammates on from the recited prayers of the knightly order, regenerating HP for all nearby party members. This healing is based on Mika's Max HP and will grant them the Eagleplume state.<br><br><color style='color:#FFD780;'>Eagleplume</color><br>When the Normal Attacks of active characters affected by Eagleplume hit an opponent, Mika will help them regenerate HP based on his Max HP.<br>Characters affected by this state can only regenerate HP in this way once per short interval of time.<br><br><i>\"Carry hope when in dire straits, and keep vigil when all is well... For that pure white plume shall at last guide the lost wayfarers.\"</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Mika_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Лечение навыка",
+                                "Desc": "Cast Healing",
                                 "ParamLevelList": [
-                                    "12.168% макс. HP + 1172.03552",
-                                    "13.081% макс. HP + 1289.25537",
-                                    "13.993% макс. HP + 1416.24353",
-                                    "15.21% макс. HP + 1553.0",
-                                    "16.123% макс. HP + 1699.52478",
-                                    "17.035% макс. HP + 1855.81787",
-                                    "18.252% макс. HP + 2021.87939",
-                                    "19.469% макс. HP + 2197.70923",
-                                    "20.686% макс. HP + 2383.30713",
-                                    "21.902% макс. HP + 2578.67358",
-                                    "23.119% макс. HP + 2783.80835",
-                                    "24.336% макс. HP + 2998.71143",
-                                    "25.857% макс. HP + 3223.38281",
-                                    "27.378% макс. HP + 3457.82251",
-                                    "28.899% макс. HP + 3702.03052"
+                                    "12.168% Max HP+1172.03552",
+                                    "13.081% Max HP+1289.25537",
+                                    "13.993% Max HP+1416.24353",
+                                    "15.21% Max HP+1553.0",
+                                    "16.123% Max HP+1699.52478",
+                                    "17.035% Max HP+1855.81787",
+                                    "18.252% Max HP+2021.87939",
+                                    "19.469% Max HP+2197.70923",
+                                    "20.686% Max HP+2383.30713",
+                                    "21.902% Max HP+2578.67358",
+                                    "23.119% Max HP+2783.80835",
+                                    "24.336% Max HP+2998.71143",
+                                    "25.857% Max HP+3223.38281",
+                                    "27.378% Max HP+3457.82251",
+                                    "28.899% Max HP+3702.03052"
                                 ]
                             },
                             {
-                                "Desc": "Лечение Орлиного пера",
+                                "Desc": "Eagleplume Healing",
                                 "ParamLevelList": [
-                                    "2.432% макс. HP + 233.95428",
-                                    "2.614% макс. HP + 257.35297",
-                                    "2.797% макс. HP + 282.70154",
-                                    "3.04% макс. HP + 310.0",
-                                    "3.222% макс. HP + 339.24835",
-                                    "3.405% макс. HP + 370.44659",
-                                    "3.648% макс. HP + 403.59473",
-                                    "3.891% макс. HP + 438.69275",
-                                    "4.134% макс. HP + 475.74066",
-                                    "4.378% макс. HP + 514.73846",
-                                    "4.621% макс. HP + 555.68616",
-                                    "4.864% макс. HP + 598.58374",
-                                    "5.168% макс. HP + 643.43121",
-                                    "5.472% макс. HP + 690.22858",
-                                    "5.776% макс. HP + 738.97583"
+                                    "2.432% Max HP+233.95428",
+                                    "2.614% Max HP+257.35297",
+                                    "2.797% Max HP+282.70154",
+                                    "3.04% Max HP+310.0",
+                                    "3.222% Max HP+339.24835",
+                                    "3.405% Max HP+370.44659",
+                                    "3.648% Max HP+403.59473",
+                                    "3.891% Max HP+438.69275",
+                                    "4.134% Max HP+475.74066",
+                                    "4.378% Max HP+514.73846",
+                                    "4.621% Max HP+555.68616",
+                                    "4.864% Max HP+598.58374",
+                                    "5.168% Max HP+643.43121",
+                                    "5.472% Max HP+690.22858",
+                                    "5.776% Max HP+738.97583"
                                 ]
                             },
                             {
-                                "Desc": "Интервал лечения Орлиного пера",
+                                "Desc": "Eagleplume Healing Interval",
                                 "ParamLevelList": [
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек.",
-                                    "2.5 сек."
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Орлиного пера",
+                                "Desc": "Eagleplume Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Подавляющий обстрел",
-                        "Desc": "В следующих ситуациях Ветер духа <color style='color:#FFD780;'>Вихря звёздного инея</color> наделяет персонажей эффектом Выслеживания, который увеличивает их физ. урон на 10%, когда они активны:<br> ·  Если стрела потока инея поражает более чем 1 противника, каждый дополнительно поражённый противник создаёт 1 уровень эффекта Выслеживания.<br> ·  Осколок ледяной звезды, поражая противника, создаёт 1 уровень эффекта Выслеживания. Каждый Осколок ледяной звезды активируется только 1 раз.<br><br>Эффект Выслеживания Ветра духа складывается до 3 раз. При повторной активации Вихря звёздного инея во время его действия существующий Ветер духа и его уровни Выслеживания будут сняты.",
+                        "Name": "Suppressive Barrage",
+                        "Desc": "Per the following circumstances, the Soulwind state caused by <color style='color:#FFD780;'>Starfrost Swirl</color> will grant characters the Detector effect, increasing their Physical DMG by 10% when they are on the field.<br> · If the Flowfrost Arrow hits more than one opponent, each additional opponent hit will generate 1 Detector stack.<br> · When a Rimestar Shard hits an opponent, it will generate 1 Detector stack. Each Rimestar Shard can trigger the effect 1 time.<br><br>The Soulwind state can have a maximum of 3 Detector stacks, and if Starfrost Swirl is cast again during this duration, the pre-existing Soulwind state and all its Detector stacks will be cleared.",
                         "Icon": "UI_Talent_S_Mika_05"
                     },
                     {
-                        "Name": "Топографическое картографирование",
-                        "Desc": "Если активный персонаж под одновременным воздействием Орлиного пера <color style='color:#FFD780;'>Песни небесного пера</color> и Ветра духа <color style='color:#FFD780;'>Вихря звёздного инея</color> наносит критическое попадание своей атакой, Ветер духа создаст 1 уровень эффекта Выслеживания пассивного таланта Подавляющий обстрел. Во время действия одного и того же Ветра духа таким образом можно получить 1 уровень эффекта Выслеживания.<br>Кроме того, максимум уровней Выслеживания, получаемых с помощью Ветра духа, увеличивается на 1.<br>Требуется разблокировать пассивный талант «Подавляющий обстрел».",
+                        "Name": "Topographical Mapping",
+                        "Desc": "When an active character affected by both <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume and <color style='color:#FFD780;'>Starfrost Swirl</color>'s Soulwind at once scores a CRIT Hit with their attacks, Soulwind will grant them 1 stack of Detector from Suppressive Barrage. During a single instance of Soulwind, 1 Detector stack can be gained in this manner.<br>Additionally, the maximum number of stacks that can be gained through Soulwind alone is increased by 1.<br>Requires Suppressive Barrage to be unlocked first.",
                         "Icon": "UI_Talent_S_Mika_06"
                     },
                     {
-                        "Name": "Демаркация",
-                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Мондштадта</color> на мини-карте.",
+                        "Name": "Demarcation",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Mondstadt</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Local_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Непредвиденный фактор",
-                        "Desc": "Ветер духа <color style='color:#FFD780;'>Вихря звёздного инея</color> сокращает интервал, с которым Орлиное перо навыка <color style='color:#FFD780;'>Песнь небесного пера</color> восстанавливает HP. Процент сокращения соответствует увеличению скорости атаки Ветра духа.",
+                        "Name": "Factor Confluence",
+                        "Desc": "The Soulwind state of <color style='color:#FFD780;'>Starfrost Swirl</color> can decrease the healing interval between instances caused by <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume state. This decrease percentage is equal to the ATK SPD increase provided by Soulwind.",
                         "Icon": "UI_Talent_S_Mika_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Странствия в компании",
-                        "Desc": "При первом попадании стрелы потока инея <color style='color:#FFD780;'>Вихря звёздного инея</color> или попадании Сигнала ледяной звезды создаётся 1 уровень эффекта Выслеживания пассивного таланта Подавляющий обстрел.<br>Требуется разблокировать пассивный талант «Подавляющий обстрел».",
+                        "Name": "Companion's Ingress",
+                        "Desc": "When <color style='color:#FFD780;'>Starfrost Swirl</color>'s Flowfrost Arrow first hits an opponent, or its Rimestar Flare hits an opponent, 1 Detector stack from Passive Talent \"Suppressive Barrage\" will be generated.<br>You must have unlocked the Passive Talent \"Suppressive Barrage\" first.",
                         "Icon": "UI_Talent_S_Mika_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Разведывательный опыт",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Песнь небесного пера</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Reconnaissance Experience",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Skyfeather Song</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mika_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Хвала солнечного инея",
-                        "Desc": "Орлиное перо <color style='color:#FFD780;'>Песни небесного пера</color> Мики, исцеляя персонажей отряда, восстанавливает ему 3 ед. энергии. Восстановить энергию таким способом можно до 5 раз за время действия Орлиного пера, вызванного одной активацией Песни небесного пера.",
+                        "Name": "Sunfrost Encomium",
+                        "Desc": "When Mika's own <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume state heals party members, this will restore 3 Energy to Mika. This form of Energy restoration can occur 5 times during the Eagleplume state created by 1 use of Skyfeather Song.",
                         "Icon": "UI_Talent_S_Mika_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Сигнальная стрела",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Вихрь звёздного инея</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Signal Arrow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starfrost Swirl</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mika_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Совет компаньона",
-                        "Desc": "Максимальное количество уровней Выслеживания Ветра духа навыка <color style='color:#FFD780;'>Вихрь звёздного инея</color> увеличивается на 1. Требуется разблокировать пассивный талант «Подавляющий обстрел».<br>Также физический крит. урон активных персонажей под воздействием Ветра духа увеличивается на 60%.",
+                        "Name": "Companion's Counsel",
+                        "Desc": "The maximum number of Detector stacks that <color style='color:#FFD780;'>Starfrost Swirl</color>'s Soulwind can gain is increased by 1. You need to have unlocked the Passive Talent \"Suppressive Barrage\" first.<br>Additionally, active characters affected by Soulwind will deal 60% more Physical CRIT DMG.",
                         "Icon": "UI_Talent_S_Mika_04"
                     }
                 ]

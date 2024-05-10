@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Ниндзюцу Сюмацубан",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Shuumatsuban Ninja Blade",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "72.24%",
                                     "78.12%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "71.38%",
                                     "77.19%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "43.43%+43.43%",
                                     "46.965%+46.965%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "98.126%",
                                     "106.113%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Spinning DMG",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Искусство Юху: Рывок Фуин",
-                        "Desc": "Особая техника искусства ниндзя Юху!<br>Саю сворачивается в Ветряное колесо Фуфу и на высокой скорости врезается в противников, нанося им <color style='color:#80FFD7;'>Анемо урон</color>. После окончания действия навыка Саю совершает Удар вихря Фуфу, который наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Принимает форму Ветряного колеса Фуфу, катится небольшое расстояние вперёд и совершает Удар вихря Фуфу.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Непрерывно катится в форме Ветряного колеса Фуфу и повышает сопротивление прерыванию Саю, пока она находится в этой форме.<br>В течение этого времени Саю может выбирать направление кувырка, а также может использовать навык снова, чтобы преждевременно выйти из формы Ветряного колеса Фуфу и совершить более сильный Удар вихря Фуфу.<br>Долгое нажатие этого навыка может активировать поглощение стихий.<br><br>Этот навык может длиться максимум 10 сек., после чего переходит в режим отката. Чем дольше Саю остаётся в форме Ветряного колеса Фуфу, тем дольше будет время отката навыка.<br><br><color style='color:#FFD780;'>Поглощение стихии:</color><br>Будучи в форме Ветряного колеса Фуфу, Саю может войти в контакт с элементами <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> или <color style='color:#FFACFF;'>Электро</color>, и тогда Ветряное колесо Фуфу и Удар вихря Фуфу нанесут дополнительный урон этим элементом.<br>За каждое использование навык может поглотить только один элемент.<br><br><i>Саю может пользоваться этим умением с закрытыми глазами. Изначально оно было создано как средство для побега, но теперь, когда у Саю есть Глаз Бога, она может доставить множество неприятностей своим врагам.</i>",
+                        "Name": "Yoohoo Art: Fuuin Dash",
+                        "Desc": "The special technique of the Yoohoo Ninja Arts!<br>Sayu curls up into a rolling Fuufuu Windwheel and smashes into opponents at high speed, dealing <color style='color:#80FFD7;'>Anemo DMG</color>. When the duration ends, she unleashes a Fuufuu Whirlwind Kick, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Press</color><br>Enters the Fuufuu Windwheel state, rolling forward a short distance before using the Fuufuu Whirlwind Kick.<br><br><color style='color:#FFD780;'>Hold</color><br>Rolls about continuously in the Fuufuu Windwheel state, increasing Sayu's resistance to interruption while within that state.<br>During this time, Sayu can control the direction of her roll, and can use the skill again to end her Windwheel state early and unleash a stronger version of the Fuufuu Whirlwind Kick.<br>The Hold version of this skill can trigger Elemental Absorption.<br><br>This skill has a maximum duration of 10s and enters CD once its effects end. The longer Sayu remains in her Windwheel state, the longer the CD.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If Sayu comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> while in her Windwheel state, she will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use of this skill.<br><br><i>Sayu can pull this skill off with her eyes closed. This technique was originally created for escaping, but now that she's got a Vision, might as well make her foes eat dirt while she's at it.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Sayu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Ветряного колеса Фуфу",
+                                "Desc": "Fuufuu Windwheel DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон быстрого нажатия удара вихря Фуфу",
+                                "Desc": "Fuufuu Whirlwind Kick Press DMG",
                                 "ParamLevelList": [
                                     "158.4%",
                                     "170.28%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия Удара вихря Фуфу",
+                                "Desc": "Fuufuu Whirlwind Kick Hold DMG",
                                 "ParamLevelList": [
                                     "217.6%",
                                     "233.92%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Доп. элементальный урон Ветряного колеса Фуфу",
+                                "Desc": "Fuufuu Windwheel Elemental DMG",
                                 "ParamLevelList": [
                                     "16.8%",
                                     "18.06%",
@@ -311,7 +311,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Доп. элементальный урон долгого нажатия Удара вихря Фуфу",
+                                "Desc": "Fuufuu Whirlwind Kick Elemental DMG",
                                 "ParamLevelList": [
                                     "76.16%",
                                     "81.872%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность долгого нажатия",
+                                "Desc": "Max Duration (Hold)",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек.",
-                                    "6.0-11.0 сек."
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Искусство Юху: Сумасшествие Мудзина",
-                        "Desc": "Другая невероятная техника искусства Юху! Она призывает на помощь Саю пару умелых рук.<br>Наносит <color style='color:#80FFD7;'>Анемо урон</color> окружающим противникам и лечит всех ближайших членов отряда. Количество восстановленного HP зависит от силы атаки Саю. Затем этот навык призывает Мудзи-Мудзи Даруму.<br><br><color style='color:#FFD780;'>Мудзи-Мудзи Дарума</color><br>Через определённые промежутки времени в зависимости от ситуации Дарума будет исполнять одно из следующих действий:<br> ·  Если HP ближайших персонажей выше 70%, он атакует ближайшего противника, нанося <color style='color:#80FFD7;'>Анемо урон</color>.<br> ·  Если рядом есть персонажи с HP равным 70% или ниже, он лечит персонажа с наименьшим оставшимся количеством HP. Если поблизости нет противников, а HP ближайших персонажей выше 70%, то он просто лечит персонажей.<br><br><i>Ничего не знающие о ниндзюцу люди любят смотреть, как Саю демонстрирует это умение, и некоторые даже пытаются научиться у неё. Но сама Саю просто хочет, чтобы ей дали поспать и не тревожили.</i>",
+                        "Name": "Yoohoo Art: Mujina Flurry",
+                        "Desc": "The other super special technique of the Yoohoo Ninja Arts! It summons a pair of helping hands for Sayu.<br>Deals <color style='color:#80FFD7;'>Anemo DMG</color> to nearby opponents and heals all nearby party members. The amount of HP restored is based on Sayu's ATK. This skill then summons a Muji-Muji Daruma.<br><br><color style='color:#FFD780;'>Muji-Muji Daruma</color><br>At specific intervals, the Daruma will take one of several actions based on the situation around it:<br> · If the HP of nearby characters is above 70%, it will attack a nearby opponent, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br> · If there are active characters with 70% or less HP nearby, it will heal the active character with the lowest percentage HP left. If there are no opponents nearby, it will heal active characters nearby even if they have 70% HP or more.<br><br><i>People who don't know the first thing about ninjutsu love to watch Sayu show off this skill, and some have tried to learn it from her. But Sayu just wants to sleep and not be disturbed.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sayu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон активации навыка",
+                                "Desc": "Skill Activation DMG",
                                 "ParamLevelList": [
                                     "116.8%",
                                     "125.56%",
@@ -400,27 +400,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение активации навыка",
+                                "Desc": "Skill Activation Healing",
                                 "ParamLevelList": [
-                                    "92.16% от силы атаки + 577.33881",
-                                    "99.072% от силы атаки + 635.08069",
-                                    "105.984% от силы атаки + 697.63446",
-                                    "115.2% от силы атаки + 765.0",
-                                    "122.112% от силы атаки + 837.17737",
-                                    "129.024% от силы атаки + 914.16656",
-                                    "138.24% от силы атаки + 995.96765",
-                                    "147.456% от силы атаки + 1082.58044",
-                                    "156.672% от силы атаки + 1174.00513",
-                                    "165.888% от силы атаки + 1270.2417",
-                                    "175.104% от силы атаки + 1371.29004",
-                                    "184.32% от силы атаки + 1477.15015",
-                                    "195.84% от силы атаки + 1587.82214",
-                                    "207.36% от силы атаки + 1703.30591",
-                                    "218.88% от силы атаки + 1823.60156"
+                                    "92.16% ATK+577.33881",
+                                    "99.072% ATK+635.08069",
+                                    "105.984% ATK+697.63446",
+                                    "115.2% ATK+765.0",
+                                    "122.112% ATK+837.17737",
+                                    "129.024% ATK+914.16656",
+                                    "138.24% ATK+995.96765",
+                                    "147.456% ATK+1082.58044",
+                                    "156.672% ATK+1174.00513",
+                                    "165.888% ATK+1270.2417",
+                                    "175.104% ATK+1371.29004",
+                                    "184.32% ATK+1477.15015",
+                                    "195.84% ATK+1587.82214",
+                                    "207.36% ATK+1703.30591",
+                                    "218.88% ATK+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "Урон Мудзи-Мудзи Дарумы",
+                                "Desc": "Muji-Muji Daruma DMG",
                                 "ParamLevelList": [
                                     "52.0%",
                                     "55.9%",
@@ -440,67 +440,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение Мудзи-Мудзи Дарумы",
+                                "Desc": "Muji-Muji Daruma Healing",
                                 "ParamLevelList": [
-                                    "79.872% от силы атаки + 500.36029",
-                                    "85.862% от силы атаки + 550.40326",
-                                    "91.853% от силы атаки + 604.61652",
-                                    "99.84% от силы атаки + 663.0",
-                                    "105.83% от силы атаки + 725.55371",
-                                    "111.821% от силы атаки + 792.27771",
-                                    "119.808% от силы атаки + 863.17194",
-                                    "127.795% от силы атаки + 938.23639",
-                                    "135.782% от силы атаки + 1017.47113",
-                                    "143.77% от силы атаки + 1100.8761",
-                                    "151.757% от силы атаки + 1188.45129",
-                                    "159.744% от силы атаки + 1280.19678",
-                                    "169.728% от силы атаки + 1376.11255",
-                                    "179.712% от силы атаки + 1476.19849",
-                                    "189.696% от силы атаки + 1580.45471"
+                                    "79.872% ATK+500.36029",
+                                    "85.862% ATK+550.40326",
+                                    "91.853% ATK+604.61652",
+                                    "99.84% ATK+663.0",
+                                    "105.83% ATK+725.55371",
+                                    "111.821% ATK+792.27771",
+                                    "119.808% ATK+863.17194",
+                                    "127.795% ATK+938.23639",
+                                    "135.782% ATK+1017.47113",
+                                    "143.77% ATK+1100.8761",
+                                    "151.757% ATK+1188.45129",
+                                    "159.744% ATK+1280.19678",
+                                    "169.728% ATK+1376.11255",
+                                    "179.712% ATK+1476.19849",
+                                    "189.696% ATK+1580.45471"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Кое-кто более подходящий",
-                        "Desc": "Когда Саю, будучи активным персонажем, вызывает реакцию Рассеивание, она восстанавливает 300 HP всем членам отряда и окружающим союзникам. Она также восстанавливает 1,2 HP за каждую имеющуюся единицу мастерства стихий.<br>Этот эффект может возникнуть раз в 2 сек.",
+                        "Name": "Someone More Capable",
+                        "Desc": "When Sayu triggers a Swirl reaction while active, she heals all your characters and nearby allies for 300 HP. She will also heal an additional 1.2 HP for every point of Elemental Mastery she has.<br>This effect can be triggered once every 2s.",
                         "Icon": "UI_Talent_S_Sayu_05"
                     },
                     {
-                        "Name": "Не хочу работать!",
-                        "Desc": "Призванный навыком <color style='color:#FFD780;'>Искусство Юху: Сумасшествие Мудзина</color> Мудзи-Мудзи Дарума получает следующие эффекты:<br> ·  Во время лечения персонажа также восстанавливает ближайшему к нему персонажу HP, равное 20% от восстановленного HP.<br> ·  Увеличивается радиус наносимого противникам урона.",
+                        "Name": "No Work Today!",
+                        "Desc": "The Muji-Muji Daruma created by <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> gains the following effects:<br> · When healing a character, it will also heal characters near that healed character for 20% the amount of HP.<br> · Increases the AoE of its attack against opponents.",
                         "Icon": "UI_Talent_S_Sayu_06"
                     },
                     {
-                        "Name": "Искусство Юху: Задержка дыхания",
-                        "Desc": "Когда Саю в отряде, ваши персонажи не будут при приближении спугивать кристальных бабочек и некоторые другие типы животных.<br>Существа, на которых действует этот навык, указаны в подразделе «Прочие» раздела «Существа / Фауна» меню Архив.",
+                        "Name": "Yoohoo Art: Silencer's Secret",
+                        "Desc": "When Sayu is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.<br>Check the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
                         "Icon": "UI_Talent_S_Sayu_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Дзюцу многозадачности",
-                        "Desc": "Призванный навыком <color style='color:#FFD780;'>Искусство Юху: Сумасшествие Мудзина</color> Мудзи-Мудзи Дарума будет игнорировать ограничения HP и сможет одновременно атаковать окружающих врагов и лечить персонажей.",
+                        "Name": "Multi-Task no Jutsu",
+                        "Desc": "The Muji-Muji Daruma created by <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> will ignore HP limits and can simultaneously attack nearby opponents and heal characters.",
                         "Icon": "UI_Talent_S_Sayu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Подготовка к побегу",
-                        "Desc": "Навык <color style='color:#FFD780;'>Искусство Юху: Рывок Фуин</color> получает следующие эффекты:<br> ·  Урон от Удара вихря Фуфу в режиме быстрого нажатия увеличен на 3,3%.<br> ·  Каждые 0,5 сек., проведённые в состоянии Ветряного колеса Фуфу, увеличивают урон этого Удара вихря Фуфу на 3,3% до макс. 66% урона.",
+                        "Name": "Egress Prep",
+                        "Desc": "<color style='color:#FFD780;'>Yoohoo Art: Fuuin Dash</color> gains the following effects:<br> · DMG of Fuufuu Whirlwind Kick in Press Mode increased by 3.3%.<br> · Every 0.5s in the Fuufuu Windwheel state will increase the DMG of this Fuufuu Whirlwind Kick by 3.3%. The maximum DMG increase possible through this method is 66%.",
                         "Icon": "UI_Talent_S_Sayu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Бунсин с этим справится",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Искусство Юху: Сумасшествие Мудзина</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Eh, the Bunshin Can Handle It",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sayu_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Новая форма лени",
-                        "Desc": "Когда Саю, будучи активным персонажем, вызывает реакцию Рассеивание, она восстанавливает 1,2 ед. энергии.<br>Этот эффект может возникнуть раз в 2 сек.",
+                        "Name": "Skiving: New and Improved",
+                        "Desc": "Sayu recovers 1.2 Energy when she triggers a Swirl reaction.<br>This effect occurs once every 2s.",
                         "Icon": "UI_Talent_S_Sayu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Скорость важнее всего",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Искусство Юху: Рывок Фуин</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Speed Comes First",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yoohoo Art: Fuuin Dash</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sayu_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Время поспать",
-                        "Desc": "Призванный навыком Саю <color style='color:#FFD780;'>Искусство Юху: Сумасшествие Мудзина</color> Мудзи-Мудзи Дарума теперь будет получать выгоду от её мастерства стихий. Каждая единица мастерства стихий Саю даёт следующие эффекты:<br> ·  Увеличивает урон, наносимый атаками Мудзи-Мудзи Дарумы, на 0,2% от силы атаки до макс. 400%.<br> ·  Увеличивает количество HP, восстанавливаемое Мудзи-Мудзи Дарумой, на 3 ед. до макс. 6000 ед.",
+                        "Name": "Sleep O'Clock",
+                        "Desc": "The Muji-Muji Daruma created by Sayu's <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> will now also benefit from her Elemental Mastery. Each point of Sayu's Elemental Mastery will produce the following effects:<br> · Increases the damage dealt by the Muji-Muji Daruma's attacks by 0.2% ATK. A maximum DMG increase of 400% ATK can be gained via this method.<br> · Increases the HP restored by the Muji-Muji Daruma by 3. A maximum of 6,000 additional HP can be restored in this manner.",
                         "Icon": "UI_Talent_S_Sayu_04"
                     }
                 ]

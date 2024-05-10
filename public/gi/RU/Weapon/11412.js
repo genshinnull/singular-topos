@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFFFF'>Действует только для игроков</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\".</color> <br>Атакуя противников обычными и заряженными атаками, вы получаете <color style='color:#99FFFFFF'>50%</color>  шанс нанести урон, равный <color style='color:#99FFFFFF'>200%</color>  силы атаки в небольшом радиусе. Эффект может возникнуть 1 раз в 10 сек. Кроме того, если Путешественник экипирован Мечом нисхождения, его сила атаки увеличивается на <color style='color:#99FFFFFF'>66</color>  единиц."
+                    " "
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "일반 공격과 강공격 명중 시 50%의 확률로 마음을 비추는 법구를 발사해 공격력 <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>270%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>330%</color> / <color style='color:#99FFFFFF'>360%</color> 의 피해를 주고 적 사이에서 4번 튕긴다. 해당 효과는 <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>8</color> 초마다 1번 발동한다"
+                    " "
                 ]
             }
         }

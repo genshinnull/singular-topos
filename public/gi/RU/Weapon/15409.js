@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "При попадании обычной или заряженной атакой появляется 50% шанс создать Циклон, который притягивает к себе врагов и наносит им <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color>  урона каждые 0,5 сек. в течение 4 сек. Может возникнуть раз в <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>13</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color>  сек."
+                    " "
                 ]
             }
         }

@@ -4,462 +4,462 @@ var _AvatarFetterConfig_ = {
     "29": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "モンドの酒飲みたちに西風騎士団の最強戦力の話を振ると、おそらく大半の人は代理団長ジン、騎兵隊隊長ガイア、もしくは元騎士のディルックの名前を挙げるだろう。<br>だが、中には望風山地を一瞬で廃墟にしたある赤い騎士の存在を挙げる者もいる。<br>しかし、その謎の騎士の正体を知りたいとなれば、西風騎士団の反省室を訪ねることになるだろう。<br>もし反省室の中に誰もいないなら、それはトラブルがもうじき起きるということかもしれない…<br>クレーはそういう「危険人物」である。騎士団の正式メンバーとして彼女の戦力は決して侮れないが、一人の活発な子供として、彼女の破壊力はあまりにも大きすぎる。<br>なにせ、モンドの他の子供と違い、クレーの大好きなおもちゃは爆発物なのだから。",
+                "Title": "Character Details",
+                "Content": "When the patrons of Mondstadt's taverns are asked about the strongest knight of the Knights of Favonius, three names are likely to come up:<br>The highly reputable Acting Grand Master Jean, Cavalry Captain Kaeya, and the mysterious tycoon, Diluc.<br>However, some claim to have witnessed, albeit through bleary, drunken eyes, a knight in red, leveling the entire Stormbearer Mountains.<br>If one wants to find this mysterious knight, then they need look no further than the solitary confinement cell inside the Knights of Favonius Headquarters.<br>If the cell is found vacant... then something explosively unfortunate is likely about to take place...<br>Klee is well known for the danger she presents. As an official member of the Knights of Favonius, her strength in combat cannot be underestimated.<br>As a hyperactive child, meanwhile, her destructive capabilities cannot be overstated.<br>After all, while other Mondstadt children her age are still playing with regular toys, Klee's favorite toys are... live explosives.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "3年前、有名な冒険者であるクレーの両親は、クレーを西風騎士団に託した。<br>幼いクレーはそのまま「白いお兄ちゃん」と共に、モンドの人と「家族」になった。<br>クレーは外の世界に純真な好奇心と愛情を持っており、特に爆発するものにいつも夢中になる。<br>騎士団に守られたクレーは、悪意とは無縁な環境で成長し、騎士団の人たちと切っても切れない絆を結んだ。<br>クレーにとって、ジンに反省室に閉じ込められた日常も、アンバーのためにウサギ伯爵を改良する日常も、こっそり新型爆弾を研究する日常も…全て彼女の宝物である。",
+                "Title": "Character Story 1",
+                "Content": "Three years ago, Klee was entrusted to the Knights of Favonius by her parents, who were famed adventurers.<br>This was how the fates of Klee and \"that boy in white\" became intertwined with their \"family\" in Mondstadt.<br>Klee is curious about everything in the outside world. She has an innocent passion for explosives, and is incredibly enthusiastic in all that she does.<br>Under the protection of the Knights of Favonius, she is protected from harm and those of ill intent.<br>This young girl soon forged an unbreakable bond with everyone in the Knights of Favonius.<br>Being sent to the solitary confinement room by Jean, helping Amber improving Baron Bunny, as well as developing new bombs...<br>These parts of Klee's life are all invaluable treasures to her.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "「あの両親の子供がこうなるのも、必然なのことだろう…」<br>山のような報告書に悩まされる代理団長ジンはたまにそう言う。<br>爆発した車に突然燃え出す倉庫、騎士たちが苦労してやっと消した森林火災…<br>それから見るに忍びない「星落としの湖の魚大量死事件」…<br>それらの犯人は全て同一人物である。そしてその者は、ちょうどこの騎士団本部にいる。<br>「クレー！」<br>代理団長の厳しい視線に睨まれた少女は、大人しく持ち歩いている大量の爆発物を提出するしかなかった。<br>そして彼女は事件を面白がる騎兵隊隊長に送られ、泣きながら反省室に入った。<br>この光景は週に1、2回は見られるらしい。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "もちろん、トラブルを起こしたクレーは後片付けを手伝おうとするが、その自由気ままな性格は、時に更なるトラブルを作ることになる。<br>例えば、騎士団のみんなに焼き魚を振舞おうとして、コンロを丸ごと爆発させたり、風の力を借りて火を消そうとした結果、逆に遠い先の草原まで丸焦げにしたり…<br>クレーは悪い子ではないが、その好奇心と遊びたい本性はいつも彼女を暴走させてしまう。<br>過ちを犯す度に、クレーは後ろめたさでいっぱいになり、償うことを決意するのだが、反省室から出るとそれらを忘れる。そしてまた、モンド城内のどこかから爆発音が聞こえてくる。<br>騎士団内で名の知れた「火花騎士」の実力は、いつも変わったところで発揮される。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "騎士団とモンドにたくさんの迷惑をかけたクレーだが、彼女は決してただの足手まといの見習い新人ではない。<br>むしろその才能を正しいところに使えば、かなりの戦力になる。<br>ある討伐任務中、ジンはクレーの爆破の才能をうまく使い、侵入してくるヒルチャールを見事に一気に倒した。<br>ただ、後先を考えないクレーが予定よりも多く爆弾を仕掛けたせいで、大きな爆発が起き、望風山地に穴を開けたことは決して忘れてはいけない。<br>その後、赤い服を身にまとった謎の騎士が、騎士団の宝物を持っているという「望風山地の赤服騎士」の伝説はモンドで広がり始めた。<br>そしてその「宝物」の正体はクレーだけが知っている。",
-                "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「本当の宝物」をクリアする"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "クレーにとって、騎士団のみんなはかけがえのない家族で、冒険の旅に出た母親は「憧れの人」である。<br>『テイワット観光ガイド』の作者であり、有名な大冒険者である母親アリスは、クレーの中ではなんでもできる存在である。<br>昔から、クレーは母親から様々なことを教わった。火薬や信管の選び方から始まり、自分のインスピレーションをどう花火の配合に反映させるか、どうやってより大きくて綺麗な花火を作るか…<br>爆弾をどこに設置すれば、星拾いの崖を丸ごと壊せるか…<br>騎士団にバレて、青い顔をしたホフマンに怒られながら、二人して気まずそうに舌を出したことも、クレーにとっては大切な思い出である。<br>その後、クレーの父親と母親は遠くて危険な場所へ赴くこととなり、クレーをアルベドと騎士団に託した。<br>しかし、幼いクレーはわかっている。いつか自分も大人になって、母親と同じ道を歩くと。<br>そしていつか、自分は母親の誇りになれるような作品を作り出せるとクレーは信じている。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「本当の宝物」をクリアする"
-                ]
-            },
-            {
-                "Title": "「ドドコ」",
-                "Content": "「ドドコ」はクレーの最初の友達で、最高の友達の一人だ。<br>昔、クレーの母がこの人形を作ってくれた。<br>アリスは、ドドコとクレーの四つ葉のクローバーをクレーの大きなリュックにつけた。<br>こうして、ドドコとクレーはいつも寄り添い合う仲間になった。<br>クレーの母はこう言った。クレーに孤独を感じさせたくない、一人の時も内緒話を話せる友達がいて欲しいと。<br>困った時もお互いを守ってくれる、アンバーと彼女のウサギ伯爵のように。<br>しかしこの件について、騎士団全体はずっと不安を感じていた。——アリス親子の他の「発明」を考えると、ドドコはいつ爆発してもおかしくない…<br>「ドドコ」はクレーが人形につけた名前。<br>名前の由来を聞かれたら、クレーは顔を真っ赤にして、もごもご答える。<br>「えっと…クレーの最高の仲間って意味なんだよ！」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "クレーにどうやって「神の目」を入手したのかを聞いても、恐らく彼女自身もよく分かっていないだろう。<br>生まれつきの爆弾魔として、クレーは小さい頃から「神の目」に認可された。<br>クレー自身の話によると、それは「スーパービッグよりも大きなビッグボム！」を作っている時であった。<br>これは彼女が初めて制作した作品で、威力は予想より遥かに小さかった——<br>小さな作業小屋を吹き飛ばし、灰燼を残しただけで終わったのだ。<br>その時、がっかりしたクレーは、灰燼から浮かんできた炎のような「神の目」を発見した。<br>なぜクレーが神に認可されたか？<br>それは、爆弾への生まれつきの才能と執着か、それとも母と同じようなマイペースさか、あるいは彼女の純真な心の影響なのか？<br>答えがどうであれ、要するにクレーは何の悩みもない年齢で、誰もが欲しがる神の目を手に入れた。<br>今後の人生に何があろうと、彼女はこの「プレゼント」を手放さない。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "西風騎士団、「火花騎士」クレー、参上！…えっと、この後は何だっけ？クレー覚えられないよ…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 収穫",
-                "Content": "今日ね、クレー変わった模様のトカゲを捕まえたんだ！見たことない模様だから、見てみる？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 冒険",
-                "Content": "クレーと一緒にお魚をドカーンしにいく？バレたら1日反省室に閉じ込められるけど、お魚は美味しいからやりがいあるよ！",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 心得",
-                "Content": "「城内爆破は反省室」、「怪我人いるところにジン団長あり」、「山火事は一巻の終わり」——これはクレーの騎士団で生きるための心得だよ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "ふふん、今回の爆弾は防水だからへっちゃら。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "何かが爆発した…！？…あっ、雷か。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "風神様、クレーの爆弾を必要な場所につれてってー！",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよー！クレーをあそびに連れてって！冒険しようよ！",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "お昼ごはんの時間だ！なに食べようかな？『テイワット観光ガイド』でも見てみよう…",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんばんは！クレーはもう子供じゃないってホフマンさんに言ってよ、クレーは夜も遊びに出かけたいの！遊びにつれてってー！",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "うう…出かける時帰りたくないって言ったけど、暗くなると道が分からないよ…ね、ねえ、帰るとき、クレーを送ってくれないかな…",
-                "Tips": []
-            },
-            {
-                "Title": "クレー自身について · トラブル",
-                "Content": "あうっ…爆弾で風車の羽をぐにゃぐにゃしちゃった…ごめんなさい！",
-                "Tips": []
-            },
-            {
-                "Title": "クレー自身について · 賠償",
-                "Content": "ク、クレーは手作業が得意なの。だから新しいのを作るから…え？児童の労働禁止？ううう…",
-                "Tips": []
-            },
-            {
-                "Title": "騎士について…",
-                "Content": "ふふん…栄誉騎士、クレーは「火花騎士」として西風騎士団の先輩なんだよ？だからね！だから…クレーが起こしたトラブル、内緒にしてくれないかな…",
-                "Tips": [
-                    "Complete \"For a Tomorrow Without Tears\""
-                ]
-            },
-            {
-                "Title": "遊び仲間について…",
-                "Content": "だめ、まだ9時だよ！今日は絶対サーカス団のミッドナイト公演が終わるまで帰らないもん！クレーの仲間なんでしょ、帰らせようだなんて考えないでよ…ペペぺ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "この小さなガラス玉は、バルバトス様がクレーを認めてくれたってこと…？うーん…クレーのどこを認めてくれたんだろ？自由なとこ？じゃあ、バルバトス様の期待に応えられるように、クレーはもっと自由にお魚をドカーンしたほうがいいかな…？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "騎士団の壁を壊しちゃだめだってクレーは知ってるの。壊せばすぐ反省室から出られるけど、もう明日の太陽は拝めないかもってガイアお兄ちゃんが言ってた…",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "トカゲはどれも模様が違うよ。一部のトカゲのしっぽは乾燥させて粉にすると、爆薬の材料に使えるの。これはアルベドお兄ちゃんが教えてくれたんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "レザーについて…",
-                "Content": "友達だよ！レザーが頑張って危険からクレーを守ってくれる姿は安心できるんだ！…うーん…危険は大体クレーが持ってくるんだけどね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "両親について…",
-                "Content": "パパもママも大陸全土で有名な旅人だよ！ママの書いた『テイワット観光ガイド』のレビュー欄は、たくさんのレストランと宿屋が気にしているらしいの。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ガイアについて…",
-                "Content": "ガイアお兄ちゃんはいい人だよ！『騎士団で生きるための心得』はガイアお兄ちゃんが作ってくれたの。クレーがトラブルを起こした時も、よく内緒にしてくれるんだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "アンバーについて…",
-                "Content": "アンバーお姉ちゃんはいい人だよ！ウサギ伯爵はモフモフしてて、ドカーンするから最高なんだ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ジンについて…",
-                "Content": "ジン団長はいい人だよ！少し…怖いけどね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディルックについて…",
-                "Content": "変わった大人、いつも怒ってる感じ。うーん…なんで笑わないんだろう？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "リサおば…リサお姉ちゃんはいい人だよ！クレーが工房に行くといつも美味しいお菓子をくれるの…ん？そういえば、工房に行ったのは新しい爆弾を作るためだったんだけど…？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ベネットについて…",
-                "Content": "ベネットお兄ちゃんはいい人だよ！一緒に冒険に行くと、いつもお宝が手に入るんだ！…ベネットお兄ちゃんは何も手に入らないみたいだけどね、なんでだろう？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディオナについて…",
-                "Content": "ディオナお姉ちゃんはいい人だよ！「自分の力でモンドの酒造業をつぶす」って考え方は面白いよね、クレーも爆弾で手伝う！——んー、「モンドの酒造業」はよく分からないけどね、魔物かな？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "アルベドについて…",
-                "Content": "アルベドお兄ちゃんとクレーには秘密の約束があるの！工房の扉に「実験中」の札があるときは、またあとで来てって約束なの。アルベドお兄ちゃんが仕事じゃない時はいつも長いことクレーの相手をしてくれるから、クレーも我慢して待つんだ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "モナについて…",
-                "Content": "モナお姉ちゃんはいい人だよ！アルベドお兄ちゃんとクレーのところに遊びに来ると、いつもよく分からないけど面白い話を聞かせてくれるの！もっと遊びに来てほしいな！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "スクロースについて…",
-                "Content": "スクロースお姉ちゃんはいい人だよ！跳べて走れるボンボンほしい？って聞いてくれたの。えへへっ、もちろんほしいよ！何百個もほしい！モンドの街道、階段、広場がボンボンだらけになったらいいな！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "クレーを知る · 1",
-                "Content": "こんにちは！クレーのとこに遊びに来たの？",
-                "Tips": []
-            },
-            {
-                "Title": "クレーを知る · 2",
-                "Content": "うん、この爆弾はクレーの最新作だよ！うまくできてるでしょ？…えっ——火災現場で見つけたの？クレーじゃない、絶対違うよ。",
+                "Title": "Character Story 2",
+                "Content": "\"The apple doesn't fall far from the tree...\"<br>Jean sighs to herself as she sits down at her desk, head in hands, faced once again with a stack of damage reports.<br>Carts blasted beyond repair, storage shacks burnt down, forest fires that the knights barely managed to contain...<br>Not to mention the suspiciously high number of deaths from unnatural causes among the fish of Starfell Lake.<br>There's only one potential culprit behind all of this, and she just so happens to be one of their own...<br>\"Klee!\"<br>Faced with Jean's stern glare, the harmless-looking Klee surrenders all her concealed explosives.<br>She is then escorted to solitary confinement, despite her protests amidst floods of tears.<br>This occurs about once or twice a week at the Knights of Favonius.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "クレーを知る · 3",
-                "Content": "爆弾の配合の多くは反省室に閉じ込められている時に思いついたんだけど…閉じ込められることがなくなったらもっといいのに…",
+                "Title": "Character Story 3",
+                "Content": "Of course, Klee always tries to help clean up the messes she's made.<br>However, sometimes her reckless personality makes things worse still.<br>For example, she once wanted to apologize to everyone by making some BBQ fish, but ended up blowing the stove sky-high.<br>Then there was the time she got into a fluster and tried to put the fire out... with wind — which obviously resulted in the whole plain going up in flames.<br>Klee is not a bad kid by nature, it's just that her curious and playful nature always results in her failing to think before she acts.<br>And every time she gets into trouble, she guiltily tries to make up for it.<br>Though once Jean lets Klee out of solitary confinement, there's usually no more than a day or two before the sound of explosions return to Mondstadt.<br>The \"Spark Knight\" always manages to live up to her title in a range of unexpected ways.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "クレーを知る · 4",
-                "Content": "これはドドコだよ、クレーの昔からの友達なの。名前をちゃんと覚えてね、もう「バッグについてるぬいぐるみ」なんて呼ばないこと。",
+                "Title": "Character Story 4",
+                "Content": "Though Klee always ends up causing trouble for the Knights of Favonius and Mondstadt, she isn't just some rookie who drags the team down.<br>On the contrary, her skills with explosives can be quite handy if applied correctly.<br>Once, Jean was able to defeat a horde of invading hilichurls utilizing Klee's special talents alone.<br>However, Klee also forever changed the face of Stormbearer Mountains in that same operation due to recklessly placing too many charges...<br>Needless to say, everyone was more than a little shocked, but at least no one from the Knights of Favonius was injured.<br>Since then, the legend of the \"Red Knight of the Stormbearer Mountains\" began to circulate around Mondstadt.<br>Rumor has it that she is cloaked in red, and clutches the greatest treasure the Knights of Favonius have.<br>However, only Klee knows what this \"treasure\" truly is.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"True Treasure\""
                 ]
             },
             {
-                "Title": "クレーを知る · 5",
-                "Content": "いつもクレーのためにトラブルを解決してくれてありがとう！お礼にこの「クレーの焼き魚」をあげるよ！——実はこのお魚、まだ湖の中にいた時に爆弾で焼かれたものなんだけど、でもそんなのいつものことだから、気にしない気にしない。",
+                "Title": "Character Story 5",
+                "Content": "To Klee, the Knights of Favonius are family, and she can't imagine life without them. Her biggest role model, however, is still her birth mother — the avid adventurer, Alice.<br>A highly renowned adventurer and author of the popular Teyvat Travel Guide, there is nothing this incredible mother cannot do — as far as Klee is concerned, anyway.<br>Whether it's the way she used to guide Klee step-by-step through the techniques for adding gunpowder and selecting fuses, or the encouragement she'd give Klee to express her creativity through ever-bolder and more beautiful fireworks...<br>Or that time she taught her how to identify Starsnatch Cliff's load-bearing points, then place explosive charges accordingly to bring the whole thing down...<br>Or that time they stuck their tongues out at each other awkwardly while being told off by Huffman of the Knights of Favonius...<br>Klee has many treasured memories of her mother.<br>This was the way things were until her parents left to travel to somewhere dangerous and far away. They entrusted Klee to the care of Albedo and the Knights of Favonius.<br>Though still small, Klee knew she would one day become just like her mother.<br>One day, her explosives would become something that her mother would be proud of.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"True Treasure\""
+                ]
+            },
+            {
+                "Title": "\"Dodoco\"",
+                "Content": "Dodoco is Klee's first friend, and one of her best.<br>A very long time ago, her mother made this doll for her by hand.<br>Alice affixed it to Klee's four-leaf clover, and hung on her big backpack.<br>From that day forth, Klee and Dodoco became inseparable.<br>Her mother said that this would ensure that Klee would never be lonely and that she would have a friend to confide in even when she was alone.<br>They would also protect each other in times of danger, just like Amber and Baron Bunny.<br>This, however, worried the Knights quite a fair bit — considering the other things Alice and her daughter had invented, perhaps this, too, might explode at any time...<br>\"Dodoco\" is a name Klee picked herself.<br>When asked what this name meant, she flushed red for a good long while before replying: \"It means... Klee's best friend!\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Asking Klee how she obtained a Vision will probably get you nowhere — she doesn't know, either.<br>A natural-born pyromaniac, Klee had already been acknowledged by a Vision from a very young age.<br>According to Klee herself, she had been creating a bomb that was \"even bigger than super big!\"<br>This was her very first solo project, but the results were far from expected—<br>Well, she \"only\" blew her small workshop sky high, leaving a mountain of smoking ash.<br>But rather than being disappointed, Klee was pleasantly surprised to see a flaming Vision emerge from those ashes.<br>How did Klee receive this divine acknowledgment?<br>Was it her talent and passion for explosives, the individualistic nature she got from her mother, or her shining innocence?<br>Regardless, Klee had already obtained such a coveted item at a tender, carefree age.<br>Regardless of what she faces as she grows up, she will never give this \"present\" up.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Spark Knight Klee of the Knights of Favonius, reporting for duty! ...There's some more, but uh, I forgot. I'm not so good at remembering...",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Spoils",
+                "Content": "Klee was a brave girl today! I found a really weird-looking lizard! Want me to show it to you?",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Adventures",
+                "Content": "Do you wanna come fish blasting with me? I'll get grounded for a whole day, but it's way worth it coz the fish taste sooo goood!",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Rules",
+                "Content": "\"Explosion inside city wall, grounded be thy woe,\" \"Explosions can hurt people, Jean can be dreadful,\" \"Mondstadt be bombed, Klee be doomed.\" Those're the survival rules that the Knights of Favonius gave me.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Mwuhahaha, lucky all my new bombs are waterproof!",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "What'd I blow up!? ...Oh wait, it's just thunder and lightning. Phew.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Dear Anemo God, please make Klee's bombs blow in the right direction and only blow up bad guys. The end.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning! Can I come play with you today? Pleeeease? I wanna go on an adventure!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Lunchtime! What do you wanna eat today? Let me see if the Teyvat Travel Guide has any suggestions...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening! Can you please tell Huffman that Klee is not a baby and is definitely allowed out to play at night? Please take me out to play together!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Hey... Um... I know I said I don't wanna go home and all, but now it's nighttime and I can't find my way home in the dark... Can you please take me home on your way back? Pleeeease?",
+                "Tips": []
+            },
+            {
+                "Title": "About Klee: Incidents",
+                "Content": "Ohhhhh... I broke one of the blades on the windmill— I'm really sorry!",
+                "Tips": []
+            },
+            {
+                "Title": "About Klee: Reparations",
+                "Content": "I'm really good at fixing things though. I can help! Huh? What do you mean that's child labor? What even is child labor? Does that mean I can't help?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Knights",
+                "Content": "Hee-hee, you're an Honorary Knight but I've been a Spark Knight longer... That means I'm higher up than you, right? So you have to do what I say! So, um... Ca—Can you not say anything about the big disaster I caused? It was an accident...",
+                "Tips": [
+                    "Complete \"For a Tomorrow Without Tears\""
+                ]
+            },
+            {
+                "Title": "About Us: Playmates",
+                "Content": "No! It's only nine o'clock, I'm staying up to watch the circus' special midnight performance! You're supposed to be my best friend! Don't even think about trying to send me home!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "クレーの趣味…",
-                "Content": "クレーはモフモフしたものが好き。ドドコとか、蒲公英とか、あとレザーの髪の毛とか。",
+                "Title": "About the Vision",
+                "Content": "This little marble is supposed to be a present from Barbatos to say well done? Well done for what though? ...Hmm, he is the god of freedom I guess, maybe that's why he likes me? Alright, from now on I'll say thank you to Barbatos by showing that I have the freedom to blow up as many fish as I want! ...Am I doing it right?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "At the Knights of Favonius building, you're not allowed to blow up the walls. Shame, it would make getting out of solitary confinement way easier... but if I did so much as try to blow up the wall, Jean would make sure Klee never sees the light of day again. That's what Jean said, Kaeya told me.",
                 "Tips": []
             },
             {
-                "Title": "クレーの悩み…",
-                "Content": "はあ、いい人だね、悪い子のクレーとは真逆…今回の反省が終わったら、また遊びにつれてってね…",
+                "Title": "Interesting Things",
+                "Content": "Every lizard has a different pattern on his back, and some of them you can use their dried-out tails to make gunpowder with. I know because Albedo told me so.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "モンドのスズキは美味しいよ、特にシードル湖のスズキはね！でたらめじゃないよ、これはママも認めてるからね。",
+                "Title": "About Razor",
+                "Content": "Razor's one of my best buddies! Whenever a disaster happens, he always knows the best way to fix it and helps keep Klee safe. Um, but most of the time I'm the one who caused the disaster...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Parents",
+                "Content": "My mom and dad are the famousest travelers in Teyvat! Mom writes the Teyvat Travel Guide, so all the restaurants and hotels in the whole world care what she thinks about them.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaeya",
+                "Content": "Kaeya is the best! He wrote the Favonius Survival Rulebook for me and he always helps me cover it up when I make a big disaster.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Amber",
+                "Content": "Amber is the best! Baron Bunny is so fluffy and he even explodes! So. Cool.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "Master Jean is the best! But she's also a little bit scary.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "He's one of the weird grown-ups. He's so grumpy all the time... Why does he never smile?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "Lisa is the best! She always sneaks me some treats when I visit her at the workshop. ...Huh, I just remembered I was gonna ask her if I could use the workshop to make some new gunpowder. But I totally forgot...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Bennett",
+                "Content": "Bennett is the best! I always find way more treasure if I go adventuring with Bennett! ...But he never finds any. Why is that, anyway?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diona",
+                "Content": "Diona is the best! I like listening to her, last time I heard her say, \"I'm gonna destroy the wine industry in this city if it's the last thing I do!\" And I'm gonna help her using my bombs! ...I don't know what a wine industry is though. Is it a monster?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Albedo",
+                "Content": "Me and Albedo have a secret code! Whenever he puts a sign on his workshop door saying \"Experiment in Progress,\" that's code for \"Come Back Later, Klee.\" Albedo's really nice and he's so patient with me, so I don't mind waiting until he's finished with his work.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mona",
+                "Content": "Mona is the best! It's so much fun when she comes to play with me and Albedo. She talks about all these amazing things, and I don't understand most of it but... Ah, I just love it when Mona comes round!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sucrose",
+                "Content": "Sucrose is the best! This one time she asked me if I wanted a Jumpy Dumpty that can run as well as jump. Tee-hee, well duh! Of course I do, I want hundreds of them! I wanna put them on every street, every staircase, and every square in Mondstadt!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Klee: I",
+                "Content": "Hello, are you here for playtime with Klee?",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "モンドガニが嫌い——カニはみんな嫌い——クレーはお外で遊びたいの——テーブルの前でゆっくり殻を剥くのはクレーには向いてないよ——",
+                "Title": "More About Klee: II",
+                "Content": "Yeah! This is my new and improved bomb! Whaddya think? Great huh? ...Oh, but ahh... If you find it near any fires, it's not mine. Definitely. Not. Mine.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Klee: III",
+                "Content": "Sure, time in solitary confinement gives lots of time to think about new gunpowder formulas... But it'd still be better to not be in solitary in the first place.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Klee: IV",
+                "Content": "This is Dodoco, my oldest and bestest friend! Okay, now I've introduced you, don't forget her name again alright? No more calling Dodoco \"that silly doll Klee always hangs on her rucksack.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Klee: V",
+                "Content": "Thanks for helping me out every time I get in trouble! I have a thank-you present for you — barbecued fish, made with my own secret recipe! ...Okay, so the secret recipe is exploding the fish out of the water. Tee-hee, they're fully cooked by the time they land! But it's a secret, right, so you don't get to tell anybody. Just pretend like you don't even know.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Klee's Hobbies",
+                "Content": "I like things that are fluffy~! Like Dodoco! And dandelions! And Razor's hair!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "わぁ、いい匂い！でもクレー、お腹いっぱいでもう食べられない…",
+                "Title": "Klee's Troubles",
+                "Content": "*sigh* You're a good person, but I'm a bad girl. Once I'm out of solitary confinement and am done reflecting on my actions, we can go play together again, okay?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "今日のごはんも美味しかった。クレー、とっても幸せだよ！ありがとう！",
+                "Title": "Favorite Food",
+                "Content": "Mondstadt's basses are delicious, especially the ones you grab yourself from Cider Lake! I'm not even kidding, even my mom thinks so.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "お、美味しそうだけど、食べるのがちょっと大変かも…えへへ、クレーを助けてくれる？",
+                "Title": "Least Favorite Food",
+                "Content": "I hate, hate, hate Mondstadt's crabs! All of them! I wanna go out and play, I don't wanna just sit there tryna de-shell a crab all day...",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "お誕生日おめでとう！誕生日は楽しいね。クレーより年上だから、誕生日を過ごした回数はクレーより多いよね？羨ましいなぁ！",
+                "Title": "Receiving a Gift: I",
+                "Content": "Yummy, yummy! Oof, I'm so full...",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "うん、新型爆弾の研究が終わった！ジン団長に気付かれる前に逃げよう！",
+                "Title": "Receiving a Gift: II",
+                "Content": "Yay, I got to eat something tasty today. I'm so happy! Thank you!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "It looks yummy, but it's kinda hard work to eat... Hee-hee, how about you help me? Pretty please!",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "♪Happy birthday to you, happy birthday to you, happy birthday dear Traveler, happy birthday to you!♪ You're older than me right? That means you've had way more birthdays than me... I'm sooo jealous!",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Mm, new-bomb research complete! Now, let's get outta here before Jean finds out...",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "また成長した気がする！でもジン団長はいつも「成長は騎士として当然のことだ」って言うの。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Aw yeah, I improved again! But as Jean says, \"Continuous self-improvement is one's duty.\" She says that means I'm allowed to be a bit happy about it, but not the most happy I've ever been in my whole life about it.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "研究用の材料をいつも一緒に集めてくれてありがとう！爆弾の作り方を知りたくなったら、クレーが教えてあげるよ。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Thanks for helping me gather so much stuff for my research! If you ever wanna learn how to make a bomb, I can teach you y'know.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "昔ね、初めて爆発の音を聞いた時、怖くなかったの…その後、みんなはそうじゃないって知ったんだ…でも、あなたもクレーの爆弾を怖がらないよね！へへっ、よかった、クレーはいいお友達を持てたね！",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I remember the first time I ever heard an explosion... I wasn't scared at all. Later on, I found out that apparently, that's not \"normal,\" and most people would've been scared. But hey, you're not scared of my bombs right? Tee-hee, I knew it! That's why you're my bestest friend ever!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "ボンボン爆弾！",
+                "Title": "Elemental Skill: I",
+                "Content": "Jumpy Dumpty go!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "弾けろ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Boing, boing, boom!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "よいしょっ！",
+                "Title": "Elemental Skill: III",
+                "Content": "Pieew.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "ドッカン花火！",
+                "Title": "Elemental Burst: I",
+                "Content": "Sparks 'n' Splash!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "火力全開！",
+                "Title": "Elemental Burst: II",
+                "Content": "Blazing Delight!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "ぜーんぶドカーン！",
+                "Title": "Elemental Burst: III",
+                "Content": "Blow them aaaalll up!",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "ららら～",
+                "Title": "Sprint Start: I",
+                "Content": "Lalala~",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 2",
-                "Content": "だだだ～",
+                "Title": "Sprint Start: II",
+                "Content": "Da-da-da~",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "クレーまた新しい宝物を見つけたよ！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "More treasure, more treasure! Hee-hee...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "キラキラしてる、わぁ！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Yay, shiny!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "地下にも宝箱が埋まってないかなぁ…",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Maybe there's even more buried below...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "わっ…そんな…",
+                "Title": "Low HP: I",
+                "Content": "What did you do that for!?",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "ジン団長…助けて…",
+                "Title": "Low HP: II",
+                "Content": "Jeeeean... they're picking on me!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "疲れた、くらくらする…",
+                "Title": "Low HP: III",
+                "Content": "I feel kinda woozy...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "火花騎士、爆破支援するよ！",
+                "Title": "Ally at Low HP: I",
+                "Content": "I can make a big bang if you want!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "だいじょーぶ？",
+                "Title": "Ally at Low HP: II",
+                "Content": "Are you okay?",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "逃げよう…！あっ、失敗した。",
+                "Title": "Fallen: I",
+                "Content": "Yay, I did it! Oh wait, no I didn't...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "クレー…もう帰りたい…",
+                "Title": "Fallen: II",
+                "Content": "I wanna go home now...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "またやっちゃった…",
+                "Title": "Fallen: III",
+                "Content": "It was an accident...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "ひどい…",
+                "Title": "Light Hit Taken: I",
+                "Content": "No fair!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "痛いよ！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "That really hurt!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "クレーが手伝うよ！",
+                "Title": "Joining Party: I",
+                "Content": "Klee can help!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "ジャジャーン！クレー参上！",
+                "Title": "Joining Party: II",
+                "Content": "Ta-da! Klee is here!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "やったぁ！大冒険だぁ！",
+                "Title": "Joining Party: III",
+                "Content": "Yea! Let's go on a big adventure!",
                 "Tips": []
             }
         ]
@@ -471,15 +471,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340012,
-                "Name": "星燭に揺れる爛花",
-                "Desc": "クレーが特定の演劇に出演する際に着る丁寧な作りの衣装。鮮やかな色をしており、まるでクリームの花と真紅のロウソクで飾られたケーキのように、「ハッピー」と「スマイル」を冒険の至るところに振りまいてくれる。",
+                "Name": "Blossoming Starlight",
+                "Desc": "An exquisite outfit Klee wears only for the most important performances. The colors are brilliant, like a cake adorned with cream flowers and crowned with scarlet candles. With it comes happiness and smiles that will fill your adventures.",
                 "Icon": "UI_AvatarIcon_KleeCostumeWitch",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "すばしっこい火花",
-                "Desc": "クレーの衣装。革製のカバンとセットになった生き生きとした子供服。",
+                "Name": "Shooting Spark",
+                "Desc": "Klee's outfit. A set of clothing for an energetic child that even comes with a matching leather backpack.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -487,9 +487,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108115,
             "JD": 108003,
-            "Name": "<b>魚香トースト</b>",
-            "Eff": "チーム全員の防御力+151、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "クレーのオリジナル料理。爆弾を勝手に投げて魚を驚かせたクレーは、ジンの指導の下、このトーストを作って漁師たちに詫びを入れた。味がよく、満腹感を長く保つこの料理のおかげで、爆弾で魚が逃げても、クレーは怒られなくなった。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' DEF by 151 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Klee's specialty. By way of apology for wantonly using her bombs to scare away the fish, Jean instructed Klee to make this toast for the fishermen. It's filling and tasty. Klee will never starve again, even after a whole day of blast fishing.",
             "Recipe": {
                 "110001": 3,
                 "100079": 2,
@@ -498,8 +498,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>クレー·爆弾</b>",
-            "Desc": "名刺の飾り紋。<br>クレーのラッキー爆弾。尻尾をちゃんと見て、ほら皆に教えて、これはボンボン爆弾か？それともドドコなのか？",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Klee's lucky explosive — can you tell if it's Jumpy Dumpty or Dodoco? (Hint: Look carefully at the tail...)",
             "Pic": "UI_NameCardPic_Klee_P"
         }
     }

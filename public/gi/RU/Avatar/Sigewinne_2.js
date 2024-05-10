@@ -452,9 +452,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108673,
             "JD": 108672,
-            "Name": "<b>Сбалансированное питание</b>",
-            "Eff": "Восстанавливает 34% от макс. HP выбранному персонажу, затем в течение 30 сек. каждые 5 сек. восстанавливает 980 HP.",
-            "Desc": "Особое блюдо Сиджвин. «Ешь! Пока суфле не развалилось!». После этих заботлив слов вы инстинктивно берёте нож и вилку. Однако, увидев перед собой кусочки мяса неизвестного происхождения и, вспомнив о её питательных коктейлях... вы задумываетесь о следующем шаге.",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Sigewinne's specialty. \"You'd better finish it quickly, or the souffle will collapse!\" Confronted with such a concerned tone and earnest gaze, you feel compelled to pick up your knife and fork. But then the sight of such familiar-looking chunks of mystery meat, combined with the still-fresh memory of her nutritious shakes... puts you at a loss for what to do next.",
             "Recipe": {
                 "101230": 3,
                 "100062": 2,
@@ -463,7 +463,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>???</b>",
+            "Name": "<b></b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Sigewinne_P"
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "元素スキルのダメージ+ <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color> 。元素スキルが命中した時、キャラクターは元素エネルギーを3ポイント失う。その後の6秒間、2秒毎に元素エネルギーを <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.5</color> / <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> ポイント獲得する。この効果は10秒毎に1回のみ発動でき、キャラクターが待機中でも発動できる。"
+                    " "
                 ]
             }
         }

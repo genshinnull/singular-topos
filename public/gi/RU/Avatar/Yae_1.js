@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Пожирающая грехи кицунэ",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Совершает до трёх ударов, призывая духов кицунэ, наносящих <color style='color:#FFACFF;'>Электро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#FFACFF;'>Электро урон по площади</color>, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию молнии, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#FFACFF;'>Электро урон по площади</color>.",
+                        "Name": "Normal Attack: Spiritfox Sin-Eater",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Summons forth kitsune spirits, initiating a maximum of 3 attacks that deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#FFACFF;'>AoE Electro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges towards the ground from mid-air, damaging all opponents in her path with thunderous might. Deals <color style='color:#FFACFF;'>AoE Electro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "39.658%",
                                     "42.633%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.519%",
                                     "41.408%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "56.889%",
                                     "61.155%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "142.895%",
                                     "153.612%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Проклятие якан: Сакура сэссё",
-                        "Desc": "Для Яэ хлопотами вроде изгнания духов нет нужды заниматься лично.<br>Стремительно передвигается, оставляя за собой Сакуру сэссё.<br><br><color style='color:#FFD780;'>Сакура сэссё</color><br>Обладает следующими свойствами:<br> ·  Периодически бьёт врага поблизости молнией, нанося <color style='color:#FFACFF;'>Электро урон</color>.<br> ·  Наличие других Сакур сэссё поблизости повышает их уровень и наносимый ими урон.<br><br>У навыка 3 заряда.<br>На поле боя может быть до 3 Сакур сэссё. Изначально создаёт Сакуры 1-го уровня, они могут быть улучшены максимум до 3-го уровня. Если создать Сакуру слишком близко к уже существующей, то последняя уничтожится.<br><br><i>«Заточённые внутри ветвей сакуры духи кицунэ - это всё якан, которые причиняют людям вред. Они на две ступени ниже нас, Небесных кицунэ, поэтому я без зазрения совести заставляю их выполнять мои приказы. Но вы, люди, с нашей иерархии пример не берите. Что же до того, кто занимает более высокое положение, небесные кицунэ или люди... Хе-хе...»</i>",
+                        "Name": "Yakan Evocation: Sesshou Sakura",
+                        "Desc": "To Yae, such dull tasks as can be accomplished by driving spirits out need not be done personally.<br>Moves swiftly, leaving a Sesshou Sakura behind.<br><br><color style='color:#FFD780;'>Sesshou Sakura</color><br>Has the following properties:<br> ·  Periodically strikes one nearby opponent with lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color><br> ·  When there are other Sesshou Sakura nearby, their level will increase, boosting the DMG dealt by these lightning strikes.<br><br>This skill has three charges.<br>A maximum of 3 Sesshou Sakura can exist simultaneously. The initial level of each Sesshou Sakura is 1, and the initial highest level each sakura can reach is 3. If a new Sesshou Sakura is created too close to an existing one, the existing one will be destroyed.<br><br><i>\"The kitsune spirits sealed in the branches are all yakan who stooped to preying upon humans. The yakan are two grades lower than us Sky Kitsune, and so, I hardly see the problem with... asking that they do my bidding. Now, this doesn't mean that you humans should go learning from our grading systems, no indeed — and as for which of us, kitsune or human, is higher up in the pecking order... Heh, wouldn't you like to know?\"</i>",
                         "Num": 3,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Yae_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Сакуры сэссё ур. 1",
+                                "Desc": "Sesshou Sakura DMG: Level 1",
                                 "ParamLevelList": [
                                     "60.672%",
                                     "65.222%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Сакуры сэссё ур. 2",
+                                "Desc": "Sesshou Sakura DMG: Level 2",
                                 "ParamLevelList": [
                                     "75.84%",
                                     "81.528%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Сакуры сэссё ур. 3",
+                                "Desc": "Sesshou Sakura DMG: Level 3",
                                 "ParamLevelList": [
                                     "94.8%",
                                     "101.91%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Сакуры сэссё ур. 4",
+                                "Desc": "Sesshou Sakura DMG: Level 4",
                                 "ParamLevelList": [
                                     "118.5%",
                                     "127.387%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек.",
-                                    "14.0 сек."
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Великое тайное искусство: Тэнко кэнсин",
-                        "Desc": "В Инадзуме существуют легенды о кицунэцуки - людях, в которых вселился дух кицунэ. Из них весьма особенными считаются Небесные кицунэ, которые поражают молниями врагов Великого храма Наруками, нанося <color style='color:#FFACFF;'>Электро урон по площади</color>.<br>При активации этого навыка Яэ Мико высвобождает Сакуры сэссё поблизости, разрушая их внешнюю форму и обращая в молнии Небесной кицунэ, которые наносят <color style='color:#FFACFF;'>Электро урон по площади</color>. Каждая разрушенная таким образом Сакура сэссё даёт одну молнию Небесной кицунэ.<br><br><i>Черты Небесной кицунэ Яэ раскрываются лишь тогда, когда она повелевает молнией. От всех видевших её хвосты осталась лишь горстка пепла, поэтому помните - хвостов у госпожи Яэ нет.</i>",
+                        "Name": "Great Secret Art: Tenko Kenshin",
+                        "Desc": "Legends of \"kitsunetsuki,\" or the manifestation of a kitsune's might, are common in Inazuma's folktales. One that particularly captures the imagination is that of the Sky Kitsune, said to cause lightning to fall down upon the foes of the Grand Narukami Shrine. Summons a lightning strike, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br>When she uses this skill, Yae Miko will unseal nearby Sesshou Sakura, destroying their outer forms and transforming them into Tenko Thunderbolts that descend from the skies, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>. Each Sesshou Sakura destroyed in this way will create one Tenko Thunderbolt.<br><br><i>Only at times like these will Yae reveal her Sky Kitsune form and wield lightning itself. None have seen the Lady Guuji's tails and lived to tell the story... so remember, as far as you are concerned, Lady Yae does not have a tail.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Yae_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "260.0%",
                                     "279.5%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон молнии Небесной кицунэ",
+                                "Desc": "Tenko Thunderbolt DMG",
                                 "ParamLevelList": [
                                     "333.816%",
                                     "358.852%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек.",
-                                    "22.0 сек."
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s",
+                                    "22.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "90.0",
                                     "90.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Божественная тень святилища",
-                        "Desc": "Каждая Сакура сэссё, разрушенная навыком <color style='color:#FFD780;'>Великое тайное искусство: Тэнко кэнсин</color>, сбрасывает откат одного заряда навыка <color style='color:#FFD780;'>Проклятие якан: Сакура сэссё</color>.",
+                        "Name": "The Shrine's Sacred Shade",
+                        "Desc": "When casting <color style='color:#FFD780;'>Great Secret Art: Tenko Kenshin</color>, each Sesshou Sakura destroyed resets the cooldown for 1 charge of <color style='color:#FFD780;'>Yakan Evocation: Sesshou Sakura</color>.",
                         "Icon": "UI_Talent_S_Yae_05"
                     },
                     {
-                        "Name": "Просветлённое благословение",
-                        "Desc": "Каждая единица мастерства стихий Яэ Мико увеличивает урон <color style='color:#FFD780;'>Сакуры сэссё</color> на 0,15%.",
+                        "Name": "Enlightened Blessing",
+                        "Desc": "Every point of Elemental Mastery Yae Miko possesses will increase <color style='color:#FFD780;'>Sesshou Sakura</color> DMG by 0.15%.",
                         "Icon": "UI_Talent_S_Yae_06"
                     },
                     {
-                        "Name": "Медитация яко",
-                        "Desc": "Создание материалов повышения талантов: 25% шанс получить другой доп. материал того же региона и той же редкости, как у исходных.",
+                        "Name": "Meditations of a Yako",
+                        "Desc": "Has a 25% chance to get 1 regional Character Talent Material (base material excluded) when crafting. The rarity is that of the base material.",
                         "Icon": "UI_Talent_S_Yae_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Подношения яко",
-                        "Desc": "При каждой активации удара молнии Небесной кицунэ навыком <color style='color:#FFD780;'>Великое тайное искусство: Тэнко кэнсин</color> Яэ Мико восстанавливает себе 8 ед. элементальной энергии.",
+                        "Name": "Yakan Offering",
+                        "Desc": "Each time <color style='color:#FFD780;'>Great Secret Art: Tenko Kenshin</color> activates a Tenko Thunderbolt, Yae Miko will restore 8 Elemental Energy for herself.",
                         "Icon": "UI_Talent_S_Yae_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Лунный зов лисы",
-                        "Desc": "<color style='color:#FFD780;'>Сакура сэссё</color> создаётся уже 2-го уровня. Максимальный уровень повышен до 4, а радиус её атак увеличен на 60%.",
+                        "Name": "Fox's Mooncall",
+                        "Desc": "<color style='color:#FFD780;'>Sesshou Sakura</color> start at Level 2 when created, their max level is increased to 4, and their attack range is increased by 60%.",
                         "Icon": "UI_Talent_S_Yae_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Семь чудесных превращений",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Проклятие якан: Сакура сэссё</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Seven Glamours",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yakan Evocation: Sesshou Sakura</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yae_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Молния алой вишни",
-                        "Desc": "Попадание по врагу ударом молнии <color style='color:#FFD780;'>Сакуры сэссё</color> наделяет всех персонажей поблизости 20% <color style='color:#FFACFF;'>бонусом Электро урона</color> длительностью 5 сек.",
+                        "Name": "Sakura Channeling",
+                        "Desc": "When <color style='color:#FFD780;'>Sesshou Sakura</color> lightning hits opponents, the <color style='color:#FFACFF;'>Electro DMG Bonus</color> of all nearby party members is increased by 20% for 5s.",
                         "Icon": "UI_Talent_S_Yae_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Бесконечные насмешки",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Великое тайное искусство: Тэнко кэнсин</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Mischievous Teasing",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Great Secret Art: Tenko Kenshin</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yae_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Запрещённое искусство: Дайсэссё",
-                        "Desc": "Атаки <color style='color:#FFD780;'>Сакур сэссё</color> игнорируют 60% от защиты противника.",
+                        "Name": "Forbidden Art: Daisesshou",
+                        "Desc": "<color style='color:#FFD780;'>The Sesshou Sakura's</color> attacks will ignore 60% of the opponents' DEF.",
                         "Icon": "UI_Talent_S_Yae_04"
                     }
                 ]

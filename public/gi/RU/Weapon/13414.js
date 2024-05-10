@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Увеличивает урон элементального навыка на <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7,5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10,5%</color> / <color style='color:#99FFFFFF'>12%</color> . Когда элементальный навык поражает противника, персонаж теряет 3 единицы энергии, но восстанавливает <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3,5</color> / <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>4,5</color> / <color style='color:#99FFFFFF'>5</color>  единицы энергии каждые 2 сек. в течение следующих 6 сек. Эффект может возникнуть один раз в 10 сек. Эффект может сработать, даже когда персонаж не находится на поле боя."
+                    " "
                 ]
             }
         }

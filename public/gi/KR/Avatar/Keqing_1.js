@@ -68,14 +68,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 운래 검법",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Yunlai Swordsmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "41.022%",
                                     "44.361%",
@@ -95,7 +95,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.022%",
                                     "44.361%",
@@ -115,7 +115,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.438%",
                                     "58.869%",
@@ -135,7 +135,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "31.476%+34.4%",
                                     "34.038%+37.2%",
@@ -155,7 +155,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "66.994%",
                                     "72.447%",
@@ -175,7 +175,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "76.798%+86.0%",
                                     "83.049%+93.0%",
@@ -195,27 +195,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -235,7 +235,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -257,14 +257,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "성신 회귀",
-                        "Desc": "뇌설을 빠르게 던져 뇌전의 기세로 적을 섬멸한다.<br>뇌설 명중 시 작은 범위의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 명중한 위치에 뇌설 표식을 남긴다.<br><br><color style='color:#FFD780;'>홀드</color><br>길게 눌러 뇌설 표식을 던지는 방향을 조절할 수 있다.<br>길게 눌러 던진 표창은 공중에 머물 수 있으며 각청이 성신 회귀를 발동하면 지형 장애물을 뛰어넘을 수 있다.<br><br><color style='color:#FFD780;'>뇌설</color><br>뇌설 지속 기간에 각청이 성신 회귀 혹은 강공격을 다시 발동하면 뇌설 표식을 지우고 각기 다른 효과가 발동된다:<br> · 성신 회귀 재발동 시 표식이 있는 곳으로 순간 이동 후 참격으로 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다. 길게 눌러 발동한 뇌설의 위치로 순간 이동 시 지형 장애물을 뛰어넘을 수 있다.<br>강공격 발동 시 표식이 있는 곳에서 뇌폭 참격으로 여러 차례의 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다.<br><br><i>「인간은 나방과도 같아. 신선이라고 불리는 불꽃을 향해 날아들지. 하지만 이 불꽃은 내가 스스로 키운 거야.」</i>",
+                        "Name": "Stellar Restoration",
+                        "Desc": "Hurls a Lightning Stiletto that annihilates her opponents like the swift thunder.<br>When the Stiletto hits its target, it deals <color style='color:#FFACFF;'>Electro DMG</color> to opponents in a small AoE, and places a Stiletto Mark on the spot hit.<br><br><color style='color:#FFD780;'>Hold</color><br>Hold to adjust the direction in which the Stiletto shall be thrown.<br>Stilettos thrown by the Hold attack mode can be suspended in mid-air, allowing Keqing to jump to them when using Stellar Restoration a second time.<br><br><color style='color:#FFD780;'>Lightning Stiletto</color><br> If Keqing uses Stellar Restoration again or uses a Charged Attack while its duration lasts, it will clear the Stiletto Mark and produce different effects:<br> · If she uses Stellar Restoration again, she will blink to the location of the Mark and unleash one slashing attack that deals <color style='color:#FFACFF;'>AoE Electro DMG</color>. When blinking to a Stiletto that was thrown from a Holding attack, Keqing can leap across obstructing terrain.<br> · If Keqing uses a Charged Attack, she will ignite a series of thundering cuts at the Mark's location, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>\"Humans are like moths, endlessly chasing the flame we call gods and adepti. But this light that I have here is my own.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Keqing_01",
                         "ParamDesc": [
                             {
-                                "Desc": "뇌설 피해",
+                                "Desc": "Lightning Stiletto DMG",
                                 "ParamLevelList": [
                                     "50.4%",
                                     "54.18%",
@@ -284,7 +284,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "참격 피해",
+                                "Desc": "Slashing DMG",
                                 "ParamLevelList": [
                                     "168.0%",
                                     "180.6%",
@@ -304,57 +304,57 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "뇌폭 연속 참격 피해",
+                                "Desc": "Thunderclap Slash DMG",
                                 "ParamLevelList": [
-                                    "84.0%*2",
-                                    "90.3%*2",
-                                    "96.6%*2",
-                                    "105.0%*2",
-                                    "111.3%*2",
-                                    "117.6%*2",
-                                    "126.0%*2",
-                                    "134.4%*2",
-                                    "142.8%*2",
-                                    "151.2%*2",
-                                    "159.6%*2",
-                                    "168.0%*2",
-                                    "178.5%*2",
-                                    "189.0%*2",
-                                    "199.5%*2"
+                                    "84.0%×2",
+                                    "90.3%×2",
+                                    "96.6%×2",
+                                    "105.0%×2",
+                                    "111.3%×2",
+                                    "117.6%×2",
+                                    "126.0%×2",
+                                    "134.4%×2",
+                                    "142.8%×2",
+                                    "151.2%×2",
+                                    "159.6%×2",
+                                    "168.0%×2",
+                                    "178.5%×2",
+                                    "189.0%×2",
+                                    "199.5%×2"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초",
-                                    "7.5초"
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s"
                                 ]
                             }
                         ],
                         "Icon2": "Skill_S_Keqing_02"
                     },
                     {
-                        "Name": "천가 순유",
-                        "Desc": "뇌전의 힘을 폭발시켜 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>이후 검의 그림자 속으로 은신해 주변의 적에게 번쩍이는 번개처럼 빠른 연속 참격으로 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 최후의 일격으로 대량의 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다.<br><br><i>각청의 검술에서 가장 빠른 초식. 하늘 위의 별들도 벨 수 있다고 한다</i>",
+                        "Name": "Starward Sword",
+                        "Desc": "Keqing unleashes the power of lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color> in an AOE.<br>She then blends into the shadow of her blade, striking a series of thunderclap-blows to nearby opponents simultaneously that deal multiple instances of <color style='color:#FFACFF;'>Electro DMG</color>. The final attack deals massive <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>The swiftest technique in Keqing's personal arsenal is fast enough to bring stars crashing down.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Keqing_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -374,27 +374,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "참격 피해",
+                                "Desc": "Consecutive Slash DMG",
                                 "ParamLevelList": [
-                                    "24.0%*8",
-                                    "25.8%*8",
-                                    "27.6%*8",
-                                    "30.0%*8",
-                                    "31.8%*8",
-                                    "33.6%*8",
-                                    "36.0%*8",
-                                    "38.4%*8",
-                                    "40.8%*8",
-                                    "43.2%*8",
-                                    "45.6%*8",
-                                    "48.0%*8",
-                                    "51.0%*8",
-                                    "54.0%*8",
-                                    "57.0%*8"
+                                    "24.0%×8",
+                                    "25.8%×8",
+                                    "27.6%×8",
+                                    "30.0%×8",
+                                    "31.8%×8",
+                                    "33.6%×8",
+                                    "36.0%×8",
+                                    "38.4%×8",
+                                    "40.8%×8",
+                                    "43.2%×8",
+                                    "45.6%×8",
+                                    "48.0%×8",
+                                    "51.0%×8",
+                                    "54.0%×8",
+                                    "57.0%×8"
                                 ]
                             },
                             {
-                                "Desc": "마지막 일격 피해",
+                                "Desc": "Last Attack DMG",
                                 "ParamLevelList": [
                                     "188.8%",
                                     "202.96%",
@@ -414,27 +414,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -458,56 +458,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "하늘에 닿은 뇌벌",
-                        "Desc": "뇌설이 존재하는 동안 다시 <color style='color:#FFD780;'>성신 회귀</color>를 발동하면, 5초 동안 각청은 <color style='color:#FFACFF;'>번개 원소 부여</color>를 획득한다",
+                        "Name": "Thundering Penance",
+                        "Desc": "After recasting <color style='color:#FFD780;'>Stellar Restoration</color> while a Lightning Stiletto is present, Keqing's weapon gains an <color style='color:#FFACFF;'>Electro Infusion</color> for 5s.",
                         "Icon": "UI_Talent_S_Keqing_05"
                     },
                     {
-                        "Name": "옥형의 품격",
-                        "Desc": "<color style='color:#FFD780;'>천가 순유</color> 발동 시 각청의 치명타 확률이 15% 증가하고 원소 충전 효율이 15% 증가한다. 지속 시간: 8초",
+                        "Name": "Aristocratic Dignity",
+                        "Desc": "When casting <color style='color:#FFD780;'>Starward Sword</color>, Keqing's CRIT Rate is increased by 15%, and her Energy Recharge is increased by 15%. This effect lasts for 8s.",
                         "Icon": "UI_Talent_S_Keqing_06"
                     },
                     {
-                        "Name": "총무의 토지",
-                        "Desc": "리월에서 탐색 임무 수행 시 소모하는 시간이 25% 감소한다",
+                        "Name": "Land's Overseer",
+                        "Desc": "When dispatched on an expedition in Liyue, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "계뢰",
-                        "Desc": "뇌설이 존재하는 동안 다시 <color style='color:#FFD780;'>성신 회귀</color>를 발동하면, 각청이 사라지고 나타나는 위치에 공격력 50%의 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다",
+                        "Name": "Thundering Might",
+                        "Desc": "Recasting <color style='color:#FFD780;'>Stellar Restoration</color> while a Lightning Stiletto is present causes Keqing to deal 50% of her ATK as <color style='color:#FFACFF;'>AoE Electro DMG</color> at the start point and terminus of her Blink.",
                         "Icon": "UI_Talent_S_Keqing_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "가연",
-                        "Desc": "각청의 일반 공격과 강공격이 <color style='color:#FFACFF;'>번개 원소</color> 영향을 받은 적에게 명중 시, 50%의 확률로 원소 입자가 생성된다.<br>해당 효과는 5초마다 1회만 발동한다",
+                        "Name": "Keen Extraction",
+                        "Desc": "When Keqing's Normal and Charged Attacks hit opponents affected by <color style='color:#FFACFF;'>Electro</color>, they have a 50% chance of producing an Elemental Particle.<br>This effect can only occur once every 5s.",
                         "Icon": "UI_Talent_S_Keqing_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "등루",
-                        "Desc": "<color style='color:#FFD780;'>천가 순유</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Foreseen Reformation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starward Sword</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Keqing_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "조율",
-                        "Desc": "각청이 <color style='color:#FFACFF;'>번개 원소 관련 반응</color>을 발동한 뒤 10초 동안 공격력이 25% 증가한다",
+                        "Name": "Attunement",
+                        "Desc": "For 10s after Keqing triggers an <color style='color:#FFACFF;'>Electro-related Elemental Reaction</color>, her ATK is increased by 25%.",
                         "Icon": "UI_Talent_S_Keqing_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "이등",
-                        "Desc": "<color style='color:#FFD780;'>성신 회귀</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Beckoning Stars",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stellar Restoration</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Keqing_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "염정",
-                        "Desc": "일반 공격, 강공격, 원소전투 스킬 혹은 원소폭발 사용 시, 각청은 <color style='color:#FFACFF;'>번개 원소 피해 보너스</color>를 6% 획득한다. 지속 시간: 8초.<br>일반 공격, 강공격, 원소전투 스킬 혹은 원소폭발로 인한 효과는 각각 따로 존재한다",
+                        "Name": "Tenacious Star",
+                        "Desc": "When initiating a Normal Attack, a Charged Attack, Elemental Skill or Elemental Burst, Keqing gains a 6% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 8s.<br>Effects triggered by Normal Attacks, Charged Attacks, Elemental Skills and Elemental Bursts are considered independent entities.",
                         "Icon": "UI_Talent_S_Keqing_04"
                     }
                 ]

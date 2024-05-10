@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 기원 사격술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>더 강력하고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 풀 원소가 화살촉에 모이고, 풀 원소가 가득 찬 화살은 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Supplicant's Bowmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, Dendro energy will accumulate on the arrowhead. A fully charged arrow will deal <color style='color:#99FF88;'>Dendro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.602%",
                                     "47.151%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "42.656%",
                                     "46.128%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.094%",
                                     "58.497%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "68.026%",
                                     "73.563%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "스쳐 지나가는 풀잎",
-                        "Desc": "부메랑을 던져 부메랑에 맞은 목표에게 1회의 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br>일정 시간이 지난 후, 던졌던 부메랑이 되돌아오며 다시 한 번 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><br><i>콜레이가 난폭한 야수를 처리할 때 믿고 사용하는 간편 아이템. 이걸로 몇 대 맞으면 대부분 온순하게 변한다. 악의를 품고 있는 악당들에게 사용해도 효과가 있다</i>",
+                        "Name": "Floral Brush",
+                        "Desc": "Throws out a Floral Ring that deals 1 instance of <color style='color:#99FF88;'>Dendro DMG</color> to targets it comes into contact with.<br>The Floral Ring will return after a set time, dealing <color style='color:#99FF88;'>Dendro DMG</color> once again.<br><br><i>This is Collei's go-to gadget for dealing with unruly wild beasts. A few good thwacks from this tool will generally improve their behavior. This same principle works just as well on evildoers.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Collei_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "151.2%",
                                     "162.54%",
@@ -211,36 +211,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "냥냥 비책",
-                        "Desc": "믿음직한 콜린엔바가 전투를 도와준다.<br>콜린엔바 인형을 던지면 폭발 시 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 주고 콜린엔바 영역을 생성한다. 콜린엔바는 영역 내에서 끊임없이 도약하며 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br><br><i>「어때, 정말 대단하지? …엥? 콜린엔바 이름의 유래가 궁금하다고? 윽, 그, 그건…」</i>",
+                        "Name": "Trump-Card Kitty",
+                        "Desc": "Trusty Cuilein-Anbar comes to save the day!<br>Throws the doll named Cuilein-Anbar, causing an explosion that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>, creating a Cuilein-Anbar Zone. Cuilein-Anbar will bounce around within this zone, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br><br><i>\"Pretty impressive, huh? ... Eh? You want to know how I came up with the name Cuilein-Anbar? Uh, well, I...\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Collei_01",
                         "ParamDesc": [
                             {
-                                "Desc": "버스트 피해",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "201.824%",
                                     "216.961%",
@@ -260,7 +260,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "도약 피해",
+                                "Desc": "Leap DMG",
                                 "ParamLevelList": [
                                     "43.248%",
                                     "46.492%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "되돌아오는 잎새",
-                        "Desc": "<color style='color:#FFD780;'>부메랑</color>이 되돌아오기 전 파티 내 자신의 캐릭터가 연소, 활성, 촉진, 발산, 개화, 만개 혹은 발화 반응 발동 시, 부메랑이 되돌아오면서 캐릭터에게 「신엽」 상태를 부여하고 지속해서 자신의 주변에 있는 적에게 콜레이 공격력의 40%에 해당하는 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 지속 시간: 3초.<br>신엽 효과의 지속 시간 동안 새로운 신엽 효과가 생성되면 원래 있던 효과는 사라진다. 신엽 효과로 주는 피해는 원소전투 스킬 피해로 취급한다",
+                        "Name": "Floral Sidewinder",
+                        "Desc": "If one of your party members has triggered Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions before the <color style='color:#FFD780;'>Floral Ring</color> returns, it will grant the character the Sprout effect upon return, which will continuously deal <color style='color:#99FF88;'>Dendro DMG</color> equivalent to 40% of Collei's ATK to nearby opponents for 3s.<br>If another Sprout effect is triggered during its initial duration, the initial effect will be removed. DMG dealt by Sprout is considered Elemental Skill DMG.",
                         "Icon": "UI_Talent_S_Collei_05"
                     },
                     {
-                        "Name": "숲의 나른함",
-                        "Desc": "<color style='color:#FFD780;'>콜린엔바 영역</color> 내의 캐릭터가 연소, 활성, 촉진, 발산, 개화, 만개 혹은 발화 반응 발동 시 영역의 지속 시간이 1초 연장된다.<br><color style='color:#FFD780;'>냥냥 비책</color> 1회 발동 중, 해당 방식으로 최대 3회까지 지속 시간이 연장된다",
+                        "Name": "The Languid Wood",
+                        "Desc": "When a character within the <color style='color:#FFD780;'>Cuilein-Anbar Zone</color> triggers Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions, the Zone's duration will be increased by 1s.<br>A single <color style='color:#FFD780;'>Trump-Card Kitty</color> can be extended this way by up to 3s.",
                         "Icon": "UI_Talent_S_Collei_06"
                     },
                     {
-                        "Name": "「수메르 비행 챔피언」",
-                        "Desc": "파티 내 자신의 캐릭터의 활강 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
+                        "Name": "Gliding Champion of Sumeru",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "깊은 숲의 순찰자",
-                        "Desc": "콜레이가 대기 상태일 때 원소 충전 효율이 20% 증가한다",
+                        "Name": "Deepwood Patrol",
+                        "Desc": "When in the party and not on the field, Collei's Energy Recharge is increased by 20%.",
                         "Icon": "UI_Talent_S_Collei_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "언덕과 산림을 지나",
-                        "Desc": "고유 특성 「되돌아오는 잎새」가 다음과 같이 전환된다:<br><color style='color:#FFD780;'>부메랑</color>이 되돌아올 때, 캐릭터에게 고유 특성 「되돌아오는 잎새」의 「신엽」 상태가 부여되고, 지속적으로 자신의 주변에 있는 적에게 콜레이 공격력의 40%에 해당하는 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 지속 시간: 3초.<br><color style='color:#FFD780;'>스쳐 지나가는 풀잎</color>이 발동된 후 신엽 상태가 사라지기 전에 파티 내 자신의 캐릭터가 연소, 활성, 촉진, 발산, 개화, 만개 혹은 발화 반응을 발동할 경우 해당 신엽 효과의 지속 시간이 3초 증가한다.<br>신엽 효과는 해당 방식으로 최대 1회까지 지속 시간이 연장된다. 신엽 효과의 지속 시간 동안 새로운 신엽 효과가 생성되면 원래 있던 효과는 사라진다. 신엽 효과로 주는 피해는 원소전투 스킬 피해로 취급한다.<br>고유 특성 「되돌아오는 잎새」를 해금해야 한다",
+                        "Name": "Through Hill and Copse",
+                        "Desc": "The Passive Talent Floral Sidewinder is changed to this:<br>The <color style='color:#FFD780;'>Floral Ring</color> will grant the character the Sprout effect from Floral Sidewinder upon return, dealing 40% of Collei's ATK as <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents for 3s.<br>From the moment of using <color style='color:#FFD780;'>Floral Brush</color> to the moment when this instance of Sprout effect ends, if any of your party members triggers Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions, the Sprout effect will be extended by 3s.<br>The Sprout effect can only be extended this way once. If another Sprout effect is triggered during its initial duration, the initial effect will be removed. DMG dealt by Sprout is considered Elemental Skill DMG.<br>Requires you to have unlocked the Floral Sidewinder Passive Talent.",
                         "Icon": "UI_Talent_S_Collei_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "여름의 향기",
-                        "Desc": "<color style='color:#FFD780;'>스쳐 지나가는 풀잎</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Scent of Summer",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Floral Brush</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Collei_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "숲의 선물",
-                        "Desc": "<color style='color:#FFD780;'>냥냥 비책</color> 발동 시 근처에 있는 파티 내 모든 캐릭터(콜레이 자신 제외)의 원소 마스터리가 60pt 증가한다. 지속 시간: 12초",
+                        "Name": "Gift of the Woods",
+                        "Desc": "Using <color style='color:#FFD780;'>Trump-Card Kitty</color> will increase all nearby characters' Elemental Mastery by 60 for 12s (not including Collei herself).",
                         "Icon": "UI_Talent_S_Collei_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "꺼져가는 불빛",
-                        "Desc": "<color style='color:#FFD780;'>냥냥 비책</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "All Embers",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Trump-Card Kitty</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Collei_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "낙하하는 화살의 숲",
-                        "Desc": "<color style='color:#FFD780;'>부메랑</color>이 명중 시, 1개의 미니 콜린엔바가 생성되고, 콜레이 공격력의 200%에 해당하는 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><color style='color:#FFD780;'>스쳐 지나가는 풀잎</color>을 발동할 때마다 최대 1개의 미니 콜린엔바가 생성된다",
+                        "Name": "Forest of Falling Arrows",
+                        "Desc": "When the <color style='color:#FFD780;'>Floral Ring</color> hits, it will create a miniature Cuilein-Anbar that will deal 200% of Collei's ATK as <color style='color:#99FF88;'>Dendro DMG</color>.<br>Each <color style='color:#FFD780;'>Floral Brush</color> can only create one such miniature Cuilein-Anbar.",
                         "Icon": "UI_Talent_S_Collei_04"
                     }
                 ]

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 雲来古剣法",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Ancient Sword Art",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.754%",
                                     "40.827%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.872%",
                                     "42.036%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "24.166%+24.166%",
                                     "26.133%+26.133%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "24.682%+24.682%",
                                     "26.691%+26.691%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "63.038%",
                                     "68.169%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "64.328%+64.328%",
                                     "69.564%+69.564%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "仙法 · 寒病鬼差",
-                        "Desc": "氷血がお札となり、寒病鬼差を召喚し、周囲の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>寒病鬼差</color><br> · 七七の通常攻撃と重撃が命中した時、チーム内の自身のキャラクター全員または付近の味方のHPを回復する。回復量は七七の攻撃力によって決まる。<br> · 一定時間の間隔で、出場している自身のキャラクターのHPを回復する。<br> · キャラクターと共に行動し、経路上の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>「こいつらは温度の上昇による腐敗を防止するためだよ…うん、白先生のあの高い薬剤のことを言ってるのだ。」</i>",
+                        "Name": "Adeptus Art: Herald of Frost",
+                        "Desc": "Using the Icevein Talisman, Qiqi brings forth the Herald of Frost, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to surrounding opponents.<br><br><color style='color:#FFD780;'>Herald of Frost</color><br> · On hit, Qiqi's Normal and Charged Attacks regenerate HP for your own party members and nearby teammates. Healing scales based on Qiqi's ATK.<br> · Periodically regenerates your active character's HP.<br> · Follows the character around, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in their path.<br><br><i>I use this to prevent warming and rot... of Dr. Bai's precious ingredients. Yes.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Qiqi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -231,47 +231,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "命中による回復量",
+                                "Desc": "Regeneration on Hit",
                                 "ParamLevelList": [
-                                    "10.56%攻撃力+67.40786",
-                                    "11.352%攻撃力+74.14957",
-                                    "12.144%攻撃力+81.45311",
-                                    "13.2%攻撃力+89.31845",
-                                    "13.992%攻撃力+97.74561",
-                                    "14.784%攻撃力+106.73457",
-                                    "15.84%攻撃力+116.28535",
-                                    "16.896%攻撃力+126.39793",
-                                    "17.952%攻撃力+137.07233",
-                                    "19.008%攻撃力+148.30853",
-                                    "20.064%攻撃力+160.10654",
-                                    "21.12%攻撃力+172.46637",
-                                    "22.44%攻撃力+185.388",
-                                    "23.76%攻撃力+198.87144",
-                                    "25.08%攻撃力+212.9167"
+                                    "10.56% ATK+67.40786",
+                                    "11.352% ATK+74.14957",
+                                    "12.144% ATK+81.45311",
+                                    "13.2% ATK+89.31845",
+                                    "13.992% ATK+97.74561",
+                                    "14.784% ATK+106.73457",
+                                    "15.84% ATK+116.28535",
+                                    "16.896% ATK+126.39793",
+                                    "17.952% ATK+137.07233",
+                                    "19.008% ATK+148.30853",
+                                    "20.064% ATK+160.10654",
+                                    "21.12% ATK+172.46637",
+                                    "22.44% ATK+185.388",
+                                    "23.76% ATK+198.87144",
+                                    "25.08% ATK+212.9167"
                                 ]
                             },
                             {
-                                "Desc": "継続回復量",
+                                "Desc": "Continuous Regeneration",
                                 "ParamLevelList": [
-                                    "69.6%攻撃力+450.55069",
-                                    "74.82%攻撃力+495.612",
-                                    "80.04%攻撃力+544.42847",
-                                    "87.0%攻撃力+597.0",
-                                    "92.22%攻撃力+653.32666",
-                                    "97.44%攻撃力+713.40845",
-                                    "104.4%攻撃力+777.2453",
-                                    "111.36%攻撃力+844.83734",
-                                    "118.32%攻撃力+916.18445",
-                                    "125.28%攻撃力+991.28662",
-                                    "132.24%攻撃力+1070.14392",
-                                    "139.2%攻撃力+1152.75635",
-                                    "147.9%攻撃力+1239.1239",
-                                    "156.6%攻撃力+1329.24658",
-                                    "165.3%攻撃力+1423.12439"
+                                    "69.6% ATK+450.55069",
+                                    "74.82% ATK+495.612",
+                                    "80.04% ATK+544.42847",
+                                    "87.0% ATK+597.0",
+                                    "92.22% ATK+653.32666",
+                                    "97.44% ATK+713.40845",
+                                    "104.4% ATK+777.2453",
+                                    "111.36% ATK+844.83734",
+                                    "118.32% ATK+916.18445",
+                                    "125.28% ATK+991.28662",
+                                    "132.24% ATK+1070.14392",
+                                    "139.2% ATK+1152.75635",
+                                    "147.9% ATK+1239.1239",
+                                    "156.6% ATK+1329.24658",
+                                    "165.3% ATK+1423.12439"
                                 ]
                             },
                             {
-                                "Desc": "寒病鬼差ダメージ",
+                                "Desc": "Herald of Frost DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -291,56 +291,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒",
-                                    "30.0秒"
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "仙法 · 救苦度厄",
-                        "Desc": "体内に封印された仙力を解放し、度厄のお札で付近の敵にマークをつけ、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>度厄のお札</color><br>度厄のお札に影響された敵にダメージを与えた時、そのキャラクター自身のHPを回復する。<br><br><i>「本名、救苦度厄真君、起死回骸童子。」</i><br><i>——だが七七はこの言葉を思い出せない。</i>",
+                        "Name": "Adeptus Art: Preserver of Fortune",
+                        "Desc": "Qiqi releases the adeptus power sealed within her body, marking nearby opponents with a Fortune-Preserving Talisman that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Fortune-Preserving Talisman</color><br>When opponents affected by this Talisman take DMG, the character that dealt this DMG regenerates HP.<br><br><i>\"I am the Fortune Preserver, the Maiden of Resurrection.\"</i><br><i>— Qiqi does not remember these words.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Qiqi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "284.8%",
                                     "306.16%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "回復量",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "90.0%攻撃力+577.33881",
-                                    "96.75%攻撃力+635.08069",
-                                    "103.5%攻撃力+697.63446",
-                                    "112.5%攻撃力+765.0",
-                                    "119.25%攻撃力+837.17737",
-                                    "126.0%攻撃力+914.16656",
-                                    "135.0%攻撃力+995.96765",
-                                    "144.0%攻撃力+1082.58044",
-                                    "153.0%攻撃力+1174.00513",
-                                    "162.0%攻撃力+1270.2417",
-                                    "171.0%攻撃力+1371.29004",
-                                    "180.0%攻撃力+1477.15015",
-                                    "191.25%攻撃力+1587.82214",
-                                    "202.5%攻撃力+1703.30591",
-                                    "213.75%攻撃力+1823.60156"
+                                    "90.0% ATK+577.33881",
+                                    "96.75% ATK+635.08069",
+                                    "103.5% ATK+697.63446",
+                                    "112.5% ATK+765.0",
+                                    "119.25% ATK+837.17737",
+                                    "126.0% ATK+914.16656",
+                                    "135.0% ATK+995.96765",
+                                    "144.0% ATK+1082.58044",
+                                    "153.0% ATK+1174.00513",
+                                    "162.0% ATK+1270.2417",
+                                    "171.0% ATK+1371.29004",
+                                    "180.0% ATK+1477.15015",
+                                    "191.25% ATK+1587.82214",
+                                    "202.5% ATK+1703.30591",
+                                    "213.75% ATK+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "延命妙法",
-                        "Desc": "<color style='color:#FFD780;'>仙法 · 寒病鬼差</color>状態時のキャラクターが元素反応を起こした時、受ける治療効果+20%、継続時間8秒。",
+                        "Name": "Life-Prolonging Methods",
+                        "Desc": "When a character under the effects of <color style='color:#FFD780;'>Adeptus Art: Herald of Frost</color> triggers an Elemental Reaction, their Incoming Healing Bonus is increased by 20% for 8s.",
                         "Icon": "UI_Talent_S_Qiqi_05"
                     },
                     {
-                        "Name": "玉籤偶開",
-                        "Desc": "七七の通常攻撃と重撃が敵に命中した時、50%の確率で敵に度厄のお札を1枚付与する、継続時間6秒、30秒毎に1回のみ発動可能。",
+                        "Name": "A Glimpse Into Arcanum",
+                        "Desc": "When Qiqi hits opponents with her Normal and Charged Attacks, she has a 50% chance to apply a Fortune-Preserving Talisman to them for 6s. This effect can only occur once every 30s.",
                         "Icon": "UI_Talent_S_Qiqi_06"
                     },
                     {
-                        "Name": "往事記憶",
-                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>璃月地域の特産</color>の位置を表示する。",
+                        "Name": "Former Life Memories",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Liyue</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Local_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "寒苦回向",
-                        "Desc": "度厄のお札マークがついている敵に寒病鬼差が命中した時、七七の元素エネルギーを2回復する。",
+                        "Name": "Ascetics of Frost",
+                        "Desc": "When the Herald of Frost hits an opponent marked by a Fortune-Preserving Talisman, Qiqi regenerates 2 Energy.",
                         "Icon": "UI_Talent_S_Qiqi_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "氷寒蝕骨",
-                        "Desc": "<color style='color:#99FFFF;'>氷元素</color>の影響を受けた敵に、七七の通常攻撃と重撃の与えるダメージ+15%。",
+                        "Name": "Frozen to the Bone",
+                        "Desc": "Qiqi's Normal and Charge Attack DMG against opponents affected by <color style='color:#99FFFF;'>Cryo</color> is increased by 15%.",
                         "Icon": "UI_Talent_S_Qiqi_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "昇天宝誥",
-                        "Desc": "<color style='color:#FFD780;'>仙法 · 救苦度厄</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Ascendant Praise",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Adeptus Art: Preserver of Fortune</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Qiqi_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "天威圧衆",
-                        "Desc": "度厄のお札マークがついている敵の攻撃力-20%。",
+                        "Name": "Divine Suppression",
+                        "Desc": "Targets marked by the Fortune-Preserving Talisman have their ATK decreased by 20%.",
                         "Icon": "UI_Talent_S_Qiqi_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "紅蓮開花",
-                        "Desc": "<color style='color:#FFD780;'>仙法 · 寒病鬼差</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Crimson Lotus Bloom",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Adeptus Art: Herald of Frost</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Qiqi_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "起死回骸",
-                        "Desc": "<color style='color:#FFD780;'>仙法 · 救苦度厄</color>を発動する時、近くにいるチーム内全ての戦闘不能状態のキャラクターを復活し、HPを50%まで回復させる。<br>この効果は15分毎に1回のみ発動可能。",
+                        "Name": "Rite of Resurrection",
+                        "Desc": "Using <color style='color:#FFD780;'>Adeptus Art: Preserver of Fortune</color> revives all fallen party members nearby and regenerates 50% of their HP.<br>This effect can only occur once every 15 mins.",
                         "Icon": "UI_Talent_S_Qiqi_04"
                     }
                 ]

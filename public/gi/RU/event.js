@@ -6,9 +6,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 2029,
-                "Name": "Алхимический прорыв",
-                "Desc": "Ордо Фавониус разрабатывает план, как в будущем популяризировать достижения алхимии. Лиза, отвечающая за проект, решила пригласить вас с Паймон присоединиться...",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>Ордо Фавониус разрабатывает план, как в будущем популяризировать достижения алхимии. Лиза, отвечающая за проект, решила пригласить вас с Паймон присоединиться...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20 и завершите задание Архонтов «Песнь о драконьей свободе». Чтобы проходить событие было ещё интереснее, рекомендуем сначала выполнить задание Архонтов «Маскарад виновных» и задание легенд «Морская Пена. Глава I».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>В событии «Алхимический прорыв» Путешественникам предстоит выращивать ингредиенты, готовить и продавать зелья, чтобы непрерывно увеличивать выручку магазина и расширять масштаб его деятельности.<br><br>Выращивание ингредиентов<br>Ингредиенты, прошедшие специальную обработку, могут быть использованы с большей эффективностью в процессе приготовления зелий.<br><br>Приготовление зелий<br>Раскладывайте ингредиенты в определённой последовательности и добавляйте их в алхимический котёл, чтобы создавать зелья с разным эффектом и свойствами.<br><br>Продажа зелий<br>Оценивайте рыночную ситуацию и продавайте зелья, на которые есть спрос. Не упустите шанс получить максимальную выгоду.<br><br>Продолжайте увеличивать доход, чтобы поддерживать магазин на должном уровне. Это позволит вам получать различные награды.",
+                "Name": "Alchemical Ascension",
+                "Desc": "The Knights of Favonius are currently coming up with long-term plans to promote the achievements of alchemy. The person in charge, Lisa, seems to have a good idea and has invited you and Paimon to assist her.",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>The Knights of Favonius are currently coming up with long-term plans to promote the achievements of alchemy. The person in charge, Lisa, seems to have a good idea and has invited you and Paimon to assist her.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the following prerequisite quest(s): Song of the Dragon and Freedom. (Complete the Archon Quest \"Masquerade of the Guilty\" and the Story Quest \"Aphros Delos Chapter Act I\" for a better experience.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>During \"Alchemical Ascension,\" you must cultivate ingredients, concoct potions, sell potions, and gain revenue from your business to fund the expansion of your operations:<br><br>Cultivating Ingredients<br>Ingredients that have been specially processed can be used to greater effect during the process of concocting potions.<br><br>Concocting Potions<br>Place your ingredients into the Alchemy Cauldron in a certain order in order to concoct potions with different effects and special characteristics.<br><br>Selling Potions<br>Make your plans according to market news and sell the potions that are in demand to seize business opportunities and garner greater profits.<br><br>Continue bringing in earnings to keep the shop on the right track, which will allow you to obtain various rewards.",
                 "Reward": [
                     201,
                     104319,
@@ -25,9 +25,9 @@ var _eventvers = [
             },
             {
                 "_id": 5182,
-                "Name": "Большие дебаты о реакции Фаиз",
-                "Desc": "Учёный из Амурты Джами, который изобрёл удивительное снадобье Фаиз, вновь столкнулся с трудностями. На этот раз он применил более действенные меры для её устранения. Теперь он ждёт того, кто сможет проверить результат его усилий...",
-                "Intro": "<color style='color:#D3BC8E;'>О событии</color><br>Учёный из Амурты Джами, который изобрёл удивительное снадобье Фаиз, вновь столкнулся с трудностями. На этот раз он применил более действенные меры для её устранения. Теперь он ждёт того, кто сможет проверить результат его усилий...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20 и завершите задание Архонтов «Песнь о драконьей свободе».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>1. Когда вы войдёте в Зал дискуссий Фаиз и начнёте битву, то автоматически перейдёте в состояние замедления времени, если перестанете двигаться или применять навыки. После выполнения любого движения или попытки использования навыка время возобновит свой ход.<br><br>2. Во время испытания со временем накапливается энергия Фаиз. Вы также будете получать её за победу над противниками. Дождитесь момента, когда энергия Фаиз достигнет определённого уровня, и войдите в состояние замедления времени, чтобы на поле появились сверхчувствительные частицы. Тогда вы сможете собрать их и использовать Сверхвосприятие, а также получить случайное усиление Фаиз.",
+                "Name": "The Great Fayz Reaction Debate",
+                "Desc": "Jami, the Amurta researcher who earlier developed the marvelous Fayz Potion, has once again encountered trouble. As such, he has adopted more efficient enhancement measures and is waiting for the right person to help verify his work...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Jami, the Amurta researcher who earlier developed the marvelous Fayz Potion, has once again encountered trouble. As such, he has adopted more efficient enhancement measures and is waiting for the right person to help verify his work...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>1. After entering the Fayz Discursive Facility and starting the challenge, if you stop moving and using skills, you will automatically enter the Time Dilation state. After conducting any movement or trying to use a Skill, you will cause time to flow normally again.<br><br>2. During the challenge, Fayz Force will accumulate over time. You can also obtain it by defeating opponents. Once Fayz Force reaches a certain level, after you use certain skills, you can take advantage of the Critical Moment to enter a Time Dilation state in which Supersense Particles will appear on the field. Adjust your camera angle such that your character blocks the Particles from view to collect them and use your Supersense Skill, and also obtain a random Fayz Furtherance.",
                 "Reward": [
                     201,
                     114038,
@@ -44,9 +44,9 @@ var _eventvers = [
             },
             {
                 "_id": 5183,
-                "Name": "Мяудиссея Замка котиков",
-                "Desc": "Недавно во время путешествия вам с Паймон встретилось немало удивительных животных, но в силу разных причин Паймон очень хочет поиграть с котиками.<br>Вы решаете вернуться в Мондштадт и заглянуть в таверну «Кошкин хвост»...",
-                "Intro": "<color style='color:#D3BC8E;'>О событии</color><br>Недавно во время путешествия вам с Паймон встретилось немало удивительных животных, но в силу разных причин Паймон очень хочет поиграть с котиками.<br>Вы решаете вернуться в Мондштадт и заглянуть в таверну «Кошкин хвост»...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20 и завершите задание Архонтов «Песнь о драконьей свободе». Чтобы проходить событие было ещё интереснее, сначала завершите задание Архонтов «Словно лёгкий дождь без причины» и задание мира «Чайник - полная чаша. Часть I».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>Первые пять дней после начала события ежедневно будет открываться один новый уровень. Завершив обустройство мяудомика, положите в миску корм, чтобы позвать кошку соответствующего уровня. Когда значение мяусчастья достигнет предела, вы сможете позвать особую кошку. Выполняйте задания, чтобы открывать уровни.<br>При обустройстве мяудомика внимательно подбирайте декор, чтобы достичь цели. Качество декора оценивается по трём показателям: комфорт, практичность и красота. Подберите по одному предмету декора для каждой категории, чтобы значения трёх характеристик всей области соответствовали требованиям.<br>Играя с котиком, сидящим на мяупрестоле, прикасайтесь к разным местам на теле котика, чтобы погладить и повысить его дружелюбие.",
+                "Name": "Feline Fortress Furrdyssey",
+                "Desc": "Your recent travels have seen you and Paimon encounter all manner of strange creatures, but in light of various factors, Paimon would still like to have some fun with cats.<br>As such, you intend to return to Mondstadt and drop by The Cat's Tail...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Your recent travels have seen you and Paimon encounter all manner of strange creatures, but in light of various factors, Paimon would still like to have some fun with cats.<br>As such, you intend to return to Mondstadt and drop by The Cat's Tail...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"As Light Rain Falls Without Reason\" and the World Quest \"A Teapot to Call Home Part I\" for a better experience.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>A new stage will unlock each day for the first five days after the event starts. After you have furnished each Fluffy Feline Home, you can place food within the cat feeding bowl to call the corresponding cat. Once the Feline Favor value has reached its limit, you can call a special cat, and after completing its relevant quest, you can unlock a corresponding stage.<br>Set up your Fluffy Feline Homes with care to meet certain targets for Comfiness, Durability, and Aesthetics. You are required to select 1 suitable furnishing of each type and cause the overall area to fit the three attribute requirements exactly.<br>When playing with cats at the Throne of Meower, you must touch different parts of the cats to pet them and raise their Friendship level.",
                 "Reward": [
                     201,
                     362264,
@@ -61,9 +61,9 @@ var _eventvers = [
             },
             {
                 "_id": 5184,
-                "Name": "Вихрь перекрёстного огня",
-                "Desc": "«Гениальный изобретатель» жандармов создал новый вид орудия для дальнего боя. Чтобы проверить его эффективность в реальном бою, жандармы набирают специалистов для участия в особом огневом испытании...",
-                "Intro": "<color style='color:#D3BC8E;'>О событии</color><br>«Гениальный изобретатель» жандармов создал новый вид турели на дистанционном управлении. Чтобы проверить эффективность орудия в реальном бою, жандармы набирают специалистов для участия в особом огневом испытании.<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20 и выполните задание Архонтов «Песнь о драконьей свободе».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>Ежедневно в течение первых пяти дней после начала события будет открываться по одному новому уровню. Наберите определённое количество очков в предшествующих уровнях, чтобы открыть последующие.<br>Путешественникам предстоит управлять турелью дистанционно, чтобы уничтожить как можно больше слаймов, которые непрерывно появляются в разных местах, и набрать максимум очков.",
+                "Name": "Rolling Crossfire",
+                "Desc": "The \"Genius Inventor\" of the Gardes has created a new kind of remote cannon. In order to test its combat effectiveness, they are looking for professionals to participate in firing experiments...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>The \"Genius Inventor\" of the Gardes has created a new kind of remote cannon. In order to test its combat effectiveness, they are looking for professionals to participate in firing experiments...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>A new stage will unlock each day for the first five days after the event starts. Score a certain number of points in the previous stage to open the following one.<br>You must control the turret remotely and defeat as many of the endless hordes of Slimes that show up as possible to earn more points.",
                 "Reward": [
                     201,
                     104003,
@@ -83,9 +83,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 5188,
-                "Name": "Хроники поисков ящера особой формы ЪЪЪ",
-                "Desc": "Однажды вы с Паймон получили в Гильдии искателей приключений поручение «Розыск главного героя» и отправились на поиски удивительных компаньонов...",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>Однажды вы с Паймон взяли таинственное поручение «Найти главного героя» в Гильдии искателей приключений и отправились на поиски замечательного спутника...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 30 и выполните предварительное задание «Песнь о драконьей свободе».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>Начиная с первого дня события, каждые два дня будет открываться новый раздел событий, после выполнения которых можно будет разблокировать соответствующее испытание, пока все события не будут открыты на седьмой день.<br>Во время прохождения испытаний путешественник может настроить сложность задания и стратегию переговоров.<br>В зависимости от сложности и стратегии выбранного задания, вы получите различные рейтинги при его завершении, а также награды, соответствующие этим рейтингам.",
+                "Name": "Specially-Shaped Saurian Search",
+                "Desc": "One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...<br><br><color style='color:#D3BC8EFF'>Eligibility Requirements</color><br>Reach Adventure Rank 30, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>After the first day of the event, a new part of the quest will begin every two days. Complete the quest to unlock the associated challenge, until the entire quest has been unlocked on day 7.<br>During challenges, Travelers can select the difficulty and their \"Negotiation Strategies.\"<br>Different evaluations will be given based on the difficulty of the challenge chosen and the Negotiation Strategies employed, and rewards will be awarded based on the evaluation earned.",
                 "Reward": [
                     201,
                     104003,
@@ -98,9 +98,9 @@ var _eventvers = [
             },
             {
                 "_id": 2030,
-                "Name": "Грандиозное рок-турне «Многоцветье самой жизни в стиле Аратаки»",
-                "Desc": "Однажды вы с Паймон получаете от Аратаки Итто приглашение на мероприятие. С воодушевлением вы отправляетесь на Ватацуми...",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>Однажды вы с Паймон получаете от Аратаки Итто приглашение на мероприятие. С воодушевлением вы отправляетесь на Ватацуми...<br><br><color style='color:#D3BC8E;'>Требования для участия</color><br>Ранг приключений 30 и завершение следующих предварительных заданий: «Побег с острова Рито». (Выполнение заданий легенд «Небесный Бык. Глава I» и «Бренный Мир. Глава II» сделает прохождение ещё интереснее.)<br><br><color style='color:#D3BC8E;'>Правила события</color><br>Событие «Грандиозное рок-турне \"Многоцветье самой жизни в стиле Аратаки\"» разделено на три темы:<br><br>Тема 1 - «Экстремальный карнавальный ансамбль»<br>Импровизируйте, играя на музыкальных инструментах.<br><br>Тема 2 - «Триллион украшений»<br>Собирайте необходимые предметы по списку Дворжака, чтобы помочь ему в создании необходимых декораций для места проведения мероприятия.<br><br>Тема 3 - «Слияние мелодий»<br>Слушая мелодии и восстанавливая недостающие ноты, пообщайтесь с меломанами и пригласите больше любителей музыки принять участие в празднике.",
+                "Name": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness",
+                "Desc": "On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island..<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 30 and complete the following prerequisite quest: \"Ritou Escape Plan.\" Complete the Story Quests \"Taurus Iracundus Chapter: Act I\" and \"Imperatrix Umbrosa Chapter: Act II\" to get the best experience from this event.<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>The \"Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness\" is split into 3 main stages:<br><br>Stage 1: Xtreme Carnival Ensemble<br>Use instruments to play music freely.<br><br>Stage 2: Trillion Trinket Trawl<br>Collect items based on Dvorak's list, and help him make everything the set needs.<br><br>Stage 3: A Meeting of Melodies<br>Converse with music enthusiasts by listening to and restoring melodies by filling in the missing notes. Then, invite them to participate in the music festival.",
                 "Reward": [
                     201,
                     104319,
@@ -117,9 +117,9 @@ var _eventvers = [
             },
             {
                 "_id": 5189,
-                "Name": "Прикладное использование кристаллов",
-                "Desc": "Двое инженеров из Фонтейна прибыли к окрестностям Разлома с целью разработки экономически перспективных изделий, которые бы основывались на принципе работы кристаллов резонанса. Заключив, что им требуется больше экспериментальных данных, они принялись проводить реакции резонанса между этими кристаллами.<br>Комбинируйте кристаллы передачи и приёма, испытывайте различные реакции и с лёгкостью побеждайте противников!",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>Двое инженеров из Фонтейна прибыли к окрестностям Разлома с целью разработки экономически перспективных изделий, которые бы основывались на принципе работы кристаллов резонанса. Заключив, что им требуется больше экспериментальных данных, они принялись проводить реакции резонанса между этими кристаллами.<br>Комбинируйте кристаллы передачи и приёма, испытывайте различные реакции и с лёгкостью побеждайте противников!<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 28 и выполните задание Архонтов «Церемония Вознесения».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>В первые шесть дней события «Прикладное использование кристаллов» каждый день открывается новое испытание. Вам нужно собрать две команды из предоставленных пробных персонажей или своих собственных, чтобы пройти обе части испытания.<br><br>Реакции резонанса кристаллов: подберите комбинации кристаллов для обеих команд на каждом из уровней испытания, чтобы получить различные боевые усиления. Кристаллы делятся на два типа:<br>· Кристаллы передачи: задают условия для активации усилений.<br>· Кристаллы приёма: активируют усиления при выполнении необходимых условий.<br>Активируйте Кристаллы передачи, чтобы получить усиления Кристаллов приёма!<br>Когда несколько Кристаллов передачи резонируют с одним и тем же Кристаллом приёма (т. е. активны эффекты, вызванные разными условиями испытания), эффекты складываются и становятся несколько сильнее. Подробнее в меню Резонанса кристаллов.<br><br>Для прохождения испытаний вам требуется одолеть как можно больше противников за отведённое время, чтобы набрать очки. В зависимости от счёта вы получите медали.<br><br>Во время испытаний Исследования кристаллов нельзя потреблять еду или использовать другие предметы.",
+                "Name": "Vibro-Crystal Applications",
+                "Desc": "Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\"<br>Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced and defeat your enemies with ease.",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\" Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced, allowing you to defeat your foes with ease and obtain great rewards.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 28 and complete the Archon Quest \"Rite of Parting.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>For the first 6 days of the Vibro-Crystal Applications event, one new challenge will be unlocked each day. During each challenge, you can use trial characters provided by the event or your own to set up two parties and complete the first and second halves of each combat trial.<br><br>Vibro-Crystal Resonance: Each group in each stage can configure their own Vibro-Crystal setup to obtain different combat buffs. Vibro-Crystals are divided into two types:<br>· Transmitter Crystals govern the triggers for the buff effects.<br>· Receiver Crystals govern the effects once the conditions are met.<br>Activate the Transmitter Crystals to obtain the buffs from the Receiver Crystals.<br>When multiple \"Transmitter Crystals\" are connected to the same \"Receiver Crystal,\" the effect triggered by using different conditions in the challenge will stack, giving a small boost to the stacked effect. For more details, please view the Vibro-Crystal Harmonics page.<br><br>The goal of the challenge is to defeat as many opponents as possible within the time limit to score points. When the challenge ends, you will receive insignias based on this score.<br><br>Food and other items are not available during the Vibro-Crystal Applications challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -133,9 +133,9 @@ var _eventvers = [
             },
             {
                 "_id": 5190,
-                "Name": "По следам ветра: Стратегия",
-                "Desc": "По следам ветра, игра, которая повествует нам об истории Мондштадта, снова доступна в новом варианте!<br>Станьте мятежником, членом сопротивления, и не дайте охотнику, посланному аристократией, поймать вас. Боритесь на спорной земле, пока время охоты не закончится. Получите Скрытые монеты в игре и различные награды!",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>Гайгэкс в городе Мондштадт усовершенствовал свою собственную разработку «По следам ветра», добавив совершенно новый дизайн и назвав её «По следам ветра: Стратегия». Он ищет игроков, готовых опробовать её. Участвуя в пробной игре, вы получите Скрытые монеты, которые можно использовать для разблокировки различных уровней наград.<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Для участия в событии «По следам ветра: Стратегия» требуется Ранг приключений 20.<br><br><color style='color:#D3BC8E;'>Правила события</color><br>1. В течение шести дней после открытия события каждый день будет разблокирован лимит в 1000 Скрытых монет, которые можно получить.<br>2.Вы можете играть в одиночку или с двумя друзьями, чтобы сыграть в матч-игру и получить Скрытые монеты. При такой игре все игроки в команде будут играть в роли мятежников. Если вы играете с тремя друзьями, вы не сможете получить Скрытые монеты.",
+                "Name": "Windtrace: Seekers and Strategy",
+                "Desc": "The game that passes down Mondstadt's history, Windtrace, is open once more in a new form!<br>Play as the resisting Rebels and evade capture by the Hunter sent by the aristocracy by competing against one another in the Contested Zones until the hour of the hunt ends and obtain Windtrace Coins during the game to earn various rewards.",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Summary</color><br>Gygax of Mondstadt has been improving Windtrace, adding all sorts of new design elements and renaming it \"Windtrace: Seekers and Strategy.\" Now, he is also calling for volunteer test players. Take part to obtain Windtrace Coins and unlock different levels of rewards.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 to take part in \"Windtrace: Seekers and Strategy.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>1. On each of the six days of the event after it has begun, the maximum number of Windtrace Coins you can collect is increased by 1,000.<br>2. You can earn Windtrace Coins in Solo Mode and matchmade games alongside up to 2 friends. If you use the latter method, all the members of your party will be Rebels. You will be unable to obtain Windtrace Coins while playing together with 3 friends.",
                 "Reward": [
                     201,
                     104003,
@@ -152,9 +152,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 5191,
-                "Name": "Стремительный дуэт",
-                "Desc": "В неприметном уголке области Белло вы с Паймон слышите громкий взрыв...",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>В непримечательной части области Белло вы с Паймон слышите громкий взрыв...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20 и выполните задание Архонтов «Песнь о драконьей свободе».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>Активируйте водяную пушку необычного вида и поразите плавающие мишени, чтобы выполнить задания по стрельбе на время. После начала события в течение первых 4 дней каждый день будут открываться 2 новых испытания.",
+                "Name": "Spino Doubleblaster",
+                "Desc": "In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...<br><br><color style='color:#D3BC8EFF'>Eligbility</color><br>Reach Adventure Rank 20, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>Activate the water cannon with a most peculiar appearance and hit the floating targets to complete timed shooting challenges. After the event begins, 2 new challenges will be unlocked every day for the first 4 days.",
                 "Reward": [
                     201,
                     393185,
@@ -168,9 +168,9 @@ var _eventvers = [
             },
             {
                 "_id": 5192,
-                "Name": "Бесконечное многообразие боевых форм",
-                "Desc": "Ситуация на поле боя постоянно меняется и никогда не бывает статичной. Только используя новые возможности по мере их появления, можно обеспечить себе победу.<br>Создайте подходящий отряд с учётом особых характеристик и эффектов, используя преимущества, которые они дают, и одержите победу!",
-                "Intro": "<color style='color:#D3BC8E;'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8E;'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8E;'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
+                "Name": "Endless Forms Most Martial",
+                "Desc": "The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -185,9 +185,9 @@ var _eventvers = [
             },
             {
                 "_id": 2031,
-                "Name": "Моделирование взаимного повышения безопасности",
-                "Desc": "Чтобы улучшить ситуацию с безопасностью в Тейвате, Миллелиты и вооружённые силы соседних стран проводят совместные военные игры, стремясь усовершенствовать свои тактические приёмы...",
-                "Intro": "<color style='color:#D3BC8E;'>О событии</color><br>Чтобы улучшить ситуацию с безопасностью в Тейвате, Миллелиты и вооружённые силы соседних стран проводят совместные военные игры, стремясь усовершенствовать свои тактические приёмы...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20 и завершите задание Архонтов «Песнь о драконьей свободе». Чтобы проходить событие было ещё интереснее, сначала завершите задание Архонтов «Маскарад виновных».<br><br><color style='color:#D3BC8E;'>Правила события</color><br>В «Моделировании взаимного повышения безопасности» есть два типа этапов: Сценарии нападения и Сценарии защиты. Путешественники должны внимательно изучить цели, проанализировать вражеские формирования и выбрать подразделения для выполнения заданий.<br>После выполнения заданий вы получите прогресс анализа, который можно использовать для разблокировки различных товаров и наград.",
+                "Name": "Mutual Security Enhancing Simulation",
+                "Desc": "In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"Masquerade of the Guilty\" to get the best experience from this event.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>There are two types of stages in \"Mutual Security Enhancing Simulation\": Assault scenarios and Defense scenarios. Travelers must carefully consider the objectives, analyze enemy formations, and select units to deploy to complete challenges.<br>Gain Analysis Progress from completing challenges, which can be used to unlock various goods and rewards.",
                 "Reward": [
                     201,
                     104319,
@@ -205,9 +205,9 @@ var _eventvers = [
             },
             {
                 "_id": 5199,
-                "Name": "Рефлексивные записи",
-                "Desc": "Вернувшись в Мондштадт, вы встречаете писательницу лёгких романов. Следуя её сценарию, вы отправляетесь в удивительное путешествие за чтением и грёзами...",
-                "Intro": "<color style='color:#D3BC8E;'>Описание события</color><br>Вернувшись в Мондштадт, вы встречаете писательницу лёгких романов. Следуя её сценарию, вы отправляетесь в удивительное путешествие за чтением и грёзами...<br><br><color style='color:#D3BC8E;'>Условия участия</color><br>Достигните Ранга приключений 20. (Выполнение задания Архонтов «Всевидящий бог, бренный мир» сделает прохождение события ещё интереснее.)<br><br><color style='color:#D3BC8E;'>Правила события</color><br>В течение первых 6 дней события каждый день будет открываться новое испытание. На пятом этапе Путешественникам предстоит использовать указанных персонажей, чтобы пройти испытание. На шестом этапе Путешественники смогут выбрать двух персонажей из числа указанных, чтобы пройти испытание.<br><br>Цель задания - собрать как можно больше Монет лабиринта за отведённое время, избегая при этом механизмов, которые создают завесу из пуль. Соберите как можно больше Монет лабиринта, чтобы получить очки. На каждом этапе вам помогут навыки искателей приключений. Кроме того, во время испытаний персонажи не могут использовать взрыв стихии, еду или предметы.",
+                "Name": "Record of Reflective Writing",
+                "Desc": "Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...",
+                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20. (Complete the Archon Quest \"Omnipresence Over Mortals\" first to get the best experience from this event.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>For the first 6 days of the event, a new challenge will unlock every day. During the first five stages, Travelers will need to use the designated characters to complete the challenge. During the sixth stage, Travelers may choose two characters from among the designated characters to complete the challenge.<br><br>The objective of the challenge is to collect as many Labyrinth Coins as possible to earn points within the time limit while avoiding mechanisms firing curtains of bullets. During each stage, Adventure Skills can be used to assist you. In addition, characters cannot use Elemental Bursts, Food, or Gadgets during challenges.",
                 "Reward": [
                     201,
                     104003,
@@ -225,73 +225,73 @@ var _items = {
     "201": {
         "_id": 201,
         "R": 5,
-        "Name": "Камень Истока",
-        "Desc": "Древний драгоценный кристалл из-за пределов обычного мира. Источает блеск несбывшихся надежд и желаний вселенной.",
+        "Name": "Primogem",
+        "Desc": "A primordial crystalline gem that's beyond the mundane world. Shines with the condensed hopes and dreams of universes that once were.",
         "Src": [],
         "Icon": "UI_ItemIcon_201"
     },
     "202": {
         "_id": 202,
         "R": 3,
-        "Name": "Мора",
-        "Desc": "Повсеместная валюта. Международный язык общения.",
+        "Name": "Mora",
+        "Desc": "Common currency. The one language everybody speaks.",
         "Src": [
-            "Активация Цветов богатства"
+            "Blossom of Wealth Revitalization Reward"
         ],
         "Icon": "UI_ItemIcon_202"
     },
     "1055": {
         "_id": 1055,
         "R": 4,
-        "Name": "Горо",
-        "Desc": "Великий генерал армии Ватацуми. Пользуется безграничным доверием своих подчинённых.",
+        "Name": "Gorou",
+        "Desc": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
         "Src": [
-            "Молитва"
+            "Wish"
         ],
         "Icon": "UI_AvatarIcon_Gorou_Card"
     },
     "104003": {
         "_id": 104003,
         "R": 4,
-        "Name": "Опыт героя",
-        "Desc": "20 000 очков опыта персонажа.<br>Особенно ценный опыт, который способен приблизить путешественника к Селестии.",
+        "Name": "Hero's Wit",
+        "Desc": "Character EXP material. Gives 20000 EXP.<br>These experiences are extremely precious for a pilgrim traveling through Teyvat in order to be closer to Celestia.",
         "Src": [
-            "Награда случайного события",
-            "Активация Цветов озарения",
-            "Обмен Сокровищницы обители"
+            "Random Event Reward",
+            "Blossom of Revelation Revitalization Reward",
+            "Exchanged from the Realm Depot"
         ],
         "Icon": "UI_ItemIcon_104003"
     },
     "104012": {
         "_id": 104012,
         "R": 2,
-        "Name": "Превосходная руда усиления",
-        "Desc": "2000 очков опыта оружия.<br>Неизвестно как, но эта руда способна сделать ваше оружие гораздо сильнее.",
+        "Name": "Fine Enhancement Ore",
+        "Desc": "Weapon EXP material. Gives 2,000 EXP.<br>For reasons unknown, this special and refined ore can be absorbed by weapons to greatly increase their strengths.",
         "Src": [
-            "Ковка",
-            "Случайные события"
+            "Forged",
+            "Random Event Reward"
         ],
         "Icon": "UI_ItemIcon_104012"
     },
     "104013": {
         "_id": 104013,
         "R": 3,
-        "Name": "Волшебная руда усиления",
-        "Desc": "10 000 очков опыта оружия.<br>Если верить легенде, то этот кусок руды хранит в себе воспоминания о многих битвах прошлого. Оружие, усиленное этой рудой, становится более отзывчивым.",
+        "Name": "Mystic Enhancement Ore",
+        "Desc": "Weapon EXP material. Gives 10,000 EXP.<br>Legend has it that this refined ingot contains the memories of battles that had taken place in the land. The weapons that benefit from these memories naturally become sentient.",
         "Src": [
-            "Ковка",
-            "Случайные события"
+            "Forged",
+            "Random Event Reward"
         ],
         "Icon": "UI_ItemIcon_104013"
     },
     "104111": {
         "_id": 104111,
         "R": 2,
-        "Name": "Осколок агата Агнидус",
-        "Desc": "Материал возвышения персонажа.",
+        "Name": "Agnidus Agate Sliver",
+        "Desc": "Character Ascension material.",
         "Src": [
-            "Вкладка «Враги» в лицензии искателя приключений",
-            "Сувенирные лавки"
+            "Check the Enemies Tab in the Adventurer Handbook",
+            "Purchase from the Souvenir Shop"
         ],
         "Icon": "UI_ItemIcon_104111",
         "Link": 1
@@ -299,11 +299,11 @@ var _items = {
     "104112": {
         "_id": 104112,
         "R": 3,
-        "Name": "Фрагмент агата Агнидус",
-        "Desc": "Материал возвышения персонажа.<br>«Паломничество за желанием, битва за имя...»",
+        "Name": "Agnidus Agate Fragment",
+        "Desc": "Character Ascension material.<br>\"A pilgrimage for a wish; a battle to earn a name...\"",
         "Src": [
-            "Вкладка «Враги» в лицензии искателя приключений",
-            "Алхимия"
+            "Check the Enemies Tab in the Adventurer Handbook",
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104112",
         "Link": 1
@@ -311,10 +311,10 @@ var _items = {
     "104302": {
         "_id": 104302,
         "R": 3,
-        "Name": "Указания о «Свободе»",
-        "Desc": "Материал повышения таланта.<br>Свобода - это дух царства ветров.<br>Свобода вольных путешествий, не вызывающих страх.",
+        "Name": "Guide to Freedom",
+        "Desc": "Talent Level-Up material.<br>Freedom is the spirit of the land of the wind.<br>The freedom of travel is one of such. It is the freedom to traverse the land freely without being obstructed.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104302",
         "Link": 1
@@ -322,10 +322,10 @@ var _items = {
     "104303": {
         "_id": 104303,
         "R": 4,
-        "Name": "Философия о «Свободе»",
-        "Desc": "Материал повышения таланта.<br>Свобода - это дух царства ветров.<br>Свобода песен на землях Анемо Архонта. Можно отлучить своё сердце вместе с песней на ветру.",
+        "Name": "Philosophies of Freedom",
+        "Desc": "Talent Level-Up material.<br>Freedom is the spirit of the land of the wind.<br>To sing is one such freedom. To sing on the land created by the Anemo Archon is to send your heart away with the song on the wind.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104303",
         "Link": 1
@@ -333,10 +333,10 @@ var _items = {
     "104311": {
         "_id": 104311,
         "R": 3,
-        "Name": "Указания о «Процветании»",
-        "Desc": "Материал повышения таланта.<br>Процветание - это стремление царства земли.<br>Процветание - это обещание Ли Юэ перед своими детьми вознаградить усердие рабочих достаточным количеством золота для того, чтобы украсить эти земли.",
+        "Name": "Guide to Prosperity",
+        "Desc": "Talent Level-Up material.<br>Prosperity is the people's pursuit in the land of Geo.<br>Prosperity is the promise made by Liyue to its children: To repay the hard-working laborers with enough gold to brighten up this land.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104311",
         "Link": 1
@@ -344,10 +344,10 @@ var _items = {
     "104319": {
         "_id": 104319,
         "R": 5,
-        "Name": "Корона прозрения",
-        "Desc": "Ценный материал повышения таланта.<br>В древности она служила для передачи знаний. Теперь же мудрость черпают из старинных книг и глубокомысленных речей. Невзирая на это, Корона прозрения всё ещё может наделить её носителя великими силами и знанием.",
+        "Name": "Crown of Insight",
+        "Desc": "A precious Talent Level-Up material.<br>Once a medium for the storage and transfer of wisdom in ancient times. Now, wisdom is found in ancient texts and in profound speech. Nevertheless, this Crown of Insight must still be able to impart some transcendent power and wisdom to its bearer.",
         "Src": [
-            "Награда временного события"
+            "Limited-Duration Event Reward"
         ],
         "Icon": "UI_ItemIcon_104319",
         "Link": 1
@@ -355,10 +355,10 @@ var _items = {
     "104322": {
         "_id": 104322,
         "R": 4,
-        "Name": "Философия о «Бренности»",
-        "Desc": "Материал повышения таланта.<br>Бренность - это мечта царства гроз.<br>В скоротечности бренного мира заключается красота смертных. Разве наши жизни не подобны вспышке молнии? Но божественное могущество проявляется внезапно, и найдётся ли хоть кто-нибудь, способный выдержать рёв вечности?",
+        "Name": "Philosophies of Transience",
+        "Desc": "Talent Level-Up material.<br>Transience is the dream of the nation of thunder.<br>The fleeting nature of this mortal world is the essence of beauty, for are our lives in this world not akin to the levin flash? Yet the might of the divine comes suddenly, and before the roar of eternity, who can stand?",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104322",
         "Link": 1
@@ -366,10 +366,10 @@ var _items = {
     "104339": {
         "_id": 104339,
         "R": 3,
-        "Name": "Указания о «Беспристрастии»",
-        "Desc": "Материал повышения талантов.<br>Берега водного царства - пристанище беспристрастности.<br>Беспристрастность - это фундамент, на котором зиждется Фонтейн. Беспристрастность формирует стандарт права. Если право утратит беспристрастность, оно превратится в шахматную доску, на которой ведётся игра ради прибыли.",
+        "Name": "Guide to Equity",
+        "Desc": "Talent Level-Up Material.<br>The shore of the Nation of Water is equity.<br>Equity is the foundation upon which Fontaine was founded. Equity forms the standard of the law. If law loses the essence of equity, it will become a chessboard played for profit.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_104339",
         "Link": 1
@@ -377,18 +377,18 @@ var _items = {
     "105002": {
         "_id": 105002,
         "R": 3,
-        "Name": "Священное масло",
-        "Desc": "2500 очков опыта артефактов.<br>Вещество, в состав которого входит эссенция великой силы, способной усилить ваши артефакты.",
+        "Name": "Sanctifying Unction",
+        "Desc": "Artifact EXP material. Gives 2,500 EXP.<br>Material that contains the distilled essence of great power. It can contribute to the enhancement of artifacts.",
         "Src": [],
         "Icon": "UI_ItemIcon_105002"
     },
     "114003": {
         "_id": 114003,
         "R": 4,
-        "Name": "Фрагмент эпоса Декарабиана",
-        "Desc": "Материал возвышения оружия.<br>Однажды Андриус объявил войну Декарабиану, но даже не смог ступить на земли его столицы. Мечты Декарабиана могли длиться вечно, если бы не песня свободы, в один миг разрушившая стены его столицы.",
+        "Name": "Fragment of Decarabian's Epic",
+        "Desc": "Weapon Ascension Material.<br>Andrius once declared war upon Decarabian, but failed to even scratch the capital of the Lord of the Tower. If it were not for the song of freedom that shattered the city in an instant, Decarabian's dream would have gone on forever.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114003",
         "Link": 1
@@ -396,10 +396,10 @@ var _items = {
     "114014": {
         "_id": 114014,
         "R": 3,
-        "Name": "Блестящий камень Гуюнь",
-        "Desc": "Материал возвышения оружия.<br>Каменный лес Гуюнь - это не просто красивые места на фоне морского пейзажа, а кладбище бывших богов Ли Юэ. Периодически отсюда сочатся презрение и порча, с которыми успешно справляется один героический юноша.",
+        "Name": "Lustrous Stone from Guyun",
+        "Desc": "Weapon Ascension Material.<br>The learned know that Guyun Stone Forest is far more than simply a miraculous sight on the sea to behold: It is the cemetery of the former gods of Liyue. Hatred and filth have periodically risen up from it, but all have been subdued by a demon-conquering young man.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114014",
         "Link": 1
@@ -407,10 +407,10 @@ var _items = {
     "114038": {
         "_id": 114038,
         "R": 3,
-        "Name": "Железный амулет лесной росы",
-        "Desc": "Материал возвышения оружия.<br>Затем Владычица трав и деревьев научила людей секретному искусству ковки чёрного железа. И безвинные доселе люди познали науку огня и меча.<br>Владычица трав и деревьев возрадовалась: огонь и металл могли причинить ей боль, но они же делали людей сильнее.",
+        "Name": "Iron Talisman of the Forest Dew",
+        "Desc": "Weapon Ascension Material.<br>Later, the Lord of Verdure taught people the mystery of the forging of black iron. The innocent mortals thus grasped the knowledge of using fire to forge blades.<br>The Lord of Verdure took pleasure in their knowledge — Lethal as fire and blades were to her, they made ordinary people powerful.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114038",
         "Link": 1
@@ -418,10 +418,10 @@ var _items = {
     "114042": {
         "_id": 114042,
         "R": 3,
-        "Name": "Милость цветущего оазиса",
-        "Desc": "Материал возвышения оружия.<br>В книге, погребённой под жёлтыми песками, говорилось, что Повелительница цветов была владычицей мечтаний.<br>Она даровала грёзы изгнанникам, безумцам и глупцам, и в своих мечтаниях они вкусили чистую радость. Даже нищие, чей скарб состоял из одной чашки для подаяния, были опьянены чарами Повелительницы цветов, покорены её красотой и неистощимой заботой.",
+        "Name": "Oasis Garden's Kindness",
+        "Desc": "Weapon Ascension Material.<br>In the literature buried deep beneath the yellow sands, the Lord of Flowers was the Mistress of Dreams.<br>She bestowed dreams upon the exiled, the manic, and the foolish. In those dreams, they were presented with their dearest delights. Burdened by the brutality of reality, they were fascinated by the charm of the Lord of Flowers and captivated by her beauty and care.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114042",
         "Link": 1
@@ -429,10 +429,10 @@ var _items = {
     "114046": {
         "_id": 114046,
         "R": 3,
-        "Name": "Отсветы пылающей мощи",
-        "Desc": "Материал возвышения оружия.<br>Владеть умами и распоряжаться душами - в этом и состоит суть власти.<br>Однако истинная власть не имеет ничего общего с жестокой тиранией. Цель настоящего властителя - сотворить рай на земле, где больше не будет страданий, угнетения и рабства.<br>Именно такой рай молчаливый Повелитель и увидел в глубинах своего кристалла, и именно о таком царстве с ним некогда беседовала его исчезнувшая спутница.<br>Чёрные печати и железные законы были столпами, на которых зиждилось его царство.",
+        "Name": "Remnant Glow of Scorching Might",
+        "Desc": "Weapon Ascension Material.<br>To weave together myriad thoughts and reign over countless souls — this is the essence of power.<br>However, power is not cold-blooded tyranny. Its true ideal, at its heart, is to create a utopia free of worry, schemes, and slavery.<br>It was just as the silent lord saw in the crystal's secrets, and just as the lost companion had once taught.<br>The dark insect insignia and the steel judgment thus laid the foundations of the kingdom's rules.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114046",
         "Link": 1
@@ -440,10 +440,10 @@ var _items = {
     "114050": {
         "_id": 114050,
         "R": 3,
-        "Name": "Незаконченный отзвук древней струны",
-        "Desc": "Материал возвышения оружия.<br>Легенды гласят, что оставшиеся в живых представители древней династии однажды отлили из чёрного железа лиру, чтобы отдать дань памяти и скорби.<br>Играть на лире из чёрного железа невозможно. В память о той древней династии, которая когда-то так гордилась своей золотой музыкой, выжившие выковали этот тяжёлый инструмент и его не менее тягостное молчание.<br>И по сей день лира из чёрного железа остаётся столь же безмолвной, как и та ушедшая эпоха.",
+        "Name": "Chapter of an Ancient Chord",
+        "Desc": "Weapon Ascension Material.<br>Legends say that the survivors of that ancient dynasty once cast a harp out of black iron to commemorate and mourn.<br>A harp cast of black iron cannot be played. To mourn that ancient dynasty that was once so proud of its golden music, those remaining forged this heavy instrument and its yet weightier silence.<br>But no matter what, the black iron harp remained as silent as that lost era.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114050",
         "Link": 1
@@ -451,10 +451,10 @@ var _items = {
     "114054": {
         "_id": 114054,
         "R": 3,
-        "Name": "Конденсат чистой капли росы",
-        "Desc": "Материал возвышения оружия.<br>«Жизнь, вышедшая из первозданного моря, неизбежно должна в него вернуться», - так говорил гармост Боэций. - Но возможности человека безграничны, и даже воды первозданного моря не могут полностью растворить их...»<br>Надменный тиран пытался создать ихор, нерастворимый в чистой воде, в котором содержались бы духовная мудрость и память, дабы его подданные могли отбросить своё физическое тело и обрести вечную и независимую жизнь.<br>Но боль разделения души и тела не в силах выдержать ни один смертный, и приказ тирана разрывал изломанные души...<br>От криков множества душ ихор окрасился в чёрный цвет, утратил гармонию и мудрость, оставив лишь хаос и безумие.",
+        "Name": "Sublimation of Pure Sacred Dewdrop",
+        "Desc": "Weapon Ascension Material.<br>\"Life that came from the primordial sea is inevitably fated to return to it.\" Thus spoke the Harmost Boethius. \"But there are infinite possibilities for humans to transcend, and even the waters of the primordial sea cannot completely dissolve them...\"<br>The arrogant usurper once attempted to mix insoluble Ichor with pure water, to contain wisdom and memories, allowing his subjects and servants to discard their physical bodies, and obtain independent, eternal lives.<br>But the pain of severing soul and body cannot be endured by any ordinary life, and the usurper's order tore apart and shattered souls...<br>The Ichor was dyed black by the crying and howling of so many souls, and it lost its harmony and wisdom, leaving only chaos and madness.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114054",
         "Link": 1
@@ -462,10 +462,10 @@ var _items = {
     "114058": {
         "_id": 114058,
         "R": 3,
-        "Name": "Чаша непорочного моря",
-        "Desc": "Материал возвышения оружия.<br>Какая империя может просуществовать тысячу лет? Вернувшись из царства драконов, тиран однажды задумался над этим вопросом.<br>Соединив камень бессмертия с эссенцией ихора, добытой из воды первозданного мира, и воплотившись в чёрную, как железо, расу - с каменной кожей и росой в крови, никогда больше не боящуюся проклятия возвращения в первобытное прошлое...<br>Молчаливый голем по сей день видит сон об империи, не зная, что с момента её крушения прошло уже более тысячи лет.",
+        "Name": "Wine Goblet of the Pristine Sea",
+        "Desc": "Weapon Ascension Material.<br>What kind of empire can last for a thousand years? After returning from the kingdom of dragons, the usurper once pondered this question.<br>Combining the immortal stone with the Ichor essence extracted from primordial water, and carved into a race as black as iron — with arcane lithos for skin and Ichor for blood, never again fearing the curse of returning to the primeval past...<br>The silent golem still dreams the dream of the empire — not knowing it has been over a thousand years since the empire's obliteration.",
         "Src": [
-            "Алхимия"
+            "Crafted"
         ],
         "Icon": "UI_ItemIcon_114058",
         "Link": 1
@@ -473,16 +473,16 @@ var _items = {
     "220097": {
         "_id": 220097,
         "R": 4,
-        "Name": "Горн ночного ветра",
-        "Desc": "Этот изысканный рог - музыкальный инструмент Фонтейна, который используется на выступлениях. Дворжак подарил его вам.<br>Говорят, на этом роге можно сыграть мелодию, напоминающую лёгкий вечерний ветер среди деревьев. Композиторы Фонтейна часто используют рог, чтобы передать в своих произведениях атмосферу охоты и лесной чащи. Этот инструмент, несомненно, станет ярким акцентом в программе праздника жизни.",
+        "Name": "Nightwind Horn",
+        "Desc": "This exquisite horn is a Fontainian instrument that can be used in performances, and was a gift from Dvorak to you.<br>They say the tones of the horn are both rich and mellow as well as gentle, like a gentle evening breeze blowing among a thicket of trees. So, Fontainian composers often use horns to vividly bring the imagery of hunters and forests to life. Without a doubt, this instrument is eminently suited to a musical gala celebrating \"life.\"",
         "Src": [],
         "Icon": "UI_ItemIcon_220097"
     },
     "390524": {
         "_id": 390524,
         "R": 4,
-        "Name": "«Место искусного вознесения»",
-        "Desc": "Подробная схема изготовления предмета декора «Место искусного вознесения».<br>После использования чертежа вы можете перейти в меню создания для просмотра.",
+        "Name": "\"Site of Artful Ascension\"",
+        "Desc": "A detailed step-by-step blueprint for making a \"Site of Artful Ascension.\"<br>After using this item, you can view it in the Creation Screen.",
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
@@ -496,28 +496,28 @@ var _items = {
     },
     "13426": {
         "R": 4,
-        "Name": "Диалог пустынных мудрецов",
-        "Desc": "Символизирующий славу алхимии кадуцей, который ввиду своего особого статуса был изготовлен из особого сплава. Удары этим чрезвычайно жёстким и неимоверно тяжёлым жезлом несомненно очень болезненны.",
+        "Name": "Dialogues of the Desert Sages",
+        "Desc": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
         "Icon": "UI_EquipIcon_Pole_Caduceus",
         "Type": 1
     },
     "15426": {
         "R": 4,
-        "Name": "Ткач облаков",
-        "Desc": "",
+        "Name": "Cloudforged",
+        "Desc": "A prototype for a standard-issue weapon the Yuheng commissioned from Blackcliff Forge after having analyzed the ancient mechanisms that protected the adeptal abode upon Tianheng.",
         "Icon": "UI_EquipIcon_Bow_Ultimatum",
         "Type": 1
     },
     "410020": {
         "R": 4,
-        "Name": "Удивительная кошка, которую случайно приютили",
-        "Desc": "Во время работы «Замка котиков» в тестовом режиме вы встретили нежданного гостя и в результате приютили кошку. Анализ показал, что она хорошо с вами ладит.",
+        "Name": "Unexpectedly Adopted Fantastic Feline",
+        "Desc": "You met an unexpected guest during the Furball Fortress trial period and adopted a cat as a result. Analysis indicates that it seems to get along with you...",
         "Icon": "UI_DisplayItemIcon_410020",
         "Type": 2
     },
     "362264": {
-        "Name": "Мяупрестол",
-        "Desc": "Кошачий постамент в виде трона. В комплект входят любимые всеми кошками подвесные игрушки и мягкие лежанки малинового цвета. Находится в «Замке котиков».<br>Среди кошек бытует легенда: «В назначенное судьбой время чаша наполнится вкусной едой, и призванная кошка насладится ею, взойдёт на трон и примет корону верховного правителя...» Поэтому вокруг трона всегда можно встретить множество кошек, ожидающих наступления назначенного судьбой часа...",
+        "Name": "Throne of Meower",
+        "Desc": "A combination of cat furnishings forming the shape of a throne. It comes equipped with yarn ornaments beloved by cats and soft, comfy raspberry-red pallets. Can be found in the Fluffball Fortress.<br>It is said amongst cats that \"When the fated moment arrives, the bowl shall be filled with delicious food, and the cat called upon shall enjoy that meal, ascend to the throne, and take the crown of undisputed ruler...\" As such, you can always find many cats surrounding the throne, waiting for that moment of destiny to arrive...",
         "Icon": "UI_Homeworld_Interior_Common_Decoration_Prop_Lumaotai_01_Lod0",
         "Type": 3
     }
@@ -525,124 +525,124 @@ var _items = {
 
 var _tuts = {
     "6155": {
-        "T": "Мяудиссея Замка котиков",
-        "S": "Игровое обучение",
+        "T": "Feline Fortress Furrdyssey",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_Catcafe_01",
-                "D": "Обустройте мяудомик согласно различным требованиям.<br>У предметов декора три характеристики: <color style='color:#FFCC33;'>удобство, прочность и красота</color>. Подберите предметы декора каждого типа так, чтобы общие характеристики зоны <color style='color:#FFCC33;'>в точности</color> (не больше и не меньше) соответствовали требованиям."
+                "D": "You must take various requirements into consideration when setting up your Fluffy Feline Home.<br>There are three attributes in this event: <color style='color:#FFCC33'>Comfiness, Durability, and Aesthetics</color>. You are required to select 1 suitable furnishing of each type in such a way that the overall area fits the three attribute requirements <color style='color:#FFCC33'>exactly, no more and no less</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_02",
-                "D": "Основная характеристика предмета декора отображается в виде <color style='color:#FFCC33;'>иконки</color> в левом верхнем углу меню. В дополнение к основной характеристике предмет также предоставляет небольшое количество других характеристик.<br>Комбинация декора, необходимая для прохождения каждого испытания, <color style='color:#FFCC33;'>уникальна</color>, и предметы в ней <color style='color:#FFCC33;'>внешне лучше всего подходят друг к другу</color>."
+                "D": "The <color style='color:#FFCC33'>icon</color> of the furnishing's primary attribute will be displayed in the upper left corner of the interface. In addition to the main attribute, it will also provide a small amount of other attributes.<br>There is only <color style='color:#FFCC33'>one unique combination</color> of furnishings that furnishes the attributes needed to complete the challenge, and the furnishings that comprise that combination <color style='color:#FFCC33'>have appearances that complement each other the best</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_03",
-                "D": "Завершив обустройство мяудомика, <color style='color:#FFCC33;'> положите в миску корм</color>, чтобы получить признание кошки. После того как вы покормите кошку, сможете позвать соответствующую кошку на мяупрестоле или пригласить её поиграть."
+                "D": "After you have completed your Fluffy Feline Home setup, you can <color style='color:#FFCC33'>place food</color> into the cat food bowl to be acknowledged by them. After you have fed a cat, you can call the corresponding cat at the Throne of Meower or invite it to play directly."
             },
             {
                 "I": "UI_Activity_Catcafe_04",
-                "D": "Вы можете выбрать кошку на мяупрестоле или пригласить её поиграть.<br>Стадии дружелюбия кошки делятся на <color style='color:#FFCC33;'>доверие, близость и неразлучность</color>."
+                "D": "You can select a cat from the Throne of Meower, or directly invite a cat to come and play.<br>The cat's Friendship levels are as follows: <color style='color:#FFCC33'>Trusted, Cherished, Inseparable</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_05",
-                "D": "У кошек <color style='color:#FFCC33;'>8</color> мест, которые можно гладить: правое и левое ухо, мордочка, низ и верх туловища, хвост, а также правая и левая лапа. Разные кошки любят, чтобы их гладили в определённых местах."
+                "D": "The <color style='color:#FFCC33'>8</color> points where you can pet the cat are the right ear, left ear, face, lower body, upper body, tail, right paw, and left paw. Different cats have their own preferences for where they wish to be petted."
             },
             {
                 "I": "UI_Activity_Catcafe_06",
-                "D": "Чтобы погладить кошку, <color style='color:#FFCC33;'>нажимайте</color> на экран. Если погладить <color style='color:#FFCC33;'>любимое место кошки</color>, дружелюбие увеличится. Если погладить <color style='color:#FFCC33;'>то место, где ей поглаживание не нравится</color>, дружелюбие останется прежним или даже снизится."
+                "D": "<color style='color:#FFCC33'>Press</color> in order to pet the cat. If you pet <color style='color:#FFCC33'>right where the cat likes it</color>, its friendliness to you will increase, but this value will remain the same or even decrease should you pet <color style='color:#FFCC33'>a spot that displeases the feline</color>."
             },
             {
                 "I": "UI_Activity_Catcafe_07",
-                "D": "Если гладить кошку в одном и том же месте, <color style='color:#FFCC33;'>прирост дружелюбия будет уменьшаться</color>, пока не остановится вовсе. Изменяйте подход и гладьте <color style='color:#FFCC33;'>разные места</color>.<br>Через определённое количество поглаживаний в другом месте прирост дружелюбия кошки <color style='color:#FFCC33;'>сбросится</color> во всех местах."
+                "D": "Repeatedly petting the same part of a cat will cause friendliness <color style='color:#FFCC33'>to increase by less and less</color>, until it no longer increases at all. As such, you must adjust your approach and pet the cat <color style='color:#FFCC33'>in different spots</color>.<br>After you have switched up the places you are petting it a certain number of times, this cat's rate of friendliness increase will <color style='color:#FFCC33'>reset</color> across all the body parts it likes to be petted."
             },
             {
                 "I": "UI_Activity_Catcafe_08",
-                "D": "Когда дружелюбие <color style='color:#FFCC33;'>повысится</color>, <color style='color:#FFCC33;'>места кошки, в которых она не любила, чтобы её гладили, могут измениться</color>, и она позволит вам погладить их.<br>Наблюдательность поможет вам поладить с кошками!"
+                "D": "Once a cat's Friendship level<color style='color:#FFCC33'> has increased to the next stage</color>, <color style='color:#FFCC33'>areas where it did not enjoy being petted may change</color>, and it may now permit you to pet it in new places.<br>Use your keen observation and get along with them, now!"
             }
         ]
     },
     "13270": {
-        "T": "Большие дебаты о реакции Фаиз",
-        "S": "Игровое обучение",
+        "T": "The Great Fayz Reaction Debate",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_AutoTimeStop_01",
-                "D": "Во время события, когда вы начнёте испытание и окажетесь в Зале дискуссий Фаиз, то по умолчанию перейдёте в состояние <color style='color:#FFCC33;'>замедления времени</color>, если <color style='color:#FFCC33;'>остановитесь или перестанете использовать навыки</color>. После выполнения любого движения или использования навыка время на определённый период возобновит свой ход."
+                "D": "After entering the Fayz Discursive Facility and starting the challenge, If you <color style='color:#FFCC33'>cease movement or stop using skills</color>, you will automatically enter the <color style='color:#FFCC33'>Time Dilation state</color>. After conducting any movement or trying to use a skill, time will flow normally again."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_02",
-                "D": "Во время испытания со временем накапливается энергия Фаиз. Вы также будете получать её за победу над противниками. Когда энергия Фаиз достигнет определённого уровня, если <color style='color:#FFCC33;'>после использования особого навыка вы прекратите любые действия</color>, на поле появятся сверхчувствительные частицы."
+                "D": "During combat, you will accumulate Fayz Force over time. You will also obtain it from defeating opponents. Once your Fayz Force hits a certain value and you have <color style='color:#FFCC33'>stopped all actions after unleashing certain skills</color>, Supersense Particles will appear on the field."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_05",
-                "D": "Расположите камеру так, чтобы персонаж закрывал частицы собой. Тогда вы сможете собирать их и использовать Сверхвосприятие, расходуя энергию Фаиз, а также получать случайные усиления Фаиз. Максимума энергии Фаиз хватит для того, чтобы активировать Сверхвосприятие <color style='color:#FFCC33;'>3</color> раза. Если не активировать Сверхвосприятие в течение 50 секунд, наносимый вами урон значительно снизится."
+                "D": "Adjust your camera angle such that your character blocks the Particles from view to collect them and consume Fayz Force to use your Supersense Skill, and also obtain a random Fayz Furtherance. The maximum amount of Fayz Force that can be accumulated is sufficient to use the Supersense Skill <color style='color:#FFCC33'>3</color> times. If you do not use a Supersense Skill for 50s, the DMG you deal will decrease precipitously."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_04",
-                "D": "В испытании появляются <color style='color:#FFCC33;'>помеченные противники</color>, которые через некоторое время превращаются в обычных. Победа над помеченными противниками принесёт вам больше энергии Фаиз."
+                "D": "<color style='color:#FFCC33'>Focus Foes</color> will appear at intervals during this challenge. Focus Foes will become normal opponents after some time, but defeating Focus Foes will grant more Fayz Force."
             },
             {
                 "I": "UI_Activity_AutoTimeStop_03",
-                "D": "Во время испытания периодически появляются <color style='color:#FFCC33;'>угрожающие</color> и <color style='color:#FFCC33;'>заряжающие снаряды</color>. Угрожающие снаряды наносят вам урон, а заряжающие снаряды наделяют вас энергией Фаиз и приносят очки."
+                "D": "<color style='color:#FFCC33'>Menacing Projectiles</color> and <color style='color:#FFCC33'>Energizing Projectiles</color> will appear at intervals during the challenge. You will take DMG if hit by Menacing Projectiles, while Energizing Projectiles will grant you Fayz Force and increase your Verification Score."
             }
         ]
     },
     "13350": {
-        "T": "Методы и принципы резонанса кристаллов",
-        "S": "Игровое обучение",
+        "T": "Vibro-Crystal Harmonics Methods and Principles",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_CrystalLink_01",
-                "D": "Для прохождения испытаний события «Прикладное использование кристаллов» персонажей необходимо разделить на <color=#FFE14BFF>2 отряда</color>. Перед тем как начинать бой, экипируйте каждый отряд комбинациями резонанса кристаллов. Комбинируйте <color=#FFE14BFF>Кристаллы передачи и Кристаллы приёма, чтобы получить различные боевые усиления</color>."
+                "D": "During the \"Vibro-Crystal Application\" event, you must split your characters into <color style='color:#FFE14BFF'>2 parties</color> for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine <color style='color:#FFE14BFF'>Transmitter Crystals and Receiver Crystals to obtain different combat buffs.</color>"
             },
             {
                 "I": "UI_Activity_CrystalLink_02",
-                "D": "<color=#FFE14BFF>Кристалл передачи может направлять луч света только на один Кристалл приёма, но Кристалл приёма может принимать свет от трёх Кристаллов передачи.</color> Активируйте Кристаллы приёма с помощью разных Кристаллов передачи, чтобы усилить их эффекты. Подробнее об усилении в описании."
+                "D": "<color style='color:#FFE14BFF'>Each Transmitter Crystal can only project its radiation upon one Receiver Crystal, but each Receiver can receive transmissions from 3 Transmitters.</color> Using different Transmitter Crystals to trigger Receivers will increase their effects. Check the Vibro-Crystal Harmonics description to see the extent to which these buffs may extend."
             },
             {
                 "I": "UI_Activity_CrystalLink_03",
-                "D": "Во время испытания <color=#FFE14BFF>вызывайте реакции резонанса между Кристаллами передачи и Кристаллами приёма</color>, чтобы набирать очки резонанса. Когда вы достигните определённого количества очков, уровень Силы резонанса повысится, наделяя персонажей боевым усилением: <color=#FFE14BFF>критический урон всех членов отряда повысится</color>. Но если не вызывать эффект резонанса в течение определённого периода времени, имеющаяся Сила резонанса растает..."
+                "D": "As the challenge proceeds, <color style='color:#FFE14BFF'>successfully triggering the harmonic response between Transmitter and Receiver Crystals</color> will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: <color style='color:#FFE14BFF'>all party members' CRIT DMG will be increased</color>. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
             },
             {
                 "I": "UI_Activity_CrystalLink_04",
-                "D": "Во время этого испытания вы должны <color=#FFE14BFF>побеждать постоянно появляющихся врагов, чтобы за отведённое время заработать очки</color>. По окончании испытания вы получите разные эмблемы в зависимости от количества набранных очков."
+                "D": "During this challenge, you must <color style='color:#FFE14BFF'>defeat opponents that constantly emerge to obtain points within the allotted time</color>. Once the challenge ends, you will gain different insignias based on the number of points you gained."
             }
         ]
     },
     "13353": {
-        "T": "Моделирование взаимного повышения безопасности",
-        "S": "Игровое обучение",
+        "T": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "Выбранную боевую единицу можно разместить в области расположения вашего лагеря.<br>После дислокации боевые единицы автоматически продвинутся вглубь к вражескому лагерю и вступят в бой."
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
-                "D": "Командирские навыкиЪЪЪ используются 3 раза.<br>Короткое нажатие использует навык сразу, тогда как долгое позволяет навести его. Спринт или прыжок во время наведения отменяют активацию навыка."
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
             },
             {
                 "I": "UI_Activity_MvM_03",
-                "D": "Каждая боевая единица обладает своими преимуществами: единицы ближнего боя подавляют единицы дальнего боя, единицы дальнего боя подавляют единицы воздушного боя, а единицы воздушного боя подавляют единицы ближнего боя.<br>Тем не менее единицы с уроном по площади имеют значительное преимущество перед небольшими отрядами."
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
             },
             {
                 "I": "UI_Activity_MvM_04",
-                "D": "Боевые единицы передних рядов более стойки в битве. Они способны принимать больше урона до некоторой степени защищать другие единицы."
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
             }
         ]
     },
     "13360": {
-        "T": "Бесконечное многообразие боевых форм",
-        "S": "Игровое обучение",
+        "T": "\"Endless Forms Most Martial\"",
+        "S": "Gameplay Tutorial",
         "L": [
             {
                 "I": "UI_Activity_AcrobaticsBattle_01",
-                "D": "В «Бесконечном многообразии боевых формЪЪЪ» вам предстоит <color=#FFE14BFF>побеждать противников указанными способами</color>, чтобы накопить прогресс для достижения целей испытания. Победа над врагами другими способами прогресса не принесёт."
+                "D": "In \"Endless Forms Most Martial,\" you need to <color style='color:#FFE14BFF'>defeat opponents in the specified manner</color> to accumulate progress towards the challenge goals. Defeating them in other ways will not grant progress toward challenge goals."
             },
             {
                 "I": "UI_Activity_AcrobaticsBattle_02",
-                "D": "Победа над врагами позволит получить фазовую вариативность. С достаточной вариативностью вы сможете войти в состояние <color=#FFE14BFF>Фазового скачка</color> и получить <color=#FFE14BFF>могущественные усиления</color>, которые помогут быстрее достичь целей испытания. Чтобы быстрее накапливать фазовую вариативность, побеждайте врагов указанными способами."
+                "D": "Defeat opponents to gain Phase Variance. Once you have enough Phase Variance, you will enter <color style='color:#FFE14BFF'>Phase Shift</color> for a certain duration, gaining <color style='color:#FFE14BFF'>powerful buff(s)</color> that can help you complete the challenge goals quickly. Defeat opponents in the specified manner to gain Phase Variance more quickly."
             }
         ]
     }

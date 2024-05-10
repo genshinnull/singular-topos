@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 忍刀 · 終末番",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Shuumatsuban Ninja Blade",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "72.24%",
                                     "78.12%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "71.38%",
                                     "77.19%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "43.43%+43.43%",
                                     "46.965%+46.965%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "98.126%",
                                     "106.113%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "連続重撃ダメージ",
+                                "Desc": "Charged Attack Spinning DMG",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃終了ダメージ",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "最大継続時間",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "嗚呼流 · 風隠急進",
-                        "Desc": "忍法 · 嗚呼流の独創奥義！疾風の如く速さで戦場を馳せる！<br>体を丸め、高速回転する風々輪となり突進する。命中した敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与え、スキル終了時に風々輪 · 旋舞蹴を繰り出し、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>一回押し</color><br>風々輪状態になり、前方へ転がり、風々輪 · 旋舞蹴を繰り出す。<br><br><color style='color:#FFD780;'>長押し</color><br>風々輪状態で転がり続ける。早柚の中断耐性がアップする。<br>継続時間中、早柚は突進方向を変えることができ、再び発動することでスキルを早めに終了して、一回押しより強力な風々輪 · 旋舞蹴を繰り出す。<br>長押しによって発動した時、元素変化が起きる。<br><br>最大10秒継続することが可能。スキル終了時にクールタイムに入る。風々輪状態の継続時間が長いほど、クールタイムは長くなる。<br><br><color style='color:#FFD780;'>元素変化</color><br>風々輪状態の早柚が<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>に接触すると、接触した元素の属性を獲得し、風々輪と風々輪 · 旋舞蹴は該当元素ダメージを追加で与える。<br>元素変化はスキル継続中に1回のみ発生する。<br><br><i>目をつぶった状態でも繰り出せる早柚の得意技。本来は逃げるために使っていたが、神の目を持つ今は、敵を懲らしめる時にも使えるようになった。</i>",
+                        "Name": "Yoohoo Art: Fuuin Dash",
+                        "Desc": "The special technique of the Yoohoo Ninja Arts!<br>Sayu curls up into a rolling Fuufuu Windwheel and smashes into opponents at high speed, dealing <color style='color:#80FFD7;'>Anemo DMG</color>. When the duration ends, she unleashes a Fuufuu Whirlwind Kick, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Press</color><br>Enters the Fuufuu Windwheel state, rolling forward a short distance before using the Fuufuu Whirlwind Kick.<br><br><color style='color:#FFD780;'>Hold</color><br>Rolls about continuously in the Fuufuu Windwheel state, increasing Sayu's resistance to interruption while within that state.<br>During this time, Sayu can control the direction of her roll, and can use the skill again to end her Windwheel state early and unleash a stronger version of the Fuufuu Whirlwind Kick.<br>The Hold version of this skill can trigger Elemental Absorption.<br><br>This skill has a maximum duration of 10s and enters CD once its effects end. The longer Sayu remains in her Windwheel state, the longer the CD.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If Sayu comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> while in her Windwheel state, she will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use of this skill.<br><br><i>Sayu can pull this skill off with her eyes closed. This technique was originally created for escaping, but now that she's got a Vision, might as well make her foes eat dirt while she's at it.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Sayu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "風々輪ダメージ",
+                                "Desc": "Fuufuu Windwheel DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "風々輪 · 旋舞蹴一回押しダメージ",
+                                "Desc": "Fuufuu Whirlwind Kick Press DMG",
                                 "ParamLevelList": [
                                     "158.4%",
                                     "170.28%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "風々輪 · 旋舞蹴長押しダメージ",
+                                "Desc": "Fuufuu Whirlwind Kick Hold DMG",
                                 "ParamLevelList": [
                                     "217.6%",
                                     "233.92%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "風々輪追加元素ダメージ",
+                                "Desc": "Fuufuu Windwheel Elemental DMG",
                                 "ParamLevelList": [
                                     "16.8%",
                                     "18.06%",
@@ -311,7 +311,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "風々輪 · 旋舞蹴長押し追加元素ダメージ",
+                                "Desc": "Fuufuu Whirlwind Kick Elemental DMG",
                                 "ParamLevelList": [
                                     "76.16%",
                                     "81.872%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "長押し最大継続時間",
+                                "Desc": "Max Duration (Hold)",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒",
-                                    "6.0~11.0秒"
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "嗚呼流 · 影貉繚乱",
-                        "Desc": "忍法 · 嗚呼流のもう一つの独創奥義！早柚に代わって仕事をこなしてくれる助っ人を創造する！<br>近くの敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与え、周囲のチーム全員のHPを回復し、「むじむじだるま」を召喚する。HPの回復量は早柚の攻撃力によって決まる。<br><br><color style='color:#FFD780;'>むじむじだるま</color><br>周期的に周囲の状況に基づいて、下記の行動を1つ行う。<br> · 周囲のキャラクター全員のHPが70%を超えている場合、むじむじだるまは近くの敵1体を攻撃し、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br> · フィールド上の周囲にHP70%以下のキャラクターがいる場合、そのうちHPの割合が最も低いキャラクターのHPを回復する。回復量は早柚の攻撃力によって決まる。周囲に敵がいない場合、周囲のキャラクター全員のHPが70%を超えていても、キャラクターのHPを回復する。<br><br><i>忍術に詳しくない人たちは早柚に忍術を披露してほしく、またさらには早柚に教えてもらおうとする人もいた。しかし、早柚はただ眠たく、邪魔をされたくないだけなのだ。</i>",
+                        "Name": "Yoohoo Art: Mujina Flurry",
+                        "Desc": "The other super special technique of the Yoohoo Ninja Arts! It summons a pair of helping hands for Sayu.<br>Deals <color style='color:#80FFD7;'>Anemo DMG</color> to nearby opponents and heals all nearby party members. The amount of HP restored is based on Sayu's ATK. This skill then summons a Muji-Muji Daruma.<br><br><color style='color:#FFD780;'>Muji-Muji Daruma</color><br>At specific intervals, the Daruma will take one of several actions based on the situation around it:<br> · If the HP of nearby characters is above 70%, it will attack a nearby opponent, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br> · If there are active characters with 70% or less HP nearby, it will heal the active character with the lowest percentage HP left. If there are no opponents nearby, it will heal active characters nearby even if they have 70% HP or more.<br><br><i>People who don't know the first thing about ninjutsu love to watch Sayu show off this skill, and some have tried to learn it from her. But Sayu just wants to sleep and not be disturbed.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sayu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキル発動ダメージ",
+                                "Desc": "Skill Activation DMG",
                                 "ParamLevelList": [
                                     "116.8%",
                                     "125.56%",
@@ -400,27 +400,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "スキル発動回復量",
+                                "Desc": "Skill Activation Healing",
                                 "ParamLevelList": [
-                                    "92.16%攻撃力+577.33881",
-                                    "99.072%攻撃力+635.08069",
-                                    "105.984%攻撃力+697.63446",
-                                    "115.2%攻撃力+765.0",
-                                    "122.112%攻撃力+837.17737",
-                                    "129.024%攻撃力+914.16656",
-                                    "138.24%攻撃力+995.96765",
-                                    "147.456%攻撃力+1082.58044",
-                                    "156.672%攻撃力+1174.00513",
-                                    "165.888%攻撃力+1270.2417",
-                                    "175.104%攻撃力+1371.29004",
-                                    "184.32%攻撃力+1477.15015",
-                                    "195.84%攻撃力+1587.82214",
-                                    "207.36%攻撃力+1703.30591",
-                                    "218.88%攻撃力+1823.60156"
+                                    "92.16% ATK+577.33881",
+                                    "99.072% ATK+635.08069",
+                                    "105.984% ATK+697.63446",
+                                    "115.2% ATK+765.0",
+                                    "122.112% ATK+837.17737",
+                                    "129.024% ATK+914.16656",
+                                    "138.24% ATK+995.96765",
+                                    "147.456% ATK+1082.58044",
+                                    "156.672% ATK+1174.00513",
+                                    "165.888% ATK+1270.2417",
+                                    "175.104% ATK+1371.29004",
+                                    "184.32% ATK+1477.15015",
+                                    "195.84% ATK+1587.82214",
+                                    "207.36% ATK+1703.30591",
+                                    "218.88% ATK+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "むじむじだるまダメージ",
+                                "Desc": "Muji-Muji Daruma DMG",
                                 "ParamLevelList": [
                                     "52.0%",
                                     "55.9%",
@@ -440,67 +440,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "むじむじだるま回復量",
+                                "Desc": "Muji-Muji Daruma Healing",
                                 "ParamLevelList": [
-                                    "79.872%攻撃力+500.36029",
-                                    "85.862%攻撃力+550.40326",
-                                    "91.853%攻撃力+604.61652",
-                                    "99.84%攻撃力+663.0",
-                                    "105.83%攻撃力+725.55371",
-                                    "111.821%攻撃力+792.27771",
-                                    "119.808%攻撃力+863.17194",
-                                    "127.795%攻撃力+938.23639",
-                                    "135.782%攻撃力+1017.47113",
-                                    "143.77%攻撃力+1100.8761",
-                                    "151.757%攻撃力+1188.45129",
-                                    "159.744%攻撃力+1280.19678",
-                                    "169.728%攻撃力+1376.11255",
-                                    "179.712%攻撃力+1476.19849",
-                                    "189.696%攻撃力+1580.45471"
+                                    "79.872% ATK+500.36029",
+                                    "85.862% ATK+550.40326",
+                                    "91.853% ATK+604.61652",
+                                    "99.84% ATK+663.0",
+                                    "105.83% ATK+725.55371",
+                                    "111.821% ATK+792.27771",
+                                    "119.808% ATK+863.17194",
+                                    "127.795% ATK+938.23639",
+                                    "135.782% ATK+1017.47113",
+                                    "143.77% ATK+1100.8761",
+                                    "151.757% ATK+1188.45129",
+                                    "159.744% ATK+1280.19678",
+                                    "169.728% ATK+1376.11255",
+                                    "179.712% ATK+1476.19849",
+                                    "189.696% ATK+1580.45471"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "適任の人を探そう",
-                        "Desc": "早柚がフィールド上で拡散反応を起こした時、チーム内の自身のキャラクターまたは周囲の味方のHPを300回復する。また、早柚の元素熟知の数値が1につき、さらにHPを1.2回復する。<br>この効果は2秒毎に1回のみ発動可能。",
+                        "Name": "Someone More Capable",
+                        "Desc": "When Sayu triggers a Swirl reaction while active, she heals all your characters and nearby allies for 300 HP. She will also heal an additional 1.2 HP for every point of Elemental Mastery she has.<br>This effect can be triggered once every 2s.",
                         "Icon": "UI_Talent_S_Sayu_05"
                     },
                     {
-                        "Name": "仕事をサボるのだ",
-                        "Desc": "<color style='color:#FFD780;'>嗚呼流 · 影貉繚乱</color>のむじむじだるまは下記効果を獲得する。<br> · キャラクターのHPを回復する時、該当キャラクターの近くに出場している他キャラクターも回復量20%に相当するHPを回復する。<br> · 敵を攻撃する時、与えるダメージの範囲を拡大する。",
+                        "Name": "No Work Today!",
+                        "Desc": "The Muji-Muji Daruma created by <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> gains the following effects:<br> · When healing a character, it will also heal characters near that healed character for 20% the amount of HP.<br> · Increases the AoE of its attack against opponents.",
                         "Icon": "UI_Talent_S_Sayu_06"
                     },
                     {
-                        "Name": "嗚呼流 · 屏息秘伝",
-                        "Desc": "チーム内に早柚がいる時、チーム内の自身のキャラクターが晶蝶などの一部生物に近づいても気付かれなくなる。<br>効果のある生物は図鑑の「生物誌-野生生物」の「その他」分類から確認できる。",
+                        "Name": "Yoohoo Art: Silencer's Secret",
+                        "Desc": "When Sayu is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.<br>Check the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
                         "Icon": "UI_Talent_S_Sayu_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "一心二用の術",
-                        "Desc": "<color style='color:#FFD780;'>嗚呼流 · 影貉繚乱</color>のむじむじだるまは、キャラクターのHPを無視し、周囲の敵への攻撃とキャラクターへのHP回復行動の2つを同時に行う。",
+                        "Name": "Multi-Task no Jutsu",
+                        "Desc": "The Muji-Muji Daruma created by <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> will ignore HP limits and can simultaneously attack nearby opponents and heal characters.",
                         "Icon": "UI_Talent_S_Sayu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "逃げ道確保",
-                        "Desc": "<color style='color:#FFD780;'>嗚呼流 · 風隠急進</color>で下記効果を獲得する。<br> · 一回押し時の風々輪 · 旋舞蹴のダメージ+3.3%。<br> · 長押しの風々輪状態では、0.5秒毎に風々輪 · 旋舞蹴のダメージ+3.3%。この方法でアップできる風々輪 · 旋舞蹴のダメージは66%まで。",
+                        "Name": "Egress Prep",
+                        "Desc": "<color style='color:#FFD780;'>Yoohoo Art: Fuuin Dash</color> gains the following effects:<br> · DMG of Fuufuu Whirlwind Kick in Press Mode increased by 3.3%.<br> · Every 0.5s in the Fuufuu Windwheel state will increase the DMG of this Fuufuu Whirlwind Kick by 3.3%. The maximum DMG increase possible through this method is 66%.",
                         "Icon": "UI_Talent_S_Sayu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "分身に任せる",
-                        "Desc": "<color style='color:#FFD780;'>嗚呼流 · 影貉繚乱</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Eh, the Bunshin Can Handle It",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sayu_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "新しいサボる方法",
-                        "Desc": "早柚がフィールド上で拡散反応を起こした時、元素エネルギーを1.2ポイント回復する。<br>この効果は2秒毎に1回のみ発動可能。",
+                        "Name": "Skiving: New and Improved",
+                        "Desc": "Sayu recovers 1.2 Energy when she triggers a Swirl reaction.<br>This effect occurs once every 2s.",
                         "Icon": "UI_Talent_S_Sayu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "素早さ最優先",
-                        "Desc": "<color style='color:#FFD780;'>嗚呼流 · 風隠急進</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Speed Comes First",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yoohoo Art: Fuuin Dash</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sayu_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "ぐーたら寝る時間",
-                        "Desc": "早柚自身の<color style='color:#FFD780;'>嗚呼流 · 影貉繚乱</color>によって召喚されたむじむじだるまの攻撃力と回復量は、早柚の元素熟知によって決まる。早柚の元素熟知の数値が1につき、下記効果が発動する。<br> · むじむじだるまのダメージは攻撃力0.2%分アップする。この方法でアップできるダメージは攻撃力400%分まで。<br> · むじむじだるまによるHP回復量+3。この方法でアップできる回復量は6000まで。",
+                        "Name": "Sleep O'Clock",
+                        "Desc": "The Muji-Muji Daruma created by Sayu's <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> will now also benefit from her Elemental Mastery. Each point of Sayu's Elemental Mastery will produce the following effects:<br> · Increases the damage dealt by the Muji-Muji Daruma's attacks by 0.2% ATK. A maximum DMG increase of 400% ATK can be gained via this method.<br> · Increases the HP restored by the Muji-Muji Daruma by 3. A maximum of 6,000 additional HP can be restored in this manner.",
                         "Icon": "UI_Talent_S_Sayu_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Увеличивает шанс крит. попадания на <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  и скорость обычной атаки на <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> . При попадании обычной или заряженной атакой есть <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color>  шанс активировать неосязаемое лезвие, которое наносит <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>55%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>85%</color> / <color style='color:#99FFFFFF'>100%</color>  урона в небольшом радиусе. Может возникнуть раз в 2 сек."
+                    " "
                 ]
             }
         }

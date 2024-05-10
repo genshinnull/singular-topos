@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 踏辰摂斗",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Dawnstar Piercer",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.258%",
                                     "46.779%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "40.248%",
                                     "43.524%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "53.32%",
                                     "57.66%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "26.316%+26.316%",
                                     "28.458%+28.458%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "65.618%",
                                     "70.959%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "110.673%",
                                     "119.682%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "仰霊威召将役呪",
-                        "Desc": "銀の霜露を凝集させ、すべての妖魔を一掃する。<br>周囲のチーム全員に「氷翎」効果を付与する。また一回押しと長押しによって、攻撃方法の異なる<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>一回押し</color><br>「籙霊」と共に前方へ突進し、経路上の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>「籙霊」に律令を下し、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>氷翎</color><br>通常攻撃、重撃、落下攻撃、元素スキル、元素爆発が敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える時、申鶴自身の攻撃力を基準にダメージがアップする。<br><br>「氷翎」効果は継続時間の終了、または規定回数の発動後に消失する。長押しで「氷翎」効果を付与した場合、発動回数が増え、継続時間がより長くなる。<br>一回の<color style='color:#99FFFF;'>氷元素ダメージ</color>が複数の敵に命中した場合は、その敵の数に応じて発動回数が消費される。「氷翎」の発動回数は、付与されたキャラクターごとに計算される。<br><br><i>「霊力に偽りなし。令を背負いて、神女は馳せる。」</i>",
+                        "Name": "Spring Spirit Summoning",
+                        "Desc": "The frosted dew, silvery and dense, shall exorcise all demons.<br>Grants all nearby party members the Icy Quill effect and deals <color style='color:#99FFFF;'>Cryo DMG</color> in different ways based on whether it is pressed or held.<br><br><color style='color:#FFD780;'>Press</color><br>Rushes forward together with a Talisman Spirit, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents along the path.<br><br><color style='color:#FFD780;'>Hold</color><br>Commands the Talisman Spirit to deal <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Icy Quill</color><br>When Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents, the DMG dealt is increased based on Shenhe's current ATK.<br><br>The Icy Quill's effects will be cleared once its duration ends or after being triggered a certain number of times. When held rather than pressed, the Icy Quill's effect lasts longer and can be triggered more times.<br>When one <color style='color:#99FFFF;'>Cryo DMG</color> instance strikes multiple opponents, the effect is triggered multiple times based on the number of opponents hit. The number of times the effect is triggered is calculated independently for each party member with the Icy Quill.<br><br><i>The power of the spirits is no falsehood. Burdened with her orders, the divine maiden hurries on!</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shenhe_01",
                         "ParamDesc": [
                             {
-                                "Desc": "一回押しスキルダメージ",
+                                "Desc": "Press Skill DMG",
                                 "ParamLevelList": [
                                     "139.2%",
                                     "149.64%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "長押しスキルダメージ",
+                                "Desc": "Hold Skill DMG",
                                 "ParamLevelList": [
                                     "188.8%",
                                     "202.96%",
@@ -251,116 +251,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ダメージアップ",
+                                "Desc": "DMG Bonus",
                                 "ParamLevelList": [
-                                    "45.656%攻撃力",
-                                    "49.08%攻撃力",
-                                    "52.504%攻撃力",
-                                    "57.07%攻撃力",
-                                    "60.494%攻撃力",
-                                    "63.918%攻撃力",
-                                    "68.484%攻撃力",
-                                    "73.05%攻撃力",
-                                    "77.615%攻撃力",
-                                    "82.181%攻撃力",
-                                    "86.746%攻撃力",
-                                    "91.312%攻撃力",
-                                    "97.019%攻撃力",
-                                    "102.726%攻撃力",
-                                    "108.433%攻撃力"
+                                    "45.656% ATK",
+                                    "49.08% ATK",
+                                    "52.504% ATK",
+                                    "57.07% ATK",
+                                    "60.494% ATK",
+                                    "63.918% ATK",
+                                    "68.484% ATK",
+                                    "73.05% ATK",
+                                    "77.615% ATK",
+                                    "82.181% ATK",
+                                    "86.746% ATK",
+                                    "91.312% ATK",
+                                    "97.019% ATK",
+                                    "102.726% ATK",
+                                    "108.433% ATK"
                                 ]
                             },
                             {
-                                "Desc": "一回押し/長押し継続時間",
+                                "Desc": "Press/Hold Duration",
                                 "ParamLevelList": [
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒",
-                                    "10.0秒/15.0秒"
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s",
+                                    "10.0s/15.0s"
                                 ]
                             },
                             {
-                                "Desc": "一回押し/長押し発動回数",
+                                "Desc": "Press/Hold Trigger Quota",
                                 "ParamLevelList": [
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回",
-                                    "5.0回/7.0回"
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0",
+                                    "5.0/7.0"
                                 ]
                             },
                             {
-                                "Desc": "一回押しクールタイム",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "長押しクールタイム",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "神女遣霊真訣",
-                        "Desc": "力を解放した「籙霊」が俗世を駆け、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br>「籙霊」は領域を形成し、中にいるすべての敵の<color style='color:#99FFFF;'>氷元素耐性</color>と物理耐性をダウンさせ、持続的に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>「虚構に囚われた者では、仙道は悟れない。天地の変化を観察し、因果の法則を理解してこそ、初めてその本質を理解できる。」</i>",
+                        "Name": "Divine Maiden's Deliverance",
+                        "Desc": "Unleashes the power of the Talisman Spirit, allowing it to roam free in this plane, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br>The Talisman Spirit then creates a field that decreases the <color style='color:#99FFFF;'>Cryo RES</color> and Physical RES of opponents within it. It also deals periodic <color style='color:#99FFFF;'>Cryo DMG</color> to opponents within the field.<br><br><i>The way of the adepti is not defined only by the mysterious and fantastical. Only by observing the changes in the heavens and the earth, and understanding the laws of cause and effect in this realm, may its essence be understood.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shenhe_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "100.8%",
                                     "108.36%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "耐性ダウン",
+                                "Desc": "RES Decrease",
                                 "ParamLevelList": [
                                     "6.0%",
                                     "7.0%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続ダメージ",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "33.12%",
                                     "35.604%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "大洞弥羅尊法",
-                        "Desc": "<color style='color:#FFD780;'>神女遣霊真訣</color>の領域にいるフィールド上キャラクターの<color style='color:#99FFFF;'>氷元素ダメージ</color>+15%。",
+                        "Name": "Deific Embrace",
+                        "Desc": "An active character within the field created by <color style='color:#FFD780;'>Divine Maiden's Deliverance</color> gains 15% <color style='color:#99FFFF;'>Cryo DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Shenhe_05"
                     },
                     {
-                        "Name": "縛霊通真法印",
-                        "Desc": "申鶴が<color style='color:#FFD780;'>仰霊威召将役呪</color>を発動すると、周囲チーム全員に下記効果を与える。<br> · 一回押しの場合、元素スキルおよび元素爆発ダメージ+15%、継続時間10秒。<br> · 長押しの場合、通常攻撃、重撃、落下攻撃ダメージ+15%、継続時間15秒。",
+                        "Name": "Spirit Communion Seal",
+                        "Desc": "After Shenhe uses <color style='color:#FFD780;'>Spring Spirit Summoning</color>, she will grant all nearby party members the following effects:<br> ·  Press: Elemental Skill and Elemental Burst DMG increased by 15% for 10s.<br> ·  Hold: Normal, Charged, and Plunging Attack DMG increased by 15% for 15s.",
                         "Icon": "UI_Talent_S_Shenhe_06"
                     },
                     {
-                        "Name": "往来通暁",
-                        "Desc": "璃月で20時間かかる探索任務を完了した時、獲得する報酬+25%。",
+                        "Name": "Precise Comings and Goings",
+                        "Desc": "Gains 25% more rewards when dispatched on a Liyue Expedition for 20 hours.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "心斎",
-                        "Desc": "<color style='color:#FFD780;'>仰霊威召将役呪</color>の使用可能回数+1。",
+                        "Name": "Clarity of Heart",
+                        "Desc": "<color style='color:#FFD780;'>Spring Spirit Summoning</color> can be used 1 more time.",
                         "Icon": "UI_Talent_S_Shenhe_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "定蒙",
-                        "Desc": "<color style='color:#FFD780;'>神女遣霊真訣</color>の継続時間+6秒。領域内フィールド上キャラクターが与える<color style='color:#99FFFF;'>氷元素ダメージ</color>の会心ダメージ+15%。",
+                        "Name": "Centered Spirit",
+                        "Desc": "<color style='color:#FFD780;'>Divine Maiden's Deliverance</color> lasts for 6 seconds longer. Active characters within the skill's field deal 15% increased <color style='color:#99FFFF;'>Cryo</color> CRIT DMG.",
                         "Icon": "UI_Talent_S_Shenhe_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "潜虚",
-                        "Desc": "<color style='color:#FFD780;'>仰霊威召将役呪</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Seclusion",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spring Spirit Summoning</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shenhe_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "洞観",
-                        "Desc": "申鶴自身によって<color style='color:#FFD780;'>「氷翎」</color>効果を付与されたキャラクターが、「氷翎」のダメージアップ効果を発動すると、申鶴は「霜霄訣」を1層獲得する。<br>申鶴が<color style='color:#FFD780;'>仰霊威召将役呪</color>を発動した時、「霜霄訣」をすべて消費する。消費した層数1につき、その時発動した仰霊威召将役呪のダメージ+5%。この効果は最大50回まで重ね掛け可能、継続時間60秒。",
+                        "Name": "Insight",
+                        "Desc": "When characters under the effect of <color style='color:#FFD780;'>Icy Quill</color> applied by Shenhe trigger its DMG Bonus effects, Shenhe will gain a Skyfrost Mantra stack:<br> ·  When Shenhe uses <color style='color:#FFD780;'>Spring Spirit Summoning</color>, she will consume all stacks of Skyfrost Mantra, increasing the DMG of that Spring Spirit Summoning by 5% for each stack consumed.<br> ·  Max 50 stacks. Stacks last for 60s.",
                         "Icon": "UI_Talent_S_Shenhe_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "化神",
-                        "Desc": "<color style='color:#FFD780;'>神女遣霊真訣</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Divine Attainment",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Divine Maiden's Deliverance</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shenhe_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "忘玄",
-                        "Desc": "キャラクターが通常攻撃および重撃で<color style='color:#FFD780;'>「氷翎」</color>効果を発動した時、「氷翎」の発動回数が消費されなくなる。",
+                        "Name": "Mystical Abandon",
+                        "Desc": "When characters trigger <color style='color:#FFD780;'>Icy Quill</color>'s effects using Normal and Charged Attack DMG, it does not count toward the Trigger Quota.",
                         "Icon": "UI_Talent_S_Shenhe_04"
                     }
                 ]

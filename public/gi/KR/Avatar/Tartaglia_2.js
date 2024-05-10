@@ -4,526 +4,526 @@ var _AvatarFetterConfig_ = {
     "33": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "이미 우인단의 가장 높은 위치인 「집행관」이 되었지만, 타르탈리아의 외모는 아직 어린 티를 벗지 못한 청년처럼 보인다.<br>벨벳에 싸인 백은의 칼날처럼, 명랑하고 자신 있는 겉모습 뒤엔 극한까지 단련한 검객의 몸이 숨겨져 있다.<br>그는 우인단의 최연소 집행관이자 가장 위험한 집행관 중 하나이기도 하다.<br>그러나, 「타르탈리아」는 다른 동료들과는 잘 어울리지 못하는 모양이다.<br>가장 단순한 전사로서 그는 이 음모 가득한 집단과는 도무지 맞지 않아 보인다",
+                "Title": "Character Details",
+                "Content": "Despite holding one of the most senior positions in the Fatui as one of the Eleven Harbingers, Childe very much looks like the young adult that he still is.<br>He is a wolf in sheep's clothing, however, for under the cheerful and confident appearance lies a deadly swordsman.<br>He is the youngest among the Harbingers, but one of the most dangerous among their number.<br>That said, Childe doesn't seem to fit in well with the others.<br>As a fighter first and foremost, he is quite at odds with this organization of deceit and treachery.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "우인단 역사상 가장 어린 집행관인 타르탈리아는 속박받지 않고 자신이 원하는 대로 행동할 자격이 있다.<br>이런 그의 독단적인 성격은 우인단 내에서 환영을 받지 못할뿐더러 다른 집행관의 스타일과도 맞지 않는다. 하지만 제멋대로인 그 기세 아래에는 책임을 다하는 태도와 빈틈없는 신중함이 존재한다.<br>긍지가 강한 그는 한번 한 말은 반드시 지키는 남자다. 말도 안 되는 약속을 해도 절대 두말하지 않는다.<br>홀로 말을 타고 소굴 안 용의 후손을 모두 처리하거나, 험난한 비경 깊숙이 들어가 무사히 빠져나오고, 심지어 혼자서 한 대귀족의 영지를 뒤엎어 버리기도 한다.<br>그는 약속을 모두 지킬 뿐 아니라 그 결과도 항상 수술을 완성하듯 정교하고 완벽하다.<br>우인단 집행관의 선봉으로서 타르탈리아는 항상 스네즈나야의 적에게 취약한 오지에 나타나 분쟁이 터지기 직전에 출격한다",
+                "Title": "Character Story 1",
+                "Content": "As the youngest Harbinger in the history of the Fatui, Childe is hardly bound by convention, and plays by his own rules accordingly.<br>Though this lone wolf is not so well-received by his peers and is also at odds with their methods, his cavalier demeanor hides a responsible, watertight meticulousness.<br>He is a proud man of his word. Even if the promise he makes is absurd, he will never break it.<br>Be it exterminating all the dragons inside their lairs, venturing into a domain of extreme danger, or single-handedly overthrowing the territory of a nobleman...<br>He not only keeps his promises, but does so with finesse and surgical precision. As the Harbingers' vanguard, Childe always appears in the vulnerable underbellies of Snezhnaya's enemy states, striking as a conflict is about to erupt.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "스네즈나야의 수많은 전설 중에 타르탈리아가 이미 14살 때부터 전장에 발을 들여놓았다는 전설이 있다.<br>이상한 건, 그는 마치 태어날 때부터 무술의 대가인 것처럼 각종 살육의 기술에 정통하다는 것이다.<br>그러나 더 무서운 건 전투에 대한 「타르탈리아」의 열정이다——<br>위험한 전투는 그를 흥분시키고, 무시무시한 적은 그의 기쁨을 불러일으킨다.<br>「타르탈리아」의 거만하고 자부심 넘치는 태도는 천백 번이 넘는 전투에서의 단련과 경험에서 비롯됐다.<br>그러나 한편으론 그의 충동적인 본성이 불필요한 골칫거리를 불러올 것을 걱정해, 우인단의 다른 집행관들은 언제나 그를 스네즈나야에서 멀리 떨어진 곳으로 보내 불똥이 튀는 것을 방지한다.<br>그러나 왠지 모르게 이 남자는 영원히 모든 소동의 중심에 있을 것만 같다.<br>비범한 경력은 그를 더 돋보이게 했고, 다른 이들의 칭찬도 받게 했다.<br>눈에 띄는 걸 싫어하는 우인단의 다른 단원들과는 달리 타르탈리아는 자주 공연을 보러 가기도 하며, 심지어 동참하기도 한다",
+                "Title": "Character Story 2",
+                "Content": "Many myths in Snezhnaya say that Tartaglia has been on the battlefield since he was 14 years old.<br>Oddly enough, at that young age he already seemed to be a skilled slaughterer with mastery of many forms of martial arts.<br>But more terrifying than his skill in combat was his passion for it.<br>Perilous battles would only excite him, and terrifying foes would exhilarate him all the more.<br>Childe's arrogance and conceit are derived from honing himself across countless battles, and from unmatched combat experience.<br>On the other hand, because they fret about the way his quarrelsome personality tends to invite unwanted trouble, the other Harbingers constantly try to get him sent on missions to places as far from Snezhnaya as possible, so that they can avoid the fallout.<br>The man is incomprehensibly ever in the eye of the storm, and these unusual experiences have also made him quite the show-off who revels in the praise of others.<br>Unlike other members of the Harbingers, who prefer to keep a low profile, Tartaglia will often go to watch public performances — occasionally even becoming part of the show himself.",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "얼음낚시는 타르탈리아가 어렸을 때부터 지금까지 유지해온 취미 중 하나다.<br>그때 그는 아직 「타르탈리아」가 아닌 아버지가 가장 좋아하는 영웅 모험 이야기에서 비롯된 아약스라고 불렸다.<br>그는 아버지와 함께 얼어붙은 호수에 구멍을 뚫고 옆에 앉아 낚시를 했다.<br>이는 결코 쉬운 작업이 아니었으며, 어떤 때는 오전 시간을 전부 쏟아부어야 하기도 했다.<br>그러나 두꺼운 얼음층을 뚫든 물고기의 입질이 오기까지의 긴 기다림이든 아버지의 끝없는 이야기는 빠지지 않았다.<br>그건 아버지의 젊었을 적 모험 이야기이며 타르탈리아가 몰래 마음속으로 맹세한 미래이기도 했다.<br>그래서 타르탈리아는 매번 아버지의 이야기를 경청했다. 물고기를 기다리는 동안 자신이 이야기 속 주인공이라고 상상하며 이야기에 빠져들었다.<br>아약스, 혹은 훗날의 「타르탈리아」는 집을 떠난 후에도 여전히 얼음낚시를 즐긴다.<br>그때의 이야기들이 없어지자 낚시 또한 전사의 끈기를 연마하고 전투 방식에 대해 반성하는 수련 과정이 됐다.<br>무예 수련을 목적으로 하는 긴 명상의 끝에 물고기가 잡혔는지는 더 이상 중요하지 않다",
+                "Title": "Character Story 3",
+                "Content": "Ice fishing has been one of Tartaglia's hobbies since childhood.<br>In those days, he was known neither by the names Tartaglia nor \"Childe,\" as the Fatui call him, but as Ajax, named by his father after some hero's tale. He and his father would cut holes open upon frozen lakes before sitting beside them and tending to their fishing lines.<br>This was no easy task, and would sometimes take the entire morning.<br>But whether it was chiseling away at the thick ice or the long waits in between catches, he was always accompanied by his father's unending tales of adventure.<br>These were stories of his father's adventures from when he was young, and they became the future that Tartaglia secretly envisioned for himself.<br>So he would pay close attention, putting himself into the shoes of the protagonist of those tales, immersing himself fully in them even as they waited for a fish to bite.<br>Even after leaving home, Ajax, later to be known as \"Childe\" Tartaglia, would keep up that hobby of his.<br>No longer accompanied by the stories of bygone days, fishing instead became an opportunity to train — to hone his endurance, and reflect on combat techniques.<br>Such long periods of meditation to refine his skills swiftly relegated the question of a successful catch to irrelevance.",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캐릭터 스토리4",
-                "Content": "사람들이 생각하는 것과 다르게 타르탈리아의 전투 기술은 절대 타고난 것이 아니다.<br>그러나 그 중요한 경험을 타르탈리아는 절대 다른 사람에게 말하지 않는다.<br>14살 무렵, 평범하고 단조로운 일상에서 벗어나기 위해 소년은 작은 단검 하나와 빵 한 봉지만 챙겨 집을 나왔다.<br>그리고 치기 어린 소년은 눈이 쌓인 숲에서 길을 잃었다.<br>거대한 곰과 늑대 무리에 쫓기던 그는 발을 헛디뎌 바닥이 보이지 않을 정도로 깊고 어두운 틈으로 떨어졌다.<br>그곳에서 그는 한 오래된 세계의 무한한 가능성을 보았고 신비로운 검객 한 명을 만났다.<br>혹은 어둠의 나라가 야심에 가득 찬 소년을 알아차린 걸지도 모른다….<br>그건 우인단의 집행관이 된 「타르탈리아」 조차도 다시 알아낼 수 없는 어둠이었다.<br>3개월의 시간 동안 검객은 심연을 자유롭게 활보하는 법을 전부 소년에게 전수해주었다.<br>그리고 이 3개월 동안, 충동을 좋아하는 그의 본성에서 끝없는 투쟁을 불러일으키는 능력이 싹텄다.<br>아무도 이 3개월 동안 어둠 속에서 무슨 일이 있었는지 알지 못했고, 아약스도 훗날 이 경험에 대해선 입을 열지 않았다.<br>그러나 애간장을 태우던 어머니와 자매가 숲속에서 그를 발견했을 때 「세상의 시간」은 3일밖에 흐르지 않았었다.<br>녹이 슨 단검을 쥔 소년의 첫 번째 모험은 이렇게 끝이 났다.<br>이것이 소년의 마지막이자 무도가의 길의 시작이었다",
+                "Title": "Character Story 4",
+                "Content": "Unlike what the rest of the world may think, Tartaglia was not born with his exceptional skills in battle.<br>But he would never speak to anyone about that critical, fateful encounter of his...<br>When he was 14, he fled his monotonous life at home with nothing but a shortsword and a bag of bread in hand.<br>That 14-year-old boy got lost in the snowy forest.<br>Pursued by bears and wolf packs, he lost his footing and fell into a bottomless crack in the earth's surface.<br>There, he witnessed the endless possibilities of another ancient world. There, he would meet a mysterious swordswoman...<br>Or perhaps one should say that this dark realm had sensed the burning ambition in this boy's heart.<br>This darkness was something that the Harbinger Childe could never again delve into.<br>In those three months, the swordswoman taught Tartaglia how to pass through the Abyss unhindered, and more importantly, nurtured the ability to stir up endless havoc from within Ajax's trouble-mongering nature.<br>No one knew what happened within that darkness during those three months, nor would Ajax ever speak of this to anyone.<br>When his worried mother and sisters finally found him in that forest, only 3 days had passed in this world.<br>Thus did Ajax's first adventure end, with his now-rusty shortsword in hand.<br>This would mark the end of his youth and the beginning of his days as a warrior.",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캐릭터 스토리5",
-                "Content": "고향에 돌아온 소년은 180도 달라졌다.<br>그는 더 이상 겁내거나 망설이지 않고 방정맞고 자신감 넘치게 변했다.<br>마치 이 세계가 그를 중심으로 돌아가고, 전투가 그를 위해 존재하듯 말이다.<br>투쟁은 늘 변화를 가져오기 마련이다. 헤아릴 수 없는 변화는 마치 회전하는 만화경처럼 아약스를 끌어들였다.<br>아버지의 눈에 원래 천방지축이던 셋째가 더 완고하고 말썽을 피우게 돼 평화롭던 바닷가 마을에 수많은 분쟁을 불러일으켰다.<br>혹은 그는 투쟁의 중심이 되어 어딜 가든 싸움과 분쟁이 그림자처럼 따라다녔고 본인 또한 이를 즐겼다고 말하는 게 더 정확할 것이다.<br>마침내 목숨을 잃을 뻔한 난투극이 가까스로 수습된 뒤, 아버지는 어쩔 수 없이 사랑하는 아들을 우인단의 징병단에 넘기게 된다.<br>아버지는 우인단의 엄격한 군기가 사랑하는 아들의 성격을 고쳐주길 바랐으나 완전무장한 징병단이 머리에 피도 안 마른 꼬맹이에게 쫓겨 달아나는 모습을 보게 된다.<br>아버지는 이에 크게 실망했지만 우인단의 다섯 번째 집행관 「풀치넬라」는 이를 눈여겨보게 된다.<br>아약스의 전투력에 놀라고 전투의 소용돌이의 중심에 있는 걸 즐기는 듯한 그의 성격에 호기심을 갖게 된다….<br>「풀치넬라」는 처벌이라는 명목으로 아약스를 우인단에 입단시킨 뒤 제일 밑바닥에서부터 시작해 「얼음의 여왕」을 위해 싸울 것을 명한다.<br>그렇게 우인단의 전투 경력은 만족할 줄 모르던 소년의 정복욕을 채워주었고 점점 팽창하던 자아는 강력한 적을 이길 때의 쾌감으로 점점 채워지기 시작했다….<br>결국 아약스는 우인단의 「집행관」으로 발탁되어 「타르탈리아」라는 호칭을 얻고 스네즈나야에서 권세가 가장 강력한 사람 중 한 명이 된다.<br>타르탈리아가 되는 건 그의 최종 목표가 아니다. 세계를 정복하겠다는 그의 끝없는 야심에 비교하면 이건 이제 시작일 뿐이니까",
+                "Title": "Character Story 5",
+                "Content": "By the time he returned home, the young man was no longer the same.<br>He was no longer frightened and hesitant but had become frivolous and confident. He acted as if this world revolved around him, and as if battle existed for his sake.<br>Conflict often brings about change, and this capricious, incalculable change attracted Ajax like a revolving kaleidoscope.<br>In the eyes of his father, that third son that he had so worried about had changed for the worse, bringing much uncalled-for havoc to the seaside village of Morepesok.<br>Or perhaps it would be more accurate to say that Ajax had become a nexus of strife, for no matter where he went, fights and squabbles would follow — and he reveled in it.<br>Ultimately, after a huge brawl was pacified with some difficulty and with some near-fatal misses, his father had no choice but to hand his beloved son over for conscription into the Fatui.<br>He hoped that the strict military training of the Fatui could hone his son's temper, but wound up watching fully-armed troops getting the stuffing beaten out of them by a mere child.<br>This was a great disappointment to his father, but it also caught the attention of Pulcinella, the 5th Harbinger.<br>Shocked by Ajax's great strength and curious about how he invariably became the eye of a vortex of discord, Pulcinella inducted Ajax into the Fatui under the pretext of meting out punishment, ordering him to start from the bottom and take up the duty of serving the Tsaritsa.<br>His insatiable desire for conquest would thus be constantly satiated in fighting for the Fatui, and his ever-burgeoning ego would gorge upon the elation of vanquishing mighty foes...<br>Until at last, Ajax was chosen to be one of the Fatui Harbingers, donning the mantle of \"Childe\" Tartaglia and becoming one of the most powerful people in Snezhnaya.<br>But becoming Tartaglia was far from his end goal. To someone who sought to conquer the world, this was but a tiny step in his journey.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "타르탈리아의 가서",
-                "Content": "「사랑하는 동생아, 요즘 별일 없지? 아버지 두통은 좀 괜찮아지셨어?<br>나 대신 가족들에게 안부 인사 좀 전해줘.<br>리월항에서 추위로 인한 두통에 좋다는 약을 보냈어. 효과가 꽤 좋대. 아마도 며칠 뒤에 도착할 테니까 아버지 먹여드려. 그럼 며칠 동안은 아프다고 투덜대지 않을 거야.<br>물론 아버지 것 외에 너희들 선물도 보냈어.<br>편지에 리월에서 만든 연 두 개랑 딸랑이 하나, 이나즈마산 도자기 인형 두 개, 그리고 간식거리 한 상자도 같이 보냈다.<br>그리고 안톤에게 리월항 사람들은 골렘이 아닌 우리랑 같은 인간이라고 전해줘.<br>돌도 안 먹더라고, 진짜 재미없어.<br>토니아, 너무 서두르지 말고 집에서 얌전히 있어.<br>금방 집에 돌아갈 테니까. 내가 전에 말한 것처럼 리월의 일곱 별을 모두 따다 여왕 폐하에게 바치고 나면 바로 배 타고 돌아갈 거야. 난 한번 한 말은 반드시 지키잖아, 알지?<br>너의 충성스러운 기사가」",
+                "Title": "Tartaglia's Letters to Home",
+                "Content": "\"Dearest Sister, are you all keeping well at home? Has the old man's headache gotten any better?<br>Please send my regards to our parents and our siblings.<br>I've sent some wind chill medication over from Liyue Harbor. It's very effective, and will probably keep him from nagging for a while. It should reach you after a few days.<br>Apart from our father's affairs, I naturally haven't forgotten about gifts for you all.<br>This letter should come with two kites from Liyue, a rattle drum, two porcelain dolls from Inazuma, and a crate full of various snacks.<br>And please break it to Anthon that the residents of Liyue are just boring old ordinary humans, like us.<br>They're not made of stone, and they don't even eat stones.<br>Do not fret for my sake, Tonia, and refrain from making trouble for anyone at home. I will be home soon. When I have seized the seven stars of Liyue and laid them at the feet of Her Majesty the Tsaritsa, I will take the first ship home, just as I promised — and you know how I always keep my promises.<br>Yours faithfully, Your loyal knight.\"",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "사안",
-                "Content": "타르탈리아의 「사안」은 과거의 명예로운 훈장이자 현재 힘의 증명이다.<br>그는 아직도 자신이 사안을 받아 우인단 집행관이 되었던 그 날을 똑똑히 기억한다.<br>냉혹하고 엄숙한 신 「얼음의 여왕」 앞에서 우인단 최초의 집행관 「피에로」가 이 배지를 손수 달아주었다.<br>그건 무서운 마수를 토벌한 것에 대한 상이자 수많은 전투에 대한 기념이다.<br>하지만 이를 전사로서 당연히 얻어야 할 명예라고 여긴 타르탈리아는 별로 기뻐하지 않았다.<br>타인의 지적과 비방은 그에게 아무 의미 없기에 그는 새로운 「동료」들과의 미묘한 신경전 또한 귀찮아했다.<br>새로이 「타르탈리아」로 태어난 소년은 오로지 높이 앉아있는 여왕에 대한 경의만이 가득했다.<br>이는 그녀가 그에게 더 드넓은 전장을 개척해 주어 더 많은 전투를 부여한 것뿐만 아니라 그를 깔보는 듯한 그녀의 표정 때문이다——<br>냉혹하지만 군더더기 없고, 오만하지만 날카롭다.<br>그녀는 고귀한 얼음 신이자 진정한 전사다.<br>사안을 받은 「타르탈리아」는 이렇게 스네즈나야의 유일한 여왕에게 충성의 맹세를 하게 된다",
+                "Title": "Delusion",
+                "Content": "Tartaglia's Delusion is his old badge of honor and the proof of his strength.<br>He still remembers with perfect clarity the day when he received his Delusion and ascended to become a member of the Harbingers.<br>As he stood before the cold, stern Tsaritsa, The Jester, the very first of the Fatui, personally pinned this insignia onto him.<br>It was his reward for slaying many terrible beasts, and a memento of countless battles.<br>But it was not this that brought Tartaglia joy, for honor is the natural reward of the warrior.<br>Nor did he pay any mind to the odd looks his new \"colleagues\" gave him, for the opinions and bellyaches of others meant nothing to him.<br>The sight of the Tsaritsa on her lofty throne alone stirred the young man's heart with respect and admiration, not merely because she opened the way for him to find an abundance of looming battles, but also because of the way she looked upon him.<br>Her gaze was cold but pure, arrogant yet sharp.<br>She was not only the sacrosanct Cryo Archon but also a true warrior.<br>Thus did Childe, having received his Delusion, swear an oath of fealty to the one and only Tsaritsa of Snezhnaya.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "첫 만남…",
-                "Content": "난 우인단 집행관 서열 11위, 타르탈리아야. 그리고 너도——나처럼 분쟁을 달고다니는 사람 같네, 유쾌하군. 우린 마음이 잘 맞을 거 같은데? 그치?",
+                "Title": "Hello",
+                "Content": "I'm No. 11 of the Fatui Harbingers, codename Childe, but I also go by Tartaglia. And you... Hmm, you too like to cause quite the stir, don't you? Something tells me we're going to get along splendidly.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 느긋함",
-                "Content": "여기에 가만히 서 있는다고 상대가 찾아오진 않아",
+                "Title": "Chat: Idleness",
+                "Content": "You know, there are better ways to seek out our enemies than... well, standing here.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 비무",
-                "Content": "음——근처에 상대할 만한 강적은 없는 건가?",
+                "Title": "Chat: Test of Skills",
+                "Content": "This place is pretty dead... By which I mean, there's nothing to kill.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 우인단",
-                "Content": "다른 집행관들은 뭘 하고 있으려나? 뭐, 됐어. 어차피 또 이상한 「원대한 계획」이라도 짜고 있겠지",
+                "Title": "Chat: The Fatui",
+                "Content": "I wonder what the rest of the Harbingers are up to? Plotting and scheming on an ever-grander scale, no doubt.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 설국의 고향",
-                "Content": "내 고향에 있는 설원에서 이렇게 서 있었다면 벌써 얼어 죽었을 거야. 하하하",
+                "Title": "Chat: Snezhnaya",
+                "Content": "Where I'm from, if we didn't keep moving, we'd freeze to death. Literally.",
                 "Tips": []
             },
             {
-                "Title": "비가 그친 후…",
-                "Content": "물고기들은 빗물이 물 위로 떨어지는 소리에 놀라 달아나 버리지. 그래서 비가 그친 후엔 낚시하기 딱 좋아.",
+                "Title": "After the Rain",
+                "Content": "Ah, perfect weather for fishing! The sound of the rain scares them away, but once it stops, they're yours for the taking.",
                 "Tips": []
             },
             {
-                "Title": "눈이 올 때 · 이국",
-                "Content": "하하, 내 고향에도 눈이 내리고 있으려나?",
+                "Title": "When It Snows: Foreign Country",
+                "Content": "Haha, ahh... could it be snowing in Snezhnaya too?",
                 "Tips": []
             },
             {
-                "Title": "눈이 올 때 · 스네즈나야",
-                "Content": "이 얼마나 멋진 눈밭인가! 온 세상이 달빛처럼 깨끗해. 이런 무대에서 쏟아내는 피야말로 뜨겁다고 할 수 있지",
+                "Title": "When It Snows: Snezhnaya",
+                "Content": "The world looks glorious in the snow. Pure white, like the light of the moon. A perfect backdrop for bloodshed.",
                 "Tips": []
             },
             {
-                "Title": "바람이 불 때…",
-                "Content": "오! 바람에서 분쟁의 기운이 느껴지는군",
+                "Title": "When It's Windy",
+                "Content": "The wind is picking up. There is conflict in the air.",
                 "Tips": []
             },
             {
-                "Title": "강풍이 불 때 · 이국",
-                "Content": "기분 좋은 바람이야!",
+                "Title": "When the Wind Is Blowing: Foreign Country",
+                "Content": "Just look at that wind blow!",
                 "Tips": []
             },
             {
-                "Title": "강풍이 불 때 · 스네즈나야",
-                "Content": "온 몸을 뚫고 지나간 바람에 몸과 머리가 깨끗하게 씻겨진 기분이야. 상쾌하군",
+                "Title": "When the Wind Is Blowing: Snezhnaya",
+                "Content": "The wind permeates all, cleansing both mind and body. Excellent.",
                 "Tips": []
             },
             {
-                "Title": "아침 인사…",
-                "Content": "여어, 친구! 오늘 기운 넘쳐 보이네",
+                "Title": "Good Morning",
+                "Content": "Morning, comrade! You're raring to go today, I see.",
                 "Tips": []
             },
             {
-                "Title": "점심 인사…",
-                "Content": "상태도 좋아 보이는데, 나랑 한판 겨뤄볼래?",
+                "Title": "Good Afternoon",
+                "Content": "You look well. What's your secret? Care to exchange notes?",
                 "Tips": []
             },
             {
-                "Title": "저녁 인사…",
-                "Content": "푸하ㅡ잘 먹었다. 움직이면서 소화 좀 시켜야겠어",
+                "Title": "Good Evening",
+                "Content": "Whew, dinner was quite the feast. A spot of exercise is in order.",
                 "Tips": []
             },
             {
-                "Title": "굿나잇…",
-                "Content": "유쾌한 하루였어. 내일 또 보지, 친구",
+                "Title": "Good Night",
+                "Content": "Today was great. See you tomorrow, comrade!",
                 "Tips": []
             },
             {
-                "Title": "타르탈리아 자신에 대해…",
-                "Content": "전사라면 항상 도전 정신을 칼끝에 새겨야 해. 승패를 떠나 무엇과도 바꿀 수 없는 귀중한 경험이 될 테니까",
+                "Title": "About Tartaglia",
+                "Content": "A warrior must always be ready to face any challenge with his blade. The outcome of the battle is irrelevant — what matters is that you learn from the experience.",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 동료",
-                "Content": "너와 함께 다닌다는 게, 벌써 다른 집행관들 사이에서 퍼졌겠지. 그 녀석들의 표정을 빨리 보고 싶군, 하하하",
+                "Title": "About Us: Comrades",
+                "Content": "Ah, I'm sure the Harbingers must know of my dealings with you by now. Oh, I'd love to see the look on their faces... Hahaha...",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 병기",
-                "Content": "사실 활은 내가 가장 못 다루는 무기야. 그렇기에 더욱 마스터해야 하지",
+                "Title": "About Us: Weapons",
+                "Content": "I am the least adept with a bow. And that is precisely why I must master it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "우리에 대해 · 생존",
-                "Content": "신의 눈도 없는데 이 정도의 힘이라니, 기대되는걸… 자신의 한계에 도달해서 모든 걸 내려놓고 나와 승부를 겨루기 전까지 절대 쓰러지면 안 돼, 친구! 그전에 네가 쓰러진다면 용서하지 않겠어",
+                "Title": "About Us: Survival",
+                "Content": "You wield such powers without owning a Vision... I really am excited to see what you have in store for us... Let's see how far you can go. Just don't go dying on me before you lay it all on the line in our final battle! I won't allow it!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "우리에 대해 · 초대",
-                "Content": "친구, 우인단에 들어오지 않을래? 없던 말로 하지. 지금 너의 신분으로 함께 다니니, 다른 집행관들과 싸울 수 있는 정당한 이유가 생겼군. 이런 기회는 흔치 않아, 하하하",
+                "Title": "About Us: Invitation",
+                "Content": "Comrade, how would you like to join the Fatui? ...Actually, scrap that. With your capabilities, you and I could head-to-head with the Harbingers and win. Wouldn't want to miss an opportunity like that.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "난 강해질 수만 있다면, 「신의 눈」이든 「사안」이든, 심연 속에 몸을 감춘 죄인을 스승으로 삼든, 다 상관 없어…",
+                "Title": "About the Vision",
+                "Content": "If it makes me stronger, I'll take it. Vision? Great. Delusion? Don't mind if I do. Heretical teachings from the Abyss? Sign me up.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "끝없는 설원에서, 생명은 언제든 발자취조차 남기지 못하고, 뼛가루가 돼서 순백의 세상에 삼켜질 수 있어. 매일 보이지 않는 적과 싸우고 있는 것과 마찬가지지",
+                "Title": "Something to Share",
+                "Content": "The skeletal-white snowscape devours life without leaving any trace. It is the invisible enemy we fight against each day.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "일전에 세계의 심연에서 이름 모를 거대 마수를 마주친 적이 있어. 언젠간 골수마저 얼려버릴 정도로 강한 그 괴물을 갈기갈기 찢어버리고 말 거야. 그때가 되면, 나의 증인이 되어줘, 친구!",
+                "Title": "Interesting Things",
+                "Content": "I once ventured deep into the abyss and came face-to-face with an enormous beast. I don't know its name, all I know is the sight of it chilled me to the bone. But mark my words, one day I will march back in there and behead that beast, and you, comrade, will be my witness!",
                 "Tips": []
             },
             {
-                "Title": "스커크에 대해…",
-                "Content": "스승님을 뵙지 못한 게 벌써 몇 년째인지. 스승님은 나랑 겨룰 때 항상 한 손만 사용해. 다음번엔 적어도 양손 모두 사용하게 할 거야",
+                "Title": "About Skirk",
+                "Content": "It's been years since I last saw my master. I should hope that next we meet, I'll at least be able to force her to use both hands to beat me...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "종려에 대해 · 가늠",
-                "Content": "그 녀석은 속내가 아주 깊던데, 진짜 실력은 어떨지 궁금하군… 기대되는걸",
+                "Title": "About Zhongli: Pondering",
+                "Content": "There's far more to that man than meets the eye. As for the extent of his power... lots to look forward to, I think.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "종려에 대해 · 도전",
-                "Content": "종려 씨는 요즘 어때? 음… 잘 지낸다고? 「평범한 인간」의 생활을 잘 적응하고 있는 모양이네. 젠장… 날 속이다니, 시원하게 한바탕 싸워야 이 분함이 좀 사그라들겠군!<br>난… 그를 이길 수 없다고? 하하하…",
+                "Title": "About Zhongli: Challenge",
+                "Content": "Tell me, how has Mr. Zhongli been lately? Not bad, you say? Seems he's had no problem acclimating to \"mortal\" life. Hmph, he sure had me fooled. Such a fiasco mustn't be so easily forgiven! The only way to reconciliation is fierce combat! What do you mean I'm no match for him? Hahaha...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "「여왕」에 대해…",
-                "Content": "사실 여왕님은 무척 온유한 분이셔. 하지만 너무 온유하셔서 냉혹해질 수밖에 없었지. 평화를 꿈꾸기에, 이 세상에 선전포고를 하셨고, 세상을 적으로 삼았기에, 너와 내가 만날 수 있었던 거지",
+                "Title": "About Tsaritsa",
+                "Content": "Her Royal Highness the Tsaritsa is actually a gentle soul. Too gentle, in fact, and that's why she had to harden herself. Likewise, she declared war against the whole world only because she dreams of peace. And because she made an enemy of the world, I had the chance to become acquainted with you.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "바르카에 대해…",
-                "Content": "바르카? 페보니우스 기사단의 정점, 전설의 「북풍 기사」와의 대결은 상상만 해도 짜릿해. 이 세상에서 살아간다는 건 정말 아름다운 일이야",
+                "Title": "About Varka",
+                "Content": "Varka? Just the thought of one day going head-to-head with him in combat, the fabled Knight of Boreas himself, titan of the Knights of Favonius... It makes me buzz with excitement. It's a beautiful life we live in this world.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「피에로」에 대해…",
-                "Content": "그는 우인단 최초의 집행관이자 오늘날 집행관들의 리더야. 주로 중요한 자리에서만 모습을 드러내지. 그의 업적은… 솔직히 관심 없어. 내 충심은 오로지 여왕님을 위한 거니까",
+                "Title": "About The Jester",
+                "Content": "He was the first ever Fatui Harbinger, and today he is our leader. He only appears on important occasions. As for his accomplishments... To be honest, I don't really care. I owe my loyalty and devotion to the Tsaritsa, no one else.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「카피타노」에 대해…",
-                "Content": "난 전장에서 그의 모습을 본 적 있어. 정말 더할 나위 없이 강했지. 내 순위가 너무 뒤쪽이라 날 주의 깊게 보지는 않은 모양이야. 비록 지금은 무시당해도, 언젠가 꼭 내 실력을 보여주겠어",
+                "Title": "About The Captain",
+                "Content": "I've seen him in battle before, and oh what a sight it was. Perhaps I'm ranked too low for him to notice me right now. Well, he may not recognize my strengths yet, but one day, I'll show him what I'm made of.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「도토레」에 대해…",
-                "Content": "그는 다른 나이대의 자신의 일부를 사이보그로 만들어 각기 다른 임무를 맡겼다고 해. 내 동료들은 모두 정상이 아닌 것 같아. 생각해 봤는데, 만일 어느 날 내가 내 사이보그를 만난다면… 하, 둘 중 누가 살아남을 자격이 있는지 결판을 내야겠지",
+                "Title": "About The Doctor",
+                "Content": "I heard that he took segments of himself at different ages, made prostheses out of them, and assigned different tasks to each one. I know... all my comrades are a little weird. Well, come to think of it, if I met another version of myself... Hah, we'd have to fight then and there to decide which one of us gets to survive.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「콜롬비나」에 대해…",
-                "Content": "우인단 집행관 순위는 실력으로 정하는 건데, 어째서 그 여자아이가 「3위」인지 이해할 수 없어. 기회가 된다면 내 앞 순번 집행관들과 전부 붙어보고 싶은데, 그 애는 좀 꺼려진다랄까…. 어쨌든 너도 조심하는 게 좋을 거야",
+                "Title": "About Damselette",
+                "Content": "The Fatui Harbingers are ranked by strength, and I have no idea why that girl is No. 3. I'd test my skills with every Harbinger who ranks above me if I had the chance, but when it comes to her... something just doesn't feel right. Anyway, you should be careful around her.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「아를레키노」에 대해…",
-                "Content": "난 꿍꿍이가 있는 사람이 싫지 않아. 어쨌든 나도 더 많은 전투를 원해서 우인단의 일원이 됐으니까. 하지만 그 사람은 싫어. 배신으로 이익을 얻을 수 있다면 가차 없이 여왕님께 검을 휘두를 사람이거든. 그녀의 눈엔 광기뿐이야",
+                "Title": "About The Knave",
+                "Content": "Look, I've got nothing against people who have their own agendas — I myself joined the Fatui to get more experience in combat. But I don't like her at all. If she stood to benefit from betraying others, she'd turn against the Tsaritsa in a heartbeat. There isn't a sane bone in her body.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「풀치넬라」에 대해…",
-                "Content": "난 세상 물정을 잘 모르지만 그가 날 진심으로 돕고 싶어 한다는 것만은 알고 있어. 그는 마치 가족을 보듯이 날 보거든. 아, 말이 나와서 말인데, 토니아와 테우세르의 답신 중에, 그가 보낸 파이와 선물이 자주 언급되곤 해. 내가 잠시 겨울 나라를 떠난 동안, 약속대로 내 가족들을 챙겨준 모양이야",
+                "Title": "About The Rooster",
+                "Content": "I don't know what his motivations could be, but he seems genuine about wanting to help me. He treats me just like family. Oh, and speaking of family — Tonia and Teucer are always telling me about the pastries and other gifts he brings them when they write. So while I've been away from Snezhnaya, he's kept his promise to take care of my family.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「산드로네」에 대해…",
-                "Content": "연구만 하는 사람 같던데? 생각해 보니 그 기계들은 모두 그녀와 관련된 게 아닐까 싶네. 아무튼, 별로 만난 적도 없는데 날 죽일 듯이 노려보더라. 내가 뭘 그렇게 화나게 했는진 나도 잘 모르겠어",
+                "Title": "About Marionette",
+                "Content": "She always seems engrossed in her research. Hmm... I wonder if those machines have anything to do with her? Anyway, I've only met her a few times, but every time she looked like she wanted to murder me. I have no idea what I possibly could have done to annoy her, though.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「판탈로네」에 대해…",
-                "Content": "아, 머릿속에 「방대한 계획」으로 가득 찬 그 야심가 말이군. 그의 이론들은 단 하나도 이해되지 않던데 말이야. 암튼, 예비 자금만 잘 관리해 주면 됐어",
+                "Title": "About Regrator",
+                "Content": "Oh, now that guy has a head full of grandiose plans fueled by raw ambition. I don't understand a word he says once he starts talking about his theories... Eh, but as long as he keeps our cash reserves stocked up, I'm not complaining.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "「시뇨라」에 대해…",
-                "Content": "내가 그녀와 맞지 않는 건 너도 알고 있잖아. 이제 와서 그녀를 평가할 필요도 없겠지. 집행관은 자신의 목숨을 좌우할 수 없어…. 하지만 걱정 마, 나는 어떻게든 살아남을 거야",
+                "Title": "About The Fair Lady",
+                "Content": "I never got along with her, you know that. I guess there's not much more worth saying about her at this point. When you're a harbinger, you have to accept that death could come at any time... But don't worry about me. No matter what happens, I'll do whatever it takes to keep myself alive.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "「스카라무슈」에 대해…",
-                "Content": "그는 「신의 심장」을 가진 후로 우리와 연락이 끊겼어. 그래서 그 심장을 회수하는 작전이 있었던 거지. 난 여기저기 돌아다니는 것을 개의치 않거든. 어쩌면 어디선가 너와 우연히 만나게 될지도 모르고?",
+                "Title": "About The Balladeer",
+                "Content": "After he took the Gnosis, we lost all contact with him. Now comes the task of trying to hunt it down and get it back... I actually don't mind it — it means I get to travel all over. Wonder if I'll run into you somewhere along the way?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "타르탈리아에 대해 알기 · 첫 번째",
-                "Content": "기억해둬, 친구, 난 언젠가 이 세상을 정복할 사람이야!",
+                "Title": "More About Tartaglia: I",
+                "Content": "Remember, comrade, one day I will conquer the world!",
                 "Tips": []
             },
             {
-                "Title": "타르탈리아에 대해 알기 · 두 번째",
-                "Content": "결투의 상대가 신이든, 심연의 마수이든, 형체만 있다면 반드시 이길 수 있어. 하지만 집행관 중엔 권술과 음모 같은… 「보이지 않는 수단」에 집착하는 놈들도 있지. 난 그런 시시한 놈들과는 잘 안 맞아",
+                "Title": "More About Tartaglia: II",
+                "Content": "Face me in person, man to man, and I'll always have a chance of beating you. Same goes if you're a deity or a monster from the abyss. But the Harbingers? They are more enamored with their intangible methods, spending their days scheming and maneuvering. This is why we cannot get along.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "타르탈리아에 대해 알기 · 세 번째",
-                "Content": "이곳의 하늘과 고향의 하늘은 연결돼 있어. 고개를 들어 눈처럼 새하얀 달빛을 볼 때면 고향에 있는 사람들도 같은 달을 보고 있을 거라는 생각이 들어. 동생들은… 뛰어난 전사가 됐으려나?",
+                "Title": "More About Tartaglia: III",
+                "Content": "However far away my motherland may be, we all live under the same sky. That snow-white moon... My family must be able to see it too. I hope my siblings... *sigh* I hope that they have turned out to be formidable warriors as well.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "타르탈리아에 대해 알기 · 네 번째",
-                "Content": "친구, 절대 잊지 마. 싸움을 할 때 절대 「불타오른다」와 같은 바보 같은 말로 자신을 몰아붙이지 마. 불타고 난 뒤에 남는 건 결국 잿더미뿐이니까. 어떻게 해서든, 꼭 살아남아야 해",
+                "Title": "More About Tartaglia: IV",
+                "Content": "Comrade, a word of advice: Don't go yelling stupid things in the heat of battle. They might sound good in your head, but if you think about it, they make no sense at all. I'm talking about things like, \"I'm on fire!\" That's the last thing we want. Fire leaves behind nothing but ashes. And you must survive at all costs.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "타르탈리아에 대해 알기 · 다섯 번째",
-                "Content": "시간이 참 빠르군. 언젠가 너에게 세계를 정복하고 신의 왕좌를 짓밟는 모습을 보여주겠어. 그러니까 절대 그전에 쓰러지면 안 돼, 친구!",
+                "Title": "More About Tartaglia: V",
+                "Content": "Ah, how time flies. One day, you will see how I conquer the world and crush the thrones of gods beneath my heel. In the meantime... no dying, comrade! Keep yourself alive! Hahaha.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "타르탈리아의 취미…",
-                "Content": "얼음낚시와 전투는 같은 원리지. 중요한 건 인내와 결단이야. 그렇다면 이 원리를 인생의 모든 일에 적용시킬 수도 있겠군",
+                "Title": "Tartaglia's Hobbies",
+                "Content": "Ice fishing and combat follow the same principle. Patience and decisiveness are key. Though having said that... I suppose the same is true of everything in life.",
                 "Tips": []
             },
             {
-                "Title": "타르탈리아의 고민…",
-                "Content": "음? 고민거리라… 너와 동행할 땐 항상 강한 적들을 만나게 되니, 그런 시시한 일들을 생각할 겨를이 없어",
+                "Title": "Tartaglia's Troubles",
+                "Content": "My pet peeves? Hmm, well, to be honest, I'm far too busy journeying with you and slaying powerful enemies to dwell on such trifling matters.",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "이 세상은 훌륭한 요리와 통쾌한 전투로 가득하지. 살고 있다는 건 정말 아름다워",
+                "Title": "Favorite Food",
+                "Content": "There's plenty of delicious food to sink your teeth into in this world... and plenty of fights to sink your teeth into as well. Life is beautiful.",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "음식과 무기는 같아. 진정한 전사는 무기도, 음식도 가리지 않는 법. 너도 편식하면 안 돼",
+                "Title": "Least Favorite Food",
+                "Content": "Food is like weaponry. A true warrior never deliberates unduly over their choice of weapon, nor do they do so over the food they eat. Neither should you.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "맛있는 걸 먹으면 기분도 좋아지지. 어떻게 보답하면 좋을까?",
+                "Title": "Receiving a Gift: I",
+                "Content": "Eating delicious food really has a way of taking all your cares away. Now, how should I repay you?",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "요리 실력이 많이 늘었네. 설마 너도 계속 강해지고 있는 거야?",
+                "Title": "Receiving a Gift: II",
+                "Content": "Your cooking skills seem to have improved quite a lot. Does that mean you're getting stronger all the time, too?",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "생각지도 못한 맛이야. 좋아… 다시 시도해 볼게",
+                "Title": "Receiving a Gift: III",
+                "Content": "Um, I'll admit the taste surprises me a little. Hmm? Okay... I'll try one more bite.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "여어, 친구, 생일 축하해! 마음껏 패고 싶은 사람 있나? 있다면 얼마든지 말해!",
+                "Title": "Birthday",
+                "Content": "Happy birthday, comrade! Anyone you need knocked off their perch today? Let me know. I'll happily oblige...",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "오! 조금 강해진 것 같군. 누군가에게 시험해 봐야겠어…",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Hohoho, I feel like I've gotten stronger! Now, who shall I use as my guinea pig...",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "「전사의 힘은 동그란 원과 같아. 원이 클수록, 도전할 수 있는 상대가 많아지지」 이 말을 누가 했더라…",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "\"A warrior's strength is like a dome. The bigger the dome, the more opponents he can challenge inside it.\" Hmm, who was it that said this again?",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "좋아! 친구, 네 덕분에 「세계 정복」의 목표에 한층 가까워졌어. 여왕님도 내가 이 정도로 성장했을 거라곤 생각도 못 하실 거야",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Bravo, comrade! Thanks to your help, I am one step closer to my goal of conquering the world. I doubt even the Tsaritsa herself ever expected I would make it this far.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "친구, 너도 스스로를 단련해야 해! 안 그러면 내가 세계의 정점에 올랐을 때 목숨 걸고 싸울 수 있는 사람이 없잖아",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Comrade. Make sure you keep training too. Otherwise, who will be left to fight me to the death when the world lies defeated at my feet? Hahaha.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "간다!",
+                "Title": "Elemental Skill: I",
+                "Content": "You're mine!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "핫!",
+                "Title": "Elemental Skill: II",
+                "Content": "Ha!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "광란의 기세!",
+                "Title": "Elemental Skill: III",
+                "Content": "Tidal wave!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 네 번째",
-                "Content": "덤벼 봐!",
+                "Title": "Elemental Skill: IV",
+                "Content": "Bring it on!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 다섯 번째",
-                "Content": "이제부턴——",
+                "Title": "Elemental Skill: V",
+                "Content": "Who's next?",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 여섯 번째",
-                "Content": "후——",
+                "Title": "Elemental Skill: VI",
+                "Content": "Hah...",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "회심의 한발!",
+                "Title": "Elemental Burst: I",
+                "Content": "Riptide!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "도망칠 수 없을걸!",
+                "Title": "Elemental Burst: II",
+                "Content": "You can run, but you can't hide!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "허점을 놓치지 마!",
+                "Title": "Elemental Burst: III",
+                "Content": "Shouldn't let your guard down!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 네 번째",
-                "Content": "조금만 참아, 엄청 아플 거야",
+                "Title": "Elemental Burst: IV",
+                "Content": "Brace yourself, this is gonna hurt!",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 첫 번째",
-                "Content": "병귀신속",
+                "Title": "Sprint Start: I",
+                "Content": "No time to lose.",
                 "Tips": []
             },
             {
-                "Title": "바람의 날개 사용 · 첫 번째",
-                "Content": "훗, 느낌 좋군",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "I could get used to this.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "좋아! 보물을 더 찾으러 가볼까!",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Alright, now we're talkin'!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "끝내주는군!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Not bad... Not bad at all!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "몸이 근질근질한데!",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Now I just need to get my hands on the rest!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "하! 좀 하는군",
+                "Title": "Low HP: I",
+                "Content": "Heh, this is getting interesting.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "제법인데!",
+                "Title": "Low HP: II",
+                "Content": "You're pretty good!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "생사를 오가는 건, 내 전문이지",
+                "Title": "Low HP: III",
+                "Content": "Death looms. My time to shine!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "너희, 요즘 훈련이 부족한 거 아냐?",
+                "Title": "Ally at Low HP: I",
+                "Content": "What's the matter, out of practice?",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "비켜! 여긴 내가 맡지!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Step aside, it's my turn!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "이럴 수가… 다 잡은 물고기였는데…",
+                "Title": "Fallen: I",
+                "Content": "How... I had only just...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "실수했군…",
+                "Title": "Fallen: II",
+                "Content": "Drat!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "제법… 하는군…",
+                "Title": "Fallen: III",
+                "Content": "I'm... quite impressed...",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "쳇! 방심했군",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Amateur mistake.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "하, 강적은 어딨지?",
+                "Title": "Joining Party: I",
+                "Content": "Need to end a few enemies?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "눈 크게 뜨고 보라고!",
+                "Title": "Joining Party: II",
+                "Content": "Keep your eyes wide open!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "드디어 내 차롄가!",
+                "Title": "Joining Party: III",
+                "Content": "C'mon, don't keep me waiting!",
                 "Tips": []
             }
         ]
@@ -535,8 +535,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "영광의 칼날",
-                "Desc": "타르탈리아의 코스튬. 우인단 11번째 집행관의 신분을 나타내는 영광스러운 복장이다",
+                "Name": "Blades of Glory",
+                "Desc": "Tartaglia's outfit. Illustrious attire that signifies Childe's position as the eleventh Fatui Harbinger.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -544,9 +544,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108175,
             "JD": 108051,
-            "Name": "<b>낚시의 극치</b>",
-            "Eff": "파티 내 모든 캐릭터의 방어력이 282pt 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "타르탈리아의 특제 요리. 피바다를 표류하는 야수가 죽기 직전에 울부짖는 것 같이 끔찍하다…그러나 타르탈리아는 웃으며 바다에서 건진 전리품에 고향 특산품을 곁들였을 뿐이라고 설명한다",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' DEF by 282 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Tartaglia's specialty. It looks like a trapped beast floundering in an ocean of blood, its death throes an inaudible scream... But Tartaglia smiles and explains that this is something he fished out of the sea, with some products from his homeland on the side.",
             "Recipe": {
                 "100073": 4,
                 "100056": 1,
@@ -554,8 +554,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>타르탈리아·마왕 무장</b>",
-            "Desc": "명함 스킨.<br>변화무쌍한 무예를 바탕으로 마음껏 대지를 질주하던 그의 표시. 그러나 「마왕」이라 불리는 무예는 그가 창시한 것이 아니라, 우주의 어둠에 기거하던 그 고고한 소녀에게 전수받은 것이다…",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>This bears all the marks of that fellow who gallivants as he pleases across the continent with his ever-changing combat styles. Yet, his \"Foul Legacy\" was not originally his. Rather, it was taught to him by that solitary girl who dwelt in the darkest corners of the universe.",
             "Pic": "UI_NameCardPic_Tartaglia_P"
         }
     }

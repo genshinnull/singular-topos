@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "강공격이 적에게 명중 후 6초 동안 캐릭터의 원소 마스터리가 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> pt 증가한다. 최대 중첩수: 2스택. 해당 효과는 0.5초마다 최대 1회 발동된다"
+                    " "
                 ]
             }
         }

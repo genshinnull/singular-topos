@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "По волнам",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Комбо-атака, на которую непрерывно тратится выносливость.<br>После комбо-атаки проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех противников на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Oceanborne",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "71.122%",
                                     "76.911%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "70.864%",
                                     "76.632%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "88.322%",
                                     "95.511%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "86.516%",
                                     "93.558%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "112.144%",
                                     "121.272%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "56.244%",
                                     "60.822%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "101.824%",
                                     "110.112%",
@@ -162,47 +162,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -244,34 +244,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Призыв волны",
-                        "Desc": "Обидчик десять раз пожалеет о том, что связался с Бэй Доу и её командой.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Накапливая силу молнии, Бэй Доу яростно поднимает свой меч, нанося <color style='color:#FFACFF;'>Электро урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Бэй Доу поднимает свой меч в качестве щита. Количество поглощаемого урона зависит от макс. HP Бэй Доу.<br>После окончания или прерывания навыка взмахивает мечом, высвобождая накопленную в нём энергию, и наносит <color style='color:#FFACFF;'>Электро урон</color>.<br>Урон увеличивается в зависимости от количества полученных во время навыка ударов. Два полученных удара дают максимальный бонус урона.<br>Щит Бэй Доу обладает следующими свойствами:<br> ·  <color style='color:#FFACFF;'>Электро урон</color> поглощается с эффективностью 250%.<br> ·  В момент активации накладывает на Бэй Доу <color style='color:#FFACFF;'>эффект Электро</color>.<br><br><i>Покорите танцующие волны и сверкающие молнии безбрежных морей!</i>",
+                        "Name": "Tidecaller",
+                        "Desc": "Nothing to worry about. Should anyone raise a hand against her or her men, she will avenge it ten-fold with sword and thunder.<br><br><color style='color:#FFD780;'>Press</color><br>Accumulating the power of lightning, Beidou swings her blade forward fiercely, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Lifts her weapon up as a shield. Max DMG absorbed scales off Beidou's Max HP.<br>Attacks using the energy stored within the greatsword upon release or once this ability's duration expires, dealing <color style='color:#FFACFF;'>Electro DMG</color>. DMG dealt scales with the number of times Beidou is attacked in the skill's duration. The greatest DMG Bonus will be attained once this effect is triggered twice.<br>The shield possesses the following properties:<br> · Has 250% <color style='color:#FFACFF;'>Electro DMG</color> Absorption Efficiency.<br> · Applies the <color style='color:#FFACFF;'>Electro element</color> to Beidou upon activation.<br><br><i>Conquer the high seas! Pursue the waves and chase the storm!</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Beidou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Поглощение урона",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "14.4% от макс. HP + 1386.3678",
-                                    "15.48% от макс. HP + 1525.02393",
-                                    "16.56% от макс. HP + 1675.23462",
-                                    "18.0% от макс. HP + 1837.0",
-                                    "19.08% от макс. HP + 2010.32007",
-                                    "20.16% от макс. HP + 2195.19482",
-                                    "21.6% от макс. HP + 2391.62427",
-                                    "23.04% от макс. HP + 2599.6084",
-                                    "24.48% от макс. HP + 2819.14697",
-                                    "25.92% от макс. HP + 3050.24048",
-                                    "27.36% от макс. HP + 3292.88867",
-                                    "28.8% от макс. HP + 3547.09131",
-                                    "30.6% от макс. HP + 3812.84888",
-                                    "32.4% от макс. HP + 4090.16089",
-                                    "34.2% от макс. HP + 4379.02783"
+                                    "14.4% Max HP+1386.3678",
+                                    "15.48% Max HP+1525.02393",
+                                    "16.56% Max HP+1675.23462",
+                                    "18.0% Max HP+1837.0",
+                                    "19.08% Max HP+2010.32007",
+                                    "20.16% Max HP+2195.19482",
+                                    "21.6% Max HP+2391.62427",
+                                    "23.04% Max HP+2599.6084",
+                                    "24.48% Max HP+2819.14697",
+                                    "25.92% Max HP+3050.24048",
+                                    "27.36% Max HP+3292.88867",
+                                    "28.8% Max HP+3547.09131",
+                                    "30.6% Max HP+3812.84888",
+                                    "32.4% Max HP+4090.16089",
+                                    "34.2% Max HP+4379.02783"
                                 ]
                             },
                             {
-                                "Desc": "Базовый урон",
+                                "Desc": "Base DMG",
                                 "ParamLevelList": [
                                     "121.6%",
                                     "130.72%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Увеличение урона",
+                                "Desc": "DMG Bonus on Hit Taken",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -311,36 +311,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек.",
-                                    "7.5 сек."
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Крушитель бури",
-                        "Desc": "Воспоминания о битве с великим чудовищем Хай Шанем помогают Бэй Доу создать вокруг себя громовой щит, нанося при этом <color style='color:#FFACFF;'>Электро урон</color> окружающим противникам.<br><br><color style='color:#FFD780;'>Громовой щит:</color><br> ·  Попадания обычной и заряженной атакой запускают цепную молнию, которая прыгает с одного противника на другого и наносит им <color style='color:#FFACFF;'>Электро урон</color>;<br> ·  Повышает устойчивость персонажа к прерыванию атак и уменьшает получаемый им урон;<br> ·  Запускает не более одной цепной молнии в секунду.<br><br><i>Сила молнии помогла победить ужасного Хай Шаня.</i>",
+                        "Name": "Stormbreaker",
+                        "Desc": "Recalling her slaying of the great beast Haishan, Beidou calls upon that monstrous strength and the lightning to create a Thunderbeast's Targe around herself, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents.<br><br><color style='color:#FFD780;'>Thunderbeast's Targe</color><br> · When Normal and Charged Attacks hit, they create a lightning discharge that can jump between opponents, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Increases the character's resistance to interruption, and decreases DMG taken.<br><br>A maximum of 1 lightning discharge can be triggered per second.<br><br><i>With a peal of thunder, Haishan is slain.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Beidou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "121.6%",
                                     "130.72%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон цепной молнии",
+                                "Desc": "Lightning DMG",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Понижение урона",
+                                "Desc": "DMG Reduction",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "21.0%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Возмездие",
-                        "Desc": "Идеальная контратака навыком <color style='color:#FFD780;'>Призыв волны</color> даёт максимальный бонус урона.",
+                        "Name": "Retribution",
+                        "Desc": "Counterattacking with <color style='color:#FFD780;'>Tidecaller</color> at the precise moment when the character is hit grants the maximum DMG Bonus.",
                         "Icon": "UI_Talent_S_Beidou_05"
                     },
                     {
-                        "Name": "Гром и молния",
-                        "Desc": "В течение 10 сек. после идеального парирования навыком <color style='color:#FFD780;'>Призыв волны</color>, Бэй Доу получает следующие эффекты:<br> ·  Увеличивается урон обычной и заряженной атаки на 15%, а также скорость атаки на 15%;<br> · Значительно уменьшается время, необходимое для активации заряженной атаки.",
+                        "Name": "Lightning Storm",
+                        "Desc": "Gain the following effects for 10s after unleashing <color style='color:#FFD780;'>Tidecaller</color> with its maximum DMG Bonus: <br> · DMG dealt by Normal and Charged Attacks is increased by 15%. ATK SPD of Normal and Charged Attacks is increased by 15%.<br> · Greatly reduced delay before unleashing Charged Attacks.",
                         "Icon": "UI_Talent_S_Beidou_06"
                     },
                     {
-                        "Name": "Покоритель волн",
-                        "Desc": "Уменьшает потребление выносливости собственных персонажей во время плавания на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Conqueror of Tides",
+                        "Desc": "Decreases swimming Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Swim"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Хищник морей",
-                        "Desc": "При использовании таланта <color style='color:#FFD780;'>Крушитель бури</color>:<br>Создаёт щит, который в течение 15 сек. поглощает урон, равный 16% от макс. HP Бэй Доу.<br><color style='color:#FFACFF;'>Электро урон</color> поглощается с эффективностью 250%.",
+                        "Name": "Sea Beast's Scourge",
+                        "Desc": "When <color style='color:#FFD780;'>Stormbreaker</color> is used:<br>Creates a shield that absorbs up to 16% of Beidou's Max HP for 15s.<br>This shield absorbs <color style='color:#FFACFF;'>Electro DMG</color> 250% more effectively.",
                         "Icon": "UI_Talent_S_Beidou_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Гроза морей",
-                        "Desc": "Цепная молния навыка <color style='color:#FFD780;'>Крушитель бури</color> может перепрыгнуть на двух дополнительных противников.",
+                        "Name": "Upon the Turbulent Sea, the Thunder Arises",
+                        "Desc": "<color style='color:#FFD780;'>Stormbreaker</color>'s arc lightning can jump to 2 additional targets.",
                         "Icon": "UI_Talent_S_Beidou_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Призыв бури",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Призыв волны</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Summoner of Storm",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Tidecaller</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Beidou_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Оглушающая месть",
-                        "Desc": "После полученного удара обычные атаки Бэй Доу наносят дополнительные 20% <color style='color:#FFACFF;'>Электро урона</color> в течение 10 сек.",
+                        "Name": "Stunning Revenge",
+                        "Desc": "Upon being attacked, Beidou's Normal Attacks gain an additional instance of 20% <color style='color:#FFACFF;'>Electro DMG</color> for 10s.",
                         "Icon": "UI_Talent_S_Beidou_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Алые паруса на горизонте",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Крушитель бури</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Crimson Tidewalker",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stormbreaker</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Beidou_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Погибель порока",
-                        "Desc": "На время действия навыка <color style='color:#FFD780;'>Крушитель бури</color> <color style='color:#FFACFF;'>Электро сопротивление</color> окружающих противников понижается на 15%.",
+                        "Name": "Bane of Evil",
+                        "Desc": "During the duration of <color style='color:#FFD780;'>Stormbreaker</color>, the <color style='color:#FFACFF;'>Electro RES</color> of surrounding opponents is decreased by 15%.",
                         "Icon": "UI_Talent_S_Beidou_04"
                     }
                 ]

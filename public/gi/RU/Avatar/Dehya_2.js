@@ -4,453 +4,453 @@ var _AvatarFetterConfig_ = {
     "79": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Словом «Пустынники» обозначают не какую-то определённую группу людей, а вообще всех наёмников, которые были рождены в пустыне и теперь зарабатывают на жизнь физической силой и боевыми навыками. Наёмник - крошечная песчинка в огромном мире пустыни. Чтобы выжить, им приходится объединяться в отряды и вольные группы. Пустынников так много, что большинство из них обречено на забвение, и лишь лучшие среди лучших, как Дэхья, оставят след в людской памяти. Дэхья - дерзкая и свирепая Дэхья, силой подобная львице, Дэхья по прозвищу Пламенная Грива, которое в полной мере отражает пылкость её натуры. Если вам нужен телохранитель, советуем обратить внимание на Дэхью. Заплатить за её услуги придётся недёшево, но поверьте, оно того стоит. Дэхья куда предусмотрительней и надёжней пройдох, что расхваливают свои умения на улицах Караван-рибата, или новичков, которым нечем больше похвастать, кроме как грубой силой. Впрочем, довольно разговоров, если хотите нанять Дэхью, вам стоит поторопиться. Желающие поработать с ней выстраиваются в очередь, если не успеете - пеняйте на себя.",
+                "Title": "Character Details",
+                "Content": "The term \"Eremites\" does not reference a specific group or organization, but all those who are born of the desert and ply a trade using their martial prowess, operating as mercenaries.<br>Frail is humanity in such a desolate profession. To survive, those who walk the path of a mercenary will naturally come together, forming loose bands of mercenaries.<br>Though the Eremites are many, few among them will be remembered as legends, with most bound to be as evanescent as sand in the wind. Yet there are exceptions who, like Dehya, may linger in the annals of history.<br>The \"Flame-Mane\" Dehya is fierce and brave, the lion her moniker invokes an analogy for her might. The nickname itself, meanwhile, denotes her passionate nature.<br>Should you be planning to hire a mercenary to serve as a bodyguard, Dehya stands as a prime choice. Procuring her service runs an expensive premium, but her abilities make that a worthy expenditure indeed.<br>Compared to those overconfident fools hawking their talents as hired blades on the street and novices capable of little more than brute force, Dehya is a conscientious professional.<br>With all this said, those who wish to procure her services should make haste, for there is a long line of other potential clients that have need of the Flame-Mane, and the opportunity, just as grains in the desert, will slip away before long.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Все жители пустыни, и Дэхья - не исключение, с раннего детства учатся понимать пески. В краю безбрежного синего неба и золотых барханов, что тянутся до самого горизонта, каждую секунду чувствуешь, как ты мал и ничтожен. И даже местные жители, давно привыкшие к пейзажу пустыни, временами трепещут перед мощью суровой природы и склоняются, чтобы поцеловать песок под ногами. Люди слабые испытывают страх перед пустыней, и только сильные духом готовы смело дрейфовать по волнам этого золотого океана. Наёмники - самые отважные представители пустынного народа. Они сроднились с суровыми условиями пустыни и не желают себе другой доли. Их жизнь нельзя назвать лёгкой, поэтому наёмники так ценят заботу друг о друге, и связь между товарищами по отряду крепостью не уступает кровным узам. В детстве семьёй Дэхьи был отец и ребята из его отряда. Когда она выросла, её новой семьёй стал отряд Пламенные звери. Боевые товарищи, которые вместе прошли через множество передряг, начинают понимать друг друга без слов, им хватает короткого взгляда или кивка, чтобы прочесть мысли друг друга. Дэхье пришлось на какое-то время покинуть пустыню, чтобы выполнить поручение в тропическом лесу, и там она часто скучала по ночным посиделкам с песнями вокруг костра. Куда бы её ни забросила судьба, Дэхья навсегда останется дочерью песков.",
+                "Title": "Character Story 1",
+                "Content": "All desertfolk, including Dehya, learn to master and comprehend the sands.<br>Here, where the blue of the sky is boundless, where the gold-paved waves of the sands bleed into the cleft of the horizon, it is easy to feel how small one truly is.<br>Even those familiar with the sights and scenes of the desert can be intermittently shaken by the forces wielded by nature, and find themselves yearning to profess their supplication upon the sands where they were born.<br>The feeble and meek fear this land, and only those strong of spirit can find themselves drifting free upon this golden ocean.<br>Amongst the desertfolk, the bravest, most inured to the cruelties of their existence amidst the flowing sands are the mercenaries — The Eremites.<br>Such a life is one with little comfort or ease, so what a mercenary truly desires are those who can support them, with such covenant-kin being the equal of blood relatives.<br>In her youth, Dehya's family consisted of her father and his mercenaries.<br>As she grew to independence, her new family was the \"Blazing Beasts,\" fellow mercenaries she could trust and count on.<br>After battling together for a time, a tacit understanding forms between individuals, with entire thoughts conveyed with but a movement, a gaze.<br>Later, as she temporarily bid the desert farewell to commit to a commission in the rainforest, she often found herself reminiscing about the moments she spent with her companions, singing by the fireside.<br>She can rise as high as the sky or stray as far as the sea, but Dehya was and will always be a daughter of the sands.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Если не вдаваться в индивидуальные различия, обычно считается, что женщины уступают мужчинам в физической силе. Дэхья от природы - совсем не силачка. Тем не менее она пользуется огромным уважением среди наёмников, и на то есть свои причины. Во-первых, пусть Дэхью нельзя назвать самой сильной среди Пустынников, с её мощью приходится считаться. Если не верите, попробуйте подержать двуручный меч Дэхьи. Чтобы ловко управляться с таким тяжёлым оружием, нужна немалая сила. Во-вторых, за плечами у Дэхьи богатый боевой опыт. Все знают, что тяжёлое оружие вынуждает своего обладателя жертвовать скоростью и манёвренностью. Если промахнёшься, а противник окажется достаточно ловок, тяжёлый меч из боевого преимущества превратится в недостаток. В такие моменты одержать победу над врагом Дэхье помогает тактика и проницательность. Иногда она вовсе бросает меч и пускает в ход свои кулаки. Порой Дэхья готова пожертвовать оружием, чтобы выиграть время и захватить инициативу. А дальше она действует уже в зависимости от условий, сложившихся на поле битвы. Кроме искусства ведения боя, Дэхья владеет множеством навыков выживания в пустыне. Чаще всего заказчики обращаются к наёмникам, когда им нужен телохранитель, который в случае чего мог бы защитить своего нанимателя от разбойников, диких зверей и помог спрятаться от песчаной бури. Бывает, что наёмники работают проводниками, помогают торговым караванам, искателям приключений и учёным найти путь через пустыню. Дэхья знает, как справиться с полчищем потревоженных скорпионов, как оторваться от стаи стервятников, как поговорить с разбойниками, которые пытаются ограбить караван, чтобы избежать столкновения. Заказчику важнее всего, чтобы наёмник умел подстраиваться под обстоятельства и решать конкретные задачи. Если хочешь заработать хорошую репутацию среди нанимателей, одних кулаков мало. В пустыне способность одолеть сотню и даже тысячу врагов ещё не делает тебя лучшим из лучших. В любой момент может разыграться песчаная буря, и все самые отважные воины окажутся погребены под толщей песка. По-настоящему умные наёмники знают, когда сражаться, а когда отступать. А лучший стратег - тот, кто достиг своей цели и сумел выйти из боя целым и невредимым.",
+                "Title": "Character Story 2",
+                "Content": "Before one makes any individual comparisons, broadly speaking, females are slightly edged out by males in raw physicality.<br>Dehya, likewise, was not born with immense might. Even so, the other mercenaries have a great many reasons to hold her in high regard.<br>Firstly, though she is not the strongest in her profession, she has force enough all the same.<br>Should one doubt this, they merely need to test the weight of her blade. To make such a greatsword dance and flow without sufficient strength would be impossible otherwise.<br>Secondly, she has tremendous combat instincts. It is known that the greatsword, Dehya's weapon of choice, demands a trade-off between force and speed. Should such a weapon fail to achieve a decisive first strike against a sufficiently mobile foe, it will prove more burden than a boon for the wielder. In moments like these, Dehya uses her superior insight and technique to overcome the opposition.<br>Sometimes, she will cast her weapon aside, eschewing the edge of a sword for the weight behind her fists. She will even hurl her weapon at foes without warning to buy a fleeting opportunity. How any such moment plays out all depends on the actual conditions presented by each battle.<br>Aside being good in a fight, she also knows plenty about surviving in the desert.<br>The commissions that the Eremites most often take will have them serving as bodyguards against raiders without outside support, herding away dangerous creatures, and assisting their clients in avoiding dreaded weather conditions.<br>Sometimes, they even find assignments that have them acting as guides, helping caravans, adventurers, and researchers reach their desired destinations.<br>Dehya knows how to deal with startled scorpion swarms, how to circle around vultures to avoid getting entangled with those nimble annoyances, and how to negotiate and minimize danger when faced with robbers.<br>Clients like it when matters are handled thoroughly and practically. To earn true praise from their employers, mercenaries must offer more than just brute capacity for violence.<br>Indeed, the ability to overcome one hundred or even a thousand foes has its limits, for when sandstorms scour the earth and sky, even the mightiest warrior will be buried beneath its shroud.<br>A wise mercenary knows when to retreat, and how to preserve themselves even while meeting their objectives, for doing so exemplifies the true heights of strategy.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "Дэхья постепенно заработала себе авторитет среди Пустынников, товарищи по отряду очень ею гордились, и однажды во время общего сборища самые весёлые ребята предложили выбрать Дэхье звучное прозвище. Все решили, что теперь, одержав очередную победу, Дэхья будет называться новым прозвищем, поэтому нужно придумать такое, чтобы мурашки бежали по коже. Самые молодые ребята старались изо всех сил, наперебой предлагали разные варианты: «кровавая», «ужасная» - услышав такое прозвище, все потенциальные наниматели бросились бы наутёк. Но Дэхья - не какой-то желторотый новичок, она знала, что на прозвище не стоит возлагать лишних надежд. Правда, если отряду хочется развлечься, выбирая ей прозвище, почему бы и нет. Слушая разные нелепые варианты, которые предлагали товарищи, она не могла удержаться от смеха. Атмосфера была в точности такой же, как в детстве, когда отец рассказывал свои истории. Он часто просил ребят из отряда разыграть истории по ролям, тогда они с хохотом и подначками изображали драку двух братьев или спасение красавицы благородным рыцарем. Просто так, чтобы разбавить весельем тихую ночь в пустыне. Ну вот, было так весело, а она опять вспомнила этого старого болвана. Дэхья расстроилась, но старалась не подавать вида. Той ночью ей предложили множество смехотворных и абсурдных прозвищ вроде «Повелительница песков» или «Кровавый меч», и она отвергала их одно за другим. Что ж, повеселились и хватит. В конце концов, прозвище - всего лишь набор звуков, а настоящие наёмники зарабатывают себе авторитет делами, а не словами. Но тут заговорил один старый наёмник из отряда. Сначала он сказал, что все предложенные прозвища никуда не годятся, а потом спросил: «Вы знаете Легенду о льве?» Дэхья, конечно, знала. В детстве отец рассказывал ей уйму старых сказок и легенд. Она хотела забыть всё, что связано с отцом, но память не так легко уничтожить. И пока она блуждала по извилистым тропинкам своего прошлого, товарищи придумали ей звучное прозвище: «Пламенная Грива». Она ненавидела человека, который впервые рассказал ей Легенду о льве, и отказ готов был сорваться с её губ. Но Дэхья вдруг поняла, что это будет слишком мелочно по отношению к товарищам. Неужели она должна избегать всего, что связано с отцом, только потому, что хочет его забыть? Конечно, нет. И вообще, когда-то те истории подарили Дэхье настоящее тепло, они познакомили её с миром, открыли ей глаза. И это было по-настоящему. Так что пусть будет «Пламенная Грива», почему бы и нет. Не самое плохое прозвище.",
+                "Title": "Character Story 3",
+                "Content": "As Dehya's reputation gradually grew amongst the Eremites, those of her band grew proud of the fame she was earning and, during a day when everyone happened to be present, the rowdiest of her companions stated their desire to grant her a nickname worth remembering.<br>Everyone agreed that they would announce Dehya with the new nickname whenever she won future battles, so it needed to be something spectacular — capable of spreading goosebumps through people like a skin-raising plague.<br>The youngest members gave their all trying to come up with something. They chittered and clamored, trying to give Dehya a vicious moniker capable of instilling debilitating terror in potential clients, usually beginning with \"bloody\" or \"terror.\"<br>Dehya was not such an amateur as to think that a title alone might encapsulate the entirety of what others felt about her. But still, as if everyone wanted to kill some time on this matter, she didn't mind.<br>As she listened to bad suggestion after terrible suggestion, she couldn't help but guffaw with laughter. The atmosphere reminded her of moments from her childhood when her father gathered his compatriots to put on plays for her, detailing chivalrous heroes defending the helpless or messy brawls between siblings to amuse everyone. There was no specific point to it, except to bring some cheer while surviving in the vast emptiness under the desert's midnight sky.<br>And just as the chatting was starting to put her in a good mood, that old ne'er-do-well's shadow slid back into her mind. Though admittedly disgruntled, Dehya did her best to keep the curl of her lips imperceptible.<br>That night, Dehya rejected several laughable names, such as the \"Sovereign of the Sands\" and \"The Crimson Edge.\" She thought it was time to let the farce come to a close. It was just a name after all, and true mercenaries did not let such things affect their business much.<br>Just then, an aged mercenary interrupted the discussion. At first, he snorted disdainfully at the stupidity of those around him. Then, he asked a question: \"The Legend of the Lion. This story ring a bell for anyone?\"<br>This tale was, naturally, one Dehya was familiar with. During her childhood, her father had told her lots of old stories — far too many, really. She had wanted to forget everything that had to do with him, but memories are not so easily consigned to oblivion.<br>While she was lost in the twists and turns of her past, her companions decided upon a title for her that actually sounded quite alright: \"Flame-Mane.\"<br>And though she loathed the man The Legend of the Lion reminded her of, she found herself halted just before she could reject the name. Was it not all too petty to refuse such goodwill on that account?<br>Must she avoid all the things related to her father, just because she wanted to forget him? Of course not. Besides, the story had brought a genuine feeling of warmth and comfort to Dehya, allowing her to face the world with open eyes, experience all it had to offer — and those experiences had not been falsehoods.<br>So why not take up the title of \"Flame-Mane?\" She could have done far worse.",
                 "Tips": [
-                    "Уровень дружбы 4"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "История персонажа 4",
-                "Content": "Дэхья - настоящая красавица, с этим согласятся все, кто с ней знаком. Её глаза цвета сапфира пленяют душу, медовая кожа сияет под солнцем, а длинные блестящие волосы цвета чёрного золота качаются в такт каждому её шагу. Жители пустыни превозносят женскую красоту и считают красивых и сильных девушек воплощением жизненной силы. И Дэхья уделяет большое внимание своей внешности. Если условия позволяют, она не упустит случая принять душ, чтобы смыть с себя запах пота. В свободное время она любит побродить по рынку, купить карандаш для глаз, пудру или другую косметику, которая однажды может пригодиться. Дэхья привыкла краситься каждый день, поэтому косметика у неё уходит очень быстро. Наёмники - жестокий народ, привычный к дракам и сражениям, им и в голову не приходит тратить время на наряды и уход за собой. В их компании Дэхья со своими привычками выглядят несколько чужеродно. Иногда товарищи по отряду спрашивают Дэхью, почему ей так важна собственная внешность. Почему? От некоторых ребят из пустыни исходит страшная вонь, а когда они стягивают сапоги, вонь усиливается до того, что у окружающих кружится голова. Если в комнату зашёл наёмник, от которого за версту несёт потом, который две недели не мыл ноги, у которого изо рта пахнет спиртным, в такой комнате мигом становится нечем дышать. А теперь представьте, что в комнату зашла целая компания таких ребят... Даже привычной ко всему Дэхье не захочется там находиться. Чтобы у заказчиков осталось о ней хорошее впечатление, чтобы отмежеваться от собратьев, которые не особенно следят за своим внешним видом, чтобы всегда быть красивой, Дэхья завела себе множество правил и неукоснительно их придерживается. Часть моры, заработанной потом и кровью, она тратит на украшения и косметику, считая это своим заслуженным вознаграждением. Когда каждый день ты имеешь дело с оружием, сражаешься с врагами, заключаешь сделки, это очень выматывает, и тёплый мир заботы о себе помогает Дэхье снять доспехи и с нежностью посмотреть в завтрашний день. Безусловно, Дэхья - дерзкая и неукротимая наёмница, но ещё она красивая девушка, и это главное.",
+                "Title": "Character Story 4",
+                "Content": "Dehya is an individual of immense beauty, a fact undeniable to all who know her.<br>She is blessed with eyes of frosted sapphire capable of shivering souls, honeyed skin that bears a nigh-resplendent gleam when greeted by sunlight, and a length of wavy, black-and-gold hair that drifts behind her with every light-footed step she takes.<br>The desertfolk hold maidens imbued with attractiveness and vigor in great esteem, seeing them as embodiments of vitality.<br>Dehya, likewise, pays a great deal of attention to her looks. When she finds the opportunity, should her environment allow it, she always seizes the chance to take a shower and part her person from the stench of sweat. During her leisure time, she hits up the market for personal care products, procuring powder for her eyes and face alongside other cosmetics for times when she might need them. With how she uses these consumables daily, she often finds her supply depleting rapidly.<br>Mercenaries are typically a crude bunch, accustomed to violence with little focus placed on how they present themselves, making Dehya something of an oddity in that regard. Unable to understand why she is so concerned about her appearance, some of her companions have asked her as much.<br>Well, what else could it be? The men of the desert smell so foul — a stench only made worse when they kick off their boots — that the nausea that follows is near-debilitating.<br>Coated with sweat, having not washed their feet for the better part of a month, and reeking of alcohol, they infuse the air in a room with unfathomable rankness.<br>Imagine, an entire room filled with such unsanitary individuals. Mighty though Dehya might be, she has little desire to spend her time choking for breath.<br>As such, she sticks to a number of ironclad personal habits that separate her from the many slobs who plague their trade, leave her employers with a good impression, and keep her looking good at all times.<br>A portion of her hard-earned Mora, likewise, is always placed into getting jewelry and cosmetics. She treats such purchases as rightful rewards derived from fruitful labor.<br>When one is constantly surrounded by such fatiguing things as weapons, enemies, and business, a little care and gentleness go a long way toward lowering her defenses, allowing her to face the coming future with a softened heart.<br>Though it is true that Dehya is a ferocious mercenary, she is, always first and foremost, a lovely and carefree woman.",
                 "Tips": [
-                    "Уровень дружбы 5"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "История персонажа 5",
-                "Content": "В отличие от остальных выходцев из пустыни, которые сразу стремятся забыть своё прошлое, Дэхья всегда гордилась тем, кто она такая. Однако происхождение нередко доставляло ей неприятности. Дэхья не получила хорошего образования: как и все остальные Пустынники, она умеет драться и обладает необходимыми навыками выживания, но ничего не смыслит в технологиях. Дэхья прекрасно знает, что отсутствие образования ограничивает будущее Пустынников, их любопытство давно выжжено солнцем, а тяга к знаниям иссушена песчаными бурями. Если бы Дэхья своими глазами не увидела плоды мудрости учёных Академии, не попробовала прекрасного вина из Мондштадта, не подержала в руках изящной посуды из Ли Юэ, не соприкоснулась с чудесными механизмами, сотворёнными жителями Фонтейна, то не смогла бы по-настоящему понять, насколько ограничена жизнь Пустынников. В храбрости и отваге жителям тропического леса никогда не сравниться с дерзкими выходцами из пустыни. И стойкостью пустынный народ может соперничать с горами и камнями: их землю веками терзают иссушающие ветра, а они продолжают жить здесь поколение за поколением. Но если пустынный народ никогда не увидит мира за пределами песков, он будет обречён вечно повторять судьбу своих предков. Вся заработанная мора будет уходить на еду и вино, утекать сквозь пальцы, словно песок в песочных часах. Изредка находятся и умные люди, которые понимают необходимость перемен, но, добившись лучшей жизни, они в тот же миг забывают о древних песках и начинают думать только о себе.<br>«Почему мы не можем стать лучше, умнее? Почему нам приходится жертвовать своим здоровьем, а иногда - и жизнью, чтобы хоть немного заработать?»<br>Кормилица-пустыня приковывает их к себе, и заветная мечта Дэхьи - уничтожить эти оковы. Сейчас она размышляет над тем, чему посвятить своё будущее. Как высоко может забраться человек, не всегда зависит от одного его желания и воли, она это хорошо понимает. Но если ей однажды выпадет такая возможность, Дэхья постарается вернуть пустыне надежду, изменить жизнь своих собратьев. Она никогда не забудет, где её настоящий дом.",
+                "Title": "Character Story 5",
+                "Content": "Unlike many who leave the desert and never look back, Dehya has always been proud of her heritage. However, her identity has indeed also introduced a great many obstacles into her life.<br>She lacked a systematized education and was in turn also bereft of any complex technical knowledge besides that which had to do with martial prowess and desert survival. Such was the case for many an Eremite mercenary.<br>It is clear to Dehya that this lack of knowledge has constrained her people and their potential, their energies and curiosity long subsumed by the sandstorms and the sweltering heat. If she hadn't encountered the miraculous creations of the Akademiya, tasted the fine wines of Mondstadt, beheld the elaborately crafted utensils from Liyue, or the mechanical brilliance possessed by the people of Fontaine, she too would have been unable to see past the borders of her environment.<br>Measured on merits of courage alone, the folk of the rainforest pale before the tenacious desertfolk. Avatars of determination, even after being lashed by the winnowing tongue of the withering winds for years uncounted, the people of the desert continue to live on, generation to generation, their bodies and minds as enduring as the rock of mountains, perhaps even more so.<br>But if they lack foresight to see beyond the present and visible, they will always only be crawling about in the sand.<br>The Mora they earn devoted solely to food and drink, their wealth flowing out as fast as it comes in, passing through them like the sand within an hourglass. The few among them who possessed foresight and intellect knew that to find a better life, changes were needed. But those individuals often cast the desert behind them upon embracing said better life, shifting to lives lived only for themselves.<br>\"Why can't we be more? Why must we be bound to spending our strength — even our lives — to live just a little better?\"<br>They were made by the desert, but also shackled to it. Dehya desires to transcend such limitations. At present, she is still contemplating what kind of future she desires to seek.<br>How far someone can progress in life is not all determined by something as subjective as personal will — Dehya understands that all too well. But she also knows that, so long as there is a chance, she will try to deliver hope back to the desert, to do something for those still living there.<br>Though her future paths may lead elsewhere, the sands will always be her home.",
                 "Tips": [
-                    "Уровень дружбы 6"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Легенда о льве",
-                "Content": "Кусайла говорил, что даже солнце дрожит перед рыком льва. Маленькая Дэхья никогда не видела настоящего льва и верила словам отца. Кусайла в красках описывал ей, как однажды палящее солнце иссушило землю в пыль, и всюду над землёй дрожало горячее марево. Но лев всё равно мчался по этой раскалённой земле. Как ни палило солнце, лев не уступал - он с рёвом гнался за солнцем, пока оно не скрылось без следа. Вот такой он сильный! Маленькая Дэхья заворожённо слушала истории отца, и глаза её горели ярче огня в костре. «Лев - как бы тебе сказать...» - Кусайла оглянулся, подозвал к себе худощавого парня из отряда, чтобы показать на нём. «Вот таких ребят лев одолеет сразу десяток». «А тебя? Тебя он тоже одолеет?» - спросила Кусайлу маленькая Дэхья. «Трудно сказать. Но умений мне хватает. Наверное, со львом я всё-таки справлюсь», - Кусайла говорил это с очень серьёзным лицом, было непохоже, чтобы он бахвалился. «Если на меня бросится лев, я сделаю вот так... Резко пригнусь, поднырну под него, а потом... Бац! И распорю ему брюхо. Тогда льву конец». Кусайла не стал довольствоваться одними словами, подозвал к себе другого парня из отряда и велел ему сыграть льва, а сам показал Дэхье, как будет с ним драться. Но получилось у них ни капельки не похоже, львиный рык больше напоминал лай собаки. Дэхья нисколько не удивлялась - Кусайла всегда был таким, не стоило принимать всерьёз всё, что он говорил, иначе рискуешь остаться в дураках. Лучше посмеяться вместе с ним и забыть. Но Легенда о льве запала Дэхье в душу. С тех пор прошло много лет. Когда товарищи по отряду решили придумать Дэхье звучное прозвище и заговорили про льва, Дэхья сразу вспомнила старую легенду и Кусайлу, который из каждой истории разыгрывал целое представление. Она давно порвала с отцом, и воспоминания о детских годах были полны чего угодно, но только не теплоты. Теперь Дэхья наконец понимает, какой судьбы хотел для неё отец, но Кусайла уже отбыл в вечную страну грёз. Это боль, которую Дэхье никогда не избыть. Но нужно думать о хорошем: если хочешь выжить в пустыне, нельзя поддаваться плохим мыслям. Теперь она может с удовольствием вспоминать истории, которые рассказывал отец. Когда Дэхья вспоминает прошлое, её глаза невольно загораются, совсем как в детстве. Она станет настоящим львом, и в ней будут жить все истории, которые рассказывал Кусайла.",
-                "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Львиная кровь»"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "На самом деле Дэхья не помнит, когда у неё появился Глаз Бога, но догадывается, что это случилось вскоре после ухода из отряда отца. В то время она была одержима идеей стать сильнее. Для наёмника нехватка силы грозит невозможностью брать достаточно поручений, а значит, тебе может не хватить моры на еду. Именно тогда рядом с Дэхьей и появился Глаз Бога. С деньгами было так туго, что она даже подумывала обменять его на мору. Говорят, что Глаз Бога - символ благоволения Архонта, но Дэхья считала, что вместо безделушки, которая не приносит никакой быстрой прибыли, Архонт могла бы отсыпать ей немного моры, если на самом деле о ней заботится. И хотя Глаз Бога позволяет ей управлять элементами, победа в битве всё равно определяется техникой, смекалкой, стратегией и физической подготовкой. История знает множество легендарных наемников, которые добились славы усердными тренировками, без всякого Глаза Бога. И Дэхья понимает: если человек начинает полагаться на помощь Архонтов только потому, что у него есть Глаз Бога, если он перестаёт думать головой и ценить то, что у него есть, суровая пустыня быстро призовёт его к ответу даже без помощи врагов. Последующие события показали, что сила Архонтов не безгранична. Как бы ни был мудр и велик Архонт, даже его могут посадить в темницу. Дэхья любит свой Глаз Бога, но он не сделал из неё фанатичную почитательницу Архонтов. Она наёмница, а наёмники верят только в оружие и в пот, пролитый во время бесчисленных битв и сражений.",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Львиная кровь»"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Меня зовут Дэхья. Я наёмник, про которого ты спрашивал{F#а}. Есть для меня поручение? Сражение? Конвой? Что бы это ни было - ты знаешь, где меня найти.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Наёмники",
-                "Content": "У нас, наёмников, правило простое: кто больше платит, тот и главный.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Пустыня",
-                "Content": "Пустыня - суровый противник, но она, по крайней мере, ничего не скрывает. Все опасности на виду - лишь тебе решать, готов{F#а} ли ты испытать себя.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Мой народ",
-                "Content": "Мой народ привык к жизни в пустыне... Но я всё равно надеюсь, что однажды они смогут оставить песчаные бури позади и счастливо жить в каком-нибудь оазисе.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Старики из Пустынников говорят, что и в пустыне иногда случаются дожди. А если уж идут, но намного сильнее, чем этот.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "Ничего себе, как грохочет... Зато враги нас не услышат. Правда, мы их тоже.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Бр-р... Здесь даже холоднее, чем ночью в пустыне.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Вот и солнышко... Даже обидно, что у меня сегодня столько работы.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Ветер поднялся... Разобьём лагерь с подветренной стороны - так безопасней.",
-                "Tips": []
-            },
-            {
-                "Title": "В пустыне...",
-                "Content": "Держись рядом и никуда не убегай. Пустыня не знает, что такое жалость.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Вижу, ты уже готов{F#а} к подвигам. Тогда собираемся и выступаем.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Уже день?.. Ладно, сейчас присмотрю местечко для привала, и сообразим что-нибудь на обед.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Ты всё ещё работаешь? А я думала, это у наёмников жизнь тяжёлая.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Уже поздно. Я останусь дежурить, а ты ложись спать.",
-                "Tips": []
-            },
-            {
-                "Title": "О Дэхье: Пустынники",
-                "Content": "«Пустынники» - что-то вроде титула, любой наёмник Сумеру может объявить себя Пустынником. К сожалению, некоторые наёмники называются Пустынниками, чтобы нагнать страху на чужеземцев. По их милости теперь слово «Пустынники» внушает людям одно отвращение.",
-                "Tips": []
-            },
-            {
-                "Title": "О Дэхье: Отец",
-                "Content": "Его звали Кусайла... Наёмником он был никчёмным, любил показуху. Но он спас меня от смерти в пустыне и постарался передать мне всё, что у него было.<br>Благодаря ему я выросла и стала той, кем стала.",
+                "Title": "The Legend of the Lion",
+                "Content": "According to Kusayla, when a lion roars, even the blazing sun must shiver.<br>Little Dehya had never seen an actual lion before, so whatever Kusayla claimed, she heeded without question.<br>Kusayla would vividly describe how the sun would cleave the land with its heat, warping mud to powder and distorting the very air in the atmosphere. Despite this, the lion constantly thundered onward, striding across this burning plain. Try as the sun might, the lion's approach was constant and unrelenting, pursuing the star tirelessly with its roaring until the light finally fled past the horizon.<br>Such was the might of the lion.<br>Enraptured by the story, little Dehya's eyes gleamed bright, brighter even than the campfire burning beneath a blanket of night.<br>\"The lion can...\" Kusayla's eyes scythed about for a moment before he snatched one of his slimmer compatriots to use as a volunteer to complete his analogy. \"The lion can take out ten guys his size. Easy.\"<br>\"What about you? Can you beat the lion?\" Little Dehya asked Kusayla.<br>\"Hard to say, but I know quite a few tricks, so I think should be able to give that beast the business.\" Caution lit Kusayla's expression, betraying no hint of boasting.<br>\"If the lion charges me, I'll... dip down beneath it, angle myself under its body, and then... Open its stomach with my blade. That should be enough to do it in.\"<br>Unsatisfied with mere words, Kusayla called upon another of their band to pretend to be a lion, planning to give a personal performance for a triumph most hypothetical. Unfortunately, their acting left much to be desired, with the \"lion's\" roars crippled by a lack of presence, sounding more dog-like than anything.<br>Dehya was unsurprised. She knew what kind of character her father was. It was folly to take all he said seriously, and only disappointment awaited if one did so. All she really had to do was laugh along with him.<br>The Legend of the Lion, however, did linger in her recollections.<br>Many years later, just as Dehya and her companions were deciding what title would sound best for her, the Lion was mentioned, pulling her back to this childhood fable, and her father, who had put everything into the form of a play for her.<br>Though she had been estranged from Kusayla by then, she couldn't help but indulge in the nostalgia of her youth.<br>Now, she finally understood what her father felt in his heart all those years ago, though he was now gone, adrift in the Eternal Dreamland.<br>This would prove one regret she would not be able to reverse. But still, one must veer toward optimism, for bitterness did not suit the lifestyle of one working in the desert. Besides, the memories of her preadolescence were now things she could openly look back upon with a sense of satisfaction.<br>Recalling her girlhood, Dehya's eyes couldn't help but light up just as they had beside the campfire beneath the night sky all those years ago.<br>She would become a lion, akin to the one told of in Kusayla's story, so that the legend might yet live on through her.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "О нас: Великие подвиги",
-                "Content": "Знаешь, вокруг только и разговоров, что о твоих подвигах. И ребята из моего отряда не устают тобой восхищаться, несколько человек даже просили, чтобы я вас познакомила.",
+                "Title": "Vision",
+                "Content": "Dehya isn't all that sure when her Vision manifested precisely, but she guesses that it might have appeared when she had just started walking her own path.<br>During that time, she was consumed with thoughts of growing stronger.<br>As a mercenary, being weak meant not being able to take on enough commissions, which in turn meant no Mora for food.<br>It was during this critical juncture that the Vision appeared by her side. With how stretched for Mora she was, she even considered trading it in for actual currency.<br>People all say that to be granted a Vision is a sign of divine favor, but Dehya felt that if she was truly chosen, the gods would have sent her Mora instead of some trinket that lacked instant monetary value.<br>Additionally, though the Vision can help her direct the elements, victory in a true battle is still decided by skill, judgment, strategy, and physical conditioning.<br>There are many legendary mercenaries who achieved such renown even without a Vision, relying only on training and grit.<br>Dehya likewise understood that, should one become overcome by pride at having the gods' favor, stop thinking things through, and fail to appreciate that which is before them, no enemy would be required to punish such hubris. The desert itself would exact vengeance upon such folly on its own.<br>The things she would experience thereafter would serve as further proof that even divine power has limitations. For all their might and wisdom, even a god might be constrained.<br>Dehya likes her Vision, but she will not bend to become an apostle after a mere brush with divine attention.<br>She is a mercenary. Someone who lives and dies by the blade. Such a person trusts only in the sweat shed to feed countless gardens of battle and bloodshed.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Lionsblood\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "My name's Dehya. I'm the merc you hired. So what you got for me? A commission? A fight? Armed escort? Whatever it is — you know where to find me.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Mercenaries",
+                "Content": "We mercs have one simple rule: Whoever pays the most is your new boss.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Desert",
+                "Content": "The desert's a tough adversary, but at least it doesn't hide anything. What you see is what you get, and whether you take on the challenge is entirely up to you.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: My People",
+                "Content": "My people are used to the desert life... But still, I hope that one day, they'll be able to find an oasis of their own, and leave the sandstorms behind for a better life.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "According to some of the older Eremites, it does actually rain in the desert on occasion. And when it does, it's always a lot heavier than this.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Man, this thunder is loud. They won't hear us coming... or vice versa.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "*grimace* ...Are you kidding me? This is even colder than the nights in the desert...",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Ah, sun's out, guns out, hehe... Just sucks that I got so much work to do.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Wind's picking up... Let's play it safe and pitch camp downwind of our target.",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "Stay close, no going off on your own. The desert doesn't take prisoners.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Ready to roll? Good. Then let's pack up and move out.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Where did the morning go... Alright, soon as I see a good spot, I'll set up the stove and cook us some lunch.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "You're still working at this hour? Ugh, and I thought we mercs had it tough.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "It's late. Go get some rest, I'll take the night watch.",
+                "Tips": []
+            },
+            {
+                "Title": "About Dehya: The Eremites",
+                "Content": "\"The Eremites\" is just a title — any mercenary in Sumeru can call themselves a member. Sadly, you get some mercs throwing the term around to take advantage of outlanders who don't know any better... Hmph. We've got those jerks to thank for the increasingly abysmal reputation we have these days.",
+                "Tips": []
+            },
+            {
+                "Title": "About Dehya: Dad",
+                "Content": "...Kusayla was his name. As a merc, he had a slapdash way of working and a whole lot of bravado. But he also saved me from the desert, and did whatever he could to pass on to me everything he had.<br>Without him, I wouldn't be who I am today.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Lionsblood\""
+                ]
+            },
+            {
+                "Title": "About Us: Great Deeds",
+                "Content": "Your recent feats have been doing the rounds, you know. In my brigade alone, a lot of people have been talking about the things you've achieved. I've even had several people ask me if I can introduce them to you.",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "О нас: Товарищи по оружию",
-                "Content": "Друзья? Хм-м... Не знаю, мы столько раз выручали друг друга из разных передряг, столько раз сражались плечом к плечу, что слово «друзья» кажется мне слишком легковесным.<br>Дай подумать... может, «товарищи по оружию»? Наша дружба закалена в огне сражений, разорвать такую связь почти невозможно.",
+                "Title": "About Us: Comrades-in-Arms",
+                "Content": "\"Friends\"? Hmm... I dunno, after everything we've been through, all the battles we've faced together? Somehow, \"friends\" just doesn't quite do it justice.<br>I think... yeah, \"comrades-in-arms\" sums it up best for me. The bond we share can only be forged in the heat of battle. It's one of the most unbreakable bonds there is.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Глаз Бога...",
-                "Content": "Что изменил в моей жизни Глаз Бога? Гм... Само собой, он служит подспорьем в бою. Но самое главное, что Глаз Бога помог мне привлечь новых наёмников в отряд «Пламенные звери».",
+                "Title": "About the Vision",
+                "Content": "How's my life changed since getting my Vision? Huh... Well, obviously it gives me an extra edge in battle, but honestly, the biggest thing for me is that it's helped me bring a few more mercs into the Blazing Beasts...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Давай поделимся...",
-                "Content": "Ты ведь пробовал{F#а} орехи аджиленах? В детстве я их обожала. Но отец совсем не умел их чистить, он просто лупил по ним ножом, превращая мякоть в несъедобное месиво. Потом он отскребал мякоть от скорлупы, смешивал с молоком и говорил мне, что это каша.<br>Иногда я с грустью вспоминаю вкус той каши... И отца, сражающегося с орехами.",
+                "Title": "Something to Share",
+                "Content": "You know Ajilenakh Nuts, right? I used to go crazy for them as a kid... but my dad was the worst at shelling them. He'd just hack 'em to pieces with his knife, leaving a bunch of inedible mush behind. In the end, he'd salvage what he could by scraping pieces of the flesh off the shell, then mixing it with some milk and calling it porridge.<br>...I do miss the taste of that porridge sometimes... and I miss that old nut-cracker, too.",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Интересные вещи...",
-                "Content": "Многие люди считают красных стервятников предвестниками смерти и беды, потому что они питаются мертвечиной. Но когда я вижу, как стервятники парят, раскинув крылья над пустыней... для меня это символ стойкости и жизнелюбия.<br>Интересно, как выглядит Море красных песков с высоты птичьего полёта?",
+                "Title": "Interesting Things",
+                "Content": "A lot of people see the Red Vulture as an omen of death and disaster, because it feeds on the carcasses of the dead. But the way it soars high above the desert... I've always seen it as a symbol of the tenacity of life.<br>I wonder what the Great Red Sand looks like from all the way up there.",
                 "Tips": []
             },
             {
-                "Title": "О Тигнари...",
-                "Content": "Ха-ха-ха, представляешь, однажды я чуть было не нанялась к нему в проводники! Тигнари узнал обо мне от знакомых, ему требовался проводник в пустыне, чтобы провести какое-то исследование. Но потом он передумал... Кажется, дело было в том, что он не выносит жары. А может, нашлась другая причина, уже не помню...",
+                "Title": "About Tighnari",
+                "Content": "Hahaha, the one that got away... I came thiiis close to doing a job for that guy. A contact put us in touch — I was supposed to be his guide through the desert for some kind of investigation. But then it got canceled out of the blue, no idea why. Wait, actually... I think there was something about him not being good with the heat? I'm not sure, but it could have been that...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О малой властительнице Кусанали...",
-                "Content": "Хм... Знаешь, раньше я думала, что все эти мудрецы в Академии - просто стая жадных гиен, которые не могут поделить кусок мяса... А оказалось, это не гиены, а неблагодарные волки, поднявшие мятеж. По-моему, малая властительница Кусанали была к ним слишком добра. Эти поганцы заслужили того, чтобы им все кости переломали! А она отправила их в лес на покой... Слишком уж легко они отделались!",
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "Hmph... You know, I always thought the Akademiya's worst were just a bunch of greedy dogs, each fighting for their slice of the pie... Nope. Turns out they were a vicious pack of wolves who betrayed the whole nation. If you want my opinion... Lesser Lord Kusanali was too good to them. Those animals didn't deserve her mercy — she should've broken every single bone in their bodies! Instead, they got a nice little vacation in the rainforest... To say they got off lightly is just putting it mildly.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Кандакии...",
-                "Content": "Кандакия... Я её просто обожаю, но иногда она бывает упрямой, как вьючный як. Я постоянно говорю, что надо иногда отдыхать, устраивать себе каникулы... Мы могли бы прогуляться по городу Сумеру, купить красивых нарядов или украшений... Но она каждый раз мне отказывает, твердит, что не может оставить деревню. Наверное, придётся мне подежурить в деревне вместо Кандакии и отправить кого-нибудь из девочек нашего отряда прогуляться с ней по Сумеру.",
+                "Title": "About Candace",
+                "Content": "Ah, Candace... I love her to bits, but she can be as stubborn as a Sumpter Beast sometimes. I keep telling her she oughtta cut herself some slack, take some time off, maybe go take a walk around Sumeru City, buy herself some nice new clothes or jewelry... but she always says the same old thing: She can't bear to leave the village unprotected. I dunno how many times she's turned me down now. Ugh, if I really can't persuade her, I guess I'll just have to watch the village for her sometime, and get one of my Eremite girls to take her shopping...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Об аль-Хайтаме...",
-                "Content": "Он предлагал мне работу в Академии, но я отказалась. Сидеть в этом болоте - скука смертная. Зато ему в Академии самое место, он ведь у нас такой речистый, и ни слова не может сказать, чтобы не съязвить. Пфф...",
+                "Title": "About Alhaitham",
+                "Content": "He offered me a position in the Akademiya once. I declined — working in a place like that would bore me to death. He, on the other hand, is exactly the kind of person I can imagine working there... always talking in long, convoluted sentences, and in that snooty tone... Tsk.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Сайно...",
-                "Content": "Генерал махаматра? Крутой парень, сразу берёт быка за рога. Мне нравится, как он работает, молодец.",
+                "Title": "About Cyno",
+                "Content": "The General Mahamatra? Doesn't suffer fools gladly, and certainly doesn't beat around the bush. Having seen the way he works, he gets a thumbs up from me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Нилу...",
-                "Content": "Теперь, когда заваруха с Академией позади, Нилу может танцевать, где и когда ей захочется. Ещё она хотела отсыпать мне немного своей пудры, но я всё время на заданиях. Так что я предложила ей поделиться пудрой с Кандакией. Да... Надо будет найти время и проведать её.",
+                "Title": "About Nilou",
+                "Content": "Now that the whole saga with the Akademiya's over, I guess she can finally dance as much as she wants. She offered me some of her face powder last time I saw her, but I didn't have the time to go fetch it. So I told her to give it to Candace instead. Hmm... I wonder how she's liking it? I need to go check sometime...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Дори...",
-                "Content": "А, знаменитая негоциантка. Говорят, она может достать любой товар, вот только обойдётся это недёшево. Верно? Ха-ха, тогда надо мне с ней повидаться. Просто... Некоторые вещицы, нужные наёмникам, на рынке ни за какие деньги не купишь.",
+                "Title": "About Dori",
+                "Content": "Ah, the famous merchant. I've heard that her prices aren't cheap, but is it true that she can get a hold of anything you want? Hahaha, then I should start talking to her, 'cause uh... some of the supplies we mercs need are impossible to get anywhere else on the market, no matter what you're willing to pay.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Лайле...",
-                "Content": "Да, помню её, вечно спит на ходу. Однажды я встретила её в оазисе на окраине пустыни. Она была с какой-то группой из Академии, занималась астрономическими наблюдениями или чем-то вроде того. Я не придала особенного значения той встрече. Что? Кандакия?.. Звёздный посланник?.. Полная чушь. Ей бы не помешало наконец проснуться.",
+                "Title": "About Layla",
+                "Content": "Ahh, the sleepy girl, yeah, I think I remember her. I ran into her once at an oasis on the outskirts of the desert. She was out with some group from the Akademiya doing astronomical observations, or something. I wasn't really paying attention. ...Huh? Candace... what now? Emissary from the stars? The heck is that all about? Almost sounds like she didn't wake up before getting out of bed.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Дэхье I",
-                "Content": "Я росла среди наёмников, играла мечами и ножами из дерева, и все люди вокруг либо служили наёмниками, либо собирались стать наёмниками. И даже ели мы из деревянных мисок, которые выстругали ребята из нашего отряда. Когда ты с раннего детства растёшь в таком окружении, кем ещё тебе быть, если не наёмником?",
+                "Title": "More About Dehya: I",
+                "Content": "I've lived around Eremites my whole life. As a little girl, I had a wooden sword for a toy. Everyone I knew growing up was either a merc or on their way to becoming one, and even the bowls we ate our meals from were carved by mercenary blades... After an upbringing like that, it'd be more surprising if I didn't become a merc when I grew up, right?",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Дэхье II",
-                "Content": "Где моё место? Не знаю. Никогда об этом не думала. Но если надо обязательно что-то выбрать... Большую часть жизни я провела в пустыне, так что, наверное, моё место здесь.",
+                "Title": "More About Dehya: II",
+                "Content": "Where do I feel like I belong? No idea. I've never thought about that sort of thing before. If I had to pick... I've lived most of my life in the desert, so I guess that makes me a desert-dweller.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Дэхье III",
-                "Content": "У наёмников жизнь не сахар. Получить работу - та ещё задачка, но труднее всего бывает выбить из заказчика мору, когда работа выполнена. Академия - мой любимый заказчик, они никогда не забывают заплатить. С Гильдией искателей приключений тоже приятно иметь дело. Но вот торговцы со своими караванами - это просто кошмар. Постоянно твердят, что пустили всю мору в оборот, поэтому платёж придётся отложить. «Подожди ещё пару дней, ладно?»<br>Если у тебя так туго с наличными, откуда в твоей повозке столько товаров, м?",
+                "Title": "More About Dehya: III",
+                "Content": "Being a merc is tough. The work itself is one thing, but the worst part is trying to get your client to pay you after you finish the job. The Akademiya's top of my list — they're pretty straightforward. The Adventurers' Guild isn't too bad either. But trading merchants can be a total nightmare. They're always telling me that their funds are tied up, so cash is tight, yadda yadda. \"Just a few more days,\" they say.<br>If cash is so tight, how'd you pay for that big pile of goods on your cart, hmm? Tsk.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Дэхье IV",
-                "Content": "После той истории Академия стала относиться к нам добрее. Я слышала, они выпустили целый свод новых законов для поддержки жителей пустыни. Хм, мне их читать бесполезно, ни слова не пойму... Но надеюсь, что теперь о Стену Самиэль будут разбиваться только песчаные бури, а не надежды и мечты моего народа.",
+                "Title": "More About Dehya: IV",
+                "Content": "The Akademiya have taken a kinder view of us since everything that went down. I heard that they even released a ton of new regulations to support the desert folk. Hmph, it'd take me till the end of time to read and understand all that documentation... I just hope from now on, the Wall of Samiel will only mark the place where sandstorms end, rather than my folks' hopes and dreams.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Узнать больше о Дэхье V",
-                "Content": "Большинство наёмников мечтают прославиться и разбогатеть. Они берутся за самые трудные поручения, чтобы заработать мору и покрыть себя славой. Некоторым везёт: они остаются в живых и становятся легендами, а другие безвестно погибают в пустыне.<br>Мои цели куда скромнее, мне просто хочется, чтобы дорогие мне люди были в безопасности, чтобы они могли спокойно жить своей жизнью. Правда, получать мору за работу я тоже люблю, ха-ха.",
+                "Title": "More About Dehya: V",
+                "Content": "Most mercs are looking to make their fortune and leave their mark. They take on the hardest jobs they can find, hoping to earn as much Mora and prestige as possible. Some are lucky enough to survive and become legends, while others disappear into the desert before anyone's learned their name.<br>I don't have any grand aspirations though. I just want to keep the people I care about safe, so they can live their lives in peace. Of course, I won't complain if I can make some extra Mora along the way, haha.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Дэхьи...",
-                "Content": "Я обожаю перебирать сокровища в своей косметичке. Сколько моры я потратила на все эти пудры и кисти! Только посмотри на эту пудру, какой мелкий помол! Макияж не поплывёт, даже если вспотеешь или попадёшь под дождь. Да уж, такой товар стоит своих денег.",
+                "Title": "Dehya's Hobbies",
+                "Content": "I looove my make-up box. Sometimes I take it out and re-organize it when I have the time. I keep all my powders and brushes in here — paid top Mora for all of it. Just look at this texture! Isn't it just perfectly smooth? And even if you sweat or get caught in the rain, it doesn't run. Hehehe, you get what you pay for.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Дэхьи...",
-                "Content": "Заказчики опять не платят, а ещё несколько парней из отряда снова попали в беду на задании... Я никакой не командир, но почему-то не могу выкинуть это из головы...",
+                "Title": "Dehya's Troubles",
+                "Content": "Some clients are behind on their payments again, and a few of the guys got themselves into trouble during their last job... *sigh* I'm not the boss, but somehow everything ends up being my problem...",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Само собой, засахаренные орехи аджиленах. Вкусные, и в дороге не портятся.",
+                "Title": "Favorite Food",
+                "Content": "Candied Ajilenakh Nuts, no contest. Easy to take on the road, and of course delicious.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Ненавижу горькое. Просто на дух не переношу.",
+                "Title": "Least Favorite Food",
+                "Content": "Anything bitter. Nope. Keep it away from me. Can't stand it.",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Вкус просто потрясающий! Но лучше остановиться, иначе я потом никогда не смогу есть свой дорожный провиант.",
+                "Title": "Receiving a Gift: I",
+                "Content": "This tastes amazing! I'd better not have any more, or I'll never be able to go back to my usual rations.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Ммм, неплохо... ну, вкуснее, чем мой дорожный провиант.",
+                "Title": "Receiving a Gift: II",
+                "Content": "Mmm, not bad... compared to rations, anyway.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Знаешь, если ничего другого нет, это по крайней мере... сытно. А сытная еда - хорошая еда! Ха-ха-ха...",
+                "Title": "Receiving a Gift: III",
+                "Content": "You know, if nothing else, it's uh... filling, and if it fills you up — it's good grub! Hahaha...",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днём рождения! Проверь карманы, твой подарок уже там! Как мне это удалось? Хе-хе, ловкость рук, базовый навык любого наёмника! Но это ладно, ещё я заказала тебе настоящий пир в таверне Ламбада, пойдём скорее туда. А? Да не бойся, из отряда буду только я. С этим галдящим сбродом весь праздник пойдёт насмарку. Такой день бывает только раз в году, давай проведём его вместе? Идём, за мной!",
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Reach into your pocket, your present's already in there. How'd I do it? Hehe, just a little trick of the trade. Anyway, more importantly, I've booked us a real feast at Lambad's Tavern, so let's get ourselves over there! ...Huh? Oh, don't worry, I didn't invite any of the other mercs. Nah, that rowdy bunch is always getting into arguments — not the kind of people you'd want at a birthday celebration. It'll just be me and you, like it should be... Ahem, c'mon, c'mon, let's go.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Ого! Ничего себе... Силы и правда прибавилось.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Huh? How about that... I really did get stronger.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Классное ощущение! Больше сил в руках, чтобы размахивать мечом.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Hey, this feels good. I think I'll be able to hit quite a bit harder with my sword now.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Как много силы... Так и хочется проверить её в деле. Может, устроим небольшой поединок?",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "So much power... I have to go test this out. You down to spar with me or what?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Я и представить не могла, что достигну такого уровня... Спасибо тебе. Ну как, у тебя есть для меня задание? Соглашусь на любую работу - одно твоё слово, и я в деле.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I never once imagined I could get to this level... All credit goes to you. What next? Do you have a job for me? Whatever it is, just say the word and I'll be there.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "За дело!",
+                "Title": "Elemental Skill: I",
+                "Content": "Let's get it on!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Забудьте о пощаде.",
+                "Title": "Elemental Skill: II",
+                "Content": "Buckle up!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Вперёд!",
+                "Title": "Elemental Skill: III",
+                "Content": "Look alive!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Выдержишь?",
+                "Title": "Elemental Burst: I",
+                "Content": "Gloves off!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "От тебя мокрого места не останется!",
+                "Title": "Elemental Burst: II",
+                "Content": "You're dead meat!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Ну, держись!",
+                "Title": "Elemental Burst: III",
+                "Content": "You asked for it!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Ого, неожиданно...",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Well, how about that...",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Ха-ха-ха, неплохой улов!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I call dibs! Hahaha.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Это можно будет неплохо продать...",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I could make a tidy sum selling some of this...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Ох... А ты молодец!",
+                "Title": "Low HP: I",
+                "Content": "Urgh... We've got ourselves a tough cookie!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Ладно, шутки в сторону!",
+                "Title": "Low HP: II",
+                "Content": "Alright, playtime's over!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Вот и отлично... Ох!",
+                "Title": "Low HP: III",
+                "Content": "Just great... Ugh!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Возьми себя в руки!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Pull yourself together!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Уходи, я прикрою!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Get out before I drag you out!",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Здорово меня... отделали...",
+                "Title": "Fallen: I",
+                "Content": "They got me good...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Я всё испортила...",
+                "Title": "Fallen: II",
+                "Content": "I done messed up...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Судьба любого... наёмника...",
+                "Title": "Fallen: III",
+                "Content": "Merc down...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Тебя кто такому научил?",
+                "Title": "Light Hit Taken: I",
+                "Content": "Your mommy teach you that?",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Впечатляет...",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "You ain't messing around...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Как скажешь.",
+                "Title": "Joining Party: I",
+                "Content": "I gotcha, Boss.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Есть работа?",
+                "Title": "Joining Party: II",
+                "Content": "Got a job for me?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Пора за работу.",
+                "Title": "Joining Party: III",
+                "Content": "Time to get down to business.",
                 "Tips": []
             }
         ]
@@ -462,8 +462,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Львица и солнце",
-                "Desc": "Наряд Дэхьи. Говорят, что от львиного рыка даже солнце дрожит. Конечно, Дэхья уже давно вышла из возраста, когда можно верить в подобные истории, но это не мешает ей, глядя на солнце, вспоминать сказания и сказителей её детства.",
+                "Name": "The Lioness and the Blazing Sun",
+                "Desc": "Dehya's outfit. It is said when the lion roars, even the scorching sun will quiver. Though Dehya is long past the age of believing in such stories, it doesn't stop her from gazing upon the sun sinking below the sands, reminiscing about the tales and storytellers of her childhood.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -471,9 +471,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108501,
             "JD": 108494,
-            "Name": "<b>Таджин золотого пламени</b>",
-            "Eff": "Увеличивает макс. HP всех членов отряда на 30% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
-            "Desc": "Особое блюдо Дэхьи. Под неприглядной крышкой томятся мягчайшие кусочки мяса, которые оставляют во рту пьянящий мясной аромат... На кулинарные способности Дэхьи, как и на её физическую силу, можно целиком положиться.",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Max HP by 30% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Dehya's specialty. As you open the unassuming lid, you are greeted with supple meat that turns out to be so tender that one could get drunk on the sensation of it slipping between your lips... It seems that Dehya's dab kitchen hand is as steady as her sword-arm.",
             "Recipe": {
                 "100061": 2,
                 "101214": 2,
@@ -482,8 +482,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Очищающее пламя</b>",
-            "Desc": "Именная карта.<br>Всё то, что должно быть сожжено, превратится в летящий пепел. Таким образом всё ценное, что должно быть сохранено, раскроет свой истинный облик.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Those that should be burned will be reduced to fly ash, so that all the precious things that should be preserved can be revealed.",
             "Pic": "UI_NameCardPic_Dehya_P"
         }
     }

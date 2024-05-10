@@ -68,14 +68,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 雲来剣法",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Yunlai Swordsmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "41.022%",
                                     "44.361%",
@@ -95,7 +95,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.022%",
                                     "44.361%",
@@ -115,7 +115,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.438%",
                                     "58.869%",
@@ -135,7 +135,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "31.476%+34.4%",
                                     "34.038%+37.2%",
@@ -155,7 +155,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "66.994%",
                                     "72.447%",
@@ -175,7 +175,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "76.798%+86.0%",
                                     "83.049%+93.0%",
@@ -195,7 +195,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -215,7 +215,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -235,7 +235,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -257,14 +257,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "星辰帰位",
-                        "Desc": "雷楔を素早く投げ出し、疾雷の勢いで敵を殲滅する。<br>雷楔が命中した時に狭範囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、命中した位置に雷楔マークを残す。<br><br><color style='color:#FFD780;'>長押し</color><br>雷楔マークの投げる方向を調整できる。<br>長押しで投げ出した雷楔は空中に浮遊させることができる。刻晴が再び星辰帰位を発動する時、地形を無視できる。<br><br><color style='color:#FFD780;'>雷楔</color><br>雷楔継続中、刻晴が再び星辰帰位また重撃を発動すると、雷楔マークは消され、異なる効果を発動できる。<br> · 再び星辰帰位を発動すると、マークした位置に瞬間移動し斬撃を1回仕掛け、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。長押しで投げ出した雷楔の位置に瞬間移動する場合は地形を無視する。<br> · 重撃を行った場合、マークした位置に暴雷連斬を引き起こし、数回の<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br><br><i>「人は蛾のように、飛んで神という火の光に入る。だが私の光は私自身が灯す。」</i>",
+                        "Name": "Stellar Restoration",
+                        "Desc": "Hurls a Lightning Stiletto that annihilates her opponents like the swift thunder.<br>When the Stiletto hits its target, it deals <color style='color:#FFACFF;'>Electro DMG</color> to opponents in a small AoE, and places a Stiletto Mark on the spot hit.<br><br><color style='color:#FFD780;'>Hold</color><br>Hold to adjust the direction in which the Stiletto shall be thrown.<br>Stilettos thrown by the Hold attack mode can be suspended in mid-air, allowing Keqing to jump to them when using Stellar Restoration a second time.<br><br><color style='color:#FFD780;'>Lightning Stiletto</color><br> If Keqing uses Stellar Restoration again or uses a Charged Attack while its duration lasts, it will clear the Stiletto Mark and produce different effects:<br> · If she uses Stellar Restoration again, she will blink to the location of the Mark and unleash one slashing attack that deals <color style='color:#FFACFF;'>AoE Electro DMG</color>. When blinking to a Stiletto that was thrown from a Holding attack, Keqing can leap across obstructing terrain.<br> · If Keqing uses a Charged Attack, she will ignite a series of thundering cuts at the Mark's location, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>\"Humans are like moths, endlessly chasing the flame we call gods and adepti. But this light that I have here is my own.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Keqing_01",
                         "ParamDesc": [
                             {
-                                "Desc": "雷楔ダメージ",
+                                "Desc": "Lightning Stiletto DMG",
                                 "ParamLevelList": [
                                     "50.4%",
                                     "54.18%",
@@ -284,7 +284,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "斬撃ダメージ",
+                                "Desc": "Slashing DMG",
                                 "ParamLevelList": [
                                     "168.0%",
                                     "180.6%",
@@ -304,7 +304,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "暴雷連斬ダメージ",
+                                "Desc": "Thunderclap Slash DMG",
                                 "ParamLevelList": [
                                     "84.0%×2",
                                     "90.3%×2",
@@ -324,37 +324,37 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒"
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s"
                                 ]
                             }
                         ],
                         "Icon2": "Skill_S_Keqing_02"
                     },
                     {
-                        "Name": "天街巡遊",
-                        "Desc": "雷電の力を爆発させ、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br>その後、剣影に隠れ、敵に迅雷の如き高速連斬を発動し、連続で<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。最後の一撃は大量の<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br><br><i>刻晴が生み出した剣術の中で最も速い技、満天の星すらも斬り落とせる。</i>",
+                        "Name": "Starward Sword",
+                        "Desc": "Keqing unleashes the power of lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color> in an AOE.<br>She then blends into the shadow of her blade, striking a series of thunderclap-blows to nearby opponents simultaneously that deal multiple instances of <color style='color:#FFACFF;'>Electro DMG</color>. The final attack deals massive <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>The swiftest technique in Keqing's personal arsenal is fast enough to bring stars crashing down.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Keqing_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -374,7 +374,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "連斬ダメージ",
+                                "Desc": "Consecutive Slash DMG",
                                 "ParamLevelList": [
                                     "24.0%×8",
                                     "25.8%×8",
@@ -394,7 +394,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "最後の一撃ダメージ",
+                                "Desc": "Last Attack DMG",
                                 "ParamLevelList": [
                                     "188.8%",
                                     "202.96%",
@@ -414,27 +414,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -458,56 +458,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "抵天の雷罰",
-                        "Desc": "雷楔継続中に再び<color style='color:#FFD780;'>星辰帰位</color>を発動すると、刻晴は<color style='color:#FFACFF;'>雷元素付与</color>状態を獲得する。継続時間5秒。",
+                        "Name": "Thundering Penance",
+                        "Desc": "After recasting <color style='color:#FFD780;'>Stellar Restoration</color> while a Lightning Stiletto is present, Keqing's weapon gains an <color style='color:#FFACFF;'>Electro Infusion</color> for 5s.",
                         "Icon": "UI_Talent_S_Keqing_05"
                     },
                     {
-                        "Name": "玉衡の貴",
-                        "Desc": "<color style='color:#FFD780;'>天街巡遊</color>発動時、刻晴の会心率+15%、元素チャージ効率+15%、継続時間8秒。",
+                        "Name": "Aristocratic Dignity",
+                        "Desc": "When casting <color style='color:#FFD780;'>Starward Sword</color>, Keqing's CRIT Rate is increased by 15%, and her Energy Recharge is increased by 15%. This effect lasts for 8s.",
                         "Icon": "UI_Talent_S_Keqing_06"
                     },
                     {
-                        "Name": "総務土地",
-                        "Desc": "璃月の探索任務の所要時間-25%。",
+                        "Name": "Land's Overseer",
+                        "Desc": "When dispatched on an expedition in Liyue, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "迅雷",
-                        "Desc": "雷楔継続中に再び<color style='color:#FFD780;'>星辰帰位</color>を発動すると、刻晴は消失位置と出現位置に攻撃力50%分の<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。",
+                        "Name": "Thundering Might",
+                        "Desc": "Recasting <color style='color:#FFD780;'>Stellar Restoration</color> while a Lightning Stiletto is present causes Keqing to deal 50% of her ATK as <color style='color:#FFACFF;'>AoE Electro DMG</color> at the start point and terminus of her Blink.",
                         "Icon": "UI_Talent_S_Keqing_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "苛捐",
-                        "Desc": "刻晴の通常攻撃と重撃が<color style='color:#FFACFF;'>雷元素</color>の影響を受けた敵に命中した時、50%の確率で元素粒子を1個生成する。<br>5秒毎に1回のみ発動可能。",
+                        "Name": "Keen Extraction",
+                        "Desc": "When Keqing's Normal and Charged Attacks hit opponents affected by <color style='color:#FFACFF;'>Electro</color>, they have a 50% chance of producing an Elemental Particle.<br>This effect can only occur once every 5s.",
                         "Icon": "UI_Talent_S_Keqing_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "登楼",
-                        "Desc": "<color style='color:#FFD780;'>天街巡遊</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Foreseen Reformation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starward Sword</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Keqing_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "調律",
-                        "Desc": "刻晴が<color style='color:#FFACFF;'>雷元素の関連反応</color>を起こした10秒間、攻撃力+25%。",
+                        "Name": "Attunement",
+                        "Desc": "For 10s after Keqing triggers an <color style='color:#FFACFF;'>Electro-related Elemental Reaction</color>, her ATK is increased by 25%.",
                         "Icon": "UI_Talent_S_Keqing_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "移燈",
-                        "Desc": "<color style='color:#FFD780;'>星辰帰位</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Beckoning Stars",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stellar Restoration</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Keqing_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "廉貞",
-                        "Desc": "通常攻撃、重撃、元素スキルまたは元素爆発を発動する時、刻晴の与える<color style='color:#FFACFF;'>雷元素ダメージ</color>+6%、継続時間8秒。<br>通常攻撃、重撃、元素スキルまたは元素爆発の発動による効果はそれぞれ別々でカウントされる。",
+                        "Name": "Tenacious Star",
+                        "Desc": "When initiating a Normal Attack, a Charged Attack, Elemental Skill or Elemental Burst, Keqing gains a 6% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 8s.<br>Effects triggered by Normal Attacks, Charged Attacks, Elemental Skills and Elemental Bursts are considered independent entities.",
                         "Icon": "UI_Talent_S_Keqing_04"
                     }
                 ]

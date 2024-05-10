@@ -4,481 +4,481 @@ var _AvatarFetterConfig_ = {
     "58": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "나루카미 다이샤를 관장하는 대무녀, 하쿠신 혈통의 계승자, 「영원」의 권속이자 친구, 그리고 라이트 노벨 출판사 「야에 출판사」의 무시무시한 편집장….<br>야에 미코의 직함은 그녀의 성격만큼 종잡을 수 없다.<br>다양한 이유로 야에의 「본모습」을 알아내려는 사람들은 텐료 봉행부에서 「야에 출판사」까지 줄 세울 수 있을 정도로 많지만, 지금까지 성공한 사람은 거의 없다.<br>왜냐면 야에는 의도적으로 본모습을 감춘 게 아니라 마음 내키는 대로 행동했을 뿐이기 때문이다. 정답이 없는 수수께끼였던 셈이다.<br>그녀가 영원히 「지혜와 미모를 겸비한 야에 미코님」이라는 것만 기억하면 된다",
+                "Title": "Character Details",
+                "Content": "The head shrine maiden of the Grand Narukami Shrine, descendant of Hakushin's lineage, Eternity's servant and friend, and the intimidating editor-in-chief of Yae Publishing House, a publisher of light novels...<br>Come to think of it, Yae Miko's nicknames are as myriad as her changeable moods.<br>The number of people who have tried to \"figure her out\" for various reasons could fill the streets from the Tenryou Commission estate to Yae Publishing House if you were to line them all up, but to this day, very few indeed have succeeded.<br>Not that Miko has ever intended to conceal anything, of course. Any capriciousness is but the result of doing as she wills and pleases. A riddle with no solution is no riddle at all, in any case!<br>You just need to remember that she will always be none other than the wise and beautiful Yae Miko.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "야에 출판사의 편집자들은 편집장에게 원고를 추천했다.<br>해당 작품은 필력이 수려하고 구성이 탄탄하며 소재도 유행하는 가벼운 연애물이다.<br>이런 원석은 조금만 다듬고 정교한 삽화와 함께 출시하면 잘 팔릴게 분명했다!<br>하지만 편집자들의 기대와 달리 야에 미코는 한숨을 내쉬며 편집자를 모두 소집했다.<br>담당 편집자는 머뭇거리다 물었다: 「야에 님 소재는 제가 정해준 겁니다…. 이게 요즘 유행하는 스타일 아닙니까?」<br>담당 편집자의 질문에 야에는 이렇게 답했다. \"참신하지만 소재에 얽매인 라이트 노벨은 한마디로 「자유롭지 못해.」\"<br>베스트 셀러의 소재와 양식은 그저 10년에 한 번씩 바뀌는 유행일 뿐.<br>유행을 타는 건 지름길이지만, 유행을 이겨낼 수 있는 자질이 있는 작품을 유행에 맡길 필요가 있겠는가?<br>「이 신입 작가에게 전해 줘, 쓰고 있는 『이야기』에 진지하게 임하면 된다고 말이야.」<br>투고 작가는 그 말을 듣고 며칠을 고민하다가 몇 달 뒤에 새로운 원고를 야에와 담당 편집자에게 보냈다.<br>담당 편집자는 그걸 보자 말문이 막혔고 야에 미코도 드물게 눈가를 찌푸렸다.<br>「음…. 이걸 어쩐담…골치 아픈걸」<br>「그래요! 아무리 소재에 신경 쓰지 않고 글을 쓴다고 해도, 『라이덴 쇼군으로 환생』은 도가 넘은 거 같아요!」<br>「소재? 그건 문제없어, 내가 걱정하는 건, 작가 필명이 너무 평범해서 이 작품에 걸맞지 않는다는 거야.」<br>「그걸 신경 쓰고 계셨군요…. 아, 아닙니다, 야에 님 마음에 드시면 됐습니다.」<br>얼마 후, 작가는 편집장의 제안으로 「카데노코지 겐자부로」라는 긴 필명으로 당당히 활동을 시작했다.<br>나중에 편집장이 여기서 영감을 얻어 「야에 궁사로 환생」 공모전을 열었다는 후일담이 있다",
+                "Title": "Character Story 1",
+                "Content": "Yae Publishing House's editors once submitted a certain manuscript to the editor-in-chief.<br>This work was well-written, clearly thought out, and the themes were romance with a side of comedy — a prime slice of the zeitgeist.<br>Such a gem would surely require but a thin coat of polish and a few beautiful illustrations to sell well!<br>But unexpectedly, Yae Miko did not seem pleased with this, instead heaving a deep sigh before calling for the various head editors.<br>One of them asked hesitantly, \"Lady Yae, I... Well, I did ask him to write on this topic, yes, but isn't this the hot genre of the day?\"<br>Faced with the editor's doubtful gaze, Miko gave her opinion forthrightly: that a book that should have been interesting yet was shackled at every turn by the topic was, simply put, \"not free enough.\"<br>Things like \"top sellers,\" \"genre fiction,\" these were naught but fads that would come and go every decade.<br>Getting with the times was a shortcut, yes, but if a work had the quality that could surmount this tide, why go with the flow nonetheless?<br>\"Pass this message to this new author of ours: tell him that there's no need to bother about genre. He just needs to write his story and write it well.\"<br>Upon hearing this, the author stopped writing for a time, as if suddenly having an epiphany. Several months later, a new manuscript was sent to Miko and her editors.<br>The latter were stunned, and even Yae Miko, who cared little about taboos, furrowed her brows slightly — a rare sight indeed.<br>\"Um... What do we do? This isn't good...\"<br>\"Exactly! I mean, there's 'not being concerned about genre, and then there's something like 'Shogun Almighty: Reborn as Raiden'... This is just too much!\"<br>\"Hmm? Genre? No, no, there's no problem with that — it's his pen name I'm worried about. It's too normal for a book like this.\"<br>\"Huh, so that was what you were concerned about... No, uh, never mind. As long as you're happy, Lady Yae.\"<br>Not long after, the author of this book would take to the literary stage with the Yae Miko-approved (and overly long) pen name \"Kadenokouji Kenzaburou.\"<br>As to how the editor-in-chief got the idea to start a \"Reborn as Guuji Yae\" writing submission event, that would be a tale for another day.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "궁사로서 가장 불편한 점이 있다면 매번 신사 축제 때마다 화려하게 차려입고 출석해서 신사를 지켜야 한다는 것이다.<br>밤하늘에 폭죽이 터지고 신사 안과 밖은 시끌벅적한데, 자신은 온종일 미소를 띠며 장엄한 자세로 신사를 지켜야 한다….<br>이건 유부가 세상에서 사라지는 것보다 끔찍한 일이다.<br>번개의 신의 권속은 수명이 남들보다 길다. 눈 깜짝하면 백여 년이 지난다. 기나긴 세월 동안 지루함이야말로 가장 큰 적이다.<br>만약 자신이 지루함에 익숙해져 썩은 나무처럼 된다면, 세상의 재미와 기회를 발견해내는 똑똑한 사람이 하나 사라지는 것이나 마찬가지다.<br>그러니 틈만 나면 자신을 위해 즐길 거리를 찾는 건 합리적이고 필수적인 일이 아닐 수 없지 않은가.<br>궁사의 직권을 조금 사용해도 문제없을 것이다!<br>축제 당일 밤 야시로 봉행이 보낸 나가노하라 특제 폭죽을 보고 야에 궁사는 만족스럽다는 듯 고개를 끄덕였다.<br>그날 밤 축제 의식은 늘 그렇듯 규칙대로 흘러갔다.<br>「궁사님」의 꼿꼿한 자태는 수많은 무녀의 경모심을 불러일으켰다.<br>야에는 조용히 유성처럼 쏟아지는 아름다운 빛 아래 앉아 축제에 오고 가는 사람들을 지켜봤다.<br>사과 사탕을 씹으면서 웅얼거리는 소리가 폭죽 소리에 묻혀 희미하게 들려왔다.<br>「나한테 궁사가 되라고 했을 때 몰래 빠져나와야만 축제를 즐길 수 있다는 말은 안 했잖아」",
+                "Title": "Character Story 2",
+                "Content": "If there was something inconvenient about being the Guuji, it is that she must attend every shrine ceremony, dressed up to the nines and in her proper place in the sanctuary.<br>The fireworks paint the night skies as they blossom, and the sounds of human merriment fill the shrine, and yet she must sit within, a solemn smile on her face...<br>Such tragedies are even more frightful to Miko than the possible wholesale disappearance of Fried Tofu from Teyvat.<br>With the somewhat longer span of years that the Electro Archon's servants have, a hundred years pass in the blink of an eye. As the years fly by, boredom becomes the greatest foe.<br>And if even she were, archon-forbid, one day to accept sitting quietly still, obstinate as deadwood, would the world now sorely lack for another clever person adept at discovering fun and grasping opportunity?<br>As such, looking for fun things to do in every nook and cranny can only be the most reasonable and necessary course.<br>And if she were to, say, utilize her authority as Guuji in making fun things happen — why, some things are unavoidable, are they not?<br>On the day of the festival, Guuji Yae would nod in satisfaction as she received a delivery of fireworks from the Yashiro Commission — of Naganohara construction and specially-made to boot.<br>That night's ceremony was, of course, performed with perfect respect to all etiquette and rites.<br>The sight of the \"Lady Guuji\" kneeling gracefully the whole night through would be the object of awe for all the other shrine maidens.<br>In the meantime, she would sit beneath the meteor shower of light adorning the skies, watching the festival-goers as they came and went.<br>And the din of the fireworks covered the mumbling that came between teeth chewing on a candy apple.<br>\"You know, when you asked me to become Guuji, you never mentioned that I'd only ever be able to sneak outside to watch the festivities from then on.\"",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "재미를 추구하고 즐거움을 찾는 건 미코의 일상 원칙이다.<br>사람을 연구하는 걸 좋아하는 그녀에게 있어서 「입장」과 「덕행」 같은 도덕적 척도의 우선순위는 「재미」에 한참 밀린다.<br>신앙이 다른 대무녀나, 적진의 대장도 얼마든지 미코의 마음에 들 수 있다.<br>…물론 그 관심은 사소하지만 귀찮은 일이 될 수도 있지만….<br>미코는 신사에서 성실히 일하는 부하와 충성스러운 후배보다, 카노 나나라는 무녀에 더 관심을 보인다.<br>미코의 소설 동호인——카노 나나는 매일 사유를 챙겨주느라 고민이 많다.<br>미코가 방에서 누워있으면 이따금 사유가 창가에 스쳐 지나가고 얼마 후에 화난 카노 나나의 발소리가 들려온다.<br>이런 관계는 번개와 비바람 같아서 미코의 흥미를 돋웠다. 그녀는 가끔 카노 나나에게 엉뚱한 곳을 알려줘 상황이 지속되게 유도했다.<br>한 번은 사유가 미코에게 낮잠 시간을 마련해 준 것에 대해 감사의 뜻을 표하고, 오후의 햇빛이 가장 기분 좋다고 말했다.<br>그 말 때문일까, 화창한 어느 날 미코는 평범한 이나즈마 여인으로 변신한 채 하산하여 하루를 보냈다.<br>동네에 있는 「아이사 대중탕」, 하나미자카의 「키미나미 요정」, 길가의 「오구라의 가게」…. 이 모든 곳에 들른 미코는 만족했다.<br>밤에는 「만능 산고 탐정소」에 가서 오면서 들은 동물 실종 사건을 의뢰했다.<br>「아이고, 주인들이 참 슬프게 울더군요. 두 탐정님들 어서 그들을 좀 도와주세요!」<br>모든 일을 마치고 거리를 누비는 여인은 미소를 참지 못했다.<br>이런 신분으로 이나즈마 일상에 참여하는 건 정말이지 즐거운 일이었다.<br>스쳐 지나갔던 쿠죠 사라의 의심 어린 눈초리가 없었다면 더 좋았을 텐데 말이다.<br>다만 「아이사 대중탕」 사장한테는 조금 미안했다. 이국적인 온천은 훌륭했지만, 거기에 여우 털을 꽤나 남겼기 때문이다",
+                "Title": "Character Story 3",
+                "Content": "Pursuing fun and finding happiness is how Miko lives her everyday life.<br>For someone who enjoys studying humanity like her, \"perspectives\" and \"virtue\" play distant second fiddles to \"fun.\"<br>Even a great shrine maiden of a different faith or an enemy general might pique her interest.<br>...That said, this appreciation can sometimes lead to some innocuous trouble.<br>As opposed to those conscientious underlings or worshipful juniors, Miko's favorite person at the shrine is a shrine maiden named Kano Nana.<br>Yes, that Kano Nana, the novel enthusiast (just like Miko) who constantly frets over Sayu.<br>While laying about indoors, Miko would often see Sayu flash past the window, followed not long after by a hurried and angry Kano Nana.<br>Like lightning and thunder they were, which caught Miko's attention, to the point where she would even sometimes give wrong directions just to let the ruckus go on for a little longer.<br>There was another time when Sayu told Miko that the afternoon sun was the most pleasant after the latter had helped her steal some time for napping.<br>Perhaps encouraged by these words, Miko would transform into an ordinary Inazuman lady on a wonderfully sunny afternoon, descend from the mountain and have a day out.<br>The Aisa Bathhouse in the city, Hanamizaka's Kiminami Restaurant, Ogura Textiles and Kimonos by the streetside... she did not miss a single store, and every one was an enjoyable experience.<br>And in the evening, she was at Bantan Sango Detective Agency to tell them of a missing animals case that she had heard about on the way.<br>\"But you really must help, good detectives. I mean, one can barely stand to watch those owners cry their eyes out as it is...\"<br>Having done all this, the lady could not help but let slip a pleased smile.<br>Taking part in Inazuma's daily life in such an identity really was fun.<br>Well, except that part where Kujou Sara shot her a suspicious glance as they passed each other by.<br>Right, and also, she probably owed the boss of Aisa Bathhouse an apology — the outland-styled hot springs were indeed very good, but she might have accidentally shed some fox fur during the soak.",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캐릭터 스토리4",
-                "Content": "옛날 옛적에, 인간들은 요괴에 대해 얘기할 때 「옛날 옛적에」라는 말을 붙이지 않았다.<br>텐구가 하늘을 날고 오니들이 전쟁터를 누비고, 너구리 요괴가 논두렁에, 여우 신선이 인간 세상에 출몰했다.<br>나루카미의 깃발 아래 요괴들은 믿을 수 없는 힘으로 힘겹게 화전 농사를 짓던 인간들의 개척을 도와줬다.<br>산으로 피신해 바닷가에 성을 짓는 것으로 이나즈마는 시작됐다.<br>요괴 중 가장 존귀한 「하쿠신 호왕(狐王) 일족」은 대대로 대요괴를 배출했으며 세간에 수많은 이야깃거리를 남겼다.<br>요괴들은 술자리에서 자연스럽게 저마다 자신이 또 하나의 전설을 세웠다며 허풍을 떠벌리곤 했다.<br>술자리에서 오고 가는 이야기의 진위를 알 순 없었지만, 다들 따지지 않고 재미로만 들었다. 그렇게 시간이 흐르고, 「모노가타리 대회」가 생겨났다.<br>그때마다 우라쿠사이가 술잔을 높이 들고 이야기를 하여 요괴들의 눈길을 끌었고, 잔치를 주최한 호재궁(狐斋宫)조차 미소를 그치지 못했다.<br>당시 어린 여우 모습이었던 미코는 항상 호재궁 어깨에 올라타서 우라쿠사이 이야기의 허점을 집어내곤 했다.<br>지혜로운 우라쿠사이는 수염을 만지작거리며 금방 적당한 변명을 늘어놓았다.<br>하지만 미코는 그래도 새로운 허점을 찾아냈고 우라쿠사이는 변명을 반복했다. 호재궁이 웃으며 청중들이 다음 얘기를 기다리고 있다면서 그 둘을 말릴 때까지 말이다. <br>술자리가 무르익고 수많은 이야기가 오고 갔다. 요괴들은 취해서 더 이상 제대로 된 말을 할 수 없었다.<br>그러자 요괴들은 언쟁을 멈추고 요력으로 날아올라 누가 하늘의 달을 가릴 수 있는지 내기하여 1등을 가려내기로 했다.<br>——그리하여 「달이 없는 밤의 백귀야행」이라 불리게 되었다.<br>오백 년이 지나고 어린 여우는 당당한 대요괴로 성장했다.<br>왕년 같이 술을 마시던 요괴들은 전쟁과 역사 속에서 사라졌고, 남은 혈통도 갈수록 옅어졌다.<br>그렇게 「백귀야행」은 「옛날 옛적」의 전설이 되어버렸다",
+                "Title": "Character Story 4",
+                "Content": "A long, long time ago, humanity did not need to use the phrase \"a long, long time ago\" to preface tales about youkai.<br>The tengu dominated the skies, the oni swept across the battlefield, the tanuki were seen along small paths, and the kitsune walked amongst humans.<br>Under the banner of Narukami, the incredible powers of the youkai host were used to help humans through an era of strife and poverty.<br>Seeking refuge in the mountains, they built a city by the sea, and so began Inazuma.<br>Amongst the youkai, the lineage of Hakushin Kitsune was the most revered, and it was this great line that left a great many tales amongst humans.<br>Whenever the youkai gathered to feast and sup together, a little braggadocio about how their latest exploits had become legend anew was very much a given.<br>Of course, considering the amount they would drink, most tales told afterward would diverge a little from the truth. But no one minded, asking only that the tale be interesting. As time passed, this became known as \"hyakumonogatari daikai,\" or \"the great meeting of a hundred tales.\"<br>It was no uncommon sight to see Urakusai raise his cup and speak, holding all the other youkai spellbound with his story, drawing even smiles from Kitsune Saiguu, the organizer of the event.<br>Instead it was Miko, who was then in the form of a young kitsune, who would perch on Kitsune Saiguu's shoulder and relentless peck at any loopholes in Urakusai's story.<br>Urakusai, being a cool-headed and brilliant gentleman, would explain as he twirled his beard.<br>But Miko could always find something new to nitpick, and so they would go, back and forth, until Lady Saiguu would smile and call both parties to a halt: the audience wanted to hear the next part, after all.<br>After another three rounds of drink and several more rounds of stories, the company would be hard-pressed to even string a sentence together, let alone a story.<br>And so the gathered youkai would dispense with the word-fencing and use their powers to take to the skies to see who could best cover the sky and moon with their powers.<br>And thus it was said that \"a hundred youkai shall parade upon a moonless night.\"<br>Five hundred years on, that little kitsune has already become a mighty youkai in her own right.<br>As for the youkai who drank with them in those days, they disappeared amidst war and history, and their remaining bloodlines grow thinner by the day.<br>And thus did their great parade, the Hyakkiyakou, become something that happened \"a long, long time ago.\"",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캐릭터 스토리5",
-                "Content": "이나즈마의 검은 예로부터 천하에 이름을 떨쳤다. 「뇌전오전」의 걸작은 국가의 보물이었다.<br>하지만 고작 몇 년 만에 다섯 개의 전승 대부분이 사라졌다.<br>여파는 권력자들에게까지 퍼졌다. 연루된 대가문은 문책당해 유배됐다.<br>야시로 봉행을 관장하던 카미사토 가문조차 감독 소홀로 연루되었다.<br>쇼군이 최종 판결을 내리기 전에 오랫동안 정사에 관여하지 않던 궁사가 탄원해서 카미사토 가문을 구했다.<br>덕분에 카미사토 가문은 큰 피해를 입었지만 파면만은 면할 수 있었다.<br>그후 수년 동안 외부에선 궁사의 이 행동에 대해 여러 추측이 떠돌았다.<br>하나는 야시로 봉행과 나루카미 다이샤가 밀접한 관계라서 자신의 입장을 대변하는 카미사토 가문을 도운 것이라는 설이었다.<br>하지만, 나루카미 다이샤는 독립된 세력이며 궁사는 평소에 정치에 관심이 없어 보였다. 야시로 봉행을 돕는 건 이익보다 위험이 더 컸으니 현명한 선택이 아니었다.<br>또 하나는, 사건에 다른 사정이 있고 연루자가 너무 많아서 궁사가 야시로 봉행까지 파면 당하면 이나즈마에 혼란을 초래할까 봐 나섰다는 설이었다.<br>일리가 있어 보이지만 자세히 생각해보면 말이 안 됐다. 대가문의 흥망성쇠는 속세에서 흔한 일이며, 카미사토 가문이 실각한다 하더라도 야시로 봉행은 새로운 주인을 맞이할 것이다.<br>그 외에 미코는 여파가 안정되자 당시 카미사토 가문 가주와 밀담을 나눴다는 설도 있었다.<br>——하지만 늙고 중상을 입은 카미사토 가문 가주에게 무슨 힘이 있었겠는가?<br>세간의 모든 추측에는 답이 없었다.<br>후에 미코가 그날 남긴 말이 가법처럼 카미사토 저택에 남게 됐다는 사실을 사람들은 알지 못했다.<br>「카미사토 가문이 이번 사태에서 살아남을 수 있었던 건 쇼군의 관용 덕분이니, 쇼군의 은혜를 잊지 마시오.」<br>이 한마디 인연을 통해 야시로 봉행의 미래의 위치가 정해졌다.<br>훗날 이나즈마에 폭풍이 몰아칠 때 다른 두 봉행과 대립하는 일이 있더라도, 야시로 봉행 카미사토 가문은 은혜를 기억하고, 「쇼군」의 영원의 길을 따를 것이다.<br>궁사는 바둑판에서 후회 없는 한 수를 두었다",
+                "Title": "Character Story 5",
+                "Content": "The swords of Inazuma have always been famous the world over, and the best works of the Raiden Gokaden in particular are national treasures.<br>However, only a short time ago, more than half of the five artisan lineages were cut off.<br>A great number of powerful people were caught up in that conspiracy, and those responsible were all called to account and banished.<br>Even the Yashiro Commission's Kamisato Clan was implicated due to their failure in supervising their subordinates...<br>But before the Shogun could give her final judgment, the Lady Guuji, who usually did not meddle in government affairs, suddenly interceded, rescuing the Kamisato Clan in their hour of peril.<br>Thus, while they suffered a serious blow, they were spared from dismissal.<br>In the years that followed, others would speculate greatly concerning the Guuji's actions.<br>Some observed the close relations between the Yashiro Commission and the Grand Narukami Shrine, and guessed that she had intended to foster advocates loyal to her.<br>And yet the shrine had always been an entity unto itself, and the Lady Guuji did not usually meddle in governance. Thus this action seemed a sacrifice greater than the reward — hardly a wise decision.<br>Some others said that the Guuji suspected something to be wrong with the whole situation, and now that the list of those involved was so extensive, any major shakeup in the Yashiro Commission could destabilize Inazuma itself.<br>This thought, too, seemed reasonable on face, yet did not stand up to scrutiny. After all, was not the rise and fall of great houses merely ordinary in the grand scheme of mortal affairs? And even if the Kamisato were to fall from grace, new leadership for the Yashiro Commission would emerge.<br>Yet another story said that Miko engaged in secret talks with the Kamisato clan head just after the initial shockwaves had died down.<br>But the wounded clan was like a candle in the wind at this point. What power could they have to change the situation?<br>To this day, all these speculations have never amounted to anything, nor have any answers emerged concerning Miko's actions and motivations.<br>But what none know is how Miko's words that day would become as engraved into the Kamisato Clan as their house's crest.<br>\"That the Kamisato Clan has survived this incident is only due to the Shogun's mercy. Do not forget this in the days that follow.\"<br>These words would serve as a seed of destiny, foreshadowing the Yashiro Commission's future position.<br>In some other time, if a storm were to descend upon Inazuma, and even if they were to come into conflict with the other two commissions, the Yashiro Commission's Kamisato Clan would remember the favor they were shown and abide the Shogun's path to Eternity.<br>This was a move that the Guuji played with no regrets whatsoever.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「진화회」",
-                "Content": "「진화회」는 텐료 봉행이 앞장서고 나루카미 다이샤가 주관하는 관례적인 의식이다. 한 해 동안 신의 가호를 구하고 화재가 일어나지 않도록 빌기 위해 행해진다.<br>이나즈마는 목제 건물이 많아 화재가 나면 큰 피해를 볼 수 있다.<br>텐료 봉행은 쇼군의 명을 받아 소방대를 만들어 불을 껐고, 나루카미 다이샤에 부탁해서 「진화회」를 열어 사람들을 진정시켰다.<br>그렇게 백여 년 동안 소방 안전은 뿌리를 내렸고 더 이상 큰 화재가 발생하지 않았지만, 매년 개최하는 「진화회」는 전통으로 남았다.<br>의식에서 무녀는 아름다운 춤을 추고, 사람들은 아낌없이 기부한다…. 기부금은 텐료 봉행과 신사가 4:6으로 나눠 가진다.<br>야에 미코는 「야에 출판사」를 세울 경비가 부족하자 신사에 있는 모든 의식을 일일이 살펴보다가 오래된 전통인 「진화회」를 주목했다.<br>「진화회는 분명 나루카미 다이샤가 준비하는 의식인데, 어째서 텐료 봉행과 기부금을 나눠야 하지?<br>게다가 그 기부금은 쿠죠 늙은이의 주머니로 들어가겠지. 소방대는 보너스도 한번 못 받았는데.」<br>그리하여 올해 「진화회」 형식은 무녀의 춤이 아니라 대대적인 라이트 노벨 공모전으로 개편됐다.<br>공모전을 운영하고 작품을 출판하는 「야에 출판사」는 자연스럽게 「진화회」의 경비로 개업할 수 있었다.<br>그리고 출판의 수입은 모두 신사의 주머니로 들어갔다.<br>「화재는 줄어들었는데, 기부금이 늘어나는 건 백성들을 혹사시키고 물자를 낭비하는 것을 막고 민생에 지장을 주지 않도록 하기 위한 것이다.<br>하물며 기원을 거슬러 올라가면 시문서화야 말로 신을 기쁘게 해드리는 방식 아니겠는가——설마 그대들은 나보다 제사를 지내는 법을 잘 아는가?」<br>불쑥 찾아온 쿠죠 타카유키에게 야에 미코가 정색하며 말했다.<br>텐료 봉행은 어쩔 수 없이 부하를 데리고 어두운 얼굴로 요고우산을 떠났다.<br>그들이 신사를 떠나는 순간, 정색하던 미코가 봉납함에서 주석을 반쯤 단 소설 원고를 꺼냈다는 것을 그들은 추호도 몰랐을 것이다",
+                "Title": "Fire-Soothing Festival Committee",
+                "Content": "The Fire-Soothing Festival Committee was once an organization chaired by the Tenryou Commission and managed by the Grand Narukami Shrine, whose remit was to pray for a lack of any fires in the coming year.<br>In those days, Inazuman houses were mostly made of wood, and any carelessness while handling fire could lead to disaster.<br>Thus, the Tenryou Commission was charged by the Shogun with setting up fire brigades to conduct rescues and damage control when fires did break out, and they also requested that the Grand Narukami Shrine set the Fire-Soothing Festival Committee up to comfort the frightened people.<br>In later years, anti-fire precautions would become second nature and serious cases would no longer occur often, but still the annual festival would remain.<br>The shrine maidens would dance elegantly, and the people would give generously... with the proceeds split forty-sixty between the Commission and the Shrine.<br>When Yae Miko was faced with financial issues while attempting to start Yae Publishing House, she considered the various services that the shrine ran at the time before locking onto this ancient traditional committee.<br>\"I mean, the busywork is solely done by the Grand Narukami Shrine, so why do we have to split the proceeds with the Tenryou Commission?\"<br>\"What's more, all that Mora's just going into Kujou Senior's pockets. It's not like the fire brigade has ever gotten a year-end bonus or anything.\"<br>As such, after some preparation, the Fire-Soothing Festival of that year would be changed to no longer feature dancing shrine maidens but a grand, rollicking light novel submission contest.<br>The organizing body for this competition and any subsequent publications, the \"Yae Publishing House,\" would also \"borrow\" the Fire-Soothing Festival Committee's budget.<br>As for the profits? Into the shrine's coffers they went.<br>\"Well, we no longer have many fires, and yet our budget keeps increasing. Thus, this restructuring relieves the financial burden placed upon the people.\"<br>\"Also, the study of lore and the writing of literature and poetry is also a way of pleasing our Archon — surely you do not claim to know more of ritual and ceremony than I?\"<br>That was what Yae Miko said most solemnly to Kujou Takayuki when he came by unannounced.<br>The Tenryou Commissioner was ultimately forced to leave the way he came, stormy-faced, along with his attendants.<br>Little did any of them know that the moment they stepped out of the shrine, the somber Lady Miko would pluck a novel manuscript from the nearby offering box and continue annotating it.",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "신의 눈",
-                "Content": "「그건 온 세상을 뒤흔드는 법술 대결이었다. 적이 파도를 가르고 날아오자 천지가 동요했다!<br>궁사님이 고헤이를 들고 장엄한 모습으로 천천히 요고우산 정상에 올랐다.<br>무녀들은 옆에서 주문을 외웠다. 순간 구름이 하늘을 가리고 천둥소리가 울렸다!」<br>「……」<br>「대결이 길어지자 궁사라고 해도 빈틈을 보였다. 적은 놓치지 않고 공격해왔다!<br>순간 한 줄기 벼락이 떨어졌고 궁사 앞에는 빛나는 신의 눈이 놓여있었다!<br>궁사가 신의 눈을 꽉 쥐고 정신 차려 신의 힘을 뿜어냈다….」<br>「잠깐! 그거 다 지어낸 이야기죠?」<br>「음? 그럼 다른 얘기를 해줄게. 그날 난 하나미자카에서 통쾌한 「라멘 대결」을 했어….<br>「라멘 먹다가 신의 눈을 얻었을 리 없잖아요!」<br>「별로 상관없잖아, 어차피 너희들은 이런저런 「이야기」를 들으러 온 거 아니니?」<br>궁금해하는 여행자에게 야에 미코는 의미심장한 미소를 지었다.<br>「만약 내가 솔직하게 『내 신의 눈은 진짜처럼 보이는 장식품일 뿐이다』라고 말하면, 믿어 줄 거야, 꼬마야?」",
+                "Title": "Vision",
+                "Content": "\"That was a contest of magic for the ages! The foe split the seas as they strode across the skies, heaven and earth changing hue as they approached!\"<br>\"Gohei in hand, the Lady Guuji was solemn as she strode up Mt. Yougou.\"<br>\"All around her the shrine maidens chanted their mantras as the clouds masked the sun, the thunder waiting within for the moment to strike!\"<br>\"...\"<br>\"The battle was a grinding, protracted affair. In time, even the Guuji began to falter, and the enemy seized that opening, lashing out with great force!\"<br>\"Just then, a bolt of lightning descended like a falling star before the Guuji — a glimmering Vision!\"<br>\"Grasping it in her hand, the revivified Guuji showed forth her power and...\"<br>\"Now wait just a minute! None of what you just said happened, right?\"<br>\"Hmm? Well, how about this then? It all started the day when I had a most vicious \"Ramen Duel\" down in Hanamizaka...<br>\"Oh, come on! Nobody's ever gotten a Vision from eating ramen!\"<br>\"But wouldn't that be interesting? I mean, these are the sorts of stories you like to hear, right?\"<br>Yae Miko gave a thin, enigmatic smile as she was faced with the traveler's curiosity.<br>\"After all, would you believe me if I said that 'my Vision is purely ornamental, just for show,' little one? Hardly — not even if it were the truth.\"",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "첫 만남…",
-                "Content": "난 나루카미 다이샤의 궁사야. 네 일거수일투족을 확인하고자 방문했지. 이는 다이샤의 명이니… 훗, 그렇게 긴장할 거 없어. 겉치레 말일 뿐이니까. 그래야 쉴 수 있는 정당한 명분이 생기지. 자, 어서 나한테 재밌는 일을 보여줘",
+                "Title": "Hello",
+                "Content": "I am the Guuji of the Grand Narukami Shrine. The purpose of my visit is to monitor your every move, for such is the order of the shrine... Oh, come on, don't be so nervous. It's only officialese, for goodness' sake. I couldn't just go gallivanting around for no reason at all, could I? Now, come on, do something amusing for me.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 창의적 글쓰기",
-                "Content": "최근 야에 출판사에 이세계 전이물이 너무 많아. 흥, 자기들이 속한 세계에 그렇게 불만이 많은 건가?",
+                "Title": "Chat: Creative Writing",
+                "Content": "Traveling to other worlds is all that anyone seems be writing about these days. Huh, goodness knows what they find so disappointing about their own world.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 이야기",
-                "Content": "대다수 사람들의 일생은 글로 적어도 겨우 몇 줄이야. 따분한 이야기들뿐이지",
+                "Title": "Chat: Stories",
+                "Content": "Most humans could have the entirety of their fleeting lives chronicled in but a few short lines... Their stories really make for terribly dull reading.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 속세",
-                "Content": "난 변하지 않는 것도 일종의 아름다움이라고 생각해. 휴, 하지만 속세에 변하지 않는 게 있을까?",
+                "Title": "Chat: Mortal World",
+                "Content": "Personally, I think the idea of things staying the same forever is quite beautiful. *sigh* But alas, that is simply not the way the world works.",
                 "Tips": []
             },
             {
-                "Title": "비가 올 때…",
-                "Content": "비가 내린 후엔 온몸의 털이 다 축축해져…",
+                "Title": "When It Rains",
+                "Content": "If this rain keeps up, my fur will be dripping wet...",
                 "Tips": []
             },
             {
-                "Title": "번개가 칠 때…",
-                "Content": "천둥을 무서워하는 사람이 많지. 하지만 난 천둥소리가 아주 친근하게 느껴져",
+                "Title": "When Thunder Strikes",
+                "Content": "Many people dread the sound of thunder... To me, it sounds fondly familiar.",
                 "Tips": []
             },
             {
-                "Title": "눈이 올 때…",
-                "Content": "아직 지혜가 없는 여우는 눈밭에 머리를 묻고 먹이를 찾지… 나의 그런 모습을 보고 싶다고? 훗",
+                "Title": "When It Snows",
+                "Content": "I always see these non-sentient kitsune pouncing headfirst into the snow, scavenging for food... Hmm? You'd like to see me do that? Hah! I'm sure you would.",
                 "Tips": []
             },
             {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침. 기운이 없어 보이네. 어제 잘 못 잤어? 어머, 설마 간밤에 나쁜 짓이라도 하러 갔다 왔니?",
+                "Title": "Good Morning",
+                "Content": "Morning. You look awfully drowsy, didn't you sleep well? Tsk-tsk, come on then, what is it? What mischief were you up to last night, hmm?",
                 "Tips": []
             },
             {
-                "Title": "점심 인사…",
-                "Content": "음~ 고민이야. 점심에 뭐 먹지? 유부는 질렸고 담백한 게 먹고 싶은데. 그러고 보니 야시로 봉행의 아가씨를 못 본 지도 꽤 됐네. 그 애가 만든 디저트를 먹으러 가자",
+                "Title": "Good Afternoon",
+                "Content": "Hmm... ugh, what a headache. What should I have for lunch? Not Fried Tofu again, I'm in the mood for something a little lighter today. Ah — I know. I haven't seen the Yashiro Commission girl in a while. Let's get her to make us a little something.",
                 "Tips": []
             },
             {
-                "Title": "저녁 인사…",
-                "Content": "오늘처럼 달빛이 청아한 날을 그냥 보내긴 아깝지. 나랑 같이 달밤의 산책이라도 갈래? 거절은 거절할게",
+                "Title": "Good Evening",
+                "Content": "The moon is simply magnificent tonight. We mustn't squander it. Come, join me for a moonlight stroll — I won't take no for an answer.",
                 "Tips": []
             },
             {
-                "Title": "굿나잇…",
-                "Content": "잠에 들 시간이야. 하, 밤에 천둥소리가 안 들리면 잠도 편하게 못 잔다니까",
+                "Title": "Good Night",
+                "Content": "I suppose I should get some sleep. Hmm, I must say, I do find it hard to doze off peacefully without the soothing sound of thunder booming in the background.",
                 "Tips": []
             },
             {
-                "Title": "야에 미코 자신에 대해 · 영원함",
-                "Content": "영원이란 건 지금 갖고 있는 걸 잃지 않는 거야. 다른 관점으로 보면, 더 많은 걸 손에 넣을 가능성도 포기하는 셈이지. 하지만 세상일이 다 그렇듯이, 모든 걸 손에 넣을 순 없어",
+                "Title": "About Yae Miko: Eternity",
+                "Content": "Eternity means never having to let go of what you already have. But on the other hand, it also means giving up on all other possibilities. That's just the way of the world... No one can have everything.",
                 "Tips": []
             },
             {
-                "Title": "야에 미코 자신에 대해 · 취미",
-                "Content": "인간은 재밌어. 그래서 난 인간이 좋아. 짧은 생을 살지만 한낮의 태양처럼 환한 빛을 내잖아. 어떤 빛은 오랜 시간이 흘러도 꺼지지 않지. 그런 인생을 읽는 건 즐거운 일이야",
+                "Title": "About Yae Miko: Interests",
+                "Content": "Humans are just fascinating creatures, that's why I'm so fond of them. They live such short lives, but for the time they're around, they shine as bright as the midday sun. There are some whose light never grows dim, even over great stretches of time... These are the lives that make for real page-turners.",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 작가",
-                "Content": "재미없어. 이 책도 따분하기 그지없군. 휴, 이 사람들은 대체 왜 작가가 된 거야? 참, 네 경험을 써서 야에 출판사에 투고해 볼래? 나도 재미 좀 볼… 분명 잘 팔리겠지",
+                "Title": "About Us: Authorship",
+                "Content": "Boring. Utterly boring... Ugh, what could have possibly persuaded these people to become authors? Say, why don't you write out your story and submit it to Yae Publishing House? I'm sure that would keep me amused— Ahem, I mean, I'm sure it would be a best-seller.",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 마모",
-                "Content": "자신을 가두면 더 빠르게 「마모」될지도 몰라. 거울로 삼을 수 있는 사람 하나 없이 혼자만 있는 세계가 얼마나 끔찍한데… 우리가 함께 있을 때 서로를 비춰주는 건 아주 중요한 일이야",
+                "Title": "About Us: Erosion",
+                "Content": "Sealing yourself away from the rest of the world may only serve to accelerate the effects of erosion... Imagine, a world consisting of you and you alone, with no one else to reflect you back at yourself... how awful that would be. Whenever we are together, it is vital that we always shine a light for each other, okay? It's rather difficult to remain enlightened in the dark.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "내가 「신의 눈」을 착용하는 방식이 맘에 든다고? 보는 눈 있구나. 그럼… 한번 만져볼래?",
+                "Title": "About the Vision",
+                "Content": "You're saying... you like how I wear my Vision? You certainly have an eye for a priceless treasure. Well then, I bet you'd like to pet it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "기름이 8할 정도 열이 오르면 두부를 넣고 약한 불로 줄여. 그리고 황금빛으로 튀겨질 때까지 기다렸다가 건져내면 돼. 이 세상에 따끈따끈한 유부보다 맛있는 건 없을 거야. 음? 만드는 법은 다 가르쳐줬는데 왜 아직도 멍하니 있어?",
+                "Title": "Something to Share",
+                "Content": "Heat oil on a medium-high flame in a pot. Add the tofu and reduce the heat to a low flame. Cook until golden-brown, take it out, then serve piping hot. There you have it, Fried Tofu. There is nothing more delicious in this world. Well, I've told you how to make it, have I not? Why are you still standing there?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "나루카미 다이샤에선 고개를 들면 언제나 보이니까, 가끔 지겨울 때도 있지. 그 신성한 벚나무는 나와 운명으로 엮였으니 어쩔 수 없어",
+                "Title": "Interesting Things",
+                "Content": "Though I occasionally get a little weary of the sight of it — I can't exactly avoid seeing it at the Grand Narukami Shrine, after all — my fate is intimately intertwined with the Sacred Sakura.",
                 "Tips": []
             },
             {
-                "Title": "라이덴 쇼군에 대해…",
-                "Content": "나오고 싶으면서 자기 자신을 일심정토에 가두는 건 고문이나 마찬가지지…. 다른 관점에서 보면 나름 귀엽기도 하지만",
+                "Title": "About the Raiden Shogun",
+                "Content": "Locking herself away in the Plane of Euthymia when she clearly wants to be out — it's just willful self-torture, really... On the other hand, it's also rather stubborn-but-cute, don't you think?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "카미사토 아야토에 대해…",
-                "Content": "야시로 봉행 가문의 그 녀석은 어렸을 때부터 얌전하지 않았어. 겉으론 친절한 미소를 띠고 있지만, 속으론 무슨 생각을 하는지 모르겠다니까. 정말 짜증 나…. 흥, 우리가 같은 부류라니? 동족 혐오란 말은 당치도 않아",
+                "Title": "About Kamisato Ayato",
+                "Content": "The Yashiro rascal... he's always been an unpredictable one, even as a child. Don't be taken in by his warm smile. There's no knowing what devious scheme might be brewing inside his head — it's really quite maddening... What do you mean, \"sly as a fox\"? Hmph, if you're trying to insinuate that he and I are anything alike, you are sorely mistaken.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "카미사토 아야카에 대해…",
-                "Content": "난 야시로 봉행의 그 소녀가 참 마음에 들어. 무슨 일이든 똑 부러지게 처리하잖아. 근데 야시로 봉행은 항상 고생만 하고 좋은 소리는 못 듣는 일만 해. 가엽기도 하지. 카미사토 가문 사람이 아니었으면 진작 야에 출판사로 데려왔을 텐데",
+                "Title": "About Kamisato Ayaka",
+                "Content": "I'm very fond indeed of the Yashiro Commission girl. She adroitly handles every matter that comes before her. Unfortunately, it's often thankless work. Pity. Were she not a member of the Kamisato Clan, I would have long since snatched her up for the Yae Publishing House.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "쿠죠 사라에 대해…",
-                "Content": "그 어리석은 텐구는 아버지에 비하면 너무 아둔해… 뭐랄까, 무뚝뚝하고 솔직한 것도 나름의 장점이 있지만… 아무튼 앞으론 신사에서 날 가로막고 에이에 대해 캐묻지 않았으면 좋겠어",
+                "Title": "About Kujou Sara",
+                "Content": "Not the sharpest tengu in the forest — she certainly didn't inherit the brilliant mind of daddy tengu, that's for sure. *sigh* How shall I put this? I suppose being blunt and dispensing with tact has its own advantages... But I do hope that the next time she visits the shrine, she keeps to herself. I've got better things to do than answer her incessant questions about Ei.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "요이미야에 대해…",
-                "Content": "나가노하라의 폭죽은 일상 속에서 그나마 매년 기대되는 거라고 할 수 있어. 며칠 전에 그 애가 텐료 봉행 부지에서 폭죽을 터트리며 난리를 쳤다지. 후후, 쿠죠 가문 사람은 얼굴이 새빨개질 정도로 화났을 거야. 그 장면을 직접 못 봐서 너무 아쉽네",
+                "Title": "About Yoimiya",
+                "Content": "Naganohara fireworks are well worth the wait every year. Word is that she caused quite an uproar among the Tenryou Commission recently by setting off fireworks all over the place. Heh, I'm sure the members of the Kujou Clan must've turned purple with rage... A pity that I couldn't be there to see it for myself.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "감우에 대해…",
-                "Content": "그러고 보니 감우 언니를 안 본 지도 오래됐네. 이나즈마에 쇄국령이 실시되기 전에 리월과 이나즈마 사이의 교류는 전부 나랑 감우 언니가 만나서 의논하곤 했는데, 어찌나 믿음직하던지. 다음에 리월에 갈 기회가 생기면 신선한 바다 불로초를 더 가져다줘야겠어",
+                "Title": "About Ganyu",
+                "Content": "Hmm, now that you mention it, it's been a while since I last saw Ganyu. Before the Sakoku Decree came into effect, the two of us would often meet to discuss bilateral relations between our two nations. I always found her quite reliable. The next time you go to Liyue, take her some more fresh Sea Ganoderma for me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "산고노미야 코코미에 대해…",
-                "Content": "지금의 무녀들은 하나같이 귀엽다니까. 그 아이가 태평 신악의 춤을 추면 어떤 모습이려나. 물고기들도 같이 춤출지도 몰라. 미코 언니라고 불러준다면, 후후… 내 노하우를 공유해줄 텐데",
+                "Title": "About Sangonomiya Kokomi",
+                "Content": "These Divine Priestesses seem to be getting cuter every generation. I wonder how she looks performing the Dance of Divine Peace... Perhaps even little schools of fish swish around her while she spins. If she's ever looking for a more experienced head shrine maiden to learn from, I'd be quite happy to share a few tips with her... Hehe, as long as she asked me nicely, of course.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "쿠니쿠즈시에 대해…",
-                "Content": "그때부터 그게 골치 아프다고 생각했어. 하지만 그녀는 자기가 만든 것이니 건드리고 싶지 않다고 했지. 이렇게 될 줄 알았다면 그때 몰래 처리해버릴걸. 지금? 하하… 지금은 너무 늦었어",
+                "Title": "About Kunikuzushi",
+                "Content": "I thought it was a disaster waiting to happen at the time, but she insisted that she wasn't going to lift a finger against the object of her own creation. Had I known how things would unfold, I would have simply disposed of it without her knowing. Hmm? What about now? Hehe... Well, we're no longer waiting for the disaster to happen, are we?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "아라타키 이토에 대해…",
-                "Content": "아~ 오니족의 그 이상한 녀석? 하, 쿠죠 가문에 말썽을 많이 피웠다고 들었어. 텐료 봉행이 풍기를 해친다는 이유로 그가 거리에 적은 글을 지우려고 했지만, 내가 사람을 시켜서 남겨뒀어. 후후, 그렇게 재밌는 녀석은 요즘 보기 드물잖아",
+                "Title": "About Arataki Itto",
+                "Content": "Ah, the oddball oni. Heh, I hear that he's been quite a pain for the Kujou Clan. The Tenryou Commission wanted to remove his messages on the bulletin board, claiming that they were \"harmful to public order.\" I made quite sure they stayed put, haha. He's an entertaining character... you don't often see oni like him in this day and age.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "고로에 대해…",
-                "Content": "고로의 꼬리는 빛깔이 아주 예뻐. 하지만… 내 꼬리가 더 부드럽단다, 후후…",
+                "Title": "About Gorou",
+                "Content": "He certainly has a beautiful tail. Although... mine's a little softer.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "사유에 대해…",
-                "Content": "키 작은 꼬마가 요리조리 잘도 숨던데? 그 아이를 찾는 데 너무 오래 걸려서 소설 볼 시간이 줄었다고 카노 나나가 종종 불평했어. 글쎄, 누가 몰래 사유를 도와주는 게 아닐까?",
+                "Title": "About Sayu",
+                "Content": "Ah yes, the little ninja child... If there's one thing she can do, it's stay hidden. Kano Nana constantly complains to me about it. Apparently, she now spends so much of her time searching for Sayu that she barely has any time to read anymore. If you ask me, I'd say that Sayu has a secret ally who is helping her hide all the time...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "쿠키 시노부에 대해…",
-                "Content": "미유키한테 개성 넘치는 여동생이 있다고 들었어. 무녀 가문에서 태어났지만, 신사를 떠나 다양한 기술을 배워서 리월에 유학도 갔다가 결국 아라타키파에 들어갔다지…. 이렇게 재밌는 아이는 꼭 미유키한테 소개해달라고 해야지. 응, 미유키는 거절하지 않을 거야",
+                "Title": "About Kuki Shinobu",
+                "Content": "I've heard a lot about Miyuki's little sister. Quite the character, I'm told. Although she comes from a family of shrine maidens, she's gone her own way in life — tried her hand at many different trades, studied abroad in Liyue, even ended up joining the Arataki Gang... Fascinating girl. Maybe I should have Miyuki introduce me. Yes, that'll work — Miyuki wouldn't dream of refusing my request.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "키라라에 대해…",
-                "Content": "요즘 인간 사회에 관심을 갖는 요괴들이 늘어나고 있어. 좋은 변화라고 해야 할까? 내 생각은 어떠냐고? 후후, 그야 즐길 수 있을 때 즐기라고 해야지. 게다가 순순히 한턱내겠다는 후배를 누가 싫어할 수 있겠어?",
+                "Title": "About Kirara",
+                "Content": "More youkai have expressed an interest in the human world lately. I wonder if that's a good thing or not. You want to know what I think? Hehe, I would tell them to live for the moment. Besides, how could I ever dislike a little youkai who would willingly take us out to dinner and pay for the meal?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "야에 미코에 대해 알기 · 첫 번째",
-                "Content": "나에 대해 더 많이 알고 싶다고? 안 될 건 없지만, 오는 게 있으면 가는 것도 있어야지. 나에 대해 알고 싶다면, 너의 이야기로 교환하는 게 어때?",
+                "Title": "More About Yae Miko: I",
+                "Content": "Oh? You'd like to know more about me? I'm willing to tell, but what will I gain in exchange, hmm? It has to be a fair trade. So you tell me all about you, and I'll tell you all about me. Deal?",
                 "Tips": []
             },
             {
-                "Title": "야에 미코에 대해 알기 · 두 번째",
-                "Content": "호재궁님은 어디 멀리 좀 다녀오신다면서 다시는 돌아오지 않으셨지. 휴, 그땐 나루카미 다이샤의 귀찮은 일을 넘겨받고 싶지 않았는데, 신사의 궁사가 되면 유부를 마음껏 먹을 수 있다고 하셨어. 그런 이유로 설득당할 리 없잖아. 시끄럽고 골치 아픈 여자라니까…",
+                "Title": "More About Yae Miko: II",
+                "Content": "Kitsune Saiguu said that she was going off on a long trip, and she's never been back since. *sigh* At the time, I wasn't the least bit inclined to take on the burden of managing the Grand Narukami Shrine. So she told me that as Guuji, I would be able to eat all the Fried Tofu I desired. As if that would be a convincing reason... That woman spoke so much nonsense, honestly, she could be so insufferable...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "야에 미코에 대해 알기 · 세 번째",
-                "Content": "처음 야에 출판사를 세운 이유는 재밌는 소설을 보기 위해서였어. 나중엔 소설가들이 아등바등하는 걸 지켜보는 재미로 변했지만…. 넌 그들이 원고를 미룰 때 어떤 변명을 하는지 상상도 못 할 거야. 자기들이 쓰는 소설보다 재밌다니까?",
+                "Title": "More About Yae Miko: III",
+                "Content": "I decided to found Yae Publishing House simply because I wished to read more interesting light novels, that's all. But, it turns out that seeing frazzled authors scraping the bottom of their barrel in a desperate attempt to get their novels finished is where the real amusement comes from. You wouldn't believe some of the excuses they come up with when they're trying to get a deadline extension. Oh, so much more creative than the novels themselves.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "야에 미코에 대해 알기 · 네 번째",
-                "Content": "마신도 언젠가는 사라져. 시간이 흘러 그들의 이야기도 함께 사라져서 아무도 기억을 못 하면 너무 안타깝잖아. 뛰어난 구상과 필력을 가진 자만이 그들의 이야기를 쓸 자격이 있어…. 세상에 그런 사람이 없다면… 그 이야기들을 쓸 수 있는 작가를 키워내야지",
+                "Title": "More About Yae Miko: IV",
+                "Content": "Even supernatural beings eventually pass away, including gods. It's a terrible shame when their tales are lost to time along with them, never to be remembered again. The problem is, only those with first-class writing and composition skills are qualified to commit these stories to paper. If there is no qualified writing talent in the world, we must cultivate it... Yes, home-grown writers are what we need, capable of adequately capturing these stories with the written word.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "야에 미코에 대해 알기 · 다섯 번째",
-                "Content": "그러고 보니 다른 사람의 소설은 많이 봤지만, 정작 내가 써본 적은 없네. 소설 쓰는 건 꽤 성가신 일이잖아. 그래도 언젠가 네 모험이 끝났을 때 네 이야기를 기록할 사람이 필요한데 마침 내가 시간이 된다면…",
+                "Title": "More About Yae Miko: V",
+                "Content": "Though I'm an avid reader of novels written by others, I've yet to pick up the pen myself. Writing a novel is quite an undertaking, after all. But, if there comes a day when you reach the end of your adventure and want somebody to record it — and if I happen to have the time when that day comes... We'll see.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "야에 미코의 취미…",
-                "Content": "내가 제일 좋아하는 건 다른 사람들의 이야기고, 두 번째로 좋아하는 건 타인이 고뇌하는 모습을 보는 거야. 둘을 합치면, 하하, 그 재미는 배가 돼",
+                "Title": "Yae Miko's Hobbies",
+                "Content": "My favorite pastime is reading other people's stories. My second favorite is watching other people squirm... If I could find a way to combine the two, haha... Oh, that would be entertainment in its purest form.",
                 "Tips": []
             },
             {
-                "Title": "야에 미코의 고민…",
-                "Content": "평화로운 일상은 너무 따분한 것 같아…",
+                "Title": "Yae Miko's Troubles",
+                "Content": "Peace and tranquility seems to be all the rage nowadays, but it gets dreadfully boring after a while...",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "「키츠네 우동」이라고 알아? 사실 그냥 유부를 넣은 우동이야. 어때, 유부를 넣은 우동이라니, 듣기만 해도 맛있을 것 같지?",
+                "Title": "Favorite Food",
+                "Content": "Have you ever heard of a dish called \"Kitsune Udon\"? It's quite simple, really... Just Fried Tofu served on top of Udon noodles. What do you think? Noodles and Fried Tofu, that's all. Doesn't it sound heavenly?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "아니, 절인 음식은 싫어. 절인 구피든 키비악이든 참을 수 없는 악취가 나지 않니? 나루카미 다이샤의 궁사로서 그런 부정한 걸 입에 넣을 순 없어",
+                "Title": "Least Favorite Food",
+                "Content": "Anything that has been pickled is firmly off-limits for me... I don't care whether it's Medaka or Kiviak, what sort of person can stand that vile stench? I, for one, am Guuji of the Grand Narukami Shrine, and I refuse to defile myself by ingesting such pungent things.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "어머, 꼬마야, 내 취향을 잘 알고 있네?",
+                "Title": "Receiving a Gift: I",
+                "Content": "My, my! You really know what appeals to my tastes, don't you.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "네가 직접 만든 거니까 한번 먹어봐야겠어, 후후…",
+                "Title": "Receiving a Gift: II",
+                "Content": "Since you've made it yourself, I guess having a little taste is the least I can do, haha...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "흠… 꼬마야, 좀 더 분발해야겠는걸?",
+                "Title": "Receiving a Gift: III",
+                "Content": "How should I put this... There's so much room for improvement that the only way is up.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "오늘이 네 생일이구나…<br>「그대의 탄생을 축복하며 명하나니, 그대가 구하는 것을 얻고 원하는 것을 이루리라. 올곧은 마음을 가진 자에겐 신의 가호가 있을지니.」 됐어, 올해는 모든 일이 잘 풀리고 원하는 걸 얻길 바라",
+                "Title": "Birth Date",
+                "Content": "Ah, so today is your birthday... \"On your ceremonious reckoning of years, I task my kin with seeing to it that that which you seek, you shall surely find, and that that for which your heart longs, you shall surely receive. Remain pure of heart and true of spirit, and their protection shall be bestowed on you.\" There you go. May all go well in your year ahead, and may all your wishes be fulfilled. Are we done?",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "무녀의 수행 단계는 수련을 졸업하고 제사의 구절을 정확하게 낭송할 수 있으면 「직계」 단계라고 해. 인간에겐 쉽지만 여우족에겐 가장 어려운 단계지… 그야 여우니까",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "When training to become a shrine maiden, the title of \"Chokkai\" is granted once one has completed their requisite studies and can correctly chant for ceremonies. This might be very straightforward for humans, but it's the most difficult step for the kitsune... We are only foxes, after all.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "궁사 대행, 그러니까 「정계」의 수행은 아주 힘들어. 많은 규율을 지켜야 하거든. 수행의 비결은 오직 하나, 밤에 몰래 뭘 먹을 때 들키지 않는 거야",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "The training required to become a Guuji's Assistant, or \"Seikai,\" is arduous indeed. You must observe a myriad of harsh restrictions... There is only one way to make it through: snack at night, and make sure you don't get caught.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "「명계」로 올라가면 천지를 살필 수 있는 경지에 올라 세상만사를 꿰뚫어 볼 수 있어야 돼. 이 경지에 오르면 보통 신의 눈을 받게 되고, 평범한 여우족보다 훨씬 긴 수명을 얻지",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Attaining the rank of \"Meikai\" requires one to decipher the workings of the world, transcend its limitations, and fathom all phenomena within. Usually, any who reach this level are granted a Vision and a lifespan far beyond that of the average kitsune.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "나루카미 다이샤의 「청계」는 예로부터 나루카미 다이샤의 궁사 단 한 명만 얻을 수 있었어. 사실 그냥 명예직 같은 거야. 실력과는 별 상관없어. 하지만 내가 실력이 가장 뛰어난 「청계」라고 해도 안 될 건 없지",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Throughout history, only the Guuji of the Grand Narukami Shrine has ever held the rank of \"Joukai.\" It is an honorary title, not related to the capabilities of the holder. But of course, if I were to declare myself the most powerful Joukai in history, I don't see why there'd be anything wrong with that.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "율령",
+                "Title": "Elemental Skill: I",
+                "Content": "Right here.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "주술",
+                "Title": "Elemental Skill: II",
+                "Content": "Right now.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "칙명!",
+                "Title": "Elemental Skill: III",
+                "Content": "Emerge!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 네 번째",
-                "Content": "나타나라",
+                "Title": "Elemental Skill: IV",
+                "Content": "Come on out.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 다섯 번째",
-                "Content": "형상을 남기리",
+                "Title": "Elemental Skill: V",
+                "Content": "Show them.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "진실의 눈동자!",
+                "Title": "Elemental Burst: I",
+                "Content": "I'm always watching.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "고요한 뇌정!",
+                "Title": "Elemental Burst: II",
+                "Content": "Nothing lasts forever.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "뇌광이 애처롭구나",
+                "Title": "Elemental Burst: III",
+                "Content": "A sight to behold.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "재미있는 물건이라도 있어?",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Well, what do we have here?",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "이게 다인가…?",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Don't tell me that's everything...",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "어서 열어봐",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Go on. Open it up, show me what's inside.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "이러면 곤란한데",
+                "Title": "Low HP: I",
+                "Content": "That's quite enough.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "장난은 여기까지",
+                "Title": "Low HP: II",
+                "Content": "Ugh, no more games.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "좀 진지해져야겠는걸?",
+                "Title": "Low HP: III",
+                "Content": "Now, you've got my attention.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "무리하지 마",
+                "Title": "Ally at Low HP: I",
+                "Content": "My, you're cutting it close.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "나한테 맡겨",
+                "Title": "Ally at Low HP: II",
+                "Content": "I shall handle this.",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "아, 장난이 좀 과했네…",
+                "Title": "Fallen: I",
+                "Content": "The fun's over...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "처참한 결과야…",
+                "Title": "Fallen: II",
+                "Content": "What a dreadful ending...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "여기서 멈추면 영원을 논할 자격이 없지…",
+                "Title": "Fallen: III",
+                "Content": "So much for \"eternity\"...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "이게 다야?",
+                "Title": "Light Hit Taken: I",
+                "Content": "Is that all?",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "귀찮아 죽겠네…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "What a nuisance.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "이제야 내가 생각났어?",
+                "Title": "Joining Party: I",
+                "Content": "Whatever would you do without me?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "재미있는 일 하러 가자",
+                "Title": "Joining Party: II",
+                "Content": "Alright, amuse me.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "좋아, 모처럼 네가 날 초대했으니…",
+                "Title": "Joining Party: III",
+                "Content": "Well, since you asked so nicely...",
                 "Tips": []
             }
         ]
@@ -490,8 +490,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "미코의 말씀",
-                "Desc": "야에 미코의 코스튬. 나루카미 다이샤의 고귀한 무녀의 신분을 나타낸다. 순백의 의복 위에 그려진 영원히 시들지 않는 신성한 벚나무의 꽃처럼 그녀의 아름다움도 영원하길",
+                "Name": "Miko's Instruction",
+                "Desc": "Yae Miko's outfit. A shrine maiden uniform that declares her lofty position as the Guuji of the Grand Narukami Shrine to all. May the lovely sight of her in that dress remain forever, just as the Sacred Sakura emblazoned upon her pure white skirt, which will never wilt away.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -499,9 +499,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108380,
             "JD": 108379,
-            "Name": "<b>후쿠우치 우동</b>",
-            "Eff": "선택한 캐릭터를 부활시키며 HP 최대치의 15%를 회복하고 추가로 HP를 550pt 회복한다",
-            "Desc": "야에 미코의 특제 요리. 중간에 있는 유부는 점잖은 「여우 아가씨」의 특별 주문 작품이다. 소문에 따르면 경건한 마음으로 한입에 해치우면 그날은 「여우 아가씨」의 비호를 받아 불운은 멀어지고 행운만 가득한 하루가 된다고 한다",
+            "Name": "<b></b>",
+            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
+            "Desc": "Yae Miko's specialty. The Fried Tofu in here is specially made by the solemn Lady Kitsune. It is said that if you eat it all at one go with sincerity in your heart, you will have the protection of the Great Kitsune — misfortune shall flee and fortune abound!",
             "Recipe": {
                 "110001": 3,
                 "101210": 1,
@@ -509,8 +509,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>야에 미코·여우의 꿈</b>",
-            "Desc": "명함 스킨.<br>야에 미코의 여우 모습은 언제 볼 수 있을까? 꿈속에서?",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Where can Yae Miko's fox form be found? In your dreams, that's where.",
             "Pic": "UI_NameCardPic_Yae1_P"
         }
     }

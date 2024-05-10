@@ -4,496 +4,496 @@ var _AvatarFetterConfig_ = {
     "27": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Группировка Цисин контролирует всю торговлю в гавани Ли Юэ. В её долю хотят попасть многие.<br>Основной принцип группировки заключается в том, чтобы действовать безопасно и не привлекать к себе внимания.<br>Единственным исключением этой политики является Нин Гуан, Воля Небес Цисин.<br>В глазах соперников Нин Гуан выглядит хитрой торговкой, дети зовут её старшей сестрой, на банкетах на террасе Юйцзин все узнают её как светскую львицу, а в мире кулинарии считают отменным гурманом.<br>Все в Ли Юэ любят посплетничать о Нин Гуан, и кажется, что все про неё всё знают, но на самом деле оказывается, что версия Нин Гуан каждого человека довольно сильно отличается от версии другого.<br>Но одна вещь остаётся неизменной: все считают Нин Гуан экстраординарной личностью.",
+                "Title": "Character Details",
+                "Content": "The \"Liyue Qixing\" controls all of the commerce that takes place in Liyue Harbor. Its highly-revered position is also coveted by many. Their primary ruling is to play things safe and keep a low profile.<br>The \"Tianquan\" of the Qixing, Ningguang, is the only exception. <br>She is seen as an excellent merchant in the eyes of her rivals, a friendly elder sister to kids, a socialite at the banquets of Yujing Terrace, and a connoisseur of desserts... Ningguang is the talk of the town, and everyone seems to know everything about her. However, they all seem to tell a different story of Ningguang, with great discrepancies between the versions.<br>Still, if there's one thing all the rumors about her agree on, it's that Ningguang is someone truly extraordinary.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Над портовым районом Ли Юэ благодаря плаустриту парит Нефритовый дворец.<br>В ясную погоду с балконов за дворцовыми воротами видна почти вся гавань.<br>Каждый раз, когда Нин Гуан нужно решить какие-нибудь важные деловые вопросы, она приходит в этот дворец. На время своего присутствия она закрывает все его двери.<br>Нин Гуан берёт с собой только трёх доверенных лиц, которых она просит разобраться со всей необходимой информацией.<br>Всё, что они находят, вывешивается на стенах её кабинета. Сама Нин Гуан в это время стоит, прислонившись к балконным перилам, и размышляет, наслаждаясь видом города.<br>Она успевает найти решение прежде, чем стены заполнятся. После этого срывает все листы бумаги со стен, рвёт их в клочья и выбрасывает в окно.<br>Кусочки бумаги разносит по всей гавани, как первый снег, и текст на них привлекает внимание торговцев так же, как внезапные чернила на белом снегу.<br>Завидев «бумажные снежинки», торговцы понимают, что скоро в торговой войне Ли Юэ возникнут беспорядки.",
+                "Title": "Character Story 1",
+                "Content": "Up above Liyue Harbor, there is a floating palace held up by Plaustrite. It is known as the \"Jade Chamber,\" and it belongs to Ningguang.<br>On a clear day, one can see almost all of Liyue Harbor from the decks outside the palace gates.<br>Whenever Ningguang has important business matters to handle, she invariably comes to this floating palace. She strictly forbids anyone from accessing the premises except for her three trusted confidants. Her confidants sort through the relevant information, summarize it and hang the summaries on the wall, while Ningguang rests against the railings, enjoying the view of Liyue and quietly mulling everything over.<br>She is certain to arrive at the perfect solution before her confidants have finished adding everything to the wall. Once she has made her decision she shreds everything and throws it out of the window, creating something of a snowstorm of paper.<br>The handwriting on the shredded pieces of paper stands out like ink in the snow to all of the merchants in Liyue Harbor.<br>For they know that whenever Ningguang's shredded snow falls, a huge change is about to descend on the business community.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Чужеземцев в Ли Юэ обычно в первую очередь предупреждают о том, что «Нин Гуан знает всё обо всех».<br>Воля Небес Цисин знает всё, будь то враждебные гильдии, ищущие лазейки, чтобы свергнуть других, торговцы-мошенники, обманом зарабатывающие на своих товарах, или возвращающиеся из своих плаваний контрабандисты.<br>Как-то раз в Ли Юэ приехал учёный из Сумеру, которому случайно стали известны подробности сделки десятилетней давности с участием кузницы Черногорья и полуночного нефрита. Той же ночью кто-то из внутреннего круга Нин Гуан постучал в его окно и пригласил его на аудиенцию.<br>Поговаривают, что Нин Гуан наложила на Нефритовый дворец заклятье, которое позволяет ей подслушивать все личные разговоры, проходящие в его стенах.<br>Однако настоящие «глаза и уши» Нин Гуан - это дети на улицах Ли Юэ.<br>Они всегда могут рассказать о тайных встречах и личных разговорах, о каждом незнакомце на улице. Главным их стимулом рассказывать тайны являются сладости, которые раздаёт им Нин Гуан.<br>Таким образом, благодаря подобной сети информаторов, у жителей от Нин Гуан не остаётся секретов.<br>Она понимает цену людских отношений как никто другой, поэтому она любит проводить своё время среди простых людей города.<br>К тому же она просто обожает видеть улыбки на лицах детей.",
+                "Title": "Character Story 2",
+                "Content": "\"Ningguang knows everything,\" foreigners will often find the Liyue locals warning them.<br>Loophole-hunting guilds, market-manipulating hoarders, smugglers coming ashore with their illicit goods... The Tianquan knows all the details, good, bad, and ugly.<br>Once, an alchemist from Sumeru was traveling in Liyue and unwittingly happened across the records of a certain noctilucous jade transaction involving the Blackcliff Forge ten years prior. That night, someone from Ningguang's inner circle knocked on his window and invited him to join Ningguang in the Jade Chamber for a talk.<br>Rumor has it that Ningguang has enchanted the Jade Chamber in such a way that allows her to eavesdrop on everyone in the city's private conversations...<br>The truth is that Ningguang's eyes and ears are in fact the children who play on the streets in Liyue Harbor.<br>Between them, they are aware of every confidential meeting, every private conversation, and every new visitor to the city. When Ningguang gathers them around, her promise of delicious treats proves to be an irresistible incentive, and so they tell her everything they know.<br>Once she has finished carefully cross-referencing everything she has learned from the children against other sources, there is no secret hidden from her in Liyue Harbor.<br>She understands the value of reciprocity more than anyone, which is why she is more than willing to invest time in mingling with the common folk.<br>On top of that, she does actually like seeing the children smile.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "К деньгам Нин Гуан относится так же, как и любой другой человек: чем больше, тем лучше.<br>Однако те деньги, которые она имеет, для неё не просто богатство, а победные трофеи.<br>С простым народом Нин Гуан очень добра и общительна, но эту сторону её личности не положено видеть её соперникам по бизнесу.<br>Мир бизнеса для неё - просто игра. Каждая победа в этой игре делает её улыбку слаще, а то, как другие гильдии стараются потакать её желаниям, делает каждый день восхитительным.<br>Каждая её победа в этой игре делает группировку Цисин богаче, что также косвенно приносит пользу всему городу, а это, в свою очередь, привлекает больше возможностей для бизнеса и прибыли для Нин Гуан. Такая цепь взаимной выгоды делает счастливым каждого члена группировки Цисин.<br>Люди часто спрашивают Нин Гуан, зачем она продолжает заниматься бизнесом, уже будучи богатейшим человеком в Ли Юэ, на что она отвечает: «Самый богатый человек в Ли Юэ... Звучит хорошо, не правда ли?» Нин Гуан не может понять, почему люди продолжают задавать ей глупые вопросы.<br>«Что плохого в том, чтобы быть на одну мору богаче?»",
+                "Title": "Character Story 3",
+                "Content": "Ningguang's attitude to making money is largely the same as anyone else's: You can never have enough.<br>But money to her is more than just a sign of wealth — each Mora is a trophy of a hard-won victory.<br>Ningguang is kind and friendly toward the common folk, but this is a side of her that none of her business associates could ever hope to see.<br>To her, the business world is a playground, and the zero-sum games are the most exciting. Each round she wins against a wealthy merchant brings a gleeful smile to her face as they sigh and reluctantly hand over the Mora, and nothing makes her happier than seeing the guilds bow to her wishes.<br>Every victory in this game adds to the wealth of the Liyue Qixing. Liyue Harbor prospers as a result, and this in turn creates more business opportunities and more profit for Ningguang. Every member of the Liyue Qixing is more than happy with this perfect cycle of interlocking interests.<br>People often ask Ningguang why she is still doing business in Liyue Harbor when she has already acquired such vast wealth.<br>\"Vast wealth is a wonderful thing.\"<br>Ningguang patiently replies, never able to understand why people would ask such foolish questions.<br>\"Adding another Mora to the pot can hardly make it any less wonderful, now, can it?\"",
                 "Tips": [
-                    "Уровень дружбы 4"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "История персонажа 4",
-                "Content": "Каждый живущий в Ли Юэ должен соблюдать некоторый свод правил. Игра по правилам гарантирует защиту интересов, а нарушители будут соответствующе наказываться.<br>Своё начало эти правила берут с древних законов, которые написал Моракс, Архонт и защитник Ли Юэ. И эти законы непоколебимы. На протяжении нескольких тысяч лет истории Ли Юэ, её законы интерпретируются каждой новой Волей Небес на основании того, что лучше всего соответствует ситуации в городе на данный момент.<br>Эти законы, а также 279-страничный том комментариев, официально публикуются и раздаются всем жителям города.<br>Нин Гуан полностью устраивает такой ход вещей. Она любит порядок, потому что он способствует жизнеспособности бизнеса, и она, будучи кузнецом этих правил, понимает их суть лучше других.<br>Однако как-то раз в гавани появился корабль с капитаном по имени Бэй Доу, которая не уважала никакие правила и законы. Она была не прочь воспользоваться коммерческими секретами в своих алчных целях и провести в город тонны контрабанды.<br>Нин Гуан называла этого капитана паршивой овцой Ли Юэ. Как Воля Небес Цисин, за каждое нарушение она накладывала на Бэй Доу огромные штрафы, но Бэй Доу просто оплачивала их без всякого сопротивления.<br>Нин Гуан давала понять Бэй Доу, что той нужно изменить свои привычки и не позорить Цисин, но Бэй Доу оправдывала свои поступки такими вещами, как «дорожное правосудие», «помощь рыбакам», «сохранение рабочих мест для моряков» и т.д. Бэй Доу не обращала внимания на угрозы Нин Гуан и продолжала делать вещи по-своему.<br>В итоге Нин Гуан прекратила попытки изменить эту упрямую капитаншу.",
+                "Title": "Character Story 4",
+                "Content": "Everyone living in Liyue Harbor has to abide by the rules. Those who do so will see their interests protected, while those who violate the rules will be punished accordingly.<br>The rules are rooted in ancient laws set down by Morax, Liyue Harbor's divine protector, and they are absolute. Over the millennia, each Tianquan has introduced amendments to the rules to ensure they are well aligned with current societal needs.<br>The laws are compiled and published along with a 279-page commentary, and a copy is given to each citizen of Liyue.<br>Ningguang likes it this way: Law and order is good for business, and she understands the intricacies of the laws that forge the order better than anyone else.<br>However, there was a certain ship captain by the name of Beidou who acted with flagrant disregard for the rules, smuggling contraband goods by leveraging her exotic cargo and exclusive business intelligence. To Ningguang, captain Beidou was the black sheep of Liyue Harbor's business community.<br>As Tianquan, it fell to Ningguang to impose heavy fines on Beidou each time she transgressed the rules. But much to her consternation, Beidou seemed to take these fines in her stride, like water off a duck's back.<br>Outside of the official channels, too, Ningguang tried to find ways to implore Beidou to change her ways and stop putting the Qixing in such a difficult position. In response, Beidou simply explained away her actions as \"enacting justice,\" \"helping the poor\" and \"keeping the sailors in their jobs.\" As a firm believer in the principle of live and let live, Beidou had no time for Ningguang's advice.<br>In the end, Ningguang agreed to disagree and gave up trying to convince the stubborn Beidou to change.",
                 "Tips": [
-                    "Уровень дружбы 5"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "История персонажа 5",
-                "Content": "Такая очаровательная и богатая девушка, как Нин Гуан, никогда не испытывала недостатка в ухажёрах.<br>В их число входят полные амбиций бизнесмены, молодые аристократы террасы Юйцзин и бывалые морские волки. Ходят слухи, что богатый бизнесмен из Кур-де-Фонтейна подписал торговый договор с Ли Юэ лишь для того, чтобы иметь возможность видеться с Нин Гуан.<br>Нин Гуан обращается со всеми своими воздыхателями одинаково любезно и элегантно, но держит их на расстоянии, чтобы сохранить их интерес к ней живым. Со временем горожане начали гадать, кто же достоин сердца Нин Гуан?<br>Сама же Нин Гуан никогда не полюбит конечных вещей и не позволит ими себя ограничивать.<br>Нефритовый дворец, парящий над гаванью Ли Юэ, принадлежит только ей одной. Когда-то это была всего лишь комната, и только с годами дворец расширился до таких размеров, что стал способен закрыть своей тенью весь город.<br>Часть своего дохода Нин Гуан обязательно тратит на Нефритовый дворец, чтобы он продолжал расти, расширяться и становиться всё роскошнее.<br>Для Нин Гуан Нефритовый дворец является показателем её власти, богатства и стабильности.<br>Больше своего дворца Нин Гуан любит только деньги, потому что они бесконечны.<br>Однажды, уверена она, тень Нефритового дворца заслонит все семь королевств Тейвата.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Шахматы «Тысяча лет в Ли Юэ»",
-                "Content": "Чтобы скоротать время, Нин Гуан изобрела некое подобие шахмат.<br>Шахматная доска представляет собой уменьшенную копию местности и улиц гавани Ли Юэ со всеми её торговцами, чайными домами, магазинами, отелями и лавками со всякой всячиной. Дальность хода фигур определяют кубики с шестью, десятью, двенадцатью и более гранями. Каждая клетка означает особенное событие.<br>Правила игры меняются по настроению Нин Гуан. В партиях с другими она придерживается самого последнего свода правил.<br>В особенно хорошем расположении духа она даже придумывает правила на ходу. Никто пока победить её не смог, а книга правил дошла до тридцать второго издания под индексом номер шесть.<br>Широкой публике было представлено восьмое издание, поскольку его Нин Гуан сочла самым простым. Многие не могут разобраться в нём до сих пор.<br>Тем не менее поток желающих приобрести шахматы тонкой работы не иссякает.<br>По правде сказать, шахматы эти покупаются больше из-за красоты, нежели игрового действа.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Как создаются Глаза Бога, не знает никто. Они всегда появляются из ниоткуда, оставляя сотни жаждущих признания во тьме бесплодных поисков.<br>Глаза Бога после гибели хозяина превращаются в пустую оболочку без капли сил элементов, и возродить их возможным не представляется. Но остаётся крохотный шанс, что такой Глаз вступит с кем-то в резонанс, причём только с кем-то одним...<br>Первый раз увидев такой пустой Глаз Бога, Нин Гуан невольно подумала: «О, вот ещё одна возможность заработать».<br>Толстосумы будут рады выложить за него кругленькую сумму. Даже если он не начнёт с ними резонировать, так станет великолепным украшением. Упускать такую возможность грех...<br>А ежели пустые Глаза Бога можно как-нибудь собирать, так почему бы не открыть прибыльное дельце?<br>В одной руке Нин Гуан перекатывала прохладную стекляшку, а другой намечала план аукциона.<br>От мысли о грядущем богатстве она расплылась в улыбке, и тут из Глаза Бога полился свет.<br>Нин Гуан с окаменевшей улыбкой не отрывала взор от ожившего Глаза Бога.<br>Вошедшие слуги Нин Гуан поспешили поздравить хозяйку с приобретением столь ценного сокровища.<br>Но полная недовольства Нин Гуан резко бросила:<br>«Чему тут радоваться? Как мне теперь его продать?!»",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Я госпожа Нин Гуан, Воля Небес группировки Цисин. Хочешь торговать? Будь моим телохранителем, а я покажу тебе, как превзойти всех в Ли Юэ.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Антиквариат",
-                "Content": "Хотя предметы старины и бесценны, они дарят радость только в момент приобретения.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Торговая война",
-                "Content": "В торговых войнах идеальный охотник не оставляет улик.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Вложения",
-                "Content": "Нам следует найти новый объект для инвестиций. В конце концов моры много не бывает.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Дождь начался. Будь добр{F#а}, подержи мне зонт.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Обыкновенный снег. Когда-нибудь я возьму тебя с собой посмотреть на настоящий снегопад.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Штиль? Не верь глазам своим. Им свойственно лгать.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Такой ветер - беда для рыболовов и для... А, неважно.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро. Доложи о делах в порядке важности.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Где ты предпочитаешь отобедать: «Глазурный павильон» или шатёр «Синьюэ»?",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "В чайном домике нет мест? Тогда пойдём в Нефритовый дворец... Если ты можешь себе это позволить.",
-                "Tips": [
-                    "Complete \"Farewell, Archaic Lord\""
-                ]
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Да, иди, отдохни. Если возникнет важное дело, я за тобой пошлю.",
-                "Tips": []
-            },
-            {
-                "Title": "О Нин Гуан: Взгляд на мир",
-                "Content": "Будь то переговоры о цене или полноценная торговая война, слава и деньги второстепенны. Чтобы добиться победы, нужно знать, какие карты у вашего оппонента на руках.",
-                "Tips": []
-            },
-            {
-                "Title": "О Нин Гуан: Впечатление",
-                "Content": "Ты считаешь, что моё отношение к тебе изменилось? Хм... Когда мы встретились, мне нужна была твоя помощь. Конечно, мне нужно было демонстрировать дружелюбие. Но теперь ты для меня - важный партнёр по контракту, и мне больше не нужно притворяться.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "О нас: Слухи",
-                "Content": "Я думаю, ты слышал{F#а} немало слухов обо мне. Так кто же я, в конце концов? Решать только тебе. Естественно, твои умозаключения тоже станут частью слухов.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Наблюдения",
-                "Content": "Ты уже давно путешествуешь со мной. Ты научил{F#ась}{M#ся} наблюдать? Тогда наблюдай за мной. Постарайся узнать мою душу.",
+                "Title": "Character Story 5",
+                "Content": "Being the charming and wealthy woman that she is, Ningguang has never had a shortage of suitors.<br>It seems that every eligible bachelor, from the young esquires of Yujing Terrace, to accomplished young businessmen, to renowned sea captains, has at some point invested substantial energy into trying to win Ningguang's affection. One rumor even has it that a wealthy businessman from the Court of Fontaine signed a major trade deal with Liyue Harbor for the sole reason that it would mean he could see Ningguang more often.<br>Ningguang treats all her suitors with an equal measure of kindness and grace, but also keeps them at distance — enough to keep them interested but not push them away. Curiosity got the better of everyone in town, and now everyone wants to know: Who is Ningguang's lover? <br>Little do they know, Ningguang has no love for finite things, and will certainly not be bound by something that is finite.<br>The Jade Chamber, a floating palace above Liyue Harbor, belongs to Ningguang alone. It started out about the size of a room, but has since grown so large that in the moonlight it casts its shadow over the whole of Liyue.<br>A portion of Ningguang's seemingly limitless wealth goes towards hiring skilled craftsmen to continue the expansion and refurbishment of the Jade Chamber, ensuring that it becomes ever more extravagant as time goes by.<br>To Ningguang, the Jade Chamber is a symbol of her wealth and power, and a sign that her business is flourishing.<br>Save for Mora, it is the thing Ningguang loves most in the world — because it is infinite.<br>One day, she insists, it will cast its shadow over all the seven nations of Teyvat.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "О нас: Нефритовый дворец",
-                "Content": "Выйди, встань наравне со мной. Ты видишь Нефритовый дворец? Сначала он был размером с комнату, а теперь заслоняет собой весь Ли Юэ. Когда он станет столь велик, что бросит тень на все семь королевств, ты точно так же встанешь со мной плечом к плечу.",
+                "Title": "Chess Game: Liyue Millennial",
+                "Content": "Ningguang invented a form of chess to pass the time.<br>This chessboard not only contains to-scale reproductions of Liyue Harbor's natural and urban geography, vendors, tea houses, shops, hotels and miscellaneous stores, but it also contains six, ten and twelve-sided dice (among others). Players use the dice to determine how far their chess pieces move, and landing on various locations will trigger different events. Victory in-game is decided by the number of counters in each player's hands.<br>The rules can change at any time according to Ningguang's fancies, and when playing with others, she will always follow the newest rule set that she has on hand.<br>When she's truly feeling the spirit, she will even design new rules on the spot — no one has yet beaten her at this game, and she has now reached the 32.6th edition of her rulebook.<br>She marketed the 8th edition of the game to the general public, believing it to be the easiest to understand, but it proved to still be far too complicated for ordinary folk.<br>Nonetheless, people flock to purchase sets on account of the beauty and intricacy of the model pieces.<br>In truth, more people buy it for the models than for the game.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "No one knows how Visions are created — they have always seemed to just appear out of thin air, leaving the countless unacknowledged in the lurch without a clue as to how to get one.<br>As for Visions left behind after their users die, they are masterless husks without any elemental power, nor is any method of reawakening them known, save for a tiny chance that it may resonate with another — and only one such \"other\" at a time...<br>Ningguang's first thought upon seeing such an object a subconscious \"oh, look, a new business opportunity.\"<br>Putting this up for sale would surely have the rich shelling out for it. And if they can't resonate with it, why, they'll just use it to keep up appearances. A sound call either way...<br>And if there should be a way to collect such empty shells, could this not become a long term business?<br>Playing with the jewel in one hand, Ningguang began writing plans for an auction in the other, her smile widening as she thought about the riches to be had — and at that moment, the Vision shone forth its light.<br>Ningguang's smile froze as the Vision activated.<br>Her attendants, coming upon the sight of their mistress, awakened Vision in hand, began to congratulate her on having obtained a priceless treasure.<br>Ningguang, for her part, seemed annoyed instead.<br>\"What's there to be happy about? Once broken, considered sold!\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I am Ningguang, Tianquan of Qixing. You wish to trade? You be my personal bodyguard, and I will show you how to get ahead in Liyue.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Antiques",
+                "Content": "Even if an antique is priceless, the happiness it brings lasts for only the moment that you obtain it.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Trade War",
+                "Content": "In a trade war, the perfect hunter leaves no trace.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Investments",
+                "Content": "We should look for a new investment. Mora doesn't grow on trees.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Huh, it's raining. Fetch an umbrella for me, would you?",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "Nothing more than regular snowfall. One day I'll take you to see the \"snow\" that falls over Liyue.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Calm weather? Do not trust your eyes. Your eyes can lie to you.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Gales like this can be the demise of fishermen, not to mention... Heh, never mind.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning. Report your affairs, in order of priority.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Liuli Pavilion or Xinyue Kiosk. Which would you prefer to go to for lunch?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "The tea house has no more rooms? Then come, sit in the Jade Chamber... if you can afford the price.",
+                "Tips": [
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "Глаз Бога...",
-                "Content": "Нет необходимости пользоваться Глазом Бога там, где всё можно решить морой. Что касается ситуаций, где мора не сможет помочь... Я сталкивалась только с одной.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся: Крупье",
-                "Content": "Азартные игроки всегда ставят всё на последний бросок игральных костей... Но все ставки, конечно, отходят крупье, который ни разу в жизни не прикасался к костям.",
+                "Title": "Good Night",
+                "Content": "Sure. Go rest. If anything important comes up, I will be sure to send for you.",
                 "Tips": []
             },
             {
-                "Title": "Давай поделимся: Цель",
-                "Content": "Властелин Камня покинул нас, и это стало испытанием что для Ли Юэ, что для Цисин. Я тоже давно не сталкивалась с такими масштабными трудностями. <br>Однако я не могу отказаться от своей цели. Однажды я сделаю так, что тень Нефритового дворца накроет все семь королевств...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "В древней поэзии Ли Юэ часто воспевается красота глазурных лилий, но сейчас они на грани вымирания. Они сохранились только в садах террасы Юйцзин. Поскольку эти цветы весьма известны и крайне редко встречаются, стоят они недёшево.",
+                "Title": "About Ningguang: Worldview",
+                "Content": "Be it simple price negotiation or a full-blown trade war, momentum and bargaining chips are but minor factors. To win, you need to be first to find out what cards your opponent is holding.",
                 "Tips": []
             },
             {
-                "Title": "О Бэй Доу: Штрафы",
-                "Content": "Эта... Капитан. Она снискала уважение многих, но она же - первая, кто презирает правила. Она платит такие штрафы, каких хватило бы, чтобы купить новый корабль.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Бэй Доу: Отношение",
-                "Content": "Возможно, ты никогда не слышал{F#а}, чтобы я так плохо говорила о ком-то. Все хорошие и плохие слова были сказаны, но она всё равно делает так, как ей заблагорассудится... Ладно, хватит. Просто сделай так, чтобы я не видела капитана Бэй Доу.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Чжун Ли...",
-                "Content": "Чжун Ли... Тот господин из ритуального бюро «Ваншэн». Он хорошо разбирается в вещах, которых многие даже не знают. Но даже лучшие фигуры бесполезны для меня, пока я не узнаю их слабости.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Син Цю...",
-                "Content": "Второй наследник торговой гильдии «Фэйюнь». Люди такого склада характера терпеть меня не могут, но это естественно. У меня нет намерений вредить ему. Люди с разными убеждениями не способны плодотворно сотрудничать.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Сян Лин...",
-                "Content": "А, эта девочка из ресторана «Народный выбор»... Её недоверие ко мне всегда написано у неё на лице. Ха, интересно, какое бы у неё было выражение лица, узнай она, на какую сумму я оказала материальную помощь ресторану в этом году...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Гань Юй...",
-                "Content": "Даже Гань Юй не может полностью полагаться на кого-либо. В Ли Юэ говорят, «чтобы секрет перестал быть секретом, достаточно одного человека». В важных делах ты можешь положиться только на себя.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Яо Яо...",
-                "Content": "Я полагаю, ты имеешь в виду девушку, которую Гань Юй взяла под своё крыло. Не волнуйся, я не планирую делать этот вопрос публичным. Я даже рада проявить некоторую снисходительность к её хитрому маневрированию. Однако в последнее время Яо Яо, похоже, слишком увлеклась морепродуктами. Тебе следует убедить её включить в свой рацион больше овощей и фруктов.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кэ Цин...",
-                "Content": "Нефритовое Равновесие... Она сильно изменилась в последнее время. Какое Нефритовое Равновесие нужно Ли Юэ - то, что было в прошлом, или то, что есть сейчас? Время покажет.",
+                "Title": "About Ningguang: Impression",
+                "Content": "Your impressions of me have changed? Haha, well, at first I required your strength, so naturally I had to be as cordial as possible. But now that we are partners bound by contract, we may do away with such pretentious formalities.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "О Джинн...",
-                "Content": "Действующий магистр в Мондштадте, должно быть, дама строгая и безупречная. Даже бумагу для писем она всегда аккуратно складывает согласно предписанным правилам. Именно такие незаметные мелочи позволяют познакомиться с истинными качествами человека.",
+                "Title": "About Us: Rumors",
+                "Content": "I suppose you've heard enough rumors about me. Hehe... What kind of person am I? I shall leave that for you to decide... Of course, your judgment will become a part of the rumor.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Observing",
+                "Content": "You've been with me for some time now. Have you learned to observe? Then observe me. Observe me right down to my very core.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Jade Chamber",
+                "Content": "Come forward, stand beside me. Do you see the Jade Chamber? At first it was just a room, and now it clouds Liyue. When the time comes that it hangs above all of the seven nations, you shall stand by my side on that day too.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Farewell, Archaic Lord\""
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "There's no need to use a Vision in affairs that Mora can solve. As far as affairs only a Vision can solve go, I know of only one...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Янь Фэй...",
-                "Content": "Янь Фэй? В некотором смысле она «лучший враг». Если бы не её «ловкие» толкования закона и различные «оригинальные» предложения для своих клиентов, у меня ушли бы месяцы на то, чтобы самостоятельно найти пробелы в кодексе и постепенно улучшить его.",
+                "Title": "Something to Share: Banker",
+                "Content": "Gamblers always place their bets on the next dice roll... But the bankers always have the last laugh, and they never touch a single die.",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Goal",
+                "Content": "The departure of Rex Lapis will be no small test for both the Qixing and the city of Liyue. Seldom has any matter kept me tossing and turning at night like recent events.<br>Nevertheless, I shall not lose sight of my goal. There will come a day when the shadow cast by the Jade Chamber reaches every end of Teyvat.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "In Liyue's ancient texts, there's no shortage of mentioning the beauty of the glaze lily, but in the modern era, the flower is on the brink of extinction. Now they can only be found in Yujing Terrace, and as such come with a hefty price tag.",
+                "Tips": []
+            },
+            {
+                "Title": "About Beidou: Fines",
+                "Content": "That... captain. She clearly receives the adoration of many, but will always be the first to disregard the rules. The fines she has paid would be enough to buy her a whole new ship...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Шэнь Хэ...",
-                "Content": "Как поживает госпожа Шэнь Хэ? Прошу, заботься о ней как следует. Я глубоко признательна тебе за помощь в восстановлении Нефритового дворца. А если отставить церемонии - то просто заходи, когда у тебя будет свободная минутка, тебя всегда будет ждать чашка великолепного чая.",
+                "Title": "About Beidou: Attitude",
+                "Content": "Perhaps you've never heard me speak like this. All that can be said has been said — both the good and the bad — but she still does as she pleases. Forget it. Keep Beidou out of my sight.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Zhongli",
+                "Content": "Zhongli... Of the Wangsheng Funeral Parlor. He's very versed in a great deal of affairs. Although... such excellent pawns are of no use to me until I know their weaknesses.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xingqiu",
+                "Content": "The second son of the Feiyun Commerce Guild. People like him can't stand the sight of me, which is only to be expected. I have no intention of troubling him either. Those who have different beliefs should not work together.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiangling",
+                "Content": "That girl from Wanmin Restaurant... Her suspicion towards me is always written all over her face... Hehe, I wonder what face she would make if only she knew how much I helped finance that restaurant...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Ganyu",
+                "Content": "One cannot afford to be overly reliant on others — even when it comes to Ganyu. There is a Liyue saying which goes, \"even the most meticulous can fall prey to happenstance.\" When there are important affairs to deal with, it is always safer to investigate and resolve them personally.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yaoyao",
+                "Content": "I presume you mean the girl whom Ganyu has taken under her wing. Do not worry, I have no plans to make this matter public. I am content to extend some leniency to the odd bit of mischievous maneuvering by that boat captain. One thing, though — Yaoyao seems to have become somewhat enamored with seafood lately. You should try to convince her to include some more fruits and vegetables in her diet.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Keqing",
+                "Content": "The Yuheng... She has changed a lot recently. But is Liyue better off with the Yuheng we have now, or the Yuheng we used to know? Only time will tell.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "The Acting Grand Master of Mondstadt, a strict and impeccable woman. Her flawless etiquette knows no fault, even her letters are meticulously written and creased according to the prescribed rules. It is such easily overlooked details that offer a glimpse into the true qualities of one's character.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yanfei",
+                "Content": "Yanfei? I suppose you could say she's a dear rival of mine... Were she not so deft at explaining the meanders of the law and providing her clients with all sorts of cunning suggestions, it would take me many more months to identify existing loopholes in the legal codices and tighten them one by one.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Shenhe",
+                "Content": "How is Miss Shenhe doing as of late? Please, look out for her whenever you can. I am most grateful to both of you for your assistance with rebuilding the Jade Chamber. Ahem, and on a more personal note — please know that if you are ever free, a cup of the finest tea will always be waiting for you here.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "О Юнь Цзинь...",
-                "Content": "Юнь Цзинь... Ты можешь оценить её выступления? Поначалу это может быть трудно, но я советую всё же дать шанс. Причина, по которой я решила вложить деньги в её труппу, довольно проста: такое изящное искусство заслуживает того, чтобы передаваться из поколения в поколение.",
+                "Title": "About Yun Jin",
+                "Content": "Yun Jin... Are you able to appreciate her performances? It might be difficult at first, but I would encourage you to give it a chance. The reason I decided to invest into her opera troupe is quite simple: Elegant art forms like these deserve to be passed down to future generations.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Е Лань...",
-                "Content": "Очень интересная девушка. Могу сказать с уверенностью, что я безоговорочно доверяю ей. Она идеальна буквально во всём. Хе-хе, вы об{F#е}{M#а} довольно умны, так что, надеюсь, вы поладите.",
+                "Title": "About Yelan",
+                "Content": "She's a very interesting character. I can say with the utmost confidence that she is someone I trust unreservedly. She handles herself impeccably, which means she stays beyond reproach. Hehe, since you both have high intelligence in common, hopefully you will get along very well.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Сянь Юнь...",
-                "Content": "Я думаю пригласить Сянь Юнь на беседу за чашечкой чая. У меня оказалось несколько механических устройств, и мне было бы интересно узнать её мнение об их конструкции и применении. Я также хотела бы использовать эту возможность, чтобы расспросить её о том, как проходит жизнь Адепта в гавани Ли Юэ. Осталось лишь найти подходящего человека, чтобы доставить ей от меня приглашения. Возможно, тебя это заинтересует?",
+                "Title": "About Xianyun",
+                "Content": "I plan to have Lady Xianyun over for a casual conversation over tea in a few days. I happen to have in my possession a number of mechanical devices, and I would be most interested to hear her insights on their design and use. It would also be a fine opportunity to hear about her experiences as an adeptus adapting to a new life in Liyue Harbor. All I require now is a suitable candidate to deliver the invitation to her on my behalf... Would you be interested, Traveler?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "Узнать больше о Нин Гуан I",
-                "Content": "Ты можешь позволить себе опустить некоторые формальности. Но я прошу тебя ценить моё время. Если нужно ко мне обратиться - говори кратко и по делу.",
+                "Title": "More About Ningguang: I",
+                "Content": "Seeing as it's you, there's no need to keep up the formalities. You can be a little more casual. But I still ask that you respect my time. If you have something to say, be concise — I have no time to waste.",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Нин Гуан II",
-                "Content": "Я считаю, что дети - самые чистые и наивные создания, поэтому сведения, предоставляемые ими, наиболее ценны. Так что насчёт тебя? Какие у тебя для меня сведения?",
+                "Title": "More About Ningguang: II",
+                "Content": "I've always believed that children are the most naive and innocent. The reports they give me are of the most value. So what about you? What will you have for me?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Нин Гуан III",
-                "Content": "Последнее время я размышляю над одним вопросом. Если бы я могла оставить тебя в Ли Юэ, возможно... Постепенно я смогла бы привести этот город... Ах, это только мысли вслух. Мне предстоит подумать, стоит ли того это вложение.",
+                "Title": "More About Ningguang: III",
+                "Content": "I've been thinking about something lately. If I were to keep you in Liyue, perhaps... at the right time, I might be able to leverage this city to... For now, it's mere conjecture. I should really consider whether the investment is worth it some more.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Нин Гуан IV",
-                "Content": "Ты можешь последовать моему примеру и использовать мору для получения выгоды. Но тебе следует помнить, что отношения, построенные на море, не могут длиться долго. Ха, да, именно поэтому я не прибегаю к использованию моры в наших с тобой отношениях.",
+                "Title": "More About Ningguang: IV",
+                "Content": "You can learn from me, and use Mora to make things a little easier for yourself. But remember, relationships built on Mora can only be relied on for a time. Hehe... and that is why I have never brought Mora into our relationship.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Нин Гуан V",
-                "Content": "Неплохое капиталовложение. Конечно, накоплению моры оно не служит, но время, проведённое с тобой, само по себе есть прекрасная капиталоотдача. Думаю, я опять выиграла... Поставив на тебя.",
+                "Title": "More About Ningguang: V",
+                "Content": "This is truly a great investment. Sure, no Mora has been made from it, but the time I've spent with you is already a solid return. Haha, seems I win again — I put my money on the right person.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Нин Гуан...",
-                "Content": "Не хочешь попробовать сыграть в «Тысяча лет в Ли Юэ»? Я смогу оценить, насколько хорошо ты играешь в шахматы.",
+                "Title": "Ningguang's Hobbies",
+                "Content": "Care for a game of Liyue Millennial? It'll give me an opportunity to see exactly how good you are as a player.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Нин Гуан...",
-                "Content": "Что меня беспокоит?.. Думаешь, ты смог{F#ла} бы вынести то бремя, которое я возложу на тебя, поделившись своим беспокойством о группировке Цисин? К тому же если ты проговоришься по неосторожности...",
+                "Title": "Ningguang's Troubles",
+                "Content": "Concerns? If I told you of the concerns of the Liyue Qixing, do you think your shoulders could bear the burden? And, if you ever made the mistake of mentioning them to others...",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Бульон, сваренный на медленном огне из куриного мяса и свиных костей, заправленный листьями свежей молодой капусты. Я неприхотлива в еде. В простые дни такого рода блюд мне вполне хватает.",
+                "Title": "Favorite Food",
+                "Content": "A slow-boiled soup of leftover chicken and pork bones drenched over some cabbage leaves. I have few culinary requirements. Having a few staple dishes like this is enough.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Я встречала людей, которые на каждом приёме требовали сервировать им золотистого краба. Это блюдо дорого выглядит, но я нахожу такое вульгарным. Если ты хочешь пригласить на подобный приём меня, лучше просто заплати мне морой.",
+                "Title": "Least Favorite Food",
+                "Content": "I've come across those who demand golden crab for every meal. Though it all seems so grandiose, I really have no desire for such frivolousness. If you're ever thinking of taking me out for such a dinner, you'd be better off just giving the Mora to me directly.",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Неплохо. Ты снова {F#превзошла}{M#превзошёл} мои ожидания.",
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm... You have surpassed my expectations, again.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Иногда, если не понимаешь основы, то вся работа становится бесполезной... Понимаешь, о чём я?",
+                "Title": "Receiving a Gift: II",
+                "Content": "With some things, if you haven't grasped the essentials, all the hard work in the world can go to waste... Know what I mean?",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Я ценю твои намерения.",
+                "Title": "Receiving a Gift: III",
+                "Content": "Ugh... It's the thought that counts.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Дарю тебе эту парчу высшего качества из Ли Юэ, сплетённую из шелковиц. {M#И ещё одну... Однажды ты сможешь подарить её своей сестре и, надеюсь, она ей понравится. Поздравляю вас обоих с днём}{F#Сделай из неё одежду и хорошенько отпразднуй свой день} рождения.",
+                "Title": "Birthday",
+                "Content": "{M#These are some of Liyue's finest brocades, woven from Silk Flowers. This one is for you, and this one... I hope that someday soon, you will be able to give it to your sister, and I hope that she'll like it. I wish you both a happy birthday.}{F#This is one of Liyue's finest brocades, woven from Silk Flowers. You can use it to have some clothing made, and have a happy birthday.}",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Решение проблем насилием - это наихудшее решение.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "There's no style in resorting to violence. It's simply the worst of all the bad decisions you could make.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Делать своей силой время и мору... Интересно. Это лишний раз доказывает их ценность.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Cashing in time and Mora for power... Interesting. This shows their true value.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Что заставляет тебя не сдаваться? Нет, не говори мне. Дай мне больше времени, и я пойму сама.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "What is it that you hold so dear that is making you so persistent...? No, don't tell me. Give me more time to understand you myself.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Обычно я не доверяю людям, но ты заслужил{F#а} моё доверие. Хорошая работа. Нужно больше таких людей, как ты... А возможно, кроме тебя, никого не надо.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I'm usually not so quick to place my trust in others, but it seems I will no longer be able to make such claims. You've done splendidly. If only I had more like you... No, perhaps... you alone are enough.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "...Пустяки.",
+                "Title": "Elemental Skill: I",
+                "Content": "It's nothing.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Не трать моё время.",
+                "Title": "Elemental Skill: II",
+                "Content": "Don't waste my time.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Фи! Сдавайся!",
+                "Title": "Elemental Skill: III",
+                "Content": "Hmph! Give up.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Твоя жизнь - моя!",
+                "Title": "Elemental Burst: I",
+                "Content": "Your life is mine.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Сдайся!",
+                "Title": "Elemental Burst: II",
+                "Content": "Submit!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Счастливо!",
+                "Title": "Elemental Burst: III",
+                "Content": "Goodbye!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Острый глаз.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "A keen eye.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Нельзя, чтобы сокровища пропали зря.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "We can't have treasure unaccounted for.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Богатство... Чем больше, тем лучше.",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wealth... why settle for less than more?",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Ты смеешь бить меня?!",
+                "Title": "Low HP: I",
+                "Content": "You dare to hit me?",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Я не забуду этого.",
+                "Title": "Low HP: II",
+                "Content": "I'll remember that.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Ух!",
+                "Title": "Low HP: III",
+                "Content": "Urgh!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "У тебя нет шансов на победу.",
+                "Title": "Ally at Low HP: I",
+                "Content": "You're out of moves.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "В таком случае, я помогу тебе.",
+                "Title": "Ally at Low HP: II",
+                "Content": "Given the circumstances, I'm happy to help.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Мы всего лишь пешки...",
+                "Title": "Fallen: I",
+                "Content": "We are all but pawns...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Победитель определён...",
+                "Title": "Fallen: II",
+                "Content": "The victor has been decided...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Таков исход Воли Небес?",
+                "Title": "Fallen: III",
+                "Content": "Is this the end of Tianquan?",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Хм... грубо.",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ugh... rude.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Ох! Ну, погоди!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Ugh! You wait!",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Ох! Кровь за кровь!",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Ugh! Blood repays blood!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Понятно.",
+                "Title": "Joining Party: I",
+                "Content": "Understood.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Поспешим.",
+                "Title": "Joining Party: II",
+                "Content": "Let's make haste.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Не разочаруй меня.",
+                "Title": "Joining Party: III",
+                "Content": "Don't disappoint me.",
                 "Tips": []
             }
         ]
@@ -505,15 +505,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340002,
-                "Name": "Флёр орхидеи",
-                "Desc": "Праздничный наряд Нин Гуан. Длинное платье цвета индиго подчеркивает элегантные изгибы красавицы, а крылья бабочки на лодыжках придают наряду лёгкое изящество.",
+                "Name": "Orchid's Evening Gown",
+                "Desc": "Ningguang's formal wear. The long cyan skirt traces her elegant curves, and the butterfly wings at her ankles lend the outfit a touch of light grace.",
                 "Icon": "UI_AvatarIcon_NingguangCostumeFloral",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Золотой нефрит",
-                "Desc": "Наряд Нин Гуан. Элегантное платье украшено мастерской вышивкой.",
+                "Name": "Gold Leaf and Pearly Jade",
+                "Desc": "Ningguang's outfit. Intricate embroidery is the hallmark of this graceful dress.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -521,17 +521,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108139,
             "JD": 108094,
-            "Name": "<b>Лепёшка «Инь Ян»</b>",
-            "Eff": "Воскрешает персонажа и восстанавливает ему 10% от макс. HP + 150 HP.",
-            "Desc": "Особое блюдо Нин Гуан. Тесто очень мягкое, как и кусочки мяса, из которых, словно мёд, сочится мясной сок. Где же великая и могущественная Воля Небес Нин Гуан научилась приготовлению такого блюда?",
+            "Name": "<b></b>",
+            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
+            "Desc": "Ningguang's specialty. The pastry is perfectly soft and waxy, as is the consistency of the meat, and the honey-like meat juices ooze out as you squeeze it. Wherever did the high and mighty Tianquan Lady Ningguang learn to make this dish?",
             "Recipe": {
                 "100061": 1,
                 "110001": 1
             }
         },
         "Namecard": {
-            "Name": "<b>Величие феникса</b>",
-            "Desc": "Именная карта.<br>Как говорится: «Худшее в фениксах - это то, что их мало». Но, на самом деле, одной Нин Гуан более чем достаточно...",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>They say that \"more's the pity that phoenixes are few.\" But seriously, one Ningguang is more than enough...",
             "Pic": "UI_NameCardPic_Ningguang_P"
         }
     }

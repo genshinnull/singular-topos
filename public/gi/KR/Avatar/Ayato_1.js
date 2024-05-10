@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 카미사토류 · 전",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다. <br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 앞으로 대시하며 거합을 시전한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Kamisato Art - Marobashi",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to dash forward and performs an iai.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.962%",
                                     "48.621%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.157%",
                                     "50.996%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "58.612%",
                                     "63.383%",
@@ -82,27 +82,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
-                                    "29.449%*2",
-                                    "31.846%*2",
-                                    "34.242%*2",
-                                    "37.667%*2",
-                                    "40.064%*2",
-                                    "42.803%*2",
-                                    "46.57%*2",
-                                    "50.336%*2",
-                                    "54.103%*2",
-                                    "58.212%*2",
-                                    "62.321%*2",
-                                    "66.43%*2",
-                                    "70.539%*2",
-                                    "74.649%*2",
-                                    "78.758%*2"
+                                    "29.449%×2",
+                                    "31.846%×2",
+                                    "34.242%×2",
+                                    "37.667%×2",
+                                    "40.064%×2",
+                                    "42.803%×2",
+                                    "46.57%×2",
+                                    "50.336%×2",
+                                    "54.103%×2",
+                                    "58.212%×2",
+                                    "62.321%×2",
+                                    "66.43%×2",
+                                    "70.539%×2",
+                                    "74.649%×2",
+                                    "78.758%×2"
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "75.604%",
                                     "81.758%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "129.53%",
                                     "140.073%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "카미사토류 · 거울꽃",
-                        "Desc": "카미사토 아야토는 까치발로 이동하며 「선회하는 거울꽃」 상태에 진입한다.<br>이동 후, 카미사토 아야토의 원래 자리에 「물의 잔영」이 생성된다. 물의 잔영이 완전한 형태를 갖춘 후, 아야토 주변에 적이 존재하거나 지속 시간이 끝나 물의 잔영이 파괴되면 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>선회하는 거울꽃</color><br>해당 상태의 카미사토 아야토는 순수검으로 빠르게 공격하고, 일반 공격으로 주는 피해는 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#80C0FF;'>물 원소 범위 피해</color>로 전환된다.<br>이외에 아래의 효과를 가진다:<br> · 순수검이 적 공격 후, 카미사토 아야토에게 「번쩍이는 파도」 효과를 부여한다. 현재 카미사토 아야토의 최대 HP에 따라 순수검이 주는 피해가 증가한다. 번쩍이는 파도는 초기에 최대 4스택 중첩되며 0.1초마다 순수검의 공격을 통해 1스택 중첩된다. 선회하는 거울꽃 상태가 해제될 때 사라진다.<br> · 카미사토 아야토의 경직 저항력 증가.<br> · 강공격과 낙하 공격 사용 불가.<br><br>선회하는 거울꽃 상태는 카미사토 아야토 퇴장 시 해제된다. 선회하는 거울꽃 상태에서 카미사토류 · 거울꽃을 다시 한번 발동하면 선회하는 거울꽃 상태가 해제된다.<br><br><i>「언제부터 네 공격이 나에게 닿았다는 착각을 하게 된 거지?」</i><br><i>——무예뿐만 아니라, 권모술수도 마찬가지다. 하지만 다른 쪽 봉행 어르신들의 체면도 봐줘야 되기에 이 말은 토마, 이토와 아야카밖에 못 들어봤다</i>",
+                        "Name": "Kamisato Art: Kyouka",
+                        "Desc": "Kamisato Ayato shifts positions and enters the Takimeguri Kanka state.<br>After this shift, he will leave a watery illusion at his original location. After it is formed, the watery illusion will explode if opponents are nearby or after its duration ends, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Takimeguri Kanka</color><br>In this state, Kamisato Ayato uses his Shunsuiken to engage in blindingly fast attacks, causing DMG from his Normal Attacks to be converted into <color style='color:#80C0FF;'>AoE Hydro DMG</color>. This cannot be overridden.<br>It also has the following properties:<br> · After a Shunsuiken attack hits an opponent, it will grant Ayato the Namisen effect, increasing the DMG dealt by Shunsuiken based on Ayato's current Max HP. The initial maximum number of Namisen stacks is 4, and 1 stack can be gained through Shunsuiken every 0.1s. This effect will be dispelled when Takimeguri Kanka ends.<br> · Kamisato Ayato's resistance to interruption is increased.<br> · Unable to use Charged or Plunging Attacks.<br><br>Takimeguri Kanka will be cleared when Ayato leaves the field. Using Kamisato Art: Kyouka again while in the Takimeguri Kanka state will reset and replace the pre-existing state.<br><br><i>\"When, I wonder, did you come under the illusion that you were winning?\"</i><br><i>— Ayato is like this in both matter of martial prowess and political intrigue, but to preserve the dignity of his fellow Commissioners, he does not say such things to them. As such, only Thoma, Itto, and Ayaka have ever heard this line.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Ayato_01",
                         "ParamDesc": [
                             {
-                                "Desc": "순수검 1단 공격 피해",
+                                "Desc": "Shunsuiken 1-Hit DMG",
                                 "ParamLevelList": [
                                     "52.89%",
                                     "57.195%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "순수검 2단 공격 피해",
+                                "Desc": "Shunsuiken 2-Hit DMG",
                                 "ParamLevelList": [
                                     "58.91%",
                                     "63.705%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "순수검 3단 공격 피해",
+                                "Desc": "Shunsuiken 3-Hit DMG",
                                 "ParamLevelList": [
                                     "64.93%",
                                     "70.215%",
@@ -271,47 +271,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "선회하는 거울꽃 지속 시간",
+                                "Desc": "Takimeguri Kanka Duration",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "번쩍이는 파도 피해 증가",
+                                "Desc": "Namisen DMG Bonus",
                                 "ParamLevelList": [
-                                    "스택당 HP 최대치의 0.561%",
-                                    "스택당 HP 최대치의 0.607%",
-                                    "스택당 HP 최대치의 0.652%",
-                                    "스택당 HP 최대치의 0.718%",
-                                    "스택당 HP 최대치의 0.763%",
-                                    "스택당 HP 최대치의 0.816%",
-                                    "스택당 HP 최대치의 0.887%",
-                                    "스택당 HP 최대치의 0.959%",
-                                    "스택당 HP 최대치의 1.031%",
-                                    "스택당 HP 최대치의 1.109%",
-                                    "스택당 HP 최대치의 1.187%",
-                                    "스택당 HP 최대치의 1.266%",
-                                    "스택당 HP 최대치의 1.344%",
-                                    "스택당 HP 최대치의 1.422%",
-                                    "스택당 HP 최대치의 1.5%"
+                                    "0.561%Max HP/Stack",
+                                    "0.607%Max HP/Stack",
+                                    "0.652%Max HP/Stack",
+                                    "0.718%Max HP/Stack",
+                                    "0.763%Max HP/Stack",
+                                    "0.816%Max HP/Stack",
+                                    "0.887%Max HP/Stack",
+                                    "0.959%Max HP/Stack",
+                                    "1.031%Max HP/Stack",
+                                    "1.109%Max HP/Stack",
+                                    "1.187%Max HP/Stack",
+                                    "1.266%Max HP/Stack",
+                                    "1.344%Max HP/Stack",
+                                    "1.422%Max HP/Stack",
+                                    "1.5%Max HP/Stack"
                                 ]
                             },
                             {
-                                "Desc": "물의 잔영 피해",
+                                "Desc": "Water Illusion DMG",
                                 "ParamLevelList": [
                                     "101.48%",
                                     "109.74%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "물의 잔영 지속 시간",
+                                "Desc": "Water Illusion Duration",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "카미사토류 · 물의 영역",
-                        "Desc": "고요한 원유(苑囿) 영역을 전개해 모든 소란을 잠재운다.<br>영역이 존재하는 동안 수화검을 지속적으로 내려 범위 내의 적을 공격해 <color style='color:#80C0FF;'>물 원소 피해</color>를 주며, 영역 안의 캐릭터의 일반 공격 피해가 증가한다.<br><br><i>「보이는군요. 이 고요한 물속에서 퍼지는 당신의 심장 고동 파문이」</i>",
+                        "Name": "Kamisato Art: Suiyuu",
+                        "Desc": "Unveils a garden of purity that silences the cacophony within.<br>While this space exists, Bloomwater Blades will constantly rain down and attack opponents within its AoE, dealing <color style='color:#80C0FF;'>Hydro DMG</color> and increasing the Normal Attack DMG of characters within.<br><br><i>\"I can see them, you know. The ripples of your beating heart within this realm of still waters.\"</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Ayato_01",
                         "ParamDesc": [
                             {
-                                "Desc": "수화검 피해",
+                                "Desc": "Bloomwater Blade DMG",
                                 "ParamLevelList": [
                                     "66.456%",
                                     "71.44%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "일반 공격 피해 증가",
+                                "Desc": "Normal Attack DMG Bonus",
                                 "ParamLevelList": [
                                     "11.0%",
                                     "12.0%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "카미사토류 · 봉우리를 맴도는 물",
-                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 거울꽃</color>은 아래의 효과를 가진다:<br> · 발동 후 카미사토 아야토는 번쩍이는 파도 2스택 효과를 획득한다.<br> · 물의 잔영이 파괴된 후 카미사토 아야토는 번쩍이는 파도의 최대 중첩수 효과를 획득한다",
+                        "Name": "Kamisato Art: Mine Wo Matoishi Kiyotaki",
+                        "Desc": "<color style='color:#FFD780;'>Kamisato Art: Kyouka</color> has the following properties:<br> · After it is used, Kamisato Ayato will gain 2 Namisen stacks.<br> · When the water illusion explodes, Ayato will gain a Namisen effect equal to the maximum number of stacks possible.",
                         "Icon": "UI_Talent_S_Ayato_05"
                     },
                     {
-                        "Name": "카미사토류 · 차오르는 잔월",
-                        "Desc": "대기 상태인 카미사토 아야토의 원소 에너지가 40pt 미만일 경우, 1초마다 아야토 자신의 원소 에너지를 2pt씩 회복한다",
+                        "Name": "Kamisato Art: Michiyuku Hagetsu",
+                        "Desc": "If Kamisato Ayato is not on the field and his Energy is less than 40, he will regenerate 2 Energy for himself every second.",
                         "Icon": "UI_Talent_S_Ayato_06"
                     },
                     {
-                        "Name": "카미사토류 · 일상다반",
-                        "Desc": "요리를 완벽 조리하면 18%의 확률로 같은 종류의 「이상한」 품질의 요리를 추가로 1개 획득한다",
+                        "Name": "Kamisato Art: Daily Cooking",
+                        "Desc": "When Ayato cooks a dish perfectly, he has a 18% chance to receive an additional \"Suspicious\" dish of the same type.",
                         "Icon": "UI_Talent_S_Ayato_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "거울 속의 자태",
-                        "Desc": "HP가 50% 이하인 적에게 <color style='color:#FFD780;'>순수검(瞬水劍)</color>으로 주는 피해가 40% 증가한다",
+                        "Name": "Kyouka Fuushi",
+                        "Desc": "<color style='color:#FFD780;'>Shunsuiken</color> DMG is increased by 40% against opponents with 50% HP or less.",
                         "Icon": "UI_Talent_S_Ayato_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "세상에는 원천이 있다",
-                        "Desc": "<color style='color:#FFD780;'>번쩍이는 파도</color>의 최대 중첩수가 5스택으로 증가한다. 카미사토 아야토의 번쩍이는 파도 상태가 3스택 이상일 때 HP 최대치가 50% 증가한다",
+                        "Name": "World Source",
+                        "Desc": "<color style='color:#FFD780;'>Namisen</color>'s maximum stack count is increased to 5. When Kamisato Ayato has at least 3 Namisen stacks, his Max HP is increased by 50%.",
                         "Icon": "UI_Talent_S_Ayato_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "우연히 피운 꽃",
-                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 거울꽃</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "To Admire the Flowers",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Kyouka</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ayato_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "세류의 포용",
-                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 물의 영역</color> 스킬 사용 후, 근처에 있는 파티 내 캐릭터의 일반 공격의 공격 속도가 15% 증가한다. 지속 시간: 15초",
+                        "Name": "Endless Flow",
+                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Suiyuu</color>, all nearby party members will have 15% increased Normal Attack SPD for 15s.",
                         "Icon": "UI_Talent_S_Ayato_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "만수일로",
-                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 물의 영역</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Bansui Ichiro",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Suiyuu</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ayato_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "끝없는 기원",
-                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 거울꽃</color> 스킬 사용 후, 카미사토 아야토의 다음 순수검 공격이 적에게 명중 시 적을 추가로 2회 공격하여 각각 카미사토 아야토 공격력 450%의 피해를 준다.<br>순수검의 2회 추가 공격은 번쩍이는 파도 버프의 영향을 받지 않는다",
+                        "Name": "Boundless Origin",
+                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Kyouka</color>, Ayato's next Shunsuiken attack will create 2 extra Shunsuiken strikes when they hit opponents, each one dealing 450% of Ayato's ATK as DMG.<br>Both these Shunsuiken attacks will not be affected by Namisen.",
                         "Icon": "UI_Talent_S_Ayato_04"
                     }
                 ]

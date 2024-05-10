@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 운래의 고대 검법",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Ancient Sword Art",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.754%",
                                     "40.827%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.872%",
                                     "42.036%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "24.166%+24.166%",
                                     "26.133%+26.133%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "24.682%+24.682%",
                                     "26.691%+26.691%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "63.038%",
                                     "68.169%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "64.328%+64.328%",
                                     "69.564%+69.564%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "선법 · 한병의 귀차",
-                        "Desc": "얼음과 피로 만들어진 부적으로 한병의 귀차를 소환해 주변의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>한병의 귀차</color><br> · 치치의 일반 공격과 강공격이 명중 시 파티 내 자신의 캐릭터 및 근처 아군 캐릭터의 HP를 회복한다. 회복량은 치치의 공격력의 영향을 받는다.<br> · 일정 시간이 지날 때마다 현재 필드 위에 있는 자신의 캐릭터의 HP를 회복한다.<br> · 캐릭터를 따라다니며 경로상의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>「얘는 주로 온도가 올라서 부패하는 걸 방지해줘요…. 음, 그러니까 백 선생님의 진귀한 약재들 말이에요」</i>",
+                        "Name": "Adeptus Art: Herald of Frost",
+                        "Desc": "Using the Icevein Talisman, Qiqi brings forth the Herald of Frost, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to surrounding opponents.<br><br><color style='color:#FFD780;'>Herald of Frost</color><br> · On hit, Qiqi's Normal and Charged Attacks regenerate HP for your own party members and nearby teammates. Healing scales based on Qiqi's ATK.<br> · Periodically regenerates your active character's HP.<br> · Follows the character around, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in their path.<br><br><i>I use this to prevent warming and rot... of Dr. Bai's precious ingredients. Yes.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Qiqi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -231,47 +231,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "명중 치유량",
+                                "Desc": "Regeneration on Hit",
                                 "ParamLevelList": [
-                                    "공격력의 10.56%+67.40786",
-                                    "공격력의 11.352%+74.14957",
-                                    "공격력의 12.144%+81.45311",
-                                    "공격력의 13.2%+89.31845",
-                                    "공격력의 13.992%+97.74561",
-                                    "공격력의 14.784%+106.73457",
-                                    "공격력의 15.84%+116.28535",
-                                    "공격력의 16.896%+126.39793",
-                                    "공격력의 17.952%+137.07233",
-                                    "공격력의 19.008%+148.30853",
-                                    "공격력의 20.064%+160.10654",
-                                    "공격력의 21.12%+172.46637",
-                                    "공격력의 22.44%+185.388",
-                                    "공격력의 23.76%+198.87144",
-                                    "공격력의 25.08%+212.9167"
+                                    "10.56% ATK+67.40786",
+                                    "11.352% ATK+74.14957",
+                                    "12.144% ATK+81.45311",
+                                    "13.2% ATK+89.31845",
+                                    "13.992% ATK+97.74561",
+                                    "14.784% ATK+106.73457",
+                                    "15.84% ATK+116.28535",
+                                    "16.896% ATK+126.39793",
+                                    "17.952% ATK+137.07233",
+                                    "19.008% ATK+148.30853",
+                                    "20.064% ATK+160.10654",
+                                    "21.12% ATK+172.46637",
+                                    "22.44% ATK+185.388",
+                                    "23.76% ATK+198.87144",
+                                    "25.08% ATK+212.9167"
                                 ]
                             },
                             {
-                                "Desc": "지속 치유량",
+                                "Desc": "Continuous Regeneration",
                                 "ParamLevelList": [
-                                    "공격력의 69.6%+450.55069",
-                                    "공격력의 74.82%+495.612",
-                                    "공격력의 80.04%+544.42847",
-                                    "공격력의 87.0%+597.0",
-                                    "공격력의 92.22%+653.32666",
-                                    "공격력의 97.44%+713.40845",
-                                    "공격력의 104.4%+777.2453",
-                                    "공격력의 111.36%+844.83734",
-                                    "공격력의 118.32%+916.18445",
-                                    "공격력의 125.28%+991.28662",
-                                    "공격력의 132.24%+1070.14392",
-                                    "공격력의 139.2%+1152.75635",
-                                    "공격력의 147.9%+1239.1239",
-                                    "공격력의 156.6%+1329.24658",
-                                    "공격력의 165.3%+1423.12439"
+                                    "69.6% ATK+450.55069",
+                                    "74.82% ATK+495.612",
+                                    "80.04% ATK+544.42847",
+                                    "87.0% ATK+597.0",
+                                    "92.22% ATK+653.32666",
+                                    "97.44% ATK+713.40845",
+                                    "104.4% ATK+777.2453",
+                                    "111.36% ATK+844.83734",
+                                    "118.32% ATK+916.18445",
+                                    "125.28% ATK+991.28662",
+                                    "132.24% ATK+1070.14392",
+                                    "139.2% ATK+1152.75635",
+                                    "147.9% ATK+1239.1239",
+                                    "156.6% ATK+1329.24658",
+                                    "165.3% ATK+1423.12439"
                                 ]
                             },
                             {
-                                "Desc": "한병의 귀차 피해",
+                                "Desc": "Herald of Frost DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -291,56 +291,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초"
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "선법 · 구고도액",
-                        "Desc": "치치가 체내에 봉인된 선력을 해방해 주변의 적에게 도액 부적 표식을 남기고 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>도액 부적</color><br>도액 부적 표식이 있는 적에게 피해를 주면, 해당 피해를 가한 캐릭터의 HP가 회복된다.<br><br><i>「본명, 구고도액진군. 죽다 살아난 해골 동자」</i><br><i>——치치는 이 말을 기억하지 못한다</i>",
+                        "Name": "Adeptus Art: Preserver of Fortune",
+                        "Desc": "Qiqi releases the adeptus power sealed within her body, marking nearby opponents with a Fortune-Preserving Talisman that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Fortune-Preserving Talisman</color><br>When opponents affected by this Talisman take DMG, the character that dealt this DMG regenerates HP.<br><br><i>\"I am the Fortune Preserver, the Maiden of Resurrection.\"</i><br><i>— Qiqi does not remember these words.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Qiqi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "284.8%",
                                     "306.16%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "치유량",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "공격력의 90.0%+577.33881",
-                                    "공격력의 96.75%+635.08069",
-                                    "공격력의 103.5%+697.63446",
-                                    "공격력의 112.5%+765.0",
-                                    "공격력의 119.25%+837.17737",
-                                    "공격력의 126.0%+914.16656",
-                                    "공격력의 135.0%+995.96765",
-                                    "공격력의 144.0%+1082.58044",
-                                    "공격력의 153.0%+1174.00513",
-                                    "공격력의 162.0%+1270.2417",
-                                    "공격력의 171.0%+1371.29004",
-                                    "공격력의 180.0%+1477.15015",
-                                    "공격력의 191.25%+1587.82214",
-                                    "공격력의 202.5%+1703.30591",
-                                    "공격력의 213.75%+1823.60156"
+                                    "90.0% ATK+577.33881",
+                                    "96.75% ATK+635.08069",
+                                    "103.5% ATK+697.63446",
+                                    "112.5% ATK+765.0",
+                                    "119.25% ATK+837.17737",
+                                    "126.0% ATK+914.16656",
+                                    "135.0% ATK+995.96765",
+                                    "144.0% ATK+1082.58044",
+                                    "153.0% ATK+1174.00513",
+                                    "162.0% ATK+1270.2417",
+                                    "171.0% ATK+1371.29004",
+                                    "180.0% ATK+1477.15015",
+                                    "191.25% ATK+1587.82214",
+                                    "202.5% ATK+1703.30591",
+                                    "213.75% ATK+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "생명 연장의 묘법",
-                        "Desc": "<color style='color:#FFD780;'>선법 · 한병의 귀차</color> 상태의 캐릭터가 원소 반응을 일으키면 받는 치유 보너스가 20% 증가한다. 지속 시간: 8초",
+                        "Name": "Life-Prolonging Methods",
+                        "Desc": "When a character under the effects of <color style='color:#FFD780;'>Adeptus Art: Herald of Frost</color> triggers an Elemental Reaction, their Incoming Healing Bonus is increased by 20% for 8s.",
                         "Icon": "UI_Talent_S_Qiqi_05"
                     },
                     {
-                        "Name": "우연히 얻은 옥첨",
-                        "Desc": "치치의 일반 공격과 강공격이 적에게 명중 시 50%의 확률로 적에게 도액 부적을 한 장 부여한다. 지속 시간: 6초. 해당 효과는 30초마다 1회만 발동한다",
+                        "Name": "A Glimpse Into Arcanum",
+                        "Desc": "When Qiqi hits opponents with her Normal and Charged Attacks, she has a 50% chance to apply a Fortune-Preserving Talisman to them for 6s. This effect can only occur once every 30s.",
                         "Icon": "UI_Talent_S_Qiqi_06"
                     },
                     {
-                        "Name": "지나간 기억",
-                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>리월 지역 특산물</color> 위치가 나타난다",
+                        "Name": "Former Life Memories",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Liyue</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Local_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "한고의 회향",
-                        "Desc": "한병의 귀차의 공격이 도액 부적 표식이 있는 적에게 명중 시 치치의 원소 에너지를 2pt 회복한다",
+                        "Name": "Ascetics of Frost",
+                        "Desc": "When the Herald of Frost hits an opponent marked by a Fortune-Preserving Talisman, Qiqi regenerates 2 Energy.",
                         "Icon": "UI_Talent_S_Qiqi_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "뼛속까지 스며드는 한기",
-                        "Desc": "<color style='color:#99FFFF;'>얼음 원소</color>의 영향을 받은 적을 공격 시 치치가 일반 공격과 강공격으로 주는 피해가 15% 증가한다",
+                        "Name": "Frozen to the Bone",
+                        "Desc": "Qiqi's Normal and Charge Attack DMG against opponents affected by <color style='color:#99FFFF;'>Cryo</color> is increased by 15%.",
                         "Icon": "UI_Talent_S_Qiqi_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "승천 보고(寶誥)",
-                        "Desc": "<color style='color:#FFD780;'>선법 · 구고도액</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Ascendant Praise",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Adeptus Art: Preserver of Fortune</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Qiqi_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "중생을 압도하는 천위",
-                        "Desc": "도액 부적 표식이 있는 적은 공격력이 20% 감소한다",
+                        "Name": "Divine Suppression",
+                        "Desc": "Targets marked by the Fortune-Preserving Talisman have their ATK decreased by 20%.",
                         "Icon": "UI_Talent_S_Qiqi_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "피어난 홍련",
-                        "Desc": "<color style='color:#FFD780;'>선법 · 한병의 귀차</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Crimson Lotus Bloom",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Adeptus Art: Herald of Frost</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Qiqi_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "기사회해",
-                        "Desc": "<color style='color:#FFD780;'>선법 · 구고도액</color> 발동 시 근처 파티 내 전투 불능이 된 모든 캐릭터를 부활시키고 HP를 50% 회복한다.<br>해당 효과는 15분마다 1회만 발동한다",
+                        "Name": "Rite of Resurrection",
+                        "Desc": "Using <color style='color:#FFD780;'>Adeptus Art: Preserver of Fortune</color> revives all fallen party members nearby and regenerates 50% of their HP.<br>This effect can only occur once every 15 mins.",
                         "Icon": "UI_Talent_S_Qiqi_04"
                     }
                 ]

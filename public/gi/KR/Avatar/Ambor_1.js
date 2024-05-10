@@ -32,14 +32,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 신궁",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 뜨거운 화염이 화살 촉에 계속해서 모인다. 화염의 힘이 가득 찬 화살은 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Sharpshooter",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will accumulate on the arrowhead. A fully charged flaming arrow will deal <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -59,7 +59,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -79,7 +79,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "46.44%",
                                     "50.22%",
@@ -99,7 +99,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "47.3%",
                                     "51.15%",
@@ -119,7 +119,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "59.34%",
                                     "64.17%",
@@ -139,7 +139,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -159,7 +159,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -179,7 +179,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -199,7 +199,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -221,14 +221,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "폭탄 인형",
-                        "Desc": "믿음직한 토끼 백작을 전장에 모신다.<br><br><color style='color:#FFD780;'>토끼 백작</color><br> · 주변의 적을 도발하여 공격을 유도한다.<br> · 토끼 백작은 엠버의 HP 최대치를 일정 비율 계승한다.<br> · 파괴당하거나 지속 시간이 끝나면 폭발하여 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>던지는 방향을 조정한다.<br>투척 거리는 누르는 시간에 따라 늘어난다.<br><br><i>토끼 백작은 집안 대대로 이어 온 계보가 있다. 하지만 토끼 백작 893세부터 엠버는 숫자를 세는 걸 포기했다</i>",
+                        "Name": "Explosive Puppet",
+                        "Desc": "The ever-reliable Baron Bunny takes the stage.<br><br><color style='color:#FFD780;'>Baron Bunny</color><br> · Continuously taunts the enemy, drawing their fire.<br> · Baron Bunny's HP scales with Amber's Max HP.<br> · When destroyed or when its timer expires, Baron Bunny explodes, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjusts the throwing direction of Baron Bunny.<br>The longer the button is held, the further the throw.<br><br><i>Baron Bunny hails from a storied lineage, but Amber has stopped keeping count since Baron Bunny the 893rd.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Ambor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP 계승",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "41.36%",
                                     "44.462%",
@@ -248,7 +248,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "폭발 피해",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "123.2%",
                                     "132.44%",
@@ -268,36 +268,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "화살비",
-                        "Desc": "전방에 화염 화살비를 쏴 적에게 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 계속 준다.<br><br><i>정열적인 엠버는 정말로 뜨겁다</i>",
+                        "Name": "Fiery Rain",
+                        "Desc": "Fires off a shower of arrows, dealing continuous <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>Amber's passion truly burns hot.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ambor",
                         "ParamDesc": [
                             {
-                                "Desc": "화살비 단일 피해",
+                                "Desc": "Fiery Rain DMG Per Wave",
                                 "ParamLevelList": [
                                     "28.08%",
                                     "30.186%",
@@ -317,7 +317,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "화살비 총 피해",
+                                "Desc": "Total Fiery Rain DMG",
                                 "ParamLevelList": [
                                     "505.44%",
                                     "543.348%",
@@ -337,47 +337,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초",
-                                    "2.0초"
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -401,56 +401,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "백발백중!",
-                        "Desc": "<color style='color:#FFD780;'>화살비</color>의 치명타 확률이 10% 증가하고 영향 범위가 30% 확대된다",
+                        "Name": "Every Arrow Finds Its Target",
+                        "Desc": "Increases the CRIT Rate of <color style='color:#FFD780;'>Fiery Rain</color> by 10% and widens its AoE by 30%.",
                         "Icon": "UI_Talent_S_Ambor_05"
                     },
                     {
-                        "Name": "제압 사격",
-                        "Desc": "조준 사격이 약점에 명중 시 공격력이 15% 증가한다. 지속 시간: 10초",
+                        "Name": "Precise Shot",
+                        "Desc": "Aimed Shot hits on weak points increase ATK by 15% for 10s.",
                         "Icon": "UI_Talent_S_Ambor_06"
                     },
                     {
-                        "Name": "비행 챔피언",
-                        "Desc": "파티 내 자신의 캐릭터의 활강 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
+                        "Name": "Gliding Champion",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "일석이츄츄!",
-                        "Desc": "<color style='color:#FFD780;'>조준 사격</color> 시 연속으로 2개의 화살을 쏜다. 두 번째 화살로 주는 피해는 첫 번째 화살의 20%이다",
+                        "Name": "One Arrow to Rule Them All",
+                        "Desc": "Fires 2 arrows per <color style='color:#FFD780;'>Aimed Shot</color>. The second arrow deals 20% of the first arrow's DMG.",
                         "Icon": "UI_Talent_S_Ambor_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "일촉즉발",
-                        "Desc": "토끼 백작 완전 업그레이드! 풀차지의 조준 사격을 토끼 백작의 발에 명중 시 토끼 백작을 바로 폭발시킬 수 있다….<br>이러한 방식으로 폭발시키면 200%의 추가 피해를 준다",
+                        "Name": "Bunny Triggered",
+                        "Desc": "Baron Bunny, new and improved! Hitting Baron Bunny's foot with a fully-charged Aimed Shot manually detonates it.<br>Explosion via manual detonation deals 200% additional DMG.",
                         "Icon": "UI_Talent_S_Ambor_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "타오르기 시작했어!",
-                        "Desc": "<color style='color:#FFD780;'>화살비</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "It Burns!",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fiery Rain</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ambor_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "보통 봉제 인형일 리가 없잖아",
-                        "Desc": "<color style='color:#FFD780;'>폭탄 인형</color>의 재사용 대기시간이 20% 감소하고 사용 가능 횟수가 1회 추가된다",
+                        "Name": "It's Not Just Any Doll...",
+                        "Desc": "Decreases <color style='color:#FFD780;'>Explosive Puppet</color>'s CD by 20%. Adds 1 additional charge.",
                         "Icon": "UI_Talent_S_Ambor_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "토끼 백작이야!",
-                        "Desc": "<color style='color:#FFD780;'>폭탄 인형</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "It's Baron Bunny!",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Explosive Puppet</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ambor_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "맹렬한 불길",
-                        "Desc": "<color style='color:#FFD780;'>화살비</color> 발동 후 10초 동안 파티 내 모든 캐릭터의 이동 속도가 15%, 공격력이 15% 증가한다",
+                        "Name": "Wildfire",
+                        "Desc": "<color style='color:#FFD780;'>Fiery Rain</color> increases all party members' Movement SPD by 15% and ATK by 15% for 10s.",
                         "Icon": "UI_Talent_S_Ambor_04"
                     }
                 ]

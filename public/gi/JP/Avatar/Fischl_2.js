@@ -4,433 +4,433 @@ var _AvatarFetterConfig_ = {
     "31": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "フィッシュルは、異世界「幽夜浄土」からここに流落した「断罪の皇女」である。<br>彼女は言葉を話す鴉の眷属「オズ」と共に「運命の因果を織り成す糸を観察している」。<br>理由に関しては、本人もうまく説明できず、オズも話そうとしないため、誰も分からない…フィッシュルは今、冒険者協会で調査員として、日々を送っている。",
+                "Title": "Character Details",
+                "Content": "Fischl is the Prinzessin der Verurteilung who arrived here after being exiled from the otherworld, \"Immernachtreich.\"<br>She \"observes and weaves the threads of fate\" together with her talking night raven familiar, Oz.<br>Owing to reasons she cannot and Oz will not explain, Fischl now serves the Adventurers' Guild as an investigator.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "冒険者協会の調査員として、フィッシュルの最大の武器はオズである。<br>「お嬢様、もう私に風魔龍の動向を探らせるのはやめていただけませんか。私では、あやつの前菜にもなれませんよ」<br>「フン、この断罪の皇女の眷属になったんだから、わたくしのために視力や命を捧げるくらい、当然のことでしょう」<br>フィッシュルはオズの目に映るものを見ることができ、さらに本気を出せば鴉となり、翼を広げ、大地を見下ろすことだってできる。<br>望風山地の生態も、奔狼領の騒動の全容も、オズの目を借りれば全て一目瞭然である。<br>このような特殊能力に加え、少しの努力と不思議なキャラで、フィッシュルは冒険者協会の新星として、みんなに認められている。<br>なお、14歳で調査員として冒険者協会に入ったのは、フィッシュルの両親の紹介があったからである。<br>それにしても、フィッシュルが断罪の皇女なら、彼女の両親は断罪の皇帝と断罪の皇后陛下なのだろうか…",
+                "Title": "Character Story 1",
+                "Content": "As an investigator for the Adventurers' Guild, the single biggest advantage Fischl has over her peers is Oz.<br>\"Milady, please stop sending me out to spy on Stormterror. That chap could eat me for breakfast! Well, I'm so puny I probably wouldn't even get caught between his teeth, but... Anyway, I don't want to die!\"<br>\"Hmph! You are supposed to be my familiar. Not everyone gets to be the Prinzessin der Verurteilung's familiar, do you understand? Consider it your honor to dedicate your life to serving me!\"<br>Fischl is able to see through Oz's eyes. Whenever she wants to, she possesses Oz and looks down upon the earth from the sky.<br>Whether she wants to inspect the flora on the Stormbearer Mountains or observe a disturbance in Wolvendom, through Oz she can see anything and everything.<br>Thanks largely to her unique ability — and, to a lesser extent, to her own effort and peculiar personality — Fischl quickly went from the rookie investigator of the Adventurers' Guild to a respected rising star of the organization.<br>She's certainly done well for herself. She only landed the coveted position of Investigator at age fourteen in the first place because her parents managed to persuade the guild master.<br>Then again, would they really have had to do much persuading? If she's the Prinzessin der Verurteilung... one can only assume that would make them the Kaiser und Kaiserin der Verurteilung.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "冒険者たちの間に『フィッシュル辞書』という本が流通している。<br>それは、フィッシュルの言葉を誰でも理解可能な文章に変換できるすごい本である。<br>例えば、「時間の狭間に響く過去の風が、因果の河の中で忘れ去られた尖塔を吹く」は「風龍遺跡」<br>「断罪の名を背負いし従者よ、その望みのままに、皇女の偉大なる知恵を受け入れる準備をしなさい」は「調査するから、すぐに結果を出そう」<br>「歌え！皇女の祝福を貪る従者どもよ、猛虎のような心で戦場へ行きなさい！」は彼女はすでに調査作業を完了したことを意味する。<br>そして「全ては、この漆黒の預言書に記された」は冒険者たちの報告を元に、冒険者日誌を書いたという意味だ。<br>——実は、『フィッシュル辞書』は決められた事を書かれた本ではない。<br>フィッシュルのことをよく知っている者は彼女の言葉に耳を傾け、その意味を理解しようと努力する。それは彼女を尊重し、認めているからである。<br>「フン、やはりあなたは分かってくれるのね。さすがわたくしと運命で繋がっている人ね。」<br>そのまま彼女の機嫌を取る言葉を口にすると、<br>「皇女は褒め言葉を惜しまないからね…もう少し話して…コホン、誤解しないで、これは新世界の礎と薪柴になるものだから…」そう照れながら褒めてくれる彼女が見られるかもしれない。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "オズと皇女フィッシュルの関係はただの友人でも主従でもなく、魂と運命を共にする関係である。<br>彼女らの出会いは「フィッシュル皇女物語 · 1巻『末日解体概要』」に記されてある。<br>孤独な皇女が永久黄昏の国に着いた時、運命を拒む黄昏の王族は抗えない絶望の中で「否定」を選択した。<br>彼らの「否定」は徹底的なものだった。彼らは、フィッシュルの幽夜浄土の主である皇女としての高貴なる身分と使命だけでなく、その幽夜浄土を守る責務や皇族の傍系血族として13000年間続いた血統を否定した。そして、人間としての矜持をも否定した彼らは、愚鈍で凶暴な獣に成り下がった。<br>黄昏の宮殿の中で、獣たちに引き裂かれ、皇女の高潔な血がパールのように古き紋章の上に滴る。<br>その瞬間、夜が訪れるように黒い翼が彼女を囚えていた絶望を引き裂き、負傷した皇女を守った。<br>高潔なる血の掟に従い、鴉の王オズヴァルド · ラフナヴィネスは孤独な皇女の傍らで、彼女に永遠の忠誠を誓った…",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "このような物語がある。昔々、遠いところに幼い女の子がいた。<br>女の子の父と母は忙しい冒険者であった。彼女は幼い頃から図書館で本を読んでは、本の中で千の宇宙を旅してきた。<br>幽夜浄土の主となって、聖裁の雷を下す皇族の娘となって、漆黒の鴉と運命を共にする親友となって…<br>……<br>「██、今日は何の本を読んだんだい？」珍しく、冒険の途中で帰ってきた父と母は女の子にそう聞いた。<br>そこで女の子は大好きな小説の話を両親に教えた。<br>「…それでね、彼は言ったの。『フィッシュル · ヴォン · ルフシュロス · ナフィードット、お前は断罪の皇女、私の自慢の娘だ。何があっても気高さと夢を諦めてはならない。』って」<br>「ああ、いい話だ。██が気に入ったなら、これからは君を『フィッシュル』と呼ぼう。」父は笑いながら彼女の頭を撫でた。<br>「フィッシュルは皇女で、俺の自慢の娘だからな。何があっても気高さと夢を諦めてはならないぞ」<br>優しくて暖かい言葉が、彼女の心に灯をともした。<br>しかし、忙しい両親との暖かい時間はいつも、長くは続かない。<br>小説と妄想に夢中になりすぎたせいで、周りに馴染むことができなくなった彼女は、寂しくて辛いとき、いつも自分にこう言い聞かせるのだ。<br>「わたくしはフィッシュル、すごい皇女なのよ。父上と母上もそう認めたわ…」<br>「何があっても気高さと夢を諦めてはならない…だってこれは全て皇女に対する試練なんだから。」",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "『フィッシュル皇女物語』の宇宙が、最後エントロピーの影響で滅びたように、あの妄想に浸っていた女の子も成長した。<br>14歳の誕生日の日、彼女を理解しようとしない子供たちは、いつものように彼女をからかった。<br>これは高貴なる皇女に対する小さな試練に過ぎない。きっと両親は分かってくれると彼女は思った。<br>皇女は何があっても、気高さと夢を諦めてはならない。<br>そして両親の元に戻り、労いの言葉を期待した彼女が聞いたのは暖かくて悲しい言葉であった。<br>「ああ、██、あなたはもう14歳よ。いい加減子供の妄想は卒業して…」<br>よく知っている声は、まるで細い剣のように少女の胸を突き刺した。<br>その日の夜、いつもの図書館に隠れた彼女は異様な視線を感じ、この世にいないはずの翼の音を聞いた。<br>泣き腫らした目は、この世のものでない鴉の目と合った。<br>その後の話はまた別の物語である…<br>フィッシュルはこの話があまり好きではない。この話を思い出す度に、窒息するような痛み、噛みつくような孤独を感じる。<br>いつかこの話は誰かの手によって書かれるかもしれない。しかし、それはあくまでも██の話で、フィッシュルとは何の関係もない。<br>皇女の名はたった一つ、それはフィッシュル。<br>フィッシュルの肩書もたった一つ、それは皇女。<br>簡単で完璧な理論を心に刻む。皇女の崇高さに、ほんの少し他人からの優しさが加われば、彼女は無敵だ。<br>それに、今の皇女フィッシュルはオズだけでなく、同じく別世界から来た旅人とも巡り合ったのだから…",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "『フィッシュル皇女物語 · 「極夜幻想メドレー」』",
-                "Content": "『フィッシュル皇女物語』小説シリーズのおまけとして発行された設定集。<br>発行数が極少のため、原作のファンの間ではいくら出しても買えない珍品とされている。<br>この作品は美術設定が華麗ではあるが、世界観の設定は非常に暗い。<br>すべての光明と美しいものは、不可逆なエントロピーの増大により破損と毀滅へと変わっていく。そして、宇宙の終点は皇女の未来の国土——すべての幻想に終焉をもたらす「幽夜浄土」だ。<br>これが宇宙の運命、あらゆる世界の運命、あらゆる者の運命。<br>皇女と彼女の忠実な友「昼夜を断ち切る黒鴉オズ」——オズヴァルド · ラフナヴィネスの運命は、夢を糧とする「世界の獣」を射落とすことだ。<br>最後の最後に、因果の終結の地に集まってきた魂に祈りを捧げ、あらゆる美しい思い出と道徳を心臓に残し、聖裁の雷ですべての醜悪なものを焼き払う。<br>皇女は自分の心を焼き壊した。不朽なる輝きと共に新たな宇宙が誕生する。<br>終焉を迎える前に、皇女は数々の宇宙を行き渡り、一千万以上の異なる景色を見ることになる。<br>そのため、発展が少し遅い世界で、冒険者協会の調査員を務めるのも…原作に忠実であるし、皇女の巡礼の一エピソードである。<br>いずれ皇女は分かってくる。命の一分一秒を、そしてささやかなことでも大切にしなければならないことを。<br>それは、皇女の極夜幻想メドレーが無数のエピソードによって、できているためである。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "はたしてオズは、フィッシュルの潜在意識にしか存在しない「妄想の友達」なのか？<br>この件に関しては、皇族の王器「深い色をした幽邃な秘珠」——つまりフィッシュルの「神の目」から説明しなければならない。<br>彼女の願いが認められた時、鴉オズと「神の目」が同時に彼女の目の前に現れた。<br>あの日の晩餐の時、オズとフィッシュルの親が意気投合した。<br>「幽夜の皇帝と皇后様、この夜の王の僭越な行動をお許しください。だが、お宅の豆は実は美味しいです。」<br>「好きならもっと食べて。██ちゃんが14歳になって、初めて家に連れてきた友達だから。本当に貴重よ」<br>「な、なにを！わたくし…この皇女に一般人の友達はいらないから！」<br>——物事の事情は以上だった。<br>結果から見れば、断罪の皇女の父と母にもオズが見える。オズを皇女の最初の友達だと思っている。<br>そして、「呪いに見舞われた冒険者」、「異世界の来訪者」や「変わってる精霊風の非常食」……<br>彼らが皇女の新しい友達になるのがその後の出来事だ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>わたくしは断罪の皇女、名はフィッシュル。運命の召喚に応じここに降臨する——えっ？あなたも、異世界の旅人なの…？よろしい、この皇女と同行することを許してあげるわ。<br><color=#37FFFF>オズ：</color>「こんにちは、出会えてよかった」という意味です。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 運命の囁き",
-                "Content": "運命の囁きが聞こえる、わたくしの名を呼んでいるわ…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 天地創造",
-                "Content": "天地創造、分け与えられたエデン——わたくしこそが断罪の皇女！コホン。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 彼方にいる従者",
-                "Content": "<color=#37FFFF>フィッシュル：</color>遥か彼方にいる従者たちは…<br><color=#37FFFF>オズ：</color>冒険者協会の皆様のことなら心配ご無用です。",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "晴れたの？気持ちい…コホン、この瞬間、晴れ渡った月や風、まるで運命の変わり目のようね！愉快よ！",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>ああ、あの運命を告げる聖裁の雷…<br><color=#37FFFF>オズ：</color>そういえば、洗濯物はまだ干したままでしたね？<br><color=#37FFFF>フィッシュル：</color>えっ！？",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>ふむ、いい景色ね。まるで「あの世界」で、罪人の血と涙が断罪の皇女の前で固まって氷になった時のようね——ハッ——ハクシュン！ハクシュン！<br><color=#37FFFF>オズ：</color>お嬢様を前にした罪人たちの鼻水も氷になりそうですね。<br><color=#37FFFF>フィッシュル：</color>オズ——ハッ、ハクシュン！",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>オズ、我が眷属よ…<br><color=#37FFFF>オズ：</color>おや？どうなさいました——<br><color=#37FFFF>フィッシュル：</color>皇女の名で命ずる。その聖別の翼で空を覆い隠し、永遠の夜をもたらしなさい。<br><color=#37FFFF>オズ：</color>無理難題を押し付けないでください！",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう · フィッシュルの挨拶",
-                "Content": "昼夜なんてみんな虚像なのに、運命の絆はあなたを再びわたくしの永夜に連れてきてくれた。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう · オズの挨拶",
-                "Content": "<color=#37FFFF>オズ：</color>おはようございます！いらっしゃると聞いて、今お嬢様が朝食を…<br><color=#37FFFF>フィッシュル：</color>オズ！…コホン、どうしたのかしら？",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "皇女の身でも、この時間になると少し疲れるわね…",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>天穹にある星々は全てオズが果てしない夜のとばりに開けた穴よ。<br><color=#37FFFF>オズ：</color>そんなわけありませんよ！",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>あなたは安らかに眠るわ。なぜなら幽夜浄土の祝福を受けた人に手を出すような夢魔など存在しないもの…<br><color=#37FFFF>オズ：</color>「おやすみなさい」と言っています。",
-                "Tips": []
-            },
-            {
-                "Title": "フィッシュル自身について · 断罪の皇女",
-                "Content": "<color=#37FFFF>フィッシュル：</color>わたくし？フン、よく覚えておきなさい。わたくしは幽夜浄土の主、断罪の皇女フィッシュル。この世の罪を断ち切り、真実を全て明らかにする者よ。<br><color=#37FFFF>オズ：</color>冒険者協会の調査員でございます。<br><color=#37FFFF>フィッシュル：</color>…それは表向きよ！",
-                "Tips": []
-            },
-            {
-                "Title": "ここに降臨する人について…",
-                "Content": "わたくしとあなたは異世界の旅人同士としてここで出会った。間違いない、きっとこれは運命の意志よ。",
-                "Tips": []
-            },
-            {
-                "Title": "世界を射止めることについて…",
-                "Content": "何か悩んでいるようね…？旅人よ、迷う必要はない。わたくしはこの左目、因果の糸を見極める「断罪の目」であなたの運命を守り、オズの千の世界の破滅を見届けた鴉の目であなたの進む道を観察する。もし「世界」という獣があなたの夢の邪魔をしたら、わたくしは断罪の聖裁魔矢でそれを射止めるわ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "大事な人について…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>オズ、我が友よ…「あの人」に、わたくしと同じこの世界に属さない旅人に出会えて…残酷な運命でさえも、わたくしの罪深き血に微笑んでいるようにみえるわ。たとえわたくしの運命、逃げられない「現実」でも…<br><color=#37FFFF>オズ：</color>ああ、わかりますぞ。あの旅人なら、何があってもきっとお嬢様の味方でいるはずですぞ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "守ることについて…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>オズヴァルド · ラフナヴィネス。わたくし、この幽夜浄土の主宰、断罪の皇女のために命を捧げる覚悟をし、かの者の運命を守りなさい。<br><color=#37FFFF>オズ：</color>私の命を大事にしてください！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "ん？この「深い色をした幽邃な秘珠」のこと？それは我が一族の宝器、無礼者たちに断罪の皇女の身分を示すものよ。たとえこの荒れ果てた世界に落ちぶれた今でも、宝器は皇族の血と崇高なる魂を辿って、わたくしの元に戻った。それが切っても切れない因果というものでしょうね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>そういえば、この世界の暦で数えると、わたくしはもう3000歳以上なのよね。もちろん、月日の流れなどの虚像は、この三千宇宙の因果を悟ったわたくしにとって何の意味もないけれど。<br><color=#37FFFF>オズ：</color>お嬢様、それは通用しませんよ。お嬢様はまだお酒を飲めない歳なんですから。",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "オズのフルネームはオズヴァルド · ラフナヴィネス、「あの世界」では三つの宇宙の星海と夜空の主にして、影の翼で戦死した勇者の魂を覆い隠した者よ。ちなみに、彼の名前を間違えると舌切りの刑を課されるわ。しかしわたくしは皇女、あなたはわたくしが認めた者だから、わたくしたちは彼のことをオズと呼んでいいのよ。",
-                "Tips": []
-            },
-            {
-                "Title": "ベネットについて…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>あの不運な少年ね…間違いない、この「断罪の目」は彼が世界に捨てられた悲しみを見たわ——<br><color=#37FFFF>オズ：</color>あの運に恵まれない少年のことを見て見ぬふりするのはできませんな。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>司書の魔女は宇宙の知識の宝庫を持っている…彼女の信頼を得られるなら、膨大な知恵が手に入るかもしれないわ…<br><color=#37FFFF>オズ：</color>「図書館のルールを守って、本をきちんと返すように」と言っています。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ガイアについて…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>見抜けない真実、明らかにされない因果、虚実の混ざった狂言…あの人も、わたくしと同じ「魔眼」の運命を背負っているかもしれないわね…<br><color=#37FFFF>オズ：</color>ただの海賊という可能性もありますぞ…？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "モナについて…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>ああ、あの「偉大なる占星術師モナ」ね…フン、かの者はわたくしの運命をこっそり見ようとしたけど、結局震えていただけね。<br><color=#37FFFF>オズ：</color>あの時、占星術師は笑いを我慢していたようです。大変でしたな。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ロサリアについて…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>彼女？風神に信仰を捧げる忠実なシスターのようね。<br><color=#37FFFF>オズ：</color>「信仰」？「忠実」？<br><color=#37FFFF>フィッシュル：</color>そうよ。ある日の夜、彼女が誰かに「風神ブットバースの名において、死ね」と言ったわ。お祈りでもしてるんじゃないかしら。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "フィッシュルを知る · 1",
-                "Content": "フン、罪深き者に断罪を下し、運命に認められた人に祝福を送り、果てしない幽夜浄土でこの世で許されない夢を受け入れることが、断罪の皇女が背負う重い使命、疑うことを許さないわ。",
-                "Tips": []
-            },
-            {
-                "Title": "フィッシュルを知る · 2",
-                "Content": "わたくしの左目？わたくしの左目は世間の真実を見極める「断罪の目」よ。どうして隠すかって…では、真実を見た負担と痛みを、あなたが代わりに引き受けてくれる？それに、現と常世の妄念と偽りを全て知ることはつまらないでしょ、ふふっ。",
+                "Title": "Character Story 2",
+                "Content": "It's said that there is currently a \"Fischl Dictionary\" in circulation among the adventurers.<br>Namely, a book that aims to translate Fischl's peculiar way of speaking into something more understandable.<br>For example:<br>\"I hear... echoing in the abyss of time, the burning winds of the old, all of which shape the spire forgotten in the torrents of karma\" would translate into \"Stormterror's Lair\";<br>\"Servants of the Verurteilung name! As you have requested, prepare to receive the great wisdom of the prinzessin\" would be \"I'll look into that and let you know ASAP\";<br>\"Rejoice! O, ye servants who long for the blessing of the prinzessin; venture now deep into the battlefield with hearts of the tiger\" means that the initial investigative work has been completed;<br>\"All has been written in this tome of dark prophecies\" simply means that her journal has been updated with the latest reports.<br>However, the \"Fischl Dictionary\" is actually just an in-joke, not a real book.<br>Those who are familiar with Fischl concentrate on what she means to say, not the way in which she says it; she notices this and takes it as a sign of true respect.<br>\"Aha! So you do understand. Then fate does indeed bring kindred spirits together.\"<br>Those who manage to adopt her speech mannerisms when they respond to her will find she is both delighted and bashful, and praises their language-learning ability.<br>\"A prinzessin should always give praise where praise is due... Now, let us converse some more. Do not be mistaken; these are to be the foundations of the new world...\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "フィッシュルを知る · 3",
-                "Content": "<color=#37FFFF>フィッシュル：</color>風魔龍？わたくしの庭で飼われるペットのようなものが、この世では災いになるのね。フン、みんな役立たずね…<br><color=#37FFFF>オズ：</color>そうおっしゃっていますが、あの時はかなり心配していたではありませんか。<br><color=#37FFFF>フィッシュル：</color>そ、それはこのわたくしには全ての魂を守る崇高なる責任があるからでしょ…",
+                "Title": "Character Story 3",
+                "Content": "Oz and Princess Fischl are not only close friends but also servant and master, with a shared soul and fate.<br>Their first encounter was mentioned in \"Flowers for Princess Fischl (I): End Time Zersetzung\"<br>When the lone pilgrimaging princess reached the kingdom of eternal twilight, the fate-resisting royals chose to deny everything in their desperation.<br>They refused to recognize Fischl's noble stature and mission as the princess of the Immernachtreich; denied their 13,000-year lineage as a branch of the royal family; and forsook their own nobility and restraints as humans... devolving into clumsy and vicious beasts.<br>In the palace of Twilight and amidst the teeth of the beasts, the princess shed her sacred blood on the ancient emblem.<br>At the moment of her peril, the dark wings of the night ripped the trapped, wounded princess from her despair and took her under its wings.<br>Following the scent of her noble blood, Ozvaldo Hrafnavins, the King of Ravens came to the princess and pledged his eternal loyalty.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "フィッシュルを知る · 4",
-                "Content": "<color=#37FFFF>オズ：</color>他の名でお嬢様を呼ぶ人はいますが、私にとって、命と力をくれた方は「フィッシュル」様のみです。それこそが彼女の運命に相応しい名前ですので何卒お間違いのないように…<br><color=#37FFFF>フィッシュル：</color>あなたたち、何の話をしてるのかしら？<br><color=#37FFFF>オズ：</color>よ、夜の幻現、それと断罪の名に関してですよ！",
+                "Title": "Character Story 4",
+                "Content": "There is a story that goes as follows. A long time ago in a place far, far away, there was a tiny little girl.<br>The girl's parents were busy adventurers. She spent most of her childhood in the library, traversing the countless universes that were contained in the pages of the library books.<br>She became the ruler of the Immernachtreich, summoned Thundering Retribution as a royal princess, and formed a soul bond with a Raven...<br>...<br>\"███, what books did you read today?\" Her parents asked her on one of the rare occasions that they were home between adventures.<br>She proceeded to tell them the story she had read from her favorite series.<br>\"...And then he said, Fischl von Luftschloss Narfidort, you are the Prinzessin der Verurteilung, my proud daughter. You shall never surrender your nobility and dreams.'\"<br>\"Oh, that's a lovely story. Since you like it so much, ███, how about I call you \"Fischl\" too?\" Her father smiled, put his hand on her head and repeated the words from the story to her.<br>\"Fischl, you are my wonderful princess and my proud daughter. You shall never surrender your nobility and dreams.\"<br>These kind and loving words lit up her world.<br>However, the time with her busy parents was always fleeting.<br>Unable to fit in with her peers due to her obsession with fantasy novels, she often felt lonely and sad. At these times, she would remind herself:<br>\"I am Fischl, my daddy's wonderful princess. It's true, because Mommy and Daddy said so...\"<br>\"Never will I surrender my nobility and dreams, for they are... a princess' rite of passage.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "フィッシュルを知る · 5",
-                "Content": "皇女が断つべき罪は何かって、それはもちろん「運命」よ。…なにせ、運命があなたを…運命が、わたくしたちをこの世に降臨させ、因果をつなげた。わ、わたくしがあなたを守るのは、こ、これが運命の黙示録に告げられたことだから！",
+                "Title": "Character Story 5",
+                "Content": "Just like in the universe of \"Flowers for Princess Fischl,\" entropy begot destruction.<br>In other words: The girl who loved to dream grew up.<br>On her fourteenth birthday, those of her peers who refused to accommodate her quirks belittled her once again.<br>\"This is but a minor setback for the noble princess. My parents will understand,\" she thought to herself.<br>For if she knew one thing, it was that as a princess she could never surrender her nobility and dreams.<br>But when she threw herself into her parents' arms in need of comfort, she was met instead with gentle words of exasperation.<br>\"███, you are fourteen years old now. It's fun to make-believe, but eventually you need to grow up and put your childish dreams behind you...\"<br>And with that, the same voice that had once lit up her world now tore it apart.<br>That day at midnight, she hid herself in the library she knew so well. She had a strange feeling that she was being watched... Suddenly, she heard an otherworldly flapping of wings.<br>Sure enough, she looked up and her red, swollen eyes met with those of a night raven from another world.<br>What transpired afterwards is another story...<br>Fischl doesn't much like this story. Thinking about it causes her to feel suffocating pain and soul-devouring loneliness.<br>Maybe one day, this story will be written. But that would be ███'s story, not Fischl's.<br>Fischl has but one identity: she's the Prinzessin.<br>As long as she remembers this simple and perfect logic, with a little bit of nobility and a touch of kindness from others, nothing can ever hurt her.<br>Things are looking up for Prinzessin Fischl these days — not only does she have Oz, but she has finally met a traveler who, just like her, comes from a different world...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "フィッシュルの趣味 · フィッシュルに聞く",
-                "Content": "わたくしは星間を駆け、多数の世界を渡り、万以上の宇宙の運命を見届け、あらゆる魂の黙示録を読んできたわ。",
+                "Title": "Flowers for Princess Fischl: Phantasmagoria",
+                "Content": "The novel series \"Flowers for Princess Fischl\" is available as a collectible set.<br>Due to the tiny numbers in circulation, it is a priceless commodity amongst loyal fans of the author.<br>But no matter how elegant these works are aesthetically, their worldview remains incredibly bleak:<br>Every good, bright and noble thing must eventually fall to inexorable entropic destruction, and the final destination of the universe is the realm-in-waiting of the Prinzessin, Immernachtreich.<br>This is the fate of all worlds, of the universe, and all who live in it.<br>And the Prinzessin and her loyal companion, the \"Night-Severing Raven Oz,\" Ozvaldo Hrafnavins, are the World Beasts who will swallow all dreams.<br>At the very end, at the end of karma itself, she will grant all the gathered souls her benediction, and use her Thundering Retribution to cleanse all that is ugly and wicked.<br>The Prinzessin will then set her own heart ablaze, and the universe shall be born anew in its immortal light.<br>But before all this can come to pass, the Prinzessin must first roam many universes, and see countless new sights.<br>Thus it is perfectly within the spirit of the original work that the Prinzessin should be stuck as an investigator for the Adventurers' Guild in a slightly backward world. Just a little twist of fate, nothing more.<br>The Prinzessin will come to understand someday that each moment of her life, no matter how insignificant their little twists could be, is to be treasured.<br>After all, the Prinzessin's very own Phantasmagoria is made out of ones such as these.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "So, is Oz just an imaginary friend who only exists as a figment of Fischl's subconscious?<br>Our story begins with the royal heirloom, Edelstein der Dunkelheit — that is to say, Fischl's Vision.<br>When her wish was acknowledged, the raven Oz and her Vision both appeared before her eyes.<br>That night, at dinner, Oz got on most well with Fischl's parents:<br>\"Ah, mein Kaiser und Kaiserin der Verurteilung, forgive mine overstep, but the beans in your house are too delicious.\"<br>\"Oh, then please, help yourself. This is the first time little ███ has met a friend she can bring over for dinner since she turned fourteen. This is a special occasion.\"<br>\"W—What are you saying! I... One does not simply cavort with the plebeians!\"<br>—And that's what happened.<br>For all intents and purposes, it seems that the Kaiser und Kaiserin der Verurteilung could both see Oz, and both believed Oz to be the Prinzessin's first friend.<br>As for the \"Adventurer Who Bears the World's Curses,\" the \"Visitor From Outer Worlds\" and the \"Strange Fae-shaped Emergency Sustenance...\"<br>They would become the Prinzessin's new friends, though that would happen even further in the future.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "<color=#37FFFF>Fischl:</color> I, Fischl, Prinzessin der Verurteilung, descend upon this land by the call of fate an— Oh, you are also a traveler from another world? Very well, I grant you permission to travel with me.<br><color=#37FFFF>Oz:</color> She means, \"Nice to meet you.\"",
                 "Tips": []
             },
             {
-                "Title": "フィッシュルの趣味 · オズに聞く",
-                "Content": "<color=#37FFFF>オズ：</color>お嬢様は小説を読むのが好きでございます。「オズ」という名前も、お嬢様がお気に入りの小説から取りました。",
+                "Title": "Chat: Whispers of Destiny",
+                "Content": "I hear the voice of fate, speaking my name in humble supplication...",
                 "Tips": []
             },
             {
-                "Title": "フィッシュルの悩み…",
-                "Content": "ん？この世で皇女のわたくしを悩ませること…強いて言えば、わたくしの本当の身分を受け入れてくれない人がいるってことかしら。構わないわ、高貴なる者は孤独になる運命よ。わたくしがこの崇高なる心を失わない限り…",
+                "Title": "Chat: Creation of the World",
+                "Content": "Hm-hm, may the glory of the Prinzessin bring light to this world.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>フン、食べ物なんて肉体を持つ者を束縛するものよ。強いて言えば、断罪の皇女に相応しいのは罪人と涙と虚言を吐く舌かしら…<br><color=#37FFFF>オズ：</color>お嬢様がよく作る「常夜の夏のハニートースト」ではないのですか？<br><color=#37FFFF>フィッシュル：</color>——それはこの体に必要なエネルギーを満たすためのものよ！",
+                "Title": "Chat: One From the Beyond",
+                "Content": "<color=#37FFFF>Fischl:</color> I do worry about the well-being of my retinue during my impromptu absence...<br><color=#37FFFF>Oz:</color> I'm sure the good people of the Adventurers' Guild are absolutely fine, mein Fräulein.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "<color=#37FFFF>オズ：</color>お嬢様が苦手なのは、おそらくあれでしょう…<br><color=#37FFFF>フィッシュル：</color>あれね。自然に逆らった鎖に束縛された肢体…<br><color=#37FFFF>オズ：</color>私のように飛ぶことは二度とできませんね…<br><color=#37FFFF>フィッシュル：</color>生まれて皇族の眷属となるはずの頭、まるで「あの世界」の地獄よ。その名は…<br><color=#37FFFF>オズ：</color>なんとか鳥肉のスイートなんちゃらでしたっけ？",
+                "Title": "After the Rain",
+                "Content": "Oh, the sun's out— Oh, um... This meteorological transformation is most splendid! Like a felicitous twist of fate in the face of certain doom.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "<color=#37FFFF>フィッシュル：</color>これほどの珍味であれば、忘憂の御膳園で出してもいいわね。<br><color=#37FFFF>オズ：</color>お嬢様は、「これこそ自分が求めていた料理だ」とおっしゃっています。",
+                "Title": "When Thunder Strikes",
+                "Content": "<color=#37FFFF>Fischl:</color> Hark! 'Tis Thundering Retribution, an omen of dark times ahead...<br><color=#37FFFF>Oz:</color> That, and mein Fräulein's laundry is still on the line...<br><color=#37FFFF>Fischl:</color> Wha... Seriously!?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "<color=#37FFFF>フィッシュル：</color>世界の獣を射落とすには、俗世の欲望を破り、運命の狭間へと繋がる道を紡がなければならない。<br><color=#37FFFF>オズ：</color>ですが、先ほどまでお嬢様はとても満足された表情で食べていらっしゃったかと？",
+                "Title": "When It Snows",
+                "Content": "<color=#37FFFF>Fischl:</color> A wonderful sight indeed. Why, it reminds me of my home world, where at the sight of the Prinzessin der Verurteilung, the very blood and tears of sinners turn to ice! ...Achoo! Achoo!<br><color=#37FFFF>Oz:</color> Not only their blood and tears, but also their saliva and mucus, mein Fräulein.<br><color=#37FFFF>Fischl:</color> Oz— Ahh—Achoo!!!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "<color=#37FFFF>フィッシュル：</color>なぜ、このような破壊と滅亡の権化をわたくしの前に出したの？<br><color=#37FFFF>オズ：</color>お嬢様は、この料理がお気に召さないご様子。どうか、ご理解いただきますようお願いいたします。",
+                "Title": "When the Sun Is Out",
+                "Content": "<color=#37FFFF>Fischl:</color> Ozzie, my dear familiar...<br><color=#37FFFF>Oz:</color> \"Ozzie?\" What's gotten into you...<br><color=#37FFFF>Fischl:</color> Her Majesty beseeches you to unfurl your blessèd wings, and with them blot out the heavens, plunging the world into eternal night...<br><color=#37FFFF>Oz:</color> If you didn't bring your parasol with you, that's your own fault, mein Fräulein!",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "<color=#37FFFF>フィッシュル：</color>ふむ、今日があなたの運命の日なら、このわたくしも見て見ぬふりはできないわね。さあ、言いなさい！この腐った世界で、あなたの短い人生の中で、何か叶えたい願いがあるなら、このわたくしに言いなさい！ええ…たとえそれが…<br><color=#37FFFF>オズ：</color>お嬢様は「誕生日おめでとうございます。あなたがどうしてもというのなら、」…<br><color=#37FFFF>フィッシュル：</color>オズ！お黙り！",
+                "Title": "Good Morning: Greet Fischl",
+                "Content": "Dusk and dawn but fleeting shadows are. Once more, the twists of fate have led you into my everlasting night.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "<color=#37FFFF>フィッシュル：</color>夜の魔矢よ…我が祝福の名を呼びかけ、罰となる蒼紫の雷光を求め、運命の敵を射落とせ！<br><color=#37FFFF>オズ：</color>偉いですぞ！夕食のこともございますし、鳩でも射止めてくれると最高ですな。",
+                "Title": "Good Morning: Greet Oz",
+                "Content": "<color=#37FFFF>Oz:</color> Good morning. Mein Fräulein heard you'd be dropping by, so she's preparing breakfast.<br><color=#37FFFF>Fischl:</color> Oz! ...Ahem. To what do I owe the pleasure?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Even one of royal blood finds oneself susceptible to drowsiness at this hour.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "<color=#37FFFF>Fischl:</color> The stars of firmament are naught but rifts, thrust open by Oz's beak into the boundless tapestry of darkness.<br><color=#37FFFF>Oz:</color> You do say the strangest things, mein Fräulein.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "<color=#37FFFF>Fischl:</color> Sweet shall be thy sleep, spared of the Mares of the Night! For no Night-Mares would dare draw near to those who are blessed by the Immernachtreich!<br><color=#37FFFF>Oz:</color> She means, \"Goodnight.\"",
+                "Tips": []
+            },
+            {
+                "Title": "About Fischl: Prinzessin der Verurteilung",
+                "Content": "<color=#37FFFF>Fischl:</color> Me? Hehehe. Remember thou this, that I, Fischl, am the Prinzessin der Verurteilung, Sovereign of Immernachtreich, omniscient and eminent judge of all the world's iniquity!<br><color=#37FFFF>Oz:</color> She's an investigator for the Adventurers' Guild.<br><color=#37FFFF>Fischl:</color> ...Ahem. That is but one of my many royal engagements.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Beings Who Descended Upon This World",
+                "Content": "Huh, you and I are both travelers from another world. That our paths have crossed here is no accident, but the will of fate.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Shooting Down the World Beast",
+                "Content": "You seem... troubled. Traveler, do not lose heart! For with my left eye, the Auge der Verurteilung, which sees the threads of fate, I will surely keep you from harm. And Oz, the raven that has witnessed the demise of countless worlds, will watch over you on your journey. Should this world, like a beast prowling in the night, covet your dreams, then I, Prinzessin der Verurteilung, shall fell it with my ensorcelled arrows of judgment!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Ones Dear to Heart",
+                "Content": "<color=#37FFFF>Fischl:</color> Oz, my loyal companion. That we should have met this person, one who hails from another world as I do... Perhaps even cruel fate has deigned to smile upon me, though sin courses through my veins. If I am indeed destined to remain here, in this inescapable prison that is reality, at least—<br><color=#37FFFF>Oz:</color> I understand, mein Fräulein! In this traveler, Fräulein has found one who will never forsake her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Standing Watch",
+                "Content": "<color=#37FFFF>Fischl:</color> Ozvaldo von Hrafnavins. I, the Prinzessin der Verurteilung, sovereign of the Immernachtreich, do hereby call upon thee to do all within thy power to deliver the traveler from the claws of fate that would seek to snatch them at every turn, and to ready thy mind lest thou be required to make the ultimate sacrifice in the performance of this noblest of duties.<br><color=#37FFFF>Oz:</color> ...You'd place my life in danger so easily, mein Fräulein?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Oh? You inquire about my Edelstein der Dunkelheit? It is a royal heirloom, a ceremonial ornament that displays the majesty of the Prinzessin der Verurteilung before the unworthy. Even here, in this fallen world, I have been reunited with my rightful inheritance as one of royal blood and noble spirit, for the majesty of a true princess shall draw her royal heirlooms unto her wherever so she may roam.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "<color=#37FFFF>Fischl:</color> If one must reckon time as this world does, I, Fischl, have already seen three thousand winters. Not that the illusory passage of time has any bearing on one such as I, to whom the causality of three thousand universes has been unveiled.<br><color=#37FFFF>Oz:</color> Be that as it may, mein Fräulein, you are not yet considered to be of drinking age in this world, and no bartender can ever be convinced otherwise.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Oz's full name is Ozvaldo von Hrafnavins. Where I hail from, he holds dominion over star and sky across three universes, and the souls of the mighty, fallen in battle, rest in the shadow of his wings. One should add that the penalty for mispronouncing his name is to have one's tongue torn from one's mouth. However, as I am a princess and you are one who has my favor, we are at liberty to simply call him, \"Oz.\"",
+                "Tips": []
+            },
+            {
+                "Title": "About Bennett",
+                "Content": "<color=#37FFFF>Fischl:</color> Ah, the ill-starred young man... My Auge der Verurteilung has seen with unmistakable clarity how his heart ails at being forsaken by the world—<br><color=#37FFFF>Oz:</color> Someone needs to keep an eye on the unlucky fellow.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "<color=#37FFFF>Fischl:</color> The magus-custodian of books, gatekeeper of universal knowledge... Win her trust, and one may yet gain access to a vast repository of wisdom...<br><color=#37FFFF>Oz:</color> She means as long as you return your first few library books on time, you'll never have any trouble borrowing a book again.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaeya",
+                "Content": "<color=#37FFFF>Fischl:</color> His nature is obscure, his fate a mystery, and his speech a vexing tapestry woven of both fact and fiction... Perhaps he and I share the burden of mystical sight...<br><color=#37FFFF>Oz:</color> Or perhaps he's secretly an actual pirate?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mona",
+                "Content": "<color=#37FFFF>Fischl:</color> Aha, yes, Mona, the mighty astrologer... Mona, who once had the vanity to probe the fate of the Prinzessin der Verurteilung herself! She wound up a trembling wreck, overborne and overmastered.<br><color=#37FFFF>Oz:</color> The poor lass was trying desperately not to laugh. It was no easy task.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Rosaria",
+                "Content": "<color=#37FFFF>Fischl:</color> One finds Sister Rosaria to be a most devout believer in the Anemo Archon.<br><color=#37FFFF>Oz:</color> ...\"Devout believer,\" mein Fräulein?<br><color=#37FFFF>Fischl:</color> Indeed! One night, I heard her invoking the name of the Archon thus in another's presence: \"May you be struck down in the name of Lord Bartabos!\" One presumed that she was leading a prayer.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Fischl: I",
+                "Content": "To condemn the guilty, to sanctify the just, and to draw all castaway dreams into the embrace of the infinite Immernachtreich. This is the birthright of the Prinzessin der Verurteilung, and her burden. None may gainsay it.",
+                "Tips": []
+            },
+            {
+                "Title": "About Fischl: II",
+                "Content": "My left eye? It is the all-seeing Auge der Verurteilung, which reveals all that is true in the world. As to the question of why I conceal it... Well, would you willingly bear the agony of piercing to the heart of all truths? Furthermore... the world would lose much of its appeal if wholly stripped of delusion and falsehood.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "About Fischl: III",
+                "Content": "<color=#37FFFF>Fischl:</color> Stormterror? Why, one never would have thought that a being that one might have kept as her pet could, in this world, be capable of causing such calamity. *sigh* Pitiable are the incompetents of this world...<br><color=#37FFFF>Oz:</color> That said, mein Fräulein, were you not beside yourself with worry for everyone's safety during said calamity?<br><color=#37FFFF>Fischl:</color> Th—That is because the Prinzessin der Verurteilung has the solemn duty to safeguard the souls of all, be they petty beings or not...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Fischl: IV",
+                "Content": "<color=#37FFFF>Oz:</color> Some people address her by other names. But to me, the one who gave me life and bestowed my powers upon me is Fischl, and none other. All things considered, Fischl is the name that most aptly captures her identity. Seriously, don't call her anything else, or—<br><color=#37FFFF>Fischl:</color> Oh, how one's royal ears do burn! Pray tell, what is the matter which you discuss so furtively?<br><color=#37FFFF>Oz:</color> Mid—Midnight Phantasmagoria, mein Fräulein! And... the majesty of the Verurteilung name!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "About Fischl: V",
+                "Content": "Why must the Prinzessin der Verurteilung punish sin? Because sin defies fate's rightful decree, of course! ...And of course, fate brought you here, so, so... Ahem! It was fate that saw to your descent upon this world, destiny that saw our paths intertwined. I, Fischl, shall always protect you. Because... because fate has revealed to me that this is what has been decreed!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Fischl's Hobbies: Ask Fischl",
+                "Content": "I, Fischl, have roamed the galaxy and traversed countless worlds. I have learned the fate of ten thousand universes and have had revealed unto me the destiny of every living soul.",
+                "Tips": []
+            },
+            {
+                "Title": "Fischl's Hobbies: Ask Oz",
+                "Content": "<color=#37FFFF>Oz:</color> Mein Fräulein reads a lot of novels. *sigh* My name, \"Oz,\" is from one of her favorites.",
+                "Tips": []
+            },
+            {
+                "Title": "Fischl's Troubles",
+                "Content": "What does it take to rile a princess? ...If you must know, it is those who cannot recognize my true identity. But it is no great loss, for solitude is the noble's lot, so long as I do not lose the nobility of my soul...",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "<color=#37FFFF>Fischl:</color> Hmph! What is food but the shackles of mortal flesh? ...But if the Prinzessin der Verurteilung should reckon any morsel worthy, then it must be the tears of sinners and the tongues of liars.<br><color=#37FFFF>Oz:</color> Has mein Fräulein lost her appetite for the Mitternachtsbrot des Sommernachtgartens?<br><color=#37FFFF>Fischl:</color> ...Uh— That is merely to provide mine earthly vessel with such sustenance as it doth require to perform its royal duties!",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "<color=#37FFFF>Oz:</color> I believe I know the answer to this one...<br><color=#37FFFF>Fischl:</color> Indeed you do, Oz! Ah, that poor mortal coil, mutilated by bondage unnatural...<br><color=#37FFFF>Oz:</color> It will never again fly as I do...<br><color=#37FFFF>Fischl:</color> Deprived of the humble coif with which it was born to gaze in awe at the majesty of its monarch... Surely it is a glimpse of my homeworld's hell, in the flesh. Hmm, the name of the dish escapes me...<br><color=#37FFFF>Oz:</color> Something something \"Madame,\" isn't it?",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "<color=#37FFFF>Fischl:</color> Such an exquisite delicacy is worthy of being served in the Garten Sanssouci.<br><color=#37FFFF>Oz:</color> Mein Fräulein says that she thoroughly enjoys your delicious cooking.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "<color=#37FFFF>Fischl:</color> To vanquish the Beast of the World, one must first rise above mundane desires, thus weaving the path that leads to destiny.<br><color=#37FFFF>Oz:</color> And yet, on this occasion, you appear to have eaten your fill, mein Fräulein.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "<color=#37FFFF>Fischl:</color> Why dost thou insist on raining down chaos and destruction in the presence of your Prinzessin?<br><color=#37FFFF>Oz:</color> Mein Fräulein does not care a great deal for this dish. My apologies.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "<color=#37FFFF>Fischl:</color> Well! If today is truly the anniversary of your birth, it shan't do for me not to mark the occasion. You have my full attention. Speak! Speak to me of your wishes, that which you most desire to fulfill during your fleeting and harsh existence in this wretched world. Whatever that wish may be. Even if, perchance—<br><color=#37FFFF>Oz:</color> She means, \"Happy Birthday, and if you want, she can—\"<br><color=#37FFFF>Fischl:</color> Silence, Oz.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "<color=#37FFFF>Fischl:</color> My magic arrow cries out my holy name as it streaks through the night, praying that the violet lightning of retribution shall strike the enemies of fate down from the skies!<br><color=#37FFFF>Oz:</color> Quite awe-inspiring, mein Fräulein! Since it's nearly dinner time, perhaps you might shoot a pigeon down while you're at it?",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "<color=#37FFFF>フィッシュル：</color>これさえあれば、よりスムーズに断罪の皇女の力をつかいこなせ、「現実」という運命の敵を倒せるわ。<br><color=#37FFFF>オズ：</color>よりスムーズに協会の仕事をこなせられますな。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "<color=#37FFFF>Fischl:</color> With this, I may more fully manifest my majesty as Prinzessin der Verurteilung, and defeat that sworn enemy of fate named \"reality.\"<br><color=#37FFFF>Oz:</color> It will also be of use in your work for the Adventurers' Guild, mein Fräulein.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "喜びなさい！震えあがりなさい！なぜなら、この幽夜浄土の断罪の皇女はもう、この左目で宇宙を織りなす運命の敵を見極めたから！",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Rejoice! Else, tremble in fear! Whenceforth springs this call to mirth and misery, you ask? Let it be known that I, the Prinzessin der Verurteilung, sovereign of the Immernachtreich, have peered forth with mine leftmost eye into the tapestry of fate that doth make up the universe, and beheld its every warp, weft and dangling orphaned thread!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "この世界に来て失った力の大半は戻ってきたようね。ハハハッ、判決の時はじきに…ええ、心配いらないわ。終末の時になったとしても、この世界に罰の雷を下しても、あなたを傷つけることなどないわ。あなたはわたくしの祝福を受けた人だもの。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I appear to have now regained most of the strength I lost in my transition to this world. Mwuhahaha, the day of judgment is nigh! ...Ah, worry not. Even at the last, when I bring the lightning of retribution upon this world, you shall come to no harm, for thou art blessed by the Prinzessin.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "断罪の名において！",
+                "Title": "Elemental Skill: I",
+                "Content": "By royal decree!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "姿を見せよ、オズ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Oz, reveal thyself!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "応えなさい！",
+                "Title": "Elemental Skill: III",
+                "Content": "I summon thee!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "オズ：またか…",
+                "Title": "Elemental Skill: IV",
+                "Content": "Oz: No rest for the wicked...",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "黒き翼よ、昼夜を切り裂きなさい——",
+                "Title": "Elemental Burst: I",
+                "Content": "Wings of Darkness, come, sever night from day!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "夜の幻現！",
+                "Title": "Elemental Burst: II",
+                "Content": "Midnight Phantasmagoria!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "影の鴉が、幽夜を求めている——",
+                "Title": "Elemental Burst: III",
+                "Content": "Shadow raven, let night fall!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 4",
-                "Content": "オズ：お嬢様の仰せのままに！",
+                "Title": "Elemental Burst: IV",
+                "Content": "Oz: As you wish, mein Fräulein!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 5",
-                "Content": "オズ：夜の幻現！",
+                "Title": "Elemental Burst: V",
+                "Content": "Oz: Midnight Phantasmagoria!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "運命が我をここに呼んでいる！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Destiny has brought me hither!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "荒れ狂う世界に眠る宝よ！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "What trinkets lie veiled within this desolate plane?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "我が祝福の名を呼ぶがいい！",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Hahaha, cry out my illustrious name!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "本気を出すしかないわね、フン。",
+                "Title": "Low HP: I",
+                "Content": "Doth thou wish to witness my true power?",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "オズ：お嬢様が倒れたら、この私が——！",
+                "Title": "Low HP: II",
+                "Content": "Oz: Mein Fräulein! Should you fall...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "皇女の運命は、ここで終わるはずがないわ…！",
+                "Title": "Low HP: III",
+                "Content": "This cruel fate befits not one of royal blood!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "フン、これほどの雑魚、わたくしに任せなさい！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Hmph! Allow me!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "オズ：お嬢様、あちらは少しまずいようです…",
+                "Title": "Ally at Low HP: II",
+                "Content": "Oz: Mein Fräulein, your presence is urgently required...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "この世界も、この皇女の居場所がないのかしら…",
+                "Title": "Fallen: I",
+                "Content": "This realm is no home for a princess...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "わたくしはもう一度降臨する…うっ…",
+                "Title": "Fallen: II",
+                "Content": "One shall... descend... once again...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "オズ：お嬢様…！",
+                "Title": "Fallen: III",
+                "Content": "Oz: Mein Fräulein!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "ぶ、無礼者ッ！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Insubordination!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "皇女の名のもとに！",
+                "Title": "Joining Party: I",
+                "Content": "In the name of the Prinzessin!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "フィッシュル：わたくしの降臨を讃えなさい。<br>オズ：崇高なり！",
+                "Title": "Joining Party: II",
+                "Content": "Oz: Behold, the Prinzessin der Verurteilung!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "貴方の運命は、すでに我が手中の糸が絡めとった！",
+                "Title": "Joining Party: III",
+                "Content": "The threads of your fate lie in my hands!",
                 "Tips": []
             }
         ]
@@ -442,15 +442,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340005,
-                "Name": "極夜の真夢",
-                "Desc": "皇女フィッシュルの祭礼衣装。高貴なる者がいつまでも勇気と誠意、そして善良な心を持ち続け、いかなる悪にも屈しないように。",
+                "Name": "Ein Immernachtstraum",
+                "Desc": "A ceremonial outfit for the Prinzessin. May she who is noble retain her courage, sincerity, and kindness forever, such that no evil shall ever overcome her.",
                 "Icon": "UI_AvatarIcon_FischlCostumeHighness",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "幽夜の聖礼",
-                "Desc": "フィッシュルの衣装。「断罪の皇女」がテイワット大陸を渡り歩く時に身に着ける服装。",
+                "Name": "Dunkelnacht Sakrament",
+                "Desc": "Fischl's outfit. The Prinzessin der Verurteilung's customary vestments during her sojourn upon this realm.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -458,9 +458,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108117,
             "JD": 108061,
-            "Name": "<b>祈聖シンフォニー</b>",
-            "Eff": "チーム全員の物理ダメージ+55%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "フィッシュルのオリジナル料理。精美に盛り付けられた料理には誰も知らない奥深さを感じる。料理を口にする時、フィッシュルに視線を向けると、その顔を隠す指の隙間から彼女の期待を込めた視線が見れるかもしれない…これも秘密の一部だろうか？",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Physical DMG by 55% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Fischl's specialty. The exquisite presentation doth seem to communicate some incomprehensible enigma. When partaking, if one were to gaze upon Fischl, one might see her expectant gaze peek through the gaps of her fingers, which she is using to cover half her face... Is this also part of the mystery?",
             "Recipe": {
                 "110005": 1,
                 "110010": 1,
@@ -469,8 +469,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>フィッシュル·夜鴉</b>",
-            "Desc": "名刺の飾り紋。<br>空を覆う翼を持つ漆黒の鴉。「彼の拓画を描くことを許してあげるわ！」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>A raven dark as midnight with wings that can block out the sun. \"I permit thee to conceive his likeness upon such decoration!\"",
             "Pic": "UI_NameCardPic_Fischl_P"
         }
     }

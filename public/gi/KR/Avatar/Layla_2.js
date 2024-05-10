@@ -4,436 +4,436 @@ var _AvatarFetterConfig_ = {
     "74": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "르타와히스트 학부는 수메르 아카데미아 관할 하의 6대 학부 중 하나이며, 6대 학파 중 하나인 명론파의 관리를 받고 있다.<br>6대 학파의 연구 대상은 모두 다른데, 명론파는 과거부터 지금까지 모든 생명을 뒤덮고 있는 별하늘을 연구 대상으로 삼고 있다.<br>레일라는 수많은 명론파 연구자 중 하나인 학생이다.<br>그녀는 아카데미아에서 공부한 지 얼마 되지 않았으나, 이미 여러 이상한 별명을 얻게 되었다.<br>「몽유 괴인」, 「걸어 다니는 인간형 계산기」, 「하늘에서 떨어진 논문」… 이것들은 전부 레일라의 지인들이 그녀에게 지어 준 별명이다.<br>게다가 그녀의 별명은 나날이 늘어가는 추세이다",
+                "Title": "Character Details",
+                "Content": "The Rtawahist Darshan of the six Darshans under the Sumeru Akademiya is dedicated to the study of Illuminationism.<br>Each of the Six Darshans focuses on a different field of study. Illuminationism, then, is centered around astrology and astronomy, learning of the cosmos that has clutched the world in its embrace since time immemorial.<br>It is among the researchers of Illuminationism that we find Layla.<br>Though she has only recently enrolled, she has already earned a great many nicknames for herself.<br>She has been called the Sleepwalking Eccentric, the Human Calculator, and even the Heaven-Sent Thesis by those who know her.<br>As the days go by, her titles only seem to grow in number.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "아카데미아의 연수실은 두 부류의 인간으로 나뉜다.<br>첫 번째는 일에 능숙하며, 실험이든, 논문이든, 항상 여유롭게 일을 처리할 수 있는 부류이다.<br>두 번째는 얼굴이 그늘져 있고 항상 한숨을 쉬는 부류다. 그들은 실험 기구들을 안은 채로 당황해하고, 종이에 몇 자 끄적이다가 다시 그어버리는 등 매우 고통스러워 보인다.<br>연수실에 있는 레일라는 의심할 여지 없이 후자에 속한다.<br>일부 학자들이 항상 그렇듯, 몸 상태도 좋지 않고 수면도 부족하지만, 레일라의 상황은 유독 심각하다. 그녀의 거대한 다크서클과 피곤함에 찌든 얼굴은 그녀가 얼마나 큰 압박을 받고 있는지 매우 명확하게 나타내고 있다.<br>심지어 그녀에게 다가가면, 레일라가 「모르겠어」, 「왜지」, 「망했다」… 등 감정으로 가득 찬 말을 작게 중얼거리는 것을 들을 수 있다.<br>아카데미아는 학자들이 가장 바라는 지식 탐구의 성전이지만, 그들에게 있어서 악몽의 근원이기도 하다. 무수한 학자들이 이곳에서 실험에 실패하고 이론이 잘못됐다고 증명 당하는 고통을 겪고 있다. 소문에 따르면 매년 이러한 압박을 견디지 못해 자퇴를 선택하는 학생들도 꽤 많다고 한다.<br>레일라도 얼핏 곧 포기하려는 것처럼 보인다. 하지만, 그녀와 함께 입학한 몇몇 학우들은 이미 떠났지만, 그녀는 계속 버티고 있다.<br>지식 탐구의 길에서는 타고난 자질이 분명 중요하지만, 끝까지 버티는 끈기도 꼭 필요하다",
+                "Title": "Character Story 1",
+                "Content": "There are two kinds of people in the halls of Akademiya:<br>The first holds themselves with an air of calmness and mastery. Be it experimentation or dissertation, this type of person always makes whatever they're doing look easy.<br>The other kind of person wears their woes on their faces. Sighs spill from their lips as mournful notes while they clutch their tools, looking lost. Intermittently, they will jot something down before slashing it out, battling themselves all the way.<br>Layla belongs to the latter category.<br>Being poor of health and bereft of sleep is not uncommon among researchers, but Layla takes it to a whole other level. The bags of exhaustion hanging beneath her eyes and weariness burned across her features make it impossible for her to hide the stress gnawing at her.<br>Should someone approach her, they will often hear her whispering things like \"I don't understand,\" or \"why,\" and even whimpering \"I'm doomed.\" These lamentations often earn her looks of sympathy.<br>The halls of Akademiya exist not just as the altar of knowledge to dedicated students but also as the source of their nightmares. Countless among their number have suffered failed experiments and watched their dissertations get torn apart. Rumor has it that, unable to bear the rigors and pressures of school, many students each year choose to depart before they graduate, quitting before their journey is complete.<br>At first glance, Layla might seem like she hangs on the edge of departing herself, but in actuality, she has already outlasted several classmates who enrolled in the same year as her.<br>When seeking knowledge, talent is useful, but perseverance is essential.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "레일라의 신체 능력이 이렇게 떨어지는 건 장기적인 불면증에 시달렸기 때문이고, 이러한 불면증은 학업의 압박으로 인한 것이다.<br>아카데미아의 모든 학생은 반드시 수업을 수강하고 논문을 작성하며, 시험이나 심사를 통과해야 한다. 그리 복잡하지 않은 것처럼 들리지만 학생들은 모든 과정에 엄청난 시간과 노력을 쏟아야 한다.<br>불행히도, 레일라는 다른 이들보다 논문을 다소 느리게 작성하는 편이다.<br>그녀는 항상 「자신의 논점이 합리적인가?」, 「학우들에 비해 너무 단순하진 않을까?」에 대해 오래 고민하고 계산을 할 때도 「이 계산이 정말로 정확할까?」라며 자신을 끊임없이 의심한다. 심지어 계산이 정확할지라도 「이게 가장 간결한 방식일까?」라며 의심한다.<br>그녀는 자신이 아카데미아의 학생인 이상 절대로 학업을 게을리해선 안 된다고 생각하지만, 그럴수록 조급하게 펜을 잡으면 안 된다고 여긴다.<br>그렇게 망설이는 사이, 시간은 계속해서 조금씩 흘러갔다. 마쳐야 할 과제는 그대로 있었으나, 레일라는 한 글자도 쓰지 않았다.<br>그녀는 또 어쩔 수 없이 밤을 새우며, 수면 보충을 낮으로 미룰 수밖에 없다. 그렇게 날이 밝으면, 또 새로운 과제가 그녀를 기다리고 있다. 모든 게 마치 악순환에 빠진 것처럼 말이다.<br>그런데 그녀의 몸이 갑자기 이상해졌다.<br>그녀는 깊은 잠에 빠진 상태에서 자주 일어나 걸어 다녔고, 깨어날 때는 자신이 어떤 일을 했는지 완전히 기억하지 못했다. 전설 속의 「몽유」 현상과 거의 동일했다.<br>레일라의 「몽유」를 목격한 학우들은 「몽유」 상태의 그녀는 별다른 규칙 없이 어떤 장소에 갑자기 출현하며, 그녀가 어디에서 무엇을 했는지 정확히 설명할 수 있는 사람은 없다고 전했다.<br>또한, 「몽유」와 함께 그녀의 삶에 또 다른 이상한 일이 일어났다.<br>그녀가 「몽유」에서 깨어날 때마다 그녀가 한 글자도 작성하지 않은 논문이 전부 완성되어 있던 것이다. 이 논문들은 논리정연하고 데이터도 정확했으며, 심지어 필체조차 그녀의 것이었다.<br>더욱 이상한 것은, 저자는 그녀의 명의를 사용하여 다른 이의 논문과 연구 방법을 가차 없이 비판한다는 것이다.<br>아무리 생각해도 이건 자신이 해낼 수 있는 일이 아닌데, 대체 누가 그녀에게 장난을 치는 걸까?<br>레일라는 자신의 과거를 세밀히 되짚어보았으나, 고향에서부터 아카데미아까지 그 누구도 그녀에게 이런 짓을 할 만한 동기가 없었다.<br>수메르 사람들은 「하늘에서 떨어진 논문」이라는 속담으로 일어날 수 없는 기적을 말하기도 한다. 하지만 그녀의 눈앞에 펼쳐진 이건, 「하늘에서 떨어진 논문」이 아니면 대체 무엇이란 말인가?<br>설마 정말로 기적이 일어난 걸까? 위대한 별하늘이 점성학에 매진하는 그녀의 고집적인 정신에 감동해 드디어 응답하고 행복을 선사한 것일까?<br>진실이야 어찌 됐든, 「별하늘의 축복」은 그녀의 발등에 떨어진 불을 꺼주었고 이제 몇몇 수업의 논문을 제출할 수 있게 됐다.<br>남은 건 기운이 생기면 다시 생각하자. 지금은 수업을 들으러 갈 때다",
+                "Title": "Character Story 2",
+                "Content": "The reasons behind Layla's poor physical health and insomnia can be traced back to a single factor: academic pressure.<br>All students of the Darshans are required to commit to their studies, complete their essays, and pass their examinations or dissertations. Though this task sounds simple, simple does not mean easy, and the investment demanded of students comes in the form of time and effort.<br>Unfortunately for Layla, she is always slower at finishing her papers than her peers.<br>She often spends a great deal of time contemplating, and worrying about the validity of her theses. Is the content overly simplistic compared to that written by her classmates? Are her calculations truly accurate? And if so, are they as concise as they can be?<br>She feels that, as a student of a most prestigious Darshan, she cannot slack in her studies. But at the same time, she dares not commit to her writings in haste.<br>Seized by hesitation, time often slips from between her fingers, and leaves her staring at the blank pages of her work without having written a word.<br>Because of this, she often finds herself working through the night, and leaving sleep for the day. Yet, with the breaking of dawn, she often finds herself assailed by new assignments, causing her to descend into a vicious spiral.<br>As such, her habits have afflicted her body with abnormal side effects.<br>Now, she often rises at night, wandering. Upon waking, she often finds herself unable to remember what she had done or where she had gone — the rumored symptoms of the phenomenon known as \"sleepwalking,\" described by her peers.<br>From how her classmates have described her sleepwalking, it is as if she suddenly manifests with neither hint nor reason in a certain place. Mysteriously, none of them have been able to fully explain where she goes after or what she does either.<br>Besides sleepwalking, she has also discovered another strange recurrence in her life.<br>Each time she awakes from sleepwalking, she finds her unwritten papers from the day before fully completed, meticulous and accurate calculations included! Even the handwriting appears to be hers.<br>Stranger still, the author of her papers also has a habit of viciously critiquing the arguments and experimental methods of others.<br>Layla simply could not fathom herself committing these acts, and found herself suspecting that someone was messing with her.<br>However, upon recalling her experiences leading from her home to the halls of the Darshan, she could think of no one with proper motive.<br>The term \"Heaven-Sent Thesis\" is often used in Sumeru to describe an impossible miracle... and if what Layla had been experiencing did not count as a \"Heaven-Sent Thesis,\" she didn't know what did.<br>Did a miracle truly grace her? Did the stars themselves, moved by her dedication to the study, repay her with a blessing?<br>Regardless, \"The Stars' Blessing\" has solved several of her woes. Now, the papers she needs to write for several classes can be handed in without additional worry on her end.<br>As for the other details, well, that is probably best left for when she had the energy to care. Presently, she has classes to prepare for.",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "레일라는 고된 학업 중 시간이 나면 휴식을 취하기도 한다.<br>그녀는 배를 타고 오르모스 항구로 가서 구경하는 것을 좋아한다. 그곳에서는 각지를 돌아다니는 행상들이 노점을 열어 여러 재미있는 것들을 팔고, 눈을 뗄 수 없는 볼거리들이 많아 피로한 레일라에게 신선한 경험을 제공한다.<br>그녀는 나이프를 잘 다루는 사막 사람이 멀리 있는 사과를 맞추는 기묘한 나이프 챌린지 공연을 본 적이 있다.<br>또한, 그녀는 평범하기 짝이 없는 양탄자를 타고 지면 위를 나는 자칭 '비행 가능한' 기인을 만나기도 했다.<br>인상이 가장 깊었던 사람에 대해 얘기하자면 야바위 노점상도 빼놓을 수 없을 것이다. 그는 각기 다른 상금이 적힌 종이를 각각 나무 상자에 넣은 다음, 나무 상자를 신들린 속도로 섞고 참가하고 싶은 사람에게 나무 상자를 고르도록 했다.<br>레일라가 처음 몇 차례 도전할 때는 대상을 타지 못했지만, 여러 번 시도하면서 방법을 찾아냈다.<br>노점상이 섞는 속도는 매우 빠르기에 일반인은 확실히 제대로 볼 수 없지만, 그의 왼쪽 엄지손가락은 거의 움직이지 않았었다.<br>나무 상자가 그의 왼쪽 엄지손가락에 가까이 있을수록 위치가 거의 바뀌지 않는다는 것이다.<br>레일라는 날카로운 관찰력만으로 여러 번 대상을 탔다. 이에 호기심이 생긴 노점상은 레일라가 관찰을 통해 그가 자신 있어 하는 손기술을 간파했다는 것을 알고는 감탄하고 말았고, 기꺼이 푸짐한 상금을 레일라에게 주었다.<br>레일라에게 있어서 상금을 얻는 것보다, 이런 기묘한 기술을 보는 것이야말로 가장 즐거운 일이다.<br>그녀는 아카데미아 보수파처럼 서커스나 손재주 같은 걸 멸시하지 않고, 오히려 오르모스 항구의 노점들이 그녀를 즐겁게 해주는 것에 매우 감사할 따름이다",
+                "Title": "Character Story 3",
+                "Content": "After pushing through her heavy backlog of assignments, even Layla will find time to decompress.<br>In her spare time, she enjoys heading to Port Ormos by boat to wander its streets. There, traveling merchants and vagabonds place their stalls and practice their trades, offering all manner of interesting trinkets and showcasing amazing skills, infusing the perpetually exhausted Layla with a sense of refreshment.<br>She has witnessed the folk of the desert testing themselves in thrilling challenges of agility as they score bull's-eyes through distantly placed apples with thrown daggers.<br>She met a strange individual who claimed to be capable of flight; using a mere carpet, they managed to levitate off the ground.<br>Yet, the one who left the deepest impression on her was a stall owner that invited passersby to participate in a game of luck. Upon his stall, he separated colorful pages worth varying rewards into wooden boxes. In a display of astonishing speed and agility, the owner would shift these boxes about and shuttle them from position to position. Afterward, he would ask those participating in his lottery to pick a box.<br>Despite not managing to claim the grand prize during her first few attempts, after a few more tries, Layla began to notice a pattern.<br>Though the stall owner possessed blinding hand speed, she realized that his left thumb barely moved during the shuffling process.<br>Hence, she realized the box nearest to his left them would experience the least amount of deviations to its position.<br>After achieving such comprehension, Layla managed to repeatedly win the grand prize. When the curious stall owner discovered how Layla used her insight to peer beyond the mirage of his speed, he found himself overcome with admiration for the girl and offered her a generous bonus reward.<br>For Layla, the reward was a thing of secondary importance. The true pleasure she got was getting to behold the awesome skills that other people possessed.<br>Unlike the conservatives in the Akademiya, she did not look down upon the arts and trades of those who worked in the streets. Instead, she was thankful to all the vendors of Port Ormos for the happy memories they granted her.",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캐릭터 스토리4",
-                "Content": "아카데미아에서의 첫 번째 해가 끝날 즈음, 레일라는 자신의 장단점을 종이에 적어 개인 결산을 했다.<br>그녀의 관찰력과 추리력은 나름 괜찮았으며, 항상 천문도에 따라 성체의 궤적을 남들보다 배는 빠르게 그려낼 수 있었다.<br>또한, 그녀의 산술도 괜찮은 수준이었다. 간단한 산수 문제를 풀 때는 암산으로 순식간에 답을 말할 수 있었다.<br>아카데미아에 들어가기 전, 레일라는 우연히 향후 그녀의 지도 교수가 될 사람을 만났다. 당시, 지도 교수는 레일라가 별하늘의 축복을 받은 아이이며, 배움을 추구하는 자질을 가지고 있다고 칭찬했다.<br>이러한 장점이 그녀에게 희망을 주었고, 그녀가 아카데미아에서 지혜를 추구할 수 있는 용기를 북돋아 주었다.<br>하지만 아카데미아에 들어온 이후, 그녀는 또래에 비해 자신의 장점이 그리 대단하지 않다는 것을 깨달았다.<br>아카데미아에 강자들은 널렸고, 인재들과 함께하다 보니 그녀는 자신이 그리 뛰어나지 않다고 느꼈다.<br>단점에 대해서, 레일라는 자신이 문제를 고민할 때 너무 과하게 신중하고 생각이 떠오를 때까지 매우 긴 시간이 걸린다고 생각했다.<br>그녀는 사교적이지 않았고, 모두와 문제에 대해 토론할 때 항상 관점을 주장하는 것을 좋아하지 않아 다른 이들은 레일라가 고아한 척하며 토론을 꺼린다고 생각했다. 아카데미아에서 친구가 많지 않은 것도 아마 이러한 이유 때문일 것이다.<br>그녀가 더욱 자신이 없어진 이유는, 자신이 작성한 여러 논문도 자신이 직접 쓴 게 아니라, 「별하늘의 축복」이 내린 은혜이기 때문이다.<br>레일라는 자기 자신이 부족한 사람이라고 생각했다.<br>하지만 그녀는 학우들과 교수님이 자신을 완전히 다른 시선으로 보고 있다는 것을 알지 못했다.<br>「신비하고도 괴짜 같아, 천재들은 원래 그러잖아?」<br>「다 같이 현장에서 측량을 하는데 레일라는 어떻게 그렇게 빨리 천문도를 다 그린 거지? 눈에 사진기라도 달렸나? 게다가 별의 궤적까지 다 그렸어…」<br>「레일라의 논문과 계산식을 검토한 결과, 아주 논리정연하더군. 심지어 교수인 나조차 놀랄 정도로 아주 정교해. 이 학생, 눈여겨 봐야겠어.」<br>어떤 이들은 너무 신중한 성격 탓에 자신이 우수하지 않다고 생각하고, 겸손한 마음으로 고개를 숙이며 묵묵히 앞으로 나아간다.<br>이렇게 항상 자신이 부족하다고 여기며 자신을 채찍질하고 나아가기에, 알게 모르게 다른 이들을 제친 것이다",
+                "Title": "Character Story 4",
+                "Content": "As her first year in the Akademiya came to an end, Layla listed down her strengths and weaknesses, planning to write a personal assessment for herself.<br>She possessed good observation and estimation skills, and was consistently capable of tracking the shifting position of the cosmos via the star charts at twice the speed of her peers.<br>Additionally, she considered her skill in mathematics to be acceptable. When faced with simple questions, she could calculate the answers in a blink of an eye without even needing to do the equations in written form.<br>Before ever entering the halls of Akademiya, Layla had a chance encounter with her future mentor. Her mentor had complimented her then, stating that she was a child blessed by the stars with the thirst and capacity to seek true knowledge.<br>It was these virtues that gave her the courage and hope to seek education and wisdom in the Akademiya.<br>However, upon stepping foot into the Darshan, she found that her strengths were paltry when compared to her peers of a similar age.<br>Only the best of the best could make it into the Darshans, and as such, Layla couldn't help but feel a bit overshadowed.<br>As for shortcomings, Layla found them to be too many to count. For example, her habit of fixating on problems afflicted her with a great deal of indecisiveness.<br>Moreover, her ability to socialize was also lacking. When involved in discussions, she often struck others as aloof and arrogant due to her reluctance in expressing her views, which led to her having few friends in the Darshan.<br>What diminished her confidence even further was the fact that among the many papers she has submitted, few were actually written by her. Instead, they were byproducts of having \"The Stars' Blessing.\"<br>From Layla's perspective, she is an insignificant individual.<br>What she does not know is that her teachers and peers have an entirely different perspective of her.<br>\"Hey, being mysterious and eccentric comes with being a genius.\"<br>\"How does she draw her star charts so fast while we're doing in-field surveys? Are her eyes kameras? Wait, she's done with the stellar orbits as well?\"<br>\"I have reviewed her papers and calculations and found the work to be rigorous and thorough. Her logic is ironclad. And some of her ideas are so intricate that I, even as an educator, am surprised. We have a fantastic student on our hands.\"<br>Some people will always tread forward through life weighed down by their caution. Viewing themselves as lacking, they will nevertheless strive on despite the misgivings they have toward themselves.<br>Perhaps it is also this perpetual dissatisfaction that spurs them onward, allowing them to surpass their fellows without even noticing.",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캐릭터 스토리5",
-                "Content": "어떤 소녀가 있었다. 그녀는 강인하고, 똑똑하고, 겸손했으며, 때로는 겸손이 도를 넘기도 했다.<br>그녀는 항상 자신의 미미한 똑똑함이 진정한 천재에 비해 많이 부족하다고 느꼈다.<br>하지만 그녀는 더욱 뛰어난 사람이 되길 바랐으며, 진정한 천재들과 어깨를 나란히 하고 가족과 스승이 자랑스러워하는 지혜로운 사람이 되고 싶어 했다.<br>모순적인 마음은 그녀를 속박하였다. 그녀가 감히 자유자재로 행동하게 두지 않았으며, 평범하고 내키지 않는 생활을 이어 나가게 했다.<br>시간이 지날수록, 부끄러움, 실망, 갈망… 여러 강렬한 감정이 계속해서 끓어올랐고, 그녀의 마음은 부담을 견뎌내지 못해 자신의 영혼이 숨을 쉴 수 있도록 자그마한 구멍을 만들어 낼 수밖에 없었다.<br>신체와 정신이 완전히 깨어있을 때, 여러 속박을 받고 있는 레일라는 제멋대로 행동하지 않지만, 수면에 들어서면 그녀의 마음은 오히려 짧은 자유를 얻은 듯, 영혼의 날카롭고 제멋대로인 면이 깨어난다.<br>몽유 상태일 때, 그녀는 더 이상 자신을 의심하거나 억압하지 않으며, 논문 작성, 천문도 그리기, 성위표 제작 등, 평소에 골머리를 앓던 일들을 매우 손쉽게 해낸다. 그녀는 자신의 관점을 숨김없이 말하고, 어려운 문제에 도전한다.<br>이건 마음속 깊은 곳, 그녀가 오랫동안 갈망해왔던 해방이다. 하지만 꿈은 언젠가 끝나는 법. 몸이 다시 깨어날 때, 그녀는 자신감이 부족한 내성적인 소녀로 돌아온다. 깨어난 후의 레일라는 심지어 엄청난 재능이 담긴 글과 계산식은 사실 자신이 적었다는 것조차 기억하지 못한다.<br>그 강인하고도 겸손한 소녀는 그녀이고, 예리하고도 자유로운 소녀 역시 그녀이다. 둘은 본래부터 같은 본체의 두 가지 면이다.<br>그녀는 여전히 성장 중인 묘목이다. '자신에 대한 의심'과 '돌파에 대한 갈망' 사이에서 동요하면서, 이러한 불균형이 소위 몽유 상태를 만들어 낸 것이다. 하지만 깨어있는 것이 그녀의 어떤 면이든, 모두 레일라 자신이다",
+                "Title": "Character Story 5",
+                "Content": "There was a girl who was determined, smart, and modest. Maybe even a little too modest.<br>She always felt that her meager gifts placed her leagues away from achieving true mastery.<br>Still, she yearned for excellence, wanting to stand side by side with the greatest of minds, to make her teachers and family proud.<br>Contradictory desires chained her: She was unwilling to let go and unveil her true self, but also did not want to suffer the drudgery of a mundane life.<br>With the passage of time, she felt overwhelmed by a barrage of emotions. Shame. Listlessness. Yearning. All these things weighed upon her psyche and exacted their toll. Eventually, her soul found itself in need of a small outlet. Something to give her some breathing room.<br>While her body and mind are awake and aware, she is too chained by woes to be free. So, it is when she slumbers that her deeper desires come alive to inhabit her vessel instead, indulging in bursts of short-lived freedom, gorging herself on all the expressions and indulgences that she denied herself while awake.<br>While sleepwalking, she is beyond the claws of self-doubt and depression, allowing her to easily overcome things like writing papers, drawing star charts, and making Starlogs. Matters that usually mire her in indecision and worry become simple, allowing her to pour out her innermost insights and challenge highly complex questions.<br>This is the release of her long-held desires. But all dreams must come to an end. As her body wakes, she again returns to being the insecure, introverted girl that she was before. Indeed, after awakening, she can't even fathom that the wittily written papers and intricately calculated equations were created by her own hands.<br>As she is determined and modest while conscious, so too is she sharp and smart while sleepwalking. Both sides belong to the same girl.<br>Like a sapling in growth, she is torn between self-doubt and the desire to break free. This imbalance was how her sleepwalking manifested in the first place. Yet, no matter which side of her is in control at the moment, the part that is Layla always remains.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "레일라의 앨범",
-                "Content": "레일라의 책상에는 산처럼 쌓인 노트, 천문도, 논문집뿐만 아니라, 두꺼운 앨범 한 권이 놓여 있다.<br>책상 위 물건의 위치를 어떻게 바꾸든, 앨범은 항상 책상에서 가장 눈에 띄는 곳에 놓여 있다.<br>앨범에는 레일라가 자신의 사진기로 찍은 사진들이 담겨 있다. 고향에 있는 부모님, 친구, 그리고 그녀가 시험에 통과해 아카데미아에 들어갈 수 있도록 독려해 주신 지도 교수님까지——<br>모든 사진 뒷면에는 레일라에게 깊은 인상을 준 일들이 기록되어 있다. 그녀는 고향에서부터 아카데미아까지 겪은 일들을 일기 대신 이러한 방식으로 기록하는 습관을 지니고 있다.<br>매번 앨범을 펼칠 때마다, 레일라는 매번 결정을 내렸을 때의 마음을 명확하게 떠올려 마음속 헤매는 느낌을 지울 수 있다.<br>최근, 레일라의 앨범에는 금발의 여행자와 같이 찍은 사진이 추가되었다. 사진이 계속 늘어나고 있는 가운데, 레일라가 졸업할 때쯤엔 이 앨범이 얼마나 두꺼워질까?",
+                "Title": "Layla's Photo Book",
+                "Content": "Besides the hills of notes, star charts, and journals, Layla's desk also has a thick book filled to the brim with photos.<br>No matter what else occupies the space on her desk, her photo book will always take the most visible spot.<br>The photos that fill the pages of this book were personally taken by Layla. It contains pictures of her home and parents, her friends, and even the mentor who inspired her to get into the Akademiya in the first place.<br>Each photo is a snapshot of significance to Layla. She uses these photos in place of a journal, detailing her experiences and trials that led her from her home to the Akademiya.<br>Each time she goes through her collage of photos, she finds herself still able to remember the burning determination from her past and uses it to pierce through encroaching bouts of doubt.<br>Recently, Layla added a new picture she had taken with a certain gold-haired Traveler. As the pictures accumulate one after another, who knows how thick the book might get by the time she finally graduates?",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "신의 눈",
-                "Content": "레일라는 절대 다른 사람과 쉽게 논쟁하지 않는다. 이는 그녀의 성격 때문이다. 하지만 한 번은 그녀가 예외로 다른 사람과 「논쟁」을 펼쳤다.<br>그건 점성학 이론 수업의 어떤 연구회에서 있던 일이다. 어떤 덕망 높은 허배드가 레일라와 다른 몇몇 학생들의 논문을 읽은 후, 레일라의 어떤 관점을 중점적으로 비판했다.<br>그 허배드는 점성학 이론은 역대 연구자들의 신성한 지혜의 결정이며, 그중 모든 법칙이 무수한 학자들의 수많은 검증을 거쳤기에 참견해선 안 된다고 여겼다. 하지만 레일라는 논문을 통해 어떤 법칙에 대해 질의를 던졌고, 이를 보충하려 했기에 허배드는 레일라가 너무나도 무례하다고 생각한 것이다.<br>비판을 받은 레일라는 직접 반박하지 않았으나, 연구회가 끝난 후 제출한 보고서에서 해당 사안에 대한 그녀의 상세한 생각을 첨부하여 허배드에게 제출했다.<br>얼마 후, 허배드는 자신의 반박을 보고서에 다시 첨부하여 레일라에게 반송했다.<br>이런 상황까지 왔을 경우, 대부분 학생은 멈추기 마련이다. 연구회 보고서가 통과하지 않을 경우 학생들의 기말 성적에 매우 부정적인 영향을 주기 때문이다.<br>또 한편으로는, 허배드와 학술적 문제에 대해 논쟁을 펼치는 것은 주제에 넘는 행동이기 때문이다. 학술적 지식에서나, 자질에서나, 모든 허배드는 재학생들보다 월등히 뛰어나다.<br>레일라가 제기한 의문은 레일라 자신의 계산에 착오가 생겨서 일어난 걸 수도 있다. 마지막까지 논쟁한 결과 자신이 잘못한 걸로 드러난다면, 이 얼마나 수치스럽겠는가.<br>하지만 레일라는 포기하지 않았고, 이런 방식으로 그 허배드와 「논쟁」하는 걸 택했다. 반년 후, 그 허배드는 다시 레일라를 만나 더 많은 학자들과 교류한 결과, 해당 법칙에 모두가 생각지 못한, 적용 불가한 상황이 있다는 것을 인정했다.<br>설명을 마친 후, 그는 레일라에게 그녀처럼 허배드에게 도전하는 학생이 최근 점차 적어지고 있다며 개탄했다.<br>사실, 배움의 길에서 가장 중요한 것은 참된 지식에 대한 순수한 집착이다. 레일라는 오랜만에 허배드에게 이러한 순수함과 집착을 보여준 것이다.<br>일련의 연구회가 끝난 후, 레일라가 허배드와의 「논쟁」 과정이 담긴 파일집을 다시 연 순간, 그곳에는 빛나는 「신의 눈」이 있었다.<br>신의 눈은 마치 하늘에서 떨어진 별처럼 두꺼운 수기 보고서 위에 놓여 있었다",
+                "Title": "Vision",
+                "Content": "Layla, being a person of easy temperament, rarely gets into arguments with others. One time, however, she broke the norm and found herself engaged in a heated debate.<br>During a discussion for a class on Theoretical Astrology, an esteemed Herbad skimmed over Layla and her classmates' papers, and then began to harshly criticize some of Layla's arguments.<br>In the opinion of the Herbad, Theoretical Astrology is a sacred field of study with laws and theories that have been long crystallized by the expertise of countless researchers across the ages and cemented irrefutably by generations of testing and calculations. For Layla to question and even dare to correct some of these pre-accepted notions was tantamount to blasphemy.<br>Layla did not respond to the criticism in the heat of the moment, however. Instead, she listed her detailed arguments in a report after the seminar and submitted it to the Herbad.<br>Not long after, the Herbad attached his refutation to Layla's report and returned it to her.<br>By this point, most students would choose to accept the status quo. In one respect, failing to get a passing score for their seminar report will result in major negative effects on their finals.<br>Furthermore, it was most presumptuous for a student to argue matters of academic validity with a Herbad, for any Herbad was far more refined than a mere student, whether it be in terms of knowledge and seniority, after all.<br>Perhaps the arguments Layla made questioning long-accepted doctrine were simply results of a miscalculation on her part, and she might have been humiliated in the end on account of being mistaken.<br>Even so, she did not give up. She continued her discourse with the Herbad using her reports. Then, with the passing of half a year, the Herbad went to find Layla once more. He admitted then that after consulting more researchers, he had discovered a point of non-acceptability in the long-accepted doctrines that had been left unexamined by the broader community.<br>As he concluded his explanations, he told Layla with pride and emotion that the students who dared challenge him for the sake of knowledge have grown fewer by the year.<br>The inception of education, for student or Herbad alike, is to seek knowledge in its purest form. Layla, in her persistence, had reminded him, at length, of this pursuit of enlightenment.<br>After the conclusion of the seminars, as Layla was going through the bag that held the documents she had accrued during her exchanges with the Herbad, she spontaneously discovered a gleaming Vision in the bag's depths.<br>It lay there upon a thick stack of notes, like a fallen star pressed into the pages.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "첫 만남…",
-                "Content": "하암… 안녕하세요, 저는 르타와히스트 학부에 재학 중인 학생 레일라에요. …음? 죄송해요, 어제 잠을 설쳐서 정신이 없네요, 방금 저와 「파티를 맺고 싶다」고 하셨나요?<br>아뇨 아뇨, 싫은 게 아니라 제 생활 패턴에 적응 못 하실까 봐 걱정돼서…. 그, 그럼… 잘 부탁드립니다!",
+                "Title": "Hello",
+                "Content": "*yawn* ...Hi, I'm Layla, a Rtawahist student... Hmm? Sorry, I didn't sleep well last night, so I'm a bit out of it today — what did you say, again? ...You wanna team up with me? No, no, it's not that I don't want to, I'm just not sure my crazy sleep schedule will really work for you... But uh, I guess... I look forward to working with you!",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 주시",
-                "Content": "별하늘을 바라보지 않아도, 별하늘은 영원히 우리를 주시하고 있죠",
+                "Title": "Chat: Gaze",
+                "Content": "Even when we're not looking up at the stars, they're always there, watching over us.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 몽유",
-                "Content": "다리가 쑤시네요… 후, 어제에 또 몽유를 했나 봐요",
+                "Title": "Chat: Sleepwalking",
+                "Content": "My legs are so sore... *sigh* Guess I must have been sleepwalking last night... again.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 탄식",
-                "Content": "흑흑… 왜 보고서와 논문은 끝이 없는 걸까요? 어째서?",
+                "Title": "Chat: Woe Is Me",
+                "Content": "*groan* ...Why do I have to write so many papers, whyyy...",
                 "Tips": []
             },
             {
-                "Title": "비가 올 때…",
-                "Content": "날씨가 정말 안 좋네요, 오늘 밤하늘을 관측하지 못하면…. 후우, 천문도 과제를 더 이상 미룰 수 없는데…",
+                "Title": "When It Rains",
+                "Content": "Oh, the weather's terrible. Shoot, if I can't see the sky tonight... Ugh, I really can't put off my star mapping homework any longer...",
                 "Tips": []
             },
             {
-                "Title": "눈이 올 때…",
-                "Content": "눈밭이 반짝거리는 게 꼭 하늘에서 반짝이는 별 같네요",
+                "Title": "When It Snows",
+                "Content": "The snow is sparkling. Just like the stars in the night sky.",
                 "Tips": []
             },
             {
-                "Title": "햇살이 좋을 때…",
-                "Content": "햇볕을 쬐고 있으니… 졸리네요… 이대로 잠을 자야겠어요…. 이미 이틀, 이틀이나 제대로 잠을…",
+                "Title": "When the Sun Is Out",
+                "Content": "Mm, this sun's making me so... *yawn* sleepy... Mkay, lemme grab a pillow and rest my eyes before this wears off... It's been two, two days since I last, last... Zzz...",
                 "Tips": []
             },
             {
-                "Title": "사막에 있을 때…",
-                "Content": "낮은 뜨겁고, 밤은 추워서 버, 버틸 수가 없어요",
+                "Title": "In the Desert",
+                "Content": "Scorching hot days and freezing cold nights... I—I don't think I'm gonna make it...",
                 "Tips": []
             },
             {
-                "Title": "아침 인사…",
-                "Content": "푹 주무셨나요? 피곤하면 들어가서 조금 더 주무세요…. 저요? 전… 이미 적응해서…",
+                "Title": "Good Morning",
+                "Content": "Did you get enough sleep? If you're still tired, you should go back to sleep for a bit... Me? *sigh* I'm... used to it...",
                 "Tips": []
             },
             {
-                "Title": "점심 인사…",
-                "Content": "별 궤적을 계산하고 있었어요. 아직 반밖에 안 끝났으니, 점심은 먼저 드세요…. 여기 각도가 잘못된 거 같은데…. 설, 설마 아니겠지…. 어디서부터 잘못된 걸까?",
+                "Title": "Good Afternoon",
+                "Content": "I'm in the middle of a stellar kinematics calculation right now, just go to lunch without me... Wait, th—this angle isn't right... No, no, no... Shoot, how far in was I when this mistake crept in...",
                 "Tips": []
             },
             {
-                "Title": "저녁 인사…",
-                "Content": "오늘 밤은 일찍 누워서 최대한 빨리 자야겠어요. 위대하신 지혜의 신님이시여, 부디 푹 잘 수 있도록 절 보우해 주세요. 자, 그럼 이제 눈을 감을게요",
+                "Title": "Good Evening",
+                "Content": "I'm going to turn in early tonight, hope I can actually get to sleep... Dear Mighty God of Wisdom, please bless my slumber, I pray. Okay. Closing my eyes now.",
                 "Tips": []
             },
             {
-                "Title": "굿나잇…",
-                "Content": "…하, 또 뭐 때문에 고민인지 볼까? 음… 3년 치 성위표를 정리해야 하고, 중간보고 부록에 쓸 천문도도 더 그려야 하네…. 좋아, 이것부터 시작해야겠다.<br>음, 여긴 어쩐 일이야? 지금은 가장 중요한 수면시간이잖아. 나? 난 당연히 몽유 중이지",
+                "Title": "Good Night",
+                "Content": "*yawn* ...Right, let's see what's stumped Daylight Layla this time. Hmm... she hasn't touched the third year of old Starlogs yet, they definitely need working through. And there's a few charts to be appended to the mid-term report, which... yep, she hasn't even started drawing up yet. Alright, time to get to work. ...Huh? What're you doing up? You should be asleep right now. Me? Sleepwalking, of course.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "레일라 자신에 대해 · 점성학 이론",
-                "Content": "교과서에 따르면: 「점성학 이론 지식으로 일상 속의 구체적인 고민거리를 해결하는 건 우리의 관심사가 아니다」고 해요. 실은 또 다른 이유가 있는데… 그건…. 음, 단가가 너무 높기 때문이죠. 여러 대 천문 관측기와 최소 1년치 천문도를 분석해야… 완벽한 답이 나오는데… 그걸로 내일 향신료 가격이 오를지 여부를 계산하는 건, 아무리 봐도 수지 타산이 맞지 않아요…",
+                "Title": "About Layla: Theoretical Astrology",
+                "Content": "According to my textbook, \"Using theoretical astrology to solve specific problems in our daily lives should not be our primary goal.\" But whether we should or not, the real reason nobody does it is that... well, it's just... it's not worth the effort. When we do a prediction, we usually have to use multiple celestial globes and consult at least one whole year's worth of Star Charts to get any... precise answers. To go through all that just to find out whether the price of spices will go up tomorrow... I mean, it's just not worth it...",
                 "Tips": []
             },
             {
-                "Title": "레일라 자신에 대해 · 이유",
-                "Content": "좋아하고 잘하는 일이 생겼으니, 버티고 나아가야죠. 그 길이 아무리 험난하고 경쟁이 심하며 졸업하기 힘들더라도… 잠깐, 졸업 못하면 장학금을 반납해야 하는데…. 아, 그냥 포기하고 집으로 돌아갈까요?",
+                "Title": "About Layla: Reasoning",
+                "Content": "Since I found something I like and that I'm good at, I think I should try and stick with it. Even if the journey is difficult, even if the competition is fierce, even if there's no guarantee I'll graduate, and even if I have to return all my scholarships if I fail my final exams... Huh, maybe I should just drop out and go back home.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "우리에 대해 · 동반",
-                "Content": "으흠, 나도 밤을 새우면서 과제 진도를 보충하고 싶지는 않아, 근데 그녀는 항상 일이 많아서 도와줄 수밖에 없어…. 너도 함께할래?",
+                "Title": "About Us: Companionship",
+                "Content": "I agree. I don't like having to pull an all-nighter to catch up on schoolwork either, but they just keep piling on the assignments, don't they? That's how things go here, so obviously I have to help her out... Wanna keep me company?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "우리에 대해 · 세계 여행",
-                "Content": "제가 졸업하고 아카데미아에 남을 수 없다면, 당신과 함께 세계 여행을 떠나도 될까요?",
+                "Title": "About Us: Traveling the World",
+                "Content": "If I don't end up staying at the Akademiya after graduation, I think I'll come travel the world with you. What do you think?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "하암… 뭐가 이렇게 밝은 거죠? 잘 때 불을 안 껐나… 아, 신의 눈이었네요. 어쩐지… 음, 아닌데, 제가 자기 전에… 신의 눈을 침대맡에 뒀던가요?",
+                "Title": "About the Vision",
+                "Content": "*yawn*... Where's that glowing coming from? I coulda sworn I turned the lights off before I fell asleep... Huh, it's just my Vision. No wonder... Wait, but... didn't I leave this on my nightstand?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "우리 학부 편집장의 성위표에는 모든 생명의 운명이 담겨있어요. 점성술 지식의 정점이죠. 처음 봤을 때 너무 놀라서 말이 안 나왔어요! 네? 관심이 생겼다고요? 단순 구경이라면… 신청해 볼게요. 허락받을 수 있을 거예요. 아마도요…",
+                "Title": "Something to Share",
+                "Content": "The chief editor of our Darshan keeps Starlogs that show the fates of all living beings. They are, without a shadow of a doubt, the apex of astronomical knowledge. The first time I saw one, I was scared speechless! Huh? Are you interested? If you just want to take a quick look... lemme put in an application for you, I think it should be fine... I think...?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "벌레를 잡는 식물은 없을까요? 제발 저를 좀 살려주세요. 밤에는 안 그래도 잠이 안 오는데, 벌레가 윙윙거리기까지 하거든요. 근데 아무리 찾아도 안 보이고… 흑흑…",
+                "Title": "Interesting Things",
+                "Content": "Are there any plants that can catch bugs, because if so, I need their help. I don't fall asleep easily to begin with, but now there's this little flying bug somewhere in my room... The buzzing is so loud, and it never stops... but I—I've tried, but I just can't find it... *groan*",
                 "Tips": []
             },
             {
-                "Title": "모나에 대해…",
-                "Content": "명론파 학자들 사이에서 아스트로지스트 · 모나 · 메기스토스가 《스팀버드》에 발표한 점성학 글이 큰 인기를 끌고 있어요. 그 글은 전문성이 강하면서도 일반인들의 인기를 끌고 있죠. 그건 정말 어려운데…. 네? 어떻게 그 이름을 기억하냐고요? 훌륭한 사람은… 기억되고 존경받아야 하잖아요",
+                "Title": "About Mona",
+                "Content": "Mona Megistus, the Astrologist... Her astrology column in The Steambird is well-known among Rtawahist scholars. Her articles always cover super specialized topics, but can still be appreciated by non-academics. That's no easy feat... Huh? Her name seems to just roll off my tongue? Uh, that's just because... I have a lot of respect for... amazing people.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "리사에 대해…",
-                "Content": "아, 리사 · 민츠를 말하는 거군요, 소문에 따르면 2년 만에 졸업한 소론파 천재라고 들었어요. 저도 그런 머리가 있다면…. 몬드에서 리사를 본 적이 있다고요? 정, 정말인가요? 평소에 어떻게 공부하던가요? 어떤 책을 보고 어떤 일들을 했죠? 제가… 어디서부터 보고 배워야 할까요?",
+                "Title": "About Lisa",
+                "Content": "Oh, I know who you're talking about. Lisa Minci — the legendary Spantamad prodigy who graduated in just two years. If only I had her brains... Huh? You met her in person when you were in Mondstadt? R—Really? So... what's her studying process like? What books does she read, and what kind of work does she do? Where... Where should I start if I want to learn from her?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "도리에 대해…",
-                "Content": "도, 리, 말인가요…. 큰마음 먹고 도리의 물건을 산 적이 있는데, 제가 흔쾌히 결제하는 걸 보곤 부자로 착각해서 계속 상품 홍보 전단을 보내더군요. 후우… 정말 큰 오해거든요! 그 물건을 사기 위해… 장학금은 물론이고 생활비까지 손대서 반년 동안 고기도 못 먹고 책도 할인할 때만 사면서 살았다고요…",
+                "Title": "About Dori",
+                "Content": "Oh... D—Dori... ahem... I took the plunge and bought something from her once. She looked euphoric as I was settling the bill — I think she assumed I was some sort of mega-rich person. Kept relentlessly sending product ads to me in the mail afterwards. Ugh... biggest mistake of my life! I paid such a huge price for it... 'cause not only did I spend all of my scholarship money in one go, but for most of the next year, I had to survive mainly on cheap vegetables, and I couldn't buy textbooks unless they were on sale...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "사이노에 대해…",
-                "Content": "「대풍기관」님이 「일곱 성인의 소환」을 그렇게 잘하신다고요…. 아, 기회가 된다면 한판 붙어 보고 싶네요. 「일곱 성인의 소환」 같은 카드 게임은 연산 기술이 뛰어난 사람이 유리하거든요. 저는 아마… 혹시… 그분에게 지지 않을지도 몰라요",
+                "Title": "About Cyno",
+                "Content": "The General Mahamatra is really good at Genius Invokation TCG? Ooh, I wonder if... I mean, if I ever got the chance, maybe I could play a game with him. Card games like Genius Invokation TCG are always easier when you're good at mental math, so actually, I... I dunno, but... I might not necessarily lose to him.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캔디스에 대해…",
-                "Content": "처음 몽유를 하고 깨어났을 때 그 사람을 만난 적이 있어요. 이름이 캔디스였군요. 그날의 기억이 아직도 생생해요…. 깨어나 보니 모든 보고서가 다 끝나 있어서, 마치… 별님이 드디어 제 소원을 듣고 보내주신 사도 같았어요, 흑흑… 정말 감동스러웠죠!",
+                "Title": "About Candace",
+                "Content": "...Huh, I saw someone who matches that description when I woke up after sleepwalking for the first time. \"Candace,\" huh? Now I know. I still remember the moment I woke up... All of my reports and essays were done. At the time, it felt like... like after pleading to the stars for days and days, now they'd finally heard me, and sent a messenger to help me... I felt so touched!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "알하이탐에 대해…",
-                "Content": "서기관 정도 되는 사람이라면 프로젝트 입안 여부와 성공 여부를 고민할 필요 없겠죠. 아니다, 서기관이라면 프로젝트를 할 필요도 없겠군요. 정말 부럽네요…",
+                "Title": "About Alhaitham",
+                "Content": "I bet someone who's good enough to get a job like Scribe never has to worry about whether their projects will get approved or be successful. Wait... Oh shoot, if he's a Scribe, he probably doesn't have to do any projects in the first place. So lucky...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "작은 쿠사나리 화신에 대해…",
-                "Content": "위대하신 지혜의 신님이시여, 전 매일 밤새워서 복습하고 있습니다. 제발 시험에 통과하게 해주세요! 제발 부탁드립니다…",
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "Dear Mighty God of Wisdom, I've been studying late into the night for days on end, please let me pass this exam! Please, please... Zzz...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "파루잔에 대해…",
-                "Content": "파루잔 선생님이 학생을 구하셨나요? 지론파 사람들 말에 따르면 선생님의 프로젝트는 비용 신청이 어려워서 학생을 구하기 어렵다고 해요. 어휴…",
+                "Title": "About Faruzan",
+                "Content": "Has Professor Faruzan managed to get any students? People from the Haravatat Darshan say that she always has difficulty getting funding for her projects, so it's hard for her to attract students, too. *sigh*...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "레일라에 대해 알기 · 첫 번째",
-                "Content": "전 재능도 없고, 통찰력도 뛰어나지 않아서… 죽도록 노력해서야 겨우 아카데미아 입학시험을 통과했죠. 죄송해요…. 잡담은 여기까지 할게요. 아카데미아를 언급하니 문득 과제 진도 보고서가 떠올랐어요…. 아직 진도를 못 나갔거든요",
+                "Title": "More About Layla: I",
+                "Content": "I'm not naturally talented, nor am I a fast learner... I only got into the Akademiya by studying like crazy for the entrance exam... Oh shoot, I—I'm sorry, I can't chat right now. Mentioning the Akademiya reminds me that my academic progress report is due soon... and I still haven't got any progress to write about yet.",
                 "Tips": []
             },
             {
-                "Title": "레일라에 대해 알기 · 두 번째",
-                "Content": "저와 지도 교수님의 사이요? 음… 뭐라고 할까…. 아, 오해 마세요. 지도 교수님은 정말 잘해주시거든요. 입학할 때 그분의 추천도 받았어요. 제가 힘들 때마다 항상 절 격려해 주시고, 논문도 한 편 더 부탁하시죠…",
+                "Title": "More About Layla: II",
+                "Content": "My relationship with my adviser? Um... how should I put it... Oh, don't get me wrong, she's been good to me. She even gave me a recommendation when I started at the school. And every time I feel like I just can't go on, she's there to give me s—some much-needed encouragement... and then to assign me another essay right after...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "레일라에 대해 알기 · 세 번째",
-                "Content": "아카데미아에는 수메르에서 가장 재능 있는 사람들이 모여있어요. 게다가 소름 돋을 정도로 똑똑한 외국 학자들도 정말 많거든요. 그러니 얼마나 경쟁이 심하겠어요! 그런 사람들이랑 같이 공부하다니…. 제게 정말 그럴 자격이 있을까요?",
+                "Title": "More About Layla: III",
+                "Content": "Almost all of Sumeru's best and brightest have attended the Akademiya, and there are a ton of scarily intelligent international students, too... so you can imagine how competitive it is here! Studying alongside some of these people, sometimes it makes me wonder... am I really cut out for this?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "레일라에 대해 알기 · 네 번째",
-                "Content": "쉿, 조용, 그녀를 깨우지 말고 좀 더 자게 둬. 「그녀」가 누구냐고? 당연히 매일 과제 때문에 고민하는 레일라지. 그럼 난 누구냐고? 후후, 나도 레일라야",
+                "Title": "More About Layla: IV",
+                "Content": "Shh, be quiet... Don't wake her up, just let her sleep peacefully. ...Who's \"her\"? Ah, well, a very weary Layla who's constantly stressed about her schoolwork, of course. ...And me? Hehe, I'm Layla too.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "레일라에 대해 알기 · 다섯 번째",
-                "Content": "그녀는 한잠 자면 과제가 끝나있는 게 「별하늘의 축복」이라고 생각하고 있다던데, 완전히 착각하고 있어…. 근데 그녀한테 알려주지는 마",
+                "Title": "More About Layla: V",
+                "Content": "I've heard people say she thinks a \"blessing from the stars\" is the reason why all of her outstanding schoolwork gets magically finished while she's asleep. Ah, she has absolutely no idea. ...Oh, but seriously, don't tell her, okay?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "레일라의 취미…",
-                "Content": "천문도를 그리는 건 정말 힘든 일이에요. 좋아하는 게 아니었다면 버티지 못했을 거예요. 자도 써야 하고, 계산도 해야 하고, 과거 별자리 기록도 봐야 하고… 하다 보면 하루가 흘러가 있죠. 하지만 정리 잘된 거대한 천문도를 보고 있으면 엄청난 성취감이 느껴져요",
+                "Title": "Layla's Hobbies",
+                "Content": "Drawing Star Charts is really tiring work... I really don't think I'd be able to keep at it if it wasn't something I'm interested in. You have to use a ruler, then do some calculations on paper, then check past Starlogs... Before you know it, the whole day is gone. But then when I look at the finished product, a huge, neatly drawn, accurate map of the stars... it always gives me a huge sense of accomplishment.",
                 "Tips": []
             },
             {
-                "Title": "레일라의 고민…",
-                "Content": "아카데미아에서 공부하기 전에는 수면의 질은 괜찮았거든요. 하지만 이곳에서 공부하고서부터…. 음, 스트레스 때문에 잠을 못 자고 있어요…. 매일 날이 밝을 때까지 푹 자보고 싶어요, 흑흑…",
+                "Title": "Layla's Troubles",
+                "Content": "I slept okay-ish before I came to the Akademiya, but since I started my studies... there's so much pressure... I just want to be able to sleep the whole night throo-hoo-hoough...",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "매일 밤 자기 전에 항상 따뜻한 우유를 준비해요. 잘 자게 해달라고 마음속으로 세 번 외치고 마시죠",
+                "Title": "Favorite Food",
+                "Content": "Every night before I go to bed, I make myself a glass of warm milk, in the hope I'll sleep well tonight, hope I'll sleep well tonight, hope I'll sleep well tonight... Zzz...",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "한 번은 신기한 상인이 파는 「수면 젤리」 효과가 엄청 좋다고 해서 장학금에 모은 용돈까지 써서 사 먹어봤죠. 정말 효과가 있어서 그때는 잠을 잘 잤어요. 하지만 한 상자에 20만 모라나 해서… 이, 이제 절대 사지 않을 거예요. 하나를 덤으로 준다고 해도 안 살 거예요. 두 개를 준다면… 생각은 해볼게요",
+                "Title": "Least Favorite Food",
+                "Content": "Someone once told me about a mysterious merchant who was selling really effective Sleep Gummies. It cost all my scholarship money, plus all the other Mora I'd saved up, but I bought some. They worked great, and for a while I slept like a baby. But... they're 200 thousand Mora a box... I can't afford that... I—I can't let myself buy them ever again, nope, no way. Not even if they were buy one, get one free, or... well, buy one, get two free, hmm... actually... maybe I'd consider that.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "정말 대단해요, 당신은 못 하는 게 없어서 정말 부럽네요",
+                "Title": "Receiving a Gift: I",
+                "Content": "This is amazing! I'm so jealous, you're good at everything.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "…음, 괜찮네요",
+                "Title": "Receiving a Gift: II",
+                "Content": "Mmm... it's really good.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "그냥… 식당에서 뭐라도 좀 사 와서 먹을까요?",
+                "Title": "Receiving a Gift: III",
+                "Content": "Um... maybe we should just grab some takeout.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "생일 축하해요, 선물로 미니 아스트롤라베를 드릴게요. 과거부터 미래까지 모든 인류의 운명을 목격한 별들의 시선을 받으며, 사막과 바다를 건너 종점에 도착하기를 빌게요",
+                "Title": "Birthday",
+                "Content": "Happy birthday. I got you this pocket astrolabe... The same stars witness the fate of the human race today as did yesterday, and as will forever. May they cast their gaze upon you, and may they stay with you always, through the desert and across the ocean, until you reach your destination.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "레일라야, 레일라, 넌 더 부지런해야 해",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Get it together, Layla... You've gotta work harder.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "레일라야, 레일라, 넌 부지런하지만 아직 지식이 부족해",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Get it together, Layla... You're doing well so far, but you've still got a lot to learn.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "레일라야, 레일라, 넌 책도 부지런히 읽고 아는 것도 많지만, 나태해져선 안 돼. 게으름을 피우다 뒤처지면 비참한 결말을 맞이할 거야",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Get it together, Layla... You've been studying hard and reading everything you could get your hands on. Well done. But you can't afford to slack off now. The moment you get lazy, you'll fall behind and end up having to postpone your graduation. Spare yourself the humiliation.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "레일라야, 레일라, 너와 널 도와준 그 사람을 믿어야 해. 너희가 함께라면 뭐든 해결할 수 있을 거야!<br>후우… 모든 걱정은 다 던져버렸으니 어서 출발해요!",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Get it together, Layla! Believe in yourself, and in the person who's helped you come this far. The two of you together can solve any problem that comes your way!<br>Whew... Alright! Time to leave my worries behind. Let's go!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "차가운 별!",
+                "Title": "Elemental Skill: I",
+                "Content": "The night is cold.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "방해하지 마세요!",
+                "Title": "Elemental Skill: II",
+                "Content": "Not now!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "별의 가호",
+                "Title": "Elemental Skill: III",
+                "Content": "My guiding stars.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "별이여, 강림하소서",
+                "Title": "Elemental Burst: I",
+                "Content": "Stars, shine for me.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "혹한이여, 제 명을 따르세요",
+                "Title": "Elemental Burst: II",
+                "Content": "Cold, mine to command.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "두려워하지 마세요",
+                "Title": "Elemental Burst: III",
+                "Content": "Don't be scared.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "노력 대비 효율이 좋네요",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "A little goes a long way.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "역시 예리하시네요",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Huh, glad I saw this. I almost didn't even notice it.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "와! 잠이 확 깨는걸요",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wow! Suddenly, I don't feel so tired.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "졸려요…",
+                "Title": "Low HP: I",
+                "Content": "So sleepy...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "망했다 망했어…",
+                "Title": "Low HP: II",
+                "Content": "No no no no...",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "지금 도망쳐도 늦지 않겠죠?",
+                "Title": "Low HP: III",
+                "Content": "Is it too late for an extension?",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "일어나세요, 기절하면 안 돼요!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Wake up! You look half asleep!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "이럴 수가, 다치셨군요!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Oh no! Y—You're hurt!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "영원한 잠…",
+                "Title": "Fallen: I",
+                "Content": "Sweet sleep... at last...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "죄송해요 교수님…",
+                "Title": "Fallen: II",
+                "Content": "I'm sorry, Professor...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "제발, 이건… 꿈이라고 해주세요…",
+                "Title": "Fallen: III",
+                "Content": "This is just a... bad dream...",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "억지 부리지 마세요!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Come on, that's not fair!",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 두 번째",
-                "Content": "이건 규칙 위반이에요!",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "That's against the rules!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "잠이 안 오니까 산책해야겠네요",
+                "Title": "Joining Party: I",
+                "Content": "Can't sleep? Let's go for a walk then.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "휴가 신청은 했고… 혹시 잊은 건 없겠죠?",
+                "Title": "Joining Party: II",
+                "Content": "I applied for vacation... You remembered too, right?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "후우, 머리를 비우고 밖에서 기분 전환해야겠어요",
+                "Title": "Joining Party: III",
+                "Content": "*sigh* My mind is completely blank... I need to get out and unwind.",
                 "Tips": []
             }
         ]
@@ -445,8 +445,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "꿈속의 별",
-                "Desc": "레일라의 코스튬. 어둡고 고요한 밤, 하늘을 수놓은 별들이 그녀를 감싸 가장 달콤한 꿈으로 인도한다——이것은 레일라의 가장 아름다운 소원이다",
+                "Name": "Dreaming Star",
+                "Desc": "Layla's outfit. In the depths of quiet nights, the stars that dot the sky wrap her like a cloak, guiding her into sweet dreams — well, or so she dearly wishes might happen.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -454,9 +454,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108473,
             "JD": 108472,
-            "Name": "<b>단잠은 사치</b>",
-            "Eff": "선택한 캐릭터 HP 최대치의 26%를 즉시 회복하고 30초 동안 5초마다 HP를 570pt씩 회복한다",
-            "Desc": "레일라의 특제 요리. 별이 깊고 고요한 밤을 수놓듯이 견과류 알갱이들이 잘게 흩어져있다. 가볍게 맛보자 온종일의 피로가 풀리고 편안함이 느껴졌다. 레일라에게 소감을 전하니 기쁘면서도 아쉽다는 표정을 지었다——「다, 다행이네요! 흑, 나한테도 효과가 있으면 좋을 텐데」",
+            "Name": "<b></b>",
+            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
+            "Desc": "Layla's specialty. The scattered nuts are like stars dotted in the deep and quiet night sky. After just one bite, your body and mind after a day's work suddenly felt relaxed and peaceful. When you told Layla about that feeling, she showed a mixed expression of joy and regret — \"Th—That's great! Ah, if only it could work for me too.\"",
             "Recipe": {
                 "100078": 2,
                 "101219": 2,
@@ -464,8 +464,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>레일라·백일몽</b>",
-            "Desc": "명함 스킨.<br>「마음속 수정이 맑은 빛을 반사한다면, 꿈속 별하늘이 당신의 앞길을 밝혀줄 거예요」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"The starry sky in your dreams will illuminate your way forward, on the premise that the crystal in your heart reflects clear lights.\"",
             "Pic": "UI_NameCardPic_Layla_P"
         }
     }

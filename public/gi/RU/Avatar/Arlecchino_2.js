@@ -501,7 +501,7 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Лунный свет",
+                "Name": "Moonglare",
                 "Desc": "Arlecchino's outfit. The ancient balemoon rises once more from dreams, casting a cold, crimson candescence that cocoons her completely. With this moonlight as her witness, she shall drink deep of life's chalice until her jagged fate comes to an end.",
                 "Icon": "",
                 "Quality": 0
@@ -510,9 +510,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108674,
             "JD": 108541,
-            "Name": "<b>Следы огня</b>",
-            "Eff": "Восстанавливает выбранному персонажу 40% от макс. HP + 2350 HP.",
-            "Desc": "Особое блюдо Арлекино. Сырое мясо, лишённое всяких приправ, вызывает прилив крови и дикой свежести, даря целый ансамбль элегантных вкусов. Финальное послевкусие яркое и чёткое - словно отражение того, как его создательница справляется с определёнными ситуациями...",
+            "Name": "<b></b>",
+            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
+            "Desc": "Arlecchino's specialty. The raw meat, bereft of any excessive seasoning, brings a rush of both blood and brutal freshness, engraving an elegant ensemble of flavors on your tongue. The final aftertaste is cleaner and neater still, a mirror reflection of how its maker handles certain situations...",
             "Recipe": {
                 "100061": 3,
                 "100062": 3,
@@ -521,7 +521,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>???</b>",
+            "Name": "<b></b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Arlecchino_P"
         }

@@ -4,437 +4,437 @@ var _AvatarFetterConfig_ = {
     "78": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Талантливого человека, который не выходит из тени, всегда будут считать таинственной личностью со скрытой целью. Разгромным опровержением этому расхожему мнению служит пример аль-Хайтама: он и гений, и обычный служащий Академии со стабильной работой и уютным домом в Сумеру, а также вкусом к лёгкой жизни без суеты и забот. Иногда никто не может найти этого человека, занимающего должность секретаря Академии, в его кабинете. Максимум, они знают, что его зовут аль-Хайтам и что по регламенту он должен быть на рабочем месте. Но на деле никто не знает, куда ушёл секретарь, поэтому у них нет другого выбора, кроме как оставить свои исследовательские материалы и папки на его столе. Аль-Хайтам очень доволен этим положением вещей. Он может быть дома, в библиотеке или там, где люди вряд ли хотели бы его видеть. Для того чтобы свободно делать всё, что захочется, ему нужно сделать так, чтобы другие никогда не знали, чем он занимается.",
+                "Title": "Character Details",
+                "Content": "A capable person who keeps a low profile for too long is often perceived as someone with a mysterious identity and ulterior purposes. Alhaitham himself is a powerful rebuttal to all these cliché views: He is a brilliant man, but he is only an ordinary employee of the Akademiya, with a stable job and a cushy house in Sumeru, leading a carefree and comfortable life.<br>Sometimes, people find it next to impossible to catch the current scribe in his office. Little do they know about the scribe, other than his name, \"Alhaitham,\" and that he is supposed to be present during work hours. The fact is, no one knows his whereabouts, and all they can do is leave documents and files on his desk.<br>Alhaitham couldn't be more satisfied with how things are. The man might be at home or in the library, but he'll never appear where people wish him to be.<br>Having an entirely unpredictable schedule affords undisturbed freedom.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Для большинства студентов Академии «секретарь» звучит очень солидно, но в действительности столь привлекательное название было установлено в соответствии с элитарным стилем служебной классификации должностей. Секретарь не присутствует на всех важных встречах и не участвует в принятии решений по важным вопросам, но отвечает за архивирование и создание резервных копий самых важных документов. В Сумеру, где не так давно книги и бумажные документы были под строгим контролем, секретарь знал больше всех, и его должность была сравнима с должностью Хранителя книг. Что касается последнего, все полагали, что именно он чаще всего видит книги, содержащие высшую степень мудрости. У аль-Хайтама, нынешнего секретаря Академии, идеальная работа: он не посещает необязательные собрания, а когда ему приходится присутствовать, он записывает только вопросы, имеющие исключительную важность. Запишет он другие вещи или нет, целиком зависит от его настроения. Если встреча никак не связана с его интересами или не пробудила его любопытство, он не захочет высказывать своё мнение. Иногда, когда он видит, что кто-то выдвигает глупые идеи, он указывает на них и откровенно излагает своё видение. Жизненный принцип аль-Хайтама таков: если хотите знать моё мнение, значит, у меня есть полное право использовать любые методы, которые я сочту необходимыми. По его словам, «вам повезло, что я слишком ленив, чтобы иметь много амбиций». Одни учёные стремятся к знаниям и истине ради репутации, другие - ради своих идеалов, третьи - чтобы получить и то, и другое, а затем отложить их в сторону, чтобы насладиться чувством превосходства, которое они приносят с собой. Аль-Хайтам не принадлежит ни к одной из этих групп. Его способ действий и поиска знаний продиктован интересом. Он считает, что многие учёные потеряли себя на этом пути и использовали истину как инструмент или скорее короткий путь к самореализации. Однако независимо от того, ищут они её или нет, истина всегда находится на вершине, словно светило. Это не конец пути и не цель соревнования, но независимо от того, существует человечество или нет, она всегда будет оставаться недостижимой. Более того, долгий путь человека не заканчивается, когда он получает какое-то знание, и даже если человек верит, что сможет насладиться радостью от этого достижения, ему вскоре придётся приготовиться пожертвовать всем, ибо жажда знаний неутолима. Для тех, кто не способен увидеть истину, этот путь станет бесконечным, но те, чей разум пробудился, скажут: «Истина существует не для того, чтобы служить другим, поэтому тот, кто не контролирует свою тягу к знаниям, будет уничтожен ею». Это принцип, которым руководствуется нация мудрости. Конечно, если вы хотите быть частью этой нации, вам лучше притвориться, что вы знаете этот принцип.",
+                "Title": "Character Story 1",
+                "Content": "The title of a \"scribe\" may sound impressive to most Akademiya students, but this fancy name is just a product of the Akademiya's culture to use unnecessarily high-flown titles.<br>In truth, the scribe does not have to be present at all major meetings, nor does he participate in core decision-making. The scribe is simply responsible for classifying and archiving important documents. However, in Sumeru, where books and manuscript documents were once managed as a resource, the scribe is one of the most \"in-the-know\" people in the entire Akademiya. One can say that this position is rather similar to that of the Grand Conservator — after all, the person who manages texts will have privileged access to profound wisdom.<br>As the current scribe of the Sumeru Akademiya, Alhaitham acts in perfect compliance with his role: He does not attend any non-essential meetings, and when he is required to be present, he only records key points, jotting down other minute details based on his mood. If the meeting does not affect his personal interests or fails to pique his curiosity, he will not be bothered to give any comments. He does make comments, however, when someone has come up with something offensively foolish — and one should expect these comments to be more blunt than necessary.<br>Such is Alhaitham's life philosophy: Whenever the need for his judgment arises, one must be ready to accept any means and privileges he might require to make that judgment. Fortunately for everyone, Alhaitham notes that he is too lazy to possess too many ambitions.<br>All scholars seek knowledge and the truth. Some do so for fame, while others, for ambition. And some others enjoy conquering knowledge and the truth, transcending them, and savoring the sense of superiority in the process. Alhaitham isn't any one of them. He is only driven by what intrigues him. He believes that many scholars have already become lost in their pursuits, taking the truth as a tool or even a shortcut to self-realization.<br>However, whether one seeks it or not, the truth is always there, hanging high above the sky like an illuminating star. It is not the end of a trip or the destination of a match. It is and shall remain constant, regardless of human existence. Also, human pursuits will not simply end after certain knowledge has been acquired — though people never doubt that they can claim the fruit with joy and are prepared to sacrifice everything for it, their desire for knowledge will keep them going.<br>Those who fail to see through the truth set themselves on an endless path, while those with clear minds will say: The truth did not come into being to serve anyone, and whoever is unable to harness their desire for knowledge will be destroyed by it. Such is the rule of the Nation of Wisdom. Of course, if you want to blend in, you are welcome to fake such a posture.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Для жителей Сумеру те, кто принял участие в операции по спасению малой властительницы Кусанали, - герои. Однако многие из тех, кто высказывает подобные хвалебные отзывы, на самом деле не знают всей истории. Они просто повторяют ту часть, которая кажется им вдохновляющей. У аль-Хайтама, как одного из действующих лиц этой эпопеи, нет никакого мнения о «героях», и он не считает, что эта история стоит того, чтобы о ней говорить. Между тем, аль-Хайтам неоднократно отклонял предложение Академии занять пост великого мудреца. Но, учитывая царящий в Сумеру хаос, он в конце концов согласился стать исполняющим обязанности великого мудреца. Отказ от титула мудреца и великого мудреца уже противоречит здравому смыслу, но ещё более невероятно, что вместо того, чтобы держаться за власть, исполняющий обязанности великого мудреца подал в отставку и вернулся к своей скромной роли секретаря в условленное время. Если ему и удалось извлечь какую-то выгоду из сложившейся ситуации, то только финансовую - его зарплата осталась прежней после отставки, не говоря уже о нескольких высококачественных исследовательских проектах, которые он выполнил самостоятельно. Нет сомнений, что он обеспечен на всю оставшуюся жизнь. Кроме того, его коммуникативные навыки также улучшились, поскольку он более или менее подружился с другими участниками операции по спасению Архонтов. Они сблизились настолько, что аль-Хайтам может поприветствовать их при встрече кивком-другим. Иногда малая властительница Кусанали приглашает аль-Хайтама в Храм Сурастаны для обсуждения различных вопросов. Он встречал там множество разных людей: генерала махаматру Сайно, наёмницу Дэхью, звезду Театра Зубаира Нилу... Однажды Нилу неожиданно поинтересовалась: «Как тебе удалось придумать такой смелый план? Создаётся впечатление, что ты нисколько не пострадал...» Нилу заколебалась, прежде чем продолжить. Аль-Хайтам понял её замешательство, ведь у любого возник бы вопрос, как он мог остаться невредимым, оказавшись в западне капсулы знаний Архонта. Но по мнению аль-Хайтама, ему ничего не угрожало, ведь он никогда не пользовался никакими капсулами. Если же говорить о том, как ему это удаётся, то всё благодаря должности секретаря. Как учёный, которому посчастливилось прочитать системное руководство Акаши, он изучил гарнитуру и капсулу знаний, благодаря чему знал, как изменить сигнал состояния Акаши. Он даже думал изменить голографический экран терминала Акаши и спроецировать его на затылок, чтобы обеспечить защиту от возможного нападения. Было доказано, что план - основа всего, а предварительные исследования - основа плана. Аль-Хайтам, которому не хотелось хвастаться тем, что он остался невредим, ответил на вопрос Нилу другим вопросом: «Насколько я знаю, Сайно и Дэхья также проявляют любопытство по этому поводу, но ты единственная, кто спросил меня напрямую. Неужели они стесняются?»",
+                "Title": "Character Story 2",
+                "Content": "To the people of Sumeru, those who played a part in the operation to save Lesser Lord Kusanali are deemed to be heroes. However, a great many who make such compliments don't really know the full story. They simply repeat a fragment of a tale that they find inspiring. As one of the protagonists in their stories, Alhaitham has no opinion whatsoever about being a \"hero,\" nor does he believe that these stories are worth talking about.<br>Meanwhile, Alhaitham has declined the Akademiya's offer to become the Grand Sage multiple times. But given the chaos in Sumeru, Alhaitham eventually agreed to serve as Acting Grand Sage temporarily.<br>It already defied common logic for someone to refuse the titles of Sage and Grand Sage, and yet Alhaitham went further still, resigning and returning to his humble role as Scribe at the agreed-upon time instead of clinging to power.<br>If he did manage to gain anything from it at all, it was the financial benefits: His salary stayed the same after his resignation, not to mention the several high-quality research projects that he was able to complete on his own. There is no doubt, then, that he will lead a well-off life. In addition, his interpersonal relationships have also improved, as he has more or less befriended the other participants in the archon-saving operation — they have gotten close to the point where Alhaitham might greet these people with a nod or two when he sees them.<br>Sometimes, Lesser Lord Kusanali will also invite Alhaitham to the Sanctuary of Surasthana to discuss various matters. He has met many people there: the General Mahamatra Cyno, the mercenary Dehya, and Nilou, star of the Zubayr Theater. Nilou even once asked him: \"How did you manage to come up with such a bold plan? When I think back on it, we were all quite lucky to not get hurt...\"<br>Nilou hesitated before she continued, and Alhaitham understood her confusion, for anyone would have wondered how he could have stayed unscathed despite the influence of the Divine Knowledge Capsule. But in Alhaitham's eyes, he was never in danger, for he had never used any capsules.<br>As for how he had managed to do that, it was all thanks to his role as the scribe. As a scholar lucky enough to have read the Akasha's system manual, he had studied the headset and Canned Knowledge, such that he knew how to alter the status signal of the Akasha. He had even once thought of reversing the holographic shield of the Akasha Terminal and projecting it to the back of his head to offer protection from attacks on that front.<br>It has been proven that a plan lays the foundation for everything, and that prior research lays the foundation for a plan. Alhaitham, who had no interest in boasting about how he remained unscathed, answered Nilou's question with another: \"As far as I know, Cyno and Dehya are also curious about this, yet you are the only one who has raised this question. Were they just too shy to ask me themselves?\"",
                 "Tips": [
-                    "Уровень дружбы 3",
-                    "Завершите главу «Заблуждения толпы»"
+                    "Unlocks at Friendship Lv. 3",
+                    "Complete \"The Illusions of the Mob\""
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "Аль-Хайтам редко обсуждает с окружающими личные качества и способности других людей. Он считает, что господствующие теории о них ошибочны. Предположим, кто-то настаивает на том, что характер человека не имеет ничего общего с его способностями и суждениями, поэтому человек с такой точкой зрения не может оценивать других людей. Умный человек часто по-разному воспринимает глупых и умных, а глупые часто мыслят иначе, сталкиваясь с успехом или неудачей. Мнение людей об аль-Хайтаме является достаточным доказательством этой точки зрения - учитывая его исключительные таланты и эгоцентричность, никто не хочет с ним сближаться, но тем не менее его считают выдающимся учёным. Это именно тот публичный образ, который хочет создать себе аль-Хайтам. Многие учёные жёсткие и неуступчивые, но аль-Хайтам не из их числа. На самом деле, его изредка проявляющийся сарказм отчасти отражает его философию. Общество (или коллектив) полагается на правила для управления индивидами, и язык является одним из таких производных. Обращение языка против его первоначального замысла служит для того, чтобы оспорить необоснованные правила, и таким образом избежать неприятностей. В Академии злоупотребляют словом «талант», так же как и словами «выдающийся», «поцелованный Архонтом» и другими... В Сумеру таланты человека - это суровое испытание. Выдающиеся таланты необязательно являются даром, но, наоборот, вносят раздор между людьми. Например, увидев невообразимые достижения, простые люди часто говорят «гений», «самородок», «вундеркинд»... Но если поразмыслить, то можно заметить негласную истину, которую не осознают даже сами говорящие: одарённые и обычные люди кардинально отличаются друг от друга. Если некий человек обладает способностями, которые не под силу другим, он, должно быть, наделён какими-то особыми талантами и дарованиями. Чрезмерные комплименты и бурные фантазии о выдающихся людях только отдаляют их от других людей. «Они успешны, потому что они другие», - такова типичная отговорка, которой пользуются отстающие. Для аль-Хайтама эти невежественные рассуждения ничего не значат. Даже если бы он и разбирался в людях, он не стал бы тратить своё время на такие пустяки. Правила определяют границы и служат для установления ограничений. Однако их не следует оценивать только по количеству людей, которых они ограничивают. Поэтому аль-Хайтам придумал свой собственный свод правил, с помощью которого он воспринимает всё окружающее и бросает вызов миру. Это нерушимая основа его философии. Чтобы поддерживать установленные им правила, аль-Хайтам действует по собственному разумению и избавляется от вредоносных вещей. Истину можно распознать только с помощью объективного суждения. Признавая различия между людьми и признавая разный уровень возможностей и умственных способностей, человек сразу же находит ответ: суждения других людей несущественны, но оставлять суждения в их руках равносильно тому, чтобы снимать с себя всю ответственность за собственные решения. «Не такой, как все» не должно быть просто ярлыком, навешанным другими, а талантливые люди должны понять, что их отличие - это дар. Другими словами, только когда талантливый человек осознаёт, что он не такой, как все, и что он вне всякого сомнения гений, он может по-настоящему понять ценность своих способностей. Что касается слабаков, которые ослеплены мировоззрением большинства, то они просто ещё не нашли себя.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Чтобы вести спокойную и комфортную жизнь, человеку необходимо выполнить несколько условий: гармоничное сочетание личных качеств и логики, соответствующие боевые навыки, неторопливая работа и уютный дом в непосредственной близости от места работы. Аль-Хайтам проверил все вышеперечисленные пункты. Он должен признать, что никакое другое место не подходит ему больше, чем страна мудрости, где социальные ресурсы связаны с академическими возможностями человека. Его дом, расположенный рядом с Академией, является одним из академических ресурсов, которые он приобрёл благодаря выдающемуся проекту. Говоря о доме, нельзя не упомянуть о его исследованиях студенческих лет. Если однокурсники по-прежнему помнят его, они должны знать, что он предпочитает не становиться частью группы. Что касается единственного совместного исследовательского проекта, в котором он участвовал, то, несмотря на конечный успех, он закончился ссорой и разбитой дружбой. Мало кто знает о роли аль-Хайтама в этой истории, но они могут быть знакомы с другим главным героем - архитектором Кавехом из Кшахревара. Не многие знают об этом академическом инциденте. На самом деле, самая распространённая ситуация в Академии - это когда два гения ссорятся из-за разницы в философских взглядах. Но даже если их сотрудничество развалилось, никто из них не будет отрицать исключительную гениальность другого. Что касается их научных изысканий, Академия в соответствии с правилами передала соответствующие активы исследователям. Хотя они не продолжили исследование после окончания сотрудничества, огромный успех на ранней стадии до сих пор служит убедительным доказательством научных способностей аль-Хайтама. Позже Академия использовала этот проект, который забыли отозвать, в качестве эталона при распределении жилищных ресурсов, и поэтому аль-Хайтам получил очень достойный дом, приличествующий исследованию такого уровня. Что касается другого участника проекта, Кавех никогда не обращался к аль-Хайтаму по поводу этих активов. Лишь позже он попросил кого-то сообщить аль-Хайтаму и Академии, что ему не нужен дом, и поэтому он не будет использовать это имущество. Прошло немного времени, прежде чем они встретились снова, и Кавех к тому времени разорился. По словам аль-Хайтама, его бывший друг обладает качествами личности и идеалами, которые не соответствуют его способностям. Они расходятся во многих вопросах и до сих пор не могут прийти к единому мнению. Разрешив Кавеху остаться в этом доме, аль-Хайтам получил интересную тему для исследования. С юридической и социальной точки зрения, поскольку Кавех утратил право на свою часть этого дома, он должен платить за аренду всё время своего пребывания. Однако арендная плата в какой-то степени отрицает его вклад в исследование, что противоречит академическому духу. Рассуждения на эту тему интригуют, но аль-Хайтам не заинтересован в ответе. Он приютил своего разорившегося бывшего коллегу, взимает с него арендную плату, которая, как он считает, принадлежит ему по праву, и поручает коллеге некоторые домашние дела. Он прекрасно знает о недовольстве Кавеха, но это не имеет для него значения. Такой же безучастный учёный, полярно противоположный ему самому, служит аль-Хайтаму зеркалом. Мировоззрение человека ограничено, но его можно усовершенствовать с помощью другого гения. Это прекрасная возможность для аль-Хайтама понаблюдать за другими аспектами этого мира и таким образом лучше понять то, что иначе осталось бы непостижимым.",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Нация мудрости ставит Академию и знания превыше всего. Учёный, признанный другими членами Академии, обычно имеет более высокий социальный статус. Аль-Хайтам родился в такой семье признанных учёных. Его родители погибли очень рано в результате несчастного случая, и его воспитывала бабушка, учёный Кшахревара. Аль-Хайтам мало что помнит о своих родителях. От бабушки он узнал, что они оба работали в Академии. Его отец был наставником в Хараватате, а мать - известным учёным в Вахумане. Аль-Хайтам унаследовал интеллект своих родителей. Он всегда был самым умным среди сверстников и начал читать мудрёные научные журналы примерно в возрасте семи лет. Заметив выдающиеся способности внука, бабушка посоветовала ему пораньше пойти в школу. Однако хватило всего полдня в Академии, чтобы маленький аль-Хайтам заскучал. Он сказал бабушке, что все, кого он там встретил, скучные, и что он предпочитает читать в одиночестве, чем слушать их бессмысленные лекции. Бабушка увидела в аль-Хайтаме талант и индивидуальность его родителей и согласилась перевести его на домашнее обучение, чтобы он занимался самообразованием. Для аль-Хайтама «быть самоучкой» означает читать, разбирать, упорядочивать и подвергать сомнению. По причине своего происхождения ему повезло познакомиться с бумажными книгами. Интересно, что ему больше нравится читать книги, которые собирала его бабушка, чем напрямую получать знания из Акаши. По сравнению с Акашей книги непреклонны и строги, и нет никакой гарантии, что они не содержат ошибок. Пользоваться таким носителем знаний - значит играть с потенциальной дезинформацией. Большинство жителей Сумеру ненавидят книги, но аль-Хайтам одержим ими. Благодаря чтению он приобрёл способность учиться, анализировать и исправлять, и, в конце концов, он научился задавать вопросы. Если грубый и примитивный метод чтения когда-либо и был бедой, то это беда, которую аль-Хайтам высоко ценит. Бабушка аль-Хайтама сказала: «Ты и твой отец оба любите читать. Я не уверена, что вам обоим досталась излишняя доля мудрости, но помни, что быть другим - это дар». Воспринимать знания, стремиться к ним, доверять им, но также никогда не забывать подвергать их сомнению. Возможно, это необходимые условия для того, чтобы не быть легко ведомым капсулами знаний и другими удобными носителями информации. И только тот, кто соответствует этим предпосылкам, сможет случайно прочитать руководство Акаши, сокрытое в Доме даэны. Как говорила бабушка аль-Хайтама, книги содержат бесполезную информацию, и иногда в большом количестве. Но живой ум просеет её. Если прочитанная книга останется в памяти, то однажды она пригодится. После кончины бабушки аль-Хайтам самостоятельно распорядился похоронами и унаследовал её имущество и небольшую библиотеку. Перед смертью она успела передать ему напутствие: «Ты слишком умён, а почти все умные люди склонны действовать самостоятельно. Ты незаурядный и обладаешь более широким кругозором, чем обычные люди. Это не плохо, но ты должен быть осторожен и всегда сохранять ясность ума. Суетные поиски ничего не дают, ты должен выбирать свой путь с величайшей мудростью». Аль-Хайтам подал заявление в Академию и был сразу же принят. Он получил высокие баллы на вступительном экзамене в Хараватат. Ему сообщили, что его бабушка также ходатайствовала о том, чтобы он мог посещать занятия в других даршанах. Следуя совету покойной бабушки, он всегда сохранял сдержанность и ясность ума и принимал решения самостоятельно. Спустя годы, когда аль-Хайтам переехал в новый дом, он перевёз туда все книги. Разбирая их, он бегло пролистал несколько книг, которые давно прочитал. Журналы с добрыми пожеланиями, написанными на титульных листах, принадлежали его матери, а те, в которые были вставлены справочные материалы и заметки на полях, - отцу. Поверх них лежала толстая книга в изящной обложке изумрудного цвета. На титульном листе его бабушка написала: «Пусть моё дитя аль-Хайтам проживёт мирную жизнь».",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Поясная сумка исполнителя",
-                "Content": "Прочная, износостойкая зелёная поясная сумка. Возможно, потому что её цвет идеально гармонирует с цветовой гаммой костюма аль-Хайтама, люди часто принимают её за широкий пояс. В сумке всего несколько вещей:  ключи, книга, которую читает аль-Хайтам, и портативный музыкальный плеер в комплекте с наушниками. Аль-Хайтам сделал плеер, когда только стал секретарём. Наушники подключены к устройству с помощью проводов того же цвета. Иногда он использует устройство для прослушивания музыки, а иногда - для защиты от шума.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "«Ценность языка не ограничивается словами. Единый язык помогает контролировать мысли. Язык - это нижняя граница, правила, оружие и насилие. Сделав наш язык уникальным, мы можем открыть особый путь к относительному совершенству мыслей. Управление мыслями может показаться бессмысленным для одних, но для других оно имеет очень важное значение. Стремление людей к различиям порождает различные языки и средства общения. При разных обстоятельствах язык управляет людьми». Аль-Хайтам пролистал эти страницы, дочитав книгу до конца. Прежде чем перевернуть последнюю страницу, он заметил, что под книгой светится что-то замысловатое. Конечно, он знал, что это такое, - Глаз Бога, доказательство силы человека. Однако для него этот предмет не имел столь большого значения. Верующий воспринял бы этот божественный предмет как нечто возвышенное, но для него это не более чем полезный инструмент. Когда аль-Хайтам получил Глаз Бога, он был в исследовательской поездке. Он не стал слишком задумываться над этим. Ведь Глаз Бога теперь принадлежал ему, и он мог проверить его в любое время. Как и приобретённые знания, то, что он получил, всегда останется в его распоряжении.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Я аль-Хайтам, секретарь Академии. Если хотите ознакомиться с архивом, пожалуйста, подайте заявку по установленной форме. Не заполнили заявку? Ничего страшного. Приходите в другой раз. С приёмными часами можете ознакомиться возле кабинета.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Работа",
-                "Content": "У секретаря простая работа, поэтому я и выбрал эту должность.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Чтение",
-                "Content": "Одних лишь книг недостаточно для развития интеллекта. Учёные Академии - яркий тому пример.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Размышления",
-                "Content": "Хм, в последнее время плохо заполненных заявок стало многовато. Думаю, мне придётся их все отклонить.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Нет ничего хуже, чем выходить из дома в дождь.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "Это просто природное явление, так что бояться нечего... если, конечно, вы не стоите под деревом.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Холодает? А по мне, так неплохо.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Отличная погода, чтобы ничего не делать.",
-                "Tips": []
-            },
-            {
-                "Title": "В пустыне...",
-                "Content": "Проклятье, полные сапоги песка.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Рановато для меня, позволь мне сначала выпить чашку кофе.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Если дел нет, я просто надеваю звуконепроницаемые наушники и дремлю.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Теперь у меня наконец будет немного времени для себя. До свидания.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Надеюсь, мой сосед по комнате не будет корпеть всю ночь над очередным проектом... Я бы предпочёл, чтобы его вообще не было дома. Не имею ни малейшего желания надевать наушники на время сна.",
-                "Tips": []
-            },
-            {
-                "Title": "Об аль-Хайтаме: Факты",
-                "Content": "Не люблю расцвечивать слова пустой риторикой, я предпочитаю говорить о фактах.",
-                "Tips": []
-            },
-            {
-                "Title": "Об аль-Хайтаме: Слухи",
-                "Content": "Что? Тебя беспокоят слухи обо мне? Тревожиться не о чем. Мне всё равно, веришь ты в них или нет. Главное, чтобы из-за этого лишних проблем не возникало.",
+                "Title": "Character Story 3",
+                "Content": "Alhaitham seldom discusses personalities or dispositions with others. He believes that the prevalent theories about them are wrong. Suppose someone insists that one's character has nothing to do with their abilities and opinions, the person with such a view will find themselves unable to judge any aspect of another person. A smart person will often hold different attitudes towards a foolish person and another smart person, and the foolish often think differently when facing success and failure. People's views on Alhaitham are proof of this point — given his superb talents and egocentric personality, no one wants to get too close to him, but still, they see him as an outstanding scholar.<br>This is exactly the public image Alhaitham desires. Many scholars are rigid and inflexible, but Alhaitham is not one of them. As a matter of fact, his occasional sarcasm in part reflects his philosophy. Society (or the collective) relies on rules to regulate individuals, and language is one of these regulative tools. Turning language against its original design serves to challenge unreasonable rules, and one can thus stay out of trouble.<br>The word \"talented\" is abused within the Akademiya, and so are \"born differently,\" \"touched by the archon,\" and such... In Sumeru, one's talents are a trial. Outstanding talent is not necessarily seen as a perfect gift, but it also divides people. For instance, to compliment someone with unimaginable achievements, ordinary folk often call them a \"genius,\" or \"superhuman,\" or a \"prodigy\"... But upon reflection, one will soon notice another layer of meaning that even the speakers themselves have not realized: That the talented and the ordinary are categorically different.<br>If someone is capable of things that others aren't, they must have been endowed with some special abilities and gifts. Excessive compliments for and wild imagination regarding outstanding people only serve to alienate them. \"They are successful because they are different\" — such is the typical excuse favored by underachievers. These ignorant notions mean nothing to Alhaitham. Though he does know his way around people, he will not waste his time on such trivial matters.<br>Rules define borders and set limits. Yet these rules should not be judged solely on the number of people they limit. Therefore, Alhaitham has come up with his own set of rules with which he perceives everything and challenges the world. It is the crystallization of his philosophy. To maintain these rules of his own fashioning, Alhaitham acts on his own will and deals with anything that appears harmful in his eyes.<br>Only with objective judgment can one see the truth. By acknowledging the differences between individuals and recognizing differing levels of capabilities and mental capacities, one will discover the answer right away: Judgment from others is inconsequential, but to leave the right of judgment in others' hands is equal to denying oneself. To be \"different\" should not simply be a label given to you by others. Rather, the talented should have long understood that their uniqueness is also a gift.<br>To put it another way, when a talented person truly understands that they are different and that they are indisputably ingenious, only then can they truly understand the value of their abilities. And as for cowards who remain blinded by perspectives advocated by the great majority, they have not yet found their true selves.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О нас: Приветствие",
-                "Content": "Не обижайся, если я не отвечу на твоё приветствие на улице. Просто я ношу звуконепроницаемые наушники, вот и всё.",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "To live a peaceful and comfortable life, one must meet a few requirements first: Congruous personality and logic, adequate fighting prowess, a slow-paced job, and a cushy house in the vicinity of one's office.<br>Alhaitham has checked all the boxes above. He would never deny that no place suits him better than the Nation of Wisdom, where social capital is linked to one's academic abilities.<br>His current house, which is located near the Akademiya, is one of the academic resources that he gained through promising research projects. This house's story dates back to Alhaitham's student years. If his classmates still remember him, they will recall that he was not one to mingle with the crowd. As a result, he has only participated in one joint research project. Despite its eventual success, the project resulted in a huge quarrel and a parting of ways. Little do people know about Alhaitham's part in this story, though they might be acquainted with the other protagonist: The Kshahrewar architect Kaveh.<br>This academic incident is not very widely-known — and in truth, the tale of two geniuses falling out due to differing perspectives is an all-too-familiar one in the Akademiya. But even though their collaboration did fall through, neither of them will deny the other party's exceptional brilliance. As for their research, the Akademiya would later transfer the relevant assets to the researchers involved as per regulation.<br>Although the two did not continue that research, its great success in the early stage still serves as compelling proof of Alhaitham's academic ability. Later, the Akademiya even used this project, which they had forgotten to cancel, as a reference for allocating housing resources, and as such, Alhaitham was given a very decent house befitting his participation in this ingenious project. But the other contributor, Kaveh, had never approached Alhaitham regarding that allocation. It wasn't until later that Kaveh had someone inform Alhaitham and the Akademiya that he was not in want of a house and thus had no use of this property.<br>When next they met, Kaveh had gone bankrupt. According to Alhaitham, this former friend of his possesses a personality and values that are not congruous with his abilities. The two differ on too many things and cannot reach a consensus even today.<br>Allowing Kaveh to stay in this house provides Alhaitham with an interesting research topic: Legally and socially speaking, since Kaveh has previously forfeited the right to his half of this house, he should pay the landlord during his stay. However, paying rent would, to some extent, deny his contribution to the research, which contradicts the academic spirit.<br>An intriguing matter to consider, but Alhaitham has no interest in the answer. Thus, he has taken his broke former colleague in, collects rent as the rightful landlord, and gives his colleague some household chores. He is well aware of the dissatisfaction Kaveh might have, but it matters not to him. As far as Alhaitham is concerned, Kaveh is a familiar face, similarly lacks familial attachments, and is the polar opposite of himself as a scholar — that is to say, an excellent mirror. Human vision is limited, but it can be perfected through the presence of another genius. Taking this opportunity, Alhaitham will be able to observe other aspects of this world and thus understand more things that may have otherwise been unfathomable.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "О нас: Взаимопомощь",
-                "Content": "Похоже, у тебя достаточно сил, чтобы позаботиться о себе и даже присмотреть за своей маленькой спутницей. Так что не думаю, что мне есть что тебе предложить - по-моему, ты в моей помощи не нуждаешься.",
+                "Title": "Character Story 5",
+                "Content": "The Nation of Wisdom places academics and knowledge above everything else. As such, a scholar acknowledged by others within the Akademiya usually possesses a higher social status. Alhaitham was born to just such a family of well-received scholars. His parents died very early in an accident, and he was raised by his grandmother, a Kshahrewar scholar.<br>Alhaitham doesn't have many recollections of his parents. He learned from his grandmother that they were both employed by the Akademiya, with his father being a mentor in Haravatat and his mother, a renowned scholar in Vahumana.<br>Alhaitham has inherited his parents' intelligence, and he was always the sharp kid amongst his peers, so much so that he started reading abstruse academic journals at around the age of seven. Having noticed his exceptional talents, Alhaitham's grandmother suggested that he attend school early. However, it only took half a day in the Akademiya for little Alhaitham to report this back to his grandmother: Everyone he met there was boring and he preferred reading alone to listening to their meaningless courses. Alhaitham's grandmother saw his parents' talents and personalities in him, and agreed to let him stay home to be self-taught.<br>To Alhaitham, \"to be self-taught\" means to read, break down, reorganize, and question. Due to his family background, he was lucky to be exposed to books made of paper. Interestingly enough, he takes more pleasure in reading his grandmother's hard-copy collections than obtaining knowledge from the Akasha directly.<br>As opposed to the Akasha, books are inflexible and rigid, and there is no guarantee that their contents are error-free either. To use such a medium of knowledge is to dance with potential misinformation. The majority of people in Sumeru hate this, but Alhaitham derives great enjoyment from it. It was from reading that he acquired the ability to learn, analyze, and even rectify, and ultimately, he has learned to question. If the rustic and primitive method known as reading is ever any trouble, it is trouble that Alhaitham appreciates.<br>Alhaitham's grandmother told him: \"You and your father both like reading. Now, I can't say if the two of you have been given too much share of wisdom or not, but always remember that being different is a gift.\"<br>Knowledge is to be recognized, pursued, and trusted, but one should never forget to question it. Perhaps only those who come to such an understanding will not be easily moved by Canned Knowledge and other convenient knowledge media. And only someone who had already met these prerequisites would have casually read the Akasha manual sealed deep within the House of Daena.<br>As Alhaitham's grandmother had said, books contain useless information, and sometimes in large amounts, but his sharp mind will sift through them — and if a book he has read lingers in his memory, it will come in handy one day.<br>After his grandmother's passing, Alhaitham managed her funeral on his own, inheriting her properties and her small library. Before she passed away, Alhaitham's grandmother gave him this earnest blessing: \"You are such a smart child. Many such people have large egos and a propensity to act on their own. You are outstanding and possess a broader horizon than ordinary people. This is not a bad thing, but you must take care to have a clearer mind than others. You must understand that vain pursuits are but dust, and that you must discern your path with the greatest of wisdom.\"<br>Later, Alhaitham applied for the Akademiya and was immediately admitted, scoring high marks in the Haravatat entrance exam. He was informed that his grandmother had also applied for him to be able to attend classes in other Darshans. Following his late grandmother's advice, Alhaitham has always kept a low profile and a clear mind, and always makes decisions for himself.<br>Years later, when Alhaitham moved into his new house, he brought all those books over. While sorting through them, he flipped through a few that he had read long ago. The journals that had well-wishes written on their title pages were from his mother's collection, and the ones with reference materials inserted between pages and notes on the margins had once belonged to his father. On top of them, there was a thick book with an exquisite, emerald-colored cover. On the title page, his grandmother had written thus: May my child Alhaitham lead a peaceful life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Глаз Бога...",
-                "Content": "Честно говоря, этот Дендро Глаз Бога не слишком помогает мне в исследованиях. Но не буду отрицать, в физических столкновениях сила элементов бывает как нельзя кстати, так что какая-то польза от него есть.",
+                "Title": "The Doer's Belt Pouch",
+                "Content": "A sturdy and durable green belt pouch.<br>People often mistake it for a wide belt, an impression perhaps reinforced by its color being in perfect harmony with Alhaitham's outfit.<br>There are only a few things in this pouch: Keys, some recent read of Alhaitham's, and a portable music player that goes with his headphones.<br>Alhaitham personally made the music player when he first became the scribe, and it is connected to the headphones via cables of the same color. He sometimes uses the gadget to play music, and other times, to block noise.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Давай поделимся...",
-                "Content": "У истины нет хозяина. Человечество - не средство для получения знаний, а знания - не главная цель человечества.",
+                "Title": "Vision",
+                "Content": "\"The value of language is not limited to words. A unified language helps to govern thoughts. Language is the bottom line, rules, weapons, and violence. By making our language unique, we can open up a special path to the relative completion of minds.<br>Governing thoughts may appear meaningless to some, but to others, it has a very significant meaning. Individuals' pursuit of uniqueness gives rise to various languages and media. People are controlled by language under many circumstances.\"<br>As Alhaitham flipped through these pages, reaching the end of the book and its back cover, he realized that an intricate ornament had been underneath the tome this whole time.<br>Of course, he knew what it was — a Vision, the proof of one's power. However, this item did not mean much to him.<br>A believer might have perceived this divine item to be a thing most lofty, but to him, it was no more than a useful tool.<br>Alhaitham was out on a research trip when he was given the Vision.<br>He didn't plan to dwell too much on it. It belonged to him, after all, so what difference would it make if he checked on it tomorrow, as opposed to today?<br>And just like the knowledge he has acquired, what he has obtained shall always remain in his possession.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I'm Alhaitham, the Akademiya's scribe. If you wish to access an archived file, please submit an application according to the prescribed format.<br>Oh, your form isn't ready? Not to worry. You can come again on the next working day. My work hours are posted outside the office.",
                 "Tips": []
             },
             {
-                "Title": "Интересные вещи...",
-                "Content": "Многое в мире может привлечь наше внимание, но не стоит слишком доверяться глазам. Если бы истина лежала на поверхности, то и думать бы не пришлось, не так ли?",
+                "Title": "Chat: Work",
+                "Content": "The scribe's work is simple, which is exactly why I took the position.",
                 "Tips": []
             },
             {
-                "Title": "О малой властительнице Кусанали...",
-                "Content": "Богов не стоит отвергать, но и чрезмерное почитание ни к чему. Божествам нужны последователи, и в то же время они лишь часть иерархии живых существ. Поэтому я не горжусь тем, что помог спасти Архонта. Надеюсь, малая властительница Кусанали на меня за это не в обиде.",
+                "Title": "Chat: Reading",
+                "Content": "Book learning alone is not enough to cultivate intelligence. All those scholars in the Akademiya are prime examples.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Thinking",
+                "Content": "Hmm, there have been many poorly written applications lately. I guess I'll just have to reject them all.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Going out on a rainy day is the worst.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "It's just a natural phenomenon, so there's nothing to be afraid of... unless you're beneath a tree.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "It's getting cold, you say? I feel fine.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "This weather is perfect for doing nothing at all.",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "Curses, there's sand in my shoes.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "It's a little early for me... Let me get a cup of coffee first.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "If there's nothing to do, then I'll just put on my soundproof earpieces and nap for a while.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "I'll be taking some time for myself now. Goodbye.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "I hope my roommate won't be hammering away on another one of his projects in the dead of night... Actually, I'd prefer if he wasn't home at all. I really don't want to wear my soundproof earpieces to bed.",
+                "Tips": []
+            },
+            {
+                "Title": "About Alhaitham: Facts",
+                "Content": "Rather than lacing my words with rhetoric, I prefer speaking factually.",
+                "Tips": []
+            },
+            {
+                "Title": "About Alhaitham: Rumors",
+                "Content": "Oh? You're concerned about all the rumors you've heard about me?<br>Don't bother, because I don't care whether you believe those rumors. Just don't throw extra trouble my way, and we'll be fine.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Greetings",
+                "Content": "Don't be offended if you try to greet me on the street and I don't respond. It's simply because I'm wearing my soundproof earpieces, that's all.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Helping Each Other",
+                "Content": "It seems you're perfectly capable of taking care of yourself, so much so that you even look after that little companion of yours. I don't have any suggestions to offer you, and frankly, you probably don't need my help.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "To be completely honest, this Dendro Vision isn't of much help to my research... However, there's no denying the effectiveness of elemental powers when settling a physical dispute, so it still proves useful at times.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Truth serves no master. Humankind is not a vehicle for knowledge, nor is knowledge the aim of humankind.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "There are many things in this world that may catch our eye, but don't always believe what you see. If what we see in the world were all there was to it, then there'd be no need to think, would there?",
+                "Tips": []
+            },
+            {
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "One should neither dismiss nor overly revere the divine. Gods require followers, and they are also part of a biological hierarchy. That's why I don't take any pride in the fact that I helped rescue a god. I hope Lesser Lord Kusanali doesn't take offense.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Кавехе: Излишняя чувствительность...",
-                "Content": "Кавех слишком трепетно относится ко всему и ко всем на своём пути и вечно суетится по пустякам. Возможно, это из-за того, что он очень раним.",
+                "Title": "About Kaveh: Overly Sensitive",
+                "Content": "Kaveh tends to be overly sensitive about everyone and everything he crosses paths with, and he's constantly making a fuss about nothing. Maybe it's because he's too emotionally fragile...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Кавехе: Жертва обмана...",
-                "Content": "Как-то на улице продавали со стенда брелоки ручной работы, уверяя, что прибыль от продажи пойдёт на бесплатную еду для детей из бедных семей. Кавех купил не меньше дюжины. И это в Сумеру, где даже лечение для всех бесплатно... Что тут скажешь?",
+                "Title": "About Kaveh: Getting Duped",
+                "Content": "Someone set up a stand on the street saying that for each handmade keychain they sold, a child in poverty would be given a meal. Kaveh bought at least a dozen.<br>...This is Sumeru, where even healthcare is free. I needn't say more.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Тигнари...",
-                "Content": "Многие, наверно, считают, что у него дурной нрав, но не думаю, что они объективны. Когда Кавех построил дом прямо в зоне Увядания и устроил там ту ещё неразбериху, Лесному дозору это добавило немало хлопот. Но лесной страж не держал зла на Кавеха. Он даже пригласил его к себе домой поужинать. Хм, может, благодаря таким добрым людям и выживают подобные Кавеху.",
+                "Title": "About Tighnari",
+                "Content": "Apparently, a lot of people think he has a bad temperament, but I don't think they're giving him a fair chance. When Kaveh built a house right over a Withering Zone and created a huge mess, it ended up being a real headache for the Forest Rangers. Even so, this Forest Ranger didn't hold it against Kaveh. He even invited Kaveh to his house for a meal. Hmm, maybe it's good people like him who allow people like Kaveh to survive.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Дори...",
-                "Content": "Она хитроумна и бдительна. Умеет брать власть над жизнью в свои руки и воплощать мечты в реальность. Я не оправдываю её действия, но, хоть мы и на разных сторонах, ценю её отношение к жизни.",
+                "Title": "About Dori",
+                "Content": "She's sharp and always keeps an eye out for herself. She knows how to take life by the reins and make her dreams a reality. I'm not condoning her actions, but just because we stand on different sides doesn't mean that I can't appreciate her attitude towards life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Сайно...",
-                "Content": "Дело с коллективным сознанием, конечно, прибавило матрам работы, но моя совесть чиста, я к произошедшему отношения не имею. Уверен, что Сайно тоже это понимает, потому и не обращался ко мне по этому поводу.",
+                "Title": "About Cyno",
+                "Content": "The hivemind case certainly added to the matra's workload, but my conscience is clear. The root cause of what ultimately transpired actually has nothing to do with me at all. I'm sure Cyno appreciates that, as he hasn't once approached me about the incident.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Illusions of the Mob\""
                 ]
             },
             {
-                "Title": "О Нилу...",
-                "Content": "Достоинства и недостатки артиста у всех на виду. Нилу умеет играть на своих сильных сторонах и благодаря этому живёт простой и счастливой жизнью.",
+                "Title": "About Nilou",
+                "Content": "The strengths and weaknesses of a performing artist are quite clear. Nilou knows how to play to her strengths, which enables her to live a happy and simple life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Дэхье...",
-                "Content": "У неё столько способностей, жаль, что она попусту растрачивает их среди Пустынников. Если бы только она приняла моё предложение поступить на службу в Академию... С такой помощницей наша работа была бы куда легче. Но спокойная жизнь ей не по нраву, могу это понять. Эх, очень жаль.",
+                "Title": "About Dehya",
+                "Content": "It's a waste for such a capable person to remain among the Eremites. If only she'd consider my suggestion to join the Akademiya... Our work would become a lot easier with someone like her around, but a predictable life isn't exactly her cup of tea — I can understand that. *sigh* What a pity.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Узнать больше об аль-Хайтаме I",
-                "Content": "По большей части люди избегают общения со мной. Может, боятся или думают, что со мной трудно поладить. Меня это полностью устраивает.",
+                "Title": "More About Alhaitham: I",
+                "Content": "Most people are wary of interacting with me. Perhaps they're afraid, or maybe they think I'm difficult to get along with. I hope to keep things this way.",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше об аль-Хайтаме II",
-                "Content": "Общение с другими людьми никогда меня особо не интересовало, и, как видишь, жизнь моя куда комфортнее, чем у многих. Я бы сказал, что это в достаточной мере доказывает: социальные взаимодействия не входят в число жизненно необходимых вещей.",
+                "Title": "More About Alhaitham: II",
+                "Content": "I've never been interested in social interactions, and as you can see, my life is more comfortable than most. I'd say this is proof enough that being social is not one of life's necessities.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше об аль-Хайтаме III",
-                "Content": "Каждый должен во что-то верить и не терять на этот счёт ясности с начала и до конца. В противном случае слишком легко сбиться с пути при столкновении с неожиданностями.",
+                "Title": "More About Alhaitham: III",
+                "Content": "Every person should have something that they believe in and hold on to from beginning to end. Otherwise, it's easy to succumb to the vicissitudes of life and find yourself being led astray.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше об аль-Хайтаме IV",
-                "Content": "Стоит порядку нарушиться, и последствия распространяются как лесной пожар. Я бы этого не хотел, ведь это нарушит мирное течение моей жизни.",
+                "Title": "More About Alhaitham: IV",
+                "Content": "Once order is disrupted, the consequences spread like wildfire. I'd like to avoid such a scenario, so I can keep my life intact and uninterrupted.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше об аль-Хайтаме V",
-                "Content": "После работы я иногда захожу в таверну пропустить стаканчик. Тебе не это хотелось узнать? Хм, а мне казалось, что информация о том, как я провожу свободное время, куда более личная, чем мои мысли и мнения. Их-то и на доске объявлений любой прочитать может.",
+                "Title": "More About Alhaitham: V",
+                "Content": "I'll occasionally go to the tavern for a drink after work.<br>That's not what you needed to know about? Huh, I was under the impression that sharing what you do in your free time is more personal than telling someone your thoughts or opinions. After all, you can get those from anybody on the Message Board.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби аль-Хайтама...",
-                "Content": "Мне нравится читать заумные книги и любоваться тем, как окружающие недоумённо чешут в затылке. Шучу. Чужие страдания мне не в радость. Да и редко какая книга кажется мне заумной.",
+                "Title": "Alhaitham's Hobbies",
+                "Content": "I like reading difficult and abstruse books, and seeing others scratch their heads in confusion.<br>I'm only joking. I don't delight in others' misery, and rarely do I encounter a book that's difficult for me.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство аль-Хайтама...",
-                "Content": "По моим наблюдениям, многие люди сами создают себе неприятности. В жизни и так хватает трудностей, не стоит самим их себе устраивать.",
+                "Title": "Alhaitham's Troubles",
+                "Content": "Based on my observations, many people inflict trouble upon themselves. Life already has enough hardships — no need to add to them.",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Вкус важнее внешней красоты, иначе приоритеты расставлены неверно. Думаю, это довольно легко понять.",
+                "Title": "Favorite Food",
+                "Content": "Taste supersedes presentation, else you risk overcomplicating the purpose of food. I think this is simple enough to understand.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "За супом читать неудобно.",
+                "Title": "Least Favorite Food",
+                "Content": "It's difficult to eat soup-like dishes while reading.",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Мм, я вижу, ты разбираешься в приправах.",
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm, I can taste your mastery of the seasonings.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Очень в духе времени, неплохо.",
+                "Title": "Receiving a Gift: II",
+                "Content": "Hmm, a contemporary flavor. Not bad.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Давай не будем есть это здесь. Не возражаешь, если я... заберу домой?",
+                "Title": "Receiving a Gift: III",
+                "Content": "Let's not eat here. Mind if I... take it home?",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днём рождения. Мне всегда казалось, что люди придают этому празднику слишком большое значение. Не лучше ли обратить этот пыл на то, чтобы сделать свои будни ярче и счастливее? Но, похоже, у тебя с этим всё в порядке. Я не знал, что подарить, поэтому создал для тебя личный канал подачи заявок.",
+                "Title": "Birthday",
+                "Content": "Happy birthday. I've always thought people are a little too enthusiastic about celebrating the day they were born. Wouldn't it be better to apply all that enthusiasm towards their daily lives and improve their standards of living? But you seem to have done well for yourself. I didn't know what kind of gift to get, so I'll just set up a special application channel, reserved for your submissions alone.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Спасибо.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Thank you.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "А, так это не один раз действует.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Ah, so it wasn't a one-time-only thing.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Кажется, ты радуешься моим успехам больше меня.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I think you're more excited than me about this progress.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Нельзя дать учёным лентяям из Академии проведать о моих успехах. Если узнают, непременно добавят мне хлопот. Я, конечно, откажусь от всех их предложений, но на общение по этому поводу придётся потратить немало моего времени.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "We mustn't let those lazy Akademiya scholars know about the progress I'm making. If they catch wind of this, they'll stop at nothing to make my life even more of a hassle. I'll reject anything they send my way, of course, but the communication required to do so is a huge waste of my time.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Получи.",
+                "Title": "Elemental Skill: I",
+                "Content": "Here you are.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Вспышка.",
+                "Title": "Elemental Skill: II",
+                "Content": "Flicker.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Хм.",
+                "Title": "Elemental Skill: III",
+                "Content": "Hmph.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Рассеивание.",
+                "Title": "Elemental Burst: I",
+                "Content": "Scatter.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Преломление.",
+                "Title": "Elemental Burst: II",
+                "Content": "Diffract.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Процесс исключения.",
+                "Title": "Elemental Burst: III",
+                "Content": "A process of elimination.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Возьми себе.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Here you go.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Поторопись, пока это не унёс кто-нибудь ещё.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Don't let any of it roll away now.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Ох...",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Huh.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Вот докука.",
+                "Title": "Low HP: I",
+                "Content": "What a drag.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Планы изменились.",
+                "Title": "Low HP: II",
+                "Content": "The plan's changed.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Мне нужно больше времени.",
+                "Title": "Low HP: III",
+                "Content": "I need more time.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Позволь-ка я этим займусь.",
+                "Title": "Ally at Low HP: I",
+                "Content": "Allow me.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Неудивительно.",
+                "Title": "Ally at Low HP: II",
+                "Content": "As expected.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Этого... я не предвидел...",
+                "Title": "Fallen: I",
+                "Content": "I didn't... foresee this...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Я... ошибся...",
+                "Title": "Fallen: II",
+                "Content": "I... miscalculated...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Серьёзный просчёт...",
+                "Title": "Fallen: III",
+                "Content": "A grave... oversight...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "О, какая дерзость.",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Tch, how bold.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Хм... Ладно.",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Well now...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Да?",
+                "Title": "Joining Party: I",
+                "Content": "Yes?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Перейдём к делу.",
+                "Title": "Joining Party: II",
+                "Content": "Let's get down to business.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Сколько именно времени на это потребуется?",
+                "Title": "Joining Party: III",
+                "Content": "How long will this require, exactly?",
                 "Tips": []
             }
         ]
@@ -446,8 +446,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Приверженец логики",
-                "Desc": "Наряд аль-Хайтама. «Секретаря не следует отвлекать по пустякам. Зачем, думаешь, он носит наушники?» - со знанием дела сказал сотрудник Храма Молчания.",
+                "Name": "The Rational",
+                "Desc": "Alhaitham's outfit. \"Don't bother the Scribe with trivialities... What do you think those soundproofers of his are for, anyway?\"<br>So observed an experienced staff member at the Temple of Silence.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -455,9 +455,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108486,
             "JD": 108482,
-            "Name": "<b>В идеале</b>",
-            "Eff": "Восстанавливает выбранному персонажу 40% от макс. HP + 2350 HP.",
-            "Desc": "Особое блюдо аль-Хайтама. Блюдо из овощей и мяса, приготовленное на специальной сковороде с узором. Рецепт был усовершенствован, что сделало его вкус совсем непохожим на оригинальное кушанье. Надпись на нём означает «размышление». По словам автора: «В идеале каждый должен быть способен к размышлению, но на практике это кажется невозможным».",
+            "Name": "<b></b>",
+            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
+            "Desc": "Alhaitham's specialty. A dish created through the fusion of vegetables and meat prepared in a patterned frying pan. Improvements were made to the recipe, making it taste quite different from the original dish. The words on the food mean \"contemplation.\" In the words of the creator: \"Ideally, everyone should be capable of contemplation, but practically, it doesn't seem very possible.\"",
             "Recipe": {
                 "100061": 2,
                 "100015": 2,
@@ -466,8 +466,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Прозрение</b>",
-            "Desc": "Именная карта.<br>«Единственное, чего должны придерживаться исследователи, - это дискуссии и диалектика. Только подвергая всё и вся сомнению, можно избежать предрассудков».",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"The only things researchers should abide by are debates and dialectics. Only by questioning everything at all times can one avoid falling into prejudice.\"",
             "Pic": "UI_NameCardPic_Alhatham_P"
         }
     }

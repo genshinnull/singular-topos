@@ -452,9 +452,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108673,
             "JD": 108672,
-            "Name": "<b>영양 밸런스 식단</b>",
-            "Eff": "선택한 캐릭터 HP 최대치의 34%를 즉시 회복하고 30초 동안 5초마다 HP를 980pt씩 회복한다KR0Q",
-            "Desc": "시그윈의 특제 요리, 「서둘러 먹지 않으면 수플레가 꺼져버리고 말 거예요.」 그녀의 사려 깊은 말과 사뭇 진지한 눈빛에 엉겁결에 칼과 포크를 든다. 하지만 너무나도 낯익은 기이한 살코기와 생생하게 기억 나는 영양 만점 셰이크의 조합이… 이러지도 저러지도 못하게 만든다KR0H",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Sigewinne's specialty. \"You'd better finish it quickly, or the souffle will collapse!\" Confronted with such a concerned tone and earnest gaze, you feel compelled to pick up your knife and fork. But then the sight of such familiar-looking chunks of mystery meat, combined with the still-fresh memory of her nutritious shakes... puts you at a loss for what to do next.",
             "Recipe": {
                 "101230": 3,
                 "100062": 2,
@@ -463,7 +463,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>???</b>",
+            "Name": "<b></b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Sigewinne_P"
         }

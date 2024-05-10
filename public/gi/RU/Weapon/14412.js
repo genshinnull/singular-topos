@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Попадания обычной или заряженной атакой имеют <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color>  шанс создать над противником ледяной кристалл и уронить его, нанося <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>95%</color> / <color style='color:#99FFFFFF'>110%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>140%</color>  урона силы атаки по площади. Если противник имеет эффект Крио, то наносит ему <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> / <color style='color:#99FFFFFF'>360%</color>  урона силы атаки. Может возникнуть раз в 10 сек."
+                    " "
                 ]
             }
         }

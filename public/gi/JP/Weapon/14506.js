@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "与える治療効果+ <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12.5%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>17.5%</color> / <color style='color:#99FFFFFF'>20%</color> 。この武器を装備したキャラクターのHP上限の <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> 分、通常攻撃ダメージがアップする。元素爆発を発動した後の12秒間、通常攻撃が敵に命中すると元素エネルギーが0.6ポイント回復する。この方法での元素エネルギー回復は、0.1秒毎に1回のみ可能。"
+                    " "
                 ]
             }
         }

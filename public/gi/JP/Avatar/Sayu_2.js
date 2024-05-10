@@ -4,477 +4,477 @@ var _AvatarFetterConfig_ = {
     "53": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "ほとんどの稲妻人は、「終末番」の存在を知らない。事実、「終末番」は「社奉行」傘下の秘密組織なのである。<br>そして、「終末番」に早柚という名の小さな忍者がいるが、彼女は更に知られていない。<br>早柚は「終末番」の中でも特別な存在。幼い頃から「終末番」で育った彼女は、組織に高い忠誠心を持っている。<br>しかし、彼女の一番の特徴は「忠誠心」ではなく「怠惰」だ。<br>「怠惰」は早柚の得意芸だ。逃げ技や気配の消し方など、様々な忍術を駆使してサボってきた。<br>彼女の習慣を知らない人は、彼女を見つけるのに一苦労するだろう。<br>怠惰について、早柚はこのように話している。「怠けているわけではない、ただ時間を有意義に使っているだけだ。」",
+                "Title": "Character Details",
+                "Content": "Most Inazumans are unaware of the existence of the Shuumatsuban. In fact, the Shuumatsuban is a secret organization under the Yashiro Commission.<br>There is also a little ninja who goes by the name of Sayu in the Shuumatsuban, and this fact is even less known.<br>Sayu is a special existence in the Shuumatsuban. She has been raised in the Shuumatsuban since she was a child, and is extremely loyal to the organization.<br>That said, her most prominent trait is not \"loyalty,\" but \"laziness.\"<br>Lazing around is what Sayu does best. She has long mastered the various arts of ninjutsu, particularly those that help her to slack off or shirk her duties, such as escape techniques and aura concealment.<br>People who don't know about her habits will have to make a lot of effort to find her.<br>However, if you ask Sayu about her slacking, she will shrug and reply, \"It's not that I'm lazy, I just want to spend my time on more meaningful things.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "早柚は非常に小柄だ。<br>小柄は同時に、彼女が複雑に思う点でもある——<br>同年代の子は次々と身長が伸びていくが、自分は子供のまま、身長が全く伸びない。<br>早柚は非常に焦った。<br>日が経つにつれ、周りの全てが高くなっていくように感じるのに、自分はまだ小柄のまま。<br>次第に早柚は、身長を伸ばすことに執念を持つようになった。<br>「長く眠れば、いつか背が伸びるかもしれない！」<br>彼女は強く信じていた。そして、あらゆる機会を利用して寝るようにした。機会がなければ自分で機会を作り、寝る環境がなければ無理やり寝られるようにした。<br>周りの人も小さな早柚に気を遣い、邪魔しないようにした。<br>そして、今では、早柚は立ったままでも寝られるようになった。",
+                "Title": "Character Story 1",
+                "Content": "Sayu is petite and can even be described as delicate.<br>This is also something that bothers her —<br>One by one, her peers are growing taller, but she still has the stature of a child, as her height has not changed at all.<br>Sayu is really anxious about this matter.<br>Day by day, the world seems to be sprouting skyward, and only she remains small as ever.<br>Growing taller has gradually become an obsession in Sayu's mind.<br>\"As long as I sleep long enough, I can definitely grow taller!\"<br>She came to believe this ever so firmly, seizing every opportunity to sleep as much as possible, creating every opportunity and circumstance, even when there were none.<br>People around little Sayu often let her be, as they don't have the heart to disturb her sleep.<br>So now, the situation has progressed such that Sayu is able to fall asleep, even whilst standing.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "早柚の忍術は戦闘にあまり向いていないが、サボりたいときに非常に使いやすい。<br>彼女は姿を隠したり、痕跡を消したりすることに長けており、この分野の専門家だ。彼女が隠れようと思えば、普通の人に見つかることはない。<br>しかし、巧みな謎解きには必ず答えがあり、隠された宝物には必ず手がかりがあるように、早柚にもバレる時がある。<br>早柚と長い時間一緒に過ごすと、彼女の癖や好みが分かり、彼女を見つけ出すことも不可能ではなくなる。<br>例えば、早朝に早柚の部屋に行って布団をめくれば、大抵はそこにいる。<br>お昼に神社付近の木を観察してみれば、思いがけない発見があるかもしれない。<br>夜になると見つけ出すのが難しくなるので、早柚の家で待ち伏せする方がいい。<br>ただし必要な時以外は、くれぐれも成長している早柚の邪魔をしないように。<br>優しいウサギも怒ると人を噛む。早柚を怒らせると…同じようにしてくるかもしれない。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "早柚を探し出したからといって、彼女が素直に仕事するとは限らない。<br>それに、早柚の「終末番」での仕事は、毎日やることが決まっているようなものではない。必要な時に突如来る任務だ。<br>それゆえ、このようなことが起きてしまう。<br>新たな任務が下された時、彼女はいない場合が多い。<br>苦労してやっと彼女を見つけた時には既に、もっと適任の者が任務に向かっている。<br>また、早柚以外に適任者がいなかった場合、彼女はそれを避けるために逃げ出すことが多い。<br>これほど高度な忍術…もし仕事で真面目に使っていれば、「終末番」で大活躍していただろう。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "早柚は忍術流派——「嗚呼流」の最後の後継者である。<br>敵をいたぶることで有名な流派だが、早柚は逃走術や身代わり術だけを学んでいた。<br>これらの忍術は、実戦ではほとんど役に立たないが、鑑賞に長けている。<br>落ち葉の中、一瞬にして消える人影。そよぐ風の中、地面に突然現れる凧…驚くべき光景は、芸術的な演出に匹敵する。<br>そのため、お祭りになると、色んな関係者から招待され、不思議な忍術を披露することになる。<br>宵宮が来たら、早柚はまだ隠れたままでいられる。<br>だが来るのが八重宮司様の場合、早柚は抵抗を諦める。<br>身代わり術はあのお方の鋭い目を欺くことはできない。息止めの術も全く役に立たなくなる。<br>直接逃げることも、あのお方を怒らせてしまう恐れがある…<br>幸いなことに、宮司様が自らお出ましになることは滅多にない。<br>よってほとんどの場合、早柚はうまく逃げ切ることができるのだ。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "物心ついた頃から、早柚は「終末番」で師匠から忍術を習っていた。<br>「終末番」は影で活動している組織だが、年長者たちはとても優しく、幼い早柚の面倒を見ていた。<br>「人に頼りすぎるのは、忍者にとって決していいことではない。」<br>忍術の勉強に詰まった早柚を見た師匠は、心の中でそう思った。<br>年が経つにつれ、早柚は着実に成長していった。彼女が自分の身を守れるようになった頃、師匠は静かに彼女のそばから離れた。<br>親の庇護から離れた幼い獣は、素早く成長する。師匠は早柚にも同じことを期待していた。<br>若き忍者は師匠の期待を裏切らなかった。間もなく、早柚は「神の目」を手に入れた。<br>そして、彼女は「終末番」で真面目に…サボるようになった。<br>早柚は常に寝たり隠れたりしている。そういう意味では、彼女も多忙だ。<br>時折、一人で月光を楽しんでいる時、彼女の心の奥底に迷いが生じた。<br>いつも共にいた人は、いつか離れていく…これが人生というものなのか？<br>それでも、もしかしたら未来のある日に、一緒にいてくれる人に出会えるかもしれない。<br>そう考えているうちに、小さな忍者は眠りについた…",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "子貉服",
-                "Content": "早柚の服は、師匠からもらったものだ。<br>小動物の「ムジナ」を参考にした様式で、特別に早柚の好きな色を選んでいる。<br>軽くて動きやすいため、忍者に適している。<br>服の大きな頭巾は安心感をもたらしてくれるため、早柚は特に気に入っている。<br>長いしっぽは、木の上でバランスを保つためのものだ。<br>この服の唯一の欠点は…タヌキに似すぎているため、よく間違えられてしまうことだ。<br>最初は相手に真剣に説明していた。<br>「タヌキじゃない、拙は早柚だ！」<br>しかし、同じようなことが何度も起こった結果、早柚はタヌキを恨むようになってしまった。<br>今、このようなことが起きると、早柚は怒りを露わにする。<br>ゆえに、早柚と仲良くしたいのであれば、以下の内容をちゃんと覚えておこう。<br>早柚はタヌキではなく、早柚だ。<br>服装もタヌキ服ではなく、ムジナ服だ。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "早柚が独り立ちしたばかりの頃のお話だ。<br>弱き生物がこの世を一人で歩めば、さぞかし怖い思いをするだろう。実際に経験しなければ、その様な気持ちを理解することはできない。<br>早柚もそうだった。観察力と回避に長けた彼女は、自分が戦闘に向いていないことを常に理解していた。<br>小柄すぎる体は、パワーの面では何の優勢もなく、実戦になると忍術もそれほど役に立たない。<br>任務は、忍者が完全に成長してから受けられるようなものではない。混乱の時代、早柚は小さな仕事でも危険に陥ったことがある。<br>強敵に囲まれながらも、必死の思いでなんとか逃げ切った。無事に情報を持ち帰るために、全力を尽くした。<br>疲れ果て、傷付き、気を失いそうになった早柚の心に残ったのはただ一つ。<br>「勝ち取ることができるのは強者だけではなく、弱者にも生き延びる道がある。弱いからこそ、見えない瞬間に気付いて運命を変えることができる…ここから脱出できる可能性は低いけど、拙の忍術はそのためにあるんだ。」<br>葉が落ちる瞬間、彼女は姿を消した。追っ手は皆、驚きを隠せなかった。小さな忍者は、まるで風の中の塵のように消えてしまったのだ。<br>翌朝、早柚は必死に起きようとしたが、足につけていた忍者袋が消えていることに気付いた。<br>しかし、忍者袋の代わりに、そこには意外なものがあった。朝日に輝く「神の目」だ。<br>「神の目」の力で、早柚は自分よりも背が高い両手剣を振り回すことができるようになった。もう、乱世での争いに怯える必要はない。<br>ただ、早柚の一番の悩みはまだ解決できていない。<br>彼女の身長に関しては、神の目でもどうにもならないようだ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "元素スキル · 1",
-                "Content": "行くぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "元素スキル · 2",
-                "Content": "さらば。",
-                "Tips": []
-            },
-            {
-                "Title": "元素スキル · 3",
-                "Content": "ドロン。",
-                "Tips": []
-            },
-            {
-                "Title": "元素スキル · 4",
-                "Content": "遁走の極意！",
-                "Tips": []
-            },
-            {
-                "Title": "元素スキル · 5",
-                "Content": "捕まらないぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "元素スキル · 6",
-                "Content": "風向きに従え。",
-                "Tips": []
-            },
-            {
-                "Title": "元素爆発 · 1",
-                "Content": "分身の術。",
-                "Tips": []
-            },
-            {
-                "Title": "元素爆発 · 2",
-                "Content": "出てこい。",
-                "Tips": []
-            },
-            {
-                "Title": "元素爆発 · 3",
-                "Content": "ドドーン！",
-                "Tips": []
-            },
-            {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "疾風の如く。",
-                "Tips": []
-            },
-            {
-                "Title": "宝箱を開ける · 1",
-                "Content": "この箱…中で寝れるかも。",
-                "Tips": []
-            },
-            {
-                "Title": "宝箱を開ける · 2",
-                "Content": "お手柄だ！じゃあ寝てもいいか？",
-                "Tips": []
-            },
-            {
-                "Title": "宝箱を開ける · 3",
-                "Content": "背が伸びる品はあるか？",
-                "Tips": []
-            },
-            {
-                "Title": "HP低下 · 1",
-                "Content": "逃げる時は、えーっと…",
-                "Tips": []
-            },
-            {
-                "Title": "HP低下 · 2",
-                "Content": "頭がフラフラ…",
-                "Tips": []
-            },
-            {
-                "Title": "HP低下 · 3",
-                "Content": "ふぐぅ、しんどい。",
-                "Tips": []
-            },
-            {
-                "Title": "仲間HP低下 · 1",
-                "Content": "拙が援護する。",
-                "Tips": []
-            },
-            {
-                "Title": "仲間HP低下 · 2",
-                "Content": "一旦下がるんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "戦闘不能 · 1",
-                "Content": "逃げられ…なかった…",
-                "Tips": []
-            },
-            {
-                "Title": "戦闘不能 · 2",
-                "Content": "おや…すみ…",
-                "Tips": []
-            },
-            {
-                "Title": "戦闘不能 · 3",
-                "Content": "サボらなければよかった…",
-                "Tips": []
-            },
-            {
-                "Title": "ダメージを受ける · 1",
-                "Content": "いた。",
-                "Tips": []
-            },
-            {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "避けれない。",
-                "Tips": []
-            },
-            {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "ぐうっ、倒れそうだ。",
-                "Tips": []
-            },
-            {
-                "Title": "チーム加入 · 1",
-                "Content": "ねむい…",
-                "Tips": []
-            },
-            {
-                "Title": "チーム加入 · 2",
-                "Content": "寝てもいいか？",
-                "Tips": []
-            },
-            {
-                "Title": "チーム加入 · 3",
-                "Content": "うっ、見つかってしまった…",
-                "Tips": []
-            },
-            {
-                "Title": "初めまして…",
-                "Content": "「終末番」早柚、参上。<br>ふぅ～、やる事なかったら、拙は先に寝る。言っておくが、こっそりと拙の頭を撫でるんじゃないぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 寝る",
-                "Content": "ふぁ～…ぐーぐー…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 仕事",
-                "Content": "仕事なんかよりお昼寝だ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 背伸びる",
-                "Content": "いつになったら背が伸びるんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "はやく雨宿りを。雨に打たれると背が伸びなくなる！",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "凄まじい音だ。だが、布団にこもってしまえば安心して眠れる。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "雪の日は身を隠しやすい。例えば「雪降りの術」は、吹きつける雪の力を借りることで自分の身を隠す、他の者が気づく頃には降りしきる雪しか残ってない。ちなみにこのことは、巫女姉さんに教えてはいけないぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "気持ちいい天気、ふぁ～ねむい。",
-                "Tips": []
-            },
-            {
-                "Title": "風の日…",
-                "Content": "風吹く時は逃げる時。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "風が強すぎて目を開けられない。いっそのこと、そのまま目を閉じて寝てしまおうか。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "ん…もうあさなのか？あと10分、10分だけ…え、じゃあ5分でもいいから…ふみゃ…",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "ね…ねむい。お昼寝の時間はまだ？",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "確認完了、周囲に巫女姉さんの姿はないな。今夜はぐっすり眠れるぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "やっと…寝れる…おや…すみ…",
-                "Tips": []
-            },
-            {
-                "Title": "早柚自身について · 終末番",
-                "Content": "拙は「終末番」に所属しているが、与えられた仕事は情報収集だの、盗みだのといった細かい事ばかり。別に…拙がやらなくても問題ないと思う。",
-                "Tips": []
-            },
-            {
-                "Title": "早柚自身について · サボる",
-                "Content": "「終末番」の仕事なんか端から意味がない。サボったって、もっと適任の人がやってくれる。だが寝ることは大事だ。長く眠れば、いつか背が伸びるかもしれない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "見張りについて…",
-                "Content": "巫女姉さんが来る時は必ず伝えてくれ。拙はちょっと昼寝…いや、しばらく休むことにする。",
-                "Tips": []
-            },
-            {
-                "Title": "頭を撫でることについて…",
-                "Content": "頭を撫でたい？うっ、主ならよかろう。だが、ちょっとだけだぞ。背が伸びなくなるのは御免だ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "両手剣は本当に重たい。忍術だけに頼っていては、持ち上げることすらできない。しかし「神の目」があれば話は別。拙にとって「神の目」は欠かせないものなのだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "師匠は拙が最後の世代だとおっしゃってたし、なにせ戦いに向いていない流派だ。逃げたり身を隠したりする術しか学んでいなかったのも、仕方のないこと…",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "ムジナは知ってるか？タヌキよりもずっとかわいい生き物だ。今度見に行く時、一緒に連れてってやってもいいぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "神里綾華について…",
-                "Content": "神里家のお嬢様は、優雅で威厳のあるお方だが、拙が怠けないように、特別に巫女姉さんを監視役として任命した…どうして、こんなことになったのだ…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "神里綾人について…",
-                "Content": "木の上で休んでいると、よく巫女姉さんたちがあのお方の噂をしているのが聞こえる。どうやら仕事で忙しいお方のようだが、理解できぬ。仕事なんかサボってしまえばいいのに…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "トーマについて…",
-                "Content": "神の目を持ってるくせに、やつは毎回のように忍術を学びたいとしつこく懇願してくる。理解できぬ。睡眠時間を削ってまで教えるなんて…時間がもったいない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "宵宮について…",
-                "Content": "彼女は会うたびに「タヌキちゃん、お祭りで遊ばへん？」だのと言ってくるが、拙はタヌキなどではない。お祭りにも興味ない。行くことになったとしても、彼女の花火に合わせて忍術を披露するだけ。これが「終末番」の仕事とどう関係すると言うのだ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "雷電将軍について…",
-                "Content": "あのお方は…拙が会えるような御仁ではない。知りたいことがあれば、綾華お嬢様に聞いた方が早い。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "八重神子について…",
-                "Content": "彼女はいつも拙の頭を撫でたがる。対して拙は手を噛む勇気も、反抗する勇気もない。断れば大惨事になりかねないと感じる。しかし、このまま撫でられ続けたら、本当に背が伸びなくなるのでは？ど…どうすればいいのだ…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "荒瀧一斗について…",
-                "Content": "なぜあんなにやかましい者がいるのだ。しかもあんなに背が高いのはなぜだ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "久岐忍について…",
-                "Content": "ピンとこない名前だな…待て、荒瀧一斗の子分なのか？ならやつも睡眠を妨害してくるに違いない。何せ同じ穴のムジナ、いや、同じ穴のタヌキっていう言葉があるくらいだからな！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "綺良々について…",
-                "Content": "前に昼寝から目が覚めた時、なんだか背中がポカポカして、振り返ってみたら猫が丸まって寝てた。しかも、ふわふわなしっぽが二本もあったぞ！拙、びっくりして木の上から落っこちそうになったんだ。こ、これも、変化の術なのか？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "早柚を知る · 1",
-                "Content": "ふみゃ…ふみゃ…ふみゃ…",
-                "Tips": []
-            },
-            {
-                "Title": "早柚を知る · 2",
-                "Content": "ええっと、忍術流派の名前か？…あれ…思い出せない、まだ目が覚めきってないから、もう一眠りしたら思い出せるかもしれない。",
+                "Title": "Character Story 2",
+                "Content": "The ninjutsu that Sayu has learned is not very powerful in combat, but it is quite useful in the matter of slacking off.<br>She is extremely skilled at hiding and covering her tracks, and is an expert in this area. Therefore, if she has the intention to hide, ordinary people absolutely cannot find her.<br>However, even the most ingenious puzzles have answers, and even the most elusive treasures have clues for people to find them. This also holds true for Sayu.<br>After spending enough time with Sayu, one will understand her habits and preferences. Trying to find her doesn't seem so difficult anymore.<br>For example, if you go to Sayu's room early in the morning and lift the covers, the odds are that you will find her in bed.<br>At noon, you can check out the trees near the shrine and who knows, you may find something unexpected.<br>It will be more challenging to find Sayu at night, but it's a good idea to go to her house and wait for her to emerge.<br>However, please remember not to disturb Sayu, who is busy growing taller, unless it is absolutely necessary.<br>Even gentle rabbits bite when provoked, let alone Sayu...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "早柚を知る · 3",
-                "Content": "主になら教えてもいいぞ。だが、まず笑わないと約束してくれ。でないと、二度と口をききたくなくなるからな。拙の流派は…「嗚呼流」という。<br>拙たちの忍術は敵をもてあそぶことに長けているゆえ、こう名づけられた。だが、しかし、うう…",
+                "Title": "Character Story 3",
+                "Content": "That said, finding Sayu doesn't mean that she can be put to work quietly.<br>Moreover, Sayu's work at the Shuumatsuban is not that of a fixed daily routine, but missions that pop up if and as needed.<br>And so, this happens:<br>When new missions are assigned, you won't see hide or tail of her.<br>By the time she has been found (and with much effort), a more suitable person has been assigned for the mission.<br>And in case there is no other suitable candidate other than Sayu, all the more she will try to slip away, so as not to be overwhelmed by the mission.<br>It's just that... If Sayu used her ninjutsu to work hard, she would have had great accomplishments in the Shuumatsuban.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "早柚を知る · 4",
-                "Content": "木登りはできるか？拙は非常に得意だ、主に教えてやってもいいぞ。それと、神社にある木は特にサボり…いや、特に昼寝に適しているのだ。今度、昼寝をしたい時は、拙のところに来るがいい。一緒に登って昼寝するぞ。",
+                "Title": "Character Story 4",
+                "Content": "Sayu is the last successor to the Ninjutsu Art — Yoohoo Art.<br>In this school of ninjutsu, which is known for teasing its enemies, Sayu has learned only ninjutsu such as escape and clone techniques.<br>These ninjutsu are of little use in actual combat, but have an undeniable aesthetic flair.<br>Amongst falling leaves, a silhouette vanishes in a flash, a gentle breeze blows, and a kite suddenly appears on the ground... The incredible scene is comparable to an artistic performance.<br>Thus, whenever there is a festival, Sayu will be invited by various parties to perform her mysterious ninjutsu.<br>If it's Yoimiya who's searching for her, Sayu can still find ways to hide.<br>But if the person in question is Lady Guuji Yae, resistance is futile for Sayu.<br>Clone techniques do nothing to fool the Lady Guuji's sharp eyes, and aura concealment doesn't help Sayu at all in escaping from the Lady Guuji's grasp.<br>Running for the hills is even less feasible, and might even risk angering the Lady Guuji...<br>Fortunately, there are very few circumstances that require Lady Guuji Yae to make a personal appearance.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "早柚を知る · 5",
-                "Content": "この服は師匠からいただいた物。ムジナを原型に作られており、逃げる時に役立つのだとか…もう一人前だから自分の身は自分で守らなければならないと言われたあと、この服を残し、師匠は去っていった。拙のような身長で、本当に一人前になれたのか？<br>主はこの先も傍にいてくれるか？本当に拙を見捨てないか？",
+                "Title": "Character Story 5",
+                "Content": "For as long as Sayu can remember, she has been studying ninjutsu with her sensei in the Shuumatsuban.<br>Although the Shuumatsuban is a clandestine organization, the elders are very kind and have taken good care of young Sayu.<br>\"Being overly reliant on others is never a good thing for a ninja.\"<br>After Sayu had reached a bottleneck in learning ninjutsu, her sensei observed her situation and thought thusly.<br>As the years passed, Sayu grew steadily. Once she was capable enough to defend herself, her sensei chose to leave quietly.<br>A young animal that leaves the protection of its parents will grow up rapidly. The same is true of the sensei's expectations for Sayu.<br>The young ninja did not disappoint her sensei. Soon after, Sayu obtained a Vision.<br>And then, she started working diligently in the Shuumatsuban... diligently shirking her duties.<br>Sayu is always busy sleeping and hiding from people, so in that sense, she also has a lot to do.<br>Occasionally, when Sayu is free and alone to enjoy the moonlight, she feels lost deep inside.<br>The people who have always been with you will one day leave...is this how life is meant to be?<br>But perhaps someday in the future, I will also meet the person who will always be with me.<br>Pondering the matter, the little ninja fell asleep again...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "早柚の趣味…",
-                "Content": "帽子を被ると巫女姉さんに見つかる心配をしなくていい。そして一日中ぐっすり眠れる、この世で一番幸せなことだ。",
+                "Title": "Mini Mujina",
+                "Content": "Sayu's outfit is said to be a gift from her sensei.<br>The style references the form of a small animal — the \"mujina,\" and Sayu's favorite colors were also specially chosen for it.<br>It is light and flexible, thus making it suitable for a ninja.<br>Sayu is especially fond of the huge hood, as it brings about a sense of security.<br>The long tail is designed for Sayu to maintain balance on the branches.<br>As for the only drawback... this outfit probably looks too much like a tanuki, and Sayu often gets misunderstood because of it.<br>Initially, she would seriously explain to the other party that:<br>\"I'm not a tanuki, I'm Sayu.\"<br>However, over time, similar incidents have occurred too many times, and Sayu now bears a grudge against tanuki.<br>Nowadays, if such a situation happens again, Sayu will pout in anger.<br>So, in order to get along well with Sayu, please memorize the following:<br>Sayu is not a tanuki, but Sayu.<br>Her outfit is also not that of a tanuki's, but a mini mujina.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "This is the story of Sayu when she just started being on her own.<br>Fragile beings walking alone in this world inevitably find themselves in scary situations. The only way to understand what it's like is to have experienced it.<br>This is exactly what happened to Sayu. Adept at observation and evasion, she has always understood that she is not suitable for combat.<br>Her overly petite stature gives her no advantage in terms of strength to speak of, and her ninjutsu will not be of much use in actual combat.<br>Yet missions do not wait for ninjas to grow fully before descending upon them. In an era of turmoil, Sayu would also find herself in trouble because of not-so-important work.<br>Surrounded by strong foes, she had to do her best and barely managed to escape. It cost her almost everything to bring the information back safely.<br>Exhausted and wounded, Sayu was about to faint, but only one thing lingered in her mind:<br>\"It's not only strong brute force that can overpower everything, the weak have their own way of surviving. It's because you're weak that you can notice those unseen moments that change your fate... The chances of escaping from here are slim, but that's what my ninjutsu is for.\"<br>The moment the leaves fell, she disappeared. All her pursuers were incredulous. The tiny ninja disappeared as if she were dust in the wind.<br>The next morning, Sayu struggled to get up, and found that the ninja pack strapped to her leg had long since disappeared.<br>However, a surprising object appeared in the same place instead — a Vision gleaming in the sunrise.<br>Now, with the power of the Vision, Sayu can wield a claymore taller than herself. She no longer has to fear the omnipresent strife of a chaotic world.<br>Unfortunately, Sayu's most immediate worries have not yet been resolved.<br>Regarding her growing taller, it seems that even a Vision is unable to do anything about it.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Elemental Skill: I",
+                "Content": "Bye!",
                 "Tips": []
             },
             {
-                "Title": "早柚の悩み · 勘違い",
-                "Content": "初対面の者は拙を見ると「タヌキだ」と騒ぐ。だが、早柚は早柚だ、タヌキなどではない。",
+                "Title": "Elemental Skill: II",
+                "Content": "Gotta dash~!",
                 "Tips": []
             },
             {
-                "Title": "早柚の悩み · 身長",
-                "Content": "いつになったら背が伸びるのだろうか？同年代の者たちは、すでに拙の倍くらい身長がある…このままではいけない、もっと寝れば必ず背が伸びる！というわけだから、寝るぞ、おやすみ。",
+                "Title": "Elemental Skill: III",
+                "Content": "Poof!",
                 "Tips": []
             },
             {
-                "Title": "早柚の悩み · 悪循環",
-                "Content": "悩み事が多いと身長が伸びなくなると聞いた…はぁ、一体どうすればいいのだ…",
+                "Title": "Elemental Skill: IV",
+                "Content": "I'm outta here.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "一度にたくさんの活力をまかなえる食べ物、例えばおにぎりだ。起きた後に1つ食べれば、頭がフラフラしなくなり、また寝ることができる。",
+                "Title": "Elemental Skill: V",
+                "Content": "Can't catch me~!",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "身長を伸ばしたければ、食べ物の好き嫌いをしてはいけない。そういえば、最近身長に変化がないような…食べる野菜の量が減ったからなのか…だがサラダはお腹いっぱいにならないし、苦いし、うぅ…",
+                "Title": "Elemental Skill: VI",
+                "Content": "And away I go.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "お腹いっぱい。これで安心して眠れる。",
+                "Title": "Elemental Burst: I",
+                "Content": "Twinjutsu!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "食べているうちに…眠くなってきちゃった。",
+                "Title": "Elemental Burst: II",
+                "Content": "Come on out!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "何とかして…逃げないと。",
+                "Title": "Elemental Burst: III",
+                "Content": "Hah! ...Phew...",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "学びたい忍術があるのか？教えてやってもいいが、拙ができるものだけだぞ。ん？なぜ今日は寝てないのかって？あぁ…まだ眠くないのだ。しかも今日は特別な日、寝てしまっては勿体ない。誕生日おめでとうと、拙自身の口から言いたかったのだ。",
+                "Title": "Sprint Start: I",
+                "Content": "Make my escape.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "少しは背が伸びたか？",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Looks kinda cozy in here... Nap time!",
+                "Tips": []
+            },
+            {
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Mission accomplished! Can I go back and sleep now?",
+                "Tips": []
+            },
+            {
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Ooh, what's in here? Maybe a growth serum?",
+                "Tips": []
+            },
+            {
+                "Title": "Low HP: I",
+                "Content": "What was that escape method again...?",
+                "Tips": []
+            },
+            {
+                "Title": "Low HP: II",
+                "Content": "I feel kinda woozy.",
+                "Tips": []
+            },
+            {
+                "Title": "Low HP: III",
+                "Content": "Whew, so tired.",
+                "Tips": []
+            },
+            {
+                "Title": "Ally at Low HP: I",
+                "Content": "I'll protect you.",
+                "Tips": []
+            },
+            {
+                "Title": "Ally at Low HP: II",
+                "Content": "Take 5. Or maybe 10.",
+                "Tips": []
+            },
+            {
+                "Title": "Fallen: I",
+                "Content": "Almost. Got. Away...",
+                "Tips": []
+            },
+            {
+                "Title": "Fallen: II",
+                "Content": "Uh, sw—sweet dreams...",
+                "Tips": []
+            },
+            {
+                "Title": "Fallen: III",
+                "Content": "My fault for being so lazy...",
+                "Tips": []
+            },
+            {
+                "Title": "Light Hit Taken: I",
+                "Content": "Ow.",
+                "Tips": []
+            },
+            {
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Almost dodged that.",
+                "Tips": []
+            },
+            {
+                "Title": "Heavy Hit Taken: II",
+                "Content": "I'm about to pass out over here.",
+                "Tips": []
+            },
+            {
+                "Title": "Joining Party: I",
+                "Content": "So sleepy.",
+                "Tips": []
+            },
+            {
+                "Title": "Joining Party: II",
+                "Content": "Can I go catch up on my sleep?",
+                "Tips": []
+            },
+            {
+                "Title": "Joining Party: III",
+                "Content": "Drat, you caught me.",
+                "Tips": []
+            },
+            {
+                "Title": "Hello",
+                "Content": "Sayu, Shuumatsuban, at your disposal! Whew, but if you don't need me right now, I'm gonna grab some sleep. Nope, no need to tuck me in — I need the extra room to grow into.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Asleep",
+                "Content": "*yawns* *snoring*",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Work",
+                "Content": "Seems like I should have just stayed in bed today.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Height",
+                "Content": "Surely I should be due a growth spurt by now?",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Eek, let's find shelter, quick! Watering works on plants, but not people...",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Phew, this weather is wild! Best thing to do is dive under the covers where it's dark and snug and warm and nyam nyam nyam~ *sleeps*",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "It's really easy to hide in weather like this. There's this ninjutsu technique called Cloak of Snow where you can pretty much make yourself invisible — all other people see when they look at you is the snowflakes dancing in the air. Wait, it's confidential though! Don't tell any of this to the shrine maiden...",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Loooove it when the weather's like this, just makes you wanna... *yawn* doze off for a while.",
+                "Tips": []
+            },
+            {
+                "Title": "When It's Windy",
+                "Content": "A windy day is a good day for a getaway.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "I always know it's time to get some shut-eye when the wind's so strong that I can't open my eyes anyway.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "...Morning? Already? Okay, I'm just gonna snooze for, like, 10 more minutes... Please, just 10 minutes... No? Okay, 5 minutes then? *snores*",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Is it noon yet? Finally, I'm so ready for my nap.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Recon confirms, no sign of the shrine maiden within a 3-mile radius. Moving to the next phase: sleepy time!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "At long last... bed time... G'night...",
+                "Tips": []
+            },
+            {
+                "Title": "About Sayu: Shuumatsuban",
+                "Content": "Yeah, I'm in the Shuumatsuban, but they only ever get me to do stuff like... *yawn* information gathering and stealing. So, y'know... it's not really a big deal if the work doesn't get done.",
+                "Tips": []
+            },
+            {
+                "Title": "About Sayu: Skiving",
+                "Content": "So I don't do any important work at the Shuumatsuban, and anything that gets put off for long enough ends up getting done by someone who's more suited to it anyway. Sleep, on the other hand — that is of the utmost importance. Because I need to get enough sleep to make sure I get my growth spurt.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Favor",
+                "Content": "Hey, will you do me a favor and let me know if you see the shrine maiden coming? I'm just gonna, um... rest my eyes for a moment.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Headpats",
+                "Content": "I'm not a pet, y'know! Hmm, but since it's you... Okay, you can pat my head and I promise not to bite your hand. Just a little, though! If you pat someone's head too much, it stunts their growth.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "My sword is crazy heavy, even with my ninjutsu training there's no way I could lift it without the help of my Vision. So yeah, having a Vision is a huge help for me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Sensei says I'll be the last ninja ever in our line. I guess it can't be helped, because this style of ninjutsu wouldn't be much help in a fight anyway — all I've been taught is how to escape and how to cover your tracks.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Do you know the mujina? It looks similar to a tanuki, but it's way cuter. I'll take you to see one next time!",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayaka",
+                "Content": "As the eldest daughter of the Kamisato Clan, she always looks very graceful and elegant. But she got one of the shrine maidens to keep tabs on me and make sure I don't slack off... Why would she do that?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kamisato Ayato",
+                "Content": "Sometimes, when I'm taking a rest up in a tree, I overhear the shrine maidens talking about him. Sounds like he's pretty important and super busy most of the time. I don't get it, though — it's only work, or whatever, so why doesn't he just... not do it?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Thoma",
+                "Content": "He's got a Vision, and yet for some reason he pesters me about learning ninjutsu every time I run into him. I don't know what his deal is. It's not like I'd have the time to teach him anyway, I barely get enough sleep as it is.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yoimiya",
+                "Content": "Every time she sees me she says, \"Hey, little tanuki! Let's go hang out at the festival.\" Firstly, I'm not a tanuki. Secondly, I don't wanna go to a festival. Thirdly, she says she wants to hang out — but really, she just wants me to do a ninjutsu performance during the fireworks show. That's not even related to my work for the Shuumatsuban!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "Her Excellency? Definitely not someone I'd ever get to meet. If you've got questions, maybe Miss Ayaka's the person to ask.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yae Miko",
+                "Content": "She's always patting me on the head... I've never bitten her, though, or even said anything, because I'm frightened of how she'd react if I stood up to her. But what am I gonna do? Because if she keeps on patting my head, I'm gonna get stuck at this height forever!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Arataki Itto",
+                "Content": "Why does he have to make such a racket? And how did he get so tall!?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kuki Shinobu",
+                "Content": "Doesn't ring a bell, umm... What? Arataki Itto's little sidekick? Ugh, well she's definitely gotta be a sleep disturbance then. Birds of a feather flock together...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kirara",
+                "Content": "One time, when I woke up from an afternoon nap, I felt something warm against my back. I turned around and saw a cat curled up fast asleep. You wouldn't believe this — it had not only one, but two fluffy tails! I almost fell from the tree in surprise. I—Is this some form of ninjutsu too?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Sayu: I",
+                "Content": "Zzzz...",
+                "Tips": []
+            },
+            {
+                "Title": "More About Sayu: II",
+                "Content": "Huh? You wanna know the name of my style of ninjutsu? Uhh... Y'know what, I can't think straight right now, I'm still half asleep here. Lemme snooze a while longer, maybe my mind'll be clearer when I wake up.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Sayu: III",
+                "Content": "Alright, fine... I'll tell you. But you'd better not laugh, or I'm never talking to you again. Uh so, my style of ninjutsu is called... um... Yoohoo Art.<br>The reason is supposedly that our style focuses on making fun of the enemy, but still... I mean... *sigh*",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Sayu: IV",
+                "Content": "Do you know how to climb trees? I'm an expert, I can teach you. There's this tree down at the shrine — it's the perfect place, you could just literally sleep there all day if you wanted and no one would ever find you... Uh, I just mean, it's a great place for a power nap. Next time you wanna take a nap, let me know, I'll take you there.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Sayu: V",
+                "Content": "It was actually Sensei who gave me this outfit. They said it was modeled after the mujina, and it could help with escapes, or something... and then Sensei said that I was all grown up and ready to go it alone, but that I should still be careful to protect myself... then they left me. Am I really ready to go it alone, at my height?<br>Um... Hmm? Y—You'll keep my company? Really? Promise you won't leave me?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Sayu's Hobbies",
+                "Content": "When I put my hood on, I can snooze away to my heart's content without having to worry about the shrine maiden finding me. *sigh* I think it must be one of the best feelings in the whole world.",
+                "Tips": []
+            },
+            {
+                "Title": "Sayu's Troubles: Misunderstanding",
+                "Content": "For some reason, when people meet me for the first time, they always call me tanuki, or teddy-bear, or kitty-cat... But Sayu is just Sayu — and definitely not a tanuki.",
+                "Tips": []
+            },
+            {
+                "Title": "Sayu's Troubles: Height",
+                "Content": "When is my growth spurt gonna come? Everyone my age practically twice my height, and I'm still... Ugh, enough, I need sleep, sleep is the answer. Good night!",
+                "Tips": []
+            },
+            {
+                "Title": "Sayu's Troubles: Feedback Loop",
+                "Content": "Recently someone told me that if you get annoyed too easily, that'll stunt your growth, too! ...Gah! I dunno what I can do about that...",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "High-carb foods that give you instant energy, like rice balls. If you eat one the moment you wake up, it stops you feeling so groggy and bleary-eyed. Then, you can just relax and get straight back to sleep.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Can't be picky about food when you've still got growing to do! ...That said, I haven't gained any height recently — maybe I'm not eating enough vegetables? But salad isn't filling enough and sometimes it can be really bitter... *sigh*",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "I'm soooo full, time for a nap...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "If you eat enough of this... it makes you really sleepy.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Uh oh... Need an escape plan.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Wanna learn some ninja skills? I can teach you! Well, only the skills I know, of course. Hmm? Why aren't I asleep? ...Uhh, because I'm not sleepy... and also because today is a special day! I had to stay awake today so I'd have the chance to say it to you in person: Happy Birthday.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Is it just me, or did I get a little taller!?",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "よし、逃げ足が速くなった、もう捕まらないぞ。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Awesome, now I can slip away faster than ever. Hee-hee, they can't catch me now.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "拙ひとりだったら…途中で寝てしまっていたかもしれない…材料集めを手伝ってくれて感謝いたすぞ。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Hey, thanks for going and gathering all those materials for me. I would've gone myself, but... I probably would've got about halfway before falling asleep.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "師匠が言ってた通り、拙は一人前になったみたいだ。身長は…そんなこと今はもういい、大事なのは…主が拙のそばにいることだ。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I think I'm finally ready to go it alone now, just like Sensei said I should. And... maybe it's not such a big deal now if I can't grow any taller. Because what really matters... is that I have you to keep me company.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
@@ -488,8 +488,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "子貉服",
-                "Desc": "早柚の衣装。神秘的生物——「貉」をモチーフにして設計した不思議な服装。",
+                "Name": "Mini Mujina",
+                "Desc": "Sayu's outfit. Marvelous attire designed after the mysterious animal known as the Mujina.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -497,9 +497,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108303,
             "JD": 108257,
-            "Name": "<b>眩暈回避術·改</b>",
-            "Eff": "選択したキャラのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。",
-            "Desc": "早柚のオリジナル料理。早柚によって、可愛い形に握られたおにぎり。その形はムジナである。タヌキと間違えないように。もしかしたら、この料理こそ、早柚が丸一日ぐっすり寝ていられる秘密の術なのだろうか？",
+            "Name": "<b></b>",
+            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
+            "Desc": "Sayu's specialty. The Onigiri has been kneaded by Sayu into a cutesy shape — but remember, it's a mujina, not a tanuki, got it? And now that you mention it, this must be how Sayu can sleep for a whole day after eating, right?",
             "Recipe": {
                 "100084": 2,
                 "101210": 2,
@@ -507,8 +507,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>早柚·むじむじだるま</b>",
-            "Desc": "名刺の飾り紋。<br>早柚より背が小さいが、早柚がやりたくないことをやってくれる。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>It is even smaller than Sayu, sure, but it can help her do the things she doesn't want to do.",
             "Pic": "UI_NameCardPic_Sayu_P"
         }
     }

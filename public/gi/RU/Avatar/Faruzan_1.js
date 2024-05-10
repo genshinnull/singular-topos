@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Парфянский выстрел",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания на наконечнике стрелы собирается могучий ветер. Полностью заряженная могучим ветром стрела наносит <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе и стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Parthian Shot",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, mighty winds will accumulate on the arrowhead. A fully charged wind arrow will deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.73%",
                                     "48.37%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "42.186%",
                                     "45.62%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "53.163%",
                                     "57.491%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "70.621%",
                                     "76.369%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Заряженный выстрел",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Царство ветров насамджнин",
-                        "Desc": "Фарузан вызывает многогранник, который наносит противникам поблизости <color style='color:#80FFD7;'>Анемо урон по площади</color>, и переходит в состояние Проявления бури.<br>Во время действия Проявления бури следующий заряженный прицельный выстрел Фарузан расходует это состояние и превращается в стрелу урагана, которая несёт потоки высокого давления и наносит <color style='color:#80FFD7;'>Анемо урон</color>, пропорциональный урону полностью заряженного прицельного Парфянского выстрела.<br><br><color style='color:#FFD780;'>Обвал под давлением</color><br>Стрела урагана накладывает на поражённого врага или персонажа Обвал под давлением. После небольшой задержки эффект исчезает и вызывает воронку, которая наносит <color style='color:#80FFD7;'>Анемо урон по площади</color> и притягивает к себе предметы и противников поблизости. Если стрела урагана не попадёт в противников или персонажей, на поражённое ею место будет наложен Обвал под давлением.<br>Урон воронки считается уроном элементального навыка.<br><br><i>Ветра истины поддерживают искателей мудрости, разбивая стены предубеждений.</i>",
+                        "Name": "Wind Realm of Nasamjnin",
+                        "Desc": "Faruzan deploys a polyhedron that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> to nearby opponents. She will also enter the Manifest Gale state.<br>While in the Manifest Gale state, Faruzan's next fully charged shot will consume this state and will become a Hurricane Arrow that contains high-pressure currents. This arrow deals <color style='color:#80FFD7;'>Anemo DMG</color> based on the DMG of a fully charged Aimed Shot from \"Normal Attack: Parthian Shot.\"<br><br><color style='color:#FFD780;'>Pressurized Collapse</color><br>The Hurricane Arrow will apply a Pressurized Collapse effect to the opponent or character hit. This effect will be removed after a short delay, creating a vortex that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and pulls nearby objects and opponents in. If the Hurricane Arrow does not hit any opponent or character, it will create a Pressurized Collapse effect at its point of impact.<br>The vortex DMG is considered Elemental Skill DMG.<br><br><i>The winds of truth buffet the spirits of those who seek truth, dispersing the miasma of preconception.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Faruzan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "148.8%",
                                     "159.96%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон воронки Обвала под давлением",
+                                "Desc": "Pressurized Collapse Vortex DMG",
                                 "ParamLevelList": [
                                     "108.0%",
                                     "116.1%",
@@ -231,56 +231,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Проявления бури",
+                                "Desc": "Manifest Gale Duration",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Тайные тропы ветров",
-                        "Desc": "Фарузан стремительно развёртывает Ослепительный многогранник, который выпускает одну Штормовую волну и наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.<br>Находясь на поле боя, Ослепительный многогранник непрерывно перемещается по треугольной траектории. Каждый раз, достигая вершин треугольной траектории, он выпускает одну Штормовую волну.<br><br><color style='color:#FFD780;'>Штормовая волна</color><br> ·  При активации Штормовая волна накладывает на противников поблизости Бич коварных ветров, который снижает их <color style='color:#80FFD7;'>Анемо сопротивление</color>.<br> ·  Также Штормовая волна при активации накладывает на персонажей поблизости Дар молитвенного ветра, предоставляя им <color style='color:#80FFD7;'>бонус Анемо урона</color>.<br><br><i>К неведомой мудрости, сокрытой в древних руинах, следует относиться с должным почтением.</i>",
+                        "Name": "The Wind's Secret Ways",
+                        "Desc": "Faruzan deploys a Dazzling Polyhedron that unleashes a Whirlwind Pulse and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>While the Dazzling Polyhedron persists, it will continuously move along a triangular path. Once it reaches each corner of that triangular path, it will unleash 1 more Whirlwind Pulse.<br><br><color style='color:#FFD780;'>Whirlwind Pulse</color><br> · When the Whirlwind Pulse is unleashed, it will apply Perfidious Wind's Bale to nearby opponents, decreasing their <color style='color:#80FFD7;'>Anemo RES</color>.<br> · The Whirlwind Pulse will also apply Prayerful Wind's Benefit to all nearby party members when it is unleashed, granting them an <color style='color:#80FFD7;'>Anemo DMG Bonus</color>.<br><br><i>One must have respect for the unknown wisdom that one might find hidden in ancient ruins.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Faruzan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "377.6%",
                                     "405.92%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Бонус Анемо урона",
+                                "Desc": "Anemo DMG Bonus",
                                 "ParamLevelList": [
                                     "18.0%",
                                     "19.35%",
@@ -320,27 +320,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Дара молитвенного ветра",
+                                "Desc": "Prayerful Wind's Benefit Duration",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "Понижение Анемо сопротивления",
+                                "Desc": "Anemo RES Decrease",
                                 "ParamLevelList": [
                                     "30.0%",
                                     "30.0%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Бича коварных ветров",
+                                "Desc": "Perfidious Wind's Bale Duration",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Стремительный поток",
-                        "Desc": "Когда Фарузан пребывает в состоянии Проявления бури навыка <color style='color:#FFD780;'>Царство ветров насамджнин</color>, время заряда прицельного выстрела уменьшается на 60%, а на врагов при попадании воронки Обвала под давлением накладывается Бич коварных ветров навыка <color style='color:#FFD780;'>Тайные тропы ветров</color>.",
+                        "Name": "Impetuous Flow",
+                        "Desc": "When Faruzan is in the Manifest Gale state created by <color style='color:#FFD780;'>Wind Realm of Nasamjnin</color>, the amount of time taken to charge a shot is decreased by 60%, and she can apply <color style='color:#FFD780;'>The Wind's Secret Ways</color>' Perfidious Wind's Bale to opponents who are hit by the vortex created by Pressurized Collapse.",
                         "Icon": "UI_Talent_S_Faruzan_05"
                     },
                     {
-                        "Name": "Утраченная мудрость семи пещер",
-                        "Desc": "Когда персонажи под воздействием Дара молитвенного ветра навыка <color style='color:#FFD780;'>Тайные тропы ветров</color> наносят <color style='color:#80FFD7;'>Анемо урон</color> обычными атаками, заряженными атаками, атаками в падении, а также элементальными навыками и взрывом стихии, они получают Покровительство ураганов: наносимый урон увеличивается на 32% от базовой атаки Фарузан. Этот эффект возникает не чаще одного раза в 0,8 сек. и после завершения Дара молитвенного ветра или однократной активации эффект исчезает.",
+                        "Name": "Lost Wisdom of the Seven Caverns",
+                        "Desc": "When characters affected by <color style='color:#FFD780;'>The Wind's Secret Ways</color>' Prayerful Wind's Benefit deal <color style='color:#80FFD7;'>Anemo DMG</color> using Normal, Charged, Plunging Attacks, Elemental Skills, or Elemental Bursts to opponents, they will gain the Hurricane Guard effect: This DMG will be increased based on 32% of Faruzan's Base ATK. 1 instance of Hurricane Guard can occur once every 0.8s. This DMG Bonus will be cleared after Prayerful Wind's Benefit expires or after the effect is triggered once.",
                         "Icon": "UI_Talent_S_Faruzan_06"
                     },
                     {
-                        "Name": "Фолианты освещают путь",
-                        "Desc": "На 25% увеличивает награду экспедиций в Сумеру длительностью 20 ч.",
+                        "Name": "Tomes Light the Path",
+                        "Desc": "Gains 25% more rewards when dispatched on a Sumeru Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Cyno_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Истина любым путём",
-                        "Desc": "Во время действия одного и того же Проявления бури навыка <color style='color:#FFD780;'>Царство ветров насамджнин</color> Фарузан полностью заряженными прицельными выстрелами может выпустить до 2 стрел урагана.",
+                        "Name": "Truth by Any Means",
+                        "Desc": "Faruzan can fire off a maximum of 2 Hurricane Arrows using fully charged Aimed Shots while under the effect of a single Manifest Gale created by <color style='color:#FFD780;'>Wind Realm of Nasamjnin</color>.",
                         "Icon": "UI_Talent_S_Faruzan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Восторженный разум",
-                        "Desc": "Ослепительный многогранник навыка <color style='color:#FFD780;'>Тайные тропы ветров</color> существует на 6 сек. дольше.",
+                        "Name": "Overzealous Intellect",
+                        "Desc": "The duration of the Dazzling Polyhedron created by <color style='color:#FFD780;'>The Wind's Secret Ways</color> is increased by 6s.",
                         "Icon": "UI_Talent_S_Faruzan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Прогулка по саду духов",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Царство ветров насамджнин</color> на 3. Макс. уровень: 15",
+                        "Name": "Spirit-Orchard Stroll",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wind Realm of Nasamjnin</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Faruzan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Божественное постижение",
-                        "Desc": "В зависимости от количества поражённых противников воронка эффекта <color style='color:#FFD780;'>Обвал под давлением</color> восстанавливает энергию Фарузан: попадание по одному противнику восстанавливает 2 ед. энергии, а попадание по каждому последующему противнику - 0,5 ед. энергии.<br>Одна воронка таким образом может восстановить до 4 ед. энергии Фарузан.",
+                        "Name": "Divine Comprehension",
+                        "Desc": "The vortex created by <color style='color:#FFD780;'>Pressurized Collapses</color> will restore Energy to Faruzan based on the number of opponents hit: If it hits 1 opponent, it will restore 2 Energy for Faruzan. Each additional opponent hit will restore 0.5 more Energy for Faruzan.<br>A maximum of 4 Energy can be restored to her per vortex.",
                         "Icon": "UI_Talent_S_Faruzan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Чудесный мир размышлений",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Тайные тропы ветров</color> на 3. Макс. уровень: 15",
+                        "Name": "Wonderland of Rumination",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>The Wind's Secret Ways</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Faruzan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Дивный путь истины",
-                        "Desc": "Когда персонажи под воздействием Дара молитвенного ветра навыка <color style='color:#FFD780;'>Тайные тропы ветров</color> наносят <color style='color:#80FFD7;'>Анемо урон</color>, их крит. урон повышается на 40%. Если активный персонаж под воздействием Дара молитвенного ветра наносит урон, на поражённого противника будет наложен Обвал под давлением, этот эффект возникает не чаще одного раза в 3 сек. Его откат общий для всего отряда.",
+                        "Name": "The Wondrous Path of Truth",
+                        "Desc": "Characters affected by <color style='color:#FFD780;'>The Wind's Secret Ways</color>' Prayerful Wind's Benefit have 40% increased CRIT DMG when they deal <color style='color:#80FFD7;'>Anemo DMG</color>. When the active character deals DMG while affected by Prayerful Wind's Benefit, they will apply Pressurized Collapse to the opponent damaged. This effect can be triggered once every 3s. This CD is shared between all party members.",
                         "Icon": "UI_Talent_S_Faruzan_04"
                     }
                 ]

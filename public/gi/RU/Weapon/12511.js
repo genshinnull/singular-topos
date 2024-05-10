@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "После попадания элементальным навыком по противнику сила атаки увеличится на <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  на 8 сек. При получении урона сила атаки увеличится на <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  на 8 сек. Эти эффекты срабатывают, даже если персонаж не на поле боя. Кроме того, если экипированный персонаж не защищён щитом, его макс. HP увеличится на <color style='color:#99FFFFFF'>32%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>56%</color> / <color style='color:#99FFFFFF'>64%</color> ."
+                    " "
                 ]
             }
         }

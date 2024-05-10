@@ -4,462 +4,462 @@ var _AvatarFetterConfig_ = {
     "29": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Когда вставал вопрос о том, кто самый сильный рыцарь Ордо Фавониус, завсегдатаи таверны называли три имени: уважаемый действующий магистр Джинн, общительный капитан кавалерии Кэйа и таинственный Дилюк. Но некоторые заверяют, что хоть и пьяными, но собственными глазами видели рыцаря в красном, сравнявшего горы Буревестника с землёй. Чтобы найти этого рыцаря, нам нужно заглянуть в темницу Ордо Фавониус. Если камера пуста, то это означает, что самый опасный рыцарь Ордо Фавониус находится на свободе. А зовут этого рыцаря - Кли. Нельзя недооценивать её силу в бою как рыцаря Ордо Фавониус, но и нельзя забывать, что она - просто озорной ребёнок с любовью к взрывам и разрушениям. Пока другие мондштадтские дети бегают по улицам и играют с деревянными игрушками, любимой игрушкой Кли является взрывчатка!",
+                "Title": "Character Details",
+                "Content": "When the patrons of Mondstadt's taverns are asked about the strongest knight of the Knights of Favonius, three names are likely to come up:<br>The highly reputable Acting Grand Master Jean, Cavalry Captain Kaeya, and the mysterious tycoon, Diluc.<br>However, some claim to have witnessed, albeit through bleary, drunken eyes, a knight in red, leveling the entire Stormbearer Mountains.<br>If one wants to find this mysterious knight, then they need look no further than the solitary confinement cell inside the Knights of Favonius Headquarters.<br>If the cell is found vacant... then something explosively unfortunate is likely about to take place...<br>Klee is well known for the danger she presents. As an official member of the Knights of Favonius, her strength in combat cannot be underestimated.<br>As a hyperactive child, meanwhile, her destructive capabilities cannot be overstated.<br>After all, while other Mondstadt children her age are still playing with regular toys, Klee's favorite toys are... live explosives.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Три года назад родители Кли, знаменитые искатели приключений, отдали её на воспитание Ордо Фавониус. Так судьбы Кли и некоего «мальчика в белом» переплелись с их новой «семьёй» в Мондштадте. Кли проявляет живой интерес ко всему вокруг неё и питает невинную любовь к взрывчатке. Рыцари ордена защищают её от злых намерений и слухов. Вскоре между малышкой и орденом установилась неразрывная связь. Часы под замком в камере, помощь Эмбер в улучшении Барона Зайчика, тайное создание новых рецептов бомб... Всё это - бесценные сокровища, из которых состоит жизнь Кли.",
+                "Title": "Character Story 1",
+                "Content": "Three years ago, Klee was entrusted to the Knights of Favonius by her parents, who were famed adventurers.<br>This was how the fates of Klee and \"that boy in white\" became intertwined with their \"family\" in Mondstadt.<br>Klee is curious about everything in the outside world. She has an innocent passion for explosives, and is incredibly enthusiastic in all that she does.<br>Under the protection of the Knights of Favonius, she is protected from harm and those of ill intent.<br>This young girl soon forged an unbreakable bond with everyone in the Knights of Favonius.<br>Being sent to the solitary confinement room by Jean, helping Amber improving Baron Bunny, as well as developing new bombs...<br>These parts of Klee's life are all invaluable treasures to her.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Пролистывая отчёты о повреждениях, Джинн прикрывала лицо руками и сквозь зубы устало произносила: «Да уж... Яблоко от яблони недалеко падает». Взорванные телеги, сгоревшие торговые палатки, лесные пожары, с которыми рыцари едва смогли справиться... Не говоря уже о большом количестве рыбы в озере Звездопадов, погибшей по неестественной причине. И виновным во всём этом мог быть только один человек, и он среди них...<br>«Кли!»<br>Под строгим взглядом Джинн невинная на вид кроха сдаёт все спрятанные бомбы, которыми она обвешалась с головы до ног. Затем её всю в слезах уводит в камеру ухмыляющийся капитан кавалерии. И такое происходит не меньше раза в неделю.",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "Конечно, Кли каждый раз пытается убрать беспорядок, который она натворила. Однако из-за своей неугомонности она зачастую делает только хуже. Однажды она решила извиниться за своё баловство и пожарить на всех рыбу, но взорвала жаровню. Потом она решила потушить пожар с помощью... ветра, и тогда пламя поглотило уже всю равнину. По своей натуре Кли - очень добрый ребёнок, но из-за игривости и чрезмерного любопытства она никогда не успевает подумать перед тем, как что-то сделать. Она осознаёт вину за каждую свою проделку и каждый раз пытается всё исправить. Однако стоит Джинн выпустить Кли из одиночного заключения на волю, как через несколько дней в Мондштадте вновь раздаются взрывы. Рыцарь Искорка самыми неожиданными способами доказывает, что не зря носит свой титул.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Хоть Кли доставляет Ордо Фавониус и Мондштадту немало неприятностей, она далеко не новичок, который только путается под ногами у рыцарей. Напротив, при правильном обращении её навыки владения взрывчаткой оказываются весьма полезными. Как-то раз Джинн смогла отразить вторжение хиличурлов только благодаря талантам Кли, но при этом разрушив большую часть гор Буревестника из-за переизбытка взрывчатки... Излишне говорить, что все удивились. К счастью, никто из рыцарей не пострадал. С тех пор по Мондштадту ходят слухи о «Красном рыцаре гор Буревестника». Люди говорят, что она одета в красное и владеет тайным сокровищем Ордо Фавониус... Но только Кли знает, что это за «тайное сокровище».",
-                "Tips": [
-                    "Уровень дружбы 5",
-                    "Завершите главу «Настоящее сокровище»"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Для Кли рыцари Ордо Фавониус стали её семьёй, однако её кумиром всё же является великая искательница приключений, автор «Путеводителя по Тейвату», а также её мать - Алиса. Кли верит, что она всё знает и умеет. Именно она научила Кли готовить взрывные смеси и собирать детонаторы, а также поощряла её, когда Кли придумывала новые рецепты всё более красочных фейерверков. Как Кли узнала, где нужно установить заряды, чтобы снести весь утёс Звездолова... Или как они смущённо показывали друг другу языки, когда попались, и Хоффман, рыцарь Ордо Фавониус, делал им выговор... Все эти воспоминания о матери Кли бережно хранит в сердце. Такова была жизнь, пока родители Кли не собрались в далёкое и очень опасное путешествие, и не доверили заботу о ней Альбедо и рыцарям Ордо Фавониус. Хоть Кли ещё маленькая, она уже знает, что хочет стать такой же отважной, как её мама. Однажды мама будет гордиться её творениями.",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Настоящее сокровище»"
-                ]
-            },
-            {
-                "Title": "«Додоко»",
-                "Content": "Додоко - первый и лучший друг Кли. Давным-давно эту куклу сшила для неё мать. Алиса прикрепила её к четырёхлистному клеверу и повесила на огромный рюкзак Кли. С тех пор Додоко и Кли неразлучны. Мама сказала, что так Кли не останется без друга, и даже в моменты одиночества ей будет с кем пошептаться. А в случае опасности они друг друга защитят - совсем как Эмбер и Барон Зайчик. Это не на шутку обеспокоило рыцарей. Подобно другим изобретениям Алисы и её дочери, кукла эта тоже могла в один прекрасный момент взорваться. Имя «Додоко» Кли выбрала ей сама. Когда у неё спросили, что оно означает, малышка долго краснела и, наконец, вымолвила:<br>«Оно означает... лучший друг Кли!»",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Не спрашивайте Кли, как ей достался Глаз Бога - она и сама толком не знает. Будучи от природы одарённой подрывницей, она получила признание богов ещё совсем ребёнком. По словам самой Кли, она создавала «бомбу огромнее преогромной!» Это была её первая самостоятельная работа, и результат оказался далёким от ожидаемого - бомба всего лишь разнесла её крохотную мастерскую, оставив груду дымящегося пепла. Разочарованная Кли тут же обрадовалась, когда среди углей показался пламенный Глаз Бога. Но почему она его получила? Благодаря таланту и страсти ко взрывчатке, унаследованного от матери индивидуализма или кристально чистой душе? В любом случае такой желанный артефакт достался Кли в самом беззаботном возрасте. Что бы ни выпало на её долю, с таким «подарком» она не расстанется.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Рыцарь Искорка из Ордо Фавониус явилась на службу! ...Там было что-то ещё, но я забыла. У Кли не очень хорошая память...",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Добыча",
-                "Content": "Сегодня Кли была самой храброй! Я нашла очень странную ящерицу! Хочешь, я тебе её покажу?",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Приключения",
-                "Content": "Пойдёшь со мной глушить рыбу? Меня закроют на весь день, но это того стоит! Ведь рыба такая вкусная!",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Правила",
-                "Content": "«В городе что-то взорвётся - Кли плохо придётся»; «Если кого-то поранит, Джинн злая станет»; «Если в Мондштадте бум случится, Кли за решёткой очутится» - вот правила выживания в Ордо Фавониус для Кли.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Муа-ха-ха-ха, повезло, что все мои бомбы - непромокайки!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "А?! Я что-то взорвала?! Ох, это всего лишь гром гремит...",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Дорогой Анемо Архонт, пожалуйста, сделай так, чтобы бомбы Кли летели в правильную сторону и взрывали только плохих злодеев. Конец.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро! Можно сегодня с тобой поиграть? Пожа-а-алуйста? Пошли за приключениями!",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Обед! Что ты будешь? Давай посмотрим, может в «Путеводителе по Тейвату» есть что-нибудь интересненькое...",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Добрый вечер! Можешь сказать Хоффману, что Кли уже не ребёнок и ей можно выходить играть по вечерам? Пожалуйста, возьми меня с собой поиграть!",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Эй... Хм... Я знаю, что сказала, что не хочу домой, но уже ночь и я заблудилась в темноте, и не знаю, как вернуться... Можешь проводить меня домой? Пожалуйста?",
-                "Tips": []
-            },
-            {
-                "Title": "О Кли: Несчастные случаи",
-                "Content": "Ох... Я сломала одну из лопастей на мельнице. Мне очень жаль...",
-                "Tips": []
-            },
-            {
-                "Title": "О Кли: Компенсация",
-                "Content": "Кстати, у меня очень хорошо получается чинить всякие вещи. Я могу помочь! Что? Что значит «детский труд»? Это значит, что я не могу помочь?",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Рыцари",
-                "Content": "Хе-хе, да, ты почётный рыцарь, но я стала Рыцарем Искоркой намного раньше... Это значит, что я круче тебя, да? Поэтому ты долж{F#на}{M#ен} делать то, что я тебе говорю! Эм... Ты можешь никому ничего не говорить о произошедшем? Это был несчастный случай...",
-                "Tips": [
-                    "Complete \"For a Tomorrow Without Tears\""
-                ]
-            },
-            {
-                "Title": "О нас: Друзья",
-                "Content": "Нет! Сейчас только девять часов. Я останусь смотреть выступление цирка в полночь. Ты долж{F#на}{M#ен} быть моим лучшим другом! Даже не думай отправлять меня домой!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "Эта стекляшка - подарок от Анемо Архонта, который говорит, что я молодец? Но что я такого сделала? Хм, всё-таки он бог свободы, наверное, поэтому я ему понравилась? Хорошо, с этого момента я буду благодарить Барбатоса и свободно взрывать столько рыбы, сколько захочу! Я всё правильно делаю?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся...",
-                "Content": "Нельзя взрывать стены в штабе Ордо Фавониус. Как жаль, ведь тогда бы можно было легко сбегать из заключения... Но если бы я попыталась взорвать стену, Джинн засадила бы меня за решётку навсегда. Кэйа сказал, что она сама так сказала.",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "На спине у ящериц разные узоры, и из сушёных хвостов некоторых ящериц можно делать порох. Я знаю, потому что мне рассказал Альбедо.",
-                "Tips": []
-            },
-            {
-                "Title": "О Рэйзоре...",
-                "Content": "Мы с Рэйзором лучшие друзья! Когда случается какая-то проблема, он быстро находит решение и делает так, чтобы я не волновалась. Но... большинство этих проблем происходят из-за меня...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О родителях...",
-                "Content": "Мои мама с папой - самые крутые искатели приключений в Тейвате! Мама пишет «Путеводитель по Тейвату», поэтому все рестораны и постоялые дворы в мире пытаются им угодить.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кэйе...",
-                "Content": "Кэйа самый лучший! Он помог мне написать «Правила выживания в Ордо Фавониус» и он всегда помогает мне, если я попадаю в какие-нибудь неприятности.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Об Эмбер...",
-                "Content": "Эмбер самая лучшая! Барон Зайчик такой пушистый, он ещё и взрывается! Так круто!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Джинн...",
-                "Content": "Джинн самая лучшая! Но я её боюсь...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Дилюке...",
-                "Content": "Взрослый ворчун... Почему он никогда не улыбается?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Лизе...",
-                "Content": "Лиза самая лучшая! Она всегда угощает меня какими-нибудь вкусняшками, когда я прихожу к ней в мастерскую. Хм... Я совсем забыла, что хотела попроситься сделать себе немного пороха в её мастерской.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Беннете...",
-                "Content": "Беннет самый лучший! С ним я нахожу так много сокровищ, но он почему-то не находит ничего. Интересно, почему...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Дионе...",
-                "Content": "Диона самая лучшая! Она сказала: «Я уничтожу всю винную индустрию в этом городе». А я ей помогу своими бомбами! Только вот я не знаю, что такое «винная индустрия». Это такой монстр?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Об Альбедо...",
-                "Content": "У нас с Альбедо есть секретный пароль! Каждый раз, когда он вывешивает на дверь табличку «Не беспокоить, проводится эксперимент», - это значит «Приходи в другой раз, Кли». Альбедо такой хороший и терпеливый. Я совсем не против подождать, пока он закончит свою работу.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Моне...",
-                "Content": "Мона самая лучшая! Нам так весело играть вместе с ней и Альбедо. Но она часто говорит вещи, которые я не понимаю... Но всё равно с ней очень весело!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Сахарозе...",
-                "Content": "Сахароза самая лучшая! Она спросила, хочу ли я прыг-скок бомбу, которая бы ещё и бегала. Конечно, я хочу! Не меньше ста штук! И я раскидаю их по всему Мондштадту, на каждой улочке, сквере и лестнице!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Узнать больше о Кли I",
-                "Content": "Привет! Ты приш{F#ла}{M#ёл} поиграть с Кли?",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше о Кли II",
-                "Content": "Да! Это моя новая бомба, теперь она ещё круче! Что думаешь? Классно, правда? Только... Если ты увидишь такую где-нибудь рядом с огнём, то это не моя. Не. Моя.",
+                "Title": "Character Story 2",
+                "Content": "\"The apple doesn't fall far from the tree...\"<br>Jean sighs to herself as she sits down at her desk, head in hands, faced once again with a stack of damage reports.<br>Carts blasted beyond repair, storage shacks burnt down, forest fires that the knights barely managed to contain...<br>Not to mention the suspiciously high number of deaths from unnatural causes among the fish of Starfell Lake.<br>There's only one potential culprit behind all of this, and she just so happens to be one of their own...<br>\"Klee!\"<br>Faced with Jean's stern glare, the harmless-looking Klee surrenders all her concealed explosives.<br>She is then escorted to solitary confinement, despite her protests amidst floods of tears.<br>This occurs about once or twice a week at the Knights of Favonius.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Кли III",
-                "Content": "Когда сидишь одна в камере, есть много времени, чтобы придумывать новые формулы пороха... Но лучше, конечно, не сидеть в камере.",
+                "Title": "Character Story 3",
+                "Content": "Of course, Klee always tries to help clean up the messes she's made.<br>However, sometimes her reckless personality makes things worse still.<br>For example, she once wanted to apologize to everyone by making some BBQ fish, but ended up blowing the stove sky-high.<br>Then there was the time she got into a fluster and tried to put the fire out... with wind — which obviously resulted in the whole plain going up in flames.<br>Klee is not a bad kid by nature, it's just that her curious and playful nature always results in her failing to think before she acts.<br>And every time she gets into trouble, she guiltily tries to make up for it.<br>Though once Jean lets Klee out of solitary confinement, there's usually no more than a day or two before the sound of explosions return to Mondstadt.<br>The \"Spark Knight\" always manages to live up to her title in a range of unexpected ways.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Кли IV",
-                "Content": "Это Додоко, мой старый лучший друг! Пожалуйста, запомни это имя! Додоко, а не «эта детская кукла, которая болтается на рюкзаке Кли»!",
+                "Title": "Character Story 4",
+                "Content": "Though Klee always ends up causing trouble for the Knights of Favonius and Mondstadt, she isn't just some rookie who drags the team down.<br>On the contrary, her skills with explosives can be quite handy if applied correctly.<br>Once, Jean was able to defeat a horde of invading hilichurls utilizing Klee's special talents alone.<br>However, Klee also forever changed the face of Stormbearer Mountains in that same operation due to recklessly placing too many charges...<br>Needless to say, everyone was more than a little shocked, but at least no one from the Knights of Favonius was injured.<br>Since then, the legend of the \"Red Knight of the Stormbearer Mountains\" began to circulate around Mondstadt.<br>Rumor has it that she is cloaked in red, and clutches the greatest treasure the Knights of Favonius have.<br>However, only Klee knows what this \"treasure\" truly is.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"True Treasure\""
                 ]
             },
             {
-                "Title": "Узнать больше о Кли V",
-                "Content": "Спасибо, что помогаешь мне каждый раз, когда я попадаю в неприятности! У меня для тебя есть подарочек в знак благодарности - это жареная рыба по моему особому рецепту! Он заключается в том, что нужно глушить рыбу взрывчаткой! Тогда она выпрыгивает из воды, и уже поджаренная падает на землю. Только это секретный рецепт, никому его не рассказывай. Просто веди себя так, как будто ты ничего не знаешь.",
+                "Title": "Character Story 5",
+                "Content": "To Klee, the Knights of Favonius are family, and she can't imagine life without them. Her biggest role model, however, is still her birth mother — the avid adventurer, Alice.<br>A highly renowned adventurer and author of the popular Teyvat Travel Guide, there is nothing this incredible mother cannot do — as far as Klee is concerned, anyway.<br>Whether it's the way she used to guide Klee step-by-step through the techniques for adding gunpowder and selecting fuses, or the encouragement she'd give Klee to express her creativity through ever-bolder and more beautiful fireworks...<br>Or that time she taught her how to identify Starsnatch Cliff's load-bearing points, then place explosive charges accordingly to bring the whole thing down...<br>Or that time they stuck their tongues out at each other awkwardly while being told off by Huffman of the Knights of Favonius...<br>Klee has many treasured memories of her mother.<br>This was the way things were until her parents left to travel to somewhere dangerous and far away. They entrusted Klee to the care of Albedo and the Knights of Favonius.<br>Though still small, Klee knew she would one day become just like her mother.<br>One day, her explosives would become something that her mother would be proud of.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"True Treasure\""
+                ]
+            },
+            {
+                "Title": "\"Dodoco\"",
+                "Content": "Dodoco is Klee's first friend, and one of her best.<br>A very long time ago, her mother made this doll for her by hand.<br>Alice affixed it to Klee's four-leaf clover, and hung on her big backpack.<br>From that day forth, Klee and Dodoco became inseparable.<br>Her mother said that this would ensure that Klee would never be lonely and that she would have a friend to confide in even when she was alone.<br>They would also protect each other in times of danger, just like Amber and Baron Bunny.<br>This, however, worried the Knights quite a fair bit — considering the other things Alice and her daughter had invented, perhaps this, too, might explode at any time...<br>\"Dodoco\" is a name Klee picked herself.<br>When asked what this name meant, she flushed red for a good long while before replying: \"It means... Klee's best friend!\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Asking Klee how she obtained a Vision will probably get you nowhere — she doesn't know, either.<br>A natural-born pyromaniac, Klee had already been acknowledged by a Vision from a very young age.<br>According to Klee herself, she had been creating a bomb that was \"even bigger than super big!\"<br>This was her very first solo project, but the results were far from expected—<br>Well, she \"only\" blew her small workshop sky high, leaving a mountain of smoking ash.<br>But rather than being disappointed, Klee was pleasantly surprised to see a flaming Vision emerge from those ashes.<br>How did Klee receive this divine acknowledgment?<br>Was it her talent and passion for explosives, the individualistic nature she got from her mother, or her shining innocence?<br>Regardless, Klee had already obtained such a coveted item at a tender, carefree age.<br>Regardless of what she faces as she grows up, she will never give this \"present\" up.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Spark Knight Klee of the Knights of Favonius, reporting for duty! ...There's some more, but uh, I forgot. I'm not so good at remembering...",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Spoils",
+                "Content": "Klee was a brave girl today! I found a really weird-looking lizard! Want me to show it to you?",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Adventures",
+                "Content": "Do you wanna come fish blasting with me? I'll get grounded for a whole day, but it's way worth it coz the fish taste sooo goood!",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Rules",
+                "Content": "\"Explosion inside city wall, grounded be thy woe,\" \"Explosions can hurt people, Jean can be dreadful,\" \"Mondstadt be bombed, Klee be doomed.\" Those're the survival rules that the Knights of Favonius gave me.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Mwuhahaha, lucky all my new bombs are waterproof!",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "What'd I blow up!? ...Oh wait, it's just thunder and lightning. Phew.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Dear Anemo God, please make Klee's bombs blow in the right direction and only blow up bad guys. The end.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning! Can I come play with you today? Pleeeease? I wanna go on an adventure!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Lunchtime! What do you wanna eat today? Let me see if the Teyvat Travel Guide has any suggestions...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening! Can you please tell Huffman that Klee is not a baby and is definitely allowed out to play at night? Please take me out to play together!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Hey... Um... I know I said I don't wanna go home and all, but now it's nighttime and I can't find my way home in the dark... Can you please take me home on your way back? Pleeeease?",
+                "Tips": []
+            },
+            {
+                "Title": "About Klee: Incidents",
+                "Content": "Ohhhhh... I broke one of the blades on the windmill— I'm really sorry!",
+                "Tips": []
+            },
+            {
+                "Title": "About Klee: Reparations",
+                "Content": "I'm really good at fixing things though. I can help! Huh? What do you mean that's child labor? What even is child labor? Does that mean I can't help?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Knights",
+                "Content": "Hee-hee, you're an Honorary Knight but I've been a Spark Knight longer... That means I'm higher up than you, right? So you have to do what I say! So, um... Ca—Can you not say anything about the big disaster I caused? It was an accident...",
+                "Tips": [
+                    "Complete \"For a Tomorrow Without Tears\""
+                ]
+            },
+            {
+                "Title": "About Us: Playmates",
+                "Content": "No! It's only nine o'clock, I'm staying up to watch the circus' special midnight performance! You're supposed to be my best friend! Don't even think about trying to send me home!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Кли...",
-                "Content": "Я люблю пушистые вещи! Например, Додоко! И одуванчики! И волосы Рэйзора!",
+                "Title": "About the Vision",
+                "Content": "This little marble is supposed to be a present from Barbatos to say well done? Well done for what though? ...Hmm, he is the god of freedom I guess, maybe that's why he likes me? Alright, from now on I'll say thank you to Barbatos by showing that I have the freedom to blow up as many fish as I want! ...Am I doing it right?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "At the Knights of Favonius building, you're not allowed to blow up the walls. Shame, it would make getting out of solitary confinement way easier... but if I did so much as try to blow up the wall, Jean would make sure Klee never sees the light of day again. That's what Jean said, Kaeya told me.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Кли...",
-                "Content": "Эх, ты очень хорош{F#ая}{M#ий}, а я очень плохая. Пошли играть, когда я досижу в своей камере и подумаю над тем, как плохо себя веду...",
+                "Title": "Interesting Things",
+                "Content": "Every lizard has a different pattern on his back, and some of them you can use their dried-out tails to make gunpowder with. I know because Albedo told me so.",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Мондштадтские окуни такие вкусные, особенно те, что водятся в Сидровом озере! Я не шучу, даже моя мама так думает.",
+                "Title": "About Razor",
+                "Content": "Razor's one of my best buddies! Whenever a disaster happens, he always knows the best way to fix it and helps keep Klee safe. Um, but most of the time I'm the one who caused the disaster...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Parents",
+                "Content": "My mom and dad are the famousest travelers in Teyvat! Mom writes the Teyvat Travel Guide, so all the restaurants and hotels in the whole world care what she thinks about them.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaeya",
+                "Content": "Kaeya is the best! He wrote the Favonius Survival Rulebook for me and he always helps me cover it up when I make a big disaster.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Amber",
+                "Content": "Amber is the best! Baron Bunny is so fluffy and he even explodes! So. Cool.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "Master Jean is the best! But she's also a little bit scary.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "He's one of the weird grown-ups. He's so grumpy all the time... Why does he never smile?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "Lisa is the best! She always sneaks me some treats when I visit her at the workshop. ...Huh, I just remembered I was gonna ask her if I could use the workshop to make some new gunpowder. But I totally forgot...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Bennett",
+                "Content": "Bennett is the best! I always find way more treasure if I go adventuring with Bennett! ...But he never finds any. Why is that, anyway?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diona",
+                "Content": "Diona is the best! I like listening to her, last time I heard her say, \"I'm gonna destroy the wine industry in this city if it's the last thing I do!\" And I'm gonna help her using my bombs! ...I don't know what a wine industry is though. Is it a monster?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Albedo",
+                "Content": "Me and Albedo have a secret code! Whenever he puts a sign on his workshop door saying \"Experiment in Progress,\" that's code for \"Come Back Later, Klee.\" Albedo's really nice and he's so patient with me, so I don't mind waiting until he's finished with his work.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mona",
+                "Content": "Mona is the best! It's so much fun when she comes to play with me and Albedo. She talks about all these amazing things, and I don't understand most of it but... Ah, I just love it when Mona comes round!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sucrose",
+                "Content": "Sucrose is the best! This one time she asked me if I wanted a Jumpy Dumpty that can run as well as jump. Tee-hee, well duh! Of course I do, I want hundreds of them! I wanna put them on every street, every staircase, and every square in Mondstadt!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Klee: I",
+                "Content": "Hello, are you here for playtime with Klee?",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Ненавижу мондштадтских крабов! Всех крабов! Я хочу идти играть, а не сидеть и целый день чистить краба...",
+                "Title": "More About Klee: II",
+                "Content": "Yeah! This is my new and improved bomb! Whaddya think? Great huh? ...Oh, but ahh... If you find it near any fires, it's not mine. Definitely. Not. Mine.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Klee: III",
+                "Content": "Sure, time in solitary confinement gives lots of time to think about new gunpowder formulas... But it'd still be better to not be in solitary in the first place.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Klee: IV",
+                "Content": "This is Dodoco, my oldest and bestest friend! Okay, now I've introduced you, don't forget her name again alright? No more calling Dodoco \"that silly doll Klee always hangs on her rucksack.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Klee: V",
+                "Content": "Thanks for helping me out every time I get in trouble! I have a thank-you present for you — barbecued fish, made with my own secret recipe! ...Okay, so the secret recipe is exploding the fish out of the water. Tee-hee, they're fully cooked by the time they land! But it's a secret, right, so you don't get to tell anybody. Just pretend like you don't even know.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Klee's Hobbies",
+                "Content": "I like things that are fluffy~! Like Dodoco! And dandelions! And Razor's hair!",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Вкуснятина! Вкуснятина! Ох, Кли уже объелась...",
+                "Title": "Klee's Troubles",
+                "Content": "*sigh* You're a good person, but I'm a bad girl. Once I'm out of solitary confinement and am done reflecting on my actions, we can go play together again, okay?",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Ура! Я поем вкусненького! Я так рада! Спасибо!",
+                "Title": "Favorite Food",
+                "Content": "Mondstadt's basses are delicious, especially the ones you grab yourself from Cider Lake! I'm not even kidding, even my mom thinks so.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Выглядит вкусненько, но на вкус... Хи-хи, может, поможешь мне? Ну пожалуйста!",
+                "Title": "Least Favorite Food",
+                "Content": "I hate, hate, hate Mondstadt's crabs! All of them! I wanna go out and play, I don't wanna just sit there tryna de-shell a crab all day...",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "♪С днём рожденья тебя! С днём рожденья тебя! С днём рожденья тебя, дорог{F#ая}{M#ой} путешественни{F#ца}{M#к}! С днём рожденья тебя!♪ Ты ведь старше меня? Значит и дней рождения у тебя было больше, чем у меня... Ох, я так тебе завидую!",
+                "Title": "Receiving a Gift: I",
+                "Content": "Yummy, yummy! Oof, I'm so full...",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Вот и всё. Изобретение новой бомбы завершено. А теперь бежим отсюда, пока Джинн не узнала!",
+                "Title": "Receiving a Gift: II",
+                "Content": "Yay, I got to eat something tasty today. I'm so happy! Thank you!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "It looks yummy, but it's kinda hard work to eat... Hee-hee, how about you help me? Pretty please!",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "♪Happy birthday to you, happy birthday to you, happy birthday dear Traveler, happy birthday to you!♪ You're older than me right? That means you've had way more birthdays than me... I'm sooo jealous!",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Mm, new-bomb research complete! Now, let's get outta here before Jean finds out...",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "О да, я стала лучше! Но как говорит Джинн: «Саморазвитие - это долг каждого гражданина». По её словам, этому можно немножко порадоваться, но не чересчур.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Aw yeah, I improved again! But as Jean says, \"Continuous self-improvement is one's duty.\" She says that means I'm allowed to be a bit happy about it, but not the most happy I've ever been in my whole life about it.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Спасибо, что помогаешь мне собирать материалы для моих исследований! Если когда-нибудь захочешь научиться делать бомбы, я обязательно сама тебя научу!",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Thanks for helping me gather so much stuff for my research! If you ever wanna learn how to make a bomb, I can teach you y'know.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Я помню, что, когда в первый раз услышала взрыв, я вовсе не напугалась. Потом я узнала, что это не «нормально», и большинство людей бы испугалось. Но ты ведь тоже не боишься моих бомб? Хе-хе, я так и знала! Вот почему ты мо{F#я}{M#й} сам{F#ая}{M#ый} лучш{F#ая}{M#ий} {F#по}друг{F#а}!",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I remember the first time I ever heard an explosion... I wasn't scared at all. Later on, I found out that apparently, that's not \"normal,\" and most people would've been scared. But hey, you're not scared of my bombs right? Tee-hee, I knew it! That's why you're my bestest friend ever!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Прыг-скок бомба!",
+                "Title": "Elemental Skill: I",
+                "Content": "Jumpy Dumpty go!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Бим, бам, бом!",
+                "Title": "Elemental Skill: II",
+                "Content": "Boing, boing, boom!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Пиу-пиу!",
+                "Title": "Elemental Skill: III",
+                "Content": "Pieew.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Грохот и искры!",
+                "Title": "Elemental Burst: I",
+                "Content": "Sparks 'n' Splash!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Пламенный восторг!",
+                "Title": "Elemental Burst: II",
+                "Content": "Blazing Delight!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Пусть они взлетят на воздух!",
+                "Title": "Elemental Burst: III",
+                "Content": "Blow them aaaalll up!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Ля-ля-ля!",
+                "Title": "Sprint Start: I",
+                "Content": "Lalala~",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта II",
-                "Content": "Та-да-да!",
+                "Title": "Sprint Start: II",
+                "Content": "Da-da-da~",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Больше сокровищ, больше сокровищ! Хи-хи...",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "More treasure, more treasure! Hee-hee...",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Ура, блестяшка!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Yay, shiny!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Может, под землёй есть ещё...",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Maybe there's even more buried below...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Ну, зачем так делать?!",
+                "Title": "Low HP: I",
+                "Content": "What did you do that for!?",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Джи-и-и-инн... Меня обижают!",
+                "Title": "Low HP: II",
+                "Content": "Jeeeean... they're picking on me!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Что-то меня мутит...",
+                "Title": "Low HP: III",
+                "Content": "I feel kinda woozy...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Если хочешь, я устрою большой взрыв!",
+                "Title": "Ally at Low HP: I",
+                "Content": "I can make a big bang if you want!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Ты в порядке?",
+                "Title": "Ally at Low HP: II",
+                "Content": "Are you okay?",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Ура, получилось! Нет, стоп, показалось...",
+                "Title": "Fallen: I",
+                "Content": "Yay, I did it! Oh wait, no I didn't...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Кли... Хочет домой...",
+                "Title": "Fallen: II",
+                "Content": "I wanna go home now...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Это вышло случайно...",
+                "Title": "Fallen: III",
+                "Content": "It was an accident...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Нечестно!",
+                "Title": "Light Hit Taken: I",
+                "Content": "No fair!",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Это так больно!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "That really hurt!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Кли поможет!",
+                "Title": "Joining Party: I",
+                "Content": "Klee can help!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Та-дам! Кли здесь!",
+                "Title": "Joining Party: II",
+                "Content": "Ta-da! Klee is here!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Да! Нас ждёт большое приключение!",
+                "Title": "Joining Party: III",
+                "Content": "Yea! Let's go on a big adventure!",
                 "Tips": []
             }
         ]
@@ -471,15 +471,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340012,
-                "Name": "Цветущий свет звёзд",
-                "Desc": "Изысканный наряд Кли для самых важных выступлений. Яркий, словно кремовый торт, украшенный цветами и алыми свечами. С ним счастье и улыбки наполнят ваши приключения.",
+                "Name": "Blossoming Starlight",
+                "Desc": "An exquisite outfit Klee wears only for the most important performances. The colors are brilliant, like a cake adorned with cream flowers and crowned with scarlet candles. With it comes happiness and smiles that will fill your adventures.",
                 "Icon": "UI_AvatarIcon_KleeCostumeWitch",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Резвые искры",
-                "Desc": "Наряд Кли. Яркий детский костюмчик с кожаным ранцем.",
+                "Name": "Shooting Spark",
+                "Desc": "Klee's outfit. A set of clothing for an energetic child that even comes with a matching leather backpack.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -487,9 +487,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108115,
             "JD": 108003,
-            "Name": "<b>Рыбный бутерброд</b>",
-            "Eff": "Увеличивает защиту всех членов отряда на 151 ед. на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
-            "Desc": "Особое блюдо Кли. В наказание за необдуманное использование взрывчатки с целью распугать рыбу, Джинн заставила Кли приготовить эти бутерброды для пострадавших рыбаков. Они оказались чрезвычайно вкусными. Теперь Джинн может быть уверена в том, что Кли никогда не умрёт с голоду. Даже после насыщенного взрывами дня.",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' DEF by 151 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Klee's specialty. By way of apology for wantonly using her bombs to scare away the fish, Jean instructed Klee to make this toast for the fishermen. It's filling and tasty. Klee will never starve again, even after a whole day of blast fishing.",
             "Recipe": {
                 "110001": 3,
                 "100079": 2,
@@ -498,8 +498,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Бомбочка</b>",
-            "Desc": "Именная карта.<br>Счастливая бомбочка Кли. Сможете ли вы определить по хвостику, какая это бомбочка: Прыг-скок или Додоко?",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Klee's lucky explosive — can you tell if it's Jumpy Dumpty or Dodoco? (Hint: Look carefully at the tail...)",
             "Pic": "UI_NameCardPic_Klee_P"
         }
     }

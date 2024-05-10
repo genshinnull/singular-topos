@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Зажигательный танец",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Dance on Fire",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "76.54%",
                                     "82.77%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "73.96%",
                                     "79.98%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "95.46%",
                                     "103.23%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "115.842%",
                                     "125.271%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Решительный жар",
-                        "Desc": "Синь Янь размахивает своим музыкальным инструментом, нанося <color style='color:#FF9999;'>Пиро урон</color> окружающим врагам, и создаёт щит из жаркой любви своих фанатов.<br>Поглощение урона щита зависит от защиты Синь Янь и от количества попавших под удар врагов:<br> ·  Не попадает или попадает по одному - щит 1 ур. «Импровизация»;<br> ·  Попадает по двум - щит 2 ур. «Вступление»;<br> ·  Попадает по трём и более - щит 3 ур. «Рейв», который также периодически наносит <color style='color:#FF9999;'>Пиро урон</color> окружающим врагам.<br><br>Щит обладает следующими свойствами:<br> ·  Во время активации накладывает на Синь Янь <color style='color:#FF9999;'>эффект Пиро</color>;<br><color style='color:#FF9999;'> ·  Пиро урон</color> поглощается с эффективностью 250%.<br><br><i>Синь Янь утверждает, что кульминация её выступления - это пиротехнические эффекты, которые являются физическим феноменом, никак не связанным с её Глазом Бога.</i>",
+                        "Name": "Sweeping Fervor",
+                        "Desc": "Xinyan brandishes her instrument, dealing <color style='color:#FF9999;'>Pyro DMG</color> on nearby opponents, forming a shield made out of her audience's passion.<br>The shield's DMG Absorption scales based on Xinyan's DEF and on the number of opponents hit.<br> · Hitting 0–1 opponents grants Shield Level 1: Ad Lib.<br> · Hitting 2 opponents grants Shield Level 2: Lead-In.<br> · Hitting 3 or more opponents grants Shield Level 3: Rave, which will also deal intermittent <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br>The shield has the following special properties:<br> · When unleashed, it infuses Xinyan with <color style='color:#FF9999;'>Pyro</color>.<br> · It has 250% DMG Absorption effectiveness against <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><i>Xinyan insists that these pyrotechnics are the apex of performative art, and that they are physical phenomena that have nothing to do with her Vision.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Xinyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон взмаха",
+                                "Desc": "Swing DMG",
                                 "ParamLevelList": [
                                     "169.6%",
                                     "182.32%",
@@ -251,67 +251,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Поглощение щита 1 ур.",
+                                "Desc": "Shield Level 1 DMG Absorption",
                                 "ParamLevelList": [
-                                    "104.04% защиты + 500.55273",
-                                    "111.843% защиты + 550.61499",
-                                    "119.646% защиты + 604.84906",
-                                    "130.05% защиты + 663.255",
-                                    "137.853% защиты + 725.83276",
-                                    "145.656% защиты + 792.58246",
-                                    "156.06% защиты + 863.50391",
-                                    "166.464% защиты + 938.59729",
-                                    "176.868% защиты + 1017.86249",
-                                    "187.272% защиты + 1101.29956",
-                                    "197.676% защиты + 1188.90845",
-                                    "208.08% защиты + 1280.68921",
-                                    "221.085% защиты + 1376.64185",
-                                    "234.09% защиты + 1476.76624",
-                                    "247.095% защиты + 1581.06262"
+                                    "104.04% DEF+500.55273",
+                                    "111.843% DEF+550.61499",
+                                    "119.646% DEF+604.84906",
+                                    "130.05% DEF+663.255",
+                                    "137.853% DEF+725.83276",
+                                    "145.656% DEF+792.58246",
+                                    "156.06% DEF+863.50391",
+                                    "166.464% DEF+938.59729",
+                                    "176.868% DEF+1017.86249",
+                                    "187.272% DEF+1101.29956",
+                                    "197.676% DEF+1188.90845",
+                                    "208.08% DEF+1280.68921",
+                                    "221.085% DEF+1376.64185",
+                                    "234.09% DEF+1476.76624",
+                                    "247.095% DEF+1581.06262"
                                 ]
                             },
                             {
-                                "Desc": "Поглощение щита 2 ур.",
+                                "Desc": "Shield Level 2 DMG Absorption",
                                 "ParamLevelList": [
-                                    "122.4% защиты + 588.88556",
-                                    "131.58% защиты + 647.78235",
-                                    "140.76% защиты + 711.58716",
-                                    "153.0% защиты + 780.3",
-                                    "162.18% защиты + 853.92096",
-                                    "171.36% защиты + 932.44995",
-                                    "183.6% защиты + 1015.88696",
-                                    "195.84% защиты + 1104.23206",
-                                    "208.08% защиты + 1197.48523",
-                                    "220.32% защиты + 1295.64648",
-                                    "232.56% защиты + 1398.71582",
-                                    "244.8% защиты + 1506.69312",
-                                    "260.1% защиты + 1619.57861",
-                                    "275.4% защиты + 1737.37207",
-                                    "290.7% защиты + 1860.07361"
+                                    "122.4% DEF+588.88556",
+                                    "131.58% DEF+647.78235",
+                                    "140.76% DEF+711.58716",
+                                    "153.0% DEF+780.3",
+                                    "162.18% DEF+853.92096",
+                                    "171.36% DEF+932.44995",
+                                    "183.6% DEF+1015.88696",
+                                    "195.84% DEF+1104.23206",
+                                    "208.08% DEF+1197.48523",
+                                    "220.32% DEF+1295.64648",
+                                    "232.56% DEF+1398.71582",
+                                    "244.8% DEF+1506.69312",
+                                    "260.1% DEF+1619.57861",
+                                    "275.4% DEF+1737.37207",
+                                    "290.7% DEF+1860.07361"
                                 ]
                             },
                             {
-                                "Desc": "Поглощение щита 3 ур.",
+                                "Desc": "Shield Level 3 DMG Absorption",
                                 "ParamLevelList": [
-                                    "144.0% защиты + 692.80658",
-                                    "154.8% защиты + 762.09686",
-                                    "165.6% защиты + 837.16132",
-                                    "180.0% защиты + 918.0",
-                                    "190.8% защиты + 1004.61285",
-                                    "201.6% защиты + 1097.0",
-                                    "216.0% защиты + 1195.16113",
-                                    "230.4% защиты + 1299.09656",
-                                    "244.8% защиты + 1408.80615",
-                                    "259.2% защиты + 1524.29004",
-                                    "273.6% защиты + 1645.54797",
-                                    "288.0% защиты + 1772.5802",
-                                    "306.0% защиты + 1905.3866",
-                                    "324.0% защиты + 2043.96716",
-                                    "342.0% защиты + 2188.32202"
+                                    "144.0% DEF+692.80658",
+                                    "154.8% DEF+762.09686",
+                                    "165.6% DEF+837.16132",
+                                    "180.0% DEF+918.0",
+                                    "190.8% DEF+1004.61285",
+                                    "201.6% DEF+1097.0",
+                                    "216.0% DEF+1195.16113",
+                                    "230.4% DEF+1299.09656",
+                                    "244.8% DEF+1408.80615",
+                                    "259.2% DEF+1524.29004",
+                                    "273.6% DEF+1645.54797",
+                                    "288.0% DEF+1772.5802",
+                                    "306.0% DEF+1905.3866",
+                                    "324.0% DEF+2043.96716",
+                                    "342.0% DEF+2188.32202"
                                 ]
                             },
                             {
-                                "Desc": "Периодический урон",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "33.6%",
                                     "36.12%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность щита",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Струны протеста",
-                        "Desc": "Синь Янь зажигает толпу игрой на своём инструменте, подкидывая окружающих врагов в воздух и нанося им физ. урон.<br>Жаркая атмосфера её выступления создаёт струи огня, которые наносят <color style='color:#FF9999;'>Пиро урон</color> окружающим врагам.<br><br><i>Этим номером Синь Янь заканчивала свои концерты, однако ей пришлось прекратить его исполнение, и не потому что это был опасный номер, а потому что у неё не было более захватывающего номера на случай, если кто-то выкрикнет «На бис!»</i>",
+                        "Name": "Riff Revolution",
+                        "Desc": "Strumming rapidly, Xinyan launches nearby opponents and deals Physical DMG to them, hyping up the crowd.<br>The sheer intensity of the atmosphere will cause explosions that deal <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br><i>Xinyan used to end all her performances with this move. She didn't stop because it was dangerous, however, but because she didn't have a more epic finale in case someone shouted \"Encore!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Xinyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "340.8%",
                                     "366.36%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Периодический урон Пиро",
+                                "Desc": "Pyro DoT",
                                 "ParamLevelList": [
                                     "40.0%",
                                     "43.0%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек."
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Выступление без публики",
-                        "Desc": "Уменьшает необходимое для получения уровня щита навыка <color style='color:#FFD780;'>Решительный жар</color> количество врагов:<br> ·  Щит 2 ур. - «Вступление»: требуется попадание по одному врагу;<br> ·  Щит 3 ур. - «Рейв»: требуется попадание по двум врагам и более.",
+                        "Name": "\"The Show Goes On, Even Without an Audience...\"",
+                        "Desc": "Decreases the number of opponents <color style='color:#FFD780;'>Sweeping Fervor</color> must hit to trigger each level of shielding.<br> · Shield Level 2: Lead-In requirement reduced to 1 opponent hit.<br> · Shield Level 3: Rave requirement reduced to 2 opponents hit or more.",
                         "Icon": "UI_Talent_S_Xinyan_05"
                     },
                     {
-                        "Name": "Вот это рок-н-ролл!",
-                        "Desc": "Щит навыка <color style='color:#FFD780;'>Решительный жар</color> увеличивает физ. урон персонажа на 15%.",
+                        "Name": "\"...Now That's Rock 'N' Roll!\"",
+                        "Desc": "Characters shielded by <color style='color:#FFD780;'>Sweeping Fervor</color> deal 15% increased Physical DMG.",
                         "Icon": "UI_Talent_S_Xinyan_06"
                     },
                     {
-                        "Name": "Улётный рецепт",
-                        "Desc": "При приготовлении идеального блюда, повышающего защиту, имеет 12% шанс получить дополнительное блюдо.",
+                        "Name": "A Rad Recipe",
+                        "Desc": "When a Perfect Cooking is achieved on a DEF-boosting dish, Xinyan has a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_Cook_Defense"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Фатальный разгон",
-                        "Desc": "При крит. попадании увеличивает скорость обычной и заряженной атаки Синь Янь на 12% в течение 5 сек.<br>Может возникнуть раз в 5 сек.",
+                        "Name": "Fatal Acceleration",
+                        "Desc": "Upon scoring a CRIT Hit, increases ATK SPD of Xinyan's Normal and Charged Attacks by 12% for 5s.<br>Can only occur once every 5s.",
                         "Icon": "UI_Talent_S_Xinyan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Выступление экспромтом",
-                        "Desc": "Увеличивает шанс крит. попадания физ. уроном навыка <color style='color:#FFD780;'>Струны протеста</color> на 100%, также при использовании навыка активирует щит 3 ур. - «Рейв».",
+                        "Name": "Impromptu Opening",
+                        "Desc": "<color style='color:#FFD780;'>Riff Revolution</color>'s Physical DMG has its CRIT Rate increased by 100%, and will form a shield at Shield Level 3: Rave when cast.",
                         "Icon": "UI_Talent_S_Xinyan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Сложный аккорд",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Решительный жар</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Double-Stop",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sweeping Fervor</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xinyan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Дикий ритм",
-                        "Desc": "Попадание навыком <color style='color:#FFD780;'>Решительный жар</color> понижает физ. сопротивление врага на 15% в течение 12 сек.",
+                        "Name": "Wildfire Rhythm",
+                        "Desc": "<color style='color:#FFD780;'>Sweeping Fervor</color>'s swing DMG decreases opponent's Physical RES by 15% for 12s.",
                         "Icon": "UI_Talent_S_Xinyan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Крики «Браво!»",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Струны протеста</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Screamin' for an Encore",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Riff Revolution</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xinyan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Адский рок-н-ролл",
-                        "Desc": "Уменьшает потребление выносливости заряженной атакой Синь Янь на 30%. Также при исполнении заряженной атаки Синь Янь получает бонус атаки равный 50% от её защиты.",
+                        "Name": "Rockin' in a Flaming World",
+                        "Desc": "Decreases the Stamina Consumption of Xinyan's Charged Attacks by 30%. Additionally, Xinyan's Charged Attacks gain an ATK Bonus equal to 50% of her DEF.",
                         "Icon": "UI_Talent_S_Xinyan_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Если в отряде не менее 3 персонажей разных элементов, мастерство стихий увеличивается на <color style='color:#99FFFFFF'>120</color> / <color style='color:#99FFFFFF'>150</color> / <color style='color:#99FFFFFF'>180</color> / <color style='color:#99FFFFFF'>210</color> / <color style='color:#99FFFFFF'>240</color>  ед."
+                    " "
                 ]
             }
         }

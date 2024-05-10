@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 신성한 사격술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 천지를 보살피는 바람이 화살 촉에 계속해서 모인다. 바람의 힘이 가득 찬 화살은 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Divine Marksmanship",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, favorable winds will accumulate on the arrowhead. A fully charged wind arrow will deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "20.382%+20.382%",
                                     "22.041%+22.041%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "44.376%",
                                     "47.988%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "52.374%",
                                     "56.637%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "26.058%+26.058%",
                                     "28.179%+28.179%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "50.654%",
                                     "54.777%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6단 공격 피해",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "70.95%",
                                     "76.725%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "높은 하늘의 노래",
-                        "Desc": "시와 노래와 함께 울려 퍼지는 바람을 소환해 흙먼지 위를 걷는 사물을 높은 하늘로 띄워보자.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>적이 있는 위치에 바람의 영역을 소환해 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 주고 적을 공중에 띄운다.<br><br><color style='color:#FFD780;'>홀드</color><br>자신을 중심으로 더 큰 바람의 영역을 만들어내 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 주고 적을 공중에 띄운다.<br>홀드하여 발동한 뒤 벤티는 바람을 타고 공중에 떠오른다.<br><br>공중에 띄워진 적은 짧은 시간 내에 천천히 추락한다.<br><br><i>사람과 신이 함께했던 시대에 수많은 노래가 사방으로 울려 퍼졌다. 이건 이미 오래전에 잊혀진 멜로디이다</i>",
+                        "Name": "Skyward Sonnet",
+                        "Desc": "O wind upon which all hymns and songs fly, bear these earth-walkers up into the sky!<br><br><color style='color:#FFD780;'>Press</color><br>Summons a Wind Domain at the opponent's location, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> and launching opponents into the air.<br><br><color style='color:#FFD780;'>Hold</color><br>Summons an even larger Wind Domain with Venti as the epicenter, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> and launching affected opponents into the air.<br>After unleashing the Hold version of this ability, Venti rides the wind into the air.<br><br>Opponents hit by Skyward Sonnet will fall to the ground slowly.<br><br><i>In the days when gods and men walked the earth together, the heavens were filled with countless songs. This melody has long since been forgotten.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Venti_01",
                         "ParamDesc": [
                             {
-                                "Desc": "짧은 터치 피해",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "276.0%",
                                     "296.7%",
@@ -251,27 +251,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "짧은 터치 재사용 대기시간",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "홀드 피해",
+                                "Desc": "Hold DMG",
                                 "ParamLevelList": [
                                     "380.0%",
                                     "408.5%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "홀드 재사용 대기시간",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "바람신의 시",
-                        "Desc": "천풍이 모여 만들어진 화살을 쏴 전방에 거대한 폭풍의 눈을 만들어내 적을 감아올려 <color style='color:#80FFD7;'>바람 원소 피해</color>를 계속 준다.<br><br><color style='color:#FFD780;'>원소 전환</color><br>폭풍의 눈은 스킬을 발동하는 동안 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>에 닿으면 상응하는 원소 속성을 획득하고 추가로 해당 속성 피해를 준다.<br>원소 전환은 스킬이 발동되는 동안 1회만 발생한다.<br><br><i>바람의 신을 칭송하는 수많은 잃어버린 시편 중 하나인 이 시는 그와 바람의 힘을 묘사했다</i>",
+                        "Name": "Wind's Grand Ode",
+                        "Desc": "Fires off an arrow made of countless coalesced winds, creating a huge Stormeye that sucks in opponents and deals continuous <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If the Stormeye comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>Many hymns written in praise of the Anemo Archon have been lost to time. This one sings of his mastery over the wind.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Venti_01",
                         "ParamDesc": [
                             {
-                                "Desc": "지속 피해",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "37.6%",
                                     "40.42%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "부가 원소 피해",
+                                "Desc": "Additional Elemental DMG",
                                 "ParamLevelList": [
                                     "18.8%",
                                     "20.21%",
@@ -360,47 +360,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초",
-                                    "8.0초"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "여풍의 포옹",
-                        "Desc": "<color style='color:#FFD780;'>높은 하늘의 노래</color>를 홀드하면 상승 기류가 생성된다. 지속 시간: 20초",
+                        "Name": "Embrace of Winds",
+                        "Desc": "Holding <color style='color:#FFD780;'>Skyward Sonnet</color> creates an upcurrent that lasts for 20s.",
                         "Icon": "UI_Talent_S_Venti_05"
                     },
                     {
-                        "Name": "폭풍의 눈",
-                        "Desc": "<color style='color:#FFD780;'>바람 신의 시</color> 효과 종료 후 벤티의 원소 에너지를 15pt 회복한다.<br>만약 원소 전환이 발생하면 같은 원소에 해당하는 파티 내 모든 캐릭터의 원소 에너지를 15pt 회복한다",
+                        "Name": "Stormeye",
+                        "Desc": "Regenerates 15 Energy for Venti after the effects of <color style='color:#FFD780;'>Wind's Grand Ode</color> end.<br>If an Elemental Absorption occurred, this also restores 15 Energy to all characters of that corresponding element in the party.",
                         "Icon": "UI_Talent_S_Venti_06"
                     },
                     {
-                        "Name": "항풍과 함께",
-                        "Desc": "파티 내 자신의 캐릭터의 활강 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
+                        "Name": "Windrider",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "쏘아 올린 창풍",
-                        "Desc": "<color style='color:#FFD780;'>조준 사격</color> 시 추가로 두 발의 분열된 화살을 발사한다. 각각 기존 화살의 33% 피해를 준다",
+                        "Name": "Splitting Gales",
+                        "Desc": "Fires 2 additional arrows per <color style='color:#FFD780;'>Aimed Shot</color>, each dealing 33% of the original arrow's DMG.",
                         "Icon": "UI_Talent_S_Venti_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "그리운 찬 바람",
-                        "Desc": "<color style='color:#FFD780;'>높은 하늘의 노래</color>는 적의 <color style='color:#80FFD7;'>바람 원소 내성</color>과 물리 내성을 12% 감소시킨다. 지속 시간: 10초.<br><color style='color:#FFD780;'>높은 하늘의 노래</color>에 의해 공중에 띄워진 적은 땅에 닿기 전에 <color style='color:#80FFD7;'>바람 원소 내성</color>과 물리 내성이 추가로 12% 감소한다",
+                        "Name": "Breeze of Reminiscence",
+                        "Desc": "<color style='color:#FFD780;'>Skyward Sonnet</color> decreases opponents' <color style='color:#80FFD7;'>Anemo RES</color> and Physical RES by 12% for 10s.<br>Opponents launched by <color style='color:#FFD780;'>Skyward Sonnet</color> suffer an additional 12% <color style='color:#80FFD7;'>Anemo RES</color> and Physical RES decrease while airborne.",
                         "Icon": "UI_Talent_S_Venti_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "천풍의 시",
-                        "Desc": "<color style='color:#FFD780;'>바람신의 시</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Ode to Thousand Winds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wind's Grand Ode</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Venti_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "자유의 찬 바람",
-                        "Desc": "벤티가 원소 구슬 혹은 원소 입자를 획득 후 <color style='color:#80FFD7;'>바람 원소 피해 보너스</color>를 25% 획득한다. 지속 시간: 10초",
+                        "Name": "Hurricane of Freedom",
+                        "Desc": "When Venti picks up an Elemental Orb or Particle, he receives a 25% <color style='color:#80FFD7;'>Anemo DMG Bonus</color> for 10s.",
                         "Icon": "UI_Talent_S_Venti_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "높은 하늘의 협주",
-                        "Desc": "<color style='color:#FFD780;'>높은 하늘의 노래</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Concerto dal Cielo",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Skyward Sonnet</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Venti_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "투쟁의 폭풍",
-                        "Desc": "<color style='color:#FFD780;'>바람신의 시</color>에 피격된 적은 <color style='color:#80FFD7;'>바람 원소 내성</color>이 20% 감소한다.<br>원소 전환이 발생할 경우 해당 원소 내성도 20% 감소한다",
+                        "Name": "Storm of Defiance",
+                        "Desc": "Targets who take DMG from <color style='color:#FFD780;'>Wind's Grand Ode</color> have their <color style='color:#80FFD7;'>Anemo RES</color> decreased by 20%.<br>If an Elemental Absorption occurred, then their RES towards the corresponding Element is also decreased by 20%.",
                         "Icon": "UI_Talent_S_Venti_04"
                     }
                 ]

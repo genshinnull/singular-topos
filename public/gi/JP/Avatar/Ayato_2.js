@@ -4,460 +4,460 @@ var _AvatarFetterConfig_ = {
     "66": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "三奉行の一人——社奉行神里家当主、神里綾人の名を稲妻で知らぬ者はいない。<br>しかし、優雅で心優しい「白鷺の姫君」綾華とは違って、兄 · 綾人に対する民衆の認知ははっきりとしたものではない。<br>人々はただ、彼が幕府の重鎮であり、名門貴族の当主であることしか知らないのだ。彼の詳細について聞かれた時、誰もが皆口をつぐんでしまう。<br>ある者はこう言う——「社奉行が主催する祭事や催しは、少しも手抜かりがない。それに、近隣住民の面倒もよく見てくださる。きっと奉行様の苦労あってのことだろう。」<br>しかし、またある者は言う——「ちっ、官界には公にできないもんが数多くある。裏のやり口を知らなけりゃあ、高官になんてなれないのさ。」<br>ただ、それらの言葉を神里綾人本人は気にしていない。<br>「私はただ…将軍様の下で真面目に仕事をし、職務を全うする役人に過ぎません。」",
+                "Title": "Character Details",
+                "Content": "As clan head of the Kamisato Clan, one of the great clans of the Tri-Commission, Kamisato Ayato is a household name in Inazuma.<br>However, people do not have quite the same clear impression of him as they do of the Shirasagi Himegimi, the elegant and kind Ayaka.<br>Most only know that he is an important figure in the Shogunate and the head of a famed noble house. But as for the details, there's little that they can say for sure.<br>Some people say that \"the Yashiro Commission's festivals and events are ever meticulous and have been full of consideration for the people. Surely the Commissioner's hand is in all such matters.\"<br>But others also say \"ah, but there is much to politics that should never see the light of day. And how could he have kept such a lofty position without a few tricks up his sleeve, hmm?\"<br>Ayato himself is unfazed by such comments.<br>\"Well, I consider myself merely a serious, dutiful public servant who owes his allegiance to the Almighty Shogun.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "稲妻名門の長男である神里綾人は、生まれた時から愛されて育ってきた。<br>両親は執務で忙しく、常にそばにいるわけではなかったが、それでも彼の面倒をよく見ていた。もちろん、日頃から「坊ちゃま」に色々と気を配ってくれた者も数多くいた。<br>年を重ねて少し大きくなると、綾人は父の求めに応じて、一族の「後継者」に足る能力を基準とし、複雑で難解な勉学に励んだ。<br>しかし、負担の大きな政務と一族復興の重圧から父は過労で重病を患い、不幸にも早くに逝去してしまう。<br>まだ年若かった綾人は、一族の地位が危機に瀕している中、権力争いの渦中へと身を投じることになったのである。<br>当時、まだ駆け出しであった若き青年に期待の目を向ける者など誰一人としていなかった。神里綾人は裕福な家で育った貴公子から、巷で噂される「神里家の可哀想な坊ちゃん」、そして政敵からは鼻で笑われる「見込みのない小僧」と呼ばれるようになった。<br>だが、その者たちの考えが間違いであったと、時間が証明することとなる。<br>当主の跡を継いだ神里綾人は、並々ならぬ大胆さと一流とも言える手腕によって、神里家の衰退をくい止め、一族の地位をより確固たるものにしたのだ。<br>手が回らなくなるほどの激務や悪意の潜んだ欺瞞、至る所に蔓延る詭謀…彼はそれらすべてを払いのけ、さらには自らに有利に働くよう利用した。<br>時が流れ、幕府と民から寄せられる社奉行神里家への声誉は、ますます高くなった。<br>今の神里綾人は紛うことなく、稲妻名門の筆頭格たる神里家の「当主」であり、要職に身を置く「社奉行様」だろう。",
+                "Title": "Character Story 1",
+                "Content": "Kamisato Ayato, as the eldest son of Inazuman nobility, was greatly loved from the moment he was born.<br>Though his parents were too busy to always spend time with him, they took good care of him, and in any case the \"young master\" never lacked for people around to look after his every need.<br>When he was somewhat older, he would, at his father's request, begin a complex and strict training regimen as the family successor.<br>But not all went as well as they might have hoped, and the pressures in the court and at home would weigh heavily on his father's health, resulting in an early passing.<br>The young Ayato was thus thrust into a battle for the survival of the clan's position.<br>In those days, none were impressed by this inexperienced youngster. Ayato went from being an elegant and refined princeling to \"the poor young master of the Kamisato Clan\" amongst the people, and \"that greenhorn\" amongst his political opponents.<br>Time, however, would prove these people wrong.<br>With extraordinary courage and some first-rate tactics, he did not leave the clan to languish. No, indeed, the Kamisato Clan's position would grow more stable than ever.<br>The heavy workload, malicious deceptions, and attempts to frame him at every turn he parried away, even turning them to his own advantage.<br>The passage of time has only increased the standing of the Yashiro Commission's Kamisato Clan in the Shogunate and with the people.<br>Today, Ayato is a clan head that a great house like the Kamisato Clan would be proud of, and a Yashiro Commissioner acknowledged by all.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "社奉行は鳴神の祭祀を司り、また文化や娯楽活動の管理をしている。神に通じ、民衆と心を通わす、筆頭格に恥じぬ存在だ。<br>無論、携わる領域が広まれば、仕事の量が増えるのは必然のこと。<br>ただ幸いにも、妹の綾華が兄に代わって家業の大半を引き受け、社奉行と民の間でされる交流をほとんど担ってくれている。そのおかげで、綾人はより政務に専念できるようになった。<br>幕府の役人との交渉は簡単なものではない。所属する奉行、一族、立場、そのすべてが各々で異なっている。一つの事柄に対して関わる者が多ければ多いほど、それを遂行するのは困難になる。<br>綾人の強みは、それら事柄の対処に長けているところだ。彼からしてみれば、人の行動はすべて利益に準じたものであり、要所さえ押さえていれば、相手を妥協させることができるという。<br>標的に狙いを定め、相手を自分の理論に引き込む。そして建前を織り交ぜながら諭し、少しばかりの恩を売れば大方の問題は解決する。<br>もし仮に相手が考えを変えない頑固者であっても、より強い勢力を引き合いに出して制圧すればいい——どれだけ地位が高く、尊大に構えていようとも、天の威光を揺るがせる者などいない、そうは思わないだろうか？<br>教養があり、礼儀を知る神里家当主は、やがて幕府の中で高い名声を手に入れた。<br>「これは…なかなかに難題だな。社奉行様に聞いてみたらどうだ？」<br>人々は常々そう口にする。<br>ただ、数多の手段を持つ綾人ではあるが、いつでも手を差し伸べるというわけではない。<br>すべての事柄が社奉行と関わっているとは限らないからだ。その上、他の勢力の僅かな利益のために、神里家を巻き込むのは割に合わないだろう。<br>大半の場合、綾人が熱い茶を手に持ちながら微笑みを携え、相手を立てつつ話に付き合うだけに留まる。<br>「まあまあ、長岡様、そう腹を立てる必要はございません。皆さん将軍様のために動こうとしているのです。他意など誰も持ってはいません。腹の内を明かして話し合えば、必ずや共に解決できるでしょう。」",
+                "Title": "Character Story 2",
+                "Content": "The Yashiro Commission is in charge of ritual matters on Narukami Island, and must also attend to matters of cultural leisure in such a manner that deities and the people alike are pleased — and they do, honoring their commission.<br>But with greater responsibilities come greater amounts of work.<br>Fortunately, his sister Ayaka shares much of the clan's responsibilities, with most of the interactions between the Commission and the people falling to her, allowing Ayato to spend most of his time on matters of governance.<br>Dealing with Shogunate officials is no easy matter. People come from different Commissions and clans, and their perspectives are very different. Any single task grows harder as the number of people involved grows.<br>Ayato's great strength lies in his ability to handle such matters. The way he sees it, people are driven by interest. Find leverage, and the other side will cooperate.<br>Find some goal that will bring the other party around to your logic, then pacify them with a few choice platitudes for the occasion, and most problems can be resolved.<br>And when dealing with the stubborn, one merely needs to appeal to a higher power to bear — after all, what mortal could gainsay the light of heaven itself, no matter how high their status or arrogant their attitude?<br>Over time, the knowledgeable and decorous Kamisato clan head gained quite the name for himself in the Shogunate.<br>\"Hmm... this matter seems quite hard to handle. Should we ask the Yashiro Commissioner?\"<br>So people would often say.<br>However, while Ayato is indeed full of ways and means, he will not simply help at any given moment.<br>Firstly, not every task is related to the Yashiro Commission. Secondly, it is simply not worth it for the Kamisato Clan to get itself involved for the sake of others' petty profit.<br>Mostly, Ayato will simply tag along as a junior figure, teacup in hand, doing little more than smiling.<br>\"Ah, come now, Sir Nagaoka. We are all loyal servants of the Almighty Shogun. Nothing more to it. We just need to be open with each other, and I'm sure we can resolve this issue together.\"",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "その身分と仕事の制限から、神里綾人が人前に姿を見せることはあまりない。町中を出歩く時間も滅多に取れないほどだ。ただ、それら制限は彼の新しいものを追求することへの妨げにはならない。<br>——朝起きて剣の稽古をしていると、たまに八重堂の者が門の外からこちらの様子を伺っているのが見える。どうやら、また「報告の作業」に来たようだ。そんな時は気付かぬふりをして、彼女がどのような新しいサボり文句を口にするのか聞く。機会があれば、それを「さりげなく」八重宮司に伝えるのもいいかもしれない。<br>——天守閣へ足を運び、時代後れの頑固者たちと会合をする際、発言を急ぐ必要はない。いい歳をしながら顔を赤くし、些細な利権や利益で争っているのを見るのは、実に愉快だからだ。<br>——町の辺りまで来て、ふと独特の感性を持つ屋台があることを思い出す。新しい料理はないか、商売はうまくいっているかを店主に尋ね、新商品を試しに買って味見をする。それが興味深いものであれば、家の者にも少し持ち帰る。<br>——近ごろ花見坂一帯でよく見かける鬼族の青年は、虫相撲の腕があまり達者ではないようだ。親切心から少し励ましの言葉をかけてやり、彼を立ち直らせる。何気ない雑談の中で、この赤鬼が「綾人」という名が何を意味するのか知らないことに気付いた…だがそれでいい、改まって説明する必要などない。<br>——帰り道、鎮守の森を歩いていると、妖狸にいたずらされている通行人を偶然見かけたため、その幻を見破った。もしも今後、妖狸たちの変化の術がより熟練されることになったら、自分に感謝してほしいものだ。<br>——たとえトーマほど有能な者でも、夕食の献立が思い浮かばない日がある。そんな時には、鍋遊びを提案する絶好の機会だろう。綾華は毎回、予想だにしない食材を入れてくる。さすがは自分の妹。<br>これらすべてが、社奉行様の楽しみなのだ。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "執事と家司の尽力により、神里屋敷は内も外も整然としている。しかし、ただ一か所を除いて——<br>神里綾人が使用した後の文机は、いつも散らかっているのだ。<br>無造作に広げられ、そのまま伏せられた本。雑多に積み重ねられた大小様々な書類。使用後の硯と墨汁も片付けられておらず、文机の下には将棋の駒や紙札が散らばっていることもある。<br>当主様が執務を終えると、使用人たちは毎回、文机や書斎の片付けに時間を費やすことになるという。<br>その時、乱雑に置かれた紙の間に小さな便箋が挟まっているのをよく見かける。手に取ってそれを見てみると、便箋の筆跡はすべて異なり内容も様々。<br>「若、家来からまた新鮮な花が届きました。花瓶を置くために机の一角を少し片付けておいたので、また倒してしまわないようお気を付けください。」<br>「当主様、本日は鳴神大社の巫女がいらっしゃいました。宮司様からお願いがあるそうです。とても重要なことらしく、離島の一部地区の収用に関する内容のため、神社へとご足労いただきたいとのことでした。」<br>「奉行様、『百代』未だ枯れず。枝はまだ伸びております、ご安心を。」<br>「お兄様、この間、旅人さんと一緒にお祭りへ行き、新しい料理を覚えました。旅人さんが異国からいらしたことを考慮して、料理に手を加えるべきか迷っています…お兄様はどう思いますでしょうか？」<br>「当主様、使用人たちではこの件を口にする勇気がないようなので、この婆やからお伝えさせていただきます。食べたいものがあれば、どうぞ何なりと家司にお申し付けください。勝手に厨房の食材を使うのはどうかご遠慮いただきたく存じます…当主様に料理をさせるわけにはいきません。皆が困惑してしまいます。」<br>神里綾人は多忙なため、朝早くに出て、夜遅くに帰ることが多い。彼に会えない時、神里屋敷ではこのようにして彼と連絡を取っている。<br>これは綾人が考えた方法である。神里家ではこの小さな便箋が、屋敷全体を支えているのだ。<br>ただ残念なことに、この方法を使うと元より散らかっていた当主様の机が、さらに散らかることになる…しかし、気にすることはない。これは些細な犠牲に過ぎないのだから。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "稲妻では、とある柏木の葉を神に捧げて祈ることがある。<br>ただ、神を祀る儀式は稲妻に数多とあるため、規模の小さいものはよく見過ごされてしまう。<br>もう随分と昔のことだが、綾人には今も忘れられないことがある。それは母から聞いた話だ。その柏木は常緑の高木であり、葉は針状ではないらしい。<br>葉は大きく、葉脈もとてもくっきりとしている。新たな葉が芽吹いても、古い葉が色褪せることはない。<br>そのため、それは「繁栄」を意味し、古くは食べ物を捧げる際の器としてよく使われていたそうだ。<br>現在では料理の盛り付けに葉を使うことはなくなったが、柏木の葉を捧げる習慣はそのまま残っている。<br>趣味の影響か、あるいは元より見聞が広く、知識が豊富だったからか、母はそれら祭礼のことになると淀みなく流れるように語る。<br>「神里家が代々社奉行を管理しているのは、生まれながらにして神を守る存在だからかもしれないわね。」<br>それに対して、幼い頃の綾人は完全に同意することができなかった。<br>神里家は神里家であり、家族のいる場所であると彼は考えていた。一族は家族がいてこそ存在するのであって、神に仕えることはただ流れに従って行う仕事に過ぎない。<br>しかし、このようなおこがましい考えを口になどできなかった。それに、興に乗って話をする母を遮るのはとても忍びない。<br>母がどんなに長く話しても、綾人は母の前に正座し、足が痺れても最後まで静かに聴いた。<br>歳月は流れ、綾人が成長すると、日々の時間を剣術と書物に費やした。「講師」は母親から父親に変わり、内容も祭礼の知識から一族の後継者に求められる必須科目へと変わった。<br>一族の責任という概念が、次第に綾人の生活における割合を占めていく。「雷電将軍」への認識も、もはや童心の中に浮かぶ幻想ではなく、正真正銘実在する神——稲妻の永遠と平和を守る大御所様となった。<br>「かつて、鳴神の恩恵を受けたことで、神里家は今日まで存続することができた。そのため何があろうとも、神里家は『永遠』の道を守護し、永久に将軍様に付き従う。」<br>「これは既に定まった約束であり、破ることの許されない一族の掟。しかと心に刻んでおきなさい。」<br>先祖の教えを読んでいた綾人は、その理由を既に少し理解していた。神里家の先祖が職務を疎かにした結果、国の重要な宝である「雷電五箇伝」に多大な損失を及ぼしてしまったのだ。八重宮司の進言によって将軍様の許しを得られていなければ、神里家は他の没落した有力者たちと共に消滅していただろう。<br>これは大御所様からの恩賜であり、神の眷属からの警告だった。<br>そのため、父の教誨に対して、神里綾人も当然それを踏み外すようなことはしていない。一族を守るという信念が何より大切であろうとも、彼は道理を弁えている——稲妻は雷神の守護により存続しており、稲妻の安定のみが、一族の長きに渡る繁栄を保証できる、と。<br>今後、稲妻の情勢がどのようになろうと、神里家だけは御建鳴神主尊に反旗を翻してはならない。<br>たとえ異議を心に秘めていようと、水面下深くにある暗い川の中に隠すのだ。<br>そう、かつて母が言っていたように——<br>神守の柏は古き枝をそのままに、新たな材へと生まれ変わる。<br>庭の椿は冬に呑まれることなく、澄んだ香りをかもし出さん。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "夢見材筆箱",
-                "Content": "幼い頃にもっとも退屈であった習字の授業が、今や良い暇つぶしになるとは、神里綾人本人でさえ思っていなかっただろう。<br>昔、秀麗な字を書くために練習に励んだのは、神里家長男たる身分に相応しくあろうとするためであった。<br>しかし今、様々な詩歌を時折模写するのは、思考を整理して静かに考える時間を自分に与えるためになっている。<br>もちろん、それ以外にも理由はある。手の空いている時でもまるで政務に追われているかのように見せることで、面倒なことや会いたくない者を後回しにしているのだ。<br>やがて、彼の身の回りの世話をする使用人たちは、当主様は将棋以外にも書道を趣味にしていると思うようになった。<br>そして、この話は人づてに広まり、多くの人が知ることになる。慶事や誕生日が訪れると、綾人のもとには良質な筆が贈り物として届くようになった。<br>しまいには、精巧で高価な羽毛筆を国外から仕入れ、奉行様に喜んでもらおうとする投機的な輩も多く現れる。<br>それに対し、綾人も特に説明をすることなく、精美な木箱を購入してそれら文具を収納した。<br>彼は元より目新しく珍しいものを好む。そのため、多種多様な新しい筆を試せるのは、実に愉悦を覚えることなのだ。<br>それに、様々な出自の贈り物には、贈り主に関する情報が含まれていることが多い。これら情報は綾人が彼らを掌握する手段の一つとなっている。<br>この筆箱は文具の収納のために買ったものだが、三つの特別な筆だけは未だその中に入れたことがない。<br>一つは作りが丁寧で、筆の持ち手は細く、社奉行の文机の上に直接置かれている。多少傷みはあるものの、書き心地はとても軽く滑らかであり、公文を書くのに使用している。<br>二つ目は、文机の一番下の引き出しにしまわれており、筆先が少し毛羽立っている。かつて愛用していたもので、子供の頃の習字の際に綾人が選んだものだ。初心者向けであるため、以前はよくトーマと綾華が借りていた。<br>三つ目は、骨董品が保管されているタンスの奥深くに隠されている。絹の袋に入っており、高級な素材と精巧な設計がなされたものだ。これは綾人が成人した日に、母から贈られたものである。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "何年も前のある夜のこと。病気で寝たきりだった父が突然、綾人をそばに呼んだ。<br>その夜、病で疲弊していた今までと比べ、父の様子は少し違っていた。ただ、厳かな表情をしてはいるものの、彼の目に浮かんでいる心配の色は隠せていない。<br>どうにか気力を振り絞り、父は綾人に聞く——「今日の修行は終わらせたか？」「夕食はしっかりと食べたか？」「剣術の修行に進歩はあったか？」<br>綾人がそれに一つ一つ答えると、父は満足気に微笑みながら頷いた。しかし、すぐにまた顔に陰りが差す。何かを言いたいのに、言えずにいるようなそんな表情だった。<br>長い躊躇いの後、母の憂いに満ちた眼差しを受けて、父は重々しく口を開いた——<br>「綾人、これを…覚えておきなさい。この先、神里家がどのようになろうと、綾人は私たちの長男であり、綾華の兄であり、そして神里家の紛うことなき後継者だと。」<br>安心して休んでいただくよう父に伝えた後、綾人はゆっくり寝室へと向かった。<br>扉を開けてすぐ、光り輝く「神の目」が文机の上にあることに気付いた。<br>綾人は幼少の頃、「神の目」とは神の眼差しを象徴しており、人々の願いに応じて生まれるものだと聞いた。<br>何か大義があるわけではない。ただ、一族が末永く繁栄し、家族の安寧を守ることこそが、幼い頃より綾人の志すものである。<br>「神の目」がこの時に現れたということは…彼が責任を担うべき日が来たということなのかもしれない。<br>そこまで考えを巡らせると、綾人は使用人に明かりを点けさせることなく、文机の前に正座した。<br>様々な事柄が、まるで渦潮のように彼の脳裏をよぎる——<br>父は重い病を患い、母も体調が芳しくない。一族には当主もおらず、政敵たちは神里家の地位と権力を狙っている。<br>妹はまだ幼く、心安らかな成長のためには己が身を賭して事に当たらねばならないだろう。幕府官界はまるで暗礁に囲まれた海域、何をするにも慎重でなくてはならない…<br>代々神里家に仕える「終末番」も当然見捨てることはできないだろう。神里家が衰退する中、周りにいる使用人にまだ信頼できる者がどれだけいるのか…<br>それから異郷出身のトーマについても。彼は友人であり頼りになる存在だが、低迷する神里家に対して本当に何も企てはしないだろうか…<br>乱雑に存在する事柄すべてが、綾人の脳内で整理されていく。その情報の渦の中心にあるのが、彼の変わらぬ信念だった——<br>未来のため、家族の安寧のため、使えるものは手段を問わずすべて使い、邪魔するものは一切の代価を惜しまず排除する。<br>その夜、室内には明かりが点くことなく、神の目だけが彼に付き添う唯一の照明となった。<br>黎明が訪れ、その日、最初の光が窓から文机に降り注いだ時、すべてを迎え入れる準備を終えた一族の若き長男がそこにはいた。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "貴方のことは度々綾華から聞いています。しかし、公務が忙しかったこともあり、なかなかお会いできませんでした。神里家当主、神里綾人。以後お見知りおきを。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 若旦那",
-                "Content": "何か忘れているような…まあいいでしょう。また思い出したら、誰かに届けてもらえばいいだけのことです。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 仕掛け",
-                "Content": "仕掛けは十分、そろそろ回収するとしましょう…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 悪趣味",
-                "Content": "慌てふためきはしても私を止めるほどの勇気はない、家臣たちのあのときの表情を思い出すと…ふふっ、滑稽で仕方ありませんね。…さて、行くとしましょう。たまには散歩をするというのも悪くありません。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "とりあえず、雨宿りしませんか？ご安心を、傘ならすぐ届きますから。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "まだ幼い頃、綾華は雷に怯えていました。そんなあの子に、雷鳴とは将軍様のお声なのだと母上が教えたのです。それ以来、あの子は雷が鳴るたびに、一心に耳を傾けるようになりました。まるで、将軍様のお言葉を理解しようとするかのように。",
+                "Title": "Character Story 3",
+                "Content": "Being limited by his station and work, Ayato does not often appear in public, nor does he have much time for any sort of leisurely walk. However, these obstacles cannot hinder him from learning of new and interesting things.<br>Perhaps in the morning, he might spy one of the Yae Publishing House staff poking her head around the place, seemingly here to \"report for work.\" In which case, he may as well pretend not to notice, all the better to hear what new methods she has for skipping work... and then \"accidentally\" let slip his newfound knowledge to Guuji Yae.<br>In a meeting with those old fogeys at Tenshukaku, there is no need to speak too quickly. After all, watching grown people argue till they are red in the face over petty issues is quite amusing.<br>While walking through the streets, he might suddenly consider a certain unique snack stand. Going up to the owner, he'd ask if they are selling anything new, how business is going, buy a drink or two to try... and if he finds it interesting, he'll buy a few back for the rest of the household.<br>Lately, he also lent some encouragement to the young oni who frequents Hanamizaka due to the latter's bug-fighting troubles — out of the goodness of his heart, of course. He also discovered that this crimson oni did not know what the name \"Ayato\" signified... which was fine, of course. No need to explain such things.<br>On the way home, he might pass Chinju Forest and see passers-by having tricks played on them by the bake-danuki, in which case he will point the illusion out. If the bake-danuki should hone their changeling skills further on his account, why, they should thank him for the inspiration.<br>And of course, even one so talented as Thoma might sometimes struggle to think of what to make for dinner. Such occasions are perfect for a hot pot game! After all, Ayaka always puts the most unexpected things into the pot — and how proud he is of his sister for that!<br>Yes, these things are indeed the spice of the Yashiro Commissioner's life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "雪の日…",
-                "Content": "この雪景色は…何年も前に見たあの白雪にそっくりですね…",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "陽光の下でくつろげるなど、滅多にないことです。",
-                "Tips": []
-            },
-            {
-                "Title": "風の日…",
-                "Content": "そよ風のように些細な「思いがけないこと」であっても、結果を左右してしまうことがあります…ふふっ。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "大半の人は強風に目を閉じ、歩みを止めてしまいます。その勢いに乗じて進める者は、ほんの一握りです。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "お早うございます。早朝の空気は、剣の鍛錬と心を休めるのに最適です。よほどのことがない限り、公務は行いません。いかがでしょう、私と手合わせをしてみませんか？",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "昼餉に何か食べたいものがあれば、家臣に申し付けてください。大事な客人ですから、きっと彼らも最善を尽くしてくれるでしょう。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんな時間に私を訪ねて来たのですから、夕餉を食べていきませんか？",
+                "Title": "Character Story 4",
+                "Content": "Between the butler and the housekeeper, the Kamisato estate is always spick and span, inside and out... except for one location.<br>Kamisato Ayato's table is always a terrible mess after he uses it.<br>Books are strewn about, open and even dumped face-down on the table, while documents of uneven size are stacked haphazardly. The ink on the inkstone is never really properly kept, and one might even sometimes find chess pieces or cards under the table.<br>Each time the clan head gets off work, the servants always need some time to clean his study up.<br>In the process, they discovered that assorted notes are often clipped between these pages. Upon closer inspection, they are written in different hands, and their content also varies.<br>\"Clan Head, the servants have sent a new batch of flowers. I have placed them in a flower vase in a corner of the table. Please take care not to knock it over again.\"<br>\"Clan Head, a shrine maiden from the Grand Narukami Shrine came over today, saying that the Lady Guuji wishes to see you. It seems important, as it involves the requisitioning of land in Ritou. She invites you to the Shrine to discuss the details.\"<br>\"Lord Commissioner, the Momoyo flowers have not withered. The branches grow yet. Do not worry.\"<br>\"Dear Brother, I learned a new recipe while attending festivities with the Traveler. Considering that {M#he}{F#she} is from another land, do you think... that I might need to make some changes to said recipe?\"<br>\"Clan Head, the servants have been reluctant to tell you this, so allow this old lady to say it. If you wish to eat something, please leave it to our housekeeper. Also, please refrain from using the ingredients in the kitchen... How could we make you cook for yourself, after all?\"<br>Ayato's work often sees him leaving home early and returning late. As such, the people of the Kamisato Estate will communicate with him through these means.<br>This was a method that Ayato came up with himself, and this is how the Kamisato household is run, via these small notes.<br>Unfortunately, their use has seen the clan head's already messy table become messier still... Oh well, just a small sacrifice. Nothing worth writing home about.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "おやすみ…",
-                "Content": "そろそろ就寝の時間ですね。先に下がっていてください、私はまだ眠くないので…おや、貴方でしたか。私は残りの仕事を終わらせてから休みます、貴方も早めに休んでください。",
-                "Tips": []
-            },
-            {
-                "Title": "神里綾人自身について · 対価",
-                "Content": "あらゆるものには対価が存在します。通常では手の届かないものを求めるのであれば、常人の想像を超える対価を払わなければなりません。",
-                "Tips": []
-            },
-            {
-                "Title": "神里綾人自身について · 手段",
-                "Content": "私は手段にこだわりません。結果さえ得られれば、何の問題もありませんからね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "面白い事について…",
-                "Content": "ふふっ、貴方たちが天領奉行でやったことは耳に入っていますよ。あの九条の爺さんをひどく怒らせたらしいですね…しかも、髪の毛が抜け落ちてしまうほどの勢いだったとか。そんな方は滅多にいません。この目で見ることができなくて、実に残念です…",
-                "Tips": [
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "信頼について…",
-                "Content": "他人を信用することは、そう易々とできることではありません。特に地位の高い者であれば尚更のこと。たった一つの過ちによって、誰かの命を犠牲にしなければならないことも珍しくないのですから。しかし、貴方が私を信頼してくれている以上、私も当然、それに応えなければなりませんね。",
+                "Title": "Character Story 5",
+                "Content": "In Inazuma, people will sometimes pray to deities by offering certain kinds of cypress leaves.<br>But as such rituals lack scale, they are often forgotten amidst the many, both large and small, that are conducted throughout the land.<br>Though some time has passed, Ayato still remembers his mother mentioning that though these cypresses are evergreen, their leaves are not needle-like.<br>Instead, they have large, crisp leaves that will not wither and fall even when new ones grow.<br>As such, it is associated with the concept of \"prosperity,\" and was often used in ancient times as ritual plating for food offerings.<br>Today, people no longer use leaves as mats upon which to spread food, but the habit of offering cypress leaves persists nonetheless.<br>Perhaps it was just a hobby of hers, or perhaps she was just well-read in general, but whatever the case, his mother always had a great deal to say about festival affairs.<br>\"Perhaps the Kamisato Clan of the Yashiro Commission were born to protect the deities.\"<br>In his younger years, Ayato had not fully agreed with this statement.<br>He believed that the Kamisato Clan was the Kamisato Clan, and that it belonged to the family's members. That was the reason for its existence, and any service to the gods was a job, a matter of circumstance.<br>But such presumptuous words could never be said out loud, and in any case, Ayato could not bear to interrupt his mother when she looked so excited.<br>No matter how long she would go on, Ayato would always sit in front of her and listen in silence, even if his legs might fall asleep in the process.<br>With the passing of years, Ayato's days would be taken up by swordsmanship and books. The one giving the \"lessons\" was now his father, and the lesson content would turn from ritual affairs to matters that the clan's successor should be concerned with.<br>His duty to the clan would be something that would occupy yet more space in Ayato's life. Nor was the Raiden Shogun just a mere symbol as she was in his childhood. Now, she was the Ogosho, the mighty defender of Inazuma's eternal peace.<br>\"The Kamisato Clan stands today because of Narukami's mercy. As such, the Clan must defend the road to Eternity, and follow the Shogun eternally.\"<br>\"This was our agreement, and it is the unchanging rule of our clan. Remember this well.\"<br>As for the specifics of what happened, Ayato had already gleaned some of them from reading their ancestral teachings. It was the Kamisato elders' failings that had resulted in the nationally-important Raiden Gokaden to suffer great loss. If not for Guuji Yae's intervention on their behalf, causing the Shogun to show them mercy, the Kamisato Clan may have joined others in falling from grace and ceasing to exist.<br>This was the grace of Her Excellency, and at the same time, it was a warning from Her servant.<br>As such, Ayato never snubbed his father's teachings. Though he still believed in protecting his clan above all else, he also understood that Inazuma was sustained by the Electro Archon's protection. Only peace in Inazuma could guarantee the longevity and prosperity of the clan.<br>No matter how things might change in Inazuma, the Kamisato Clan alone would never betray the Almighty Narukami.<br>Even if his heart said differently, he could only bury it deep beneath well-maintained appearances.<br>Just as his mother said back then—<br>\"The divinely-protected cypress will sprout new leaves from ancient branches.<br>So, too, can the camellia in the courtyard remain fragrant even in the most bitter winter.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "せっかく「神の目」という便利な代物を持っているのですから、ちゃんと活用しなくてはなりませんね。このように手のひらで輝いているということは、これもさぞかし幸せなのでしょう。",
+                "Title": "Yumemiru Pen Case",
+                "Content": "Even Kamisato Ayato himself could not have expected that calligraphy practice, which he had found most boring in his youth, would eventually become a favored pastime of his.<br>He had slogged through much penmanship practice to better play the part of the Kamisato Clan's eldest son.<br>But nowadays, he transcribes a few poems from time to time to clear his mind and think in silence.<br>Of course, this also lets him seem like he is busy with official business even while idle, all the better to avoid seeing some people and doing certain things.<br>With time's passing, it became agreed among the servants waiting on him that he not only liked to play chess but was also fond of calligraphy.<br>Such talk would spread widely via word of mouth. As such, Ayato often receives excellent brushes as gifts during festivals or birthdays.<br>Some of the more speculative have even bought him exquisite and expensive quill pens from overseas.<br>Ayato has never attempted to clarify this matter, but instead had a lovely wooden case made in which he stores such stationery.<br>He has always been interested in all things new, and trying out these new pens is indeed fun.<br>Moreover, these gifts often say much about the person who sent them. Such information thus becomes one of the means by which Ayato can get a handle on them.<br>That said, though he claims to have bought this case to store stationery, there are three pens that Ayato has never placed inside it.<br>One of them, slim and well-crafted, is placed on his desk. It shows signs of some wear and tear, but it writes well, and is used for writing petitions.<br>The second is stored in a drawer at the bottom, its fine tip having seen much loving use in the past when Ayato was practicing calligraphy. Its beginner-friendly nature also saw it borrowed quite often by Thoma and Ayaka back in the day.<br>As for the third, it is stored deep within a wooden cabinet used to store antiques, sealed within a silk bag. Excellent of make and design, it was presented to him by his mother during his adulthood ceremony.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "シェアしたいこと…",
-                "Content": "落ちた花を火鉢に放り込むと、炎によって一瞬だけ生気をみなぎらせます。花が最後に見せるその鮮やかな姿は、炎の輝きをも凌駕するものです。たとえ刹那の出来事だとしても、それは花の短い一生を意味あるものにするでしょう。",
+                "Title": "Vision",
+                "Content": "One night, many years ago, Ayato's gravely-ill father summoned him into his presence.<br>That night, his father seemed a little different from the illness-weathered figure he had become. His expression was solemn, and yet the concern in his eyes was all too clear.<br>Forcing himself to stay alert, he asked Ayato: was his training done? Had he eaten enough for dinner? How was his swordsmanship progressing?<br>As Ayato replied, his father nodded with a smile, seemingly satisfied. Yet, his expression would quickly darken, as if there was something he wanted to, but could not say.<br>After much hesitation, and under his wife's melancholic gaze, his father would finally speak, his voice heavy:<br>\"Ayato... Remember, no matter what happens to the Kamisato Clan in the future, you are our eldest son, Ayaka's elder brother... A successor the Kamisato Clan is proud to have.\"<br>After reminding his father to rest well, Ayato would take leave of his parents and return to his bedroom.<br>The moment he opened the door, he saw the shining Vision lying on his desk.<br>Ayato had heard since he was young that Visions are signs of the gods' favor, born of human wishes.<br>Since his youth, he had longed to become the family's pillar, not for any great work, but to ensure that the clan would prosper, and to protect them.<br>That this Vision should appear now... meant that, perhaps, the time had come for him to take up this burden.<br>So thinking, Ayato did not call for the servants to light the lamps. Instead, he merely sat down beside the table.<br>Many things flowed through his mind then like a tide:<br>His father was gravely ill, and his mother was also unwell. The clan was leaderless, and its competitors eyed its position and power hungrily, as they had for some time now.<br>His sister was still young, and he had to ensure that she grew up safely. The Shogunate courts were like a sea full of hidden reefs. One had to tread most carefully there...<br>They could not let go of the Shuumatsuban, command over which had passed down through the family for generations. As for the servants, some few might still be trusted should the Kamisato Clan's strength wane...<br>And as for Thoma, who had come from a different land, though he was a friend and useful ally both, would he consider other options should the Kamisato Clan truly fall?<br>These scattered thoughts would gradually straighten themselves out in Ayato's mind, and at their center was his still-unchanged conviction—<br>He would use any means at his disposal to secure the safety of his family and its future. Obstacles to that goal would be cleared away, no matter the cost.<br>That night, the Vision was the only light that accompanied him.<br>And when the first light of the next dawn alighted upon the desk, the young heir was already prepared to face the world.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Greetings. Ayaka has mentioned you on numerous occasions — alas, my schedule has been rather busier than anticipated recently, which belated our first meeting until today. Kamisato Ayato, head of the Kamisato Clan. Delighted to make your acquaintance.",
                 "Tips": []
             },
             {
-                "Title": "興味のあること…",
-                "Content": "ペットと言えば、ええ、私は犬が好きなんです。猫の気ままなところも悪くはありませんが、飼い主の命令に従順なのは犬だけですから。忠実で素直で…ふふっ、なんとも愛らしいものです。",
+                "Title": "Chat: Spoiled",
+                "Content": "I'm sure I've forgotten something... Not to worry, I'll simply send someone to fetch it. As soon as I remember what it was.",
                 "Tips": []
             },
             {
-                "Title": "神里綾華について…",
-                "Content": "私は綾華の能力を信頼しています。ただ、あの子にはやはり、純粋なままでいて欲しいのです。権力争いに巻き込まれる必要はなく、人間の裏の顔に立ち向かう必要もない。そういうものはすべて、兄である私が一つ一つ片づけますから…おっと、つい話しすぎてしまいましたね。今のは、二人だけの秘密にしてください。",
+                "Title": "Chat: Reel Them In",
+                "Content": "Everything's in place, and they've taken the bait... Yes. Now to start reeling them in...",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Perverse Pleasure",
+                "Content": "I have to stifle a smile every time I remember the look on my retainers' faces when I informed them of my plans today... Panic-stricken, but unable to muster the courage to say anything in opposition, hehe. Yes, this was a fine idea.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Let's take shelter for the time being. Don't worry, one of my people will be here with umbrellas momentarily.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Ayaka was always scared of thunder as a child — until one day, mother told her that the sound of thunder is the voice of the Almighty Shogun. After that, she would start focusing intensely every time she heard the sound of thunder, as if by concentrating hard enough, she'd be able to hear exactly what Her Excellency was saying.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "トーマについて…",
-                "Content": "トーマの神里家に対する忠誠心は確かです。昔、終わりのない争いに巻き込まれたくなければ、早くここを離れたほうがいいと言って、どのような反応をするか試したことがあります。それでもトーマはこの地に留まり、神里家と共に歩んできてくれました。このご時世、絶対の信頼を寄せられる人は少なくなってしまいましたが、トーマは間違いなくその内の一人です。",
+                "Title": "When It Snows",
+                "Content": "This view reminds me of another time it snowed... that was a long time ago.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Opportunities to bask in the sunlight like this are few and far between.",
+                "Tips": []
+            },
+            {
+                "Title": "When It's Windy",
+                "Content": "Sometimes, what appears at first to be nothing but a passing breeze can ultimately be that which alters the course of events... Hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Most people hunker down against a strong headwind. Only a few people know how to utilize it to their advantage.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning. A little sword practice while the day is young is good for the body and mind. I tend to avoid having anything scheduled during these hours... What do you say? Fancy crossing blades with me?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "If there's anything in particular you'd like for lunch, just let one of my staff know in advance. As my honored guest, I'm sure they will do their utmost to accommodate you.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Given the hour of your call, perhaps you might stay for dinner?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "早柚について…",
-                "Content": "普段は怠けているように見えますが、大事を成す時にはしっかりと手を貸してくれます。貴方もよくご存じでしょう？",
+                "Title": "Good Night",
+                "Content": "Ready to retire for the night, are we? Yes, go on then, you are excused. I'm not tired yet, so... Oh, it's you? Um, I have a few things to attend to. You should go and get some sleep.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayato: Price to Pay",
+                "Content": "Everything comes at a cost. And if you aspire to things that most could never dream of, then naturally, there will be an unimaginable price to pay.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayato: Methodology",
+                "Content": "I'm no stickler for doing things in a certain way. Whatever method you use, the important thing is that it delivers acceptable results.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "宵宮について…",
-                "Content": "あの…陽気な花火屋の店主のことですか？神里家とはかなり親しい間柄で、綾華とも年齢が近く、仲が良いようです。それに、彼女のはっきりと物を言う性格にも、綾華なら頭を悩ませることはないでしょう。何しろ、あの子は幼い頃から自分の本心に忠実でしたから。",
+                "Title": "About Us: Most Entertaining",
+                "Content": "Hehe, I heard about the little job you pulled at the Tenryou Commission. Most entertaining... It takes a special kind of person to get old man Kujou riled up enough to start tearing his hair out. Ahh... Oh, to have been a fly on the wall.",
+                "Tips": [
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About Us: Trust",
+                "Content": "Trusting another person isn't easy, especially for someone of high status. Place your trust in the wrong person, and it can quite literally cost you your life. But you have placed your trust in me, and of course I will not let you down.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "A Vision is an eminently useful tool, so it only makes sense to put it to good use. Also, I like to think it's happiest in my possession because it has the chance to shine away in all its glory.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "雷電将軍について…",
-                "Content": "「永遠」を追い求めるあまり、将軍様ご自身のみならず…稲妻の全ての者が、少なからぬ犠牲を支払いました。傷が癒えるまでに時間はかかりますが、政局の調停者として、私は自身の役割を全うしましょう。",
+                "Title": "Something to Share",
+                "Content": "If you throw fallen flowers onto the stove, the searing heat infuses them with one final spark of vitality, and for a brief moment, they radiate a more glorious glow than the flames themselves... it was a short life they lived, but it was by no means a wasted one.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "When it comes to pets... Mm, yes, I'm definitely more of a dog person myself. Cats are very independent, which has its merits, but you'll only find obedience in dogs. They'll do whatever you tell them to. Hehe, what can I say — I suppose I find loyalty to be quite an attractive quality.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kamisato Ayaka",
+                "Content": "I am confident in Ayaka's abilities. But I want her to be able to hold on to her innocence. She shouldn't have to get personally involved in power struggles, or confront the darker side of life head-on. As her older brother, it's my job to shield her from all of that... Heh, just... between the two of us, of course. Sorry, that got a little more private a little more quickly than I'd intended.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Thoma",
+                "Content": "There is no doubt in my mind about Thoma's loyalty to the Kamisato Clan. A long time ago, partly to see where he stood, I advised him that he would be better off leaving if he didn't want to get drawn into the never-ending disputes that plague public life. Still, he chose to stay, and in all the time he's been with us, he's spared me much worry. There are very few people I trust completely these days, but Thoma is one of them.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sayu",
+                "Content": "She looks awfully idle the majority of the time, and yet when it counts, she always rises to the occasion and provides indispensable assistance. Of course, you'd know far more about that than me, wouldn't you?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yoimiya",
+                "Content": "Ah, the fireworks store owner. Yes, a most... spirited young lady. The Kamisato Clan is on rather close terms with her. She is around the same age as Ayaka, and the two get along very well. I trust her direct and outspoken disposition won't lead Ayaka astray. Ayaka has always been staunchly true to herself, ever since she was a young child.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "The cost of pursuing eternity has been great for the Almighty Shogun... and for all of Inazuma. These wounds will take time to heal, and as someone with a mediating role to play in the political process, I will be sure to fulfill that which is required of me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "八重神子について…",
-                "Content": "神里家は宮司様にお世話になっていますが、どうやらあの方は私が気に食わないようですね。私を「若造」などと呼ぶところを、あなたも聞いたことがあるのではないですか？<br>…ただ、たまに仕事の関係でお会いしたときは、互いに自らの考えを持ちつつも、うまく連携が取れるんです。あの感覚は悪くありません。頭の切れる方と仕事をすると、とても効率がいい。それに…たとえ嫌われていたとしても、私がいなければ彼女の「奇想天外な名案」を実現することは不可能。宮司様も、その事実は認めざるを得ないでしょう。",
+                "Title": "About Yae Miko",
+                "Content": "Lady Guuji has been kind to us in the Kamisato Clan, but she has never quite taken to me personally. I trust you'll have heard the way she refers to me... \"the Yashiro rascal\" and other such flattering monikers. We run into each other semi-regularly, given the overlap in our work, and despite whatever private thoughts we each may have, our working relationship is quite a harmonious one. I have no great objection to this state of affairs — working with intelligent people always makes things highly efficient. In any case... However objectionable she might find me, she would be forced to admit that without me, she would have no one to help execute her weird and wonderful ideas.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "九条裟羅について…",
-                "Content": "九条の爺さんは優れた策で、鋭い刀を研ぐことに成功しました。しかし残念ながら、その刀を振るえるほどの器ではなかったようです。",
+                "Title": "About Kujou Sara",
+                "Content": "Old man Kujou capitalized on a golden opportunity to create a most formidable weapon indeed. The only flaw in his plan being, he is now no longer able to wield the weapon of his creation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "楓原万葉について…",
-                "Content": "楓原家はかつて神里家の配下にありました。我々の先祖は彼らを守り抜くことができませんでしたが、私の代になっても彼に目をかける責務は残っています。一族を復興させることはできなくとも、天領奉行の追跡から逃がすことくらいなら可能でしょう。",
+                "Title": "About Kaedehara Kazuha",
+                "Content": "Once upon a time, the Kaedehara Clan was a subordinate branch of the Kamisato Clan. My forebears may have failed to save his family from decline, but even today I have a duty to support him. Now, naturally, there is nothing I can do to restore his clan's former fortunes. But as for helping him avoid arrest by the Tenryou Commission, that is well within my capabilities...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "荒瀧一斗について…",
-                "Content": "あの者は実に面白い。大人しい性格のオニカブトムシを戦わせるなんて、意外性満点です。あの時、彼に少し指導したのはただの気まぐれに過ぎませんが、まさか私のことを兄と慕ってくれるとは…しかも未だに「綾人の兄貴」の身分を知らないのです。別に…ふふっ、単純な人は嫌いではありませんよ。",
+                "Title": "About Arataki Itto",
+                "Content": "Now he's an interesting case. Pitting docile Onikabuto against each other in battle... heh, that's a first... I was only speaking in polite platitudes when I gave him that little pep talk, but to my surprise he started calling me \"bro\"... To this day, he calls me \"my bro Ayato\" without the faintest idea of my true identity. It's quite alright by me, though, I have nothing against his... unique character.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "凝光について…",
-                "Content": "璃月七星の「天権」様のことですか。彼女の手腕なら少し耳にしたことがあります。そういえば、私の所蔵品に限定版の「璃月千年」があるのですが、興味はありますか？そうだ、今から家臣に持ってきてもらって、一局いかがでしょう？",
+                "Title": "About Ningguang",
+                "Content": "I have heard a thing or two about how Her Eminence, the Tianquan operates. On the subject, I also happen to have a limited-edition copy of Liyue Millennial, if you're interested? What do you say, shall I have someone fetch it, so we can play a game?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "神里綾人を知る · 1",
-                "Content": "私について、ですか？世の中、知らないほうがいいことがあることくらい、貴方ならご存知ですよね？今度、機会があればまたお話ししましょう。",
+                "Title": "More About Kamisato Ayato: I",
+                "Content": "You want to know about me? Hmm. Things aren't always a case of the more you know, the better. Plenty of proverbs to corroborate that, as I'm sure you're aware. Maybe we'll have the chance to talk more next time.",
                 "Tips": []
             },
             {
-                "Title": "神里綾人を知る · 2",
-                "Content": "私の感性が…ズレている？はぁ…どうやら何か誤解されているようですね、これは弁解をしなければ。確かに大抵の場合、私は人の困った顔を見るのが好きです。しかし、それがどうしてまずいのでしょうか？貴方も隣で飛んでいるちびっこをからかったりしますよね？",
+                "Title": "More About Kamisato Ayato: II",
+                "Content": "Strange tastes, you say...? You seem to misunderstand me. Let me be quite clear: Most of the time, I simply enjoy watching people's facial contortions when they're put in an awkward position. Watching them squirm, you might say. Is that so strange? I would have thought you tease your little friend here on a regular basis for precisely that purpose, no?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "神里綾人を知る · 3",
-                "Content": "三奉行は、一見穏やかな関係に見えますが、実際は裏での牽制やいがみ合いが絶えません。あの老いぼれたちの相手をするのは、あまり楽しくはないのですが…。ただ、これだけは知っておいていただきたい…昔は神里家の安寧のため、今は稲妻の情勢のため、私は神里家の名に泥を塗るような行動をしたことは一度もありませんよ。",
+                "Title": "More About Kamisato Ayato: III",
+                "Content": "The Tri-Commission may appear calm and well-run, but I can assure you it is quite tumultuous beneath the placid surface. There is no pleasure to be had in mixing with the powers that be. I shall spare you the details. Just know that... I have never done anything to dishonor the Kamisato Clan. Neither in the past, when I was working to bring stability to our clan, nor here in the present, where I am working for the sake of all of Inazuma.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "神里綾人を知る · 4",
-                "Content": "終末番ですか？貴方になら話してもいいでしょう。あれは神里家当主直属の秘密部隊であり、父上の死後、私が引き継ぎました。表立って解決できないことがあれば、終末番が処理してくれます。成員のほとんどは孤児で、幼い頃に組織に引き取られた者です。こうして、彼らは自然と忠誠心を抱くようになり、成長していきます。私も安心して任務を与えられるというわけです。",
+                "Title": "More About Kamisato Ayato: IV",
+                "Content": "You want to know about the Shuumatsuban? I suppose there's no harm in divulging a detail or two to you. It's a secret unit that reports directly to the head of the Kamisato Clan. Accordingly, after my father passed, it came to me. There are certain situations I cannot directly involve myself in, and in these cases, being able to rely on the Shuumatsuban is often instrumental in achieving a resolution. Most of its members are orphans whom we take in and raise from a young age. This way, loyalty is guaranteed to the greatest extent possible, and we are spared a great deal of worry.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "神里綾人を知る · 5",
-                "Content": "終末番以外の切り札？もちろんありますよ。うさぎですら三つの隠れ穴を持っているのですから、人ならば尚更です。ただ、私の秘密はほとんど話してしまったので、そろそろ貴方の話を聞かせてください。そうですね…テイワット大陸での旅はもう結構なので、もっと昔の話を聞かせてくれますか？",
+                "Title": "More About Kamisato Ayato: V",
+                "Content": "Do I have other tricks up my sleeve beyond the Shuumatsuban? Well, naturally. If even the cunning bunny burrows thrice, then what of the cunning human? But anyway, I've shared enough of my secrets. I think it's time I heard your story. Oh, and... you can spare the part about traveling in Teyvat. Tell me about before that.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "神里綾人の趣味…",
-                "Content": "趣味…子供の頃はいくつかありましたが、最近は公務に時間を取られているので、触れないようにしています…ん？公務を趣味としている人がいる？ほう、それは…実に個性的ですね。",
+                "Title": "Kamisato Ayato's Hobbies",
+                "Content": "Hobbies... I had one or two as a child, but these days most of my time is taken up by my official duties, so they don't count... Hmm? Some people treat work as a hobby, you say? Goodness me. How very... exceptional.",
                 "Tips": []
             },
             {
-                "Title": "神里綾人の悩み…",
-                "Content": "悩み、ですか？気になる事柄があれば、早々に解決していますよ。もし人であった場合は…ふふっ…",
+                "Title": "Kamisato Ayato's Troubles",
+                "Content": "Troubles? Whenever something's troubling me, it must be dealt with swiftly and comprehensively. And whenever someone is troubling me... Hehe...",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物 · こだわり",
-                "Content": "目新しく珍しい物は、退屈な日常に刺激をもたらしてくれます。最近ですと、花見坂で発売された新商品「五目ミルクティー」が絶品ですので、ぜひ試してみてください。ただ…日頃の食事に関しては、これといったこだわりはありません。私の献立を毎日考えてくれる臣下がいるので、いつも出された料理を食べているだけです。",
+                "Title": "Favorite Food: Personal Preference",
+                "Content": "Variety is the spice of life. In that sense, the Milk Tea Medley they started serving over in Hanamizaka recently isn't half bad. You should try it sometime. Other than that... I don't have any particular preferences when it comes to the food I eat on a daily basis. I have dedicated staff to arrange my daily meal plan, and whatever they serve, I eat.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物 · 新たな試み",
-                "Content": "そろそろ、貴方の好きな料理を教えてくれますか？…なるほど、頭に入れておきました。今度聞かれたら、これを答えるとしましょう。",
+                "Title": "Favorite Food: Trying New Things",
+                "Content": "You couldn't perchance tell me your own tastes, could you? ...Ah, I see. Okay, I've made a note of that. Now I know what to say the next time I get asked about it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "…おっと、塩と砂糖を間違えてしまいました。これではしょっぱい水まんじゅうに…まあ、問題はありません。トーマに食べてもらいましょう。",
+                "Title": "Least Favorite Food",
+                "Content": "Hmm... it looks like I mixed up my salt and my sugar. Savory Mizu Manjuu. Yes, this can work. I'll give them to Thoma.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "斬新な味ですね。ふふっ、気に入りました…",
+                "Title": "Receiving a Gift: I",
+                "Content": "Very novel indeed. Haha, it meets my requirements perfectly...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "なるほど。貴方はこの料理に対して、そのような理解をされているのですね…",
+                "Title": "Receiving a Gift: II",
+                "Content": "I see. So this is your take on this dish...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "一つ提案があります。今度この料理を「鍋遊び」に入れましょう。",
+                "Title": "Receiving a Gift: III",
+                "Content": "Here's a suggestion: Try using this dish in the hot pot game next time you play.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "お誕生日おめでとうございます！社奉行の一日当主になってみませんか？<br>公務は私が前もって処理したので、貴方は権力がもたらす快楽だけを味わってください。私が付き添うので、家臣たちも文句は言えないでしょう、どうかご安心を。ふふふっ。",
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Now, how would you like to be Yashiro Commissioner for a day, hmm? All the work has been handled already, so you can focus on simply enjoying the feeling of having an enormous amount of executive power at your fingertips. Don't worry, the retainers won't dare question it, I'll be with you the entire time, hehe.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "ふむ、力が増したようですね？実に喜ばしいことです…",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Did I just grow more competent? Goodness, how marvelous...",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "力というものは、やはり自分の手元にあってこそ安心できます。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "At the end of the day, power is only a source of comfort when it is concentrated in one's own hands.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "今頃、あの者たちは布団の中で震えているでしょうね…ふふっ…",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Hehe, I'm sure certain people are starting to grow rather nervous right about now...",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "当主の座に就いて以来、そう滅多に気が緩んだことはありません。ただ、貴方が傍にいてくれた日々は、何だか奇妙なひと時でした。それは…ふむ、そうですね…まるで陽の光を浴びているかのような気分にさせるのです。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I've had very few chances to kick back and put my feet up since taking over leadership of the clan. But things have felt curiously different since having you around. Hmm... Yes, it feels rather like basking in the sun.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "蒼流水影。",
+                "Title": "Elemental Skill: I",
+                "Content": "Be still.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "剣影よ。",
+                "Title": "Elemental Skill: II",
+                "Content": "Cascade.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "三尺の秋水。",
+                "Title": "Elemental Burst: I",
+                "Content": "Mind the deluge.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "ふん…安らかに。",
+                "Title": "Elemental Burst: II",
+                "Content": "Hmph... The depths beckon.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "神里流…水囿！",
+                "Title": "Elemental Burst: III",
+                "Content": "Kamisato Art: Suiyuu!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "貴方の為になったなら幸いです。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "All yours, should you have any use for them.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "これが、必要だったのですか？",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Oh... so you collect these?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "ふむ…中々の品ですね。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Mm, yes, very nice.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "実に面白い…",
+                "Title": "Low HP: I",
+                "Content": "This is getting interesting...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "そろそろ、本気を出しましょうか。",
+                "Title": "Low HP: II",
+                "Content": "Alright. Time to get serious.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "まだまだこれからですよ。",
+                "Title": "Low HP: III",
+                "Content": "One of us has to go.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "一度退いてください。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Time to withdraw.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "迂闊に突っ込んではいけません。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Pace yourself before you erase yourself.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "千慮の一失…",
+                "Title": "Fallen: I",
+                "Content": "But the plan... was watertight...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "花に百日の紅なし…",
+                "Title": "Fallen: II",
+                "Content": "I'm feeling a little washed-out...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "昨日の淵は今日の瀬、か…",
+                "Title": "Fallen: III",
+                "Content": "Such is life...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "その程度ですか。",
+                "Title": "Light Hit Taken: I",
+                "Content": "That's far enough.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "身の程を知りなさい…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "I may have overestimated myself...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "おや？私を散歩に誘ってくれるのですか？",
+                "Title": "Joining Party: I",
+                "Content": "What's that? Join you for a walk? Why not.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "ならば、公務はひとまず置いておきましょう。",
+                "Title": "Joining Party: II",
+                "Content": "Very well, I shall put my official duties to one side for the moment.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "ふふ…ほんの余興です。",
+                "Title": "Joining Party: III",
+                "Content": "Hmm... Well, this ought to be entertaining.",
                 "Tips": []
             }
         ]
@@ -469,8 +469,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "綾羅錦繡",
-                "Desc": "神里綾人の衣装。珍しい布地で作られた着物。その模様は高く聳える峰からの湧水のようで、まとう本人と同じく、穏やかで荘厳な雰囲気を放つ。",
+                "Name": "Silk Splendor",
+                "Desc": "Kamisato Ayato's outfit. The kimono itself is made using uncommon fabrics, and its patterning recalls a mountain spring, giving off a feeling of calm and stability that matches its wearer.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -478,9 +478,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108387,
             "JD": 108299,
-            "Name": "<b>「静寂閑雅」</b>",
-            "Eff": "チーム全員のシールド強化+35%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "神里綾人のオリジナル料理。繊細で優雅な盛り付けは、少しでも多ければ余分に、少なければ物足りなく見えただろう。それはまるで、普段綾人が仕事をこなすときの姿勢のようである。丁寧に味わえば、驚くべきことにその味が烏有亭のものとまったく同じであることに気づくだろう。最後、透き通った椿の花に箸をつけると、「それは剣術の練習がてら作った、ただの飾りですが。」と綾人に止められた。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Kamisato Ayato's specialty. The arrangement is exquisite and elegant, much like the manner in which Ayato handles all his affairs. Any more, and it would have been excessive. Any less, and it would have proved a sight squandered. As you sample the dish, you find that its flavor is identical to that of Uyuu Restaurant's — amazing. But as you reach your chopsticks for that crystalline camellia, Ayato stops you... \"That was something I made during sword practice. It's just a decoration.\"",
             "Recipe": {
                 "100093": 4,
                 "101211": 2,
@@ -489,8 +489,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>神里綾人·細波</b>",
-            "Desc": "名刺の飾り紋。<br>鏡面は椿の花を映し、清流が波を寄せては返す。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>The camellia alights upon the mirrored pond, sending ripples throughout the water.",
             "Pic": "UI_NameCardPic_Ayato_P"
         }
     }

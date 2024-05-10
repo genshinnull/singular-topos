@@ -33,21 +33,21 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -427,16 +427,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108678,
             "JD": 108677,
-            "Name": "<b>「사냥」KR0Q</b>",
-            "Eff": "스태미나를 80pt 회복한다",
-            "Desc": "클로린드의 특제 요리, 막 사냥한 새고기가 주재료이며 아주 살짝 구웠다. 입에서 살살 녹는 부드러운 식감과 신선한 고기의 감칠맛이 입안을 맴돌면 모든 의문이 눈 녹듯 사라진다. 어쨌든 클로린드는 먼저 맛보았으니, 당신 역시… 사냥꾼과 같은 강인한 위장을 가지고 있겠지?",
+            "Name": "<b></b>",
+            "Eff": "Restores 80 Stamina.",
+            "Desc": "Clorinde's specialty. It consists of freshly caught Fowl that has been but only very slightly roasted. Your initial apprehension quickly vanishes after experiencing its tender texture and refreshing aftertaste for yourself. Anyway, Clorinde already took a bite herself. Surely your digestive system is as robust as a seasoned hunter's is... right?",
             "Recipe": {
                 "101230": 2,
                 "100064": 2
             }
         },
         "Namecard": {
-            "Name": "<b>???</b>",
+            "Name": "<b></b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Clorinde_P"
         }

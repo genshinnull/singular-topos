@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "스스로 캐릭터를 교체 시 새로 등장한 캐릭터의 공격력이 <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>48%</color>  증가한다. 지속 시간: 10초. 해당 효과는 20초마다 1번 발동한다"
+                    " "
                 ]
             }
         }

@@ -2576,14 +2576,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 독무자의 초대",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 독무의 아우라를 발동해 근처에 있는 적에게 물리 피해를 주고 자신의 아르케의 힘 속성을 전환한다. 만약 필드에 원소전투 스킬 「고고한 살롱」으로 소환한 「살롱 멤버」 또는 「물들의 가수」가 존재하면, 「살롱 멤버」 또는 「물들의 가수」도 상응하는 라인업으로 전환된다.<br><br><color style='color:#FFD780;'>아르케의 힘: 성과 속</color><br>일정 시간마다 푸리나의 일반 공격이 명중 시, 현재 푸리나의 아르케의 힘 속성에 따라 명중한 위치에 솟구치는 칼날 또는 영혼의 쐐기를 내려 프뉴마 또는 우시아 성질의 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br>푸리나 등장 시, 아르케의 힘 속성은 우시아 성질을 띤다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Soloist's Solicitation",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a solo dance, dealing Physical DMG to nearby opponents and changing her Arkhe alignment. If Salon Members or the Singer of Many Waters summoned by her Elemental Skill \"Salon Solitaire\" is present, their lineup will switch in response.<br><br><color style='color:#FFD780;'>Arkhe: Seats Sacred and Secular</color><br>At intervals, when Furina's Normal Attacks hit, a Spiritbreath Thorn or a Surging Blade will descend based on her current Arkhe alignment, dealing Pneuma- or Ousia-aligned <color style='color:#80C0FF;'>Hydro DMG</color>.<br>When Furina takes the field, her starting Arkhe alignment will be Ousia.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "48.386%",
                                     "52.325%",
@@ -2603,7 +2603,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "43.729%",
                                     "47.289%",
@@ -2623,7 +2623,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "55.12%",
                                     "59.606%",
@@ -2643,7 +2643,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "73.298%",
                                     "79.264%",
@@ -2663,7 +2663,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "74.218%",
                                     "80.259%",
@@ -2683,27 +2683,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -2723,7 +2723,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -2743,7 +2743,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영혼의 쐐기/솟구치는 칼날 피해",
+                                "Desc": "Spiritbreath Thorn/Surging Blade DMG",
                                 "ParamLevelList": [
                                     "9.46%",
                                     "10.23%",
@@ -2763,285 +2763,285 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영혼의 쐐기/솟구치는 칼날 피해 간격",
+                                "Desc": "Spiritbreath Thorn/Surging Blade DMG Interval",
                                 "ParamLevelList": [
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초",
-                                    "6.0초/6.0초"
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s",
+                                    "6.0s/6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "고고한 살롱",
-                        "Desc": "고고한 살롱의 손님을 무대 위로 초대해 푸리나의 공연을 응원한다. 푸리나의 현재 <color style='color:#FFD780;'>아르케의 힘 속성</color>에 따라 각각 「살롱 멤버」와 「물들의 가수」를 손님으로 초대한다.<br><br><color style='color:#FFD780;'>우시아</color><br>축제의 거품을 뿌려 푸리나 HP 최대치에 기반한 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고 3명의 「살롱 멤버」인 풍선 문어 형태의 「어셔 훈작」, 방울 해마 형태의 「슈벨마 부인」, 중갑 게 형태의 「사발레타 씨」를 소환한다.<br>「살롱 멤버」는 간헐적으로 주변에 있는 적을 공격한다. 현재 필드 위 캐릭터의 목표를 우선적으로 공격하며, HP 최대치에 기반해 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br>「살롱 멤버」가 공격 시, 파티 내 HP가 50%를 초과한 캐릭터가 주변에 있는 경우, 캐릭터의 수량에 따라 이번 공격의 위력이 증가하고 해당 캐릭터들의 HP를 소모한다: 조건을 충족한 캐릭터의 수가 1/2/3/4명 또는 그 이상일 경우, 공격이 주는 피해는 각각 기존의 110%/120%/130%/140%가 된다.<br><br><color style='color:#FFD780;'>프뉴마</color><br>「물들의 가수」를 소환해 일정 시간마다 주변에 있는 현재 필드 위 캐릭터의 HP를 회복시킨다. 치유량은 HP 최대치에 영향을 받는다.<br><br>「살롱 멤버」와 「물들의 가수」는 지속 시간을 공유한다. 푸리나가 강공격을 통해 손님의 라인업을 전환할 경우 지속 시간이 계승된다.<br>「살롱 멤버」 또는 「물들의 가수」가 존재하는 동안 푸리나는 물 위에서 이동할 수 있다.<br><br><i>푸리나의 고고한 살롱에는 늘 고정 멤버가 방문한다. 평소에는 사발레타 씨와 슈벨마 부인 그리고 어셔 훈작이 방문하고, 우울한 수요일에는 가수가 방문한다</i>",
+                        "Name": "Salon Solitaire",
+                        "Desc": "Invites the guests of the Salon Solitaire to come forth and aid in Furina's performance. Will summon either the Salon Members or the Singer of Many Waters based on Furina's current <color style='color:#FFD780;'>Arkhe alignment</color>.<br><br><color style='color:#FFD780;'>Ousia</color><br>Foaming bubbles like celebrants shall dance, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Furina's Max HP and summoning 3 Salon Members: the Ball Octopus-shaped Gentilhomme Usher, the Bubbly Seahorse-shaped Surintendante Chevalmarin, and the Armored Crab-shaped Mademoiselle Crabaletta.<br>They will attack nearby opponents at intervals, prioritizing the target of the active character, dealing <color style='color:#80C0FF;'>Hydro</color> DMG based on Max HP.<br>When they attack, if character(s) with more than 50% HP are nearby, the Members will increase their current attack's power based on the number of such characters, and consume said characters' HP. If 1/2/3/4 (or more) characters meet these requirements, the Members' attacks will deal 110%/120%/130%/140% of their original DMG.<br><br><color style='color:#FFD780;'>Pneuma</color><br>Summons the Singer of Many Waters, who will heal nearby active character(s) based on Max HP at intervals.<br><br>The Salon Members and Singer of Many Waters share a duration, and when Furina uses her Charged Attack to change the guest type, the new guests will inherit the remaining duration.<br>While the Salon Members or the Singer of Many Waters is on the field, Furina can move on the water's surface.<br><br><i>A fixed roster of regulars frequent Furina's Salon Solitaire. At other times, Mademoiselle Crabaletta, Surintendante Chevalmarin, and Gentilhomme Usher shall visit, and on gloomy Wednesdays, it is the singer who comes by.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Furina_01",
                         "ParamDesc": [
                             {
-                                "Desc": "우시아 성질 거품 피해",
+                                "Desc": "Ousia Bubble DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 7.864%",
-                                    "HP 최대치의 8.454%",
-                                    "HP 최대치의 9.044%",
-                                    "HP 최대치의 9.83%",
-                                    "HP 최대치의 10.42%",
-                                    "HP 최대치의 11.01%",
-                                    "HP 최대치의 11.796%",
-                                    "HP 최대치의 12.582%",
-                                    "HP 최대치의 13.369%",
-                                    "HP 최대치의 14.155%",
-                                    "HP 최대치의 14.942%",
-                                    "HP 최대치의 15.728%",
-                                    "HP 최대치의 16.711%",
-                                    "HP 최대치의 17.694%",
-                                    "HP 최대치의 18.677%"
+                                    "7.864% Max HP",
+                                    "8.454% Max HP",
+                                    "9.044% Max HP",
+                                    "9.83% Max HP",
+                                    "10.42% Max HP",
+                                    "11.01% Max HP",
+                                    "11.796% Max HP",
+                                    "12.582% Max HP",
+                                    "13.369% Max HP",
+                                    "14.155% Max HP",
+                                    "14.942% Max HP",
+                                    "15.728% Max HP",
+                                    "16.711% Max HP",
+                                    "17.694% Max HP",
+                                    "18.677% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초",
-                                    "30.0초"
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s",
+                                    "30.0s"
                                 ]
                             },
                             {
-                                "Desc": "어셔 훈작 피해",
+                                "Desc": "Gentilhomme Usher DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 5.96%",
-                                    "HP 최대치의 6.407%",
-                                    "HP 최대치의 6.854%",
-                                    "HP 최대치의 7.45%",
-                                    "HP 최대치의 7.897%",
-                                    "HP 최대치의 8.344%",
-                                    "HP 최대치의 8.94%",
-                                    "HP 최대치의 9.536%",
-                                    "HP 최대치의 10.132%",
-                                    "HP 최대치의 10.728%",
-                                    "HP 최대치의 11.324%",
-                                    "HP 최대치의 11.92%",
-                                    "HP 최대치의 12.665%",
-                                    "HP 최대치의 13.41%",
-                                    "HP 최대치의 14.155%"
+                                    "5.96% Max HP",
+                                    "6.407% Max HP",
+                                    "6.854% Max HP",
+                                    "7.45% Max HP",
+                                    "7.897% Max HP",
+                                    "8.344% Max HP",
+                                    "8.94% Max HP",
+                                    "9.536% Max HP",
+                                    "10.132% Max HP",
+                                    "10.728% Max HP",
+                                    "11.324% Max HP",
+                                    "11.92% Max HP",
+                                    "12.665% Max HP",
+                                    "13.41% Max HP",
+                                    "14.155% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "슈벨마 부인 피해",
+                                "Desc": "Surintendante Chevalmarin DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 3.232%",
-                                    "HP 최대치의 3.474%",
-                                    "HP 최대치의 3.717%",
-                                    "HP 최대치의 4.04%",
-                                    "HP 최대치의 4.282%",
-                                    "HP 최대치의 4.525%",
-                                    "HP 최대치의 4.848%",
-                                    "HP 최대치의 5.171%",
-                                    "HP 최대치의 5.494%",
-                                    "HP 최대치의 5.818%",
-                                    "HP 최대치의 6.141%",
-                                    "HP 최대치의 6.464%",
-                                    "HP 최대치의 6.868%",
-                                    "HP 최대치의 7.272%",
-                                    "HP 최대치의 7.676%"
+                                    "3.232% Max HP",
+                                    "3.474% Max HP",
+                                    "3.717% Max HP",
+                                    "4.04% Max HP",
+                                    "4.282% Max HP",
+                                    "4.525% Max HP",
+                                    "4.848% Max HP",
+                                    "5.171% Max HP",
+                                    "5.494% Max HP",
+                                    "5.818% Max HP",
+                                    "6.141% Max HP",
+                                    "6.464% Max HP",
+                                    "6.868% Max HP",
+                                    "7.272% Max HP",
+                                    "7.676% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "사발레타 씨 피해",
+                                "Desc": "Mademoiselle Crabaletta DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 8.288%",
-                                    "HP 최대치의 8.91%",
-                                    "HP 최대치의 9.531%",
-                                    "HP 최대치의 10.36%",
-                                    "HP 최대치의 10.982%",
-                                    "HP 최대치의 11.603%",
-                                    "HP 최대치의 12.432%",
-                                    "HP 최대치의 13.261%",
-                                    "HP 최대치의 14.09%",
-                                    "HP 최대치의 14.918%",
-                                    "HP 최대치의 15.747%",
-                                    "HP 최대치의 16.576%",
-                                    "HP 최대치의 17.612%",
-                                    "HP 최대치의 18.648%",
-                                    "HP 최대치의 19.684%"
+                                    "8.288% Max HP",
+                                    "8.91% Max HP",
+                                    "9.531% Max HP",
+                                    "10.36% Max HP",
+                                    "10.982% Max HP",
+                                    "11.603% Max HP",
+                                    "12.432% Max HP",
+                                    "13.261% Max HP",
+                                    "14.09% Max HP",
+                                    "14.918% Max HP",
+                                    "15.747% Max HP",
+                                    "16.576% Max HP",
+                                    "17.612% Max HP",
+                                    "18.648% Max HP",
+                                    "19.684% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "어셔 훈작 HP 소모",
+                                "Desc": "Gentilhomme Usher HP Consumption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%",
-                                    "HP 최대치의 2.4%"
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP",
+                                    "2.4% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "슈벨마 부인 HP 소모",
+                                "Desc": "Surintendante Chevalmarin HP Consumption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%",
-                                    "HP 최대치의 1.6%"
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP",
+                                    "1.6% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "사발레타 씨 HP 소모",
+                                "Desc": "Mademoiselle Crabaletta HP Consumption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%",
-                                    "HP 최대치의 3.6%"
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP",
+                                    "3.6% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "물들의 가수 치유량",
+                                "Desc": "Singer of Many Waters Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 4.8%+462.22531",
-                                    "HP 최대치의 5.16%+508.45425",
-                                    "HP 최대치의 5.52%+558.53564",
-                                    "HP 최대치의 6.0%+612.46942",
-                                    "HP 최대치의 6.36%+670.25562",
-                                    "HP 최대치의 6.72%+731.89423",
-                                    "HP 최대치의 7.2%+797.38519",
-                                    "HP 최대치의 7.68%+866.72864",
-                                    "HP 최대치의 8.16%+939.9245",
-                                    "HP 최대치의 8.64%+1016.97278",
-                                    "HP 최대치의 9.12%+1097.87341",
-                                    "HP 최대치의 9.6%+1182.62646",
-                                    "HP 최대치의 10.2%+1271.23206",
-                                    "HP 최대치의 10.8%+1363.68994",
-                                    "HP 최대치의 11.4%+1460.0"
+                                    "4.8% Max HP+462.22531",
+                                    "5.16% Max HP+508.45425",
+                                    "5.52% Max HP+558.53564",
+                                    "6.0% Max HP+612.46942",
+                                    "6.36% Max HP+670.25562",
+                                    "6.72% Max HP+731.89423",
+                                    "7.2% Max HP+797.38519",
+                                    "7.68% Max HP+866.72864",
+                                    "8.16% Max HP+939.9245",
+                                    "8.64% Max HP+1016.97278",
+                                    "9.12% Max HP+1097.87341",
+                                    "9.6% Max HP+1182.62646",
+                                    "10.2% Max HP+1271.23206",
+                                    "10.8% Max HP+1363.68994",
+                                    "11.4% Max HP+1460.0"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "성대한 카니발",
-                        "Desc": "축제의 기운을 모아 물거품 무대를 구축해, 푸리나 HP 최대치에 기반한 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다. 또한 주변에 있는 파티 내 캐릭터가 「열광의 도가니」 상태에 진입한다: 지속 시간 동안 캐릭터의 현재 HP가 증가 또는 감소 시, 증가 또는 감소량이 HP 최대치에서 차지하는 비율을 기반으로 푸리나가 1%당 1pt의 「무대 열기」를 획득한다.<br>동시에 푸리나가 보유한 「무대 열기」에 기반해 주변에 있는 파티 내 모든 캐릭터의 주는 피해가 증가하고 받는 치유 보너스가 증가한다.<br>지속 시간 종료 시 푸리나가 보유한 「무대 열기」는 사라진다.<br><br><i>「갈채하라! 찬미하라! 괄목하라! 잔을 들어 올려라! 연회가 없는 밤은, 고통과 깨어 있는 낮에 대한 낭비일지니… 뭐? 성인이 아니라면 포도 주스를 마셔!」</i>",
+                        "Name": "Let the People Rejoice",
+                        "Desc": "Rouses the impulse to revel, creating a stage of foam that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Furina's Max HP and cause nearby party members to enter the Universal Revelry state: During this time, when nearby party members' HP increases or decreases, 1 Fanfare point will be granted to Furina for each percentage point of their Max HP by which their HP changes.<br>At the same time, Furina will increase the DMG dealt by and Incoming Healing Bonus of all nearby party members based on the amount of Fanfare she has.<br>When the duration ends, Furina's Fanfare points will be cleared.<br><br><i>\"Cheer! Give praise! Be awed! Raise your glasses! Every night bereft of banqueting is a sordid squandering of sore, sober daylight... And, uh, those who are not yet of age may have grape juice instead!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Furina_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 11.406%",
-                                    "HP 최대치의 12.262%",
-                                    "HP 최대치의 13.117%",
-                                    "HP 최대치의 14.258%",
-                                    "HP 최대치의 15.113%",
-                                    "HP 최대치의 15.969%",
-                                    "HP 최대치의 17.11%",
-                                    "HP 최대치의 18.25%",
-                                    "HP 최대치의 19.391%",
-                                    "HP 최대치의 20.531%",
-                                    "HP 최대치의 21.672%",
-                                    "HP 최대치의 22.813%",
-                                    "HP 최대치의 24.239%",
-                                    "HP 최대치의 25.664%",
-                                    "HP 최대치의 27.09%"
+                                    "11.406% Max HP",
+                                    "12.262% Max HP",
+                                    "13.117% Max HP",
+                                    "14.258% Max HP",
+                                    "15.113% Max HP",
+                                    "15.969% Max HP",
+                                    "17.11% Max HP",
+                                    "18.25% Max HP",
+                                    "19.391% Max HP",
+                                    "20.531% Max HP",
+                                    "21.672% Max HP",
+                                    "22.813% Max HP",
+                                    "24.239% Max HP",
+                                    "25.664% Max HP",
+                                    "27.09% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "무대 열기 최대치",
+                                "Desc": "Maximum Fanfare",
                                 "ParamLevelList": [
                                     "300.0",
                                     "300.0",
@@ -3061,7 +3061,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "무대 열기의 피해 증가 전환 비율",
+                                "Desc": "Fanfare to DMG Increase Conversion Ratio",
                                 "ParamLevelList": [
                                     "0.0%",
                                     "0.0%",
@@ -3081,7 +3081,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "무대 열기의 받는 치유 보너스 전환 비율",
+                                "Desc": "Fanfare to Incoming Healing Bonus Conversion Ratio",
                                 "ParamLevelList": [
                                     "0.0%",
                                     "0.0%",
@@ -3101,27 +3101,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -3145,56 +3145,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "끝없는 왈츠",
-                        "Desc": "현재 필드 위에 있는 파티 내 캐릭터가 치유를 받을 시, 이 치유가 푸리나 자신이 한 치유가 아닌 동시에 회복량이 초과된 경우, 이어지는 4초 동안 푸리나가 2초마다 주변에 있는 파티 내 캐릭터의 HP를 1회 회복시킨다. 회복량은 캐릭터 각자 HP 최대치의 2%에 해당한다",
+                        "Name": "Endless Waltz",
+                        "Desc": "When the active character in your party receives healing, if the source of the healing is not Furina herself and the healing overflows, then Furina will heal nearby party members for 2% of their Max HP once every 2s for the next 4s.",
                         "Icon": "UI_Talent_S_Furina_05"
                     },
                     {
-                        "Name": "고독한 독백",
-                        "Desc": "HP 최대치의 1000pt마다, 아르케의 힘 속성에 따른 푸리나의 <color style='color:#FFD780;'>고고한 살롱</color>이 상응하는 버프 효과를 획득한다:<br>「살롱 멤버」가 주는 피해가 0.7% 증가한다. 해당 방식으로 「살롱 멤버」가 주는 피해가 최대 28% 증가한다.<br>「물들의 가수」가 근처에 있는 현재 필드 위 캐릭터의 HP를 회복시키는 간격이 0.4% 감소한다. 해당 방식으로 「물들의 가수」가 주변에 있는 현재 필드 위 캐릭터의 HP를 회복시키는 간격이 최대 16% 감소한다",
+                        "Name": "Unheard Confession",
+                        "Desc": "Every 1,000 points of Furina's Max HP can buff the different Arkhe-aligned <color style='color:#FFD780;'>Salon Solitaire</color> in the following ways:<br>Will increase Salon Members' DMG dealt by 0.7%, up to a maximum of 28%.<br>Will decrease the Singer of Many Waters' healing interval for nearby active characters by 0.4%, up to a maximum of 16%.",
                         "Icon": "UI_Talent_S_Furina_06"
                     },
                     {
-                        "Name": "바다가 곧 무대",
-                        "Desc": "이색 원류바다 이종의 능력 재사용 대기시간이 30% 감소한다",
+                        "Name": "The Sea Is My Stage",
+                        "Desc": "Xenochromatic Fontemer Aberrant ability CD decreased by 30%.",
                         "Icon": "UI_Talent_S_Furina_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "「사랑은 애걸해도 길들일 수 없는 새」",
-                        "Desc": "<color style='color:#FFD780;'>성대한 카니발</color> 발동 시, 푸리나가 「무대 열기」를 150pt 획득한다.<br>또한, 푸리나의 「무대 열기」 보유 최대치가 100pt 증가한다",
+                        "Name": "\"Love Is a Rebellious Bird That None Can Tame\"",
+                        "Desc": "When using <color style='color:#FFD780;'>Let the People Rejoice</color>, Furina will gain 150 Fanfare.<br>Additionally, Furina's Fanfare limit is increased by 100.",
                         "Icon": "UI_Talent_S_Furina_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "「여자의 마음은 흔들리는 부평초」",
-                        "Desc": "<color style='color:#FFD780;'>성대한 카니발</color> 지속 시간 동안, 푸리나가 주변에 있는 파티 내 캐릭터의 현재 HP 증가 또는 감소하는 방식을 통해 획득하는 「무대 열기」가 250% 증가한다. 최대치를 초과하는 「무대 열기」 1pt당 푸리나의 HP 최대치가 0.35% 증가한다. 해당 방식으로 푸리나의 HP 최대치는 최대 140%까지 증가한다",
+                        "Name": "\"A Woman Adapts Like Duckweed in Water\"",
+                        "Desc": "While <color style='color:#FFD780;'>Let the People Rejoice</color> lasts, Furina's Fanfare gain from increases or decreases in nearby characters' HP is increased by 250%. Each point of Fanfare above the limit will increase Furina's Max HP by 0.35%. Her maximum Max HP increase is 140%.",
                         "Icon": "UI_Talent_S_Furina_04"
                     },
                     {
                         "Level": 3,
-                        "Name": "「내 이름은 그 누구도 모르리라」",
-                        "Desc": "<color style='color:#FFD780;'>성대한 카니발</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "\"My Secret Is Hidden Within Me, No One Will Know My Name\"",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Let the People Rejoice</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Furina_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "「저승에서 느낀 삶의 소중함!」",
-                        "Desc": "<color style='color:#FFD780;'>고고한 살롱</color>의 「살롱 멤버」가 적을 명중시키거나 「물들의 가수」가 현재 필드 주변에 있는 캐릭터의 HP를 회복시킬 경우, 푸리나가 원소 에너지를 4pt 획득한다. 해당 효과는 5초마다 최대 1회 발동된다",
+                        "Name": "\"They Know Not Life, Who Dwelt in the Netherworld Not!\"",
+                        "Desc": "When the Salon Members from <color style='color:#FFD780;'>Salon Solitaire</color> hit an opponent, or the Singer of Many Waters restores HP to nearby active characters, Furina will restore 4 Energy. This effect can be triggered once every 5s.",
                         "Icon": "UI_Talent_S_Furina_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "「난 알았노라, 그대의 이름은…!」",
-                        "Desc": "<color style='color:#FFD780;'>고고한 살롱</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "\"His Name I Now Know, It Is...!\"",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Salon Solitaire</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Furina_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "「모두 사랑의 축배를 들렴!」",
-                        "Desc": "<color style='color:#FFD780;'>고고한 살롱</color> 발동 시, 푸리나가 「만인의 주목」을 획득한다. 지속 시간: 10초<br>지속 시간 동안 푸리나의 일반 공격, 강공격, 낙하 공격이 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#80C0FF;'>물 원소 피해</color>로 전환되고 주는 피해가 푸리나 HP 최대치의 18%만큼 증가한다.<br>지속 시간 동안 0.1초마다, 푸리나의 일반 공격(「아르케의 힘: 성과 속」의 공격 제외), 강공격과 낙하 공격의 추락 충격이 적에게 명중 후, 푸리나의 현재 아르케의 힘 속성에 따라 다른 효과가 생성된다:<br><br>아르케의 힘: 우시아<br>1초마다 주변에 있는 파티 내 모든 캐릭터의 HP를 푸리나 HP 최대치의 4%만큼 회복한다. 지속 시간: 2.9초. 중복 발동 시 지속 시간이 연장된다.<br>아르케의 힘: 프뉴마<br>이번 일반 공격(「아르케의 힘: 성과 속」의 공격 제외), 강공격과 낙하 공격의 추락 충격으로 주는 피해가 푸리나 HP 최대치의 25%만큼 증가한다. 상술한 공격이 적에게 명중 시, 주변에 있는 파티 내 모든 캐릭터의 HP를 현재 HP의 1%만큼 소모한다.<br><br>한 번의 「만인의 주목」 지속 시간 동안 상술한 효과는 최대 6회 발동되고, 발동 횟수가 6회에 도달하거나 지속 시간이 종료되면 효과가 사라진다",
+                        "Name": "\"Hear Me — Let Us Raise the Chalice of Love!\"",
+                        "Desc": "When using <color style='color:#FFD780;'>Salon Solitaire</color>, Furina gains \"Center of Attention\" for 10s.<br>Throughout the duration, Furina's Normal Attacks, Charged Attacks, and Plunging Attacks are converted into <color style='color:#80C0FF;'>Hydro DMG</color> which cannot be overridden by any other elemental infusion. DMG is also increased by an amount equivalent to 18% of Furina's max HP.<br>Throughout the duration, Furina's Normal Attacks (not including Arkhe: Seats Sacred and Secular Attacks), Charged Attacks, and the impact of Plunging Attacks will cause different effects up to every 0.1s after hitting opponents depending on her current Arkhe alignment:<br><br>Arkhe: Ousia<br>Every 1s, all nearby characters in the party will be healed by 4% of Furina's max HP, for a duration of 2.9s. Triggering this effect again will extend its duration.<br>Arkhe: Pneuma<br>This Normal Attack (not including Arkhe: Seats Sacred and Secular Attacks), Charged Attack, or Plunging Attack ground impact DMG will be further increased by an amount equivalent to 25% of Furina's max HP. When any of the attacks mentioned previously hit an opponent, all nearby characters in the party will consume 1% of their current HP.<br><br>During the duration of each instance of \"Center of Attention,\" the above effects can be triggered up to 6 times. \"Center of Attention\" will end when its effects have triggered 6 times or when the duration expires.",
                         "Icon": "UI_Talent_S_Furina_02"
                     }
                 ]

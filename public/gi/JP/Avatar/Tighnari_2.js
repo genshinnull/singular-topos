@@ -4,486 +4,486 @@ var _AvatarFetterConfig_ = {
     "69": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "アビディアの森を通る者は、たまに特別なレンジャー長に遭遇する。<br>その特徴は大きな耳と長いしっぽ、そして年若い顔立ちだ。よく見なければ、森に生息する珍しい生き物と勘違いしてしまうかもしれない。<br>しかし彼と接してみれば、凛々しく引き締まった、落ち着きのある話し方をするとすぐ気付くだろう。<br>「ちょっと待って。その装備を見るに、スメールシティを目指している商人だよね？方向が違うよ、早く戻っておいで！」<br>「ほら、振り返ってあっちを見てごらん。植物が密集し、湿度が高い。どう考えても、シティへ向かう道じゃないでしょ。」<br>「あれ、水筒が空っぽじゃないか。」<br>「ほら、僕のを分けてあげる。綺麗な飲用水が雨林では必要ないと思ったら大間違いだよ。」<br>「野外で変な水を飲みでもしたら、あとでスメールシティの『ビマリスタン』のベッドで目覚めるかもしれない。」<br>「もちろん、それが君の計画していた『ルート』なら、大した発想だけど。」<br>一連の指導が済んだ後、気がつくとその迷子になっていた通行人は無事に誘導されている。<br>「その…ありがとうございます！で、ですが…あなたはいったい…？」<br>自分より頭一つ身長の低いレンジャー長に深々とお辞儀する旅商人を見て、レンジャーたちは堪えきれず大笑いした。<br>「あははっ…コホン。この人は、僕たちの大…えっと、ティナリレンジャー長だ。」",
+                "Title": "Character Details",
+                "Content": "Those who travel through Avidya Forest will sometimes meet a rather special Forest Watcher.<br>He has large ears, a long tail, and a slightly delicate face. If a less discerning eye were to appraise him, he might even look like some kind of small, rare animal native to the forests.<br>But anyone who has ever been acquainted with him will know that there is clarity to his words and steadiness in his bearing.<br>\"One moment, please. Judging from your equipment, you're a traveling merchant bound for Sumeru City, aren't you? Come back, please, you're going the wrong way.\"<br>\"I mean, just look over there. The leaves are dense and the air grows damper. That doesn't seem like the main road leading to the city, no matter how you slice it.\"<br>\"Oh dear, your waterskin is empty, isn't it?\"<br>\"Come, let me share some with you. Being in a rainforest is no reason to skimp on your water supply.\"<br>\"If you drink any old water you find out here, you might next find yourself at Bimarstan, you know?\"<br>\"Of course, if that is part of your itinerary, then I suppose you have... interesting opinions.\"<br>Amidst the flurry of instructions, the lost lamb will have all the arrangements made for them before they know it.<br>\"Um... Thank you so much! Still, uh, might I ask who you are...?\"<br>As the other Forest Rangers look upon the traveling merchant bowing to the diminutive Forest Watcher, they cannot help but laugh.<br>\"Pfft-haha! Ahem. This is our G— Well, Forest Watcher Tighnari.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "もっとも基本的な雨林の整備以外にも、レンジャー長は多くの人為的な問題に遭遇する。<br>占拠され好き放題にされている拠点、植生を邪魔する小屋の建設、汚染源となる生活ゴミの山、完全に消火しきれていない焚き火…<br>これらは目の前の状況を解決するだけでなく、問題を起こした者にも少しばかりの教育が必要だ。しかし、その教育が正しく伝わらないことも多い。<br>こういったことは、ティナリがレンジャー隊に加入してから大きく改善された。<br>その理由の一端が、学者気質ゆえに弁が立ち、容赦なく問題を起こす者に「説教」をする点にある。<br>そして、それ以上に重要な部分が、ティナリの説教は相手が一番理解しやすい形で、正確に、正しい理由を伝えるからだ。<br>ティナリにとって、こうしたサバイバルガイドも知識の一種であり、他人にそれを理解させるには技術が必要だと考えている。<br>また事務的にアドバイスするより、相手の間違いと問題点、そして利害関係を指摘するのが有効だと彼は考えている。<br>それゆえ、ティナリは教令院が推している「アーカーシャ端末」に対して、かなり批判的だ。<br>知識は本来、あらゆる生き物が持つ宝であり、その共有を制限して、生存するための単なる道具になってはならない。知識に興味を抱く者がいれば、温かく迎えるべきなのだ。<br>ただ残念ながら、若き学者であるティナリには、教令院に立ち向かえるほどの力がない。今のところ、限られた範囲で出来ることに尽力するのみである。<br>そして同時に、現実は必ずしも理想通りにはいかない——<br>そのためアビディアの森では、今もティナリに説教される不運な人々がよく見られる。",
+                "Title": "Character Story 1",
+                "Content": "Other than the most basic of forest maintenance, the Forest Rangers will often encounter a great number of problems whose origins lie in human hands:<br>Arbitrarily occupied camps, shacks built by the destruction of vegetation, domestic waste dumps that may become sources of pollution, bonfire embers that have yet to fully be extinguished...<br>In response to such situations, they must not only solve the problem at hand but also try to admonish the perpetrators, and yet these exhortations are not always accurately communicated.<br>This would improve greatly after Tighnari joined the Forest Watchers.<br>Part of this is his scholarly rigor — the way in which he will unceremoniously \"teach\" the troublemakers.<br>But more importantly, Tighnari is able to communicate the correct way to act and the reasons behind that in a manner most comprehensible to those he teaches.<br>The way he sees it, these crafts of living out in the wilds are also knowledge, and getting people to accept knowledge is an art in and of itself.<br>It is far more useful to be straightforward about the other part's errors and what is at stake as opposed to dryly giving advice.<br>This is also why Tighnari has disagreements with the Akademiya's purveying of the Akasha Terminal.<br>Knowledge is, in truth, the treasure of all living things. It should be passionately embraced by those who are curious about it as opposed to becoming a tool for survival, doled out in limited amounts.<br>Unfortunately, as a young researcher, Tighnari did not have anywhere near the clout to stand against the Akademiya, and even now he can only do what he can in a limited capacity.<br>At the same time, reality does not quite match up to one's ideals—<br>As such, some unlucky soul getting lectured by Tighnari is no uncommon sight in Avidya Forest.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "ティナリがガンダルヴァー村に来た当初、彼はまだ他の者と変わらないレンジャー長の一人だった。<br>「教令院のおかしな『大プロジェクト』に参加するよりも、自分の知識や学んだことを活かして雨林の環境を改善したほうが有意義だ。」<br>——これはアムリタ学院を卒業すると同時に教令院を離れ、レンジャー隊に入ったティナリの初志である。<br>しかし入って数日で、レンジャー隊の中にも色々と問題があることに気付いた。<br>メンバー全員に雨林を守るという情熱はあるものの、レンジャー隊全体を見た時、合理的な規律や科学に基づいた指示が欠けていたのだ。<br>何かを変えるには必ず困難に直面する。だが、それを放置するようなティナリではない。<br>並外れた行動力を持つティナリは、すぐに状況の改善に取り掛かった。<br>科学的な観点を用いたパトロール日誌の作成、一人一人の長所に応じた任務の割り当て、メンバーに対して定期的な博物学の講義…<br>レンジャーたちの協力の下、アビディアの森でのパトロール効率はどんどん上がっていった。特にガンダルヴァー村付近の効果は著しかった。<br>気が付けばレンジャーたちの目には、この博識で行動力のある学者が「リーダー」として映っていた。<br>そんなある日、仲間たちが自分の呼び方を変えたことにティナリは気付いた。<br>「大レンジャー長！今日の日誌を書き終えましたのでご確認ください。」<br>「大レンジャー長！チンワト峡谷付近で小さな包みを拾った、遺失物保管所に置いときますぜ。」<br>「まったく、サグったらどこ行ったの…大レンジャー長、見かけませんでした？」<br>最初はメンバーたちの呼び間違いだと思ったが、何度も聞くうちにティナリも訝しむようになった。<br>「うちに『大レンジャー長』なんて肩書きはあっただろうか？…ああ、もしかして『大マハマトラ』の呼び方を真似たとか？」<br>…これについて、何があったか過程は省略するが、ティナリの強い要望により呼び方はまた「レンジャー長」、「師匠」、「ティナリ先生」へと戻った。<br>「『大レンジャー長』なんて大げさだ。僕にそう呼ばれる資格なんてないよ。」<br>これはティナリが実際に口にした理由である。<br>「なんて恐ろしい。誰かさんが言ってた『大マッハマシン』なんていうダジャレを思い出してしまった…」<br>これはティナリが言葉にしなかった、もう一つの理由である。",
+                "Title": "Character Story 2",
+                "Content": "When Tighnari first arrived at Gandharva Ville, he was still a normal member of the Forest Rangers, no different from any other Forest Watcher.<br>\"Rather than taking part in all these babbling debates about all these 'big ideas,' I might as well change the forest for the better in a practical manner, using what I’ve learned.\"<br>—This was how Tighnari originally felt when he first joined the Forest Rangers, a fresh graduate from the Amurta school who had parted ways with the Akademiya.<br>But he soon discovered that the Forest Rangers had significant problems of their own.<br>They were passionate about protecting the forest, yes, but the organization as a whole lacked rational structure and instruction with any measure of scientific rigor.<br>Alas, change could never come without any difficulty, and yet Tighnari was never good at leaving things to rot.<br>As such, the highly active Tighnari leapt into action to turn things around.<br>He created a rationalized forest patrol log, assigned tasks according to each person’s strengths, and regularly conducted natural history training for his fellow team members...<br>With the enthusiastic cooperation of his fellow rangers, the forest patrols around Avidya Forest grew ever more effective, especially around Gandharva Ville, where it could be said to be perfect.<br>Naturally, this knowledgeable and highly active researcher would become someone whom the Forest Rangers looked up to.<br>One day, Tighnari would discover that he had a new name amongst his colleagues.<br>\"Hey there, General Watchleader! Could you look over the journal entry I wrote for today?\"<br>\"General Watchleader! I’ve found some baggage down in the Chinvat Ravine. I've placed at the lost and found section.\"<br>\"Oh no, where has Sag gone... Um, General Watchleader, have you seen it around?\"<br>He at first took this for slips of the tongue, but many recurrences later, this sign would see his brows burrow.<br>\"Do we actually have that rank? Or are we going for something similar to 'General Mahamatra'?\"<br>Whatever the case, Tighnari would eventually prevail upon everyone to go back to calling him \"Forest Watcher,\" \"Master,\" or \"Mr. Tighnari.\"<br>\"I'm afraid 'General Watchleader' is too great a title for me to bear,\" or so he said.<br>\"Heh, that actually reminded me of a joke someone once told about the title of 'General Mahamatra'...\"<br>He did not make mention of this other reason for his refusal of that title.",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "森のとある色鮮やかな花がスメール人の間で流行し、多くの人が好んで買っては部屋に飾るようになった——そんな流行が徐々に広まった時期がある。<br>しかし残念ながら、この類の花は雨林を離れると咲き続けることが非常に困難になり、摘んだ後は一、二日しか鮮度を保つことができない。<br>枯れ始めた花はいつしか捨てられ、大地の上で腐敗していき、誰の目にも無残な姿として映るようになる。<br>このままでは当然よくない。またゴミや汚染といった問題だけでなく、長期的に見れば雨林の生態系を崩す一因にもなりかねなかった。<br>レンジャー隊のメンバーたちが頭を悩ませていた時、ティナリがシティで花を売る露店に協力を持ちかけた。<br>レンジャー側が人員を割いて、露店の主人に代わって花の収集を無償で行うというのだ。その代わり、花の状態が悪くなる二日目にそれを主人に返却すればチケットがもらえ、その三日後にドライフラワーと交換できるようになると、客に持ちかけて欲しいと伝えた。<br>ドライフラワーの装飾品はもちろん、ティナリの指示のもとレンジャー隊メンバーが作って提供する。その費用はチャリティーショップのように、払うかどうか、いくら払うかを購入者の判断に委ねた。<br>このお金の一部は花の回収に協力してくれた露店の主人への謝礼となり、残りはレンジャー隊が雨林を整備する際の資金となった。<br>この案は順当に進んだ。露店の主人は雨林の深くまで入らずとも花が手に入り、収入も増えた。レンジャー隊は科学に基づいた方法で花を摘む工程と量を管理し、同時に臨時収入を得た。購入する側は新鮮な花を短期間楽しむことができ、その後は長期間保存できる記念品を手に入れることができた。<br>結果を見れば皆が満足しているが、レンジャー隊は「どうして、この類の花を摘むのを禁止にしないのか？そのほうが簡単に解決できたのではないか？」と疑問の声を上げた。<br>これを聞いたティナリは首を横に振り、耳を揺らした。<br>「そんな単純な方法ではいけない。強制的に規則を設ければ、融通の利かない教師が学生に押し付けるかのように、理解されないばかりか反発を招くことになる。」<br>「そうなってしまえば、レンジャー隊の評判はともかく、花の密売人が現れて解決するのにより苦労してしまうよ。」<br>「それに流行は常に変化するものだ。心配しなくとも、人々が他に目を向けるまでそう時間はかからない。」<br>この言葉はとても理に適っており、レンジャー隊はすぐに納得した。特にコレイは首を一番強く縦に振っていたという。<br>「師匠から教わった方法で作ったドライフラワーは、子供たちの間で大人気なんだ！」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "ティナリの同族は数が少ない。またその行動には定まりがないため、人付き合いが嫌いだと思われている。<br>しかし、ティナリはどうやら違うようだ。<br>彼は学問に没頭していたため、人間関係に特別気を遣っていたわけではないが、偶然が重なり多くの仲間と出会うことになった。<br>教令院の学生時代、ティナリは成績が優秀だったため、多くの学生から課題の相談を受けた。講義が終わると、よく記念写真を撮ろうとも持ちかけられた。<br>ティナリは少し戸惑いはしたものの、それらにすべて応えたという。<br>その結果、「ティナリは何でも知っている上に、とても付き合いやすい人！」という印象が広まり、彼のもとを訪れる人がさらに増えた。他の学院の学生からも協力の依頼が来るほどだ。<br>ある日、ティナリの「人気」は大マハマトラ、セノの目にも留まった——<br>徒党を組み、勢力を形成している…まさに学術を腐敗させる前兆の一つだ！<br>しかし、長期に渡り密かに観察した結果、ティナリが人から声をかけられるようになったのは、あまりにも「いい人」であるからだとセノは気付いた。<br>そして、ティナリ自身は学問に心血を注いでいるため、人から誘われることにあまり乗り気ではないことに気づく。<br>たとえ協力の依頼を引き受けたとしても、それは研究を優先した上での結果であった。<br>最終的にセノは、このような結論に辿り着く。「彼は正直で信頼できる人材だ。決して学術の腐敗をもたらすことはない、警戒する必要もないだろう。」<br>そんな純粋な印象を受け、知識や学者を故意に遠ざけていた大マハマトラも警戒を解き、ティナリとの親交を深めていった。<br>そして、このような縁が重なった結果、ティナリは新たな仲間を迎えることになる——<br>「この子は…『コレイ』というんだね？」<br>「文字が分からなくても大丈夫、そう落ち込まないで。誰だってゼロから学ぶんだ、君は他の人と何も変わらない。」<br>「最初の授業は、自分の名前の書き方からにしよう。」",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "研究を好む者は誰しも——それを楽しんでいるかどうかは別として——未知なるものへの好奇心を持っている。<br>ティナリも例外ではない。そんな彼の好奇心は、生まれ持ってのもののようだ。<br>同年代の子供たちがまだ童話を読んでいるような時期、ティナリはすでに両親の学術書を物色していた。<br>昆虫を研究している父から総合的な教科書を借り、古生物学者の母の部屋からはこっそりと化石の図面を持ち出したという…<br>こうして、幼いティナリは自分の尻尾を引きずりながら、理解できたりできなかったりする知識を大量に蓄えていった。<br>しかし、ティナリは知れば知るほど、「知りたいと思う未知の世界」が広がっていった。<br>例えば、どうして他の人は自分や家族みたいに耳や尻尾がないのか？<br>家にあった古書をすべて探し回ったティナリは、先祖が残した「ワルカシュナ」に関する手記を見つけた。<br>記録によると、ワルカシュナはかつてキングデシェレトの配下であり、広大な砂漠に住む種族だったらしい。その多くは明るい色の毛と放熱のための大きな耳を持っていたようだ。<br>その後、厄災によってキングデシェレトの国土は滅びたが、ワルカシュナは草神の恩恵により生き残り、毛が緑色になった。<br>「…記載によると、『ワルカシュナ』はキツネ族に似ているようだが、その名の本当の意味は『砂漠の大型犬』だそうだ。」<br>「森と関係の深い人間の友人によると、『アランナラ』という小さな生物が『ワルカシュナ』の命名の由来になっているという。」<br>「なんだって！」ここまで読んだ幼いティナリは驚いて声を上げた。「僕は『砂漠の大型犬』だったのか！」<br>しかし実際は違う。ティナリの先祖はワルカシュナと共に生活しており、共生関係にあったため今のような血筋になったのだ。<br>だが、好奇心に駆られた小さな子供の目には、そんなことは関係ない。ティナリはすぐ父親に、次の砂漠への探検に自分も連れて行ってほしいと頼んだ。「砂漠の大型犬」は、砂漠を見てみたくなったのだ。<br>しかし、この話には予想外の結末が待っている。砂漠の中を数メートルも歩かないうちに、ティナリは日光に耐えられずにすぐさま雨林へと戻されたのだ。<br>「どうして…」ツリーハウスで意識を取り戻した幼いティナリは、深く悲しんだという。「『砂漠の大型犬』は、僕の代で退化してしまったのか。」<br>長い年月を経て、ただの子供から頼もしい学者へと成長したティナリ。この過去の出来事も笑い話となった。<br>今のティナリには、「アランナラ」という小さな生物がなぜそのような命名をしたのか、そしてどうして自分は砂漠の暑さに弱く、気絶してしまったのかを理解している。<br>前者は極めて単純だ。狐と犬は生物学的には同じイヌ科であり、この名前を付けたアランナラが特別博識だったというだけだろう。<br>後者については…認めたくはないが、当時自分の頭を撫でながら、父が笑顔で言っていたことが原因なはずだ——<br>「この黒のように濃い緑。砂漠の暑さには、きっと耐えられないだろうな！」",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "初心者用虫メガネ",
-                "Content": "幼い頃のティナリは、雨林を一人で探険する時に虫メガネを持ち歩く習慣があった。<br>それは母から貰ったプレゼント。軽くてシンプルで、子供でも扱いやすいものだと一目で分かる。<br>「あなたの耳なら遠くの音が聞こえるはず。だから、この虫メガネを使ってより小さなものを観察してみて。」<br>ティナリはこの虫メガネを使って、葉の裏の毛や蝶々の羽の鱗粉、雨林に住む蛇の痕跡などを観察した…<br>このような小さな観察、記録、考察を経て、彼は教令院でも最大のアムリタ学院へと早期入学し、生論派の賢者と共に本格的な学問の旅を始めることになった。<br>ティナリは使い込んで傷だらけになった虫メガネを、真新しい教令院の招待状の上に置き、頬杖をついてしばらく考え込んだ。<br>やがて、幼い頃から共に成長してきたこの虫メガネを、装飾品へと丁寧に作り変えて服に付けた。<br>教令院に入ればより深遠な書物を読み、より繊細な器具に触れることになる。初心者用の古びた虫メガネを使うことはもうない。<br>しかし、これは知的好奇心を常にくすぐってくれる仲間だ。これからも広い世界を共に見て、一緒に歩み続ける存在である。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "教令院では学ぶ者も働く者も、必然的にさまざまな学術会議に参加することになる。<br>学術会議では講壇に立って雄弁に語る人と、熱心に耳を傾ける聴衆の姿が見られる。<br>しかし、広大な知識の海を探検する時、それに比べて取るに足らない存在である「知識の探求者」が、永遠に間違いを犯さないなどあり得るだろうか？<br>ティナリが出席したとある会議で、彼の知識とは矛盾する内容があった。<br>当時、ただの傍聴者に過ぎなかった学生のティナリ。無意識に周りを見渡したが、仲間や先生たちはその間違いに対して無反応だった。<br>どうするべきか？誰もがその誤りに気付きながらも、相手の面子を考えて発言していないのだろうか。<br>それとも、この誤りは自分しか気づいておらず、ここで訂正しないと間違った知識が広まってしまうのではないか…<br>ティナリは一瞬迷った後に決心した。<br>身分とその場の空気という障害が立ちはだかったが、知識に対する真摯な思いが勝ったのだ。<br>知識は、夜空に輝く星のように何ものにも揺るがされないもの。<br>そう思いながら、ティナリは手を挙げた——<br>「すみません、少しいいでしょうか…」<br>壇上の学者は、下から聞こえてきた子供っぽい声に少し驚いたが、すぐにティナリの発言を許可した。<br>結果、ティナリの行動は正しかった。<br>講壇に立つ学者はその説明に耳を傾けた上で、素直にティナリの指摘を受け入れた。<br>彼らの対話を聞いていた他の学生や先生も発言をし、その会議で議論されていたテーマについて、新たな方向性を見出すことができた。そしてティナリは、何名かの著名学者たちから名刺をもらうことになる。<br>一段落して、ティナリは心の中で「ふぅ」と深く息を吐いた。<br>共に学問を論じる相手が、知識を真剣に考える人たちであったことは幸運…いや、とても喜ばしいことだ。<br>この時のティナリは、さらなる幸運が待っていることに気づいていなかった。<br>会議が終わり、ティナリが傍聴席から立ち上がる、すると「カラン！」と軽快な音が響いた。<br>——それは服から神の目が滑り落ちた音であった。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "こんにちは、アビディアの森所属のレンジャー長、ティナリだ。雨林の生態系や入林者の安全を守るのが仕事さ。初めての人は『アビディアの森 · サバイバルガイド』を読んで、特に「食用キノコと毒キノコの見分け方」っていう部分に目を通しておくのをオススメするよ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 葉っぱのしおり",
-                "Content": "乾いた紙の間に葉っぱを挟んで押すと、使いやすくて素敵なしおりができあがるんだよ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 失敗",
-                "Content": "失敗を恐れないで。失敗を重ねることも、学びの大事なプロセスだから。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 知識の価値",
-                "Content": "知識の価値っていうのは、単純にお金で測れるものじゃない。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "僕はこの天気に慣れてるけど、君は傘をさした方がいい。",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "僕のしっぽには撥水性のあるエッセンシャルオイルを塗ってあるから、振ればすぐ乾くんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "わぁ！なんて激しい雷だ！うぅ…頭が痛い…",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "こんな天気、めったに見ないよ！…寒くない？寒かったら、僕のしっぽの毛に手を入れてもいいよ。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "み…耳が…吹き飛ばされちゃう！",
-                "Tips": []
-            },
-            {
-                "Title": "砂漠にいる時…",
-                "Content": "うぅ…熱いよ…こんな強い日の光を浴びたら、霧氷花だって融けちゃうよな…あぁ、でもよく考えたらそれはないか、ははっ…うぅ…",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "ほら、葉先から滴り落ちる朝露の音が聞こえるよ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "昼休みは木の上に座って、木漏れ日を見つめながらぼーっとするのが好きなんだ。うっかり眠っちゃう時もあるけど…へへっ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんばんは。ちょうど夜光植物の観察に行くんだけど、一緒にどう？",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "見張りは僕がするから、君は寝てていいよ。ついでにパトロール日誌を書かなくちゃ。",
-                "Tips": []
-            },
-            {
-                "Title": "ティナリ自身について · 専攻",
-                "Content": "学生時代は生論派で、専攻は植物学だった。卒業後は教師として残ることを先生には期待されてたんだけど、正直、もっと自由な環境で研究したかったんだよね。それに、教令院のやり方には賛同できない部分がある。幸い、先生も強要はして来なかった——まあ、されても無駄だったけど。",
-                "Tips": []
-            },
-            {
-                "Title": "ティナリ自身について · 一族",
-                "Content": "僕の一族は人付き合いが嫌いだって思われてるけど、それもしょうがないことさ。もともと数が少ないし、そのほとんどが学者で研究のために奔走してるから、あまり姿を見かけない。僕の父も昆虫学者で、最近は砂漠で甲虫の進化の歴史を研究してるみたいなんだけど…僕は遠慮したいかな。恥ずかしながら、太陽が苦手でね。長時間太陽の下にいると頭がぐわんぐわんになって、ふらふらしちゃうんだ。",
+                "Title": "Character Story 3",
+                "Content": "There was a time when a certain vibrantly-colored flower was all the rage amongst the people of Sumeru. Many people would buy it to adorn their houses, and thus it gradually became a trend.<br>Unfortunately, this flower was not long for the world if removed from the rainforest, and would only last two days at best if so plucked.<br>Flowers that were no longer fresh would soon be discarded, left by the wayside to rot — a shame by any standard of imagination.<br>This could not go on. Never mind the garbage or pollution-related issues, this trend ran the risk of damaging the forest ecosystem if it persisted long enough.<br>However, just as the Forest Rangers were mulling over this problem, Tighnari would send out an offer of cooperation with the flower sellers in the city:<br>The Forest Rangers would help them gather fresh flowers for free, but that they should provide an additional service, informing those who came to purchase the flowers that if they sent them back by the second day, they would obtain a receipt that could then be exchanged within the next 3 days for a dried flower decoration.<br>These decorations were of course provided by Tighnari and the Forest Rangers. The option to pay for them and how much to pay would be left up to the buyer of the flowers, just as things might go at a charity bazaar.<br>Part of this Mora would go to the store owner as service charge for collecting the leftover flowers, and the rest would be used for funding the Forest Rangers' efforts to maintain the rainforest.<br>This cooperation went quite smoothly indeed. The flower shop owners saved themselves the trouble of searching deep within the rainforest for their floral quarry and got some extra income; the Forest Rangers got to control the process and amount of flowers gathered, and also got some extra funds; those who bought flowers would not only receive a temporary flower as a companion, but also a more permanent memento.<br>This all went quite swimmingly, but some rangers did not understand, asking: \"Why didn't we just ban the gathering of such flowers in the first place? Wouldn't that have been simpler?\"<br>Tighnari shook his head when he heard this answer, causing his ears to shake.<br>\"We shouldn't make such simple calculations. If we were to force our requests through, we would be just like a stolid lecturer who fails to have others understand, but who stirs up feelings of rebellion instead.\"<br>\"If that were to happen, our reputation would be the least of our woes — we would have our hands full trying to deal with those who were coming to pick flowers illegally!\"<br>\"In any case, trends will change. Don't worry. I'm sure the people's attention will shift to something else soon.\"<br>Pragmatic as these words were, they quickly found traction with the Forest Rangers. Collei's nods were particularly rapid.<br>\"The dried flower decorations that Master taught us to make have been pretty popular with the children, too!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "付き合いについて…",
-                "Content": "お互いを知るには、一緒にいる時間を増やすのが一番…それ以外は現実的じゃないと思う。だから急いで自己紹介しなくたっていいよ。時間がすべてを解決してくれるからね。",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Beings of Tighnari's race are a rare and unpredictable sort, and usually give off the impression of being loners.<br>But Tighnari's circumstances appear to have been somewhat different.<br>Although he has spent much time meditating on his research and has spent comparatively little on cultivating relationships, he did wind up stumbling into a good number of comrades nonetheless.<br>Tighnari had excellent grades in the Akademiya early on, and many would come to him for help with their coursework. When his seminar courses would end, he would often go along with requests for group photos.<br>Not that he really understood them, but he agreed anyway.<br>That was how \"Tighnari knows everything, and he's so nice to talk to!\" became a widespread saying, causing many to fight for his time. Even students from other Darshans would want to collaborate with him.<br>This went on till one day, when his popularity also attracted the attention of the General Mahamatra Cyno—<br>Forming factions and gathering forces... these were nothing if not the harbingers of academic corruption!<br>Yet with some time spent observing Tighnari, Cyno found that the former had only received people out of the goodness of his heart.<br>Tighnari himself only really had eyes for his work, and was dispassionate concerning the offers of others.<br>Certainly he would agree to collaborate, but only in the interests of furthering his research in the best way possible.<br>Ultimately, Cyno's judgment was as such: \"This is an upright and reliable talent who has no questionable dealings. Threat resolved.\"<br>It was perhaps due to this pure impression that the General Mahamatra, known for distancing himself from scholarship and scholars alike, would let down his guard and become friends with Tighnari in the days to come.<br>These factors would all culminate in yet another meeting with another comrade.<br>\"This young lady's name is Collei?\"<br>\"It's okay if you can't read or write. We all start having no knowledge — in this you are no different from anyone else.\"<br>\"Shall we start with writing your name, then?\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "友達について…",
-                "Content": "僕たちは友達かだって？そんなことにまで承認が必要なの？じゃあ、早く「友達証明書」を見せてよ。サインしないと、だろ。",
+                "Title": "Character Story 5",
+                "Content": "All who love research share the enjoyment of performing that research and a curiosity for the unknown.<br>This is also true of Tighnari, and indeed, his curiosity seems to have been with him since birth.<br>While children his age were still reading fairy tales, Tighnari was already flipping through crates and shelves in his parents' study.<br>From his father, who studied insects, he would take general textbooks, and from his paleontologist mother, he would borrow some images of fossils.<br>Thus did Tighnari absorb all this knowledge, whether he understood it or not, while hugging his tail.<br>Slowly, however, he found that as his knowledge increased, the unknowns that he wished to explore also grew more numerous.<br>For example, why were other people born without ears and tails like that of his family?<br>Flipping through all the ancient tomes he could find in his home, Tighnari discovered a manuscript left behind by an ancestor of his that concerned \"Valuka Shuna.\"<br>As the records claimed, Valuka Shuna were a race subject to King Deshret, and who dwelled in the vast desert, mostly possessing light-colored fur and large ears that were excellent at dissipating heat.<br>Later, calamity would descend and destroy King Deshret's realm, with the Valuka Shuna only surviving due to the grace of the Dendro Archon, which turned their fur green.<br>\"It is worth noting that while Valuka Shuna were noted to have been more like foxes, the meaning of their name was 'large desert dog.'\"<br>\"According to a human friend of mine who has a very close relationship with the forest, it was a little creature known as an Aranara that gave them this name.\"<br>\"Oh my,\" Young Tighnari thought in shock, \"so I'm a 'large desert dog!'\"<br>To be more precise, it was the fact that his ancestors had lived alongside the Valuka Shuna that they did end up inheriting some of their traits.<br>But of course, such technicalities were of no importance to an excited child. Thus did Tighnari immediately ask his father to bring him — the 'large desert dog' — back to the desert to have a look on his next surveying trip.<br>Unfortunately, they met with an accident. Not a few meters into the desert, Tighnari fell into a faint from the heat and had to be rushed back to the rainforest.<br>\"Oh no,\" Tighnari thought sadly as he convalesced in his treehouse, \"the 'large desert dogs' have devolved in my generation.\"<br>Many years later, the ignorant child had become a reliable researcher, and this event had become a joke consigned to the past.<br>Nowadays, Tighnari not only knows why those little Aranara gave them this name, but also why he faints easily from the desert heat.<br>The former is simple. Foxes and dogs are, biologically speaking, both canines, so the Aranara might have viewed them as interchangeable.<br>As for the latter, though Tighnari is loath to admit it, it probably had something to do with what his father said then as he tousled his hair.<br>\"This lad's fur is an intensely dark shade of green. He's going to have trouble in the desert heat for sure!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "小さい頃、こう祈ったことがあるんだ——「もし『神の目』が手に入るなら、草元素でありますように」ってね。まあ、あの時は研究のためとかじゃなくて、蔓を創って、高いところに生ってる木の実を食べたかっただけなんだけどさ。",
+                "Title": "Researcher's First Magnifying Glass",
+                "Content": "When little Tighnari would explore alone in the rainforest, he would carry a magnifying glass with him.<br>That was a gift from his mother. Light and cogent in design, it could immediately be recognized as a tool suited for children.<br>\"Your ears can already help you hear sounds from reeeaaally far away, so let this magnifying glass help you see smaller things!\"<br>Thus did Tighnari use this device to see the veins on the back of leaves, the powder that hung off butterfly wings, and the trails of the rainforest snakes...<br>It was through this gradual observation, collection, and consideration that he was eventually admitted into Amurta early, beginning his official learning journey under the Sage there.<br>Tighnari placed the magnifying glass, scarred and weathered by many years of use, on top of his brand new invitation letter, placed his hands on his cheeks, and thought for a good long while.<br>Finally, he had this constant companion of his converted into an ornament that he might wear on his person.<br>He knew that once he entered the Akademiya, he would study more complex books and access more marvelous instruments, and that there was little place for this old beginner's magnifying glass.<br>However, it would always be his companion in his search for knowledge, and would follow him to see lands wider and vaster still.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "シェアしたいこと · アランナラ",
-                "Content": "うーん、名前は聞いたことあるけど、実際にその生き物を見たことは一度もないかな。時々、森の奥でざわざわ音がするんだけど、近づくと消えちゃうんだ。少なくとも、彼らは自分の身を守る術を心得ている。パンサーに近づいたりしちゃうおバカな冒険者よりはマシさ。",
+                "Title": "Vision",
+                "Content": "Academic conferences are unavoidable at the Akademiya, no matter whether one is here to learn or work.<br>Those at the podium will wax lyrical, and those in the audience will give their support. This sight is most commonplace at such conferences.<br>But strictly speaking, what researcher, adrift amidst the vast sea of information, will not make mistakes in their investigations?<br>At one such conference that Tighnari attended, one speaker spoke of things that Tighnari knew to be untrue.<br>Then, he was just a bystander and a listener. Glancing around his surroundings almost subconsciously, he noticed that neither his classmates nor his teachers had said anything.<br>What should he do? Perhaps everyone indeed knew what the problem was, but did not want to make the speaker lose face.<br>Or perhaps he was the only one who had noticed the problem, and his silence now would cause misinformation to spread...<br>But Tighnari did not hesitate long before steeling himself.<br>Though both his status and the scene were obstacles in his path, the rigor of knowledge eventually won out.<br>After all, knowledge was like a star blazing through the night sky. Nothing would divert its path.<br>So thinking, Tighnari raised his hand—<br>\"My apologies. If I may interject—\"<br>The researcher onstage was at first a bit shocked to hear his gentle voice, but reacted swiftly and invited him to elaborate.<br>As it turned out, Tighnari had done the right thing.<br>The speaker, after having processed enough of the information, accepted his corrections earnestly.<br>And once their exchange had ended, other students and teachers in attendance would also speak in their turn, leading to new research angles opening up for the topics discussed at the conference. Tighnari himself would also receive namecards from some well-known researchers.<br>Once the whole incident was over, Tighnari would heave a sigh of relief.<br>That was a fortunate... No, indeed, a joyous thing that those who studied alongside him also accorded knowledge the gravitas it deserved.<br>But he had not yet counted on something still more fortunate and joyous to occur.<br>When the meeting ended and Tighnari stood to leave, he heard a crisp, clear \"clink!\"<br>—Lo and behold, a Vision rolled off his garments onto the chair below.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Hi there. I'm Tighnari, Forest Watcher of the Avidya Forest. My duty is to preserve both the rainforest's ecosystem and the safety of its visitors. If this is your first time here, I suggest you first peruse the Avidya Forest Survival Guide, paying particular attention to the chapter \"Distinguishing Between Edible and Poisonous Mushrooms.\"",
                 "Tips": []
             },
             {
-                "Title": "シェアしたいこと · カカタ",
-                "Content": "カカタのことは心配しないで。彼は僕の研究活動の助手だから、手出しする気ならまず僕を通してくれって、知り合いのマハマトラに言ってある——あれ、まだ彼のことが気になるの？じゃあいっそのこと、素論派の授業をとってみなよ。そうしたら、僕がいなくなったとしても、君が代わりに面倒を見てあげられるだろ。",
+                "Title": "Chat: Leaf Bookmark",
+                "Content": "If you press a leaf between dry sheets of paper, you can make an attractive and handy bookmark.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Mistakes",
+                "Content": "Don't be afraid to make mistakes. It's all part of the learning process.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: The Value of Knowledge",
+                "Content": "The value of knowledge cannot simply be quantified in monetary terms.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "I'm used to the rain, but you should probably use an umbrella.",
+                "Tips": []
+            },
+            {
+                "Title": "After the Rain",
+                "Content": "I applied a plant-based waterproofing oil to my tail. One swish and it's dry.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Ah, the thunder's so loud! Ugh... My head hurts...",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "I don't see weather like this very often! Oh, are you cold? If you want, you can tuck your hands into my tail.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "My ears... My ears... They're going to be blown inside out!",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "Gah, it's so hot... Even a Mist Flower would melt in this heat... Ah, now that I think about it, it wouldn't... but you get what I mean, hehe... Ugh...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Shh, listen! That's the sound of dew dripping upon the leaves.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "During lunch breaks, I like to sit in a tree and admire the sunlight streaming through the canopy. If I'm not careful, I'll fall asleep... Hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening. I'm preparing to go observe bioluminescent flora. Want to come?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Get some sleep. I'll be on guard duty — it'll be a good time to write today's patrol log entry.",
+                "Tips": []
+            },
+            {
+                "Title": "About Tighnari: Profession",
+                "Content": "I studied botany in the Amurta Darshan. My academic adviser wanted me to join the faculty after graduation, but to be quite honest, I prefer a somewhat freer research environment. From my observations, the way that the Akademiya handles certain matters leaves much to be desired. Fortunately, my adviser didn't push the issue — heh, not like that would've worked.",
+                "Tips": []
+            },
+            {
+                "Title": "About Tighnari: Kin",
+                "Content": "Many people think that my kind are loners, and I don't blame them for thinking that. The few of us around are mostly scholars, and we're always chasing our research — so you'd be lucky to spy a single tuft of tail fur in a whole year. Like my father, for example. He's an entomologist, and lately, he's been studying the evolution of beetles in the desert... I have no intention of joining him. I'm ashamed to admit that I don't tolerate the sun very well. Prolonged exposure turns my brain and body into mush.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Getting Along",
+                "Content": "I believe that the best way to achieve mutual understanding with someone is to spend time with them. Other methods are less realistic. That's why there is no need to rush introductions. Time will settle everything.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Friends",
+                "Content": "\"Are we officially friends?\" What, so this sort of thing needs official documentation now? Okay then... Well, hand over your \"friendship certificate.\" I assume it'll need my signature.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "I remember praying as a kid that if I were lucky enough to receive a Vision, it had to be a Dendro one. It wasn't because of research. I just wanted to make a vine ladder to reach high-hanging fruit.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Aranara",
+                "Content": "I've heard about the Aranara for some time now, but I haven't personally seen any. Sometimes, I hear rustling sounds from the forest's depths, but they disappear when I go closer. That's a good thing, though. At least they know how to protect themselves, unlike those stupid adventurers whose first thought when they run into an Avidya Leopard is \"Ooh, maybe I'll form an inter-species friendship today.\"",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Karkata",
+                "Content": "Don't worry about Karkata. I told the matra I know that it's my research assistant. If anyone wants to do anything to it, they'll need to go through me. ...Since you seem to care a lot about Karkata, why don't you enroll in some courses at the Spantamad Darshan? That way, you can care for it even if I'm gone.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Unanswerable Problems\""
                 ]
             },
             {
-                "Title": "興味のあること…",
-                "Content": "知ってる？植物は擬態ができるんだよ。昆虫や鳥に擬態して天敵を威嚇するんだ。餌で他の生物を引き付け、代わりに花粉を撒かせるものや、香りや蜜で獲物を引き寄せる純粋な捕食者もいる…まあ、ここまで来ると、植物だけの特技でもない感じがしてきたね。",
+                "Title": "Interesting Things",
+                "Content": "Did you know that plants can camouflage themselves? Some mimic insects or birds to intimidate their natural predators, others produce bait to attract pollinators, and still others are obligate carnivores that utilize enticing fragrances or honey to lure in their prey... Hmm, I feel like I'm not just talking about plants anymore.",
                 "Tips": []
             },
             {
-                "Title": "コレイについて…",
-                "Content": "ここに連れて来られたばかりの時、あの子は文字すら読めなかったんだけど、何も問題はなかった。真面目に勉強して、ぐんぐん上達していったんだ。ただ、医術を身につけるには、まだまだかな。それにあの子は時々、自分自身にプレッシャーをかけてしまうところがあるんだよね…君もあの子をサポートしてあげてくれない？この通り、師匠からのお願いだ。",
+                "Title": "About Collei",
+                "Content": "When that child was first brought here, she was effectively illiterate. It wasn't a huge issue, though. She's a hard worker and a diligent student, so she's made good progress. Still, her goal is to learn advanced medical techniques, so she still has a long way to go. She sometimes puts too much pressure on herself... Help her out when you can, would you? Consider it a favor for me as her mentor. Thanks a lot.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "セノについて · 大マハマトラ",
-                "Content": "セノに会いたいの？先に忠告しておくけど、あいつに目を付けられると厄介なことになるよ。大マハマトラのようなお偉いさんにはなかなか会えない。でも、あいつはたまにガンダルヴァー村までコレイの様子をこっそり見に来てるんだ。セノはバレたくなかったんだろうけど、声で分かる。",
+                "Title": "About Cyno: General Mahamatra",
+                "Content": "You want to see Cyno...? Well, firstly, a word of caution: if he ever comes chasing you down for work-related reasons, prepare for the nightmare of a lifetime. Other than that, General Mahamatra is a high-ranking position, so it usually isn't easy to find him. But he does occasionally go to Gandharva Ville to see Collei. As much as he might want to stay unnoticed, he can't fool my ears.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "セノについて · どうしてだろう",
-                "Content": "先生が救出された後、見舞いの手紙を送ったんだけど、驚くことに、すでに僕の名義で見舞いに行った人がいたらしいんだ。それから、先生の返信の最後にはこんな疑問が書いてあった——「どうして大マハマトラは、スメールの『強威』により賢者たちの名声を取り戻すべきだと言ったのだ」と…<br>確かに、どうしてだろうね。",
+                "Title": "About Cyno: Good Question",
+                "Content": "After my adviser's rescue, I wrote him a letter to send my regards. To my surprise, he wrote back saying that someone had already given him my regards in person. He ended the letter with a question \"The General Mahamatra said he hopes that the sages will enjoy 'a more tasteful reputation' thanks to the efforts of our Darshan. Whatever do you suppose he meant by 'a more tasteful reputation'?\" ...It's a good question. I'd like to know, too.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "アルハイゼンについて…",
-                "Content": "アルハイゼンには気を付けて。悪党ってわけじゃないけど、いつも極端に理性的でさ、普通の感覚では受け入れられないところが多い。信じられないなら、彼のルームメイトを見てみてよ。いつも風スライムみたいにぷんぷんしてるから。",
+                "Title": "About Alhaitham",
+                "Content": "Be careful of Alhaitham. I'm not saying he's a bad guy, but he purely operates by rationality, so people often find his actions unacceptable. If you don't believe me, just ask his roommate — thanks to Alhaitham, he has more pent-up frustration than an angry Anemo Slime.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "カーヴェについて…",
-                "Content": "カーヴェはスメールの有名な建築家で、あのよく目立つアルカサルザライパレスが彼の代表作なんだ。設計 · 施工当初に、お勧めの観葉植物について相談されたことがある。でもパレスが完成した後、彼はなぜか借金まみれになっちゃってね…今は後輩のアルハイゼンに助けられて、彼の家に居候してるよ。幸運って言うべきか、不運って言うべきか…",
+                "Title": "About Kaveh",
+                "Content": "Kaveh is a famous architect in Sumeru. The Palace of Alcazarzaray is his magnum opus. During the initial planning, he even asked me to recommend suitable ornamental flora. I don't know why or how, but he ended up heavily in debt after the palace was completed. Alhaitham is helping out by letting him stay at his place, but... I don't know whether that's a blessing or a curse...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ドリーについて…",
-                "Content": "名高いサングマハベイ様って言うのは——実はドリーなんだ。かつて研究のためにレアな資料が必要だったとき、謎の仕入れ先を持つドリーだけがそれを手に入れることができてね、それを機に知り合えた。その…彼女から何を買ったか、何の研究をしてたかは聞かないで！",
+                "Title": "About Dori",
+                "Content": "The renowned Lord Sangemah Bay is none other than Dori. I became acquainted with her through a previous research project. It had required very rare materials, and the only way I could get them was through her and her mysterious supply network. Uh... never you mind what I was buying and what I was researching, thank you very much!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "レイラについて…",
-                "Content": "うん、聞いたことある…有名な「夢遊の怪人」だよね。彼女の「夢遊」に関する噂は色々あるよ。怪力の重量挙げとか、夜中にアアル村へ侵入したとか、片手で防砂壁を飛び越えたとか…あと、寝ながら10万字の論文を書いたっていう噂もね！どういうこと、まったく一貫性がないじゃん。",
+                "Title": "About Layla",
+                "Content": "I've heard of her, the famous \"Sleepwalking Eccentric.\" The rumors about her sleepwalking are really quite absurd: feats of superhuman strength, sprinting through Aaru Village at night, scaling the Wall of Samiel with her bare hands... Some even say that she can write a 100,000-word thesis while asleep! What a load of nonsense.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "リサについて…",
-                "Content": "セノからその先輩のことは聞いたよ。類まれなる天才で、才能溢れる博識な人だったのに、残念ながら早々にモンドへ帰っちゃったらしいね。もしかして、彼女は在学中に「知識」の恐ろしい一面を目にしてしまったのかな…",
+                "Title": "About Lisa",
+                "Content": "Cyno has mentioned her before — an extraordinary genius with a veritable wealth of knowledge and talent. A pity that she returned to Mondstadt so long ago. Perhaps, in the course of her study, she witnessed the horrifying side of knowledge...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "クラクサナリデビについて…",
-                "Content": "学生時代、「植物の歴史は草の国の歴史である」って説を聞いた。言った本人はそんなつもりなかったのかもしれないけど、僕はそこに何かが隠されていると感じたんだ。いつかクラクサナリデビ様に会うことができたら、解釈してくれるかな？",
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "As a student, I once heard this saying: \"Plants and the Land of Dendro share the same history.\" It could just be one of those things that people say, but I've always felt that there's a deeper meaning to those words... If I meet Lesser Lord Kusanali one day, I wonder if she would explain them to me?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ディシアについて…",
-                "Content": "以前は危機的状況だっただけに、彼女に礼を言う時間がなかったんだ。こんなに強くて頼もしい仲間を持てるのはとても幸運なことだよ。彼女を仲間にしたい人もきっと少なくないと思う。だけど、ディシアは教令院やレンジャー隊に入るつもりはなさそうだね。断られるのは目に見えてるし、聞きに行くのはやめておこう。",
+                "Title": "About Dehya",
+                "Content": "Everything happened so fast, and I didn't get the chance to properly thank her. To have a capable and reliable person like her on your side is extremely fortunate. I'm sure she must have many groups trying to persuade her to join their ranks. But she definitely doesn't strike me as the kind of person who would be interested in joining the Akademiya or the Forest Rangers, so I'll spare myself the inevitable rejection.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "ファルザンについて…",
-                "Content": "ファルザン先輩は見識が広い人だよ。あの人に装置をチェックしてもらうため、よく雨林には来てもらってるんだ。ただ…今度ガンダルヴァー村に来る時は、もうこっそりコレイに食べ物をやらないでほしいかな——栄養は薬剤と同じように、バランスよく適量であることが重要だ。取り過ぎはよくないからね。",
+                "Title": "About Faruzan",
+                "Content": "Madam Faruzan possesses an extensive wealth of knowledge. I often invite her to inspect the mechanisms in the rainforest. The next time she's in Gandharva Ville... *sigh* I hope she doesn't sneak Collei more food. Nutrition is like medicine: moderation is key.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ティナリを知る · 1",
-                "Content": "雨林での生活はどう？目や耳を澄まして安全に注意し、何かあればレンジャーを呼ぶことを忘れないで。",
+                "Title": "More About Tighnari: I",
+                "Content": "Are you acclimating to the rainforest? I suggest that you keep your eyes and ears open. Take care of yourself, and if anything happens, just flag down a Forest Ranger.",
                 "Tips": []
             },
             {
-                "Title": "ティナリを知る · 2",
-                "Content": "はぁ…何も分からないまま、適当に触れたり食べたりしている連中がたまに羨ましくなるよ。彼らの世界では、いたるところで「奇跡」が起きるんだろうね。",
+                "Title": "More About Tighnari: II",
+                "Content": "*sigh* Sometimes I really do envy those simpletons who go around touching and eating anything and everything. In their minds, it must feel like miracles happen every day.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ティナリを知る · 3",
-                "Content": "アビディアの森をよりよく管理するために、レンジャーたちには「トレーニング」を提供しているんだ。まあとどのつまり、「知識の普及」ってこと。教令院に邪魔なんかさせないよ。僕を監禁したら、「ビマリスタン」は大変なことになってしまう。毎日どれだけ変な患者が増えるか見物だね！",
+                "Title": "More About Tighnari: III",
+                "Content": "To better serve the Avidya Forest, I occasionally offer training courses to the Forest Rangers. If you want to split hairs, then yes, these courses would be considered as \"dissemination of information\" by the Akademiya. But what are they gonna do — lock me up? I dare them. We'll see how many patients suffering from weird and wonderful ailments start flooding into the Bimarstan every day!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ティナリを知る · 4",
-                "Content": "こっそり教えるよ。実は僕、グランドバザールの雰囲気が大好きなんだ。商売は繁盛し、生活は活気に満ち、シアターでは歌や舞が披露されてる。でも残念ながら、騒がしい音は僕の耳に優しくなさすぎる…え、後ろから耳を塞いでくれるって？はははっ、歩きにくくなっちゃうよ！でもその好意は受け取っておくね。",
+                "Title": "More About Tighnari: IV",
+                "Content": "I'll let you in on a secret: I actually really like the atmosphere in the Grand Bazaar. Business is booming, everyone's so lively, and the theater is full of song and dance. Unfortunately, my ears don't tolerate loud sounds very well... Huh? You'll cover my ears for me? ...It'd be way too hard to walk like that! Thanks for the thought, though.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "ティナリを知る · 5",
-                "Content": "子供の頃は幻想的で素敵な夢をたくさん見たけど、大人になったある日、それは永遠に記憶の彼方へと消えてしまった。君はまだ、夢を見る？それはどんな夢？…教えて欲しいな。",
+                "Title": "More About Tighnari: V",
+                "Content": "I had many beautiful and fantastical dreams as a child, but they vanished from my memory one day after I grew up. Do you still have dreams? Tell me about them.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "ティナリの趣味…",
-                "Content": "アビディアの森には葉っぱや花がよく落ちてる。中には形の綺麗なものもあってね、そのまま放っておくにはもったいないから、ついつい拾って標本にしちゃうんだ。レンジャー養成のための教材としても使えるし、美しい装飾品にもなって、一石二鳥なんだよ。",
+                "Title": "Tighnari's Hobbies",
+                "Content": "Leaves and flowers often drop onto the ground of the Avidya Forest, sometimes perfectly intact. Leaving them on the ground would be such a pity... I can't help but pick them up and keep them as biological specimens. They can be used as educational materials for Forest Rangers or as decorative pieces. Very versatile.",
                 "Tips": []
             },
             {
-                "Title": "ティナリの悩み…",
-                "Content": "悩み？そうだね…アビディアの森の汚染、トラブルに巻き込まれる冒険者たち、それから僕のしっぽに飛びかかろうとする救助犬とか…色々ありはするけど、こういう悩みには必ず解決策がある。だから、大きな悩みは特にないかな。そう考えると、レンジャー長の生活って案外楽なのかも。",
+                "Title": "Tighnari's Troubles",
+                "Content": "Troubles? Let me think... Pollution in the Avidya Forest, adventurers who constantly stir up trouble, and rescue dogs that always want to mess with my tail... But these problems all have solutions. If you're talking about bigger concerns, then I really don't have any. In this regard, the life of a Forest Watcher is pretty simple.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "おかしな話だけど、僕…肉食動物の血が流れてるのに、一番の好物はキノコなんだ。食用キノコは種類も豊富だし、生でも乾燥でも特有の芳香を漂わせるだろ。それに、肉と一緒に煮込むと、肉の旨味にだって勝っちゃうんだよ。",
+                "Title": "Favorite Food",
+                "Content": "This may sound strange, but although the blood of a carnivore runs through my veins, mushrooms are the one food that I can't give up. There are many species of edible mushrooms. Whether fresh or dried, they all give off a unique scent. Even when stewed with meat, it's the mushrooms' aroma that comes out on top.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "嗅覚が鋭すぎるせいか、香料を多用した料理は楽しめないんだよね…せっかくスメールにいるのに、残念。",
+                "Title": "Least Favorite Food",
+                "Content": "My olfactory system is overly sensitive, so I lack the good fortune to enjoy heavily spiced foods... Quite the shame in Sumeru.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "質の良い素材と絶妙な味付け、とても美味しいよ！",
+                "Title": "Receiving a Gift: I",
+                "Content": "Excellent ingredients and impeccable seasoning. In short — it's delicious.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "素晴らしい組み合わせだね。レシピを教えてくれない？次回のレンジャー懇親会のメニューに加えたいんだ。",
+                "Title": "Receiving a Gift: II",
+                "Content": "Nice flavor pairing. Could you give me a copy of the recipe? I want to put this on the menu for the Forest Rangers' next meal.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "…何か新しい料理、教えてあげようか？",
+                "Title": "Receiving a Gift: III",
+                "Content": "...Do I need to teach you some new recipes?",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう！今日ちょうど満開になった鉢植えをプレゼントするよ。付属の栽培ガイドでも解決できないことがあったら、いつでも連絡して。この鉢植えには「レンジャー長による永久保証」がついてるんだ。<br>君の誕生日って満開になる花が多いから、選ぶのに苦労したよ。来年はまた新しい品種をプレゼントするね。",
+                "Title": "Birthday",
+                "Content": "Happy birthday! I picked out a potted plant in full bloom for you, along with a gardening guide. If anything happens to it, don't hesitate to find me at any time. This plant comes with a Forest Watcher lifetime guarantee.<br>I'll have you know a lot of flowers are in season on your birthday. It took me forever to choose one. I'll get you a different species next year!",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "種は芽ざし、土を破って根をおろす。",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Germinating seeds break through the soil and take root.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "小さな苗は背のびして、枝を広げて葉を伸ばす。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Seedlings grow, reaching out with their branches and leaves.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "つぼみは枝に、花咲き満ちる。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Branches dotted with flower buds herald the advent of spring.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "果実は熟す、末頼もしく。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "A rich harvest that will lead to even richer ones.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "一葉目を蔽えば——",
+                "Title": "Elemental Skill: I",
+                "Content": "One with the forest.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "目くらまし！",
+                "Title": "Elemental Skill: II",
+                "Content": "Enshroud!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "見えないだろ？",
+                "Title": "Elemental Skill: III",
+                "Content": "Can't see?",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "根こそぎにしてあげる！",
+                "Title": "Elemental Burst: I",
+                "Content": "I'll uproot you!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "株連蔓引だよ！",
+                "Title": "Elemental Burst: II",
+                "Content": "Let's nip that in the bud!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "音が、聞こえる。",
+                "Title": "Elemental Burst: III",
+                "Content": "I hear everything!",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "ついてきて。",
+                "Title": "Sprint Start: I",
+                "Content": "Keep up.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "何でこんなところに宝箱が…",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Why is there a chest here?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "これ…届け出ないでいいんだよね。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Erm... I think we can forgo the lost-and-found report.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "いい品だって匂いがする。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "*sniff* Smells like something good is inside.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "ちっ、めんどうだ。",
+                "Title": "Low HP: I",
+                "Content": "Ugh, what a drag.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "しっぽの毛がぐちゃぐちゃだよ…",
+                "Title": "Low HP: II",
+                "Content": "My tail's all messed up...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "雑草を刈る時間だ。",
+                "Title": "Low HP: III",
+                "Content": "Time to pull some weeds.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "早く治療しないと。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Go get yourself patched up.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "命が優先だよ。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Safety first.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "葉落ちて…根に帰す…",
+                "Title": "Fallen: I",
+                "Content": "Dust... to dust...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "まだ研究が残ってるのに…",
+                "Title": "Fallen: II",
+                "Content": "I've not finished... my research...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "花の咲く日も待たず、か…",
+                "Title": "Fallen: III",
+                "Content": "Flowers haven't bloomed yet...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "なんだよっ！",
+                "Title": "Light Hit Taken: I",
+                "Content": "Excuse me?",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 2",
-                "Content": "やるんだね？",
+                "Title": "Light Hit Taken: II",
+                "Content": "Who do you think you are?",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "きりがない！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "One thing after another!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "…葬ってやる！",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "I'll bury you.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "道案内なら任せてよ。",
+                "Title": "Joining Party: I",
+                "Content": "I'll lead the way.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "えっ！…また誰か毒キノコを食べたの？",
+                "Title": "Joining Party: II",
+                "Content": "*sigh*... Who ate a poisonous mushroom this time?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "サンプルを取りに行こう！",
+                "Title": "Joining Party: III",
+                "Content": "Let's go gather some samples!",
                 "Tips": []
             }
         ]
@@ -495,8 +495,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "森林の歌",
-                "Desc": "ティナリの衣装。植物の色彩を身に纏い、常に自然の生気に包まれている。服を選ぶ際も、レンジャー長のティナリは森をイメージしたものをいつも好む。",
+                "Name": "Woodland Song",
+                "Desc": "Tighnari's outfit. Clad in the colors of wood, tree, and flower, Tighnari is surrounded at all times by natural life, determined even in fashion sense to put the \"forest\" in \"Forest Watcher.\"",
                 "Icon": "",
                 "Quality": 0
             }
@@ -504,9 +504,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108436,
             "JD": 108405,
-            "Name": "<b>レンジャー長のイチオシ</b>",
-            "Eff": "チーム全員の防御力+151、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "ティナリのオリジナル料理。レンジャー長のティナリが厳選した食用キノコを使っている。普通のキノコ以外に、見たこともない謎のキノコも。香料は使われていないため、キノコそのものの新鮮さが引き立っている…これほどの珍味を作るには、きっと研究以外の時間も沢山必要だったはずだ。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' DEF by 151 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Tighnari's specialty. The Forest Watcher personally picked out these edible mushrooms — not only the common ones but also a few mysterious-looking shrooms that you have never seen before. No condiments were added, for the limelight should go to the ingredients' unmarred freshness. It must have taken him quite some time to prepare this delicious dish.",
             "Recipe": {
                 "101213": 1,
                 "100011": 1,
@@ -514,8 +514,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>ティナリ·沐露</b>",
-            "Desc": "名刺の飾り紋。<br>ティナリが花の露を使って丁寧に調合したオイル。モフモフした大きな尻尾のトリートメントに最適。ほのかな香りが心を落ち着かせてくれる。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Tighnari takes good care of his big, fluffy tail. The essential oil he uses was extracted from flowers and mixed together meticulously. It gives off a faint, calming scent.",
             "Pic": "UI_NameCardPic_Tighnari_P"
         }
     }

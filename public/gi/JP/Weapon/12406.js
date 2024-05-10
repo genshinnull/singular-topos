@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "通常攻撃と重撃が命中する時、50%の確率で狭範囲の敵に攻撃力の <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>360%</color> / <color style='color:#99FFFFFF'>420%</color> / <color style='color:#99FFFFFF'>480%</color> の追加ダメージを与える。15秒毎に1回のみ発動可能。"
+                    " "
                 ]
             }
         }

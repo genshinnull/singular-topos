@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 征浪",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、素早い連続攻撃を発動する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Oceanborne",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "71.122%",
                                     "76.911%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "70.864%",
                                     "76.632%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "88.322%",
                                     "95.511%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "86.516%",
                                     "93.558%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "112.144%",
                                     "121.272%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "連続重撃ダメージ",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "56.244%",
                                     "60.822%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃終了ダメージ",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "101.824%",
                                     "110.112%",
@@ -162,47 +162,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0",
-                                    "毎秒40.0"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "最大継続時間",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒",
-                                    "5.0秒"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -244,34 +244,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "浪追い",
-                        "Desc": "心配することはない。彼女や彼女の仲間に手を出す者がいた場合、彼女は雷と大剣で十倍返しにする。<br><br><color style='color:#FFD780;'>一回押し</color><br>雷の力を凝集させ、前方に大剣を振り、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>武器をシールドとして使う、ダメージ吸収量は北斗のHP上限によって決まる。<br>元素スキルボタンを離す、またはスキル継続時間終了時、大剣を振り回して攻撃を行い、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。スキル期間中に受けた攻撃の回数により、与えるダメージを最大2回までアップさせる。<br>シールドには下記の効果がある。<br> · <color style='color:#FFACFF;'>雷元素ダメージ</color>に対して250%の吸収効果がある。<br> · スキル発動時、北斗に<color style='color:#FFACFF;'>雷元素付着</color>効果を付与する。<br><br><i>果てしない海に船を出し、雷を追い、浪を捕まえる。</i>",
+                        "Name": "Tidecaller",
+                        "Desc": "Nothing to worry about. Should anyone raise a hand against her or her men, she will avenge it ten-fold with sword and thunder.<br><br><color style='color:#FFD780;'>Press</color><br>Accumulating the power of lightning, Beidou swings her blade forward fiercely, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Lifts her weapon up as a shield. Max DMG absorbed scales off Beidou's Max HP.<br>Attacks using the energy stored within the greatsword upon release or once this ability's duration expires, dealing <color style='color:#FFACFF;'>Electro DMG</color>. DMG dealt scales with the number of times Beidou is attacked in the skill's duration. The greatest DMG Bonus will be attained once this effect is triggered twice.<br>The shield possesses the following properties:<br> · Has 250% <color style='color:#FFACFF;'>Electro DMG</color> Absorption Efficiency.<br> · Applies the <color style='color:#FFACFF;'>Electro element</color> to Beidou upon activation.<br><br><i>Conquer the high seas! Pursue the waves and chase the storm!</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Beidou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "シールド吸収量",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "14.4%HP上限+1386.3678",
-                                    "15.48%HP上限+1525.02393",
-                                    "16.56%HP上限+1675.23462",
-                                    "18.0%HP上限+1837.0",
-                                    "19.08%HP上限+2010.32007",
-                                    "20.16%HP上限+2195.19482",
-                                    "21.6%HP上限+2391.62427",
-                                    "23.04%HP上限+2599.6084",
-                                    "24.48%HP上限+2819.14697",
-                                    "25.92%HP上限+3050.24048",
-                                    "27.36%HP上限+3292.88867",
-                                    "28.8%HP上限+3547.09131",
-                                    "30.6%HP上限+3812.84888",
-                                    "32.4%HP上限+4090.16089",
-                                    "34.2%HP上限+4379.02783"
+                                    "14.4% Max HP+1386.3678",
+                                    "15.48% Max HP+1525.02393",
+                                    "16.56% Max HP+1675.23462",
+                                    "18.0% Max HP+1837.0",
+                                    "19.08% Max HP+2010.32007",
+                                    "20.16% Max HP+2195.19482",
+                                    "21.6% Max HP+2391.62427",
+                                    "23.04% Max HP+2599.6084",
+                                    "24.48% Max HP+2819.14697",
+                                    "25.92% Max HP+3050.24048",
+                                    "27.36% Max HP+3292.88867",
+                                    "28.8% Max HP+3547.09131",
+                                    "30.6% Max HP+3812.84888",
+                                    "32.4% Max HP+4090.16089",
+                                    "34.2% Max HP+4379.02783"
                                 ]
                             },
                             {
-                                "Desc": "基礎ダメージ",
+                                "Desc": "Base DMG",
                                 "ParamLevelList": [
                                     "121.6%",
                                     "130.72%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "被撃時ダメージアップ",
+                                "Desc": "DMG Bonus on Hit Taken",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -311,36 +311,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒",
-                                    "7.5秒"
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s",
+                                    "7.5s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "雷斫り",
-                        "Desc": "巨獣海山との戦いを思い出した北斗は、巨獣と雷電の力を召喚し、雷獣の盾を作り、周囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>雷獣の盾</color><br> · 通常攻撃と重撃が近距離の敵に命中すると、雷の力で敵の間を跳躍する稲妻を発生させ、敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br> · キャラクターの中断耐性をアップさせ、受けるダメージを軽減する。<br><br>稲妻発生の効果は一秒に1回のみ。<br><br><i>雷来たり、海山を滅す。</i>",
+                        "Name": "Stormbreaker",
+                        "Desc": "Recalling her slaying of the great beast Haishan, Beidou calls upon that monstrous strength and the lightning to create a Thunderbeast's Targe around herself, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents.<br><br><color style='color:#FFD780;'>Thunderbeast's Targe</color><br> · When Normal and Charged Attacks hit, they create a lightning discharge that can jump between opponents, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Increases the character's resistance to interruption, and decreases DMG taken.<br><br>A maximum of 1 lightning discharge can be triggered per second.<br><br><i>With a peal of thunder, Haishan is slain.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Beidou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "121.6%",
                                     "130.72%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "稲妻ダメージ",
+                                "Desc": "Lightning DMG",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ダメージ軽減",
+                                "Desc": "DMG Reduction",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "21.0%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "完全なる霊光",
-                        "Desc": "攻撃された瞬間に発動した<color style='color:#FFD780;'>浪追い</color>の反撃は最大ダメージアップ効果を得る。",
+                        "Name": "Retribution",
+                        "Desc": "Counterattacking with <color style='color:#FFD780;'>Tidecaller</color> at the precise moment when the character is hit grants the maximum DMG Bonus.",
                         "Icon": "UI_Talent_S_Beidou_05"
                     },
                     {
-                        "Name": "満天の霹靂",
-                        "Desc": "最大ダメージアップ効果のある<color style='color:#FFD780;'>浪追い</color>を発動した後の10秒間、下記の効果が発動される。<br> · 通常攻撃と重撃の攻撃速度+15%、攻撃ダメージ+15%。<br> · 重撃に必要な時間が大幅に減少する。",
+                        "Name": "Lightning Storm",
+                        "Desc": "Gain the following effects for 10s after unleashing <color style='color:#FFD780;'>Tidecaller</color> with its maximum DMG Bonus: <br> · DMG dealt by Normal and Charged Attacks is increased by 15%. ATK SPD of Normal and Charged Attacks is increased by 15%.<br> · Greatly reduced delay before unleashing Charged Attacks.",
                         "Icon": "UI_Talent_S_Beidou_06"
                     },
                     {
-                        "Name": "怒濤踏み",
-                        "Desc": "チーム内の自身のキャラクター全員が泳ぎに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Conqueror of Tides",
+                        "Desc": "Decreases swimming Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Swim"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "四方に沈む魚龍",
-                        "Desc": "<color style='color:#FFD780;'>雷斫り</color>を発動した時、下記の効果が発動される。<br>ダメージ吸収量がHP上限の16%に値するシールドを生成する。持続時間15秒。<br>このシールドは<color style='color:#FFACFF;'>雷元素ダメージ</color>に対して250%の吸収効果がある。",
+                        "Name": "Sea Beast's Scourge",
+                        "Desc": "When <color style='color:#FFD780;'>Stormbreaker</color> is used:<br>Creates a shield that absorbs up to 16% of Beidou's Max HP for 15s.<br>This shield absorbs <color style='color:#FFACFF;'>Electro DMG</color> 250% more effectively.",
                         "Icon": "UI_Talent_S_Beidou_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "沸き上がる雷",
-                        "Desc": "<color style='color:#FFD780;'>雷斫り</color>の稲妻が2体の敵を追加で攻撃可能になる。",
+                        "Name": "Upon the Turbulent Sea, the Thunder Arises",
+                        "Desc": "<color style='color:#FFD780;'>Stormbreaker</color>'s arc lightning can jump to 2 additional targets.",
                         "Icon": "UI_Talent_S_Beidou_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "雷引きの潮",
-                        "Desc": "<color style='color:#FFD780;'>浪追い</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Summoner of Storm",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Tidecaller</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Beidou_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "星に導かれた岸線",
-                        "Desc": "攻撃を受けた後の10秒間、北斗の通常攻撃に追加で20%の<color style='color:#FFACFF;'>雷元素ダメージ</color>が付与される。",
+                        "Name": "Stunning Revenge",
+                        "Desc": "Upon being attacked, Beidou's Normal Attacks gain an additional instance of 20% <color style='color:#FFACFF;'>Electro DMG</color> for 10s.",
                         "Icon": "UI_Talent_S_Beidou_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "白波に映る霞光",
-                        "Desc": "<color style='color:#FFD780;'>雷斫り</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Crimson Tidewalker",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stormbreaker</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Beidou_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "北斗の祓い",
-                        "Desc": "<color style='color:#FFD780;'>雷斫り</color>継続中、周囲の敵の<color style='color:#FFACFF;'>雷元素耐性</color>-15%。",
+                        "Name": "Bane of Evil",
+                        "Desc": "During the duration of <color style='color:#FFD780;'>Stormbreaker</color>, the <color style='color:#FFACFF;'>Electro RES</color> of surrounding opponents is decreased by 15%.",
                         "Icon": "UI_Talent_S_Beidou_04"
                     }
                 ]

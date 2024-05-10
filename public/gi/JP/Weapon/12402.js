@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "ダメージを受けた時、HP上限の <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>23%</color> / <color style='color:#99FFFFFF'>26%</color> / <color style='color:#99FFFFFF'>29%</color> / <color style='color:#99FFFFFF'>32%</color> に相当するダメージを吸収できるシールドを生成する。継続時間は最大10秒まで。 <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> / <color style='color:#99FFFFFF'>45</color> 秒毎に1回のみ発動可能。シールドが存在する時、キャラクターの与えるダメージ+ <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 。"
+                    " "
                 ]
             }
         }

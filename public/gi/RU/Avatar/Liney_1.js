@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Форсирование карты с подменой",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>Производит до четырёх последовательных выстрелов из лука.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Выпускает град стрел, которые при приземлении персонажа наносят урон по площади.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания на наконечнике стрелы собирается сила пламени. Эффект зависит от длительности заряда стрелы:<br> ·  Уровень заряда 1: выпускает стрелу, наполненную силой Пиро, которая наносит <color style='color:#FF9999;'>Пиро урон</color>.<br> ·  Уровень заряда 2: выпускает стрелу-реквизит, которая наносит <color style='color:#FF9999;'>Пиро урон</color> и при попадании вызывает Хохочущего котошляпа.<br>Если во время выстрела стрелой-реквизитом у Лини более 60% HP, он жертвует частью HP и получает 1 уровень Избыточного реквизита. Эффект может складываться до 5 раз и пропадает через 30 сек. после того, как Лини покидает бой.<br>При использовании этого способа HP Лини не может опуститься ниже 60% от его макс. HP.<br><br><color style='color:#FFD780;'>Хохочущий котошляп</color><br> ·  Дразнит врагов, отвлекая их атаки на себя. Котошляп может дразнить каждого из врагов один раз в 5 сек.<br> ·  Его прочность зависит от макс. HP Лини.<br> ·  Если его уничтожают, либо если его время заканчивается, он выстреливает в 1 противника поблизости <color style='color:#FFD780;'>Пиротехническим снарядом</color>, который наносит <color style='color:#FF9999;'>Пиро урон</color>.<br>Одновременно может существовать только 1 котошляп.<br><br><color style='color:#FFD780;'>Архэ: Пневма</color><br>С некоторым интервалом, на месте попадания стрелы-реквизита нисходит Игла дыхания душ, наносящая <color style='color:#FF9999;'>Пиро урон</color> пневмы.",
+                        "Name": "Normal Attack: Card Force Translocation",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will run across the arrowhead before being fired. Different effects will occur based on the time spent charging.<br> · Charge Level 1: Fires off a Pyro-infused arrow, dealing <color style='color:#FF9999;'>Pyro DMG</color>.<br> · Charge Level 2: Fires off a Prop Arrow that deals <color style='color:#FF9999;'>Pyro DMG</color>, and upon hit, it will summon a Grin-Malkin Hat.<br>When firing the Prop Arrow, and when Lyney has more than 60% HP, he will consume a portion of his HP to obtain 1 Prop Surplus stack. Max 5 stacks. The effect will be removed after the character spends 30s out of combat.<br>The lowest Lyney can drop to through this method is 60% of his Max HP.<br><br><color style='color:#FFD780;'>Grin-Malkin Hat</color><br> · Can taunt nearby opponents and attract their attacks. Each opponent can only be taunted by the Hat once every 5s.<br> · The Hat will inherit a percentage of Lyney's Max HP.<br> · If destroyed, or if its duration expires, it will fire off a <color style='color:#FFD780;'>Pyrotechnic Strike</color> at 1 nearby opponent, dealing <color style='color:#FF9999;'>Pyro DMG</color>.<br>Only 1 Hat can exist at any given time.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, the Prop Arrow will cause a Spiritbreath Thorn to descend upon its hit location, dealing Pneuma-aligned <color style='color:#FF9999;'>Pyro DMG</color>.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "38.786%",
                                     "41.943%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.012%",
                                     "41.106%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "27.262%+27.262%",
                                     "29.481%+29.481%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "56.932%",
                                     "61.566%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Уровень заряда 1",
+                                "Desc": "Aimed Shot Charge Level 1",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон стрелы-реквизита",
+                                "Desc": "Prop Arrow DMG",
                                 "ParamLevelList": [
                                     "172.8%",
                                     "185.76%",
@@ -202,27 +202,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление HP",
+                                "Desc": "HP Cost",
                                 "ParamLevelList": [
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP",
-                                    "20.0% макс. HP"
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP",
+                                    "20.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "HP Хохочущего котошляпа",
+                                "Desc": "Grin-Malkin Hat Inherited HP",
                                 "ParamLevelList": [
                                     "64.0%",
                                     "68.8%",
@@ -242,27 +242,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Хохочущего котошляпа",
+                                "Desc": "Grin-Malkin Hat Duration",
                                 "ParamLevelList": [
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек.",
-                                    "4.0 сек."
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s",
+                                    "4.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон Пиротехнического снаряда",
+                                "Desc": "Pyrotechnic Strike DMG",
                                 "ParamLevelList": [
                                     "212.0%",
                                     "227.9%",
@@ -282,7 +282,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Иглы дыхания душ",
+                                "Desc": "Spiritbreath Thorn DMG",
                                 "ParamLevelList": [
                                     "27.552%",
                                     "29.618%",
@@ -302,36 +302,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Интервал Иглы дыхания душ",
+                                "Desc": "Spiritbreath Thorn Interval",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Ошеломляющие огни",
-                        "Desc": "Лини взмахивает шляпой, запуская сюрприз-фейерверк.<br>При активации снимаются все текущие уровни Избыточного реквизита и врагам впереди наносится <color style='color:#FF9999;'>Пиро урон по площади</color>. В зависимости от количества снятых уровней эффекта урон увеличивается. Кроме того, HP Лини восстанавливается в зависимости от его макс. HP.<br><br>Если на поле боя существует Хохочущий котошляп, созданный Лини, фейерверк заставит его взорваться и нанести <color style='color:#FF9999;'>Пиро урон по площади</color>, пропорциональный урону Пиротехнического снаряда.<br>Урон от взрыва котошляпа, наносимый таким образом, считается уроном заряженной атаки.<br><br><i>«Это хорошо известный приём, используемый фокусниками, чтобы отвлечь внимание зрителей... А пока вы смотрите в другую сторону, шляпы с ассистенткой как не бывало. Чрезвычайно занимательно, не так ли?»</i>",
+                        "Name": "Bewildering Lights",
+                        "Desc": "Lyney does a flourish with his hat, unleashing a firework surprise!<br>When used, he will clear all current Prop Surplus stacks and deal <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents in front of him. DMG will be increased according to the stacks cleared, and this will also regenerate Lyney's HP based on his Max HP.<br><br>When a Grin-Malkin Hat created by Lyney is on the field, the fireworks will cause it to explode, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> equal to that of a Pyrotechnic Strike.<br>The DMG dealt through the Grin-Malkin Hat in this way is considered Charged Attack DMG.<br><br><i>\"Everyone knows that magicians will intentionally misdirect the audience... Ah, yes, while you were looking my way, the hat and assistant over there have both disappeared... Fascinating, is it not?\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Liney_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "167.2%",
                                     "179.74%",
@@ -351,76 +351,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Бонус урона навыка",
+                                "Desc": "Skill DMG Bonus",
                                 "ParamLevelList": [
-                                    "53.2% силы атаки/уровень",
-                                    "57.19% силы атаки/уровень",
-                                    "61.18% силы атаки/уровень",
-                                    "66.5% силы атаки/уровень",
-                                    "70.49% силы атаки/уровень",
-                                    "74.48% силы атаки/уровень",
-                                    "79.8% силы атаки/уровень",
-                                    "85.12% силы атаки/уровень",
-                                    "90.44% силы атаки/уровень",
-                                    "95.76% силы атаки/уровень",
-                                    "101.08% силы атаки/уровень",
-                                    "106.4% силы атаки/уровень",
-                                    "113.05% силы атаки/уровень",
-                                    "119.7% силы атаки/уровень",
-                                    "126.35% силы атаки/уровень"
+                                    "53.2% ATK/Stack",
+                                    "57.19% ATK/Stack",
+                                    "61.18% ATK/Stack",
+                                    "66.5% ATK/Stack",
+                                    "70.49% ATK/Stack",
+                                    "74.48% ATK/Stack",
+                                    "79.8% ATK/Stack",
+                                    "85.12% ATK/Stack",
+                                    "90.44% ATK/Stack",
+                                    "95.76% ATK/Stack",
+                                    "101.08% ATK/Stack",
+                                    "106.4% ATK/Stack",
+                                    "113.05% ATK/Stack",
+                                    "119.7% ATK/Stack",
+                                    "126.35% ATK/Stack"
                                 ]
                             },
                             {
-                                "Desc": "Восстановление HP",
+                                "Desc": "HP Regeneration",
                                 "ParamLevelList": [
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень",
-                                    "20.0%/уровень"
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack",
+                                    "20.0%/Stack"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Великий фокус: Парад чудес",
-                        "Desc": "Лини по волшебству превращается в проворного Хохочущего шляпокота. (Не путать с Хохочущим котошляпом. Это другой реквизит!)<br>Приблизившись к врагам, Хохочущий шляпокот низвергает на врагов пламя. Каждый из них получает <color style='color:#FF9999;'>Пиро урон</color> не более 1 раза. После истечения времени действия Лини отбрасывает личину Хохочущего шляпокота и запускает великолепный фейерверк, наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, призывает 1 Хохочущего котошляпа и получает 1 уровень Избыточного реквизита.<br><br>Действие Хохочущего шляпокота может быть прекращено произвольно.<br><br><i>«Смотри внимательно. Настало мгновение неповторимого чуда, которое принадлежит только нам!»</i>",
+                        "Name": "Wondrous Trick: Miracle Parade",
+                        "Desc": "Unleashing his magic, Lyney turns himself into a Grin-Malkin Cat that can move around quickly. (Not to be mistaken for the Grin-Malkin Hat. They're two different props!)<br>When the Grin-Malkin Cat gets close to opponents, it will send flames falling down on them, dealing at most 1 instance of <color style='color:#FF9999;'>Pyro DMG</color> to each opponent. When the duration ends, he will dismiss the Grin-Malkin Cat and ignite fireworks that deal <color style='color:#FF9999;'>AoE Pyro DMG</color>, summon 1 Grin-Malkin Hat, and grant himself 1 Prop Surplus stack.<br><br>Grin-Malkin Cat can be actively canceled.<br><br><i>\"Watch closely now. This is a time for miracles, and it belongs to just the two of us!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Liney_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "154.0%",
                                     "165.55%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон фейерверка",
+                                "Desc": "Explosive Firework DMG",
                                 "ParamLevelList": [
                                     "414.0%",
                                     "445.05%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек."
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Опасное выступление",
-                        "Desc": "Если выпущенная <color style='color:#FFD780;'>стрела-реквизит</color> расходует HP Лини, призываемый ею Хохочущий котошляп, поразив цель, восстанавливает 3 ед. энергии Лини и увеличивает урон на 80% от силы атаки.",
+                        "Name": "Perilous Performance",
+                        "Desc": "If Lyney consumes HP when firing off a <color style='color:#FFD780;'>Prop Arrow</color>, the Grin-Malkin hat summoned by the arrow will, upon hitting an opponent, restore 3 Energy to Lyney and increase DMG dealt by 80% of his ATK.",
                         "Icon": "UI_Talent_S_Liney_05"
                     },
                     {
-                        "Name": "Заключительные овации",
-                        "Desc": "Урон Лини против врагов, находящихся под действием <color style='color:#FF9999;'>Пиро</color> получает следующие усиления:<br> ·  Увеличивает наносимый урон на 60%. <br> ·  Каждый член отряда, чей элементальный тип - <color style='color:#FF9999;'>Пиро</color> (за исключением самого Лини) увеличивает урон ещё на 20%.<br>Повысить урон Лини против врагов под воздействием <color style='color:#FF9999;'>Пиро</color> таким образом можно не более чем на 100%.",
+                        "Name": "Conclusive Ovation",
+                        "Desc": "The DMG Lyney deals to opponents affected by <color style='color:#FF9999;'>Pyro</color> will receive the following buffs:<br> · Increases the DMG dealt by 60%.<br> · Each <color style='color:#FF9999;'>Pyro</color> party member other than Lyney will cause the DMG dealt to increase by an additional 20%.<br>Lyney can deal up to 100% increased DMG to opponents affected by <color style='color:#FF9999;'>Pyro</color> in this way.",
                         "Icon": "UI_Talent_S_Liney_06"
                     },
                     {
-                        "Name": "Тривиальные наблюдения",
-                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Фонтейна</color> на мини-карте.",
+                        "Name": "Trivial Observations",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Fontaine</color> on the mini-map.",
                         "Icon": "UI_Talent_S_Liney_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Взбалмошные чудеса",
-                        "Desc": "Допускает одновременное существование двух <color style='color:#FFD780;'>Хохочущих котошляпов</color>.<br>Кроме того, стрела-реквизит при попадании будет призывать 2 Хохочущих котошляпов, а также наделять Лини 1 дополнительным уровнем Избыточного реквизита. Эффект может возникнуть один раз в 15 сек.",
+                        "Name": "Whimsical Wonders",
+                        "Desc": "Lyney can have 2 <color style='color:#FFD780;'>Grin-Malkin Hats</color> present at once.<br>Additionally, Prop Arrows will summon 2 Grin-Malkin Hats and grant Lyney 1 extra stack of Prop Surplus. This effect can occur once every 15s.",
                         "Icon": "UI_Talent_S_Liney_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Завлекательное фразёрство",
-                        "Desc": "Каждые 2 сек. на поле боя Лини получает 1 уровень Предельного внимания, которое повышает крит. урон Лини на 20%. Эффект складывается до 3 раз и исчезает, когда Лини покидает бой.",
+                        "Name": "Loquacious Cajoling",
+                        "Desc": "When Lyney is on the field, he will gain a stack of Crisp Focus every 2s. Each stack will increase his CRIT DMG by 20%. Max 3 stacks. This effect will be canceled when Lyney leaves the field.",
                         "Icon": "UI_Talent_S_Liney_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ловкость рук",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Форсирование карты с подменой</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Prestidigitation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Card Force Translocation</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liney_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Заученный и отрепетированный план",
-                        "Desc": "Попадания заряженной атакой <color style='color:#FF9999;'>Пиро</color> Лини понижают <color style='color:#FF9999;'>Пиро сопротивление</color> поражённого врага на 20% на 6 сек.",
+                        "Name": "Well-Versed, Well-Rehearsed",
+                        "Desc": "After an opponent is hit by Lyney's <color style='color:#FF9999;'>Pyro</color> Charged Attack, this opponent's <color style='color:#FF9999;'>Pyro RES</color> will be decreased by 20% for 6s.",
                         "Icon": "UI_Talent_S_Liney_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Проникновение в тайны",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Великий фокус: Парад чудес</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "To Pierce Enigmas",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wondrous Trick: Miracle Parade</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liney_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Неискренняя улыбка",
-                        "Desc": "Выпустив <color style='color:#FFD780;'>стрелу-реквизит</color>, Лини выстреливает Пиротехническим снарядом: Реприза, который наносит 80% урона Пиротехнического снаряда. Урон считается уроном заряженной атаки.",
+                        "Name": "Guarded Smile",
+                        "Desc": "When Lyney fires a <color style='color:#FFD780;'>Prop Arrow</color>, he will fire a Pyrotechnic Strike: Reprised that will deal 80% of a Pyrotechnic Strike's DMG. This DMG is considered Charged Attack DMG.",
                         "Icon": "UI_Talent_S_Liney_04"
                     }
                 ]

@@ -432,19 +432,14 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108679,
             "JD": 108396,
-            "Name": "<b>Ароматный мясной рулетик</b>",
-            "Eff": "Увеличивает силу атаки всех членов отряда на 114 ед. на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
-            "Desc": "Особое блюдо Сетоса. Хрустящая выпечка с грубоватой текстурой приятно жуётся, а жареное мясо, приправленное чем-то уникальным, выделяется среди обычных рецептов, которые можно найти на рынке. Удивительная новинка буквально покоряет ваши вкусовые рецепторы. Молодой человек рядом замечает ваше желание попробовать, подмигивя, он говорит: «Секретный рецепт! Такого больше нигде не найдёте».",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' ATK by 114 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Sethos's specialty. A subtle coarseness gives the pastry a satisfying, chewy texture. The grilled meat is seasoned in a way that makes it stand out from the usual recipes you'd find in a market, its delicious novelty taking your taste buds by storm. Sensing your desire for more, the unaffected youth sitting to one side gives you a wink and says: \"Secret recipe — you won't find it anywhere else.\"",
             "Recipe": {
                 "100061": 2,
                 "110001": 2,
                 "110014": 1
             }
-        },
-        "Namecard": {
-            "Name": "<b>???</b>",
-            "Desc": "???",
-            "Pic": "UI_NameCardPic_Sethos_P"
         }
     }
 }

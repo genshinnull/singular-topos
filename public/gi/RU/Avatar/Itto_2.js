@@ -4,474 +4,474 @@ var _AvatarFetterConfig_ = {
     "57": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Во время прогулок по улицам Ханамидзаки трудно не заметить молодого óни по имени Аратаки Итто. Как бы ни выдавались его рога и зычный голос, лишь вида того, как увлечённо он играет с ребятнёй, уже достаточно, чтобы не спутать его ни с кем другим. Да и среди деловитых ремесленников Ханамидзаки слишком уж бросается в глаза его праздность. Итто называет себя «Первым и величайшим предводителем прославленной ханамидзакской банды Аратаки». Он попытался объяснить деятельность банды служащим комиссии Тэнрё, прибывшим к нему по поводу расследования одной благопристойной уличной драки, но его двухминутную тираду прервали и подытожили записью из одного слова: «Безработный». Такая характеристика не совсем точна: помимо не признаваемых сёгунатом дел банды, Итто также берёт различную мелкую работу, чтобы сводить концы с концами, стабильно работая один день и отдыхая все три. Поэтому правильнее было бы написать «Безработный на три четверти».",
+                "Title": "Character Details",
+                "Content": "While walking through Hanamizaka, it is hard not to notice a young man of the oni race named Arataki Itto.<br>Never mind his horns or piercing voice sticking out like sore thumbs — the sight of him enthusiastically joining in to play childrens' games is enough to set him apart from the crowd.<br>In any case, his obvious lack of things to do stands in stark contrast to Hanamizaka itself, where craftspeople gather in droves and busy themselves all day long.<br>Itto claims to be the \"first and greatest head of the Arataki Gang,\" the responsibilities and duties of which he tried to explain to some Tenryou Commission officials when they came to him to investigate a rather harmless street brawl. Unfortunately, they interrupted him not two minutes into the explanation before marking him down as \"unemployed.\"<br>That designation is not exactly accurate, of course: other than the Gang's activities, which the Shogunate does not acknowledge, Itto does also do some odd jobs to stay solvent, usually working one day before taking three days off.<br>As such, a more accurate designation should have been \"three-quarters unemployed.\"",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Если говорить начистоту, репутация Итто в Инадзуме всегда оставляла желать лучшего. Злодеем его не назовёшь, но и законопослушным гражданином тоже. Степень его опасности при необходимости можно было бы обозначить тем, чем грозят молодые родители в попытке приструнить своих маленьких егоз: «Не будешь слушаться, придёт Аратаки Итто и стащит все твои конфеты!» По сравнению с «Великий Мудзина Ёкай украдёт тебя и унесёт в горы» или «Тебя вмонтируют в статую всевидящего божества», такая угроза вполне реальна. «Стащит» опять-таки формулировка неточная, поскольку судьба сладостей решается в честном состязании! Многие считают, что обыгрывать детей ради конфет может лишь последний бесстыдник, но Итто к каждому сопернику относится со всей серьёзностью, будь то пятилетняя кроха или сама сёгун Райдэн. По причине этого простого убеждения Итто способен спокойно признать поражение даже от ребёнка. И хоть взрослые таким поведением крайне недовольны, дети обожают играть с большим óни. Он знает практически все уличные игры и участвует в них с большим удовольствием. А если кого-нибудь начнут обижать, он ни за что не останется в стороне. Последнее время детям особенно полюбились бои оникабуто против Итто. Правила этой старой игры просты, а бои ожесточённые и зрелищные. Немаловажно то, что в этой игре у них хорошие шансы на победу.",
+                "Title": "Character Story 1",
+                "Content": "Objectively speaking, Itto's reputation leaves much to be desired within Inazuma City.<br>Even though he is not considered a villain, he is certainly no law-abiding citizen either. If one really had to assign some sort of hazard level to him, then perhaps the level of being used by parents to keep naughty children in line (\"If you don't behave, Arataki Itto will come and snatch your snacks away!\" for example) might suffice.<br>That said, unlike threats of \"the Great Mujina Youkai grabbing you and taking you deep into the mountains,\" or \"being inlaid upon the Shogun's statue,\" the scenario threatened here can actually occur.<br>Still, \"snatching\" is, again, not accurate, for the fate of these snacks is decided fair and square by ritual combat!<br>In the eyes of many, winning snacks off kids in competitions is exceedingly shameless, but Itto believes that every battle must be taken seriously, whether one's foe is a 5-year old child or the Almighty Shogun herself.<br>It is also due to this conviction that Itto can lose to a child without any reservations at all.<br>And while the adults have much to say about his behavior, the children find Itto the big oni to be a rather good playmate.<br>He is knowledgeable about all manner of street games and plays them all with great gusto. He also stands up for any who are being bullied.<br>Lately, the children have been very into Onikabuto battles against Itto.<br>The rules of this game are simple and the fighting is both fierce and very watchable. Most importantly of all, they actually have a pretty decent chance of winning this one, unlike with other games.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Комиссия Тэнрё долгое время считала банду Аратаки кучкой хулиганов, которые хоть и время от времени нарушают общественный покой, но особого внимания не требуют. В банде не наберётся и десяти постоянных членов, а единого мнения касательно даты её основания нет. По мнению Акиры, всё началось, когда Итто спас его от мелкой шпаны. В тот день Итто отказался принять поражение даже после того, как очутился на земле в седьмой раз, что в итоге шпане наскучило, и они были вынуждены ретироваться. Помогая Акире подняться, Итто воскликнул: «Ну, теперь ты состоишь в банде Аратаки!»<br>Гэнта и Мамору считают, что по-настоящему банда была основана в конце того года, когда все они сидели в пригороде Инадзумы у костра и пекли фиалковые дыни. В то время ни у одного из них не было ни моры в кармане, а желудки сводило от голода. Держа дыню обеими руками и откусывая от неё большие куски, Итто растроганно молвил: «Нам стоит каждый год вот так собираться и жарить дыни». Вот только Гэнта и Мамору предпочли бы о тех временах не вспоминать. Для Куки Синобу банда официально сформировалась, когда ей впервые пришлось вытаскивать Итто из тюрьмы, поскольку именно тогда название «банда Аратаки» было первый раз упомянуто в официальных записях. Что же до Итто, банда Аратаки появилась в тот самый момент, когда он придумал это название. К сожалению, где и как это произошло, он уже не помнит. Ну а для бабушки Óни, которая вырастила Итто, никакой банды Аратаки не было и нет, а все эти ребята - просто друзья Итто.",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "Óни жили на землях Инадзумы бок о бок с родом кицунэ Хакусин и кланом тэнгу с незапамятных времён. Ёкаи на зависть людям часто обладают магическими способностями, но óни в этом отношении во многом обделены. Помимо рогов на головах, их, как правило, выделяет взрывной характер и склонность причинять неприятности. Легендарный страх óни перед бобами имеет научное обоснование: оказывается, они страдают аллергией на бобовые. Однако, поскольку их родословная со временем значительно истончилась, у большинства из них проявляются лишь незначительные симптомы. К несчастью для Итто, аллергия у него протекает довольно тяжело. Даже если он бобов не поест, а просто прикоснётся к ним, у него начнётся нестерпимая чесотка и одышка. По этой причине бобы стали единственной вещью, к которой неизменно беззаботный Итто относится с особенной осмотрительностью. В знак уважения члены банды Аратаки никогда не заказывают блюда и напитки из бобов даже наедине. Из всех производных бобовых Итто больше всего боится жареного тофу - по его словам, от одного вида этого блюда ему потом нездоровится ещё три дня.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Когда речь заходит о жареном тофу, нельзя не упомянуть одну победу, давшуюся слишком высокой ценой. Битва та разразилась по причине зауряднейшего конфликта: некая дама с ушами кицунэ заняла единственный стул у любимой лавки с закусками Итто, и, что хуже, в день его получки. Слово за слово завязался спор о том, кому же принадлежит стул, а потом он перетёк в открытое (и совершенно ненужное) состязание. Они решили, что Итто выберет формат состязания, а дама с ушами кицунэ - его предмет. Итто, изрядно проголодавшийся после трудового дня, предпочёл соревнование по поеданию, женщина остановилась на «рамэне кицунэ». Поняв, что в рамэне кицунэ есть жареный тофу, Итто опешил, но собрал всю волю в кулак и ради чести всего рода óни отважно устремился к победе. Ни в чём неповинный стул в конечном счёте потрясённый хозяин лавки вручил Итто в качестве трофея. Из всех состязаний, в которых Итто когда-либо участвовал, его до сих пор беспокоят два. Первое - это реванш, потребованный им после того, как Кудзё Сара по приказу комиссии Тэнрё победила его и отняла Глаз Бога. Сара до сих пор не согласилась на поединок сумо на перекрёстке, что не даёт Итто покоя. Второе состязание произошло в детстве, когда он поругался с мальчишкой-тэнгу. Они сошлись в поединке сумо на равнине Бякко, но вдруг в самый его разгар кубарем покатились вниз. Итто подвернул ногу, и тэнгу пришлось нести его домой. Исход поединка, конечно же, определён не был. Оба инцидента связаны с тэнгу. Вот так невезение! И почему вообще эти тощие на вид тэнгу такие сильные?",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Не найдётся такого óни, который бы в детстве не слышал историю о багровом и синем óни: как добрый и любезный багровый óни победил злого синего óни и завоевал уважение людей. Маленький Итто обожал эту историю, гордился красными рожками и тем, что был потомком красного óни. Но эту простую мальчишескую гордость пошатнуло одно происшествие. В родной деревне Итто прокатилась волна грабежей, и на семью Аратаки из-за одного лишь их происхождения легла тень подозрения. В смутные воспоминания Итто о тех временах врезались настороженные, злобные взгляды деревенских и возгласы, которые они бросали уходящим Аратаки вслед. Итто предстояло услышать их ещё не раз: «Óни только могила исправит». Его родители не совершили ничего дурного, но их изгнали. А если люди между óни никакой разницы не видят, не лучше было бы стать синим óни, которых они боятся? После того как жизни родителей унесла болезнь, Итто оказался на улице. Он бил любого, кто при нём плохо отзывался об óни. Вернее, обычно били его, но он был тем ещё строптивцем и поднимался каждый раз, когда оказывался на земле. Но он был всего лишь ребёнком, и однажды, не выдержав истощения и очередных побоев хулиганов, которые специально объединились против него, упал у дороги в обморок. Из этого бедственного положения его спасла пожилая женщина из людей.<br>«Зачем тебе спасать меня? Не видишь, что я óни?»<br>«Ты, наверное, голоден. Вот, я каши приготовила».<br>«Говорю же, я óни! Рогов не видишь, что ли?»<br>«Вижу, конечно же вижу... Хочешь каши?»<br>«Ай, да ты меня совсем не слушаешь. Ладно, миску каши, пожалуйста...»<br>«Сейчас».",
-                "Tips": [
-                    "Уровень дружбы 6",
-                    "Завершите главу «Золотой души óни»."
-                ]
-            },
-            {
-                "Title": "Праздник песни",
-                "Content": "Год подходил к концу, и банда Аратаки встретилась обсудить, чего бы такого устроить на Новый Год. В отличие от солидных организаций, у банды не было ни площадки для мероприятий, ни денег, что вызывало некоторые трудности. Предложение пойти печь фиалковые дыни отклонили моментально. С самим запеканием дынь на костре никаких проблем не было, но кто же празднует Новый Год какой-то там печёной дыней? Неплохой идеей показалось провести бои оникабуто, но их брачный период уже давно прошёл и жукам было явно не до боёв. Наконец путём жребия был выбран Праздник песни, предложенный самим Итто. Это мероприятие предполагало, что все должны были встать на скале и пением выразить свои сокровенные чувства и пожелания на будущее, стараясь при этом перекричать рёв прибоя. Услышав об этом, члены банды про себя отказались принимать участие, а Куки Синобу сразу же заявила, что хотела бы в этот день взять отгул и отбыть домой. Праздник песни тем не менее состоялся. Надрывный крик имел успокаивающее действие, а Итто, ко всеобщему изумлению, оказался отличным певцом.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Проснувшись одним утром, Итто нащупал у себя под поясницей Глаз Бога. К тому времени он прожил в Ханамидзаке вот уже много лет, а жизнь его можно было назвать стабильной.<br>«Мама, папа, дедушка и бабушка, бабушка Óни... Это что-то невероятное!»<br>Так подумал Итто, когда впервые увидел свой Глаз Бога. В тот день он с неуёмным энтузиазмом показывал его каждому прохожему и даже задирал рубаху, чтобы продемонстрировать оставшийся от него след, пока окончательно не довёл всех своими рассказами до белого каления. Но через несколько дней его история звучала немного по-другому:<br>«Знаете ли, я Глазу Бога вовсе не удивился. Всё-таки я первый и величайший предводитель банды Аратаки, и он достался мне заслуженно. Что важнее, ценность человека одним Глазом Бога не измерить, нет!»<br>Но наблюдательные могли заметить новое приобретение Итто - мягкую салфетку для протирания очков. Также в колонке советов журнала «Это жизнь» появился следующий вопрос:<br>«Госпожа Хина, как ухаживать за Глазом Бога таким образом, чтобы он блестел ещё ярче? То есть сделать его ярче и ослепительнее всех остальных Глаз Бога!»<br>Члены банды по прочтении колонки бегом принесли журнал Итто, но, к их удивлению, он, давний поклонник госпожи Хины, лишь мельком взглянул на него и отложил в сторону.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Я предводитель банды Аратаки, и все знают моё имя... или имена? Итто «Величайший» Аратаки, Итто «Король сумо» Аратаки, Итто «Гордость óни» Аратаки, Итто «Жучиный гладиатор» Аратаки, Итто «Первый картёжник» Аратаки, Итто «Если проиграет, ни за что не признает» Аратаки... Вот так меня частенько и называют. Выбирай, какое нравится. Не стоит благодарности, ха-ха-ха-ха.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Здесь был Итто",
-                "Content": "Хе-хе, Итто «Номер один» Аратаки, собственной персоной! Ха-ха-ха-ха... кхм...",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Закуски",
-                "Content": "Что в мире самое вкусное? Сладкая, сладкая победа. Поэтому я ни единой моры ещё не потратил на закуски - я их по-честному выиграл... Вот так.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Бои жуков",
-                "Content": "Ты не смотри, что жуки такие маленькие - они ребята жёсткие. Знаешь, чем питается этот жук? Потом и слезами, вот чем! Так он становится сильнее... Думаю, нам тут есть чему поучиться!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Пфф, настоящему мужчине зонт ни к чему... Ой, сейчас хлынет. Давай, раскрывай свой, скорее-скорее-скорее!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "Эй! Не ты ли это, сёгун Райдэн? Ты мне не начальство, слыхала? Ну, давай, разрази меня!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Ох-хо, пора поиграть в снежки! Но тебе меня не победить! А... а... апчхи! ...Ух.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Отличная погодка! Пора достать оникабуто для тренировки! Давай, малыш, пошёл!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Главное - не давать ветру добраться до тебя. Особенно если у тебя такая сногсшибательная причёска, как у меня. О да!",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "С добрым утречком! У меня кончилась мора... опять. Но зачем работать, если можно отправиться на прогулку. Что скажешь?",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Раз уж мы перекусили, почему бы не сходить куда-нибудь? Ханамидзака? Нет, скучно. Комиссия Тэнрё? Тоже не пойдёт... Ай, ладно, пойдём на Рито!",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Тсс! Слышишь?.. О нет, это привидение, беги!!! ...Ха-ха-ха, шутка! А тебе ведь страшно стало, да?",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Если сил больше нет, ложись отдыхать. Хм? Я? За меня не переживай... Я сплю с открытыми глазами, хе-хе.",
-                "Tips": []
-            },
-            {
-                "Title": "Об Аратаки Итто: Нормальная работа",
-                "Content": "Значит, говорят, что я не могу удержаться на нормальной работе? Ха-ха-ха, чушь какая! Видишь ли, я бродяга, а бродягам работать не положено. Ну а если это кому-то не нравится... Кому не нравится?! Тебе не нравится?! Хм... прости, что-то я завёлся. Так о чём это мы? Ах да, работать не по мне, но ты не волнуйся - я не вор и не грабитель какой. Когда я совсем на мели, то подрабатываю маленько: перевозкой товара, доставкой писем, привлечением клиентов и другой подобной мелочёвкой... лишь бы день простоять да ночь продержаться, хе-хе!",
-                "Tips": []
-            },
-            {
-                "Title": "Об Аратаки Итто: Óни",
-                "Content": "Óни пришлось пережить многое, чтобы добиться теперешнего положения и зажить в мире рядом с людьми. Жаль только, что многие до сих пор таят на нас злобу. Хм? Что делать? Конечно же, нужны перемены. Вот только я ни за что перед ними заискивать не стану. Я пойду своим путём, и люди зауважают меня.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О нас: Сотрудничество",
-                "Content": "Слушай, я вот постоянно наблюдаю, как ты суетишься, помогая другим. Это же не ради моры, да? Да, ты просто справедливый и отзывчивый человек. Больше всего я ценю отношения со справедливыми людьми. Из нас обязательно получится отличная команда!",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Зов",
-                "Content": "Если честно, я восхищаюсь тобой. Всегда восхищался. В банде Аратаки для тебя вполне может найтись место. Я даже прозвище тебе придумал: Номер Два, потому что я первый номер, а вместе мы будем лучшими из лучших! Ха-ха-ха, ох... Если серьёзно, я знаю, что у тебя куда более важная цель... Давай, делай то, что считаешь нужным. И не забывай, что банда Аратаки всегда откликнется на твой зов.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "Даже не спрашивай. Одна мысль об этом выводит меня из себя! Сначала армия сёгуната отнимает у всех драгоценные Глаза Бога, что само по себе уже большое злодеяние, а потом их вставляют в ту статую, причём вставляют как попало! Подумай только, чем сильнее Глаз Бога, тем выше он должен быть на статуе. Но, видите ли, какому-то болвану из комиссии Тэнрё вздумалось поместить мой Глаз Бога в самое основание! Эх, чтоб ему!..",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся: Госпожа Хина",
-                "Content": "О своих заботах ты всегда можешь попробовать написать в колонку советов журнала «Это жизнь». Каждому читателю госпожа Хина непременно даст тёплый и ободряющий ответ. Вот я когда-то был заблудшей душой, но благодаря ей это изменилось. ...Да, я ещё записался на встречу с ней. Ох, скорее бы она состоялась. Дни тянутся так долго...",
-                "Tips": []
-            },
-            {
-                "Title": "Давай поделимся: Рога",
-                "Content": "У меня к тебе вопрос! Скажи, после того как привыкаешь к моим рогам, они начинают смотреться скучно? Я тут подумал, а не выкрасить ли мне их во все цвета радуги и на кончики привязать по светлячку? И щеголял бы я такой по улицам, и все бы просто очумели от этой красоты! Да это же гениальная мысль! Решено, я собираю банду, пусть всё устроят!",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Поделюсь с тобой настоящим секретом ловли оникабуто. Всё дело в глазах - они должны быть кристально чистыми. Особенно в грозу, когда льёт дождь и бушует ветер, оникабуто по неосторожности можно перепутать с фиалковой дыней.",
-                "Tips": []
-            },
-            {
-                "Title": "О Томе...",
-                "Content": "Я слышал от ребят, что он был главным героем на церемонии сотого Глаза Бога. Что за дела? В честь чего ему устроили особую церемонию? Сотый Глаз Бога что, круче девяносто девятого? Пф... Нетушки. Будь это так, им следовало выбрать меня!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Камисато Аято...",
-                "Content": "Ха-ха-ха-ха, жаль, что мы с Аято не встретились раньше! Однажды он сказал мне следующее: «Даже в самом слабом из жуков можно разжечь боевой дух». Если бы не эти мудрые слова, после семьсот восьмидесятого поражения я бы точно забросил бои жуков. Хех, наверное, лишь воин поймёт другого воина. Когда мы с ним играем в карты или устраиваем бои жуков, то обходимся почти что без слов.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Ёимии...",
-                "Content": "Ох уж эта девица... Только и дело что развлекает детей своими модными игрушками и фейерверками. Мне это уже надоело! Это я должен быть в центре внимания! Это меня должны обожать дети! И ты тоже поддержи меня... В смысле? Что значит, ты не ребёнок? Пустяки. Все, кто ниже меня - дети!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кадзухе...",
-                "Content": "Слыхал я, что после вашего побега из Тэнсюкаку он смог блокировать удар Мусо но хитотати. Это правда? С ума сойти! Как это вообще ему удалось? Если подумать, мы оба из падших кланов... Это в некотором смысле делает нас равными, ха-ха! Значит, когда в следующий раз на тебя нападут, клинок заблокирую я!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "О сёгуне Райдэн...",
-                "Content": "Во время Охоты сёгун послала свою лучшую тэнгу отнять мой Глаз Бога. Видать, я был ей как кость в горле. Но, раз она Охоту на Глаза Бога уже отменила, то не так уж она и безнадёжна. Хе, надеюсь, Райдэн усвоила этот урок. Если она учудит нечто подобное ещё раз, эта кость вернётся, и будет куда больнее.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "О даме с ушами кицунэ...",
-                "Content": "Я тогда победил в состязании по поеданию рамэна кицунэ. Мне даже жареный тофу не помешал - ей было меня не одолеть! А после этого... после этого я целый месяц был прикован к постели. Но лучше уж валяться в лучах победы, чем уйти на своих двоих с поражением! Вдобавок ей пришлось с позором заплатить за тридцать две миски лапши, ха-ха-ха-ха!..",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кудзё Саре...",
-                "Content": "Да, я проиграл ей во время Охоты на Глаза Бога и без стыда признаю это. Раз уж проиграл, проигрывай с достоинством, а совершил ошибку - честно признай её, как настоящий мужчина! Вот только не будем забывать, кто из нас не решился на реванш - она, бравая тэнгу! Это же всего лишь матч сумо на перекрёстке. Чего она испугалась? Если она откажет в реванше опять, я вместо Кудзё Тэнгу стану называть её Кудзё Трусихой!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"The Immovable God and the Eternal Euthymia\""
-                ]
-            },
-            {
-                "Title": "О Горо...",
-                "Content": "А, пёсик-генерал сопротивления. Стоит отдать ему должное - хоть он и крохотный, но чрезвычайно отважен. Также я чую в нём что-то до боли знакомое, от чего на душе становится тепло... Это странно, потому что мы с ним практически не знакомы...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Куки Синобу...",
-                "Content": "Члены банды Аратаки всегда делают так, как скажу я. Все, кроме Синобу. Она постоянно мне перечит! Но это ещё ничего. Добычу, которая достаётся мне таким тяжёлым трудом, она возвращает! Но также Синобу вытаскивает меня из тюрьмы и всех тех передряг, в которые мы попадаем, так что это ей простительно. К тому же лучше мне её не злить, иначе она превратит мою жизнь в сущий кошмар...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Саю...",
-                "Content": "Стоило мне однажды легонько погладить Саю по голове, когда та отвлеклась, как теперь она при каждой встрече бросается на меня с кулаками. Ха-ха-ха, что я могу ещё сказать? Тануки такие милахи! Нельзя же просто вот так взять и не погладить их по головке. Ещё кое-что... она также взрывается, если её назвать тануки. А что тут такого? Разве она не тануки? Ишь ты, погладили - так сразу драться лезет...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Узнать больше об Аратаки Итто I",
-                "Content": "Тебе наверняка любопытно, каким образом я стал неоспоримым предводителем банды Аратаки, умея только играть в карты да устраивать бои жуков? Хм, твоя правда, это просто детские забавы. Хочешь узнать, что мне на самом деле позволило добиться такого положения? Я умею есть рамэн, стоя на руках, спать с открытыми глазами, играть на гармошке носом и прихлопывать мух собственными волосами. Теперь-то ты понимаешь, да?",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше об Аратаки Итто II",
-                "Content": "В Инадзуме на каждый праздник, новоселье, болезнь, да и вообще любое сколь-нибудь значимое событие разбрасывают бобы и напевают всякое вроде «Боб счастливый я бросаю, óни злого изгоняю» или «Óни уйди, счастье приди, óни уйди, счастье приди». Эти напевы у меня в печёнках сидят... Но главное, как мне, с моей-то аллергией, ходить по усыпанным бобами улицам?! Возмутительно! Óни невинны, и я докажу это ради всего нашего рода! И хватит в любой непонятной ситуации прибегать к экзорцизму.",
+                "Title": "Character Story 2",
+                "Content": "For the longest time, the Tenryou Commission has regarded the Arataki Gang as a group of only occasional troublemakers who do not require that much attention.<br>This group only has less than 10 regular members and there are many internal disagreements concerning the date of its founding.<br>Akira believes that it all began when Itto saved him from a few two-bit ruffians. That day, Itto persisted even after having been knocked to the ground 7 times, ultimately causing the punks to back off in annoyance. Helping Akira up from the ground, Itto declared: \"Well, guess you're with the Arataki Gang now!\"<br>Genta and Mamoru believe that the Gang was truly founded at the end of a certain year when they all squatted on the outskirts of Inazuma City and roasted Lavender Melons.<br>That day, not one of them had a single Mora to their name, and they were all very hungry indeed. While gorging himself on a melon, Itto said with a sigh, \"We should roast Lavender Melons like this every year!\"<br>That said, neither Genta nor Mamoru thinks that these experiences need much memorializing.<br>For Kuki Shinobu, the Gang was officially formed the first time she had to drag Itto's sorry behind out of Shogunate gaol, for this was the first time any official records had ever made mention of the Arataki Gang.<br>As for Itto, he believes that the Arataki Gang existed from the first moment those words entered his mind.<br>Unfortunately, he no longer remembers when that was.<br>And as for Granny Oni, who has taken care of Itto since he was young, she believes that the Gang was never formed.<br>To her, these children are just \"Itto and his friends.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше об Аратаки Итто III",
-                "Content": "Однажды, чтобы покончить с предрассудками людей насчёт óни, я приказал банде снять на фотокамеру то, как я показываю свою добрую и мягкую сторону, а снимок прикрепить на доске объявлений Инадзумы. В итоге какие-то негодники разрисовали его, но самое возмутительное вот что: дуралеи из комиссии Тэнрё обвинили меня в нарушении общественного порядка, комиссия Ясиро пожаловалась, что снимок портит атмосферу, а Кандзё прислали ко мне своих прихвостней с требованием оплатить какой-то налог на рекламу... Ох... Ну и кто из нас теперь плохие ребята?",
+                "Title": "Character Story 3",
+                "Content": "The land of Inazuma has been home to the oni race since antiquity.<br>They existed here alongside the lordly Hakushin kitsune bloodline and the tengu.<br>Such youkai often have supernatural abilities that humans could only look upon in envy, but the oni lack many special traits in that regard.<br>Other than the horns on their heads, they are mostly remembered for their explosive tempers and penchant for making trouble.<br>As for their legendary fear of beans, it has a scientific basis.<br>As it turns out, oni are allergic to beans. However, because the oni bloodline has thinned out greatly over time, most people display only very minor allergic reactions.<br>Unfortunately for Itto, his allergies are still pretty severe. Forget eating beans, so long as he makes skin contact with them, Itto will get itchy all over and even find it hard to breathe.<br>This thus makes beans the only thing that the usually carefree Itto is particularly wary of in his daily life.<br>For their part, the Arataki Gang members do not order any dishes made with beans, not even in private, as a mark of respect for him.<br>Of all products made with beans, Itto fears Fried Tofu the most — indeed, he even says that the very sight of it leaves him feeling queasy for three days straight.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше об Аратаки Итто IV",
-                "Content": "Банда Аратаки с гордостью принимает в свои ряды всех, кому не повезло в жизни. Некоторые называют нас чудаками и ненормальными, но ты их не слушай. Банда для меня как семья, да и мои ребята считают так же. Что бы ни случилось, мы разделим все радости и печали вместе.",
+                "Title": "Character Story 4",
+                "Content": "And when one mentions Fried Tofu, a certain pyrrhic victory immediately comes to mind.<br>The battle that caused that incident began as a rather pedestrian conflict: a fox-eared lady had happened to sit in the chair that Itto would customarily sit on while eating at his favorite food stand... and on his payday, no less.<br>The two began a contest of words over whom the chair belonged to, culminating in a straight-up (unnecessary) battle.<br>Itto, hungry from a hard day's work, chose an eating contest, while the fox-eared lady chose a theme of \"kitsune ramen.\"<br>Itto was momentarily at a loss when he realized that said ramen contained Fried Tofu, but with the oni race's pride on the line, he soldiered on gamely en route to victory nonetheless.<br>And as for that innocent chair, it was ultimately given to Itto as a trophy by the rather mortified owner of the food stand.<br>Regarding the various contests he has been in, there are two that still weigh on Itto's mind quite heavily.<br>One of them is the rematch that he demanded of Kujou Sara, who defeated him and took his Vision as part of her duties in the Tenryou Commission.<br>To this day, the Kujou has not agreed to the street corner sumo match, something that frustrates Itto to no end.<br>The other incident happened many years ago when Itto was young. Then, he had gotten into an argument with a young tengu, the result of which was a sumo match in the Byakko Plain. Unexpectedly, the ensuing furor sent them both rolling down a mountain.<br>In the end, it was the tengu who carried Itto, who could not walk after spraining his ankle, all the way home. Of course, the match went unsettled.<br>Just his luck, Itto often thinks, that both such incidents had to do with tengu!<br>Also, how on earth were these tengu all so strong despite looking so skinny?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше об Аратаки Итто V",
-                "Content": "Я, конечно, уважаю синих óни за то, что они принесли себя в жертву ради выживания багровых, но я в корне не согласен с этим поступком. Никто не должен жертвовать собой ради лучшего будущего. Будущее будет лучшим только тогда, когда оно лучше для всех. Нужно действовать сообща, а не замыкаться в себе, а потом приносить себя в жертву, пытаясь произвести впечатление. Увы, прошлого уже не изменить... Но можно изменить будущее. Я никому не позволю жертвовать собой. Захочешь принести себя в жертву - я помешаю тебе!",
+                "Title": "Character Story 5",
+                "Content": "Every oni child has probably heard the story of the Crimson Oni and the Blue Oni:<br>The gentle, helpful Crimson Oni defeated the wicked Blue Oni, thus winning the respect of the humans.<br>This was Itto's favorite story when he was young, and he was proud of his red oni horns and his Crimson Oni lineage.<br>However, this simple pride was shaken by a certain incident.<br>When incidents of robbery occurred in the village in which Itto lived, the Arataki family fell under suspicion on account of their oni heritage.<br>Itto no longer remembers the details of that incident, but he remembers the wary, disgusted stares the villagers gave him and his parents as they left, and the parting words they said, which Itto has heard countless times since:<br>\"Once an oni, always an oni.\"<br>No matter the time period, all oni are the same as far as humans are concerned. In that case, would it not be better to become the Blue Oni, whom people feared? Surely that was preferable to being like his parents, who were driven out despite having done nothing wrong.<br>After his parents died of illness, the young Itto was turned out onto the streets, where he would lay into anyone who spoke ill of the oni race.<br>Well, Itto was mostly the one getting laid into. But he proved quite the pain in the neck, never giving up no matter how many times they knocked him down.<br>Still, he was only a child and eventually collapsed on the street due to exhaustion and hunger after a terrible round of beatings at the hands of some ruffians who had banded together against him.<br>At this moment of crisis, Itto was saved by an old human woman.<br>\"Why did you save me? Can't you see that I'm an oni?\" \"You must be hungry. Come, I've made some porridge.\"<br>\"I told you, I'm an oni! Can't you see them horns?\" \"Oh, I can see them. Do you want some of that porridge, by the way?\"<br>\"Agh, you know what, you're not listening to me at all. Oh, alright... One bowl of porridge, please.\" \"Coming right up.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Rise Up, Golden Soul\""
                 ]
             },
             {
-                "Title": "Хобби Аратаки Итто...",
-                "Content": "Бои жуков, карты, юла, кэндама, прятки... Словом, я во что угодно играть умею! Выбери одну из игр и посоревнуемся, что скажешь? Только приготовься к тотальному поражению! Ха-ха-ха-ха!",
+                "Title": "The Great Singalong",
+                "Content": "As the year was drawing to a close, the Arataki Gang met to discuss how they might celebrate the turnover of the year.<br>As opposed to more reputable organizations, the Arataki Gang did not have any fixed venues to hold their activities, which posed some... logistical issues.<br>The Lavender Melon suggestion was quickly eliminated. While roasting melons itself was certainly not an issue, eating only that to celebrate the new year certainly was.<br>An Onikabuto festival was considered, but the year's end was not mating season, and so the contestants would not be half as motivated as they usually were.<br>Ultimately, lots were drawn, and the \"Great Singalong\" was selected.<br>This activity was suggested by Itto himself, and it entailed everyone standing on a cliff and singing against the ocean wind to express their innermost feelings and well-wishes for the future.<br>The various gang members actually rejected this in their hearts when they found out about it. After all, screaming into the wind was nowhere near as fun as eating melons. Kuki Shinobu even indicated that she would like to take leave to return home on that day.<br>However, the event went through nonetheless. The yelling and hollering were indeed quite soothing for the soul — and as things unexpectedly turned out, Itto was quite the good singer as well.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Itto's Vision was something he found under his hip after waking up one morning. By that point, he had already been in Hanamizaka for many a year, and his livelihood was at least somewhat stable.<br>\"Well I never! Dad, Mom, Gramps, Granny, and Granny Oni, this... Now isn't this something?\"<br>These were Itto's real thoughts as he first looked upon his Vision.<br>That day, he would excitedly show his Vision to every person he met, even showing people where it had made an indentation on his back until everyone was thoroughly sick of hearing the story.<br>A few days later, however, the story would change a little:<br>\"Now as you know, I wasn't surprised at all when I first saw that Vision. I mean, you'd expect as much out of the first and greatest head of the Arataki Gang, after all!\"<br>\"More importantly, a person's worth isn't something that can be determined by a mere Vision, oh no, sir!\"<br>The keen-eyed, however, would notice that Itto had bought a very soft spectacle cloth.<br>Also, a certain question showed up in the advice column of the \"That's Life\" magazine that went like this:<br>\"Ms. Hina, how should I best take care of my Vision and make it shinier? And when I say 'shinier,' I mean shinier than everyone else's, of course!\"<br>When gang members read this and excitedly showed the magazine to Itto, they were surprised to see the long-time fan of Ms. Hina just look at the mag casually before laying it aside.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I'm the head honcho of the Arataki Gang, and everyone knows my name...s. Names, I have many. Arataki \"The One and Oni\" Itto, Arataki \"The Oni Sumo King\" Itto, Arataki \"The Pride of Oni\" Itto, Arataki \"Beetle Gladiator\" Itto, Arataki \"The Ultimate TCG Champion\" Itto, Arataki \"He Might Lose but He'll Never Admit Defeatto\"... Anyway, these are some of the ones I usually go by, so go ahead, take your pick. I'll respond to whichever one you choose, I promise. Hehe, you're welcome.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Аратаки Итто...",
-                "Content": "Бабушка Óни на деле никакая не óни... Она просто самый добрый в мире человек. Её прозвали так потому, что она приютила меня. Если я кому-нибудь не нравлюсь, ну и ладно, мне всё равно, что обо мне думают... Ах, лишь бы её из-за меня не беспокоили...",
+                "Title": "Chat: Itto's Here",
+                "Content": "Arataki \"Numero Uno\" Itto, here in the flesh! Hahaha... *cough*",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Snacks",
+                "Content": "Best flavor in the world? The sweet, sweet taste of victory. And that's why I've never spent a single Mora on any of my snacks — I've won 'em all fair and square... That's right.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Beetle Fighting",
+                "Content": "Don't underestimate the beetle — they can be some of the toughest little guys around! Yes you can, yes you can— Wanna know what's on this beetle's diet? Sweat and tears, that's what! That's how it gets stronger... I think we can all learn somethin' from that!",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Pff, real men don't carry umbrellas... Oh boy, wow, it's really starting to pick up. Uh quick, c'mon, get yours out! C'mon, quick, quick, quick!",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Hey! Raiden Shogun, is that you? Well guess what — you're not the boss of me. Uh-huh, that's right, you heard me! Go ahead, strike me down!",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "Alright, it's time for a snowball fight! You're never gonna win, though, I... Ha, ah... Ah-choo!!! Whew.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "The sky is clear and the sun is shining... Time to get the Onikabuto out for some training! C'mon little guy, let's go!",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Bottom line: Never let the wind get to you. Especially when you've got a killer hairstyle like mine. Oh yeah!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning, sunshine! Hey, uh... So listen, I'm fresh out of Mora... again. But hey, who needs some lousy job when we can just go find somewhere fun to hang out! Haha, whaddya say?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Now that we've had some grub, why don't we go find somewhere to kick it for a while? Hanamizaka? Nah, boring. Tenryou Commission... No, no, no... Ah, forget it, let's go hang around Ritou!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Shh! You hear that? *gasp* Oh no... it's a ghost, RUN!!! ... Haha, psyche! Ah, I got you good there! ... I got you, didn't I?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "If you're tired, go ahead and call it a night. Hmm? Me? Oh, don't worry... I sleep with my eyes open... Haha... Literally.",
+                "Tips": []
+            },
+            {
+                "Title": "About Itto: Getting a Real Job",
+                "Content": "Oh, so they're saying I can't hold down a real job, huh? Well! Hahaha! Sorry to break it to ya, but I'm a delinquent. That means it's my job to not have a real job, and if anyone's got a problem with that... Who's got a problem with that, huh? You got a problem with that!? You got a problem with— *coughing* Sorry. Got a little worked up there. Where was I? Ah yeah, so work isn't really my thing, but don't worry — I don't rob or steal or anything like that. When I'm really runnin' low on funds, I just take the odd job here and there to make ends meet. You know, like transporting stuff, delivering documents, helping businesses attract customers... Just enough to keep the wolf from the door. Hehe!",
+                "Tips": []
+            },
+            {
+                "Title": "About Itto: Oni",
+                "Content": "The oni have been through a lot to get to where we are today, and look at us now — living peacefully alongside the humans. Unfortunately, there's still plenty of people out there who've got a bone to pick with us. Hmm? Change? Oh yeah, things are gonna change, alright! You can count on that! But I'll tell you what, it won't involve any sucking up to the humans on my part, nuh-uh! I'm gonna let my actions do the talkin'. They'll come to respect me eventually.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Cooperation",
+                "Content": "Hey, so I always see you running around everywhere doing this and that for other people, but you're not in it for the Mora, are you? No, you're just straight-up lookin' out for your fellow man. I know a true homie when I see one, and no one appreciates a homies' homie more than yours truly. Put it here, partner! You and I are gonna make a great team, I just know it!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Response",
+                "Content": "You know what, I gotta admit — I respect you, always have. I could really see you as a member of the gang, you know — I mean, you really have what it takes... Whaddya say? I've even come up with a catchy title to tag on after your name, get this: \"The Traveler, 'Second to One'\"! Get it? 'Cause y'know, I'm numero uno, you're my number two, and together we're the most powerful duo in the whole friggin' world, baby! Hahaha! Ah... But, uh, all jokes aside, I know you're on some important journey or whatever. So, go ahead! Get out there and do whatcha wanna do! Just remember, the Arataki Gang will always answer your call.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Ugh, don't even ask. Just the thought of it makes my blood boil! First, the Shogun's Army goes out and steals everyone's precious Visions — which, already a heinous crime, right? But then... then they go and stick them all over that statue with absolutely no sense of organization whatsoever. I mean, think about it... the more powerful the Vision, the higher up on the statue it should go, that would make sense, right? But nooo, some class-A jerk in the Tenryou Commission thought it'd be funny to put my Vision right at the very bottom! Ugh... Come on!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Hina",
+                "Content": "If you ever have something on your mind, you can always try writing in to \"That's Life\" magazine's advice column. Ms. Hina always manages to come up with an encouraging and heartwarming response for all her readers. Just look at me — I used to be a lost soul, but not anymore, and it's all thanks to her. Oh, that reminds me, I managed to sign up for one of her upcoming meet-and-greets! I've been counting down the days — wish it would go faster...",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Horns",
+                "Content": "Question for ya! Do my horns look boring once you get used to them? 'Cause, uh, I was thinking of switching up the style, going for a total overhaul, you know? I'm thinking paint them in rainbow stripes and then strap a few Fireflies on for good measure! Eh, eh? I bet that would turn some heads on the streets... like \"Dude, you're rockin' those sweet rainbow horns, man!\" ...Ah, man, this is totally genius! I'm gonna round up the gang and get them working on it ASAP.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Wanna know the real secret to catching Onikabuto? It's all in the eyeballs. You gotta keep those bad boys squeaky clean at all times, make sure your eyesight's as sharp as a hawk. Trust me, when you're in the middle of a thunderstorm, and the rain's coming down, and the wind's blowing in your face, you gotta watch out, because Lavender Melons and Onikabuto? Well, they can really start to look the same... believe me, I know.",
+                "Tips": []
+            },
+            {
+                "Title": "About Thoma",
+                "Content": "Some of the boys have been telling me that he was the star of the show at the Vision Hunt Ceremony. I'm like — are you kidding me??? How come he gets his own special ceremony!? Was the hundredth Vision supposed to be, like, stronger than the other ninety-nine, or something? Pff, nah, it can't have been that, 'cause, uh, hello! They would've chosen me if that's what they were going for.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kamisato Ayato",
+                "Content": "Haha, I only wish I could have met my bro Ayato sooner. He really taught me something. \"You can kindle the warrior spirit in even the weakest of bugs\"... Yep, I really took that one to heart. If it weren't for those words of wisdom, I'm pretty sure I would have given up beetle fighting after losing for the 780th time... Heh, I guess sometimes it takes a warrior to understand a warrior. When we're playing trading card games or battling beetles, we're always totally on the same wavelength.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yoimiya",
+                "Content": "Hmph, she's always showing off her fancy fireworks and toys to the kids. Well, I'm sick of it! Nobody steals my thunder! I'm the one that's supposed to be adored by the kids! Me! That goes for you too, you're siding with me on this, okay... Huh? Whaddya mean, you're not a kid? Eh, details. If you're shorter than me, you're a kid as far as I'm concerned.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaedehara Kazuha",
+                "Content": "Word on the street is that he blocked the Musou no Hitotachi after you escaped from Tenshukaku. Seriously? 'Cause I mean, that is awesome! Who knows how he pulled it off. Hey, now that I think about it, he's from a fallen clan, and I'm from a fallen clan... That kinda makes us equals, haha! Yeah, so next time someone attacks you, it's my turn to block the blade!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "During the Vision Hunt Decree, the Shogun had to send her top tengu in person to get my Vision off me. Heh, means she must have found me to be quite the pain in the neck. But, y'know, she's abolished the Vision Hunt Decree now, so no hard feelings, I guess. As long as she's learned her lesson, of course. 'Cause if she pulls something like that again, this old pain in the neck will be back with a vengeance.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About the Lady with Fox Ears",
+                "Content": "I crushed that Kitsune Ramen eating contest we had. Even all that Fried Tofu couldn't stand in my way — she didn't come close to beating me! ... I was, uh, bedridden for more than a month after that, but you know what? I'd rather lie in bed a winner than walk away a loser! So... Anyway, I had the last laugh, 'cause she had to foot the bill for 32 bowls of noodles! Haha!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kujou Sara",
+                "Content": "You know what, yeah, she beat me during the Vision Hunt Decree. I'm not ashamed to admit it. When you lose, you admit defeat, and when you screw up, you take it on the chin, like a man! And anyway, let's not forget which one of us won't agree to a rematch — her, the tengu warrior! It's just a sumo street fight, I mean, what's she so afraid of? If she keeps snubbing me, I'm gonna have to stop calling her Kujou Tengu and start calling her Kujou Chicken! Heh, we'll see what she thinks of that.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"The Immovable God and the Eternal Euthymia\""
+                ]
+            },
+            {
+                "Title": "About Gorou",
+                "Content": "Oh yeah, the doggy general in the resistance... Hey, I've gotta hand it to him, he may be on the small side, but he's got quite the fighting spirit. Also, he gives off this vibe that makes me feel all warm and fuzzy inside, almost as if he understands my innermost feelings... I mean, I've barely met the guy, so that's kinda weird.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kuki Shinobu",
+                "Content": "Nobody questions my leadership in the gang, what I say goes — except when it comes to Shinobu. She's always challenging everything I say. And not only that — all the hard-earned loot I bring back and share with everyone? She goes and returns it! But also, she gets me out of jail, and out of every mess we get ourselves into, so I'll let it slide. Besides, I don't wanna get on her bad side... An angry Shinobu would make my life a nightmare.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sayu",
+                "Content": "All I did was give her a little pat on the head this one time when she wasn't looking, and now, she pounces to attack every time she lays eyes on me. Haha, what can I say? Tanuki are adorable! What am I supposed to do — not pat one on the head? ...Oh yeah, and that's the other thing — she beats you up for calling her a tanuki, too! What's up with that? I mean, a tanuki's what she's going for, right? Sheesh, talk about getting your fur all ruffled over nothing...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Itto: I",
+                "Content": "I know what you're thinking: \"I don't see it — how did this guy get to become the boss of the Arataki Gang on the back of beetle fighting and trading card games?\" Well, you're right, those are just child's play. Wanna know the hard skills that really got me where I am? Eating ramen standing upside down, sleeping with my eyes open, playing the harmonica with my nose, and swatting houseflies with my hair. Yeah, I know. Betcha see it now, huh?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Itto: II",
+                "Content": "People in Inazuma have this ritual every time there's a holiday, or they move, or get sick, or whatever, where they throw beans around and chant: \"Fortune beans are falling down, send the oni out of town. Fortune in, oni out. Fortune in, oni out!\" ...Ugh, the chant gets worse every time I hear it, but the streets full of beans, with my allergies? Total disaster. I've gotta fix this, for every oni out there! We're innocent, people! Quit trying to ward us off and drive us out every time there's a minor life event!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Itto: III",
+                "Content": "In a... \"attempt\"... to end human prejudice toward the oni, I had the gang use a Kamera to take a picture of me showing my softer side and stick it to the Message Board in Inazuma City. Next thing we know, some jerks have graffitied all over it! Tsk! Then, some ashigaru blockheads from the Tenryou Commission accused me of disrupting the peace, next it was the Yashiro Commission, complaining it ruined the atmosphere in the area, and finally, even the Kanjou Commission got involved — they sent some lackeys over demanding advertising tax! Ugh, they have no idea who the bad guys are here!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Itto: IV",
+                "Content": "In the Arataki Gang, we're proud to welcome people who've experienced adversity in their lives. Don't listen to the people who call us freaks, or weirdos. Every member of my gang is like family to me, and they all feel the same way. Whatever happens, the gang will face it together — both the highs and the lows.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Itto: V",
+                "Content": "I gotta respect the Blue Oni for sacrificing themselves so that the Crimson Oni could live on... In principle, though, I'm absolutely against it. No one should have to sacrifice their own kind for the sake of a better tomorrow, period. It's only a better tomorrow if it's a better tomorrow for everyone. We need to work together, not have everyone just focused on themselves, making their own sacrifice, trying to look cool in the process... Eh, I guess there's no changing the past, what's done is done. But from this day forward, no more sacrificing, not on my watch! You go to sacrifice yourself, I'll stand right in your way!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Rise Up, Golden Soul\""
+                ]
+            },
+            {
+                "Title": "Itto's Hobbies",
+                "Content": "Beetle fighting, trading card games, spinning tops, kendama, hide-and-seek, you name it, I can play it! Whaddya say, pick one and we'll have a little contest? Just make sure you're ready to get thrashed! Hahaha!",
+                "Tips": []
+            },
+            {
+                "Title": "Itto's Troubles",
+                "Content": "Granny Oni isn't an oni at all... In fact, she's the kindest human that has ever lived. She only got her nickname because she took me in. If people have got a problem with me, fine, I don't care what other people think anyway... *sigh* But I wish people wouldn't go after her because of me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Нет ничего лучше леденцов на палочке. Это не только вкуснейшая конфета, но и палочка, которая так круто торчит изо рта. С ней я выгляжу как реально плохой парень. Вот, попробуй и ты!",
+                "Title": "Favorite Food",
+                "Content": "Lollipops are pretty much the best things ever. The candy tastes awesome, but also, it looks really cool just having a stick hanging out of your mouth. It gives me, like... a real punk kind of vibe. Here, you try it!",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Ну, я же óни! Понятно, что больше всего я ненавижу бобы! Сою, фасоль, да и вообще все бобовые. Если я даже не съем, а просто прикоснусь к ним, у меня тут же начнётся аллергическая реакция. Ах, поскорее бы люди отвыкли швыряться ими!",
+                "Title": "Least Favorite Food",
+                "Content": "Uh, well I am an oni! So there's nothing I hate more than beans. Soybeans, Mung Beans, whatever, I hate 'em all. Just touching one is enough to set off my allergies, let alone eating them. We have to get people to resist this constant urge to throw beans everywhere!",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Ха-ха-ха-ха-ха! Я целых три года такой вкуснятины не ел!",
+                "Title": "Receiving a Gift: I",
+                "Content": "Hahahahahahahaha! Mm, mm, mm! I haven't eaten somethin' this good in three whole years!",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Ладно! Я позволю тебе меня угостить, но помни, что банда Аратаки всегда платит по счетам.",
+                "Title": "Receiving a Gift: II",
+                "Content": "Fine! I'll let you treat me to a meal today, but know that the Arataki Gang always pays its debts.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Эй, ты точно не пытаешься меня отравить?! А!..",
+                "Title": "Receiving a Gift: III",
+                "Content": "Hey, are you sure you ain't trying to poison me!? Ah!",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Сегодня важный день. Банду пришлось отправить по своим делам, иначе они обвинили бы меня в пристрастности. Вот, посмотри. Я приготовил тебе первоклассный деньрожденьский подарок! Один оникабуто высшего сорта - на его поимку у меня ушло три дня и три ночи; вышедшая из печати игральная карта, которая досталась мне после победы в трёхстах партиях; о, а ещё деньрожденьская песня в моём собственном исполнении. Кхм-кхм... С днём рождения тебя, с днём рождения тебя, с днём рождения, {F#дорогая путешественница}{M#дорогой путешественник}, с днём рождения тебя-я-я!..",
+                "Title": "Birthday",
+                "Content": "Today's an important day. I had to send the gang away, otherwise they'd be accusing me of favoritism. Here, take a look at this. I got you the greatest birthday gift combo ever! One top-grade Onikabuto — I'll have you know it took me three whole days and nights to catch this bad boy — one out-of-print collectible trading card that took me 300 rounds to get my hands on, and finally, a birthday song performance performed personally by yours truly! Happy Birthday to you, Happy Birthday to you, Happy Biiiirthday dear Traveler, Happy Birthday to youuuu!",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Ох-хо, вот это я понимаю! Берегитесь, теперь я куда сильнее!",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Now that's what I'm talking about, baby! Woo-haha! Better look out, I'm way stronger now!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Какая силища... Мой показатель побед устремится к небесам!",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Ah yeah, this is gonna do wonders for my win ratio!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Почувствуй эту мощь! Хочешь посмотреть, как я разбиваю валуны?",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Feel the power, baby! Wanna see me smash a boulder?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Теперь моё прозвище «Номер один» стало реальностью. Я не забуду того, что ты для меня {F#сделала}{M#сделал}. Ты всегда можешь рассчитывать на мою защиту.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I think \"Numero Uno\" just went from nickname to reality, boom! Haha! Hey, but just because I made it to the top doesn't mean I'm gonna forget all the things you've done for me, okay? I've still got your back, anytime, anywhere.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Понеслась!",
+                "Title": "Elemental Skill: I",
+                "Content": "Let's roll!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Бах!",
+                "Title": "Elemental Skill: II",
+                "Content": "Haha! Bam!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Так держать!",
+                "Title": "Elemental Skill: III",
+                "Content": "Attaboy!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Посторонись, óни идёт!",
+                "Title": "Elemental Burst: I",
+                "Content": "Oni, comin' through!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Ну, кто хочет выхватить?!",
+                "Title": "Elemental Burst: II",
+                "Content": "Who wants some of this!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Шоу начинается!",
+                "Title": "Elemental Burst: III",
+                "Content": "It's SHOWTIME!!!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Отлично, новые игрушки для ребят!",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Alriiiight! New toys for the boys!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Мне нереально везёт!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I'm on a roll, haha!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Привет, даровые деньги. Прощай, работа!",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Hello, free money, goodbye working for a living.",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Не догонишь!",
+                "Title": "Sprint Start: I",
+                "Content": "Can't catch me!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Не стоит недооценивать óни!",
+                "Title": "Low HP: I",
+                "Content": "Never underestimate an oni!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Я не проигрываю! Это всё... часть плана...",
+                "Title": "Low HP: II",
+                "Content": "I'm not losing! It's all... part of the plan...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Всего лишь царапина, не о чем беспокоиться!",
+                "Title": "Low HP: III",
+                "Content": "It's just a scratch, I swear!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "За меня!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Lemme at 'em!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Я не позволю тебе пасть!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Tag me in! I got this!",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Увидимся на... реванше...",
+                "Title": "Fallen: I",
+                "Content": "See you at the... rematch...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Я пал... но пал красиво...",
+                "Title": "Fallen: II",
+                "Content": "At least I'm going down... with style...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Ребята, я подвёл вас...",
+                "Title": "Fallen: III",
+                "Content": "My boys... I've let you down...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Получить хочешь?!",
+                "Title": "Light Hit Taken: I",
+                "Content": "You want some of this!?",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар II",
-                "Content": "Что так слабо?!",
+                "Title": "Light Hit Taken: II",
+                "Content": "Hah! Is that all you got!?",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "А вот это было больно!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Okay, that one hurt!",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Тебе не стыдно исподтишка бить?",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Hey! I wasn't ready!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "В сторонку, Итто вернулся!",
+                "Title": "Joining Party: I",
+                "Content": "Step aside! Itto's back in town!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Я лучший!",
+                "Title": "Joining Party: II",
+                "Content": "I am the MAN!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Толпа ликует!",
+                "Title": "Joining Party: III",
+                "Content": "And the crowd goes wild!!!",
                 "Tips": []
             }
         ]
@@ -483,8 +483,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Эксцентричный óни",
-                "Desc": "Наряд Аратаки Итто. Величественное парадное одеяние в сочетании с грозной маской на поясе доведут до слёз даже самого непослушного ребёнка в Ханамидзаке.",
+                "Name": "Eccentric Oni",
+                "Desc": "Itto's outfit. It has an uncommon air of awesomeness about it, and the oni mask worn at the hip is quite imposing indeed — certainly enough to reduce even the naughtiest child of Hanamizaka to terrified tears.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -492,9 +492,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108364,
             "JD": 108293,
-            "Name": "<b>Путь силача</b>",
-            "Eff": "Воскрешает персонажа и восстанавливает ему 15% от макс. HP + 550 HP.",
-            "Desc": "Фирменное блюдо Аратаки Итто. Он неоднократно подчёркивал, что это «непревзойденное блюдо», изготовленное вручную «Аратаки, гурманом номер один». Независимо от того, стоите ли вы, сидите или лежите, это блюдо моментально насытит вас и поможет вам стать вторым самым мощным созданием в мире. Какой же славный парень!",
+            "Name": "<b></b>",
+            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
+            "Desc": "Arataki Itto's specialty. He insists that this is a \"heretofore unmatched dish\" hand-made by \"Arataki 'Number One Gourmet' Itto.\" Whether standing, sitting, or lying down, this'll fill your tummy in one shot and send you well on your way to becoming the second-mightiest being in the world. What a swell guy.",
             "Recipe": {
                 "110001": 3,
                 "100018": 2,

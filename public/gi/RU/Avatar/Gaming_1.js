@@ -2280,14 +2280,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Разорванные когтями звёзды",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх быстрых ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную рубящую атаку.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Stellar Rend",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "83.856%",
                                     "90.681%",
@@ -2307,7 +2307,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "79.044%",
                                     "85.478%",
@@ -2327,7 +2327,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "106.646%",
                                     "115.326%",
@@ -2347,7 +2347,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "127.949%",
                                     "138.364%",
@@ -2367,7 +2367,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -2387,7 +2387,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Финальный урон заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -2407,47 +2407,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек."
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "64.146%",
                                     "69.367%",
@@ -2467,7 +2467,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "128.264%/160.208%",
                                     "138.704%/173.249%",
@@ -2489,14 +2489,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Восхождение благовещего зверя",
-                        "Desc": "Выполняет рывок вперёд, используя искусство Ушоу, а после контакта с целью или поверхностью подпрыгивает высоко в воздух.<br>Если Ка Мин, поднявшись с помощью Восхождения благовещего зверя в воздух, мгновенно выполняет атаку в падении, она значительно усиливается, становясь атакой в падении: Ступающий по облакам.<br><br><color style='color:#FFD780;'>Атака в падении: Ступающий по облакам</color><br>Урон атаки в падении Восхождения благовещего зверя конвертируется в <color style='color:#FF9999;'>Пиро урон</color>, который не может быть отменён другими инфузиями. Приземлившись, Ка Мин расходует определённое количество HP. Этот эффект не может опустить HP Ка Мина ниже 10% от его макс. HP.<br>Урон Ступающего по облакам считается уроном атаки в падении.<br><br><i>«Благой зверь скачет и щиплет травы - значит, счастье уже на пороге. Пусть здоровье и богатство придут к нам, а жизнь станет краше!»</i>",
+                        "Name": "Bestial Ascent",
+                        "Desc": "Pounces forward using the Wushou arts, leaping high into the air after coming into contact with a target or surface.<br>After Gaming has used Bestial Ascent to rise into the air, if he immediately uses a Plunging Attack, he will use the especially powerful Plunging Attack: Charmed Cloudstrider instead.<br><br><color style='color:#FFD780;'>Plunging Attack: Charmed Cloudstrider</color><br>The DMG from Plunging Attacks caused by Bestial Ascent is converted to <color style='color:#FF9999;'>Pyro DMG</color> that cannot be overridden by other elemental infusions. Upon landing, Gaming will consume a fixed amount of HP. Gaming's HP cannot be reduced below 10% by this method.<br>Charmed Cloudstrider DMG is considered Plunging Attack DMG.<br><br><i>\"Auspicious beasts leap high to pluck the greens — that symbolizes good fortune and knowing how to make some serious green, y'know — so may we all rise to new heights, one step at a time!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Gaming_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки в падении: Ступающий по облакам",
+                                "Desc": "Plunging Attack: Charmed Cloudstrider DMG",
                                 "ParamLevelList": [
                                     "230.4%",
                                     "247.68%",
@@ -2516,56 +2516,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление HP",
+                                "Desc": "HP Cost",
                                 "ParamLevelList": [
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP",
-                                    "15.0% макс. HP"
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Золотой танец суаньни",
-                        "Desc": "Ка Мин принимает стойку Ушоу, кратковременно приобретает <color style='color:#FF9999;'>эффект Пиро</color>, восстанавливает себе определённое количество HP и призывает надёжного компаньона, суаньни Ман Чая, который врезается в цель и наносит <color style='color:#FF9999;'>Пиро урон по площади</color>.<br>После удара по цели Ман Чай перекатывается в сторону, затем направляется к Ка Мину. Воссоединившись с Ка Мином, Ман Чай покидает поле боя и сбрасывает откат элементального навыка Восхождение благовещего зверя Ка Мина.<br>Когда Ка Мин находится в стойке Ушоу, его сопротивление прерыванию увеличивается, а если HP Ка Мина выше 50%, приземление атаки в падении: Ступающий по облакам или завершение рывка вперёд Восхождения благовещего зверя призывает Ман Чая ещё раз.<br>Одновременно может существовать только 1 призванный самим Ка Мином Ман Чай.<br>Эффект исчезает, когда Ка Мин покидает поле боя.<br><br><i>«Златой зверь, вестник счастья, несёт море огней и процветание! Это и есть жизнь в изобилии!»</i>",
+                        "Name": "Suanni's Gilded Dance",
+                        "Desc": "Gaming enters Wushou Stance, briefly applying <color style='color:#FF9999;'>Pyro</color> to him, recovering a fixed amount of HP, and summons his companion, the Suanni Man Chai, to smash into his target, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>After bashing its target, Man Chai will roll to a nearby location before moving towards Gaming. When it links up with Gaming, Man Chai will leave the field and reset the CD for Gaming's Elemental Skill, Bestial Ascent.<br>While Wushou Stance is active, his resistance to interruption is increased, and when Gaming lands with Charmed Cloudstrider attack or completes the forward pounce attack from Bestial Ascent with over 50% HP, he will summon Man Chai again.<br>Each Gaming can only have 1 Man Chai on the field simultaneously.<br>This effect will be canceled once Gaming leaves the field.<br><br><i>\"The gilded Suanni spits out fortune like a fireworks show! Hey, now that's what's called prosperity, when business is really 'booming'!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Gaming_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон удара суаньни Ман Чая",
+                                "Desc": "Suanni Man Chai Smash DMG",
                                 "ParamLevelList": [
                                     "370.4%",
                                     "398.18%",
@@ -2585,67 +2585,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение навыка",
+                                "Desc": "Skill Healing",
                                 "ParamLevelList": [
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP",
-                                    "30.0% макс. HP"
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Длительность стойки Ушоу",
+                                "Desc": "Wushou Stance Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2669,56 +2669,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Танец мира",
-                        "Desc": "После попадания атаки в падении: Ступающий по облакам навыка <color style='color:#FFD780;'>Восхождение благовещего зверя</color> по противнику Ка Мин раз в 0,2 сек. восстанавливает HP пропорционально 1,5% макс. HP Ка Мина. Эффект длится 0,8 сек.",
+                        "Name": "Dance of Amity",
+                        "Desc": "After <color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider hits an opponent, Gaming will regain 1.5% of his Max HP once every 0.2s for 0.8s.",
                         "Icon": "UI_Talent_S_Gaming_05"
                     },
                     {
-                        "Name": "Дух благоденствия",
-                        "Desc": "Когда HP Ка Мина опускается ниже 50%, он получает 20% бонус получаемого лечения. Если HP Ка Мина равно или выше 50%, урон атаки в падении: Ступающий по облакам увеличивается на 20%.",
+                        "Name": "Air of Prosperity",
+                        "Desc": "When Gaming has less than 50% HP, he will receive a 20% Incoming Healing Bonus. When Gaming has 50% HP or more, Plunging Attack: Charmed Cloudstrider will deal 20% more DMG.",
                         "Icon": "UI_Talent_S_Gaming_06"
                     },
                     {
-                        "Name": "Бег пробуждённого зверя",
-                        "Desc": "В дневное время (06:00 - 18:00) персонажи обретают эффект Стремительного шага, который увеличивает их скорость передвижения на 10%.<br>В подземельях, Витой Бездне и Подземельях наказания он не действует. Стремительный шаг не суммируется.",
+                        "Name": "The Striding Beast",
+                        "Desc": "During the day (06:00 – 18:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
                         "Icon": "UI_Talent_S_Dehya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Несущий благословение",
-                        "Desc": "Ман Чай <color style='color:#FFD780;'>Золотого танца суаньни</color>, воссоединяясь с Ка Мином, восстанавливает ему 15% HP.",
+                        "Name": "Bringer of Blessing",
+                        "Desc": "When the Suanni Man Chai from <color style='color:#FFD780;'>Suanni's Gilded Dance</color> meets back up with Gaming, it will heal 15% of Gaming's HP.",
                         "Icon": "UI_Talent_S_Gaming_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Цветы сливы под ногами",
-                        "Desc": "Когда Ка Мин получает лечение с избытком, его сила атаки повышается на 20% на 5 сек.",
+                        "Name": "Plum Blossoms Underfoot",
+                        "Desc": "When Gaming receives healing and this instance of healing overflows, his ATK will be increased by 20% for 5s.",
                         "Icon": "UI_Talent_S_Gaming_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Пробуждающийся дух",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Восхождение благовещего зверя</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Awakening Spirit",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Bestial Ascent</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Gaming_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Паря над облаками",
-                        "Desc": "Попадания атаки в падении: Ступающий по облакам навыка <color style='color:#FFD780;'>Восхождение благовещего зверя</color> по противнику восстанавливают Ка Мину 2 ед. энергии. Этот эффект может возникнуть один раз в 0,2 сек.",
+                        "Name": "Soar Across Mountains",
+                        "Desc": "When <color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider hits an opponent, it will restore 2 Energy to Gaming. This effect can be triggered once every 0.2s.",
                         "Icon": "UI_Talent_S_Gaming_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Устрашающий зло рёв",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Золотой танец суаньни</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Evil-Daunting Roar",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Suanni's Gilded Dance</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Gaming_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Приручить всех зверей",
-                        "Desc": "Повышает шанс крит. попадания атаки в падении: Ступающий по облакам навыка <color style='color:#FFD780;'>Восхождение благовещего зверя</color> на 20%, крит. урон - на 40%, а также увеличивает радиус атаки.",
+                        "Name": "To Tame All Beasts",
+                        "Desc": "<color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider CRIT Rate increased by 20% and CRIT DMG increased by 40%, and its attack radius will be increased.",
                         "Icon": "UI_Talent_S_Gaming_04"
                     }
                 ]

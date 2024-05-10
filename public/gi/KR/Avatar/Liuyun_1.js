@@ -2363,14 +2363,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 청풍의 산화 공양가",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>회전 청풍으로 최대 4번 공격해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 직선으로 날아가는 청풍의 고리를 날려 경로상의 적에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>바람 원소의 힘을 모아 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: Word of Wind and Flower",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Summons swirling winds to perform up to 4 attacks, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and launches a Breeze Bolt in a straight line that deals <color style='color:#80FFD7;'>Anemo DMG</color> to opponents along its path.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathers the power of Anemo and plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.302%",
                                     "43.325%",
@@ -2390,7 +2390,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.855%",
                                     "41.769%",
@@ -2410,7 +2410,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "48.878%",
                                     "52.543%",
@@ -2430,7 +2430,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "64.917%",
                                     "69.786%",
@@ -2450,7 +2450,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "123.12%",
                                     "132.354%",
@@ -2470,27 +2470,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -2510,7 +2510,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -2532,14 +2532,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "아침 학구름",
-                        "Desc": "한운이 추락 피해를 받지 않는 학구름 변신 상태로 진입해 하늘다리를 1회 발동한다.<br>해당 상태에서 한운의 낙하 공격은 한운 충격파로 전환되어 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 주고, 학구름 변신 상태를 종료한다. 해당 피해는 낙하 공격 피해로 간주한다.<br>해당 상태에서 하늘다리를 발동할 때마다, 다음 한운 충격파의 피해와 범위가 증가한다.<br><br><color style='color:#FFD780;'>하늘다리</color><br>공중에서 발동 가능하며, 한운이 전방으로 도약해 경로상의 목표에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br>한 번의 학구름 변신 상태에서 하늘다리를 최대 3번 발동할 수 있고, 하늘다리로 동일 적에게는 최대 1회의 피해만 줄 수 있다.<br>짧은 시간 내에 하늘다리를 발동하지 않으면 학구름 변신 상태가 종료된다.<br><br>만약 학구름 변신 상태 기간 동안 한운 충격파를 발동하지 않은 경우, 아침 학구름의 재사용 대기시간이 3초 감소한다.<br><br><i>류운차풍진군의 손은 잡을 수 없다. 그녀의 손은 「선인장(掌)」이기 때문이다</i>",
+                        "Name": "White Clouds at Dawn",
+                        "Desc": "Xianyun enters the Cloud Transmogrification state, in which she will not take Fall DMG, and uses Skyladder once.<br>In this state, her Plunging Attack will be converted into Driftcloud Wave instead, which deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and ends the Cloud Transmogrification state. This DMG is considered Plunging Attack DMG.<br>Each use of Skyladder while in this state increases the DMG and AoE of the next Driftcloud Wave used.<br><br><color style='color:#FFD780;'>Skyladder</color><br>Can be used while in mid-air. Xianyun leaps forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color> to targets along her path.<br>During each Cloud Transmogrification state Xianyun enters, Skyladder may be used up to 3 times and only 1 instance of Skyladder DMG can be dealt to any one opponent.<br>If Skyladder is not used again in a short period, the Cloud Transmogrification state will be canceled.<br><br>If Xianyun does not use Driftcloud Wave while in this state, the next CD of White Clouds at Dawn will be decreased by 3s.<br><br><i>Do not shake Cloud Retainer's hand too tightly; cranes are quite adept at gripping.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Liuyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "24.8%",
                                     "26.66%",
@@ -2559,7 +2559,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "한운 충격파 피해",
+                                "Desc": "Driftcloud Wave DMG",
                                 "ParamLevelList": [
                                     "116.0%/148.0%/337.6%",
                                     "124.7%/159.1%/362.92%",
@@ -2579,36 +2579,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "밤을 수놓는 대나무별",
-                        "Desc": "선풍을 가볍게 불러와 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 주고 주변에 있는 파티 내 모든 캐릭터의 HP를 회복한다. 회복량은 한운의 공격력의 영향을 받는다. 또한 기관 「대나무별」을 소환한다.<br><br><color style='color:#FFD780;'>대나무별</color><br> · 현재 필드 위에 있는 캐릭터를 지속적으로 따라가며 간헐적으로 주변에 있는 파티 내 모든 캐릭터의 HP를 회복한다. 회복량은 한운의 공격력의 영향을 받는다.<br> · 시작부터 8스택의 선력 추진을 보유한다. 선력 추진 보유 시 주변에 있는 현재 필드 위 캐릭터의 점프력을 증가시킨다.<br> · 현재 필드 위 캐릭터가 낙하 공격 완료 시, 대나무별은 1스택의 선력 추진을 소모해 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br>대나무별은 필드 위에 최대 1개만 존재할 수 있다.<br><br><i>이건 기관요리 신기, 추풍활강 신기, 잡무처리 신기, 유목운송 신기, 화우엽월 신기를 이은 새로운 발명품이다. 「별과 달의 조화」 계열에 속하며, 해당 계열은 류운이 높이 평가하는 어떤 젊은 인간에게 주려고 고안한 것으로, 반선인의 몫은 없었다. 하지만 안타깝게도 여제자는 무표정으로 「필요 없어요」라고 말했고<br>류운은 대나무별을 곁에 둘 수밖에 없었다</i>",
+                        "Name": "Stars Gather at Dusk",
+                        "Desc": "Brings forth a sacred breeze that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and heals all nearby characters based on Xianyun's ATK. It will also summon the \"Starwicker\" mechanism.<br><br><color style='color:#FFD780;'>Starwicker</color><br> · Continuously follows the active character and periodically heals all nearby party members based on Xianyun's ATK.<br> · Starts with 8 stacks of Adeptal Assistance. While Adeptal Assistance is active, nearby active characters in the party will have their jump height increased.<br> · When the active character completes a Plunging Attack, Starwicker will consume 1 stack of Adeptal Assistance and deal <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>Only 1 Starwicker can exist simultaneously.<br><br><i>This is the newest invention in the \"Lunastar Artifices\" series, of which previous creations include the Supreme Cuisine Machine, the Snowdrift Mechanism, the Supreme Housekeeping Machine, the Floating Toting Device, and the Bloom Pruner. This series was intended for young humans Cloud Retainer held in great esteem, and so was not designed with a certain half-adeptus in mind. However, when offered Starwicker, a certain female disciple of hers had these emotionless words to say: \"No thank you.\"<br>Cloud Retainer thus had no choice but to keep it herself.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Liuyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "108.0%",
                                     "116.1%",
@@ -2628,7 +2628,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "대나무별 피해",
+                                "Desc": "Starwicker DMG",
                                 "ParamLevelList": [
                                     "39.2%",
                                     "42.14%",
@@ -2648,87 +2648,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "치유량",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "공격력의 92.16%+577.78162",
-                                    "공격력의 99.072%+635.56781",
-                                    "공격력의 105.984%+698.16949",
-                                    "공격력의 115.2%+765.58673",
-                                    "공격력의 122.112%+837.81952",
-                                    "공격력의 129.024%+914.86774",
-                                    "공격력의 138.24%+996.73151",
-                                    "공격력의 147.456%+1083.41077",
-                                    "공격력의 156.672%+1174.90564",
-                                    "공격력의 165.888%+1271.21594",
-                                    "공격력의 175.104%+1372.3418",
-                                    "공격력의 184.32%+1478.28308",
-                                    "공격력의 195.84%+1589.04004",
-                                    "공격력의 207.36%+1704.61243",
-                                    "공격력의 218.88%+1825.0"
+                                    "92.16% ATK+577.78162",
+                                    "99.072% ATK+635.56781",
+                                    "105.984% ATK+698.16949",
+                                    "115.2% ATK+765.58673",
+                                    "122.112% ATK+837.81952",
+                                    "129.024% ATK+914.86774",
+                                    "138.24% ATK+996.73151",
+                                    "147.456% ATK+1083.41077",
+                                    "156.672% ATK+1174.90564",
+                                    "165.888% ATK+1271.21594",
+                                    "175.104% ATK+1372.3418",
+                                    "184.32% ATK+1478.28308",
+                                    "195.84% ATK+1589.04004",
+                                    "207.36% ATK+1704.61243",
+                                    "218.88% ATK+1825.0"
                                 ]
                             },
                             {
-                                "Desc": "지속 치유량",
+                                "Desc": "Continuous Healing",
                                 "ParamLevelList": [
-                                    "공격력의 43.008%+269.63141",
-                                    "공격력의 46.234%+296.59833",
-                                    "공격력의 49.459%+325.81244",
-                                    "공격력의 53.76%+357.2738",
-                                    "공격력의 56.986%+390.98242",
-                                    "공격력의 60.211%+426.93829",
-                                    "공격력의 64.512%+465.14139",
-                                    "공격력의 68.813%+505.59171",
-                                    "공격력의 73.114%+548.28931",
-                                    "공격력의 77.414%+593.23413",
-                                    "공격력의 81.715%+640.42615",
-                                    "공격력의 86.016%+689.86548",
-                                    "공격력의 91.392%+741.552",
-                                    "공격력의 96.768%+795.48578",
-                                    "공격력의 102.144%+851.66681"
+                                    "43.008% ATK+269.63141",
+                                    "46.234% ATK+296.59833",
+                                    "49.459% ATK+325.81244",
+                                    "53.76% ATK+357.2738",
+                                    "56.986% ATK+390.98242",
+                                    "60.211% ATK+426.93829",
+                                    "64.512% ATK+465.14139",
+                                    "68.813% ATK+505.59171",
+                                    "73.114% ATK+548.28931",
+                                    "77.414% ATK+593.23413",
+                                    "81.715% ATK+640.42615",
+                                    "86.016% ATK+689.86548",
+                                    "91.392% ATK+741.552",
+                                    "96.768% ATK+795.48578",
+                                    "102.144% ATK+851.66681"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초"
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -2752,56 +2752,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "상서로운 흰서리깃 기류",
-                        "Desc": "<color style='color:#FFD780;'>아침 학구름</color>의 한운 충격파로 명중한 적 1기당, 주변에 있는 파티 내 모든 캐릭터에게 캐릭터의 낙하 공격 치명타 확률이 4%/6%/8%/10% 증가하는 「바람깃」 효과를 1스택 생성한다. 최대 중첩수: 4스택, 지속 시간: 20초.<br>적에게 명중할 때마다 생성되는 「바람깃」의 지속 시간은 독립적으로 계산된다",
+                        "Name": "Galefeather Pursuit",
+                        "Desc": "Each opponent hit by Driftcloud Waves from <color style='color:#FFD780;'>White Clouds at Dawn</color> will grant all nearby party members 1 stack of Storm Pinion for 20s. Max 4 stacks. These will cause the characters' Plunging Attack CRIT Rate to increase by 4%/6%/8%/10% respectively.<br>Each Storm Pinion created by hitting an opponent has an independent duration.",
                         "Icon": "UI_Talent_S_Liuyun_05"
                     },
                     {
-                        "Name": "동굴 속 선인?",
-                        "Desc": "<color style='color:#FFD780;'>밤을 수놓는 대나무별</color>의 대나무별이 선력 추진 보유 시, 주변에 있는 현재 필드 위 캐릭터의 낙하 공격의 추락 충격으로 주는 피해가 증가한다. 증가량은 한운 공격력의 200%에 해당한다. 해당 방식으로 주변에 있는 현재 필드 위 캐릭터의 낙하 공격의 추락 충격으로 주는 피해가 최대 9000pt 증가한다.<br>한 번의 낙하 공격으로 주는 추락 충격 피해 중, 1기의 적에게만 해당 피해 증가 효과가 적용되며 각 캐릭터는 0.4초마다 최대 1회 발동할 수 있다",
+                        "Name": "Consider, the Adeptus in Her Realm",
+                        "Desc": "When the Starwicker created by <color style='color:#FFD780;'>Stars Gather at Dusk</color> has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 200% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 9,000.<br>Each Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.",
                         "Icon": "UI_Talent_S_Liuyun_06"
                     },
                     {
-                        "Name": "학의 자태",
-                        "Desc": "파티 내 자신의 캐릭터가 활강 시 이동 속도가 15% 증가한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
+                        "Name": "Crane Form",
+                        "Desc": "Increases gliding SPD for your own party members by 15%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_S_Liuyun_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "속세의 인연을 씻는 차풍",
-                        "Desc": "<color style='color:#FFD780;'>아침 학구름</color>의 사용 가능 횟수가 1회 증가한다",
+                        "Name": "Purifying Wind",
+                        "Desc": "<color style='color:#FFD780;'>White Clouds at Dawn</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Liuyun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "외딴곳에서 우는 학",
-                        "Desc": "<color style='color:#FFD780;'>아침 학구름</color>의 하늘다리 발동 후, 한운의 공격력이 20% 증가한다. 지속 시간: 15초.<br>또한 고유 특성 「동굴 속 선인?」의 효과가 증가한다: <color style='color:#FFD780;'>밤을 수놓는 대나무별</color>의 대나무별이 선력 추진 보유 시, 주변에 있는 현재 필드 위 캐릭터의 낙하 공격의 추락 충격으로 주는 피해가 증가한다. 증가량은 한운의 공격력의 400%에 해당한다. 해당 방식으로 주변에 있는 현재 필드 위 캐릭터의 낙하 공격으로 주는 추락 충격 피해가 최대 18000pt 증가한다.<br>한 번의 낙하 공격으로 주는 추락 충격 피해 중, 1기의 적에게만 해당 피해 증가 효과가 적용되며 각 캐릭터는 0.4초마다 최대 1회 발동할 수 있다.<br>해당 효과는 고유 특성 「동굴 속 선인?」을 해금해야 한다",
+                        "Name": "Aloof From the World",
+                        "Desc": "After using a Skyladder from <color style='color:#FFD780;'>White Clouds at Dawn</color>, Xianyun's ATK will be increased by 20% for 15s.<br>Additionally, the effects of the Passive Talent \"Consider, the Adeptus in Her Realm\" will be enhanced: When the Starwicker created by <color style='color:#FFD780;'>Stars Gather at Dusk</color> has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 400% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 18,000.<br>Each Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.<br>You must first unlock the Passive Talent \"Consider, the Adeptus in Her Realm.\"",
                         "Icon": "UI_Talent_S_Liuyun_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "별과 달의 조화",
-                        "Desc": "<color style='color:#FFD780;'>밤을 수놓는 대나무별</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Creations of Star and Moon",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stars Gather at Dusk</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liuyun_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "오묘한 기장쌀 요리",
-                        "Desc": "한 번의 <color style='color:#FFD780;'>아침 학구름</color>의 학구름 변신 기간 동안 하늘다리를 1/2/3번 발동한 후, 해당 기간 동안 한운 충격파가 적에게 명중 시, 주변에 있는 파티 내 모든 캐릭터의 HP를 회복시킨다. 회복량은 한운 공격력의 50%/80%/150%에 해당한다. 해당 효과는 5초마다 최대 1회 발동된다",
+                        "Name": "Mystery Millet Gourmet",
+                        "Desc": "After using Skyladder 1/2/3 times during one <color style='color:#FFD780;'>White Clouds at Dawn</color> Cloud Transmogrification state, when a Driftcloud Wave unleashed during that instance hits an opponent, it will heal all nearby party members for 50%/80%/150% of Xianyun's ATK. This effect can be triggered once every 5s.",
                         "Icon": "UI_Talent_S_Liuyun_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "꽃구름 누비기",
-                        "Desc": "<color style='color:#FFD780;'>아침 학구름</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Astride Rose-Colored Clouds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>White Clouds at Dawn</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liuyun_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "류운 선인!",
-                        "Desc": "한 번의 <color style='color:#FFD780;'>아침 학구름</color>의 학구름 변신 기간 동안 하늘다리를 1/2/3번 발동한 후, 해당 기간 동안 한운 충격파의 치명타 피해가 15%/35%/70% 증가한다.<br>한운이 <color style='color:#FFD780;'>밤을 수놓는 대나무별</color> 발동 후 16초 동안 아침 학구름은 재사용 대기시간에 진입하지 않는다. 해당 효과는 한운이 아침 학구름을 8회 발동한 후 사라진다",
+                        "Name": "They Call Her Cloud Retainer",
+                        "Desc": "After Xianyun uses 1/2/3 Skyladders within one Cloud Transmogrification caused by <color style='color:#FFD780;'>White Clouds at Dawn</color>, the CRIT DMG of a Driftcloud Wave created in this instance of Cloud Transmogrification will be increased by 15%/35%/70%.<br>Within 16s after Xianyun has used <color style='color:#FFD780;'>Stars Gather at Dusk</color>, White Clouds at Dawn will not enter CD. This effect will be canceled once she has used White Clouds at Dawn 8 times.",
                         "Icon": "UI_Talent_S_Liuyun_04"
                     }
                 ]

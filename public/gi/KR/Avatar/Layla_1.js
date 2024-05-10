@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 빛나는 궤도의 검",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 3번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Sword of the Radiant Path",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "51.217%",
                                     "55.386%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "48.483%",
                                     "52.43%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "72.974%",
                                     "78.913%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "47.73%+52.546%",
                                     "51.615%+56.823%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt",
-                                    "20.0pt"
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "근심 없는 밤",
-                        "Desc": "평안한 잠의 장막을 펼치고 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br>평안한 잠의 장막의 피해 흡수량은 레일라 HP 최대치의 영향을 받으며 <color style='color:#99FFFF;'>얼음 원소 피해</color>에 대해 250%의 흡수 효과가 있다. 장막을 펼칠 때, 잠깐 동안 레일라에게 <color style='color:#99FFFF;'>얼음 원소를 부착</color>한다.<br><br><color style='color:#FFD780;'>저녁별과 유성</color><br>평안한 잠의 장막이 지속되는 동안 1.5초마다 이에 부착된 저녁별 1개를 생성한다. 해당 장막의 보호를 받는 캐릭터가 원소전투 스킬을 발동하면 저녁별 2개를 생성한다. 해당 방식으로 저녁별을 0.3초마다 최대 1번 생성할 수 있으며, 동시에 최대 4개의 저녁별을 보유할 수 있다.<br>평안한 잠의 장막의 저녁별이 4개 모이고 주변에 적이 존재할 경우, 저녁별은 자동으로 적을 추적하는 유성으로 전환되어 순서대로 발사되며, 명중한 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>평안한 잠의 장막 지속 시간이 종료되거나 파괴될 시, 저녁별도 함께 사라진다. 만약 이미 유성으로 전환되어 발사가 시작된 경우, 해당 유성은 발사가 모두 끝날 때까지 존재한다.<br><br>한 무리의 유성이 전부 발사되기 전에는 새로운 저녁별을 생성할 수 없다.<br><br><i>「나와 그녀는 한 번도 만난 적 없는 신기한 장인처럼 같은 방석에 앉아 동일한 꿈의 꽃을 한 송이 수놓았다」</i>",
+                        "Name": "Nights of Formal Focus",
+                        "Desc": "Puts forth a shield known as the Curtain of Slumber, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br>The Curtain of Slumber's DMG Absorption is based on Layla's Max HP and absorbs <color style='color:#99FFFF;'>Cryo DMG</color> with 250% effectiveness. When the shield is deployed, Layla will have <color style='color:#99FFFF;'>Cryo</color> applied to her briefly.<br><br><color style='color:#FFD780;'>Night Stars and Shooting Stars</color><br>While the Curtain of Slumber is active, it will create 1 Night Star that will be attached to it every 1.5s. When a character protected by this shield uses an Elemental Skill, 2 Night Stars will be created. Night Stars can be created once every 0.3s in this way. A maximum of 4 Night Stars can be accumulated at any one time.<br>Once the Curtain of Slumber has accumulated 4 Night Stars and there are opponents nearby, these Night Stars will transform into homing Shooting Stars that will be fired off in sequence, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to any opponents hit.<br>If the Curtain of Slumber's duration ends or it is destroyed, the Night Stars will disappear. If they are already being fired off as Shooting Stars, these Shooting Stars will last until this wave of shots ends.<br><br>New Night Stars cannot be created until the previous wave of Shooting Stars has been fired completely.<br><br><i>\"She and I are like two master artisans who have never met, yet who sit at the same cushioned seat, embroidering the same dream-flower.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Layla_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "12.8%",
                                     "13.76%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "유성 피해",
+                                "Desc": "Shooting Star DMG",
                                 "ParamLevelList": [
                                     "14.72%",
                                     "15.824%",
@@ -211,136 +211,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "장막 기본 흡수량",
+                                "Desc": "Base Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 10.8%+1040.00696",
-                                    "HP 최대치의 11.61%+1144.02209",
-                                    "HP 최대치의 12.42%+1256.7052",
-                                    "HP 최대치의 13.5%+1378.05615",
-                                    "HP 최대치의 14.31%+1508.07507",
-                                    "HP 최대치의 15.12%+1646.76196",
-                                    "HP 최대치의 16.2%+1794.1167",
-                                    "HP 최대치의 17.28%+1950.1394",
-                                    "HP 최대치의 18.36%+2114.83008",
-                                    "HP 최대치의 19.44%+2288.18872",
-                                    "HP 최대치의 20.52%+2470.21509",
-                                    "HP 최대치의 21.6%+2660.90967",
-                                    "HP 최대치의 22.95%+2860.27197",
-                                    "HP 최대치의 24.3%+3068.30225",
-                                    "HP 최대치의 25.65%+3285.0"
+                                    "10.8% Max HP+1040.00696",
+                                    "11.61% Max HP+1144.02209",
+                                    "12.42% Max HP+1256.7052",
+                                    "13.5% Max HP+1378.05615",
+                                    "14.31% Max HP+1508.07507",
+                                    "15.12% Max HP+1646.76196",
+                                    "16.2% Max HP+1794.1167",
+                                    "17.28% Max HP+1950.1394",
+                                    "18.36% Max HP+2114.83008",
+                                    "19.44% Max HP+2288.18872",
+                                    "20.52% Max HP+2470.21509",
+                                    "21.6% Max HP+2660.90967",
+                                    "22.95% Max HP+2860.27197",
+                                    "24.3% Max HP+3068.30225",
+                                    "25.65% Max HP+3285.0"
                                 ]
                             },
                             {
-                                "Desc": "장막 지속 시간",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "별이 흐르는 요람의 꿈",
-                        "Desc": "잠에 빠지게 하는 꿈을 수놓는 천구를 발동하고 지속적으로 별빛탄을 발사해서 영역 안의 적을 공격하여 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>별빛탄이 적에게 명중 시, 근처에 있는 평안한 잠의 장막이 저녁별 1개를 생성한다. 각 평안한 잠의 장막은 해당 방식으로 0.5초마다 최대 1개의 저녁별을 획득한다.<br><br><i>「잠들어라, 잠들어라. 수많은 별의 궤적이 네 꿈에 있고, 수많은 운명이 몽롱한 네 눈 앞에 펼쳐지기를」</i>",
+                        "Name": "Dream of the Star-Stream Shaker",
+                        "Desc": "Unleashes a Celestial Dreamsphere that constantly fires Starlight Slugs at opponents within its AoE, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When a Starlight Slug hits, it will generate 1 Night Star for nearby Curtains of Slumber. Each Curtain of Slumber can gain 1 Night Star this way every 0.5s.<br><br><i>\"Sleep now, sleep now; and may many destinies be revealed before your slumbering eyes, within your star-paved dreams.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Layla_01",
                         "ParamDesc": [
                             {
-                                "Desc": "별빛탄 피해",
+                                "Desc": "Starlight Slug DMG",
                                 "ParamLevelList": [
-                                    "HP 최대치의 4.649%",
-                                    "HP 최대치의 4.997%",
-                                    "HP 최대치의 5.346%",
-                                    "HP 최대치의 5.811%",
-                                    "HP 최대치의 6.16%",
-                                    "HP 최대치의 6.508%",
-                                    "HP 최대치의 6.973%",
-                                    "HP 최대치의 7.438%",
-                                    "HP 최대치의 7.903%",
-                                    "HP 최대치의 8.368%",
-                                    "HP 최대치의 8.833%",
-                                    "HP 최대치의 9.298%",
-                                    "HP 최대치의 9.879%",
-                                    "HP 최대치의 10.46%",
-                                    "HP 최대치의 11.041%"
+                                    "4.649% Max HP",
+                                    "4.997% Max HP",
+                                    "5.346% Max HP",
+                                    "5.811% Max HP",
+                                    "6.16% Max HP",
+                                    "6.508% Max HP",
+                                    "6.973% Max HP",
+                                    "7.438% Max HP",
+                                    "7.903% Max HP",
+                                    "8.368% Max HP",
+                                    "8.833% Max HP",
+                                    "9.298% Max HP",
+                                    "9.879% Max HP",
+                                    "10.46% Max HP",
+                                    "11.041% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "홀연히 나타난 빛",
-                        "Desc": "<color style='color:#FFD780;'>평안한 잠의 장막</color>이 존재하는 동안, 하나의 저녁별을 획득할 때마다, 깊은 잠 효과를 발동한다.<br> · 평안한 잠의 장막이 보호하는 캐릭터의 보호막 강화 효과가 6% 증가한다.<br> · 해당 효과는 최대 4회 중첩되며 평안한 잠의 장막이 사라질 때까지 지속된다",
+                        "Name": "Like Nascent Light",
+                        "Desc": "While the <color style='color:#FFD780;'>Curtain of Slumber</color> is active, the Deep Sleep effect will activate each time the Curtain gains 1 Night Star:<br> · The Shield Strength of a character under the effect of the Curtain of Slumber increases by 6%.<br> · This effect can have a maximum of 4 stacks and persists until the Curtain of Slumber disappears.",
                         "Icon": "UI_Talent_S_Layla_05"
                     },
                     {
-                        "Name": "수면 방해 금지",
-                        "Desc": "<color style='color:#FFD780;'>근심 없는 밤</color>이 발사한 유성이 주는 피해가 레일라 HP 최대치의 1.5%만큼 증가한다",
+                        "Name": "Sweet Slumber Undisturbed",
+                        "Desc": "The DMG dealt by the Shooting Stars fired by <color style='color:#FFD780;'>Nights of Formal Focus</color> is increased by 1.5% of Layla's Max HP.",
                         "Icon": "UI_Talent_S_Layla_06"
                     },
                     {
-                        "Name": "겹겹이 드리운 몽조",
-                        "Desc": "캐릭터 특성 소재 합성 시 10%의 확률로 생산량의 2배를 획득한다",
+                        "Name": "Shadowy Dream-Signs",
+                        "Desc": "When Layla crafts Character Talent Materials, she has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Eula_Combine"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "단잠을 위한 울타리",
-                        "Desc": "<color style='color:#FFD780;'>근심 없는 밤</color>의 평안한 잠의 장막의 피해 흡수량이 20% 증가한다.<br>근심 없는 밤을 발동할 경우, 평안한 잠의 장막의 보호를 받지 않는 근처 파티 내 모든 캐릭터에게, 평안한 잠의 장막의 피해 흡수량의 35%에 해당하는 보호막을 생성한다. 해당 보호막은 12초간 지속되고, <color style='color:#99FFFF;'>얼음 원소 피해</color>에 대해 250%의 흡수 효과가 있다",
+                        "Name": "Fortress of Fantasy",
+                        "Desc": "The Shield Absorption of the Curtain of Slumber generated by <color style='color:#FFD780;'>Nights of Formal Focus</color> is increased by 20%.<br>Additionally, when unleashing Nights of Formal Focus, she will generate a shield for any nearby party members who are not being protected by a Curtain of Slumber. This shield will have 35% of the absorption of a Curtain of Slumber, will last for 12s, and will absorb <color style='color:#99FFFF;'>Cryo DMG</color> with 250% effectiveness.",
                         "Icon": "UI_Talent_S_Layla_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "소식과 함께 돌아오는 빛",
-                        "Desc": "<color style='color:#FFD780;'>근심 없는 밤</color>이 발사한 유성이 적에게 명중 시, 레일라가 에너지를 1pt 회복한다. 해당 방식을 통해 레일라는 유성 1개당 원소 에너지를 최대 1회 회복할 수 있다",
+                        "Name": "Light's Remit",
+                        "Desc": "When Shooting Stars from <color style='color:#FFD780;'>Nights of Formal Focus</color> strike opponents, they will each restore 1 Energy to Layla. Each Shooting Star can restore Energy to her in this manner once.",
                         "Icon": "UI_Talent_S_Layla_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "긴 밤의 비밀",
-                        "Desc": "<color style='color:#FFD780;'>근심 없는 밤</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Secrets of the Night",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nights of Formal Focus</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Layla_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "빛나는 별의 소명",
-                        "Desc": "<color style='color:#FFD780;'>근심 없는 밤</color>이 한 무리 유성을 발사할 경우, 근처에 있는 파티 내 모든 캐릭터에게 「샛별」 효과를 부여해 일반 공격과 강공격이 주는 피해를 레일라 HP 최대치의 5%만큼 증가시킨다.<br>「샛별」 효과는 최대 3초간 지속되며 일반 공격 또는 강공격 피해를 입힌 후 0.05초 뒤에 사라진다",
+                        "Name": "Starry Illumination",
+                        "Desc": "When <color style='color:#FFD780;'>Nights of Formal Focus</color> starts to fire off Shooting Stars, it will grant all nearby party members the Dawn Star effect, causing their Normal and Charged Attack DMG to increase based on 5% of Layla's Max HP.<br>Dawn Star can last up to 3s and will be removed 0.05s after dealing Normal or Charged Attack DMG.",
                         "Icon": "UI_Talent_S_Layla_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "의식의 물줄기",
-                        "Desc": "<color style='color:#FFD780;'>별이 흐르는 요람의 꿈</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Stream of Consciousness",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dream of the Star-Stream Shaker</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Layla_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "반짝이는 영혼의 불",
-                        "Desc": "<color style='color:#FFD780;'>근심 없는 밤</color>의 유성이 주는 피해가 40% 증가하고, <color style='color:#FFD780;'>별이 흐르는 요람의 꿈</color>의 별빛탄이 주는 피해가 40% 증가한다.<br>근심 없는 밤이 저녁별을 생성하는 시간 간격이 20% 감소한다",
+                        "Name": "Radiant Soulfire",
+                        "Desc": "Shooting Stars from <color style='color:#FFD780;'>Nights of Formal Focus</color> deal 40% increased DMG, and Starlight Slugs from <color style='color:#FFD780;'>Dream of the Star-Stream Shaker</color> deal 40% increased DMG.<br>Additionally, the interval between the creation of Night Stars via Nights of Formal Focus is decreased by 20%.",
                         "Icon": "UI_Talent_S_Layla_04"
                     }
                 ]

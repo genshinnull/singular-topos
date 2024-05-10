@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 拂雲出手",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Cloud-Grazing Strike",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.506%",
                                     "43.803%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "40.248%",
                                     "43.524%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "22.962%+27.52%",
                                     "24.831%+29.76%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "23.994%+28.81%",
                                     "25.947%+31.155%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "67.338%",
                                     "72.819%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,123 +204,123 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "旋雲開相",
-                        "Desc": "雲先生が武道劇で披露する殺陣は、実戦でも通用する。<br><br><color style='color:#FFD780;'>一回押し</color><br>雲をも切り裂く勢いで槍を回転させ、<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>旋雲開相の構えで力を溜め、シールドを作り出す。シールドのダメージ吸収量は雲菫のHP上限によって決まり、全元素ダメージおよび物理ダメージに対して150%の吸収効果を持つ。シールドは元素スキル発動完了まで継続する。<br>元素スキルボタンを離す、または継続時間の終了時やシールドが破壊された時、蓄積された力を長槍から解き放ち、<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>チャージ時間によって、発動時の状態は2段階に分かれる。<br><br><i>舞台上で見せる輝かしい一瞬は、その裏で努力を十年積み重ねてきた結晶である。</i>",
+                        "Name": "Opening Flourish",
+                        "Desc": "Ms. Yun may just be acting out fights on stage, but her skills with the spear are real enough to defend against her foes.<br><br><color style='color:#FFD780;'>Press</color><br>Flourishes her polearm in a cloud-grasping stance, dealing <color style='color:#FFE699;'>Geo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Takes up the Opening Flourish stance and charges up, forming a shield. DMG Absorption is based on Yun Jin's Max HP and has 150% effectiveness against all Elemental DMG and Physical DMG. The shield lasts until she finishes unleashing her Elemental Skill.<br>When the skill is released, when its duration ends, or when the shield breaks, Yun Jin will unleash the charged energy as an attack, dealing <color style='color:#FFE699;'>Geo DMG</color>.<br>Based on the time spent charging, it will either unleash an attack at Charge Level 1 or Level 2.<br><br><i>One glorious moment on-stage, a decade of preparation behind it.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yunjin_01",
                         "ParamDesc": [
                             {
-                                "Desc": "一回押しダメージ",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
-                                    "149.12%防御力",
-                                    "160.304%防御力",
-                                    "171.488%防御力",
-                                    "186.4%防御力",
-                                    "197.584%防御力",
-                                    "208.768%防御力",
-                                    "223.68%防御力",
-                                    "238.592%防御力",
-                                    "253.504%防御力",
-                                    "268.416%防御力",
-                                    "283.328%防御力",
-                                    "298.24%防御力",
-                                    "316.88%防御力",
-                                    "335.52%防御力",
-                                    "354.16%防御力"
+                                    "149.12% DEF",
+                                    "160.304% DEF",
+                                    "171.488% DEF",
+                                    "186.4% DEF",
+                                    "197.584% DEF",
+                                    "208.768% DEF",
+                                    "223.68% DEF",
+                                    "238.592% DEF",
+                                    "253.504% DEF",
+                                    "268.416% DEF",
+                                    "283.328% DEF",
+                                    "298.24% DEF",
+                                    "316.88% DEF",
+                                    "335.52% DEF",
+                                    "354.16% DEF"
                                 ]
                             },
                             {
-                                "Desc": "1段チャージダメージ",
+                                "Desc": "Charge Level 1 DMG",
                                 "ParamLevelList": [
-                                    "260.96%防御力",
-                                    "280.532%防御力",
-                                    "300.104%防御力",
-                                    "326.2%防御力",
-                                    "345.772%防御力",
-                                    "365.344%防御力",
-                                    "391.44%防御力",
-                                    "417.536%防御力",
-                                    "443.632%防御力",
-                                    "469.728%防御力",
-                                    "495.824%防御力",
-                                    "521.92%防御力",
-                                    "554.54%防御力",
-                                    "587.16%防御力",
-                                    "619.78%防御力"
+                                    "260.96% DEF",
+                                    "280.532% DEF",
+                                    "300.104% DEF",
+                                    "326.2% DEF",
+                                    "345.772% DEF",
+                                    "365.344% DEF",
+                                    "391.44% DEF",
+                                    "417.536% DEF",
+                                    "443.632% DEF",
+                                    "469.728% DEF",
+                                    "495.824% DEF",
+                                    "521.92% DEF",
+                                    "554.54% DEF",
+                                    "587.16% DEF",
+                                    "619.78% DEF"
                                 ]
                             },
                             {
-                                "Desc": "2段チャージダメージ",
+                                "Desc": "Charge Level 2 DMG",
                                 "ParamLevelList": [
-                                    "372.8%防御力",
-                                    "400.76%防御力",
-                                    "428.72%防御力",
-                                    "466.0%防御力",
-                                    "493.96%防御力",
-                                    "521.92%防御力",
-                                    "559.2%防御力",
-                                    "596.48%防御力",
-                                    "633.76%防御力",
-                                    "671.04%防御力",
-                                    "708.32%防御力",
-                                    "745.6%防御力",
-                                    "792.2%防御力",
-                                    "838.8%防御力",
-                                    "885.4%防御力"
+                                    "372.8% DEF",
+                                    "400.76% DEF",
+                                    "428.72% DEF",
+                                    "466.0% DEF",
+                                    "493.96% DEF",
+                                    "521.92% DEF",
+                                    "559.2% DEF",
+                                    "596.48% DEF",
+                                    "633.76% DEF",
+                                    "671.04% DEF",
+                                    "708.32% DEF",
+                                    "745.6% DEF",
+                                    "792.2% DEF",
+                                    "838.8% DEF",
+                                    "885.4% DEF"
                                 ]
                             },
                             {
-                                "Desc": "シールド吸収量",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "12.0%HP上限+1155.43225",
-                                    "12.9%HP上限+1270.99158",
-                                    "13.8%HP上限+1396.18079",
-                                    "15.0%HP上限+1531.0",
-                                    "15.9%HP上限+1675.4491",
-                                    "16.8%HP上限+1829.5282",
-                                    "18.0%HP上限+1993.23718",
-                                    "19.2%HP上限+2166.57617",
-                                    "20.4%HP上限+2349.54492",
-                                    "21.6%HP上限+2542.1438",
-                                    "22.8%HP上限+2744.37256",
-                                    "24.0%HP上限+2956.2312",
-                                    "25.5%HP上限+3177.71997",
-                                    "27.0%HP上限+3408.83838",
-                                    "28.5%HP上限+3649.58691"
+                                    "12.0% Max HP+1155.43225",
+                                    "12.9% Max HP+1270.99158",
+                                    "13.8% Max HP+1396.18079",
+                                    "15.0% Max HP+1531.0",
+                                    "15.9% Max HP+1675.4491",
+                                    "16.8% Max HP+1829.5282",
+                                    "18.0% Max HP+1993.23718",
+                                    "19.2% Max HP+2166.57617",
+                                    "20.4% Max HP+2349.54492",
+                                    "21.6% Max HP+2542.1438",
+                                    "22.8% Max HP+2744.37256",
+                                    "24.0% Max HP+2956.2312",
+                                    "25.5% Max HP+3177.71997",
+                                    "27.0% Max HP+3408.83838",
+                                    "28.5% Max HP+3649.58691"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒"
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "破嶂の旌儀",
-                        "Desc": "<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与え、周囲のチーム全員に「飛雲旗陣」効果を与える。<br><br><color style='color:#FFD780;'>飛雲旗陣</color><br>敵に通常攻撃ダメージを与える時、雲菫自身の防御力を基準にダメージがアップする。<br><br>「飛雲旗陣」効果は継続時間の終了、または規定回数の発動後に消失する。<br>一回の通常攻撃が複数の敵に命中した場合は、その敵の数に応じて発動回数が消費される。「飛雲旗陣」の発動回数は、付与されたキャラクターごとに計算される。<br><br><i>「轟々と鳴る鼓の中、刀槍矛戟と空を舞う影が現れる。麗しき女性がその幕で演ずるは掌旗大将。」</i><br><i>「紅絨毯の上で楽器が一斉に鳴り響く。妖魔を鎮める彼女の姿を、とくとご覧あれ。」</i>",
+                        "Name": "Cliffbreaker's Banner",
+                        "Desc": "Deals <color style='color:#FFE699;'>AoE Geo DMG</color> and grants all nearby party members a Flying Cloud Flag Formation.<br><br><color style='color:#FFD780;'>Flying Cloud Flag Formation</color><br>When Normal Attack DMG is dealt to opponents, Bonus DMG will be dealt based on Yun Jin's current DEF.<br><br>The effects of this skill will be cleared after a set duration or after being triggered a specific number of times.<br>When one Normal Attack hits multiple opponents, the effect is triggered multiple times according to the number of opponents hit. The number of times that the effect is triggered is counted independently for each member of the party with Flying Cloud Flag Formation.<br><br><i>As the drums resound, as swords and halberds weave and clash, the doyenne is transformed into a mighty general.</i><br><i>As the instruments on stage strum in unison, lo, see how she vanquishes these demons!</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Yunjin_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "244.0%",
                                     "262.3%",
@@ -340,87 +340,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ダメージアップ",
+                                "Desc": "DMG Increase",
                                 "ParamLevelList": [
-                                    "32.16%防御力",
-                                    "34.572%防御力",
-                                    "36.984%防御力",
-                                    "40.2%防御力",
-                                    "42.612%防御力",
-                                    "45.024%防御力",
-                                    "48.24%防御力",
-                                    "51.456%防御力",
-                                    "54.672%防御力",
-                                    "57.888%防御力",
-                                    "61.104%防御力",
-                                    "64.32%防御力",
-                                    "68.34%防御力",
-                                    "72.36%防御力",
-                                    "76.38%防御力"
+                                    "32.16% DEF",
+                                    "34.572% DEF",
+                                    "36.984% DEF",
+                                    "40.2% DEF",
+                                    "42.612% DEF",
+                                    "45.024% DEF",
+                                    "48.24% DEF",
+                                    "51.456% DEF",
+                                    "54.672% DEF",
+                                    "57.888% DEF",
+                                    "61.104% DEF",
+                                    "64.32% DEF",
+                                    "68.34% DEF",
+                                    "72.36% DEF",
+                                    "76.38% DEF"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "発動回数",
+                                "Desc": "Trigger Quota",
                                 "ParamLevelList": [
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回",
-                                    "30.0回"
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0",
+                                    "30.0"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "自我堅守",
-                        "Desc": "攻撃された瞬間に発動する<color style='color:#FFD780;'>旋雲開相</color>は、長押しの2段チャージ状態になる。",
+                        "Name": "True to Oneself",
+                        "Desc": "Using <color style='color:#FFD780;'>Opening Flourish</color> at the precise moment when Yun Jin is attacked will unleash its Level 2 Charged (Hold) form.",
                         "Icon": "UI_Talent_S_Yunjin_05"
                     },
                     {
-                        "Name": "独立嶄然",
-                        "Desc": "チーム内キャラクターの元素タイプが1/2/3/4種類の時、<color style='color:#FFD780;'>「飛雲旗陣」</color>による通常攻撃ダメージアップ効果は、さらに雲菫の防御力2.5%/5%/7.5%/11.5%分上乗せされる。",
+                        "Name": "Breaking Conventions",
+                        "Desc": "The Normal Attack DMG Bonus granted by <color style='color:#FFD780;'>Flying Cloud Flag Formation</color> is further increased by 2.5%/5%/7.5%/11.5% of Yun Jin's DEF when the party contains characters of 1/2/3/4 Elemental Types, respectively.",
                         "Icon": "UI_Talent_S_Yunjin_06"
                     },
                     {
-                        "Name": "清食養性",
-                        "Desc": "冒険系料理を完璧調理した時、12%の確率で料理を2倍獲得する。",
+                        "Name": "Light Nourishment",
+                        "Desc": "When Perfect Cooking is achieved on Food with Adventure-related effects, there is a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_S_Yunjin_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "飛身趟馬",
-                        "Desc": "<color style='color:#FFD780;'>旋雲開相</color>のクールタイム-18%。",
+                        "Name": "Thespian Gallop",
+                        "Desc": "<color style='color:#FFD780;'>Opening Flourish's</color> CD is decreased by 18%.",
                         "Icon": "UI_Talent_S_Yunjin_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "諸般切末",
-                        "Desc": "<color style='color:#FFD780;'>破嶂の旌儀</color>発動後、周囲チーム全員の通常攻撃ダメージ+15%、継続時間12秒。",
+                        "Name": "Myriad Mise-En-Scène",
+                        "Desc": "After <color style='color:#FFD780;'>Cliffbreaker's Banner</color> is unleashed, all nearby party members' Normal Attack DMG is increased by 15% for 12s.",
                         "Icon": "UI_Talent_S_Yunjin_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "牙纛探海",
-                        "Desc": "<color style='color:#FFD780;'>破嶂の旌儀</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Seafaring General",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Cliffbreaker's Banner</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yunjin_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "昇堂吊雲",
-                        "Desc": "雲菫が結晶反応を起こすと防御力+20%、継続時間12秒。",
+                        "Name": "Flower and a Fighter",
+                        "Desc": "When Yun Jin triggers the Crystallize Reaction, her DEF is increased by 20% for 12s.",
                         "Icon": "UI_Talent_S_Yunjin_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "翹楚名坤",
-                        "Desc": "<color style='color:#FFD780;'>旋雲開相</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Famed Throughout the Land",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Opening Flourish</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yunjin_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "荘諧併持",
-                        "Desc": "<color style='color:#FFD780;'>「飛雲旗陣」</color>状態のキャラクターの通常攻撃の攻撃速度+12%。",
+                        "Name": "Decorous Harmony",
+                        "Desc": "Characters under the effects of the <color style='color:#FFD780;'>Flying Cloud Flag Formation</color> have their Normal ATK SPD increased by 12%.",
                         "Icon": "UI_Talent_S_Yunjin_04"
                     }
                 ]

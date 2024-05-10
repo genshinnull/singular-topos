@@ -33,21 +33,21 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {

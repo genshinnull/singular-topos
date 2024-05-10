@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "과부하, 초전도, 감전, 활성, 촉진, 만개 혹은 번개 원소 확산 반응 발동 후 12초 동안 공격력이 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가한다"
+                    " "
                 ]
             }
         }

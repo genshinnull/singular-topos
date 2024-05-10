@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Базовая эссенция ветра",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов эссенцией ветра, наносящих <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#80FFD7;'>Анемо урон по площади</color>, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию ветра, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.",
+                        "Name": "Normal Attack: Wind Spirit Creation",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks using Wind Spirits, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the power of her Wind Spirits, Sucrose plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "33.464%",
                                     "35.974%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "30.616%",
                                     "32.912%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "38.448%",
                                     "41.332%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "47.918%",
                                     "51.511%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "120.16%",
                                     "129.172%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Эксперимент №6308",
-                        "Desc": "Создаёт маленького Воздушного духа, который притягивает к себе врагов и предметы, а затем подбрасывает врагов поблизости и наносит им <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><i>Немного неловко говорить об этом, но хоть элементальные формы жизни, рождённые в результате этого эксперимента, и рассеиваются очень быстро, они невероятно полезны в приключениях. Даже неудачные эксперименты могут иметь практическое применение.</i>",
+                        "Name": "Astable Anemohypostasis Creation - 6308",
+                        "Desc": "Creates a small Wind Spirit that pulls opponents and objects towards its location, launches opponents within its AoE, and deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><i>This is a little embarrassing, but though the elemental lifeforms birthed through this procedure dissipate very rapidly, they are incredibly useful when adventuring. Even failed experiments can have practical applications.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sucrose_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "211.2%",
                                     "227.04%",
@@ -211,36 +211,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Запретно! Изомер 75 / Тип II",
-                        "Desc": "Сахароза бросает колбу с нестабильным реагентом, который создаёт большого Воздушного духа.<br>Он непрерывно притягивает предметы и врагов поблизости, подбрасывает врагов в воздух, нанося им <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Поглощение стихии:</color><br>При контакте с элементами <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> или <color style='color:#FFACFF;'>Электро</color> большой Воздушный дух наносит дополнительный урон этим элементом.<br>За каждое использование навык может поглотить только один элемент.<br><br><i>Сахароза давала имена каждому из своих нестабильных Анемо Гипостазисов, но их семейное древо выросло намного крупнее 893-х Баронов Зайчиков.</i>",
+                        "Name": "Forbidden Creation - Isomer 75 / Type II",
+                        "Desc": "Sucrose hurls an unstable concoction that creates a Large Wind Spirit.<br>While it persists, the Large Wind Spirit will continuously pull in surrounding opponents and objects, launch nearby opponents, and deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If the Wind Spirit comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> energy, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>Sucrose used to give names to her volatile Anemo Hypostases, but their line of heirs quickly grew to surpass Baron Bunny the 893rd.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sucrose_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Периодический урон",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "148.0%",
                                     "159.1%",
@@ -260,7 +260,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Доп. элементальный урон",
+                                "Desc": "Additional Elemental DMG",
                                 "ParamLevelList": [
                                     "44.0%",
                                     "47.3%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Замещение катализатора",
-                        "Desc": "Вызванная Сахарозой реакция Рассеивание увеличивает мастерство соответствующего элемента остальных членов отряда (но не у Сахарозы) на 50 ед. в течение 8 сек.",
+                        "Name": "Catalyst Conversion",
+                        "Desc": "When Sucrose triggers a Swirl reaction, all characters in the party with the matching element (excluding Sucrose) have their Elemental Mastery increased by 50 for 8s.",
                         "Icon": "UI_Talent_S_Sucrose_05"
                     },
                     {
-                        "Name": "Сообразительный ветерок",
-                        "Desc": "При попадании навыками <color style='color:#FFD780;'>«Эксперимент №6308»</color> или <color style='color:#FFD780;'>«Запретно! Изомер 75 / Тип II»</color> увеличивает мастерство стихий остальных членов отряда (но не у Сахарозы) на 20% от мастерства стихий Сахарозы в течение 8 сек.",
+                        "Name": "Mollis Favonius",
+                        "Desc": "When <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> or <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> hits an opponent, increases all party members' (excluding Sucrose) Elemental Mastery by an amount equal to 20% of Sucrose's Elemental Mastery for 8s.",
                         "Icon": "UI_Talent_S_Sucrose_06"
                     },
                     {
-                        "Name": "Нестабильное изобретение",
-                        "Desc": "При создании материалов улучшения персонажей и оружия имеет 10% шанс создать дополнительный предмет.",
+                        "Name": "Astable Invention",
+                        "Desc": "When Sucrose crafts Character and Weapon Enhancement Materials, she has a 10% chance to obtain double the product.",
                         "Icon": "UI_Talent_Combine_Material"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Кластерное вакуумное поле",
-                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Эксперимент №6308</color> на 1.",
+                        "Name": "Clustered Vacuum Field",
+                        "Desc": "<color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Sucrose_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Бет: Свободная форма",
-                        "Desc": "Увеличивает длительность навыка <color style='color:#FFD780;'>Запретно! Изомер 75 / Тип II</color> на 2 сек.",
+                        "Name": "Beth: Unbound Form",
+                        "Desc": "The duration of <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> is increased by 2s.",
                         "Icon": "UI_Talent_S_Sucrose_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Безупречный алхимик",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Эксперимент №6308</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Flawless Alchemistress",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sucrose_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Мания алхимии",
-                        "Desc": "Сахароза уменьшает время отката навыка <color style='color:#FFD780;'>Эксперимент №6308</color> на 1-7 сек. за каждые 7 попаданий обычной или заряженной атакой по противникам.<br>Одно попадание может засчитываться каждые 0,1 сек.",
+                        "Name": "Alchemania",
+                        "Desc": "Sucrose will reduce the CD of <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> by 1-7s for every 7 Normal or Charged Attack hits she scores against opponents.<br>One hit may be counted every 0.1s.",
                         "Icon": "UI_Talent_S_Sucrose_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Внимание: обычная колба",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Запретно! Изомер 75 / Тип II</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Caution: Standard Flask",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sucrose_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Энтропия хаоса",
-                        "Desc": "Если навык <color style='color:#FFD780;'>Запретно! Изомер 75 / Тип II</color> активировал поглощение стихий, все члены отряда получают 20% бонус урона соответствующего элемента на время действия навыка.",
+                        "Name": "Chaotic Entropy",
+                        "Desc": "If <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> triggers an Elemental Absorption, all party members gain a 20% Elemental DMG Bonus for the corresponding absorbed element during its duration.",
                         "Icon": "UI_Talent_S_Sucrose_04"
                     }
                 ]

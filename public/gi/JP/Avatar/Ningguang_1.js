@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 千金擲",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>宝石を発射し、<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>命中した時、凝光に星璇を一枚付与する。<br><br><color style='color:#FFD780;'>重撃</color><br>スタミナを消費して巨大な宝石を発射し、<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>凝光に星璇がついている状態下で重撃を行うと、全ての星璇を一斉に発射し、さらにダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から晶岩の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。",
+                        "Name": "Normal Attack: Sparkling Scatter",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Shoots gems that deal <color style='color:#FFE699;'>Geo DMG</color>.<br>Upon hit, this grants Ningguang 1 Star Jade.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of stamina to fire off a giant gem that deals <color style='color:#FFE699;'>Geo DMG</color>.<br>If Ningguang has any Star Jades, unleashing a Charged Attack will cause the Star Jades to be fired at the enemy as well, dealing additional DMG.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Geo, Ningguang plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FFE699;'>AoE Geo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "通常攻撃ダメージ",
+                                "Desc": "Normal Attack DMG",
                                 "ParamLevelList": [
                                     "28.0%",
                                     "30.1%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "174.08%",
                                     "187.136%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "星璇ダメージ",
+                                "Desc": "DMG per Star Jade",
                                 "ParamLevelList": [
-                                    "1つにつき49.6%",
-                                    "1つにつき53.32%",
-                                    "1つにつき57.04%",
-                                    "1つにつき62.0%",
-                                    "1つにつき65.72%",
-                                    "1つにつき69.44%",
-                                    "1つにつき74.4%",
-                                    "1つにつき79.36%",
-                                    "1つにつき84.32%",
-                                    "1つにつき89.28%",
-                                    "1つにつき94.438%",
-                                    "1つにつき101.184%",
-                                    "1つにつき107.93%",
-                                    "1つにつき114.675%",
-                                    "1つにつき121.421%"
+                                    "49.6%",
+                                    "53.32%",
+                                    "57.04%",
+                                    "62.0%",
+                                    "65.72%",
+                                    "69.44%",
+                                    "74.4%",
+                                    "79.36%",
+                                    "84.32%",
+                                    "89.28%",
+                                    "94.438%",
+                                    "101.184%",
+                                    "107.93%",
+                                    "114.675%",
+                                    "121.421%"
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -144,14 +144,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "璇璣屏",
-                        "Desc": "黄金、黒曜岩、強者の余裕で璇璣屏を作り、<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>璇璣屏</color><br> · 敵の投擲攻撃を防御する。<br> · 耐久度は凝光のHP上限によって決まる。<br><br>璇璣屏は<color style='color:#FFE699;'>岩元素創造物</color>と見なされ、一部の攻撃を防ぐことができるが、璇璣屏に登ることはできない。同時に最大1つまで存在可能。<br><br><i>星羅棋布、璇璣合屏。</i>",
+                        "Name": "Jade Screen",
+                        "Desc": "Ningguang creates a Jade Screen out of gold, obsidian, and her great opulence, dealing <color style='color:#FFE699;'>AoE Geo DMG</color>.<br><br><color style='color:#FFD780;'>Jade Screen</color><br> · Blocks opponents' projectiles.<br> · Endurance scales based on Ningguang's Max HP.<br><br>Jade Screen is considered a <color style='color:#FFE699;'>Geo Construct</color> and can be used to block certain attacks, but cannot be climbed. Only one Jade Screen may exist at any one time.<br><br><i>The canvas of stars is written upon this jade screen.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Ningguang_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP継承",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "50.1%",
                                     "53.1%",
@@ -171,7 +171,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "230.4%",
                                     "247.68%",
@@ -191,76 +191,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "天権崩玉",
-                        "Desc": "自身の周りに宝石を凝聚させ、それらを一気に放つ。自動索敵する宝石は周りの敵を攻撃し、大量の<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>周りに璇璣屏が存在する時に天権崩玉を発動すると、璇璣屏から追加で宝石が放たれ、敵を攻撃する。<br><br><i>星が散り、敵を滅ぼす。</i>",
+                        "Name": "Starshatter",
+                        "Desc": "Gathering a great number of gems, Ningguang scatters them all at once, sending homing projectiles at her opponents that deal massive <color style='color:#FFE699;'>Geo DMG</color>.<br>If Starshatter is cast when a Jade Screen is nearby, the Jade Screen will fire additional gem projectiles at the same time.<br><br><i>Stars shatter. Silence falls.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ningguang_01",
                         "ParamDesc": [
                             {
-                                "Desc": "宝石ダメージ",
+                                "Desc": "DMG Per Gem",
                                 "ParamLevelList": [
-                                    "1つにつき86.96%",
-                                    "1つにつき93.482%",
-                                    "1つにつき100.0%",
-                                    "1つにつき108.7%",
-                                    "1つにつき115.222%",
-                                    "1つにつき121.744%",
-                                    "1つにつき130.44%",
-                                    "1つにつき139.136%",
-                                    "1つにつき147.832%",
-                                    "1つにつき156.528%",
-                                    "1つにつき165.224%",
-                                    "1つにつき173.92%",
-                                    "1つにつき184.79%",
-                                    "1つにつき195.66%",
-                                    "1つにつき206.53%"
+                                    "86.96%",
+                                    "93.482%",
+                                    "100.0%",
+                                    "108.7%",
+                                    "115.222%",
+                                    "121.744%",
+                                    "130.44%",
+                                    "139.136%",
+                                    "147.832%",
+                                    "156.528%",
+                                    "165.224%",
+                                    "173.92%",
+                                    "184.79%",
+                                    "195.66%",
+                                    "206.53%"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -284,56 +284,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "物換星移",
-                        "Desc": "星璇がついている間、凝光の重撃はスタミナを消費しない。",
+                        "Name": "Backup Plan",
+                        "Desc": "When Ningguang is in possession of Star Jades, her Charged Attack does not consume Stamina.",
                         "Icon": "UI_Talent_S_Ningguang_02"
                     },
                     {
-                        "Name": "備えあれば憂いなし",
-                        "Desc": "<color style='color:#FFD780;'>璇璣屏</color>を突き抜けたキャラクターの<color style='color:#FFE699;'>岩元素ダメージ</color>+12%、継続時間10秒。",
+                        "Name": "Strategic Reserve",
+                        "Desc": "A character that passes through the <color style='color:#FFD780;'>Jade Screen</color> will gain a 12% <color style='color:#FFE699;'>Geo DMG Bonus</color> for 10s.",
                         "Icon": "UI_Talent_S_Ningguang_06"
                     },
                     {
-                        "Name": "奇石宝物録",
-                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>鍛造に使われる鉱石の鉱脈</color>の位置を表示する。",
+                        "Name": "Trove of Marvelous Treasures",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>ore veins used in forging</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Ore"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "散る星の破片",
-                        "Desc": "通常攻撃が命中すると範囲ダメージを与える。",
+                        "Name": "Piercing Fragments",
+                        "Desc": "When a Normal Attack hits, it deals AoE DMG.",
                         "Icon": "UI_Talent_S_Ningguang_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "璇璣、崑崙を鎮める",
-                        "Desc": "<color style='color:#FFD780;'>璇璣屏</color>が破裂した時、クールタイムがリセットする。<br>6秒毎に1回のみ発動可能。",
+                        "Name": "Shock Effect",
+                        "Desc": "When <color style='color:#FFD780;'>Jade Screen</color> is shattered, its CD will reset.<br>Can occur once every 6s.",
                         "Icon": "UI_Talent_S_Ningguang_05"
                     },
                     {
                         "Level": 3,
-                        "Name": "森羅星列の囲い",
-                        "Desc": "<color style='color:#FFD780;'>天権崩玉</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Majesty Be the Array of Stars",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starshatter</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ningguang_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "神機妙道の陣組み",
-                        "Desc": "<color style='color:#FFD780;'>璇璣屏</color>付近のキャラクターの全元素耐性+10%。",
+                        "Name": "Exquisite be the Jade, Outshining All Beneath",
+                        "Desc": "<color style='color:#FFD780;'>Jade Screen</color> increases nearby characters' Elemental RES by 10%.",
                         "Icon": "UI_Talent_S_Ningguang_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "瓊屏と千扇の守り",
-                        "Desc": "<color style='color:#FFD780;'>璇璣屏</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Invincible Be the Jade Screen",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Jade Screen</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ningguang_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "燦々たる七星",
-                        "Desc": "<color style='color:#FFD780;'>天権崩玉</color>を放つ時、凝光に七枚の星璇を生成する。",
+                        "Name": "Grandeur Be the Seven Stars",
+                        "Desc": "When <color style='color:#FFD780;'>Starshatter</color> is used, Ningguang gains 7 Star Jades.",
                         "Icon": "UI_Talent_S_Ningguang_04"
                     }
                 ]

@@ -4,441 +4,441 @@ var _AvatarFetterConfig_ = {
     "72": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "이색 눈동자를 가지고 있는 캔디스는 아루 마을의 「수호자」다.<br>캔디스는 아루 마을을 방문한 여행자들을 향해 최대의 선의를 보여주곤 한다. 비록 그들 중에는 무례한 이도 적지 않았지만, 상대가 바로 실수를 인정하고 그 태도를 고친다면 더 이상 잘못을 추궁하지는 않았다.<br>캔디스는 마을의 규칙을 가장 중요하게 생각한다. 그 규칙을 존중하고 또 지킨다면 누구나 아루 마을에서 잠시 쉬었다 갈 수 있었다.<br>그러나 이 관용을 연약함의 증거로 여기고 아루 마을에서 범죄를 저지른다면, 그자는 대가를 치러야 했다.<br>그들은 모두 캔디스의 창과 방패 앞에서 패배를 인정해야만 했다.<br>아흐마르의 자손이자 사막의 주민인 동시에 수호자라는 무거운 책임을 짊어지고 있는 캔디스는 영원히 아루 마을을 지키리라 맹세했다.<br>「우리 마을은 질서를 지키는 자만을 환영합니다.」",
+                "Title": "Character Details",
+                "Content": "Candace, who has heterochromatic eyes, serves as the guardian of Aaru Village.<br>Candace always shows the greatest kindness to all travelers visiting the village, and she will not pursue an inadvertent faux pas so long as that person corrects themselves in time. In Candace's view, the village rules are the most important thing. So long as these boundaries are respected, anyone can be allowed to rest in Aaru Village.<br>But woe betide those who regard this tolerance as weakness. Those who try to do anything illegal in Aaru Village will definitely pay the price.<br>By then, they will find that Candace's lance and shield truly are the most frightening of weapons.<br>The scion of Al-Ahmar, a member of desert folk, the Guardian... Candace, burdened as she is with multiple identities, also bears the eternal responsibility of guarding Aaru Village.<br>\"This village only welcomes those who can follow the rules.\"",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "「아루 마을은 적왕의 후예들의 마지막 안식처다.」<br>「아루 마을 『수호자』들의 사명은 적왕의 마지막 백성이 세상을 뜰 때까지 이 마을을 지키는 것이다.」<br>여덟 살이 되던 해, 캔디스가 신임 「수호자」로 지명된 이후 인수인계를 해줬던 전임 수호자가 그녀에게 했던 말이었다.<br>적왕이 세상을 뜬 지금, 이런 피난처를 얻은 것만으로도 적왕의 후예들에게는 이미 크나큰 행운이었다.<br>「적왕의 후예」라는 신분에서 벗어나 영원한 안식을 얻게 되는 그날까지 마을 사람들을 지키는 것, 수호자들은 대를 이어 내려오며 묵묵히 그 책임을 이행했다.<br>그렇게 마을에서 영면을 맞이하는 것은 한때 아루 마을 주민 모두의 숙원이었다.<br>하지만 이 오래된 마을에서도 새로운 생명은 태어났다… 지금까지 고수해 오던 원칙을 바꿔야 할 때가 온 것이다",
+                "Title": "Character Story 1",
+                "Content": "\"Aaru Village is the final refuge for King Deshret's descendants.\" <br>\"The mission of the Aaru Village's Guardian is to guard the village till the last of King Deshret's people fade away.\"<br>When Candace was officially appointed as the new \"Guardian\" at the tender age of eight, the one who handed the position over to her admonished her as such.<br>With King Deshret's death, it was already a blessing that his descendants might have such a refuge from the world.<br>And so, generation after generation, the Guardians take up their duties in silence, defending countless villagers until they pass on as the \"descendants of King Deshret\" and gain eternal peace.<br>It was once the common wish of the residents of Aaru Village to fade away in peace, sequestered in their village.<br>However, when new life emerges in this ancient village... Everything that they used to know might just have to change a bit.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "촌장 안프 아저씨가 수메르성에서 온 캐러밴이 아루 마을에서 무역을 하게 될 것이라 선언한 순간, 전임 「수호자」는 자신의 귀를 의심했다.<br>나이를 먹을 만큼 먹었던 전임 「수호자」는 안프 아저씨가 전통을 파괴했다고 주장했으며, 율법대로 현임 「수호자」인 캔디스가 경비병을 소집해서 상인들을 쫓아내야 한다고 말했다.<br>하지만 캔디스는 그의 요구를 거절했다. 그녀는 마을 주민들의 미래를 위해서 아루 마을도 바뀌어야 한다는 촌장의 생각에 공감했던 것이다.<br>그들은 계속해서 설득했지만 전임 「수호자」들은 고집을 꺾지 않았다. 심지어 캔디스가 책임을 다하지 않으면 그들이 다시 무기를 들고 「수호자」가 해야 할 일을 할 것이라 말하는 사람도 있었다.<br>바로 그때, 창과 방패가 부딪쳐서 내는 굉음에 사람들은 다툼을 멈추었다. 무기를 든 캔디스는 자리에서 일어서더니 미소를 지으며 주위를 둘러보았다. 그리고 경악하고 있는 노인들을 향해 말했다.<br>「다들 이렇게 정정하신 모습을 보니 정말 기쁘네요.」<br>「하지만 지금 아루 마을의 『수호자』는 바로 저예요. 여러분들은 이제 그만 쉬시죠.」<br>날카로운 무기 앞에서 끝이 없을 것 같던 논쟁 또한 막을 내렸다.<br>짧은 준비를 마친 후 캔디스는 「수호자」로서 촌장과 함께 캐러밴을 맞이했고, 그들과 협상을 진행했으며, 직접 그들이 안전하게 마을을 떠날 수 있도록 호송했다.<br>며칠 후 상인들은 다시 마을을 방문했고, 작은 규모의 직물 거래가 계약대로 이루어졌다.<br>아루 마을을 방문했던 상인들은 거래가 성사되었다는 소식과 함께 수메르성으로 돌아갔고, 얼마 후 수메르의 상인들은 만날 때마다 이런 대화를 나누었다.<br>「이봐, 한 캐러밴이 아루 마을과 거래를 해서 짭짤한 이익을 봤다는군. 우리도 한번 가봐야겠는데…」",
+                "Title": "Character Story 2",
+                "Content": "When Uncle Anpu, the village head, announced that a caravan from Sumeru City was about to arrive in the village for trade, the former Guardians could hardly believe their ears.<br>They indignantly accused Uncle Anpu of undermining tradition and requested that Candace, the current Guardian, do her duty by summoning guards to drive the merchants out.<br>However, Candace refused the request, for she had already reached an agreement with the village head that the village must make changes for the future of its residents.<br>They kept explaining, but the former keepers did not relent, and it was even suggested that if Candace was unwilling to do her duty, they would take up arms again and carry out a Guardian's work themselves. At last, a clang of lance against shield silenced all the quarrels. With lance and shield in her hand, Candace stood up and looked around with a smile, before announcing to the stunned elderly folks around her:<br>\"It is good to see you all in such good spirits.\"<br>\"But I am the current Guardian of Aaru Village, so please, go and rest, as you should.\"<br>The persuasive power of weapons trumped words at this moment, and it seemed that it would be enough to end the fracas.<br>After a moment's preparation, Candace accompanied the village head in her station as Guardian to formally receive the caravan and hold trade negotiations with them, before personally escorting them out of the village.<br>A few days later, the merchants visited again and completed this seemingly humble transaction regarding cloths.<br>This batch of merchants returned to Sumeru City with news of the success of the deal. Soon after, a new topic cropped up among the business-folk of Sumeru, one which had been rarely heard of in the past:<br>\"Hey, you know what? Someone went to Aaru Village to do business — and they made a good sum of Mora, too. Think we should give it a shot next time...?\"",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "사실 캔디스가 항상 창과 방패를 앞세우는 것은 아니었다.<br>마을의 아이들에게 있어 캔디스는 아무리 화가 나도 살짝 미간을 찌푸리며 사고를 친 아이들에게 쿨숨 할머니가 준비한 글씨 연습용 노트를 내밀며 공부를 시킬 뿐, 절대 그들에게 손을 대거나 하지는 않는 존재였다.<br>그리고 아루 마을의 다른 경비병들에게 있어 캔디스는 비록 일적인 측면에서는 엄격한 사람이지만, 설령 게으름을 피우거나 실수를 한다 해도 처벌을 내리거나 하지 않고 다시 자세히 가르쳐주는 사람이었다.<br>또한 마을의 노인들에게 있어 캔디스는 슬픈 감정 따위는 없는 것처럼 보이는 낙천적인 사람이었다.<br>캔디스는 아루 마을을 방문한 상인들에게도 마을을 안내해주는 것부터 거처와 음식까지 불편함이 없도록 빠짐없이 도움을 주었다.<br>그녀의 친절함에 상인들은 왠지 불안해지기 시작했다.<br>아루 마을은 적색 모래바다와 인접해 있는 곳이었다. 주위에 수많은 마물이 존재하는 것은 물론이고, 법 따위는 모르는 도적떼들 중에서 아루 마을을 노리는 자들이 한둘이 아니었기 때문이다.<br>그들은 생각했다. 이런 「수호자」가 정말 주민들과 그들의 재물을 지킬 수 있을까?<br>어느 날 밤, 술에 취한 상인이 용기를 내어 이렇게 물었다.<br>「수호자님, 저희도 아루 마을과 거래를 트고 싶지만 이 사막에는 불순한 마음을 품고 있는 자들이 너무 많습니다.」<br>「그거라면 걱정하실 필요 없습니다. 규칙을 지키는 자만이 아루 마을의 손님이 될 자격이 있기 때문이죠. 규율을 지키지 않는 자들은…」",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "규율을 지키지 않는 자는 곧 아루 마을의 「적」이었다.<br>사막에 숨은 도금 여단, 모험가로 위장하여 마을로 들어오려는 도적들, 화물을 강탈하려는 보물 사냥단까지… 감히 마을을 침범하려는 마음을 먹는 자는 아무리 발버둥 쳐도 결국에는 벌을 받아야만 했다.<br>진심으로 죄를 뉘우치는 자들은 마을 사람들의 용서를 받아 사막을 건널 수 있을 정도의 보급품을 받아 마을을 떠날 수 있었다. 물론 다시는 아루 마을 근처에 나타나면 안 된다는 것이 조건이었다.<br>반면 끝까지 잘못을 인정하지 않고 적반하장으로 나오는 자는… 그 비열한 자의 영혼은 결국 수많은 모래와 함께 사막을 떠돌게 되었다.<br>사막을 떠난 도금 여단 단원은 동료에게 이렇게 경고했다. 아루 마을에는 무시무시한 「수호자」, 캔디스가 있으며 그녀야말로 진정한 적왕의 후예라고 말이다.<br>그녀가 든 방패에는 아흐마르의 축복이 담겨있어 적색 모래바다의 모래알 하나하나가 전부 그녀의 부름에 응답했다. 그녀가 마음만 먹는다면 즉시 모래폭풍을 일으켜 적들을 묻어버리는 것도 가능했다.<br>그뿐만 아니라 그녀의 호박색 왼쪽 눈동자는 미래를 볼 수 있는 힘을 지니고 있어서 누군가의 운명을 꿰뚫어 볼 수 있었다. 그렇기에 그 누구도 그녀의 추적에서 도망칠 수 없었다.<br>사람들은 캔디스가 이러한 신통한 능력으로 아루 마을을 침범한 「적」들을 소탕했다고 굳게 믿었다",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "사실 캔디스는 단 한 번도 아흐마르의 은혜를 입은 적이 없다. 이것은 오직 캔디스만이 알고 있는 사실이었다.<br>「수호자에게는 신의 은혜가 내리지 않는다」——이는 「수호자」들 사이에서 내려오는 비밀이었다.<br>신임 「수호자」는 방패를 들고 정식으로 취임할 때가 돼서야 이 사실을 알게 된다.<br>진실을 알게 된 「수호자」들의 반응은 각양각색이었다. 자포자기하며 더 이상 무예를 수련하지 않겠다는 이도 있었고, 보잘것없는 대우에 실망해서는 마음대로 행동하며 되려 규칙을 어기는 자들도 있었다.<br>하지만 캔디스는 단 한 번도 실망감을 느끼지 않았다.<br>「난 신의 은혜를 얻기 위해 창과 방패를 휘두르는 게 아니야.」<br>「신이 우리를 가엽게 여기느냐 아니냐는 『수호자』의 책무와는 아무 상관도 없어.」<br>캔디스는 매일 부지런히 수련을 이어 나갔고, 나날이 그 무예와 단호한 의지를 연마했다.<br>아루 마을을 방문한 손님들 중에는 캔디스를 영입하려는 이들도 적지 않았다. 그들은 이토록 출중한 능력을 갖춘 캔디스가 왜 아루 마을처럼 초라한 곳에 있는지 이해가 되지 않았다. 그들은 그녀가 마을을 떠난다면 더 훌륭한 업적을 쌓을 수 있을 것이라 말했다.<br>그때마다 캔디스는 이렇게 대답했다.<br>「『수호자』는 절대 수호해야 할 이들의 곁을 떠나지 않습니다.」",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캔디스의 장신구",
-                "Content": "캔디스는 아루 마을을 방문한 상인들에게서 여러 가지 아기자기한 장신구들을 구매하곤 했다.<br>푸른색 보석이 달린 머리핀, 비단 머리띠, 금목걸이, 겁의 연꽃이 새겨진 금속 팔찌, 아카데미아 각 학부의 휘장이 그려진 목걸이…<br>데히야는 캔디스에게 외모를 꾸미는 데도 좀 신경을 쓰고, 자신을 위해 투자하라고 말하곤 했다. 하지만 수호자로서 그녀가 해야 할 일을 할 때 이런 장신구들이 버텨낼 수 없을 거라고 생각한 캔디스는 그것들을 전부 옷장 깊은 곳에 넣어두었다.<br>아마 캔디스가 「수호자」라는 직책을 내려놓고 다른 옷으로 갈아입은 뒤에야 장신구들은 다시 빛을 보게 될 것이다. 뭐, 친구들에게 선물로 주게 될 수도 있고 말이다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "외부인들이 유입되면서 아루 마을은 이전까지는 없었던 문제들과 마주하기 시작했다.<br>상인으로 위장해 마을에 잠입하는 보물 사냥단과 캐러밴을 상대로 강도질을 저지르는 용병단, 그리고 교활하기 짝이 없는 불법 상인들까지…<br>게다가 외부인들과 만난 아루 마을 사람들은 점차 바깥세상의 삶에 대해 동경하기 시작했고, 하나둘씩 생계를 위해 마을을 떠나기 시작했다. 이 때문에 마을에 남기를 원하는 청년들의 수는 눈에 띄게 줄어들었다.<br>전통을 「버린」 캔디스에게 불만을 품고 있었던 전임 「수호자」들은 아루 마을에 이같은 상황이 벌어지자 다시 회의를 소집해 캔디스를 난처하게 만들었다.<br>「수호자는 마을의 질서를 지켜야 해!」<br>「캔디스! 네가 하고 있는 일은 결국 마을 사람들을 더 불안하게 만들 거야!」<br>「캔디스! 지금 즉시 네 의무를 이행해라!」<br>날카로운 논쟁이 계속해서 이어지자 장창을 든 여전사는 자리에서 벌떡 일어서며 말했다.<br>「그만하세요!」<br>「이 마을의 『과거』를 지키고 싶으시다면 저도 막지 않겠습니다. 방안에 가만히 앉아계시든지, 아니면 아루 마을을 떠나시든지 마음대로 하세요!」<br>「하지만 전 아루 마을 주민들이 영원히 『과거』에만 묶여있는 걸 용납할 수 없어요.」<br>「여러분들이 앞으로 나아가는 걸 거부한다면, 저 혼자서라도 모두의 『미래』를 지킬 겁니다!」<br>이미 나이가 지긋한 늙은 수호자들은 여전사의 기세에 깜짝 놀라고 말았다. 불꽃처럼 뜨거운 젊은이의 눈빛에 그들 중 누구도 더 이상 불만을 내뱉지 못했다.<br>항상 온화한 모습만을 보여주던 캔디스였지만, 그 순간만큼은 잔뜩 화가 난 표정이었다. 결국 그녀는 장창을 들고 분쟁으로 가득한 그곳을 벗어났다.<br>그리고 그 순간, 캔디스의 신념에 응답하듯 그녀의 창촉에 반짝이는 「보석」이 나타났다.<br>신이 그녀를 발견하고 그녀의 신념을 인정해 준 것이었다.<br>캔디스의 「신의 눈」은 단호한 신념의 상징이었다. 그리고 그것은 그녀에게 어울리는 최고의 장신구였다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "멀리서 온 여행자여, 사막 밤길은 험난하니 이곳에서 하룻밤 머물고 가. 내가 너의 꿈 없는 밤을 돌봐줄게",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 방패와 창",
-                "Content": "방패만으로는 소중한 것을 지킬 수 없어서 창을 들게 됐어",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 삶",
-                "Content": "모두가 평온한 삶을 유지할 수 있다면, 난 그걸로 만족해…",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 소원",
-                "Content": "어떤 방법으로든 소중한 것을 수호해낼 거야. 그게… 과분한 소원이라 할지라도",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "감기 조심해",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "천둥소리가 무섭니?",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "이 하얀 것들은, 정말 차갑네…",
-                "Tips": []
-            },
-            {
-                "Title": "강풍이 불 때…",
-                "Content": "사막에선 이런 바람이 모래폭풍을 일으키니 조심해야 해",
-                "Tips": []
-            },
-            {
-                "Title": "사막에 있을 때…",
-                "Content": "내가 곁에 있으니까, 불안하면 내 손을 꼭 잡아",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침이야, 어젯밤은 잘 잤어?",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "벌써 점심이네. 햇볕이 따가우니까 그늘진 곳에서 쉬는 게 좋겠어",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "밤이구나. 어둠 속에는 말 못 할 비밀이 얼마나 숨겨져 있을까…",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "벌써 자야 할 시간이네. 먼저 자. 밤은 아름다운 만큼 치명적이니까 내가 불침번을 서 줄게",
-                "Tips": []
-            },
-            {
-                "Title": "캔디스 자신에 대해 · 눈동자 색",
-                "Content": "이상해 보여? 호박색이나 푸른색이나, 다 흔한 색 아닌가…",
-                "Tips": []
-            },
-            {
-                "Title": "캔디스 자신에 대해 · 아루 마을",
-                "Content": "아루 마을에서 태어나 자란 나는, 어렸을 때부터 할아버지의 수호자 자리를 물려받기로 정해졌지… 하지만 지금은 내가 기꺼이 받아들인 천직이 됐어",
-                "Tips": []
-            },
-            {
-                "Title": "캔디스 자신에 대해 · 부모님",
-                "Content": "아카데미아 학자였던 아버지는 연구를 위해 아루 마을에 왔다가 어머니와 만나셨지. 어머니에 대한 일은 다 아버지한테서 들은 거야…. 내가 태어난 날에 영원한 밤으로 떠나셨거든…",
+                "Title": "Character Story 3",
+                "Content": "In truth, Candace doesn't often use her lance and shield as debating tools.<br>The children in Aaru Village have always believed that \"Big Sis Candace\" will only frown no matter how angry she is — at most, she might ask the children in trouble to copy the calligraphy prepared for them by Grandma Kulsoom several times.<br>The other guards in Aaru Village believe that although Candace's requirements are strict, she will not give out corporal punishment to those who slack off or whose physical abilities are not up to par, and that she will simply guide them with more care instead.<br>The older folks in the village, for their period, note that Candace is a person who will not let negative emotions show on her face, and indeed, she has never once looked sad in front of them.<br>Even the merchants who visit the village will be received by Candace with the utmost hospitality. From introductions to accommodations, she arranges everything in good order.<br>Perhaps she might even be too gentle for the merchants' comfort.<br>After all, this village is next to Great Red Sand. Leaving the monsters aside, lawless bandits must have long had this village in their sights.<br>Is the Guardian truly capable of protecting everyone... and their business as well?<br>One night, a drunken merchant dared to ask:<br>\"Guardian, we can do business in this village, no problem. But as you know, this desert is a real den of outlaws...\"<br>\"You need not worry about this. Only those who obey the rules shall be guests in Aaru Village. As for those who don't...\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "우리에 대해 · 귀한 손님",
-                "Content": "넌 아루 마을의 영원한 귀빈이야. 여행하면서 지치거나 힘들 땐 언제든지 쉬었다 가. 아루 마을과 난… 영원히 널 환영해",
+                "Title": "Character Story 4",
+                "Content": "Those who do not respect the rules shall be the \"enemies\" of Aaru Village.<br>Whether they be Eremites hiding in the sands, bandits disguised as adventurers, or Treasure Hoarders attempting to steal goods... Anyone who dares to invade the village, no matter how they may try to hide and escape, will eventually receive the punishment they deserve.<br>Those who sincerely confess their guilt will be forgiven and given enough supplies to cross the sands, but never again will they be permitted to show their faces around Aaru Village.<br>As for the more recalcitrant sort... Their despicable souls shall find company only with the desert sands.<br>A former member of the Eremites once warned his companions that Candace, the terrifying Guardian of the village, is a true descendant of King Deshret.<br>The shield in her hand possesses the blessing of Al-Ahmar, such that as long as its wielder holds it tightly, every grain in the great desert will heed her call. So if Candace so wishes, she could even send forth a huge sandstorm to engulf all her foes.<br>Not only that, her amber left eye can also perceive the future and read the fates of others. Indeed, such is her terrible might that none can ever escape her pursuit.<br>Such are people's beliefs concerning Candace, that she has swept all of Aaru Village's enemies away by virtue of these divine powers.",
                 "Tips": [
-                    "Complete \"King Deshret and the Three Magi\""
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "우리에 대해 · 보물함",
-                "Content": "누구나 마음속에 소중한 것을 담은 보물함을 품고 있고, 평생 그것을 수호하지. 내 보물함 속에는 뭐가 들어있는지 맞혀볼래?",
+                "Title": "Character Story 5",
+                "Content": "Only Candace herself knows that she has never really felt the blessing of Al-Ahmar.<br>\"The Guardians have never been blessed by the grace of god\" — this is a secret handed down from Guardian to Guardian.<br>Only when a new Guardian takes up their shield will they be told the truth.<br>The effects of the truth on those now in the know has varied. Some gave up and became so despondent that they stopped practicing martial arts. Some came to believe that since they were not being watched, they didn't have to obey the rules either, and so acted recklessly, even in violation of the law.<br>But Candace was not depressed.<br>\"My lance and shield are not wielded as a prayer for a god's blessing.\"<br>\"My duty will not change, regardless of whether any god favors us or not.\"<br>She practices diligently day after day and through this has forged both an extraordinary will and martial skills.<br>Many who have visited Aaru Village have extended invitations to Candace, wondering why someone as capable as her would choose to live in such an inconspicuous place. If she was willing to leave, they often say, she may yet be able to start a new career...<br>Yet Candace always answers them thusly:<br>\"A Guardian will not leave what they have purposed to protect.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "내가 「신의 눈」을 얻었을 때 마을 사람들은 모두 아흐마르의 은혜라고 했지…. 하지만 나에겐 별로 중요치 않은 사실이야. 난 신의 은혜가 있든 없든 「수호자」의 책임을 다할 거니까",
+                "Title": "Candace's Trinkets",
+                "Content": "Candace often buys all kinds of trinkets from merchants who visit Aaru Village.<br>Hairpins adorned with aquamarine beads, headbands made of silk and satin, gilded necklaces, metal bracelets engraved with Kalpalata Lotus patterns, pendants with the emblems of the Akademiya's Darshans drawn upon them...<br>While Dehya has encouraged her to dress up more often and use the Mora she spends on herself, Candace feels that some things are too fragile to survive her daily work environment, and so she puts them deep in her wardrobe.<br>So it seems that these trinkets will come in handy only when Candace temporarily puts her duties aside and changes into other clothes to have a rest in the shade — or perhaps she might just give it to a friend as a gift.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "난 아루 마을에서 지내는 게 좋아. 그리고 내 방심과 불찰이 지금의 삶을 파괴해버릴 수 있다는 사실에 경각심을 갖고 있지",
+                "Title": "Vision",
+                "Content": "With outsiders pouring in, Aaru Village was faced with a variety of unprecedented circumstances.<br>They now had Treasure Hoarders pretending to be businessmen within the village, mercenary groups hijacking trade caravans, unscrupulous vendors engaged in charlatanry...<br>Moreover, after seeing people who came from abroad, the residents of Aaru Village gradually began to yearn for life outside. Gradually, people tried to go out to make a living, and fewer and fewer young people were willing to stay in the village.<br>The former Guardians had long been dissatisfied with Candace, who, as they saw it, had \"abandoned\" their traditions. Seeing that the village was in such a situation, they again held a meeting and prepared to challenge her.<br>\"What we Guardians must do is maintain order in the village!\"<br>\"Candace! What you have done will only cost this village its peace!\"<br>\"Candace! Go and fulfill your duties now!\"<br>As the war of words swayed back and forth, the lance-wielding female warrior suddenly shot up to her full height.<br>\"That's enough!\"<br>\"If you only wish to protect the 'past' of this village, then do it yourself! Whether you wish to just remain in your homes or leave Aaru Village, that is up to you!\"<br>\"I will not let the people of Aaru Village be bound by the past forever.\"<br>\"If you can't move forward, then it's up to me to protect our future!\"<br>The old Guardians were intimidated by her, her young, fiery eyes making it impossible for them to come forward and question her further.<br>Burning with rare anger, Candace hefted her long spear and stormed out of the dispute-ridden hut.<br>And, as if in response to her convictions, a shining \"jewel\" had appeared at the tip of that lance, though she knew not when it had done so.<br>The eyes of the gods had found her, and they had given her their approval.<br>A \"Vision\" is also a resolute heart — and no finer ornament than it may be found anywhere.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Welcome, weary Traveler from afar. Nights in the desert are cruel. You should rest here tonight. Sleep soundly, and know that I am watching over you.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "대추야자를 본 적이 있어? 마을 사람들은 그걸 사탕으로 만들어 먹는데, 정말 달고 맛있어, 관심 있으면 너도 한번 먹어봐",
+                "Title": "Chat: Spear and Shield",
+                "Content": "A shield is not enough to protect the most important things. That's why I must also wield a spear.",
                 "Tips": []
             },
             {
-                "Title": "작은 쿠사나리 화신에 대해…",
-                "Content": "아흐마르의 혈통을 이어받은 내가 이곳에서 살아남은 건, 그녀의 자비 덕분이겠지. 고맙지만, 어찌 됐든 난 사막의 딸이야…",
+                "Title": "Chat: Life",
+                "Content": "Peace and good health should be enjoyed by all... If I can provide everyone with a life such as this, I will be content.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Wishes",
+                "Content": "I will always seek to protect the things that are most important, no matter what it takes... even when it looks futile.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Stay warm, or you'll catch a cold.",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "The thunder rumbles — does it scare you?",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "This strange powder, it is... fine, like sand, but white as the clouds, and cold as ice...",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "In the desert, a strong gale like this will create a sandstorm, so it's always a good idea to stay alert.",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "I am right by your side. But if you're still nervous, just take my hand.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning, Traveler. Did you sleep soundly last night?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "It's already noon. The golden eye of the sky glares down fiercely at this hour... Hehe, we should find some shade and escape its wrath.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "The night sky... that great canopy that descends when the light of day is gone. Who knows how many untold secrets it conceals...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Yes, it's time to rest. You should sleep. Me? It's still much too early. The night is beautiful, but it's also full of danger... I must keep watch, for your sake.",
+                "Tips": []
+            },
+            {
+                "Title": "About Candace: Eye Color",
+                "Content": "...Strange? I'm not sure what you mean, both amber and blue are fairly common eye colors, I believe...",
+                "Tips": []
+            },
+            {
+                "Title": "About Candace: Aaru Village",
+                "Content": "Aaru Village is where I was born and grew up. Even back when I was too young to understand anything else about the world, the one thing I knew for sure was that one day, I would take over from my grandfather as sworn protector of our village... Today, I am grateful to now hold this duty. It is what I was born to do.",
+                "Tips": []
+            },
+            {
+                "Title": "About Candace: Parents",
+                "Content": "My father was a scholar from the Akademiya. He originally came to Aaru Village on a research trip, and then he met my mother... As for her, unfortunately I only know what my father has told me. The day I was born, she began her journey into the eternal night...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "레일라에 대해…",
-                "Content": "「몽유병 걸린 이상한 소녀」라… 방사벽 근처에서 본 적이 있어. 이해할 수 없는 얘기를 하거나 서식을 작성하곤 했지…. 그러면 기분이 나아아보이던데, 어쩌면 그녀만의 스트레스 해소법일지도 모르겠네",
+                "Title": "About Us: Hosting Guests",
+                "Content": "You will always be an honored guest of Aaru Village, no matter the day or time of your visit. If ever you tire of your journey, know that here, you can always find rest. Aaru Village welcomes you with open arms... as do I.",
+                "Tips": [
+                    "Complete \"King Deshret and the Three Magi\""
+                ]
+            },
+            {
+                "Title": "About Us: Treasure in the Chest",
+                "Content": "They say that in every person's heart is a precious box, into which they place the things they treasure, so that they may guard them for their entire life. My heart harbors many treasures... Care to guess what those might be?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "When I received my Vision, people in the village kept telling me it was a blessing from Ahmar... but that doesn't matter to me. I swore to protect the village, and I will do it with or without a Vision.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "I do love spending time in Aaru Village. But each day I spend here is also a reminder that if I ever start to let my guard down... sooner or later, the day may come when I no longer have a life to return to here.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Have you come across Ajilenakh Nuts yet on your journey? They're naturally very sweet, and the villagers make the most delicious candies from them. If you're interested, you should give them a try.",
+                "Tips": []
+            },
+            {
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "Perhaps it is a testament to the Dendro Archon's benevolence that I, a descendant of the Al-Ahmar bloodline, am able to live peacefully on this land. If so, I suppose I am grateful for this much, but... I am first and foremost a child of the desert.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Layla",
+                "Content": "An eccentric girl who always seems to be in a trance...? Yes, I believe I've seen her before — near the Wall of Samiel. I couldn't make sense of what she was saying, nor the calculations she wrote down, but she seemed to be in a much better mood after she'd finished. Perhaps this is her way of relieving stress.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "알하이탐에 대해…",
-                "Content": "이상한 수메르 학자였어, 그의 생각과 견해는 독특하고 예리했지…. 그 예리함이 아루 마을에 해를 끼치지 않았으면 좋겠어",
+                "Title": "About Alhaitham",
+                "Content": "A truly unusual scholar, unlike any other I've ever met. He sees and thinks about things in his own unique way... I only hope he never wields his sharp mind against the peace of Aaru Village.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "사이노에 대해…",
-                "Content": "아카데미아의 대풍기관은 방사벽 이쪽에 자주 오지 않는데, 요즘은 종종 보이더라고. 도금 여단에선 그에 대한 무서운 전설이 퍼지고 있어…",
+                "Title": "About Cyno",
+                "Content": "In the past, it was rare to see the Akademiya's General Mahamatra on this side of the Wall of Samiel, but recently he has been showing up here all the time. I believe that the Eremites have some truly terrifying stories to tell about him...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "데히야에 대해…",
-                "Content": "데히야는 아루 마을에 묵을 때마다 도금 여단 부하들을 잘 관리해서 내 수고를 덜어줬어. 사실 데히야씨는, 털털한 모습과는 달리 아주 귀여운 사람이야",
+                "Title": "About Dehya",
+                "Content": "Whenever Dehya brings any of her Eremites to stay at Aaru Village, she always keeps them on their very best behavior. I have to say, it makes my life a lot easier. Ah, Dehya... She might look like trouble at first, but the truth is that she's really quite adorable.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캔디스에 대해 알기 · 첫 번째",
-                "Content": "나에 대해 알고 싶어? 썩 좋은 이야기는 아니지만, 정 듣고 싶다면… 깊은 밤 모닥불 옆에서 얘기해줄게",
+                "Title": "More About Candace: I",
+                "Content": "You want to know more about me? ...I can't promise you a great story, but if you insist... Okay, let's wait until nightfall. We can sit by the fireside and I'll tell you all you wish to know.",
                 "Tips": []
             },
             {
-                "Title": "캔디스에 대해 알기 · 두 번째",
-                "Content": "우리는 신의 가호를 잃은 일족이야. 거짓보단 어두운 미래야말로 우리의 진정한 적이지. 거짓을 품은 채로 가시밭길을 걷는 건… 이기적으로 진실을 품고 죽는 것보다 더 고상한 게 아닐까…",
+                "Title": "More About Candace: II",
+                "Content": "We are a people whose god is no longer with us. Lies pose no threat to us... the threat we face is the prospect of no tomorrow. The path before us is paved with barbs, there is pain in every step — yes, we tread forward clinging to a lie, but perhaps... perhaps there is more virtue in this than in selfishly embracing the truth, and death along with it...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캔디스에 대해 알기 · 세 번째",
-                "Content": "아직도 적왕이 부활할 것이라고 믿는 사람들이 있지만 그건 불가능해, 과거는 모래알과도 같아서 바람 따라 흩어지는 게 자연스럽지",
+                "Title": "More About Candace: III",
+                "Content": "Even now, there are those who hold on to a belief that King Deshret will be resurrected. But it's not possible. The past is but grains of sand, scattered to the four winds. The best we can do is to let go, and leave the wind to carry them to their final resting place.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캔디스에 대해 알기 · 네 번째",
-                "Content": "내 방패? 아, 마을 밖 사람들의 말에 의하면, 이 방패에는 「벤누」의 축복이 깃들어 있어서 사막의 모래 자갈과 모래폭풍을 원하는 대로 부릴 수 있다지…. 외지인들의 망상일 뿐이지만, 어쨌든 나한테는… 잘 맞는 편이야",
+                "Title": "More About Candace: IV",
+                "Content": "My shield? Well, according to what people outside the village say, it has the blessing of Bennu. With this shield in hand, all the grains of sand are my eyes and ears, and the desert is ready to do my bidding... Their imaginations can get a little carried away sometimes. But anyway, that aside, the main thing for me is it always works like a charm.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캔디스에 대해 알기 · 다섯 번째",
-                "Content": "이 호박색 눈으로 네 미래를 보고 싶어…. 햇살 같기도 하고 황금 같기도 한 금색이겠지. 네 앞날이 순조롭기를 진심으로 축복할게",
+                "Title": "More About Candace: V",
+                "Content": "I'd really love to look into your future with my amber eye, if I could... Something tells me everything would be golden... somewhere between the color of sunlight and honey. A color filled with hope. Your journey will be a smooth road ahead. I give it my blessing.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "캔디스의 취미…",
-                "Content": "내 취미는 마을에서 산책하는 거야. 변함없는 마을을 보면 오늘이 항상 아름다웠던 과거처럼 느껴지거든",
+                "Title": "Candace's Hobbies",
+                "Content": "I always love taking walks in the village. Seeing that all is still well gives me a sense that... if today is just like yesterday, and yesterday is just like all the days before it... things have always been pleasant here, throughout history.",
                 "Tips": []
             },
             {
-                "Title": "캔디스의 고민…",
-                "Content": "가끔 주제를 모르는 악당들이 아루 마을의 평화를 파괴할 때가 있어. 녀석들을 마수가 득실대는 골짜기로 쫓아내는 건 너무 관대했나? 혹시 더 좋은 방법 있어?",
+                "Title": "Candace's Troubles",
+                "Content": "Every now and then, a few violent thugs make the mistake of trying to disrupt the peace and tranquility of Aaru Village. I do wonder... is chasing them into a monster-infested valley perhaps a little too... merciful? What do you think, do you have any better ideas on how they should be dealt with?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "음식은 질보다 양이 더 중요해… 사막에서 지내려면 많은 에너지가 필요하거든. 지친 하루의 마무리로 배불리 먹는 건 정말 행복한 일이지",
+                "Title": "Favorite Food",
+                "Content": "To me... quantity is more important than taste when it comes to food. Life in the desert uses up more energy than you might think. After a day's work, there's nothing more satisfying than having a filling meal.",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "생선이 싫은 건 아니지만 먹기 까다로운 것 같아. 사막에선 생선 먹을 일이 별로 없다 보니 가시를 바르는 게 서툴러서 부끄러운 모습을 보였네",
+                "Title": "Least Favorite Food",
+                "Content": "I don't hate it, but compared to regular meat, eating fish is a real nuisance... Maybe it's because we don't really eat fish here in the desert, but for whatever reason, I'm just not very good at removing all those prickly little bones... This must sound ridiculous to you.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "정말 맛있어. 이렇게 맛있는 음식을 준비하느라 고생 많았지?",
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm, absolutely delightful! This must have taken a lot of time and effort.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "방랑하는 여행자의 음식에서 고향의 맛이 느껴지네",
+                "Title": "Receiving a Gift: II",
+                "Content": "For someone who spends so much time on the road, your cooking tastes so... homely.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "내 입맛이 너무 보수적인가 봐…",
+                "Title": "Receiving a Gift: III",
+                "Content": "Maybe my definition of \"edible\" is a little too old-fashioned...",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "생일 축하해! 너는 오늘 태어났지, 태어났다는 건 정말 굉장한 일이야. 생일 소원이라도 있어? 네가 험한 곳으로 가고 싶으면 호위가 되어주고, 쉬고 싶으면 아루 마을에서 최고의 고기구이와 음료를 대접해줄게",
+                "Title": "Birthday",
+                "Content": "Happy birthday! It's amazing to think that you were born on this day, years ago in the past. Do you have a birthday wish? If it involves going somewhere dangerous, let me join you — I'll be your guard. Or if you're looking to rest and revitalize, come to Aaru Village, and I'll serve you the finest meats and drinks we have.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "이 힘으로 더 많은 이들을 지킬 수 있다면…",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "I feel a newfound strength within me... May it help me to be a better protector.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "모든 걸 막는 방패와 모든 걸 뚫는 창이라… 걱정 마, 시도해보진 않을게",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "My shield grows sturdier, and my spear sharper. One is an unstoppable force, the other an immovable object... Oh, but... I would never pit these against each other.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "사람들은 「현재」에서 힘을 얻어 「미래」의 불안에 대해 대비하려 하지. 내가 창술과 방패를 익힌 것도 지금의 평화를 수호하기 위해서야",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I learned to wield the spear and shield knowing that I would one day need them, and today I use these skills to protect the village. So perhaps this new strength I now gain in the present is preparing me for trials that lie ahead in the future.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "지금의 난 네 앞에 닥칠 그 어떤 위험도 막아낼 수 있어. 그러니까 날 믿으면 두 눈을 감고 적을 맡겨만 줘",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I am now capable of venturing ahead of you, and fending off all dangers that would seek to come your way. If you trust me, then I invite you to close your eyes and leave the enemies to me.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "부서져라!",
+                "Title": "Elemental Skill: I",
+                "Content": "Yield!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "비켜!",
+                "Title": "Elemental Skill: II",
+                "Content": "Flee!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "덤벼라!",
+                "Title": "Elemental Skill: III",
+                "Content": "Do your worst!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 네 번째",
-                "Content": "내리찍는다!",
+                "Title": "Elemental Skill: IV",
+                "Content": "Pin them down!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 다섯 번째",
-                "Content": "별거 없군!",
+                "Title": "Elemental Skill: V",
+                "Content": "Hah, too easy!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 여섯 번째",
-                "Content": "허점 발견!",
+                "Title": "Elemental Skill: VI",
+                "Content": "You're exposed!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "결전의 기도!",
+                "Title": "Elemental Burst: I",
+                "Content": "Hear my prayer!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "우리에게 축복을!",
+                "Title": "Elemental Burst: II",
+                "Content": "Grant us your blessing!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "수호를 위하여!",
+                "Title": "Elemental Burst: III",
+                "Content": "We shall prevail!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "다 필요한 물건들이야…",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "These look... surprisingly useful.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "어때, 마음에 드는 건 있어?",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "What do you think? Anything catch your eye?",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "도움이 되는 물건이 있기를",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I hope you can find some use for these.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "자비는 필요 없어",
+                "Title": "Low HP: I",
+                "Content": "No more mercy.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "아직도 회개하지 않은 거야?",
+                "Title": "Low HP: II",
+                "Content": "Remorseless. Hmph.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "좀 꺼져줄래…",
+                "Title": "Low HP: III",
+                "Content": "Leave... now...",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "푹 쉬어야겠어…",
+                "Title": "Ally at Low HP: I",
+                "Content": "Please, rest...",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "내 뒤에 서!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Get behind me!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "수련이 부족했나…",
+                "Title": "Fallen: I",
+                "Content": "Need to... train harder...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "지켜주지 못해서 미안…",
+                "Title": "Fallen: II",
+                "Content": "I have failed... I'm sorry...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "방패가 깨지는구나…",
+                "Title": "Fallen: III",
+                "Content": "The shield... has broken...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "괜찮아",
+                "Title": "Light Hit Taken: I",
+                "Content": "It's nothing.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "제법인걸",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Impressive.",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 두 번째",
-                "Content": "이깟 상처쯤이야…",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Just a graze.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "위험한 일이 생겼어?",
+                "Title": "Joining Party: I",
+                "Content": "What's wrong? Are you in danger?",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "날 따라와",
+                "Title": "Joining Party: II",
+                "Content": "Stay close.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "널 지켜줄게",
+                "Title": "Joining Party: III",
+                "Content": "I promise to keep you safe.",
                 "Tips": []
             }
         ]
@@ -450,8 +450,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "사막과 밤",
-                "Desc": "캔디스의 코스튬. 옷에 수놓은 황금빛 사막과 고향의 밤하늘은 어디를 가든 늘 캔디스와 함께한다",
+                "Name": "Desert and Night",
+                "Desc": "Candace's outfit. No matter where she goes, the golden sands and the nights of her homeland that adorn her clothes go together with her.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -459,9 +459,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108468,
             "JD": 108462,
-            "Name": "<b>지극정성</b>",
-            "Eff": "스태미나를 80pt 회복한다",
-            "Desc": "캔디스의 특제 요리. 식탁에 올라오기도 전에 그 향기에 매료된다. 캔디스는 「입맛」을 지키는 데 일가견이 있는 것 같다… 하지만 웬만한 아루 비빔밥보다 훨씬 많은 양의 이 「과도한 배려」를… 다 먹을 수 있을까?",
+            "Name": "<b></b>",
+            "Eff": "Restores 80 Stamina.",
+            "Desc": "Candace's specialty. The aroma of this dish hits your nose long before it can be plated up. It would seem that Candace's adept guardianship also extends to sustaining appetites... But, uh, this really is an extraordinary amount of Aaru Mixed Rice. How are you supposed to deal with this mountain of \"overflowing consideration\"?",
             "Recipe": {
                 "100092": 3,
                 "110001": 2,
@@ -470,8 +470,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>캔디스·푸른빛 새</b>",
-            "Desc": "명함 스킨.<br>꼬리 깃털이 지난날의 뜨거운 바람에 흩날리지만, 푸른빛 새는 오직 샛별만 바라보고 있다",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>The burning winds of the past ruffle the heron's feathers, but the bird has eyes only for the morning star at first light.",
             "Pic": "UI_NameCardPic_Candace_P"
         }
     }

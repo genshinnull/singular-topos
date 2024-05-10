@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Теневой меч Синобу",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости на два быстрых взмаха мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Shinobu's Shadowsword",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "48.762%",
                                     "52.731%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "44.548%",
                                     "48.174%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "59.34%",
                                     "64.17%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "76.11%",
                                     "82.305%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "55.633%+66.765%",
                                     "60.162%+72.2%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Освящающее кольцо",
-                        "Desc": "Жертвует частью HP и создаёт Травяное кольцо освящения, нанося <color style='color:#FFACFF;'>Электро урон</color> ближайшим противникам.<br><br><color style='color:#FFD780;'>Травяное кольцо освящения</color><br>Следует за активным персонажем. Каждые 1,5 сек. наносит <color style='color:#FFACFF;'>Электро урон</color> окружающим противникам и восстанавливает HP активным персонажам в зоне действия. Количество восстановленного HP зависит от макс. HP Куки Синобу.<br><br>Использование навыка не может опустить HP Синобу ниже 20%.<br><br><i>«Завяжи траву наку вокруг талии, и она отгонит зло».</i>",
+                        "Name": "Sanctifying Ring",
+                        "Desc": "Creates a Grass Ring of Sanctification at the cost of part of her HP, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents.<br><br><color style='color:#FFD780;'>Grass Ring of Sanctification</color><br>Follows your current active character around. Deals <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents every 1.5s and restores HP for active character(s) within the ring's AoE based on Kuki Shinobu's Max HP.<br><br>The HP consumption from using this skill can only bring her to 20% HP.<br><br>\"<i>Band the Naku Weed into a loop around your waist, and it shall exorcise evil.</i>\"",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shinobu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "75.712%",
                                     "81.39%",
@@ -211,27 +211,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение Травяного кольца освящения",
+                                "Desc": "Grass Ring of Sanctification Healing",
                                 "ParamLevelList": [
-                                    "3.0% макс. HP + 288.89081",
-                                    "3.225% макс. HP + 317.78391",
-                                    "3.45% макс. HP + 349.08475",
-                                    "3.75% макс. HP + 382.79337",
-                                    "3.975% макс. HP + 418.90976",
-                                    "4.2% макс. HP + 457.43387",
-                                    "4.5% макс. HP + 498.36575",
-                                    "4.8% макс. HP + 541.70538",
-                                    "5.1% макс. HP + 587.45282",
-                                    "5.4% макс. HP + 635.60797",
-                                    "5.7% макс. HP + 686.1709",
-                                    "6.0% макс. HP + 739.14154",
-                                    "6.375% макс. HP + 794.52002",
-                                    "6.75% макс. HP + 852.30621",
-                                    "7.125% макс. HP + 912.50012"
+                                    "3.0% Max HP+288.89081",
+                                    "3.225% Max HP+317.78391",
+                                    "3.45% Max HP+349.08475",
+                                    "3.75% Max HP+382.79337",
+                                    "3.975% Max HP+418.90976",
+                                    "4.2% Max HP+457.43387",
+                                    "4.5% Max HP+498.36575",
+                                    "4.8% Max HP+541.70538",
+                                    "5.1% Max HP+587.45282",
+                                    "5.4% Max HP+635.60797",
+                                    "5.7% Max HP+686.1709",
+                                    "6.0% Max HP+739.14154",
+                                    "6.375% Max HP+794.52002",
+                                    "6.75% Max HP+852.30621",
+                                    "7.125% Max HP+912.50012"
                                 ]
                             },
                             {
-                                "Desc": "Урон Травяного кольца освящения",
+                                "Desc": "Grass Ring of Sanctification DMG",
                                 "ParamLevelList": [
                                     "25.24%",
                                     "27.133%",
@@ -251,156 +251,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Цена активации",
+                                "Desc": "Activation Cost",
                                 "ParamLevelList": [
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP",
-                                    "30.0% текущего HP"
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Обряд Гёэй Наруками Карияма",
-                        "Desc": "Вонзает в землю изгоняющий зло клинок, создавая очищающий барьер, который непрерывно наносит <color style='color:#FFACFF;'>Электро урон</color>, зависящий от макс. HP Синобу.<br>Если у Синобу осталось не более 50% HP при активации навыка, то барьер продержится дольше. <br><br><i>Первоначально этот навык использовался при прополке и в ежегодных ритуальных молитвах за урожай, но Синобу не забыла его, пусть её жизнь в качестве жрицы и осталась позади.</i>",
+                        "Name": "Gyoei Narukami Kariyama Rite",
+                        "Desc": "Stabs an evil-excoriating blade into the ground, creating a field that cleanses the area of all that is foul, dealing continuous <color style='color:#FFACFF;'>Electro DMG</color> to opponents within its AoE based on Shinobu's Max HP.<br>If Shinobu's HP is less than or equal to 50% when this skill is used, the field will last longer.<br><br><i>This was originally a technique used in weeding and in ritual prayers for the yearly harvest, but Shinobu has not forgotten it, though her career as a shrine maiden may have ended.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shinobu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Однократный урон",
+                                "Desc": "Single Instance DMG",
                                 "ParamLevelList": [
-                                    "3.605% макс. HP",
-                                    "3.875% макс. HP",
-                                    "4.145% макс. HP",
-                                    "4.506% макс. HP",
-                                    "4.776% макс. HP",
-                                    "5.047% макс. HP",
-                                    "5.407% макс. HP",
-                                    "5.768% макс. HP",
-                                    "6.128% макс. HP",
-                                    "6.489% макс. HP",
-                                    "6.849% макс. HP",
-                                    "7.21% макс. HP",
-                                    "7.66% макс. HP",
-                                    "8.111% макс. HP",
-                                    "8.561% макс. HP"
+                                    "3.605% Max HP",
+                                    "3.875% Max HP",
+                                    "4.145% Max HP",
+                                    "4.506% Max HP",
+                                    "4.776% Max HP",
+                                    "5.047% Max HP",
+                                    "5.407% Max HP",
+                                    "5.768% Max HP",
+                                    "6.128% Max HP",
+                                    "6.489% Max HP",
+                                    "6.849% Max HP",
+                                    "7.21% Max HP",
+                                    "7.66% Max HP",
+                                    "8.111% Max HP",
+                                    "8.561% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Общий урон",
+                                "Desc": "Total DMG",
                                 "ParamLevelList": [
-                                    "25.234%/43.258% макс. HP",
-                                    "27.126%/46.502% макс. HP",
-                                    "29.019%/49.746% макс. HP",
-                                    "31.542%/54.072% макс. HP",
-                                    "33.435%/57.316% макс. HP",
-                                    "35.327%/60.561% макс. HP",
-                                    "37.85%/64.886% макс. HP",
-                                    "40.374%/69.212% макс. HP",
-                                    "42.897%/73.538% макс. HP",
-                                    "45.421%/77.864% макс. HP",
-                                    "47.944%/82.189% макс. HP",
-                                    "50.467%/86.515% макс. HP",
-                                    "53.621%/91.922% макс. HP",
-                                    "56.776%/97.33% макс. HP",
-                                    "59.93%/102.737% макс. HP"
+                                    "25.234%/43.258% Max HP",
+                                    "27.126%/46.502% Max HP",
+                                    "29.019%/49.746% Max HP",
+                                    "31.542%/54.072% Max HP",
+                                    "33.435%/57.316% Max HP",
+                                    "35.327%/60.561% Max HP",
+                                    "37.85%/64.886% Max HP",
+                                    "40.374%/69.212% Max HP",
+                                    "42.897%/73.538% Max HP",
+                                    "45.421%/77.864% Max HP",
+                                    "47.944%/82.189% Max HP",
+                                    "50.467%/86.515% Max HP",
+                                    "53.621%/91.922% Max HP",
+                                    "56.776%/97.33% Max HP",
+                                    "59.93%/102.737% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек.",
-                                    "2.0 сек. / 3.5 сек."
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s",
+                                    "2.0s/3.5s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Освобождение",
-                        "Desc": "Бонус лечения увеличивается на 15%, когда HP Куки Синобу не превышает 50%.",
+                        "Name": "Breaking Free",
+                        "Desc": "When Shinobu's HP is not higher than 50%, her Healing Bonus is increased by 15%.",
                         "Icon": "UI_Talent_S_Shinobu_05"
                     },
                     {
-                        "Name": "Спокойствие духа",
-                        "Desc": "Характеристики <color style='color:#FFD780;'>Освящающего кольца</color> улучшаются в зависимости от мастерства стихий Синобу:<br> ·  Лечение увеличивается на 75% от мастерства стихий.<br> ·  Урон увеличивается на 25% от мастерства стихий.",
+                        "Name": "Heart's Repose",
+                        "Desc": "<color style='color:#FFD780;'>Sanctifying Ring</color>'s abilities will be boosted based on Shinobu's Elemental Mastery:<br> · Healing amount will be increased by 75% of Elemental Mastery.<br> · DMG dealt is increased by 25% of Elemental Mastery.",
                         "Icon": "UI_Talent_S_Shinobu_06"
                     },
                     {
-                        "Name": "Затянувшаяся молитва",
-                        "Desc": "На 25% увеличивает награду экспедиций в Инадзуме длительностью 20 ч.",
+                        "Name": "Protracted Prayers",
+                        "Desc": "Gains 25% more rewards when dispatched on an Inazuma Expedition for 20 hours.",
                         "Icon": "UI_Talent_S_Shinobu_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Отказ от сострадания",
-                        "Desc": "Зона поражения навыка <color style='color:#FFD780;'>Обряд Гёэй Наруками Карияма</color> увеличивается на 50%.",
+                        "Name": "To Cloister Compassion",
+                        "Desc": "<color style='color:#FFD780;'>Gyoei Narukami Kariyama Rite</color>'s AoE is increased by 50%.",
                         "Icon": "UI_Talent_S_Shinobu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Отказ от удачи",
-                        "Desc": "Длительность <color style='color:#FFD780;'>Травяного кольца освящения</color> увеличивается на 3 сек.",
+                        "Name": "To Forsake Fortune",
+                        "Desc": "<color style='color:#FFD780;'>Grass Ring of Sanctification</color>'s duration is increased by 3s.",
                         "Icon": "UI_Talent_S_Shinobu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Отказ от страданий",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Освящающее кольцо</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "To Sequester Sorrow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sanctifying Ring</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shinobu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Отказ от затворничества",
-                        "Desc": "Когда обычные атаки, заряженные атаки и атаки в падении персонажей под действием <color style='color:#FFD780;'>Травяного кольца освящения</color> Синобу попадают по противникам, на их позиции появляется Метка громовой травы, наносящая <color style='color:#FFACFF;'>Электро урон по площади</color>, который составляет 9,7% от макс. HP Синобу.<br>Эффект может возникнуть один раз в 5 сек.",
+                        "Name": "To Sever Sealing",
+                        "Desc": "When the Normal, Charged, or Plunging Attacks of the character affected by Shinobu's <color style='color:#FFD780;'>Grass Ring of Sanctification</color> hit opponents, a Thundergrass Mark will land on the opponent's position and deal <color style='color:#FFACFF;'>AoE Electro DMG</color> based on 9.7% of Shinobu's Max HP.<br>This effect can occur once every 5s.",
                         "Icon": "UI_Talent_S_Shinobu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Отказ от любезностей",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Обряд Гёэй Наруками Карияма</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "To Cease Courtesies",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Gyoei Narukami Kariyama Rite</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Shinobu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Отказ от слабости",
-                        "Desc": "Когда Куки Синобу получает летальный урон, то не погибает от него. Этот эффект активируется автоматически, когда у Куки Синобу остаётся 1 HP. Может возникнуть раз в 60 сек.<br>Когда HP Куки Синобу опускается до 25% или ниже, её мастерство стихий увеличивается на 150 ед. на 15 сек. Эффект может возникнуть раз в 60 сек.",
+                        "Name": "To Ward Weakness",
+                        "Desc": "When Kuki Shinobu takes lethal DMG, this instance of DMG will not take her down. This effect will automatically trigger when her HP reaches 1 and will trigger once every 60s.<br>When Shinobu's HP drops below 25%, she will gain 150 Elemental Mastery for 15s. This effect will trigger once every 60s.",
                         "Icon": "UI_Talent_S_Shinobu_04"
                     }
                 ]

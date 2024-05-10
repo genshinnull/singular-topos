@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 손끝의 뇌폭",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>전격으로 최대 4번 공격해 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해, 짧은 영창 후 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>뇌전의 힘을 모은 후 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: Lightning Touch",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 lightning attacks that deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#FFACFF;'>AoE Electro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Electro, Lisa plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FFACFF;'>AoE Electro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "39.6%",
                                     "42.57%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "35.92%",
                                     "38.614%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "42.8%",
                                     "46.01%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "54.96%",
                                     "59.082%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "177.12%",
                                     "190.404%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "창뢰",
-                        "Desc": "뇌전의 힘을 인도해 성가신 것들을 깨끗이 청소한다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>자동으로 적을 추적하는 일렉트릭볼을 발사한다.<br>명중 시 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 작은 범위 내의 적에게 전기 전도 효과를 부여한다. 최대 중첩수: 3회<br><br><color style='color:#FFD780;'>홀드</color><br>지속 영창 후 하늘에서 뇌전을 소환하여 주변의 모든 적에게 대량의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>만약 적이 전기 전도 상태라면 전기 전도 효과를 지우고 중첩수에 따른 추가 피해를 준다.<br><br><i>뇌전의 색은 장미 마녀의 색과 같다</i>",
+                        "Name": "Violet Arc",
+                        "Desc": "Channels the power of lightning to sweep bothersome matters away.<br><br><color style='color:#FFD780;'>Press</color><br>Releases a homing Lightning Orb.<br>On hit, it deals <color style='color:#FFACFF;'>Electro DMG</color> and applies a stack of the Conductive status (max 3 stacks) to opponents in a small AoE.<br><br><color style='color:#FFD780;'>Hold</color><br>After an extended casting time, calls down lightning from the heavens, dealing massive <color style='color:#FFACFF;'>Electro DMG</color> to all nearby opponents.<br>Deals great amounts of extra damage to opponents based on the number of Conductive stacks applied to them, and clears their Conductive status.<br><br><i>Electro Purple is the raiment of the Witch of Purple Rose.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Lisa_01",
                         "ParamDesc": [
                             {
-                                "Desc": "짧은 터치 피해",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -211,27 +211,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "짧은 터치 재사용 대기시간",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초",
-                                    "1.0초"
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s",
+                                    "1.0s"
                                 ]
                             },
                             {
-                                "Desc": "전기 전도: 0스택-차지 피해",
+                                "Desc": "Non-Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "320.0%",
                                     "344.0%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "전기 전도: 1스택-차지 피해",
+                                "Desc": "Stack 1 Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "368.0%",
                                     "395.6%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "전기 전도: 2스택-차지 피해",
+                                "Desc": "Stack 2 Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "424.0%",
                                     "455.8%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "전기 전도: 3스택-차지 피해",
+                                "Desc": "Stack 3 Conductive Hold DMG",
                                 "ParamLevelList": [
                                     "487.2%",
                                     "523.74%",
@@ -311,36 +311,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "홀드 재사용 대기시간",
+                                "Desc": "Holding CD",
                                 "ParamLevelList": [
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초",
-                                    "16.0초"
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "장미의 뇌광",
-                        "Desc": "장미의 뇌광을 소환하여 강력한 뇌전의 힘을 방출해 주변의 적을 넉백시키고 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>지속 기간 동안 장미의 뇌광은 주변의 적에게 지속해서 번개를 발사해 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br><i>장미는 아름답지만 치명적인 가시가 있다</i>",
+                        "Name": "Lightning Rose",
+                        "Desc": "Summons a Lightning Rose that unleashes powerful lightning bolts, launching surrounding opponents and dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br>The Lightning Rose will continuously emit lightning to knock back opponents and deal <color style='color:#FFACFF;'>Electro DMG</color> throughout the ability's duration.<br><br><i>This rose is beautiful, but beware its mortal thorns.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Lisa_01",
                         "ParamDesc": [
                             {
-                                "Desc": "방전 피해",
+                                "Desc": "Discharge DMG",
                                 "ParamLevelList": [
                                     "36.56%",
                                     "39.302%",
@@ -360,47 +360,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "인덕턴스 여진",
-                        "Desc": "강공격 명중 시 적에게 <color style='color:#FFD780;'>창뢰</color>의 전기 전도 효과를 부여한다",
+                        "Name": "Induced Aftershock",
+                        "Desc": "Hits by Charged Attacks apply <color style='color:#FFD780;'>Violet Arc</color>'s Conductive status to opponents.",
                         "Icon": "UI_Talent_S_Lisa_05"
                     },
                     {
-                        "Name": "정전기 역장",
-                        "Desc": "<color style='color:#FFD780;'>장미의 뇌광</color>의 공격을 받은 적은 방어력이 15% 감소한다. 지속 시간: 10초",
+                        "Name": "Static Electricity Field",
+                        "Desc": "Opponents hit by <color style='color:#FFD780;'>Lightning Rose</color> have their DEF decreased by 15% for 10s.",
                         "Icon": "UI_Talent_S_Lisa_06"
                     },
                     {
-                        "Name": "포션 통찰",
-                        "Desc": "포션 합성 시 20%의 확률로 일부 합성 재료를 반환한다",
+                        "Name": "General Pharmaceutics",
+                        "Desc": "When Lisa crafts a potion, she has a 20% chance to refund a portion of the crafting materials used.",
                         "Icon": "UI_Talent_Combine_Potion"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "무한의 전기회로",
-                        "Desc": "<color style='color:#FFD780;'>창뢰</color>를 길게 터치하면 적에게 명중할 때마다 리사의 원소 에너지를 2pt 회복한다.<br>이러한 방식을 통해 한 번에 원소 에너지를 최대 10pt까지 회복할 수 있다",
+                        "Name": "Infinite Circuit",
+                        "Desc": "Lisa regenerates 2 Energy for every opponent hit while holding <color style='color:#FFD780;'>Violet Arc</color>.<br>A maximum of 10 Energy can be regenerated in this manner at any one time.",
                         "Icon": "UI_Talent_S_Lisa_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "공간 전위 결계",
-                        "Desc": "<color style='color:#FFD780;'>창뢰</color>를 길게 누르면 아래의 효과가 발동한다<br> · 방어력+25%<br> · 리사의 경직 저항력 증가",
+                        "Name": "Electromagnetic Field",
+                        "Desc": "Holding <color style='color:#FFD780;'>Violet Arc</color> has the following effects:<br> · Increases DEF by 25%.<br> · Increases Lisa's resistance to interruption.",
                         "Icon": "UI_Talent_S_Lisa_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "공명의 뇌광",
-                        "Desc": "<color style='color:#FFD780;'>장미의 뇌광</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Resonant Thunder",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lightning Rose</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Lisa_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "비처럼 내리는 플라즈마",
-                        "Desc": "<color style='color:#FFD780;'>장미의 뇌광</color> 발동 시 방출하는 번개가 1~3개까지 증가한다",
+                        "Name": "Plasma Eruption",
+                        "Desc": "<color style='color:#FFD780;'>Lightning Rose</color> now unleashes 1-3 lightning bolts when it attacks.",
                         "Icon": "UI_Talent_S_Lisa_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "플라즈마 낙뢰",
-                        "Desc": "<color style='color:#FFD780;'>창뢰</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Electrocute",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Violet Arc</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Lisa_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "펄스의 마녀",
-                        "Desc": "리사가 등장할 때 주변의 적에게 <color style='color:#FFD780;'>창뢰</color>의 전기 전도 효과를 3스택 쌓는다.<br>해당 효과는 5초마다 1회만 발동한다",
+                        "Name": "Pulsating Witch",
+                        "Desc": "When Lisa takes the field, she applies 3 stacks of <color style='color:#FFD780;'>Violet Arc</color>'s Conductive status onto nearby opponents.<br>This effect can only occur once every 5s.",
                         "Icon": "UI_Talent_S_Lisa_04"
                     }
                 ]

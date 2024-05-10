@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소 피해를 준 후 6초 동안 캐릭터가 주는 피해가 <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7.5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10.5%</color> / <color style='color:#99FFFFFF'>12%</color>  증가한다. 최대 중첩수: 2회. 해당 효과는 1초마다 1번 발동한다"
+                    " "
                 ]
             }
         }

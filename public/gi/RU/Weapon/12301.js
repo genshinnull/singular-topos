@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "При HP ниже <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>85%</color> / <color style='color:#99FFFFFF'>90%</color>  врагу становится труднее прервать заряженную атаку. Также увеличивает урон заряженной атаки на <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>50%</color> ."
+                    " "
                 ]
             }
         }

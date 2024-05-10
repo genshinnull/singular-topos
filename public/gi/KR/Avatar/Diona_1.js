@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 사냥꾼의 사격술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 차가운 한기가 화살 촉에 모인다. 한기로 가득 찬 화살은 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Kätzlein Style",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "33.54%",
                                     "36.27%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "45.58%",
                                     "49.29%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "43.0%",
                                     "46.5%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "53.75%",
                                     "58.125%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "조준 사격",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풀차지 조준 사격",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,123 +204,123 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "꽁꽁젤리",
-                        "Desc": "꽁꽁젤리를 발사해 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주고 명중 시 보호막을 생성한다.<br>보호막의 피해 흡수량은 디오나 HP 최대치의 영향을 받고 지속 시간은 명중한 꽁꽁젤리 횟수에 영향을 받는다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>빠른 속도로 꽁꽁젤리를 2개 발사한다.<br><br><color style='color:#FFD780;'>홀드</color><br>빠른 속도로 뒤로 물러선 후 꽁꽁젤리를 5개 발사한다.<br>홀드로 생성된 보호막은 75%의 흡수량 보너스를 획득한다.<br><br>보호막은 <color style='color:#99FFFF;'>얼음 원소 피해</color>에 대해 250%의 흡수 효과가 있고 생성 시 현재 캐릭터에게 <color style='color:#99FFFF;'>얼음 원소를 잠깐 부착</color>한다.<br><br><i>처음엔 술에 얼음을 아무리 넣어도 주정뱅이들을 혼쭐내 줄 수 없었다. 하지만 디오나가 신의 눈을 얻으면서 그들의 관자놀이를 욱신거리게 만드는 이 꽁꽁젤리를 얻을 수 있게 됐다. 굿굿!</i>",
+                        "Name": "Icy Paws",
+                        "Desc": "Fires an Icy Paw that deals <color style='color:#99FFFF;'>Cryo DMG</color> to opponents and forms a shield on hit.<br>The shield's DMG Absorption scales based on Diona's Max HP, and its duration scales off the number of Icy Paws that hit their target.<br><br><color style='color:#FFD780;'>Press</color><br>Rapidly fires off 2 Icy Paws.<br><br><color style='color:#FFD780;'>Hold</color><br>Dashes back quickly before firing 5 Icy Paws.<br>The shield created by a Hold attack will gain a 75% DMG Absorption Bonus.<br><br>The shield has a 250% <color style='color:#99FFFF;'>Cryo DMG</color> Absorption Bonus, and will cause your active character to become affected by <color style='color:#99FFFF;'>Cryo</color> at the point of formation for a short duration.<br><br><i>When she first started bartending, Diona found that no matter how much ice she put in her cocktails, it would never do a drunkard any harm. That all changed when she received her Vision — now she can form ice cold enough to cause severe brainfreeze. Five out of five stars!</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Diona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "꽁꽁젤리 피해",
+                                "Desc": "Icy Paw DMG",
                                 "ParamLevelList": [
-                                    "개당 41.92%",
-                                    "개당 45.064%",
-                                    "개당 48.208%",
-                                    "개당 52.4%",
-                                    "개당 55.544%",
-                                    "개당 58.688%",
-                                    "개당 62.88%",
-                                    "개당 67.072%",
-                                    "개당 71.264%",
-                                    "개당 75.456%",
-                                    "개당 79.648%",
-                                    "개당 83.84%",
-                                    "개당 89.08%",
-                                    "개당 94.32%",
-                                    "개당 99.56%"
+                                    "41.92% per Paw",
+                                    "45.064% per Paw",
+                                    "48.208% per Paw",
+                                    "52.4% per Paw",
+                                    "55.544% per Paw",
+                                    "58.688% per Paw",
+                                    "62.88% per Paw",
+                                    "67.072% per Paw",
+                                    "71.264% per Paw",
+                                    "75.456% per Paw",
+                                    "79.648% per Paw",
+                                    "83.84% per Paw",
+                                    "89.08% per Paw",
+                                    "94.32% per Paw",
+                                    "99.56% per Paw"
                                 ]
                             },
                             {
-                                "Desc": "보호막 기본 흡수량",
+                                "Desc": "Base Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 7.2%+692.80658",
-                                    "HP 최대치의 7.74%+762.09686",
-                                    "HP 최대치의 8.28%+837.16132",
-                                    "HP 최대치의 9.0%+918.0",
-                                    "HP 최대치의 9.54%+1004.61285",
-                                    "HP 최대치의 10.08%+1097.0",
-                                    "HP 최대치의 10.8%+1195.16113",
-                                    "HP 최대치의 11.52%+1299.09656",
-                                    "HP 최대치의 12.24%+1408.80615",
-                                    "HP 최대치의 12.96%+1524.29004",
-                                    "HP 최대치의 13.68%+1645.54797",
-                                    "HP 최대치의 14.4%+1772.5802",
-                                    "HP 최대치의 15.3%+1905.3866",
-                                    "HP 최대치의 16.2%+2043.96716",
-                                    "HP 최대치의 17.1%+2188.32202"
+                                    "7.2% Max HP+692.80658",
+                                    "7.74% Max HP+762.09686",
+                                    "8.28% Max HP+837.16132",
+                                    "9.0% Max HP+918.0",
+                                    "9.54% Max HP+1004.61285",
+                                    "10.08% Max HP+1097.0",
+                                    "10.8% Max HP+1195.16113",
+                                    "11.52% Max HP+1299.09656",
+                                    "12.24% Max HP+1408.80615",
+                                    "12.96% Max HP+1524.29004",
+                                    "13.68% Max HP+1645.54797",
+                                    "14.4% Max HP+1772.5802",
+                                    "15.3% Max HP+1905.3866",
+                                    "16.2% Max HP+2043.96716",
+                                    "17.1% Max HP+2188.32202"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "꽁꽁젤리마다 1.8초",
-                                    "꽁꽁젤리마다 1.9초",
-                                    "꽁꽁젤리마다 2.0초",
-                                    "꽁꽁젤리마다 2.1초",
-                                    "꽁꽁젤리마다 2.2초",
-                                    "꽁꽁젤리마다 2.3초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초",
-                                    "꽁꽁젤리마다 2.4초"
+                                    "1.8s per Paw",
+                                    "1.9s per Paw",
+                                    "2.0s per Paw",
+                                    "2.1s per Paw",
+                                    "2.2s per Paw",
+                                    "2.3s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw"
                                 ]
                             },
                             {
-                                "Desc": "짧은 터치 재사용 대기시간",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "홀드 재사용 대기시간",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "특제 칵테일",
-                        "Desc": "독한 특제 얼음 칵테일을 던져 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 주고 서리 술안개 영역을 만든다.<br><br><color style='color:#FFD780;'>서리 술안개 영역</color><br> · 영역 내의 적은 <color style='color:#99FFFF;'>얼음 원소 지속 피해</color>를 받는다.<br> · 영역 내의 캐릭터는 HP를 지속해서 회복한다.<br><br><i>디오나마저 손사래를 치는 비인도적 레시피로 첫맛이 끔찍해 적에게 줄 것을 추천한다. 뒷맛은 산뜻하고 시원하나 코와 피부로만 느낄 수 있다.</i>",
+                        "Name": "Signature Mix",
+                        "Desc": "Tosses out a special cold brew that deals <color style='color:#99FFFF;'>AoE Cryo DMG</color> and creates a Drunken Mist in an AoE.<br><br><color style='color:#FFD780;'>Drunken Mist</color><br> · Deals continuous <color style='color:#99FFFF;'>Cryo DMG</color> to opponents within the AoE.<br> · Continuously regenerates the HP of characters within the AoE.<br><br><i>A horrific mix that even Diona considers inhumane. The horrifying foretaste should be left for one's opponents. It has a crisp aftertaste, but unfortunately, one can only feel it on one's nose and skin.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Diona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영역 지속 피해",
+                                "Desc": "Continuous Field DMG",
                                 "ParamLevelList": [
                                     "52.64%",
                                     "56.588%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 치유량",
+                                "Desc": "HP Regeneration Over Time",
                                 "ParamLevelList": [
-                                    "HP 최대치의 5.336%+513.19006",
-                                    "HP 최대치의 5.736%+564.51617",
-                                    "HP 최대치의 6.136%+620.11951",
-                                    "HP 최대치의 6.67%+680.0",
-                                    "HP 최대치의 7.07%+744.15765",
-                                    "HP 최대치의 7.47%+812.59253",
-                                    "HP 최대치의 8.004%+885.30457",
-                                    "HP 최대치의 8.538%+962.29376",
-                                    "HP 최대치의 9.071%+1043.56018",
-                                    "HP 최대치의 9.605%+1129.10376",
-                                    "HP 최대치의 10.138%+1218.92444",
-                                    "HP 최대치의 10.672%+1313.02234",
-                                    "HP 최대치의 11.339%+1411.39746",
-                                    "HP 최대치의 12.006%+1514.0498",
-                                    "HP 최대치의 12.673%+1620.97925"
+                                    "5.336% Max HP+513.19006",
+                                    "5.736% Max HP+564.51617",
+                                    "6.136% Max HP+620.11951",
+                                    "6.67% Max HP+680.0",
+                                    "7.07% Max HP+744.15765",
+                                    "7.47% Max HP+812.59253",
+                                    "8.004% Max HP+885.30457",
+                                    "8.538% Max HP+962.29376",
+                                    "9.071% Max HP+1043.56018",
+                                    "9.605% Max HP+1129.10376",
+                                    "10.138% Max HP+1218.92444",
+                                    "10.672% Max HP+1313.02234",
+                                    "11.339% Max HP+1411.39746",
+                                    "12.006% Max HP+1514.0498",
+                                    "12.673% Max HP+1620.97925"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "캣테일 히든 메뉴",
-                        "Desc": "<color style='color:#FFD780;'>꽁꽁젤리</color> 보호막의 보호를 받고 있는 캐릭터는 이동 속도가 10% 증가하고 스태미나 소모량이 10% 감소한다",
+                        "Name": "Cat's Tail Secret Menu",
+                        "Desc": "Characters shielded by <color style='color:#FFD780;'>Icy Paws</color> have their Movement SPD increased by 10% and their Stamina Consumption decreased by 10%.",
                         "Icon": "UI_Talent_S_Diona_05"
                     },
                     {
-                        "Name": "우스꽝스러운 취태",
-                        "Desc": "적이 <color style='color:#FFD780;'>특제 칵테일</color> 영역에 진입하면 15초 동안 공격력이 10% 감소한다",
+                        "Name": "Drunkards' Farce",
+                        "Desc": "Opponents who enter the AoE of <color style='color:#FFD780;'>Signature Mix</color> have 10% decreased ATK for 15s.",
                         "Icon": "UI_Talent_S_Diona_06"
                     },
                     {
-                        "Name": "무료 안주",
-                        "Desc": "회복류 요리를 완벽 조리하면 12% 확률로 요리량의 2배를 획득한다",
+                        "Name": "Complimentary Bar Food",
+                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "칵테일의 여운",
-                        "Desc": "<color style='color:#FFD780;'>특제 칵테일</color>의 효과 종료 후 디오나의 원소 에너지를 15pt 회복한다",
+                        "Name": "A Lingering Flavor",
+                        "Desc": "Regenerates 15 Energy for Diona after the effects of <color style='color:#FFD780;'>Signature Mix</color> end.",
                         "Icon": "UI_Talent_S_Diona_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "꽁꽁젤리 쉐이큰",
-                        "Desc": "<color style='color:#FFD780;'>꽁꽁젤리</color>로 주는 피해가 15% 증가하고 보호막 피해 흡수량이 15% 증가한다.<br>또한 꽁꽁젤리 명중 시 필드 주변의 다른 캐릭터에게도 피해 흡수량이 <color style='color:#FFD780;'>꽁꽁젤리</color>의 50%인 보호막이 생성된다. 지속 시간: 5초",
+                        "Name": "Shaken, Not Purred",
+                        "Desc": "Increases <color style='color:#FFD780;'>Icy Paws</color>' DMG by 15%, and increases its shield's DMG Absorption by 15%.<br>Additionally, when paws hit their targets, creates a shield for other nearby characters on the field with 50% of the <color style='color:#FFD780;'>Icy Paws</color> shield's DMG Absorption for 5s.",
                         "Icon": "UI_Talent_S_Diona_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "한, 한 잔 더?",
-                        "Desc": "<color style='color:#FFD780;'>특제 칵테일</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "A—Another Round?",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Signature Mix</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diona_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "주류업 킬러",
-                        "Desc": "<color style='color:#FFD780;'>특제 칵테일</color> 영역 내에서 디오나의 조준 사격 차지 시간이 60% 감소한다",
+                        "Name": "Wine Industry Slayer",
+                        "Desc": "Within the radius of <color style='color:#FFD780;'>Signature Mix</color>, Diona's charge time for aimed shots is reduced by 60%",
                         "Icon": "UI_Talent_S_Diona_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "투 샷, 더블 아이스",
-                        "Desc": "<color style='color:#FFD780;'>꽁꽁젤리</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Double Shot, on the Rocks",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Icy Paws</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diona_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "캣테일 마감시간",
-                        "Desc": "<color style='color:#FFD780;'>특제 칵테일</color> 영역 내의 캐릭터는 HP에 따라 아래의 효과를 갖는다:<br> · HP 50% 이하 - 받는 치유 보너스+30%<br> · HP 50% 초과 - 원소 마스터리+200pt",
+                        "Name": "Cat's Tail Closing Time",
+                        "Desc": "Characters within <color style='color:#FFD780;'>Signature Mix</color>'s radius will gain the following effects based on their HP amounts:<br> · Increases Incoming Healing Bonus by 30% when HP falls below or is equal to 50%.<br> · Elemental Mastery increased by 200 when HP is above 50%.",
                         "Icon": "UI_Talent_S_Diona_04"
                     }
                 ]

@@ -1991,14 +1991,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 戦列槍術 · 改",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Line Bayonet Thrust EX",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "53.13%",
                                     "57.455%",
@@ -2018,7 +2018,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "49.311%",
                                     "53.324%",
@@ -2038,7 +2038,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "27.645%+32.453%",
                                     "29.895%+35.094%",
@@ -2058,7 +2058,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "77.262%",
                                     "83.55%",
@@ -2078,7 +2078,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -2098,7 +2098,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -2118,7 +2118,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -2138,7 +2138,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -2160,14 +2160,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "近迫阻止射撃 · 速",
-                        "Desc": "シュヴルーズは銃床を素早く肩にあて、照準を覗き込み、敵を射撃して<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>シュヴルーズが射撃を行った後の一定時間、フィールド上の自身のキャラクターのHPを持続的に回復する。回復量はシュヴルーズのHP上限によって決まる。<br>長押しによって攻撃方法が変わる。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、照準範囲内の敵一体をロックオンし、より精確な阻止射撃を行う。シュヴルーズが「マグナムブレット」を持っている場合、代わりにそれを発射し、広範囲かつより大きな<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br>シュヴルーズは、周囲のチーム全員が過負荷反応を起こした時、「マグナムブレット」を1個獲得する。「マグナムブレット」は最大1個まで所持可能。<br><br><color style='color:#FFD780;'>アルケー：ウーシア</color><br>シュヴルーズの「近迫阻止射撃 · 速」が命中した時、迸発の刃を召喚し、ウーシアを帯びた<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。一定時間ごとに発動が可能。<br><br><i>「実は、訓練マニュアルには『阻止射撃』という用語しかなかった。だが、ある小説の主人公が、専門用語を用いた技名は味方の士気を上げ、その気迫で敵の先手を取れると言っていた…とても理にかなっていたから、マニュアルを変更したのだ。」</i>",
+                        "Name": "Short-Range Rapid Interdiction Fire",
+                        "Desc": "Chevreuse quickly shoulders her musket and fires at her opponent(s), dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>For a short duration after Chevreuse fires a shot, she will continuously restore HP to your active character on the field. The amount healed is based on her Max HP.<br>Hold to fire in a different fashion.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode, locking a target in her sights to fire a precise interdiction shot. If Chevreuse has an Overcharged Ball, then she will fire the Overcharged Ball instead, dealing greater <color style='color:#FF9999;'>Pyro DMG</color> in a larger area.<br>Chevreuse gains 1 Overcharged Ball every time a nearby character in the party triggers an Overloaded reaction, and can have up to 1 Overcharged Ball at a time.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, after Chevreuse's Short-Range Rapid Interdiction Fire hits, a Surging Blade will be called forth that deals Ousia-aligned <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><i>\"Actually, training regulations only had the phrase \"interdiction fire,\" but the protagonist of this novel believes that even how stylish your terminology is can affect how motivated your troops are, which can put your opponents on the back foot right from the get-go... I think that's a good point, so I changed the regulations!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Chevreuse_01",
                         "ParamDesc": [
                             {
-                                "Desc": "一回押しダメージ",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "115.2%",
                                     "123.84%",
@@ -2187,7 +2187,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "長押しダメージ",
+                                "Desc": "Hold DMG",
                                 "ParamLevelList": [
                                     "172.8%",
                                     "185.76%",
@@ -2207,7 +2207,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "「マグナムブレット」のダメージ",
+                                "Desc": "Overcharged Ball DMG",
                                 "ParamLevelList": [
                                     "282.4%",
                                     "303.58%",
@@ -2227,47 +2227,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続回復量",
+                                "Desc": "HP Regeneration Over Time",
                                 "ParamLevelList": [
-                                    "2.667%HP上限+256.79184",
-                                    "2.867%HP上限+282.47458",
-                                    "3.067%HP上限+310.29758",
-                                    "3.333%HP上限+340.26077",
-                                    "3.533%HP上限+372.36423",
-                                    "3.733%HP上限+406.60788",
-                                    "4.0%HP上限+442.99179",
-                                    "4.267%HP上限+481.51593",
-                                    "4.533%HP上限+522.1803",
-                                    "4.8%HP上限+564.98486",
-                                    "5.067%HP上限+609.92969",
-                                    "5.333%HP上限+657.01471",
-                                    "5.667%HP上限+706.24",
-                                    "6.0%HP上限+757.60553",
-                                    "6.333%HP上限+811.11127"
+                                    "2.667% Max HP+256.79184",
+                                    "2.867% Max HP+282.47458",
+                                    "3.067% Max HP+310.29758",
+                                    "3.333% Max HP+340.26077",
+                                    "3.533% Max HP+372.36423",
+                                    "3.733% Max HP+406.60788",
+                                    "4.0% Max HP+442.99179",
+                                    "4.267% Max HP+481.51593",
+                                    "4.533% Max HP+522.1803",
+                                    "4.8% Max HP+564.98486",
+                                    "5.067% Max HP+609.92969",
+                                    "5.333% Max HP+657.01471",
+                                    "5.667% Max HP+706.24",
+                                    "6.0% Max HP+757.60553",
+                                    "6.333% Max HP+811.11127"
                                 ]
                             },
                             {
-                                "Desc": "治療継続時間",
+                                "Desc": "Healing Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "迸発の刃のダメージ",
+                                "Desc": "Surging Blade DMG",
                                 "ParamLevelList": [
                                     "28.8%",
                                     "30.96%",
@@ -2287,56 +2287,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "迸発の刃の間隔",
+                                "Desc": "Surging Blade Interval",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "円形爆撃戦術 · 轟",
-                        "Desc": "シュヴルーズは銃を構え、敵に向けて轟榴弾を発射し<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。轟榴弾は命中した後、複数の二次榴弾に分裂する。<br>二次榴弾は短時間後に爆発し、近くの敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br><i>「理論上、正方形に並べた爆撃をすれば、陣形を構える敵を効果的に攻撃することができる。だが、残念ながら轟榴弾の爆発範囲はホールケーキのようにほぼ円形だ。そのため、飛び散る榴弾もケーキの上にある果物のように、円形にしか並べられないのだ。」</i>",
+                        "Name": "Ring of Bursting Grenades",
+                        "Desc": "Chevreuse fires an explosive grenade at opponents with her musket, dealing <color style='color:#FF9999;'>AoE Pyro DMG.</color> After the projectile hits, it will split into many secondary explosive shells.<br>The secondary explosive shells will burst after a short interval, dealing <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br><i>\"Theoretically, a rectangular blast would be most efficient at destroying enemy formations. Unfortunately, the cross-section of an explosive shock wave is round, like most cakes. So, the secondary explosive shells can only be arranged like the fruit on a cake, forming a ring around the edge.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chevreuse_01",
                         "ParamDesc": [
                             {
-                                "Desc": "轟榴弾のダメージ",
+                                "Desc": "Explosive Grenade DMG",
                                 "ParamLevelList": [
                                     "368.16%",
                                     "395.772%",
@@ -2356,7 +2356,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "二次榴弾のダメージ",
+                                "Desc": "Secondary Explosive Shell DMG",
                                 "ParamLevelList": [
                                     "49.088%",
                                     "52.77%",
@@ -2376,27 +2376,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2420,56 +2420,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "尖兵協同戦術",
-                        "Desc": "チーム全員の元素タイプが<color style='color:#FF9999;'>炎元素</color>と<color style='color:#FFACFF;'>雷元素</color>であり、かつ炎元素と雷元素のキャラクターが少なくとも一人ずついる時、シュヴルーズは周囲のチーム全員に「協同戦術」を付与する。付与されたキャラクターが過負荷反応を起こした後、その過負荷反応による影響を受けた敵の<color style='color:#FF9999;'>炎元素</color>耐性および<color style='color:#FFACFF;'>雷元素</color>耐性-40%、継続時間6秒。<br>チーム内キャラクターの元素タイプが固有天賦の条件を満たさない場合、既存の協同戦術効果はクリアされる。",
+                        "Name": "Vanguard's Coordinated Tactics",
+                        "Desc": "When all party members are <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> characters and there is at least one Pyro and one Electro character each in the party:<br>Chevreuse grants \"Coordinated Tactics\" to nearby party members: After a character triggers the Overloaded reaction, the <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> RES of the opponent(s) affected by this Overloaded reaction will be decreased by 40% for 6s.<br>The \"Coordinated Tactics\" effect will be removed when the Elemental Types of the characters in the party do not meet the basic requirements for the Passive Talent.",
                         "Icon": "UI_Talent_S_Chevreuse_05"
                     },
                     {
-                        "Name": "縦陣戦力統括",
-                        "Desc": "シュヴルーズが<color style='color:#FFD780;'>近迫阻止射撃 · 速</color>の「マグナムブレット」を発射した後、次の効果を発動する。シュヴルーズのHP上限を基準とし、HP上限1000毎に周囲のチームにいる<color style='color:#FF9999;'>炎元素</color>と<color style='color:#FFACFF;'>雷元素</color>キャラクターの攻撃力+1%、継続時間30秒。この方法でアップできる攻撃力は最大40%まで。",
+                        "Name": "Vertical Force Coordination",
+                        "Desc": "After Chevreuse fires an Overcharged Ball using <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color>, nearby <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> characters in the party gain 1% increased ATK for every 1,000 Max HP Chevreuse has for 30s. ATK can be increased by up to 40% in this way.",
                         "Icon": "UI_Talent_S_Chevreuse_06"
                     },
                     {
-                        "Name": "迅速行軍戦略",
-                        "Desc": "チーム内の自身のキャラクター全員がダッシュに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Double Time March",
+                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "戦線維持の胆力",
-                        "Desc": "フィールド上にいる「協同戦術」状態のキャラクター（シュヴルーズ自身を除く）が過負荷反応を起こした時、元素エネルギーを6ポイント回復する。この効果は10秒毎に1回のみ発動可能。<br>固有天賦「尖兵協同戦術」を解放する必要がある。",
+                        "Name": "Stable Front Line's Resolve",
+                        "Desc": "When the active character with the \"Coordinated Tactics\" status (not including Chevreuse herself) triggers the Overloaded reaction, they will recover 6 Energy. This effect can be triggered once every 10s.<br>You must first unlock the Passive Talent \"Vanguard's Coordinated Tactics.\"",
                         "Icon": "UI_Talent_S_Chevreuse_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "誘導殉爆の狙撃",
-                        "Desc": "<color style='color:#FFD780;'>近迫阻止射撃 · 速</color>の長押しによる攻撃が命中した時、命中した位置付近に連鎖殉爆を2回起こす。それぞれの殉爆はシュヴルーズの攻撃力120%分の<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。この効果は10秒毎に1回のみ発動可能。殉爆によるダメージは元素スキルダメージと見なされる。",
+                        "Name": "Sniper Induced Explosion",
+                        "Desc": "After Holding <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> and hitting a target, 2 chain explosions will be triggered near the location where said target is hit. Each explosion deals <color style='color:#FF9999;'>Pyro DMG</color> equal to 120% of Chevreuse's ATK. This effect can be triggered up to once every 10s, and DMG dealt this way is considered Elemental Skill DMG.",
                         "Icon": "UI_Talent_S_Chevreuse_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "熟練装弾の技術",
-                        "Desc": "<color style='color:#FFD780;'>近迫阻止射撃 · 速</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Practiced Field Stripping Technique",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chevreuse_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "多重速射の秘訣",
-                        "Desc": "<color style='color:#FFD780;'>円形爆撃戦術 · 轟</color>発動後、シュヴルーズが<color style='color:#FFD780;'>近迫阻止射撃 · 速</color>を長押しで発動すると、近迫阻止射撃 · 速にクールタイムが発生しない。この効果は最大で6秒間持続でき、近迫阻止射撃 · 速を2回長押しで発動した後に解除される。",
+                        "Name": "The Secret to Rapid-Fire Multishots",
+                        "Desc": "After using <color style='color:#FFD780;'>Ring of Bursting Grenades</color>, the Hold mode of <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> will not go on cooldown when Chevreuse uses it. This effect is removed after Short-Range Rapid Interdiction Fire has been fired twice using Hold or after 6s.",
                         "Icon": "UI_Talent_S_Chevreuse_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "火力増幅の毀傷",
-                        "Desc": "<color style='color:#FFD780;'>円形爆撃戦術 · 轟</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Enhanced Incendiary Firepower",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ring of Bursting Grenades</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chevreuse_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "罪過終止の追捕",
-                        "Desc": "<color style='color:#FFD780;'>近迫阻止射撃 · 速</color>の治療効果が12秒継続した後、周囲のチーム全員のHPを1回だけ回復する。回復量はシュヴルーズのHP上限の10%に相当する。<br>チームにいるキャラクターが「近迫阻止射撃 · 速」の治療効果を受けた後、<color style='color:#FF9999;'>炎元素ダメージ</color>+20%、<color style='color:#FFACFF;'>雷元素ダメージ</color>+20%、継続時間8秒。この効果は最大3層まで重ねられる。層ごとに継続時間は独立して計算される。",
+                        "Name": "In Pursuit of Ending Evil",
+                        "Desc": "After 12s of the healing effect from <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color>, all nearby party members recover HP equivalent to 10% of Chevreuse's Max HP once.<br>After a party member is healed by Short-Range Rapid Interdiction Fire, they gain a 20% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 8s. Max 3 stacks. Each stack's duration is counted independently.",
                         "Icon": "UI_Talent_S_Chevreuse_04"
                     }
                 ]

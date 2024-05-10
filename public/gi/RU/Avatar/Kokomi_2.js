@@ -4,444 +4,444 @@ var _AvatarFetterConfig_ = {
     "54": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Жители острова Ватацуми когда-то жили в Энканомии, на дне моря. И только благодаря милости божества по имени Оробаси, поднявшего их на поверхность, цивилизация острова Ватацуми существует сегодня. Когда Оробаси был убит Электро Архонтом, его тело осталось на земле в виде скелета, а его обида пропитала землю, породив Татаригами. Но его желание защитить остров Ватацуми не угасало. Эта воля живёт в крови клана Сангономии и следует за ним из поколения в поколение. Нынешняя наследница этого клана является Божественной Жрицей. Смысл этого таков: унаследовать волю божества в теле смертного и защищать эту землю и её народ вместо этого божества.",
+                "Title": "Character Details",
+                "Content": "The inhabitants of Watatsumi Island once lived in Enkanomiya, at the bottom of the sea.<br>It was only by the grace of the god Orobaxi bringing them up to the surface that the civilization of Watatsumi Island exists today.<br>When Orobaxi was slain by the Electro Archon, its body was left as a skeleton and its resentment permeated the land, giving rise to Tatarigami.<br>Yet its desire to protect Watatsumi Island never faded. This will lives on in the bloodline of the Sangonomiya Clan, and follows them from generation to generation.<br>The current heir to this bloodline is known as the Divine Priestess.<br>The meaning behind this is as such: to inherit the will of a god in a mortal's body, and to defend this land and its people in that god's stead.",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "В день, когда Кокоми стала Божественной Жрицей, бесчисленные жители острова Ватацуми по собственному желанию пришли в храм Сангономия, чтобы увидеть её. Удивление, подозрение, замешательство, усмешки... Их выражения были странными, и всё из-за того, что в их глазах она была слишком молода. Планы вынашивались, а вопросы были бесконечны. Амбициозные люди планировали сделать свой ход. Шторм приближался, и на острове Ватацуми не было покоя. Но всё вернулось на круги своя вскоре после того, как Кокоми заняла свой пост. Она была справедлива в распределении наград и наказаний, ценила вклад людей и была искусна в военном деле. Её способности быстро завоевали сердца большинства людей. «Всё будет хорошо, пока её превосходительство здесь». Вскоре это стало главной мантрой жителей острова.",
+                "Title": "Character Story 1",
+                "Content": "The day Kokomi ascended to the role of Divine Priestess, countless inhabitants of Watatsumi Island came to Sangonomiya Shrine of their own accord to see her.<br>Surprise, suspicion, confusion, chuckles... Their expressions were strange, all on account of her overly-young appearance in their eyes.<br>Plots were hatched and questions were endless. The ambitious planned to make their move. The storm was approaching, and all was not at peace on Watatsumi Island.<br>Yet all went back to business as usual not long after Kokomi ascended to her position.<br>She was fair in distributing rewards and punishments alike, appreciated the contributions of the people, and was militarily skilled. Her many abilities quickly won the hearts of most of the people.<br>\"Things will be alright as long as Her Excellency is here\" soon became the most widespread saying on the island.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "В победе или поражении играет роль множество факторов. Ландшафт, погода, разница в силе войск и качестве снаряжения... Все это требует тщательного рассмотрения. Те, кто слишком внимательно изучает детали, обычно не замечают изменений на поле боя, и большинство тех, кто говорит о стратегии, говорят о ней в теории. Только те, кто может понять как общую картину, так и мелкие детали, могут творить чудеса на поле боя. За всем этим стоят бесчисленные часы упорной работы, попыток вникнуть в причины своих неудач. В конце концов очень немногим удалось удержаться на этом уровне, но Кокоми не только преуспела в этом, она также разработала свой собственный уникальный тактический стиль. «Использовать стратегическую ситуацию, чтобы заставить противника сдаться, и выиграть войну с наименьшими потерями».",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История персонажа 3",
-                "Content": "На поле боя или за его пределами, Кокоми старается как можно лучше узнать своего врага. Она заранее прогнозирует все возможные сценарии и разрабатывает стратегии их решения, которые затем передаются в виде директив тем, кто исполняет её волю. Это привело к тому, что некоторые из этих директив были довольно толстыми и тяжелыми, но этот метод гарантировал стабильное развитие острова Ватацуми. Сегодня остров Ватацуми с каждым днём движется к большему процветанию, и по мере того, как всё более талантливые люди назначаются на должности, количество директив, которые Кокоми должна доставлять, уменьшается. По её мнению, это стоит отметить.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Когда у Кокоми есть свободное время, она отправляется на прогулки по острову Ватацуми в одиночестве. Она старается избегать людей, медленно прогуливаясь по фиолетовым лесам, иногда сидит на берегу моря и смотрит вдаль. Солнце и луна восходят над морем, звезды сияют в небесах, а шум волн радует слух и расслабляет душу. Иногда она даже кладёт ракушку на голову, чтобы потом, уходя, вернуть её на место. В её мыслях, возможно, какой-нибудь блуждающий краб заберётся внутрь и назовет эту ракушку домом. Иногда Кокоми занимается дайвингом, наслаждаясь спокойной атмосферой в одиночестве, а её заботы погружаются в глубины океана, когда вокруг плавают стаи рыб. Кокоми дорожит каждой достопримечательностью острова Ватацуми и помнит имя каждого его жителя. К сожалению, если пейзажи остаются, то сердца людей сложны и изменчивы. Победа достаточно проста по сравнению с трудной задачей сделать так, чтобы все жили счастливо. Это одна из тех вещей, которые всегда её беспокоят.",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Кокоми с юных лет была начитанной и особенно любила военные трактаты. Благодаря этому она получила обширный запас знаний, которые можно использовать в любой области. Результатом того, что она постоянно утопает в военных трактатах и иллюстрированных военных текстах, является то, что Кокоми не хватает навыков социального взаимодействия. Она не знает, когда это началось, но общение с людьми в конце концов стало для неё утомительным. После того, как она стала Божественной Жрицей, Кокоми не оставалось другого выбора, кроме как научиться многим вещам, которые она не умела делать раньше, будь то общение с людьми или выполнение обязанностей, которые её мало интересовали. Но, заставляя себя делать нелюбимые вещи, она серьёзно истощает свои запасы энергии и чувствует себя опустошённой. Поэтому Кокоми установила для себя систему измерения «энергии». Когда она делает то, что ей нравится, уровень её энергии повышается, и наоборот, когда она занимается нелюбимым делом, понижается. Когда у неё заканчивается энергия, Кокоми временно откладывает свои обязанности Божественной Жрицы в сторону и снова становится обычной домоседкой. Погружаясь в чтение книги по военной стратегии, отгораживаясь от остального мира, Кокоми получает временную передышку. Эти моменты очень ценны для неё.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Секретные записки",
-                "Content": "«Каков правитель, таков и народ». Эту заповедь Кокоми давным-давно услышала от своей матери. Роль Божественной Жрицы очень важна для острова Ватацуми, и люди всегда следят за каждым её шагом. То, что она любит, будет в моде, а от того, что ей не нравится, люди будут отдаляться. Кокоми, по правде говоря, не хочет влиять на жизнь людей, и поэтому редко раскрывает свои личные симпатии или антипатии. Она беспристрастно относится ко всем вещам и считает своими принципами справедливость суждений и справедливость в распределении наград и наказаний. Однако истинные чувства Кокоми бывают совершенно иными, поэтому она приготовила для себя тайную тетрадь. В неё заносятся не только перемены её энергии, но и настроения. Когда наступает глубокая ночь и мир затихает, Кокоми открывает её и записывает события дня, радостные, печальные или разочаровывающие. ...Конечно, это то, что не должен видеть никто другой.",
-                "Tips": [
-                    "Уровень дружбы 4",
-                    "Завершите главу «Мечты воинов подобны весенней траве»"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Лидер с сильной волей может вести людей в чётком направлении. Но Кокоми не имеет таких сильных идеалов. Вместо этого она уважает волю людей и хочет, чтобы каждый из них нашёл свой собственный путь. Как бескрайний океан может вместить бесчисленные души и их желания, так и Кокоми хочет, чтобы её правление было таким. Когда появился указ об Охоте на Глаза Бога, недовольство народа вылилось в крики восстания, и Кокоми подняла знамя сопротивления. После окончания войны сердца людей обратились к миру и стабильности, и Кокоми направила свою энергию на управление и экономику. Но что было источником этого труда? Была ли это роль Божественной Жрицы? Или это было результатом её собственного чувства долга? А может... и то и другое? У Кокоми, как Божественной Жрицы, есть собственный Глаз Бога. Начиная с того дня, когда она смотрела на море возле храма Сангономия, её желание не изменилось. «Я хочу защитить весь остров Ватацуми и позволить его жителям жить счастливо».",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Я Сангономия Кокоми, Божественная Жрица острова Ватацуми. В этом странствии с тобой я смогу расслабиться... Кхм, то есть, исследовать зарубежье. Не волнуйся, я оставила директивы и закончила планирование развития острова Ватацуми. Ничего страшного, если я ненадолго отлучусь.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Чтение",
-                "Content": "Многие работы, опубликованные издательским домом Яэ, глубоко иллюстрируют принципы военного искусства, и они мне очень нравятся.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Рыбы",
-                "Content": "Воля каждого живого существа достойна уважения, подобно морской рыбе, которая тоже имеет свой курс.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Подготовка",
-                "Content": "Чтобы пережить опасность, готовься к ней загодя.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Марш под дождём скрывает передвижения, но это серьёзное испытание на выносливость...",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Снег... доводилось ли тебе видеть такую красоту?",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Славная выдалась погода... Не желаешь прогуляться?",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Хм... Какой сильный ветер. Атака огнём была бы особенно эффективной.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро. Я только что прочитала интересный отрывок о военном искусстве. Хочешь, изучим его вместе?",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Хм... Для повышения эффективности в план полуденной битвы следует внести некоторые коррективы.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Хм? Уже вечер? Рядом с тобой время летит незаметно.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Доброй ночи. Набирайся сил для предстоящих битв.",
-                "Tips": []
-            },
-            {
-                "Title": "О Сангономии Кокоми: Директивы",
-                "Content": "Ситуация на поле боя настолько изменчива, что один неверный шаг может привести к поражению. Перед битвой я учитываю все обстоятельства, записываю их и составляю директивы, которые потом выдаются войскам. ...Но в настоящее время они чересчур на них полагаются. Они могли бы рассчитывать на свои силы, лучше оценивать ситуацию на поле боя и использовать возможности, если бы только читали больше военных книг.",
-                "Tips": []
-            },
-            {
-                "Title": "О Сангономии Кокоми: Отдых",
-                "Content": "Хм... Поскорее бы эта битва закончилась. Издательский дом Яэ опубликовал новую «Легенду о клинке». Как бы мне хотелось оказаться у себя и прочесть её от корки до корки...",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Кругозор",
-                "Content": "Моя мама учила меня, что хороший лидер должен иметь широкий кругозор и непредвзятый ум. Но в годы юности я разрывалась между Сангономией и армией. У меня никогда не было времени отправиться на собственное приключение. Поэтому... многое в них не понятно. Прошу простить меня за скудный опыт в этой области.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Недоразумение",
-                "Content": "Говорят, трудно читать мысли людей, но как жрица, я должна попытаться понять каждого человека. Давай начнём с тебя. Путешественни{F#ца}{M#к}, позволь угадать о чём ты сейчас думаешь?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Глаз Бога...",
-                "Content": "В моём понимании Глаза Бога - это символы желания, а желание - это по-настоящему ценная вещь. Именно поэтому было создано сопротивление - чтобы противостоять Охоте на Глаза Бога. Желание никогда не должно быть оставлено или насильно отнято.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся: Периодика",
-                "Content": "Среди различных журналов издательского дома Яэ моим фаворитом является «Искусство войны Тейвата». Смотри, в нём есть статьи о классических военных кампаниях, а также подробный анализ и комментарии известных стратегов. Есть несколько статей, которые мне особенно нравятся... Вот, позволь прочитать их тебе.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Давай поделимся: Погружение",
-                "Content": "Мир под водой не такой яркий и солнечный, как на суше. И всё же, когда я погружаюсь на глубину, моё сердце постепенно наполняется покоем. Рыбы движутся косяками вдалеке, медузы танцуют вокруг меня, и мои проблемы начинают просто стираться. Я могла бы как-нибудь сводить тебя посмотреть на это, что думаешь?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Я просто обожаю жемчужины Санго... Он не только источник дохода для острова Ватацуми, но и подарок самого моря.",
-                "Tips": []
-            },
-            {
-                "Title": "О Горо...",
-                "Content": "Горо - исключительный генерал... искренний, решительный и мужественный. У него братские отношения с солдатами и способен придумывать творческие планы сражений. Однако у него есть один недостаток... Он часто позволяет боевому азарту взять верх над разумом. Если вы когда-нибудь вместе отправитесь на поле боя, не забудьте хорошенько придержать его, когда всё начнётся.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Кудзё Саре...",
-                "Content": "Должна признать, что Кудзё Сара - противник, к которому нельзя относиться легкомысленно. Она редко прибегает к хитроумной стратегии, но её действия в открытом бою всегда достойны восхищения. Армия сёгуна полагается на её способности - они сплочены и готовы доблестно сражаться под её командованием даже до смерти. Её войска неоднократно представляли серьёзную угрозу для сопротивления.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О Яэ Мико...",
-                "Content": "Я слышала о великих деяниях Гудзи Яэ. По правде говоря, я считаю её выдающейся жрицей, и она прекрасно исполняет свои обязанности. Я слышала, что она даже отвечает за выпуск новелл издательского дома Яэ. Загадочная личность, если не сказать больше...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "О сёгуне Райдэн...",
-                "Content": "Теперь, когда Охота на Глаза Бога закончилась, остров Ватацуми снова вернулся к нормальной жизни. В мои намерения никогда не входило тщательно изучать, была сёгун права или нет, даже теперь. Меня волнует только будущее нашего острова. Я надеюсь, что сёгун выполнит своё обещание, и мы сможем жить в мире. Однако если наступит день, когда она снова забудет о чаяниях народа, я уверяю, мы не будем сидеть сложа руки.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "О Бэй Доу...",
-                "Content": "Ещё когда мы с Бэй Доу вместе устраивали засады против армии сёгуна, я высказывала опасения, что враг может обнаружить наше приближение. Но она заверила меня в непоколебимой дисциплине своего флота и в том, что рейды можно проводить без обнаружения. Она оказалась права. Теперь каждый раз, когда флот Ватацуми сталкивается с трудностями, я подумываю пригласить её, чтобы она дала совет...",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "О Кадзухе...",
-                "Content": "Кадзуха некоторое время состоял в рядах сопротивления. Если я не ошибаюсь, он очень хорошо ладил с Горо - они часто сражались бок о бок в бою. У Кадзухи беззаботный характер, он не любит ограничений, но когда он был в наших рядах, то беспрекословно выполнял все приказы. На мой взгляд, он не только выдающийся фехтовальщик, но и очень зрелый человек.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
-                ]
-            },
-            {
-                "Title": "О Сиканоине Хэйдзо...",
-                "Content": "Поначалу я была поражена, увидев на острове Ватацуми человека в форме комиссии Тэнрё. Самурай из комиссии Тэнрё никогда бы не проявил такую наглость, а шпион из комиссии, конечно же, не был бы таким заметным. Вскоре я узнала, что он был самопровозглашенным «детективом» по имени Сиканоин, и что он не интересовался ни военными, ни правительственными, ни коммерческими делами. Вместо этого он, похоже, прибыл для осмотра достопримечательностей. Разумеется, я следила за ним, но не предпринимала попыток убрать его с острова. Обязательно поговори с ним, если представится такая возможность.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "Узнать больше о Сангономии Кокоми I",
-                "Content": "Какой бы напряженной ни была ситуация, я должна сохранять спокойствие. Если я позволю беспокойству взять верх над собой, то чего я могу ожидать от окружающих?",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше о Сангономии Кокоми II",
-                "Content": "Легенда гласит, что наши предки жили в Энканомии в глубинах океана, а на поверхность нас вывел бог Оробаси. Я часто задаюсь вопросом, не слишком ли в подводном дворце темно? Каждый раз, когда я думаю об этом, я начинаю по-настоящему ценить свет...",
+                "Title": "Character Story 2",
+                "Content": "There are many factors involved in deciding victory or defeat.<br>Terrain, weather, differences in military strength and equipment quality... All of these require careful consideration.<br>Those who study the details too closely tend to miss changes on the field, and most who speak of strategy speak of it in a vacuum.<br>Only those who can grasp both the big picture and the small details can create miracles on the battlefield.<br>And behind all this lies countless hours of hard work delving into the reasons behind one's failures.<br>Few if any ever persevere to the end, but Kokomi was not only good at this but also possessed a unique tactical style.<br>\"Manipulate the larger strategic situation to force the other side to give up, and to win wars with the least amount of cost possible.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Сангономии Кокоми III",
-                "Content": "После твоего ухода солдаты Рыбы-меча II назначили временного командира, но все надеялись, что ты вернёшься. Я могла только сказать им, что тебе поручили важную одиночную миссию. Если у тебя будет возможность, навести их, я уверена, они будут рады тебя видеть.",
+                "Title": "Character Story 3",
+                "Content": "Whether on the battlefield or off it, Kokomi tries to \"know thy enemy\" as much as possible.<br>She tends to predict all possible scenarios beforehand and devise strategies to address them, which are then delivered as directives to those who enforce her will.<br>This has given rise to the issue of some of these directives being rather thick and heavy, but this method has guaranteed the stable development of Watatsumi Island.<br>Today, Watatsumi Island moves each day towards greater prosperity, and as more talented people have been appointed to office, the directives that Kokomi has to deliver have decreased.<br>As far as she is concerned, that is something worth celebrating.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Character Story 4",
+                "Content": "When Kokomi has the time to spare, she will go on walks on Watatsumi Island alone.<br>She often tries to avoid crowds, pacing slowly through the violet forests, sometimes sitting by the seaside and looking out into the distance.<br>The sun and the moon rise over the sea, the stars shine in their skies, and the sound of the waves is pleasing to the ear, relaxing the soul.<br>Sometimes she will even place a seashell on her head, only to put it back where she found it when she leaves.<br>In her mind, perhaps some wandering crab will burrow its way inside and call this shell home.<br>Sometimes, Kokomi will also go diving, enjoying the calm atmosphere by herself, her worries sinking into the ocean depths as schools of fish swim all around her.<br>Kokomi treasures every sight there is to be seen on Watatsumi Island, and she remembers the name of every person.<br>Sadly, while scenery remains, people's hearts are complex and changeable.<br>Victory is simple enough to attain compared to the mammoth task of making sure that everyone lives happily.<br>This dilemma has always troubled her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "Character Story 5",
+                "Content": "Kokomi has been well-read since she was young, and has a particular love for military treatises.<br>As such, Kokomi has a broad store of knowledge to be used in every field.<br>But another result of her constantly being buried in such treatises of war and illustrated military texts is that Kokomi lacks skill in social interaction. She does not know when it started, but interacting with people eventually became tiresome to her.<br>Having ascended to the role of Divine Priestess, Kokomi had no choice but to learn many things that she wasn't any good at before, whether it was dealing with people or performing duties that she had little interest in.<br>However, forcing herself to do things she holds little love for is a serious drain on her energy reserves, leaving her feeling quite exhausted.<br>As such, Kokomi set up an \"energy\" system of measurement for herself. When she does things she enjoys, her energy levels will increase, and the reverse is true when she trudges through unenjoyable slogs.<br>When she runs out of this energy, Kokomi will temporarily put her duties as the Divine Priestess aside and resume being an ordinary homebody.<br>Engrossing herself in the close reading of a book on military strategy, walling herself off from the rest of the world — thus does Kokomi reclaim a temporary respite from her busy existence.<br>These moments are of utmost value to her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Secret Notes",
+                "Content": "\"As the ruler is, so shall the people be.\"<br>This precept was something Kokomi heard from her mother a long time ago.<br>The Divine Priestess' role is one of utmost importance to Watatsumi Island, and its people's eyes are always upon her every move.<br>The things she loves will be in fashion, and the things she dislikes, the people will also distance themselves from.<br>Kokomi, in truth, has no wish to affect the people's lives, and as such has rarely ever revealed much of her personal likes or dislikes.<br>She treats all things with an egalitarian manner, and holds \"fairness of judgment\" and \"justice in dispensing rewards and punishment\" to be her guiding principles.<br>However, these are not necessarily her true feelings, and so she prepared a book of secret notes for herself.<br>Here, she records the fluctuations in both her energy levels and mood.<br>When the night deepens and the world falls silent, Kokomi will open this book and write the day's experiences, whether they be joyous, sad, or frustrating.<br>...Of course, this object is for her eyes only — and so it must remain.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Warriors' Dreams Like Spring Grass Renewing\""
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "A leader with a strong will can lead those around them in a clear direction.<br>However, Kokomi lacks such strong ideals. Instead, she respects the will of the people and wishes that they can each find their own way.<br>Just as the vast ocean can accommodate countless souls and their individual desires, so does Kokomi wish her rule could be.<br>When the Vision Hunt Decree came about, the resentment of the people turned into cries of revolt, and so Kokomi led them in raising the banner of resistance.<br>And once the war was over, the hearts of the people turned towards peace and stability, and so did Kokomi direct her energies towards governance and economics.<br>But what was the source of this toil? Was this the role of the Divine Priestess speaking? Or was this a product of her own sense of duty? Or perhaps... it was a bit of both?<br>As the Divine Priestess, Kokomi naturally has her own Vision. And ever since the day she looked out at the sea outside Sangonomiya Shrine, her wish has never once changed—<br>\"I wish to protect all of Watatsumi Island and allow its people to lead happy lives.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I am Sangonomiya Kokomi, the Divine Priestess of Watatsumi Island. My journey with you will be an opportunity to unwind... Ahem, I mean... to survey beyond our borders. Don't worry, I've left behind ample directives in my absence, and have also completed the island's projected development plans. Departing for a brief period will be of little consequence.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Reading",
+                "Content": "Yae Publishing House has released numerous works that lay out military strategy in a simple and pragmatic way. Those are my favorite.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Fish",
+                "Content": "Respect must be given to the will of every creature. Each fish in the ocean swims in its own direction.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Preparation",
+                "Content": "To survive hardship, you must prepare for hardship.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Marching in the rain conceals the sound of our arrival, but is also a test of stamina...",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "The snow... have you ever seen such beauty?",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Such fortunate weather... Care for a walk?",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Mm... High winds. An incendiary attack would be particularly effective.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning. I've just read a fascinating stratagem, would you like to study it together?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Mmmm... to improve efficiency, we must make some adjustments to our battle plan for the afternoon.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Mm? Night already? Time seems to slip away when I'm with you.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Good night. Garner your strength for the battles ahead.",
+                "Tips": []
+            },
+            {
+                "Title": "About Sangonomiya Kokomi: Directives",
+                "Content": "The battlefield is unpredictable — one false move could mark utter defeat. Before the onset of battle, I bring every possible scenario into consideration, and turn my thoughts into written directives. These are then issued to the troops. ...It does seem at present like they're somewhat over-reliant on the directives, which worries me... If they read up on military strategy themselves, they could begin to rely on their own ability to read the battlefield. I need them to be able to identify and seize opportunities in the heat of the moment.",
+                "Tips": []
+            },
+            {
+                "Title": "About Sangonomiya Kokomi: Relaxing",
+                "Content": "Mm... I hope we can put an end to this battle quickly. The Yae Publishing House has just released a new volume of \"A Legend of Sword.\" Ah, I'd like nothing more than to curl up with a copy in my room and read it front to back.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Experience",
+                "Content": "My mother once taught me that it takes a broad outlook to become a qualified leader. However, my younger years were mostly spent traveling between Sangonomiya and the army. I never had time to embark on my own adventure. So... there are many aspects of adventuring that I've yet to fully understand. Mm, you'll have to excuse my lack of experience in this area.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Confusion",
+                "Content": "It's said that the depths of a person's heart run deep indeed. Yet, as the Divine Priestess of Watatsumi Island, it is my duty to strive to understand each person's thoughts. Let's start with you, Traveler. What are you thinking about now? Let me take a guess...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "In my book, Visions are symbols of aspiration, and aspiration is a precious thing indeed. This is exactly why the resistance was formed — to oppose the Vision Hunt Decree. Aspiration should never be abandoned or forcibly taken away.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Periodicals",
+                "Content": "Among Yae Publishing House's various publications, my personal favorite is the \"Teyvat Art of War.\" See, it has articles on classic military campaigns, as well as detailed analysis and commentary from famous strategists. There are a few that I particularly enjoy... Here, let me read them to you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Diving",
+                "Content": "The world below water is not bright and sunny like that of dry land. Still, whenever I lend myself to the deep, my heart gradually fills with a permeating sense of peace. Fish move in faraway shoals, jellyfish dance around me, and my troubles start to simply wash away. Mmm... I could take you to see it sometime, what do you think?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "I simply love Watatsumi Sango Pearls... They're not just a source of income for Watatsumi Island, but a gift from the sea itself.",
+                "Tips": []
+            },
+            {
+                "Title": "About Gorou",
+                "Content": "Gorou is an exceptional general... sincere, determined, and courageous. He has a strong camaraderie with the troops and is able to come up with creative battle plans. He does, however, have one shortcoming... He often lets the excitement of battle get to his head. If you are ever deployed to the battlefield together, be sure to have a good rein on him when things get underway.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kujou Sara",
+                "Content": "Mmm... I must admit, Kujou Sara is an opponent that cannot be taken lightly. She seldom employs cunning strategy, but her performance in open warfare is always admirable. The Shogun's Army places great trust in her abilities — they are united and ready to fight valiantly under her command, even to the death. Her forces have been a serious threat to the resistance on multiple occasions.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yae Miko",
+                "Content": "I have also heard of Guuji Yae's great deeds. In all fairness, I hold her to be an outstanding shrine maiden, and she has performed her duties marvelously. I even heard that she holds responsibility where Yae Publishing House's light novels are concerned. An enigmatic individual to say the least...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "Now that the Vision Hunt Decree is over, Watatsumi Island has once again returned to normal life. It has never been my intent to scrutinize the rights and wrongs of the Shogun's actions, even to this day. What I do care about is the future of our island. It is my hope that the Shogun will fulfill her promise and that we can live with the Shogunate in peace. However, if there comes a day when she once again casts aside the aspirations of the people, I can assure you that we won't sit by and watch.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Узнать больше о Сангономии Кокоми IV",
-                "Content": "Я не собиралась становиться Божественной Жрицей. Моей единственной целью было изучить военную стратегию и стать советником. Таким образом, я могла бы оставаться за кулисами и уменьшить своё бремя. Судьба распорядилась иначе... Вы не можете противостоять тому, что течёт в ваших жилах.",
+                "Title": "About Beidou",
+                "Content": "Ah... back when Beidou and I were carrying out ambushes against the Shogun's Army together, I raised my concerns that the enemy might detect our approach. But Beidou assured me of her fleet's unwavering discipline, and that raids could be carried out without detection. In the end, she was right, and that's exactly what happened. Now, every time the Watatsumi fleet encounters some sort of bottleneck, I consider inviting her to come and give them her instruction. There's no doubt, she runs a tight ship...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About Kaedehara Kazuha",
+                "Content": "Kazuha once came and bunked with the resistance for a time. If I'm not mistaken, he got along very well with Gorou — they would often fight side-by-side in battle. Kazuha has a carefree personality and doesn't like constraints, but he would follow every command to the letter when he was among our ranks. In my opinion, not only is he an outstanding swordsman, but a very refined character.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "About Shikanoin Heizou",
+                "Content": "Initially, I was astonished to see anyone coming to Watatsumi Island wearing a Tenryou Commission uniform. A Tenryou Commission samurai would never be that brazen, and a Tenryou Commission spy would never be that conspicuous. Shortly after, I discovered that he was a self-proclaimed \"detective\" by the name of Shikanoin, and that he took no interest in military, government, or commercial affairs. Instead, he seemed to have arrived for a bit of sightseeing. As such, I set a few eyes on him, but refrained from taking any action to remove him from the island. Be sure to talk to him if the chance ever presents itself.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Sangonomiya Kokomi: I",
+                "Content": "No matter how pressing the situation may become, I must remain composed. If I let the stress get to me, then what can I expect from others around me?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Sangonomiya Kokomi: II",
+                "Content": "Legend has it that our ancestors lived in a palace in the depths of the ocean, and that the god, Orobashi, brought us to the surface. I've often wondered, wouldn't a palace like that be too dark? Every time I think about it, I start to really appreciate the light...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Sangonomiya Kokomi: III",
+                "Content": "After you left, the soldiers of Swordfish II nominated a temporary captain, but everyone was hoping that you'd return. I could only tell them that you'd been tasked with an important solo mission. If you get the chance, you should go visit them, I'm sure they'd love to see you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Omnipresence Over Mortals\""
+                ]
+            },
+            {
+                "Title": "More About Sangonomiya Kokomi: IV",
+                "Content": "A long time ago, I had no intention of becoming the Divine Priestess. My only goal was to study military strategy and become an adviser. That way, I could remain behind the scenes and lessen my overall burden. *sigh* Fate had other ideas in store... You can't defy that which flows in your veins.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Сангономии Кокоми V",
-                "Content": "Став Божественной Жрицей, я постепенно привыкла к этой жизни. По крайней мере, у меня есть возможность что-то изменить, если это меня не устраивает. Что ещё важнее, этот титул позволил мне встретить тебя, не так ли?",
+                "Title": "More About Sangonomiya Kokomi: V",
+                "Content": "After becoming the Divine Priestess, I gradually grew accustomed to this life. At the very least, I have the power to change something when it doesn't sit well with me. More importantly, this title allowed me to meet you, did it not?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Сангономии Кокоми...",
-                "Content": "Что мне нравится? Я люблю найти тихое место и в одиночестве читать книги по стратегии... Целый день, без перерыва. Я была бы ещё счастливее, если бы мы читали их вместе. Одно но... Тебе придётся спать на полу.",
+                "Title": "Sangonomiya Kokomi's Hobbies",
+                "Content": "Huh? What do I enjoy? Simple. I like to find a quiet place by myself and read books on strategy... Ahh, the whole day, without interruption. I'd be even happier if we looked over some of it together. One thing though... You'd have to sleep on the floor.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Сангономии Кокоми...",
-                "Content": "Честно говоря, я не особенно умею общаться с другими. Хотя я могу изображать Божественную Жрицу, это отнимает очень много сил и энергии. Когда силы заканчиваются, я начинаю проявлять себя не с самой лучшей стороны. Народу острова Ватацуми нужен идеальный лидер, а не маленькая девочка, которая любит сидеть дома.",
+                "Title": "Sangonomiya Kokomi's Troubles",
+                "Content": "To be quite honest, I'm not particularly skilled at communicating with others. Putting on my \"Divine Priestess airs\" certainly makes things easier, but once I run out of energy, I start to get a bit negative. I prevent others from seeing that side of me at all costs. The people of Watatsumi Island need a perfect leader, not some girl who likes to wile away her time at home.",
                 "Tips": [
                     "Complete \"Warriors' Dreams Like Spring Grass Renewing\""
                 ]
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Я просто обожаю есть яичные суши. Ингредиенты легко найти, а приготовить их просто... Они идеально подходят для военной жизни. Яичные суши в разгар войны могут показаться роскошью, но в большинстве случаев такая простая еда нравится солдатам.",
+                "Title": "Favorite Food",
+                "Content": "I just love eating Bird Egg Sushi. The ingredients are easy to find, and it's simple to prepare... Ah... perfect for military life. Sitting down to eat Bird Egg Sushi in the midst of war might seem a bit extravagant, but in most cases, simple food like this brings great satisfaction to the soldiers.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "М-м-м... По правде говоря, я не люблю морепродукты. Но, пожалуйста, держи это в строгой тайне. Рыбная промышленность очень важна для острова Ватацуми, и если просочится слух, что морепродукты мне не по вкусу, боюсь, жители будут вне себя от беспокойства.",
+                "Title": "Least Favorite Food",
+                "Content": "Mm... If I had to say, I'm not fond of any sort of seafood. But please, keep this strictly confidential. The fishing industry is essential to Watatsumi Island, and if word were to get out that seafood wasn't my thing, I'm afraid morale would be gravely affected.",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Ох, как вкусно! А ещё моя энергия... Кхм... Не обращай внимания...",
+                "Title": "Receiving a Gift: I",
+                "Content": "Yummy, this is delicious! And it seems my energy is also... Ahem, I mean... Never mind...",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Мне нравится не торопиться и есть медленно, так я могу наслаждаться вкусом дольше.",
+                "Title": "Receiving a Gift: II",
+                "Content": "I like to take my time and eat slowly, that way I can enjoy it for longer.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Хм, похоже, мы зашли в тупик.",
+                "Title": "Receiving a Gift: III",
+                "Content": "Oh, it seems we're at an impasse.",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днем рождения! Какие у тебя планы на этот день? Почему бы нам не отпраздновать его на острове Ватацуми? Сначала я поведу тебя встречать восход солнца, потом мы можем заняться дайвингом, чтобы спастись от полуденной жары. Вечером мы можем прогуляться вокруг храма Сангономия. Если пойдёт дождь, мы найдём уютное местечко, где можно спрятаться с несколькими книгами по стратегии, и попробуем вместе испечь торт! В любом случае не нужно ничего планировать, великий стратег уже всё продумала!",
+                "Title": "Birthday",
+                "Content": "Happy birthday! So, what are your plans for the day? Oh, why don't we celebrate on Watatsumi Island? First, I'll take you out at daybreak to see the sunrise, then we can go diving during the heat of the day. In the evening, we can go for a stroll around Sangonomiya Shrine. If it rains, we'll find somewhere cozy to hide out with a few strategy books, and try to bake a cake together! In any case, no need to plan anything, the grand strategist has everything thought out for you!",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Я не сторонница грубой силы. Но становиться сильнее тоже неплохо.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Brute force is not my modus operandi. But becoming stronger isn't a bad thing.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Энергия во мне бьёт ключом... В нашей следующей битве мы будем грозной силой.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "I'm just bubbling with energy... We'll make a formidable force in our next fight.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Яркая луна сияет над тёмным морем, волны накатывают одна за другой. С ростом силы изменяются течения моей души.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "The moon shines bright over the depths of the seas as the tides come and go. It seems that as I go from strength to strength, so does my state of mind flow.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Я нередко сомневалась в собственных силах. Я задумывалась, достоин ли кто-то вроде меня стать Божественной жрицей? Но теперь меня такие мысли не посещают. Вместе с тобой я могу легко преодолеть любые трудности.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I often used to succumb to self-doubt. I would think to myself, \"Can a person like me really hold the title of Divine Priestess?\" Now, the thought hardly crosses my mind. When I'm with you, I seem to be able to cut straight through most problems.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Позволь мне!",
+                "Title": "Elemental Skill: I",
+                "Content": "Allow me!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Держать строй.",
+                "Title": "Elemental Skill: II",
+                "Content": "Hold the line.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Отдых и восстановление.",
+                "Title": "Elemental Skill: III",
+                "Content": "Rest and rebuild.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Соглашение глубин.",
+                "Title": "Elemental Burst: I",
+                "Content": "Covenant of the Deep.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Вздымающийся прилив!",
+                "Title": "Elemental Burst: II",
+                "Content": "Billowing surge!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Покровительство течений!",
+                "Title": "Elemental Burst: III",
+                "Content": "Torrents, bring refuge!",
                 "Tips": []
             },
             {
-                "Title": "Начало спринта I",
-                "Content": "Выдвигаемся.",
+                "Title": "Sprint Start: I",
+                "Content": "Let's move out.",
                 "Tips": []
             },
             {
-                "Title": "Запуск планера I",
-                "Content": "Дух захватывает.",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Breathtaking.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Нет ничего важнее снабжения.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Provisions are vital.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Мы должны распределить провиант наилучшим образом.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "We should make the most of these supplies.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Эм... Вот она какая... Радость приключений.",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Mm... So this is the thrill of adventure...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Нужно передохнуть...",
+                "Title": "Low HP: I",
+                "Content": "Fatigue is setting in...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Необходимо изменить тактику.",
+                "Title": "Low HP: II",
+                "Content": "Time to switch tactics.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Предусмотрительность ведёт к победе.",
+                "Title": "Low HP: III",
+                "Content": "Foresight brings victory.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Подкрепление прибыло!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Reinforcements have arrived!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Отступаем.",
+                "Title": "Ally at Low HP: II",
+                "Content": "Fall back.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Нам нужна новая стратегия...",
+                "Title": "Fallen: I",
+                "Content": "New strategy needed...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Ошибка суждения...",
+                "Title": "Fallen: II",
+                "Content": "A lapse in judgment...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Я не повторю прежней ошибки...",
+                "Title": "Fallen: III",
+                "Content": "Must learn from my mistakes...",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Дерзкий ход!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "A brash maneuver!",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Непростая битва...",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Uphill battle...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Нам понадобится стратегия...",
+                "Title": "Joining Party: I",
+                "Content": "We'll need a strategy...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Не волнуйтесь, мы обязательно победим.",
+                "Title": "Joining Party: II",
+                "Content": "Take heart, victory will be ours.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Всё готово. Выдвигаемся.",
+                "Title": "Joining Party: III",
+                "Content": "All is accounted for, let's move out.",
                 "Tips": []
             }
         ]
@@ -453,8 +453,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Коралловая волна",
-                "Desc": "Костюм Сангономии Кокоми. Благородное одеяние, украшенное драгоценностями острова Ватацуми.",
+                "Name": "Sparkling Coralbone",
+                "Desc": "Sangonomiya Kokomi's outfit. A noble's dress decorated with little precious objects produced in Watatsumi Island.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -462,17 +462,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108340,
             "JD": 108326,
-            "Name": "<b>Стратегия неожиданности</b>",
-            "Eff": "Восстанавливает выбранному персонажу 16% HP + 1350 HP.",
-            "Desc": "Фирменное блюдо Сангономии Кокоми. Яичная оболочка завёрнута в форме мешочка с маленьким симпатичным рыбьим хвостиком на конце. Такая подача вызывает у людей любопытство, какое сокровище скрывается внутри. Они не могут удержаться и в итоге съедают его. И вот они видят улыбку на лице Кокоми. Неужели их переиграли?",
+            "Name": "<b></b>",
+            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
+            "Desc": "Sangonomiya Kokomi's specialty. The egg is wrapped up almost like a package, and the fish tail at the end is both small and very cute. It really makes you wonder what's inside the package, but at the same time, you can't bear to eat such a beautiful-looking thing... You glance at the crystal-clear smile in Kokomi's eyes. Ah, darn it, you've fallen for her trick, haven't you?",
             "Recipe": {
                 "100062": 1,
                 "100092": 1
             }
         },
         "Namecard": {
-            "Name": "<b>Морская бездна</b>",
-            "Desc": "Именная карта.<br>Все жители острова Ватацуми знают эту легенду: глубоко под морскими волнами лежит их старый дом.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>All Watatsumi islanders know this tale: that deep beneath the waves lies their former home.",
             "Pic": "UI_NameCardPic_Kokomi_P"
         }
     }

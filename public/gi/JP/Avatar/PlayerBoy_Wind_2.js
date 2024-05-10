@@ -4,1053 +4,1053 @@ var _AvatarFetterConfig_ = {
     "5": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "調停者は死に瀕し、創造主は未だ訪れぬ。<br>だが、世界は二度と燃えぬ。あなたが「神」の座に就くから。",
+                "Title": "Character Details",
+                "Content": "The keeper is fading away; the creator has not yet come.<br>But the world shall burn no more, for you shall ascend.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "見知らぬ空の下、旅人は砂浜に立っていた。<br>あなたたちは旅をする双子で、いくつもの世界を渡って、星屑に分かれた国境を乗り越えてきた。<br>この「テイワット」という大陸に降臨する前に、あなたはこの世界と仲良くなろうと思った。<br>だが目を覚ますと目の前は天地異変と災禍の光景だった。——<br>でもあなたたちがここを離れて、次の世界へ行こうとした時…見知らぬ神が、あなたたちの前に現れた。<br>塵一つもない神が濁世の天空に浮かび、<br>あなたを俯瞰していた。<br>神があなたの唯一の血縁者を奪い去った。そしてあなたは封印され眠りへと落ちた。<br>再び目を覚ませば、目の前の光景が変わった。<br>そこは戦火もなく、見たことのない世界だった。<br>自分は何年眠っていたのか？答える人など誰一人いない<br>そしてかつて会ったその神の居場所を突き止めるために、君はひとり、旅に出た…",
+                "Title": "Character Story 1",
+                "Content": "A boy and a girl stood amidst the tumult, under an unfamiliar sky.<br>You were a pair of traveling twins, passing through countless worlds during your journey.<br>Descending upon a continent named Teyvat, you hoped that you would be able to enjoy your time here.<br>But as you awoke among the falling stars, you saw the world in turmoil, a cataclysm raging across the land...<br>You sought to leave this place and move on to the next world, but then an unknown god stood before you, barring the way.<br>This deity was spotless, floating over a world of chaos.<br>Looking down on you.<br>The god took your only kin away, and you were sealed and cast into a deep slumber filled with nightmares...<br>When you reawakened, the world was changed.<br>The flames of war raged no longer, and nothing was left that looked familiar.<br>How long had you been asleep? You had no answers.<br>Thus, you began a lonely journey, seeking the deity that you had once laid eyes upon...",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "その後、あなたは旅の仲間パイモンと出会い、共に旅をしていた。<br>あなたはこの世界に7つの神が存在し、「俗世の七執政」の名の下で、7つの国を統治しているという情報を手に入れた。<br>最初の行き先は、詩とお酒の自由の都——モンド。それが風神の造った国。<br>異邦人としてモンドに足を踏み入れた時、モンドはほかの国と同じように人類と人類以外の双方から脅威を受けていた。<br>人類以外の脅威というのは、非人類によって結成された「アビス教団」のこと。<br>人類内部の脅威とは、スネージナヤの神である氷の女皇の野望。<br>アビス教団は風神の眷属——モンドの「四風守護」の東風の龍を腐敗させた。<br>スネージナヤの使節団は口実をつけて、モンドに圧力をかけた。<br>内外の危機に直面する時、モンド神が戻ってきた。風の神は吟遊詩人と化し、あなたと共に巨龍を救い出すことになる。<br>この時のあなたはまだ気づいていない。深淵に落ちた巨龍の瞳に映ったあの人影は…<br>深淵を統べる者。<br>かつて、あの少女があなたと共にいくつもの世界を渡って、星屑に分かれた国境を乗り越えていた。",
+                "Title": "Character Story 2",
+                "Content": "After that, you met Paimon, and wandered together for some time.<br>You learned that this world has seven deities who rule the seven nations as the Seven Archons.<br>Your first stop was the free city of wine and song, Mondstadt, a city built by the Anemo Archon.<br>As you stepped into Mondstadt as an outlander, it was, as the other nations were, beset on both sides by non-human and human threats.<br>The non-human threat was comprised of the confederacy known as the Abyss Order.<br>The human threat, on the other hand stemmed, from the ambition of the Tsaritsa, god of Snezhnaya.<br>The Abyss Order had corrupted an ally of the Anemo Archon, the Dragon of the East of the Four Winds of Mondstadt.<br>The envoys of Snezhnaya, for their part, used this opposition to the Abyss as an excuse to put pressure on Mondstadt.<br>These threats from without and within caused the return of the Anemo Archon, who took on the form of a bard and joined you in your journey to save the dragon.<br>Yet there was something then that you did not see — for as the dragon fell to the Abyss, a certain figure had been reflected in its eyes...<br>The one who rules the Abyss.<br>She had once traveled with you, and you had once crossed many worlds together.",
                 "Tips": [
-                    "シナリオ「龍と自由の歌」をクリアする"
+                    "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "未開放",
+                "Title": "Character Story 3",
+                "Content": "Not yet available",
                 "Tips": [
-                    "シナリオ「？？？」をクリアする"
+                    "Complete \"???\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー4",
-                "Content": "未開放",
+                "Title": "Character Story 4",
+                "Content": "Not yet available",
                 "Tips": [
-                    "シナリオ「？？？」をクリアする"
+                    "Complete \"???\""
                 ]
             },
             {
-                "Title": "キャラクターストーリー5",
-                "Content": "未開放",
+                "Title": "Character Story 5",
+                "Content": "Not yet available",
                 "Tips": [
-                    "シナリオ「？？？」をクリアする"
+                    "Complete \"???\""
                 ]
             },
             {
-                "Title": "運命の織機",
-                "Content": "未開放",
+                "Title": "Loom of Fate",
+                "Content": "Not yet available",
                 "Tips": [
-                    "シナリオ「？？？」をクリアする"
+                    "Complete \"???\""
                 ]
             },
             {
-                "Title": "神の目",
-                "Content": "抗えぬ運命を前にした時、人々は自身の無力を嘆く。<br>しかし人生の最も険しい分岐点にて、その渇望が極致となれば、神の視線は降りる。<br>それが「神の目」。神に認められし者が得られる外付けの魔力器官、元素の力を引き出す物。<br>天の上は神々の領域。地上にいる選ばれし「神の目」の所有者は、死後、天空の領域に入ることを許されている。<br>この世界に来てから、よく人々からこのことを聞かされる。<br>あなたは「神の目」を手に入れることはできない。外界の者はただただ見ていることしかできない…<br>一瞬の渇望を一生かけて貫く、これは良いことなのか？それとも悪いことなのか？<br>数々の世界を渡る旅の中で、「神の目」のような、時間をかけて考えなければといけないことはまだまだたくさんある…",
+                "Title": "Vision",
+                "Content": "When faced with circumstances that they cannot control, humans often bemoan their powerlessness.<br>But if a person is found to have surpassing ambition even as their life reaches such a desperate turning point, then the gods would look upon them with favor.<br>This favor is the Vision, an external magical focus given to those who have been acknowledged by the gods which they can use to channel elemental power.<br>Celestia is the realm of the gods, and the wielders of Visions walk the earth below. When they depart from this world, the chosen will ascend.<br>After coming to this world, you often hear people speak of such things.<br>You, for your part, can never receive a Vision, for an alien lifeform does not belong...<br>Is it wise to allow a moment's ambition to dominate one's entire life?<br>You have needed to consider many such thought-provoking questions, ones that require lengthy consideration, during your journey through many worlds...",
                 "Tips": [
-                    "シナリオ「風を捕まえる異邦人」をクリアする"
+                    "Complete \"The Outlander Who Caught the Wind\""
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "風車について…",
-                "Content": "<color=#37FFFF>パイモン：</color>モンドには風車がたくさんあるよな。<br><color=#37FFFF>{NICKNAME}：</color>モンド城は水平面より上にあるから、風車を使って水をくみ上げてるんだっけ。<br><color=#37FFFF>パイモン：</color>正解！モンドの四季はいずれも風が付きものだからな、おかげで水源の供給も安定してるんだ。<br><color=#37FFFF>パイモン：</color>それに、風車は「見える風」だろ——それから、風鈴は「聞こえる風」だ。<br><color=#37FFFF>パイモン：</color>みんな風神の加護を代表する縁起物みたいなものだな。<br><color=#37FFFF>{NICKNAME}：</color>なるほど、パイモンと同じマスコットみたいなものか。<br><color=#37FFFF>パイモン：</color>違う！風車は木でできたもので非常食には使えないし、歯みがきぐらいにしか使えないだろ！<br><color=#37FFFF>{NICKNAME}：</color>……<br><color=#37FFFF>{NICKNAME}：</color>…ツッコんだ方がいい？",
+                "Title": "About the Windmills",
+                "Content": "<color=#37FFFF>Paimon:</color> Mondstadt has so many windmills, doesn't it?<br><color=#37FFFF>Traveler:</color> Well, the city is built above water, so it probably relies on the windmills to draw the water upwards.<br><color=#37FFFF>Paimon:</color> That's correct! The winds blow through Mondstadt all year, so this supply of water is very stable.<br><color=#37FFFF>Paimon:</color> Also, the windmills are what they call \"visible winds\" — and wind chimes are called the \"audible winds.\"<br><color=#37FFFF>Paimon:</color> Paimon guesses they can be thought of as mascots and prayers to the Anemo Archon for protection.<br><color=#37FFFF>Traveler:</color> Ah, mascots. So, like you then, Paimon?<br><color=#37FFFF>Paimon:</color> No! Not at all! They're made of wood, and you can't eat them in an emergency either, 'cause all you'll do is grind your teeth down!<br><color=#37FFFF>Traveler:</color> Uhh...<br><color=#37FFFF>Traveler:</color> ...I don't know what to say to that.",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "酒場のオーナーについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>大量のチップを渡せば、酒場のオーナーから小声で情報を教えてもらえるって聞いたけど。<br><color=#37FFFF>パイモン：</color>「エンジェルズシェア」か？でも、ディルックの旦那は金持ちだって聞いたぞ。<br><color=#37FFFF>パイモン：</color>どれくらいチップを渡したら、彼に「大量」だって思われるんだ？<br><color=#37FFFF>{NICKNAME}：</color>うーん…俺の勘違いだったかな。<br><color=#37FFFF>{NICKNAME}：</color>別の世界で聞いた話だったのかもしれない…<br><color=#37FFFF>パイモン：</color>いろんな世界に行ったんだな。",
+                "Title": "About the Tavern Owner",
+                "Content": "<color=#37FFFF>Traveler:</color> I've heard that if you give tavern owners a considerable tip, they'll be willing to give some information on the down low.<br><color=#37FFFF>Paimon:</color> You mean the Angel's Share? But Master Diluc seems like a very rich man.<br><color=#37FFFF>Paimon:</color> How big a tip is \"considerable,\" anyway?<br><color=#37FFFF>Traveler:</color> Uh... Maybe I might have heard wrong.<br><color=#37FFFF>Traveler:</color> Or maybe I might have heard this rumor in another world...<br><color=#37FFFF>Paimon:</color> You sure have been to many worlds, haven't you?",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "シードル湖について…",
-                "Content": "<color=#37FFFF>パイモン：</color>シードル湖は凍らない湖だから、1年中凍ることはないぞ。<br><color=#37FFFF>パイモン：</color>モンド最高のリンゴ酒は、この湖の甘い水を使ってるんだ。<br><color=#37FFFF>パイモン：</color>この湖の水って本当に美味しいんだぞ！オイラなんて1秒で2瓶飲める！<br><color=#37FFFF>{NICKNAME}：</color>すごいな。<br><color=#37FFFF>パイモン：</color>フフン。<br><color=#37FFFF>{NICKNAME}：</color>パイモンのような体でそんなに水を飲んで…<br><color=#37FFFF>{NICKNAME}：</color>風スライムみたいに空気漏れして飛んだりしないんだ…<br><color=#37FFFF>パイモン：</color>フン、美味しい飲み物は別腹だ。<br><color=#37FFFF>{NICKNAME}：</color>うん…世界って広い、時間をかけて考えないといけないことがまだまだある…",
+                "Title": "About Cider Lake",
+                "Content": "<color=#37FFFF>Paimon:</color> Cider Lake never freezes, no matter what time of year it is.<br><color=#37FFFF>Paimon:</color> The best apple ciders in Mondstadt can only be made using the fresh water from this lake.<br><color=#37FFFF>Paimon:</color> It really does taste great! Paimon could drink two big bottles in a second!<br><color=#37FFFF>Traveler:</color> Wow.<br><color=#37FFFF>Paimon:</color> Tee-hee!<br><color=#37FFFF>Traveler:</color> With your size, I can't believe that you can drink that much liquid...<br><color=#37FFFF>Traveler:</color> ...And not explode like an Anemo Slime.<br><color=#37FFFF>Paimon:</color> Paimon has a special stomach just for tasty drinks!<br><color=#37FFFF>Traveler:</color> A special stomach? ...I have so many questions about how this world works.",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "禁書エリアの本について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>リサさんが前に言った「禁書エリア」の本…<br><color=#37FFFF>{NICKNAME}：</color>気にならない？どんな本が禁書エリアにあるんだろうか？<br><color=#37FFFF>{NICKNAME}：</color>もしかして…<br><color=#37FFFF>{NICKNAME}：</color>子供向けじゃない本でもあるのかな…？<br><color=#37FFFF>パイモン：</color>なに？『イノシシプリンセス』でさえ禁書エリアじゃないのに！<br><color=#37FFFF>パイモン：</color>あれより子供向けじゃない本があるのか？気になってきたぞ！",
+                "Title": "About the Library's Restricted Section",
+                "Content": "<color=#37FFFF>Traveler:</color> About those books in the \"restricted section\" that Lisa mentioned...<br><color=#37FFFF>Traveler:</color> Have you ever wondered what sort of books might be kept in there?<br><color=#37FFFF>Traveler:</color> Perhaps...<br><color=#37FFFF>Traveler:</color> ...It contains books not suitable for children?<br><color=#37FFFF>Paimon:</color> Huh? But \"The Boar Princess\" isn't in the restricted section!<br><color=#37FFFF>Paimon:</color> What could be more unsuitable for children than that? ...Hmm, Paimon's curious...",
                 "Tips": [
                     "Complete \"Troublesome Work\""
                 ]
             },
             {
-                "Title": "努力と報いについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>モンドで必死に働いても報われるとは限らないって気付いたぞ。<br><color=#37FFFF>{NICKNAME}：</color>それはどうして？<br><color=#37FFFF>パイモン：</color>ほら、西風騎士のホフマン、毎日仕事頑張ってるだろ…<br><color=#37FFFF>パイモン：</color>でもいつものんびりしてるガイアがあいつの上司だ。<br><color=#37FFFF>{NICKNAME}：</color>うん…でも一番忙しいジンさんが代理団長だろ？<br><color=#37FFFF>パイモン：</color>いやいや、地位で言ったら…<br><color=#37FFFF>パイモン：</color>一番だらしない吟遊野郎がモンドの神様だぞ！",
+                "Title": "About Effort and Reward",
+                "Content": "<color=#37FFFF>Paimon:</color> Paimon finds that hard work hardly works here in Mondstadt.<br><color=#37FFFF>Traveler:</color> Why do you say that?<br><color=#37FFFF>Paimon:</color> Just look at Huffman from the Knights of Favonius. He does his best at his duties every day...<br><color=#37FFFF>Paimon:</color> But the ever-relaxed Captain Kaeya is his boss.<br><color=#37FFFF>Traveler:</color> Hmm, but isn't Jean, who works the hardest, the Acting Grand Master?<br><color=#37FFFF>Paimon:</color> W—Well, how about this, then...<br><color=#37FFFF>Paimon:</color> Venti's the god of Mondstadt, and he's the laziest of them all!",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "ゲーテホテルについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>ゲーテホテルに1回泊まってみたい…<br><color=#37FFFF>パイモン：</color>オイラも！<br><color=#37FFFF>パイモン：</color>きっとどの部屋も綺麗で広いんだろうなぁ。<br><color=#37FFFF>{NICKNAME}：</color>でもオーナーの話によると、ファデュイが泊ってから問題が色々あったらしい。<br><color=#37FFFF>{NICKNAME}：</color>雷蛍術師の雷蛍が静電気のせいで灰を吸い寄せて、たくさん死んだとか。<br><color=#37FFFF>{NICKNAME}：</color>それから、霧虚ろの花粉とコショウが間違えられたとか…<br><color=#37FFFF>{NICKNAME}：</color>「デットエージェント」たちが酒代をめぐって喧嘩沙汰になったとか。<br><color=#37FFFF>パイモン：</color>…頑張れ、ゲーテホテル。",
+                "Title": "About the Goth Grand Hotel",
+                "Content": "<color=#37FFFF>Traveler:</color> Sure would be nice to spend a night at the Goth Grand Hotel...<br><color=#37FFFF>Paimon:</color> Paimon thinks so too!<br><color=#37FFFF>Paimon:</color> The rooms are sure to be big and clean.<br><color=#37FFFF>Traveler:</color> Still, I've heard Mr. Goth say that they've had all kinds of strange problems ever since the Fatui moved in.<br><color=#37FFFF>Traveler:</color> The Electro Cicins that their mages brought in attracted a lot of dust with static electricity, which ended up killing a lot of those Cicins.<br><color=#37FFFF>Traveler:</color> Then, someone mixed up the Mist Grass Pollen and the pepper...<br><color=#37FFFF>Traveler:</color> And the Agents ended up brawling amongst themselves, each insisting that the other owed them money for wine.<br><color=#37FFFF>Paimon:</color> ...Hang in there, Goth Grand Hotel...",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "風の流れる方向について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>モンドは風の国だってみんな言うけど。<br><color=#37FFFF>{NICKNAME}：</color>今の季節、風向きがどっちなのか知らないな。<br><color=#37FFFF>パイモン：</color>吟遊野郎に聞いてみるか。<br><color=#37FFFF>{NICKNAME}：</color>彼に聞いても、「えへっ」としか言わないと思う…<br><color=#37FFFF>パイモン：</color>それもそうだな。風神はただの吟遊野郎だし、風のことなんて知らないだろうな…",
+                "Title": "About the Way the Wind Blows",
+                "Content": "<color=#37FFFF>Traveler:</color> Everyone says that Mondstadt is the land of the wind.<br><color=#37FFFF>Traveler:</color> But I wonder which direction the seasonal winds come from.<br><color=#37FFFF>Paimon:</color> Why don't we ask Venti?<br><color=#37FFFF>Traveler:</color> He'll probably just dodge the question with a \"hehe\" or something...<br><color=#37FFFF>Paimon:</color> True. The Anemo Archon is just a Tone-Deaf Bard. What does he know about the wind?",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "錬金術について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>モンドの錬金作業台は街中にあるんだ。<br><color=#37FFFF>パイモン：</color>そうだ、おかしいのか？<br><color=#37FFFF>{NICKNAME}：</color>俺が今まで旅してきた世界では、錬金術はほとんど秘術として存在してたんだ。<br><color=#37FFFF>{NICKNAME}：</color>錬金術が日常の一部になっているのを見ると、まるで「3つの胃を持つ人」を見たのと同じくらい不思議に感じる…<br><color=#37FFFF>パイモン：</color>おい！胃が1つしかない方がおかしいだろ！<br><color=#37FFFF>{NICKNAME}：</color>……<br><color=#37FFFF>{NICKNAME}：</color>それ本気？<br><color=#37FFFF>パイモン：</color>どうだろうな？",
+                "Title": "About Alchemy",
+                "Content": "<color=#37FFFF>Traveler:</color> So here in Mondstadt, alchemy is practiced out on the streets?<br><color=#37FFFF>Paimon:</color> Is that so strange?<br><color=#37FFFF>Traveler:</color> In many of the worlds I've been to in the past, alchemy has always been a secretive art.<br><color=#37FFFF>Traveler:</color> Watching alchemy being practiced as a part of daily life is like being in a world where people have three stomachs...<br><color=#37FFFF>Paimon:</color> Paimon thinks only having one stomach is weird!<br><color=#37FFFF>Traveler:</color> Uh...<br><color=#37FFFF>Traveler:</color> Are you serious?<br><color=#37FFFF>Paimon:</color> What do you think?",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "テイワットについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>テイワット大陸の昼夜はどっちも短い気がする。<br><color=#37FFFF>{NICKNAME}：</color>ここの夜空にも星がいっぱいあるけど、故郷で見た星とは違うな。<br><color=#37FFFF>{NICKNAME}：</color>テイワットの人々の運命も、星座と関係するんだろうか？<br><color=#37FFFF>パイモン：</color>へえ？おまえも「星読み」ができるのか？いいなぁ、スメール以外の国でそういう技術を持ってる人はあまりいないからな。<br><color=#37FFFF>パイモン：</color>オイラの好奇心に火が付いたぞ！さあ、オイラのことも占ってくれよ！<br><color=#37FFFF>{NICKNAME}：</color>うん…<br><color=#37FFFF>{NICKNAME}：</color>パイモンのマフラーにある夜空…星々と深海の光が流れてる…<br><color=#37FFFF>{NICKNAME}：</color>星の模様が告げるに…これから7日間…<br><color=#37FFFF>パイモン：</color>7日間…？<br><color=#37FFFF>{NICKNAME}：</color>いいこと…もしくは悪いこと…もしくは良くも悪くもないことが起こるかもしれない…<br><color=#37FFFF>パイモン：</color>…岩スライムみたいに何の変哲もない答えだな！",
+                "Title": "About Teyvat",
+                "Content": "<color=#37FFFF>Traveler:</color> Teyvat's day and night both seem particularly short.<br><color=#37FFFF>Traveler:</color> The skies here are full of stars, but they aren't the same as the ones seen from my home.<br><color=#37FFFF>Traveler:</color> I wonder if the fates of people from Teyvat are also related to their constellations.<br><color=#37FFFF>Paimon:</color> Oh? Do you know how to read the stars, too? That's amazing! Not a lot of people outside Sumeru can do it.<br><color=#37FFFF>Paimon:</color> Paimon's curious! Come on, do a reading for me, quick!<br><color=#37FFFF>Traveler:</color> Hmm...<br><color=#37FFFF>Traveler:</color> The night sky pictured on Paimon's cape... flows with the light of many stars, and also of the deep ocean...<br><color=#37FFFF>Traveler:</color> The movement of these stars... tells me that... in, say, seven days from now...<br><color=#37FFFF>Paimon:</color> ...In seven days what?<br><color=#37FFFF>Traveler:</color> Something good, or something bad, might occur...<br><color=#37FFFF>Paimon:</color> Heh, right... your theory sounds as rock solid as a Geo Slime... And about as brainy, too.",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "「自由」の神について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>そういえば、トワリンを助けてモンドに戻る途中…<br><color=#37FFFF>{NICKNAME}：</color>初めて「俗世の七執政」を見た。ああいう神だったんだ…<br><color=#37FFFF>パイモン：</color>ん？オイラたちが吟遊野郎と知り合ったのは最近のことじゃないだろ？<br><color=#37FFFF>{NICKNAME}：</color>彼の風神バルバトスとしての一面、っていう意味でだよ。<br><color=#37FFFF>{NICKNAME}：</color>吟遊詩人の顔の下には、本物の神様が隠れている。<br><color=#37FFFF>{NICKNAME}：</color>「神に命じられた「自由」は、ある意味「不自由」だろう。」<br><color=#37FFFF>{NICKNAME}：</color>彼がトワリンに言ったこの言葉の答え、俺もまだ考えてるよ…",
+                "Title": "About the God of Freedom",
+                "Content": "<color=#37FFFF>Traveler:</color> On the way back to Mondstadt after rescuing Dvalin...<br><color=#37FFFF>Traveler:</color> We finally got to see one of the Seven Archons, didn't we? It was interesting to see what kind of god he was.<br><color=#37FFFF>Paimon:</color> Hmm... Haven't we known Venti for quite a while now?<br><color=#37FFFF>Traveler:</color> As Venti, yes... But still, this was the first time that we got to see him as the Anemo Archon, Barbatos.<br><color=#37FFFF>Traveler:</color> Normally, he hides his true divinity behind the facade of a bard.<br><color=#37FFFF>Traveler:</color> \"What does freedom really mean, when demanded of you by a god?\"<br><color=#37FFFF>Traveler:</color> That question that he asked Dvalin... I'm still contemplating that, you know?",
                 "Tips": [
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "モンドの地形について…",
-                "Content": "<color=#37FFFF>パイモン：</color>モンドの地形の多くは平原と丘陵でできてる。<br><color=#37FFFF>パイモン：</color>言い伝えによると、バルバトスが天地を創る時、暴風で険しい崖や峡湾を平らにしたとか…<br><color=#37FFFF>{NICKNAME}：</color>でも、綺麗にできてない場所もある。<br><color=#37FFFF>パイモン：</color>例えば星拾いの崖とかか？<br><color=#37FFFF>{NICKNAME}：</color>そう。<br><color=#37FFFF>{NICKNAME}：</color>まるで…プラモデルを組み立てる時、綺麗に磨かれなかったゲート跡みたいに。<br><color=#37FFFF>パイモン：</color>ゲート跡？なんだそれ？",
+                "Title": "About Mondstadt's Terrain",
+                "Content": "<color=#37FFFF>Paimon:</color> Mondstadt is full of wide plains and rolling hills.<br><color=#37FFFF>Paimon:</color> People say that when Barbatos made this land, he used the storm to flatten the cliffs and valleys...<br><color=#37FFFF>Traveler:</color> Still, it looks like he missed a few spots.<br><color=#37FFFF>Paimon:</color> Like Starsnatch Cliff?<br><color=#37FFFF>Traveler:</color> Exactly.<br><color=#37FFFF>Traveler:</color> On the map, it almost looks as if it was meant to be the apex of a vertical structure, but ended up at the wrong orientation.<br><color=#37FFFF>Paimon:</color> Wh—What's an \"apex\"?",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "対聯について…",
-                "Content": "<color=#37FFFF>パイモン：</color>対聯は璃月の伝統文化で、上の句に対して、上手い下の句を返した者には賞金をあげるっていう人もいるらしいぞ！<br><color=#37FFFF>パイモン：</color>けど対聯ってかなり難しいから、そう簡単には稼げないよな。<br><color=#37FFFF>パイモン：</color>字数が同じだけでなく、品詞も考えないといけないし…<br><color=#37FFFF>{NICKNAME}：</color>ふーん、たとえば？<br><color=#37FFFF>パイモン：</color>「風立ちの地に風立たぬ」。<br><color=#37FFFF>{NICKNAME}：</color>…うーん、「雲来の海に雲再来す」。<br><color=#37FFFF>パイモン：</color>！！！<br><color=#37FFFF>パイモン：</color>座ってないで、早く立て！お金を稼ぎに行くぞ！",
+                "Title": "About Couplets",
+                "Content": "<color=#37FFFF>Paimon:</color> Paimon's heard that couplets are a traditional art form in Liyue. If you can write a line that works as a second half to one that someone else has written, you'll be well paid!<br><color=#37FFFF>Paimon:</color> But linking the couplet is hard, so it's not easy money.<br><color=#37FFFF>Paimon:</color> Not only does the rhythm need to match, but the meaning has to as well.<br><color=#37FFFF>Traveler:</color> Hmm... Care to give an example?<br><color=#37FFFF>Paimon:</color> Uh... \"Windrise's winds never churn.\"<br><color=#37FFFF>Traveler:</color> ...Um, \"But the Sea of Clouds' clouds always return.\"<br><color=#37FFFF>Paimon:</color> Huh... Not bad!<br><color=#37FFFF>Paimon:</color> Let's not waste time here. We've got some money to make!",
                 "Tips": [
                     "Unlock the Statue of The Seven (Geo) at Dihua Marsh, Liyue"
                 ]
             },
             {
-                "Title": "「食べ物で遊ぶな、お金をいじるな」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>璃月港には岩王帝君の教えがある、その大抵の意味は「金で遊ぶな」だ。<br><color=#37FFFF>パイモン：</color>なんてったって、最初の「モラ」は彼が人間を信頼して、自身の血肉から作ったらしいからな。<br><color=#37FFFF>{NICKNAME}：</color>でも、ガイアはいつもコインを投げたりして遊んでる気がする…<br><color=#37FFFF>パイモン：</color>だから、絶対真似するなよ。<br><color=#37FFFF>{NICKNAME}：</color>そういえば、食べ物で遊ぶなって誰かに言われた気がする。<br><color=#37FFFF>パイモン：</color>おう、そうだぞ。食べ物には敬意を払わないとな。<br><color=#37FFFF>パイモン：</color>…な、なにこっち見てるんだ？",
+                "Title": "About \"Don't Play With Food, or With Money\"",
+                "Content": "<color=#37FFFF>Paimon:</color> There's a saying of Rex Lapis' that's commonly used here in Liyue. Paimon thinks its rough meaning is... \"Don't play with your money.\"<br><color=#37FFFF>Paimon:</color> It's because the first Mora were minted from his golden form and given to humans in trust.<br><color=#37FFFF>Traveler:</color> Heh, Kaeya sure seems to enjoy playing with his money...<br><color=#37FFFF>Paimon:</color> And that's why you shouldn't learn from him.<br><color=#37FFFF>Traveler:</color> Well, as a child, I was taught not to play with my food.<br><color=#37FFFF>Paimon:</color> Yup, yup. You've got to respect your food.<br><color=#37FFFF>Paimon:</color> ...Wh—What are you looking at Paimon for?",
                 "Tips": [
                     "Unlock the Statue of The Seven (Geo) at Dihua Marsh, Liyue"
                 ]
             },
             {
-                "Title": "『砕夢奇珍』について…",
-                "Content": "<color=#37FFFF>パイモン：</color>時計回りに7周、反時計回りに7周、それから目を開けて…<br><color=#37FFFF>{NICKNAME}：</color>寝ぼけてる？<br><color=#37FFFF>パイモン：</color>違う！『砕夢奇珍』の中の骨董屋が本当にあるのか検証してるんだ！<br><color=#37FFFF>{NICKNAME}：</color>その骨董屋が本当にあったなら、パイモンはどんな宝物を買いたい？<br><color=#37FFFF>パイモン：</color>スライム生成器！<br><color=#37FFFF>{NICKNAME}：</color>そんなもの本当にあるの…",
+                "Title": "About Heart's Desire",
+                "Content": "<color=#37FFFF>Paimon:</color> Walk in seven clockwise circles, then walk in seven anticlockwise circles, then open your eyes...<br><color=#37FFFF>Traveler:</color> Are you sleepwalking?<br><color=#37FFFF>Paimon:</color> Nope! Paimon is just trying to see if that antique shop from \"Heart's Desire\" actually exists!<br><color=#37FFFF>Traveler:</color> Well, assuming that a shop in a story does exist, what would you like to buy, Paimon?<br><color=#37FFFF>Paimon:</color> A Slime Creator!<br><color=#37FFFF>Traveler:</color> Does such a thing even exist?",
                 "Tips": [
                     "Unlock teleport waypoints in Liyue Harbor"
                 ]
             },
             {
-                "Title": "古華派について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>最近、古華派の弟子からある話を聞いたんだけど。<br><color=#37FFFF>パイモン：</color>古華派か、きっと義侠心に富んだ話だな。<br><color=#37FFFF>{NICKNAME}：</color>妹弟子の結婚相手を武術の試合で決めようと兄弟子たちが話していて、妹弟子本人もその話に賛成したらしいんだ。<br><color=#37FFFF>パイモン：</color>璃月では「婿取り試合」って言うんだろ？聞いたことあるぞ！<br><color=#37FFFF>{NICKNAME}：</color>けど試合の前日、妹弟子が一番目の兄弟子の剣を盗んだ。<br><color=#37FFFF>パイモン：</color>大変だな…妹弟子は彼に負けてほしかったのか…<br><color=#37FFFF>{NICKNAME}：</color>ああ、その後彼は、使い慣れてない剣を使って惨敗した。<br><color=#37FFFF>{NICKNAME}：</color>彼は現実を受け入れられず、大泣きしたそうだ。<br><color=#37FFFF>パイモン：</color>可哀想に…きっと妹弟子のことが好きだったんだな？<br><color=#37FFFF>{NICKNAME}：</color>最後、彼はみんなに見守られる中…妹弟子と結婚したんだ。<br><color=#37FFFF>パイモン：</color>負けたやつが花婿になるって話だったのか！？",
+                "Title": "About the Guhua Clan",
+                "Content": "<color=#37FFFF>Traveler:</color> Lately, some Guhua Clan disciples have been retelling an ancient story.<br><color=#37FFFF>Paimon:</color> The Guhua Clan, huh? Paimon bets it's a heroic story!<br><color=#37FFFF>Traveler:</color> Several male disciples decided to partake of a contest of arms to see who would marry their female junior, and she approved.<br><color=#37FFFF>Paimon:</color> Ooh, Paimon's heard this one. In Liyue, they call this \"a joust for a spouse\"!<br><color=#37FFFF>Traveler:</color> But the night before the contest, she stole the eldest disciple's favorite sword.<br><color=#37FFFF>Paimon:</color> Ah, so she wanted him to lose... Poor guy...<br><color=#37FFFF>Traveler:</color> I know, right? Forced to use a sword he wasn't used to, the eldest disciple suffered a crushing defeat.<br><color=#37FFFF>Traveler:</color> Unable to accept this result, he fell to his knees and wept.<br><color=#37FFFF>Paimon:</color> Oh no... He must have really loved her, right?<br><color=#37FFFF>Traveler:</color> In the end, he was forced to... marry her in front of everyone.<br><color=#37FFFF>Paimon:</color> Wait... so the loser had to marry her!?",
                 "Tips": [
                     "Unlock the Statue of The Seven (Geo) at Dihua Marsh, Liyue"
                 ]
             },
             {
-                "Title": "荻花洲について…",
-                "Content": "<color=#37FFFF>パイモン：</color>なあ、知ってるか？荻花洲の荻の葉っぱは紙の材料らしいぞ。<br><color=#37FFFF>パイモン：</color>荻の枝で筆や笛を作ることもできるから、璃月の風流を感じられる植物だよな。<br><color=#37FFFF>パイモン：</color>幾千年の間、たくさんの侠客と剣士がこの雅な場所を選んで対決してきたらしいぞ。<br><color=#37FFFF>パイモン：</color>荻花が多いほど風流だって言われてるけど、一番数が多い場所は水が深かったりするから…<br><color=#37FFFF>パイモン：</color>だから、決闘の最後、足を滑らせて溺死した運の悪いやつも…結構多かったらしいな。<br><color=#37FFFF>{NICKNAME}：</color>この話で学んだことは？<br><color=#37FFFF>パイモン：</color>喧嘩はしないってことだな！",
+                "Title": "About Dihua Marsh",
+                "Content": "<color=#37FFFF>Paimon:</color> Did you know the reeds in Dihua Marsh are common materials used in making paper?<br><color=#37FFFF>Paimon:</color> The solid reed cores are used to make pens, while the hollow part is used to make flutes. It's all very sophisticated.<br><color=#37FFFF>Paimon:</color> Over the years, many heroes and swordsmen have also chosen Dihua Marsh as the location of their duels.<br><color=#37FFFF>Paimon:</color> The more reeds, the more elegant the place. But in places where the reeds are the thickest, the water can be quite deep...<br><color=#37FFFF>Paimon:</color> So there are a lot of unlucky duelists who fall in and drown while the duel is on...<br><color=#37FFFF>Traveler:</color> And what's my takeaway from all of this supposed to be?<br><color=#37FFFF>Paimon:</color> Don't get into a fight in Dihua Marsh!",
                 "Tips": [
                     "Unlock the Statue of The Seven (Geo) at Dihua Marsh, Liyue"
                 ]
             },
             {
-                "Title": "「君子鳥」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>璃月の人は鶴のことを「君子鳥」と呼んでるらしいな。<br><color=#37FFFF>{NICKNAME}：</color>理由は？<br><color=#37FFFF>パイモン：</color>うーん…それは、オイラもよく分からない…<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、パイモンに「鶴の恩返し」の話を教えてあげよう。<br><color=#37FFFF>{NICKNAME}：</color>昔々、心優しい書生が罠にかかった鶴を助けました。<br><color=#37FFFF>{NICKNAME}：</color>そして、寒い夜に美しい女性が書生のところにやって来ました。<br><color=#37FFFF>{NICKNAME}：</color>女性は剣を背負っていて、書生に剣術を教え、訓練を施しました。<br><color=#37FFFF>パイモン：</color>ん？<br><color=#37FFFF>{NICKNAME}：</color>書生は剣術を全て身につけた後、その女性と共に旅に出ます、人助けのために。<br><color=#37FFFF>{NICKNAME}：</color>10年後、君子に化けた鶴が恩返しに来た時、その二人はもう引退していました…<br><color=#37FFFF>{NICKNAME}：</color>これが「恩返しは早い者勝ち」っていう話。<br><color=#37FFFF>パイモン：</color>んんん？？？",
+                "Title": "About the Gentleman Bird",
+                "Content": "<color=#37FFFF>Paimon:</color> Paimon's heard that in Liyue, people call the crane the \"gentleman bird.\"<br><color=#37FFFF>Traveler:</color> And do you know why that is?<br><color=#37FFFF>Paimon:</color> Hmm... Paimon's not quite sure...<br><color=#37FFFF>Traveler:</color> Well then, let me tell you the story of the lucky crane repaying its debts.<br><color=#37FFFF>Traveler:</color> A long, long time ago, there was a kind-hearted scholar who saved a lucky crane that had fallen into a trap.<br><color=#37FFFF>Traveler:</color> Later, on a cold winter's night, a beautiful maiden came to his door, asking to lodge with him.<br><color=#37FFFF>Traveler:</color> The maiden shouldered a greatsword on her back, and taught all that she knew of swordsmanship to the scholar, supervising him as he studied day and night.<br><color=#37FFFF>Paimon:</color> Whoa...<br><color=#37FFFF>Traveler:</color> Once he had finished his training, he went out into the wilds with the maiden to do good and fight for justice.<br><color=#37FFFF>Traveler:</color> Ten years later, the lucky crane took the form of a gentleman, and finally came to return the favor, but discovered the couple had already lived out a fortuitous life...<br><color=#37FFFF>Traveler:</color> And that is the story known as \"The Gentleman's 10-Year Debt.\"<br><color=#37FFFF>Paimon:</color> Ahh...",
                 "Tips": [
                     "Unlock the Statue of The Seven (Geo) at Dihua Marsh, Liyue"
                 ]
             },
             {
-                "Title": "絶雲の間について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>絶雲の間は仙人の住む場所だって聞いた。<br><color=#37FFFF>パイモン：</color>おおっ——仙人の住む場所！<br><color=#37FFFF>{NICKNAME}：</color>もしかしたら高くそびえ立つ山の頂上で、仙人と遭遇できるかもしれない。<br><color=#37FFFF>パイモン：</color>おおっ——仙人と遭遇！<br><color=#37FFFF>{NICKNAME}：</color>でも、仙人とはどう交流すればいいのだろうか？<br><color=#37FFFF>パイモン：</color>おおっ——どう交流すればいいんだろ！<br><color=#37FFFF>{NICKNAME}：</color>ん？この非常食、賞味期限が切れる寸前だったのか？早く食べないと…<br><color=#37FFFF>パイモン：</color>コ、コホン。えっと…山頂で呼びかけたら、交流できるんじゃないか。<br><color=#37FFFF>{NICKNAME}：</color>仙人というより、ヒルチャールみたいだ…",
+                "Title": "About Jueyun Karst",
+                "Content": "<color=#37FFFF>Traveler:</color> Rumor has it that Jueyun Karst is the abode of the adepti.<br><color=#37FFFF>Paimon:</color> Wow — the abode of the adepti!<br><color=#37FFFF>Traveler:</color> Perhaps we'll meet the adepti on those cloud-piercing mountain peaks.<br><color=#37FFFF>Paimon:</color> Wow — meeting adepti!<br><color=#37FFFF>Traveler:</color> But I wonder, how would one normally communicate with the adepti?<br><color=#37FFFF>Paimon:</color> Wow — communicating with adepti!<br><color=#37FFFF>Traveler:</color> Hmm. My emergency rations seem to be going bad. Best to consume them quickly...<br><color=#37FFFF>Paimon:</color> Ahem. Well... Paimon thinks that shouting from the mountaintop should work.<br><color=#37FFFF>Traveler:</color> That seems more like a way of getting the attention of a hilichurl, rather than an adeptus.",
                 "Tips": [
                     "Unlock the Statue of The Seven (Geo) at Dihua Marsh, Liyue"
                 ]
             },
             {
-                "Title": "「契約」の神について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>岩神と氷神が「契約」を交わしたとは知らなかった。<br><color=#37FFFF>{NICKNAME}：</color>契約の内容は、一体どんなものだったんだろう…<br><color=#37FFFF>パイモン：</color>どんなにすごい人でも、「氷の女皇」と取引するのは安全じゃないとオイラは思うぞ！<br><color=#37FFFF>{NICKNAME}：</color>それはそうだけど…<br><color=#37FFFF>{NICKNAME}：</color>モラクスは全ての神の中で、「契約」の本質を最も理解してる神だから…<br><color=#37FFFF>{NICKNAME}：</color>彼がそれについて考えてないはずがないと思う。<br><color=#37FFFF>パイモン：</color>おう、モラクス本人は自信あるみたいで、「全ての契約を終わらす契約」って言ってたんだよな…<br><color=#37FFFF>{NICKNAME}：</color>真相と…そしてその結末をいつか見ることになるはずだ。",
+                "Title": "About the God of Contracts",
+                "Content": "<color=#37FFFF>Traveler:</color> To think that the Geo Archon had signed a contract with the Cryo Archon.<br><color=#37FFFF>Traveler:</color> I wonder what the contents of their agreement were...<br><color=#37FFFF>Paimon:</color> Paimon doesn't care who you are, making a deal with the Tsaritsa is super dangerous!<br><color=#37FFFF>Traveler:</color> Be that as it may...<br><color=#37FFFF>Traveler:</color> Since Morax is the god who understands the basis of contracts the best...<br><color=#37FFFF>Traveler:</color> He's definitely given this some thought.<br><color=#37FFFF>Paimon:</color> Well that's true. Morax himself called it the \"contract to end all contracts\"...<br><color=#37FFFF>Traveler:</color> I trust that we will witness the truth, and its denouement, play out...",
                 "Tips": [
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "璃月の神託について…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば、岩王帝君はよく秘密裏に視察してるみたいだけど、正式に降臨するのは年に一回だけだよな。<br><color=#37FFFF>パイモン：</color>他の神はそんなことないらしいぞ、一体どういう意図があるんだろうな？<br><color=#37FFFF>{NICKNAME}：</color>その理由なら少し分かるかもしれない…<br><color=#37FFFF>{NICKNAME}：</color>ほら、毎年下される神託は多くの璃月の人々を動かすから。<br><color=#37FFFF>{NICKNAME}：</color>彼らは神託から「手がかり」を分析しようとする…<br><color=#37FFFF>{NICKNAME}：</color>もしそういう神託が毎日あったとしたら、璃月はどんな風になると思う？<br><color=#37FFFF>パイモン：</color>あっ！<br><color=#37FFFF>パイモン：</color>分かったぞ。オイラならきっと岩王帝君の好きな食べ物を集めて、毎日捧げるだろうな！<br><color=#37FFFF>パイモン：</color>モラクスからモラをもらえるなら、誰も真面目に働かなくなる！<br><color=#37FFFF>{NICKNAME}：</color>論理が少し飛んでるけど…大体そういうことだよ。",
+                "Title": "About Divine Predictions in Liyue",
+                "Content": "<color=#37FFFF>Paimon:</color> Come to think of it, while Rex Lapis enjoys visiting his people in private, he only descends officially once every year.<br><color=#37FFFF>Paimon:</color> None of the other gods do this. Hmm... Does Rex Lapis have any deeper intentions?<br><color=#37FFFF>Traveler:</color> I have my guesses...<br><color=#37FFFF>Traveler:</color> You see, those annual divine predictions have already captured the hearts of the people of Liyue too much.<br><color=#37FFFF>Traveler:</color> Round and around they analyze and scrutinize every single word, finding limitless \"hidden meanings\" within them...<br><color=#37FFFF>Traveler:</color> What do you think would happen to Liyue if such predictions were available every day?<br><color=#37FFFF>Paimon:</color> Ah!<br><color=#37FFFF>Paimon:</color> Paimon gets it now. Paimon would be offering Rex Lapis' favorite snacks to him every day!<br><color=#37FFFF>Paimon:</color> If you could just get Mora straight from Morax's hands, who would ever need to do a day of honest work?<br><color=#37FFFF>Traveler:</color> Heh... you made... some logical leaps, but that's basically how it is.",
                 "Tips": [
                     "Complete \"Of the Land Amidst Monoliths\""
                 ]
             },
             {
-                "Title": "ベニー冒険団について…",
-                "Content": "<color=#37FFFF>パイモン：</color>「ベニー冒険団」と一緒に秘境を探索するなら、準備しておいた方がいいぞ。<br><color=#37FFFF>パイモン：</color>秘境は危険だ、出発する前に物資と道具は何度も確認しておけ、油断は禁物だ。<br><color=#37FFFF>パイモン：</color>秘境の中には、冒険者協会が統計した死に方だけで463種類あるって聞いたぞ…<br><color=#37FFFF>パイモン：</color>もしベネットのせいでおまえが死んだら、オイラもあいつも良心が痛むからな！<br><color=#37FFFF>{NICKNAME}：</color>…なんで死ぬのは俺なの？<br><color=#37FFFF>パイモン：</color>ほら、だってオイラは飛べるだろ、その中の322種類の死に方はオイラには効かないんだ！<br><color=#37FFFF>{NICKNAME}：</color>秘境探検やめようかな…",
+                "Title": "About Benny's Adventure Team",
+                "Content": "<color=#37FFFF>Paimon:</color> If you want to adventure together with Benny's Adventure Team, you have to come prepared.<br><color=#37FFFF>Paimon:</color> Domains are very dangerous, so you should always take care to double- and triple-check your supplies in advance.<br><color=#37FFFF>Paimon:</color> Paimon's heard that the Adventurers' Guild has compiled a list of 463 different ways of dying in these domains...<br><color=#37FFFF>Paimon:</color> If Bennett got you killed by accident, Paimon and Bennett would never forgive ourselves!<br><color=#37FFFF>Traveler:</color> ...Why am I the only one dying here?<br><color=#37FFFF>Paimon:</color> Well, that's because according to the numbers, Paimon can avoid 322 causes of death just by floating!<br><color=#37FFFF>Traveler:</color> I suddenly don't feel like exploring these domains...",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "ベネットについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>話に聞いたんだけど、アルバートはバーバラ応援団の団長として…<br><color=#37FFFF>{NICKNAME}：</color>バーバラに会うため、よく傷だらけになるらしい。<br><color=#37FFFF>パイモン：</color>要注意人物だって西風騎士団に言っておかないとな。<br><color=#37FFFF>{NICKNAME}：</color>けど1ヶ月後、アルバートは気付いたんだ…バーバラと会った回数がベネットに負けてると。<br><color=#37FFFF>{NICKNAME}：</color>なにせ怪我に関しては、ベネットの右に出るものはいないから…<br><color=#37FFFF>パイモン：</color>あいつらは「バーバラに迷惑をかける」試合でもやってるのか！",
+                "Title": "About Bennett",
+                "Content": "<color=#37FFFF>Traveler:</color> I've heard that Albert, being the leader of Barbara's fan club...<br><color=#37FFFF>Traveler:</color> ...Sometimes gets bumps and bruises on purpose so he can go to the Cathedral to see her.<br><color=#37FFFF>Paimon:</color> Paimon feels the Knights of Favonius should keep a closer watch on weirdos like that.<br><color=#37FFFF>Traveler:</color> But it seems that a month later, Albert discovered that Bennett was managing to see Barbara far more than he was.<br><color=#37FFFF>Traveler:</color> Well... Bennett does have the natural advantage when it comes to getting injured, after all.<br><color=#37FFFF>Paimon:</color> What is this, a \"let's bother Barbara\" contest?",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "アイドルについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>バーバラは人気あるよな。<br><color=#37FFFF>{NICKNAME}：</color>彼女はモンドのアイドルだから。<br><color=#37FFFF>パイモン：</color>そういえば、オイラちょっと分かんないんだけど…「アイドル」ってなんだ？<br><color=#37FFFF>{NICKNAME}：</color>一種の職業で、可愛ければみんなに好かれて、モラをたくさん稼げる職業だ。<br><color=#37FFFF>パイモン：</color>マスコットとあんま変わらないな。<br><color=#37FFFF>{NICKNAME}：</color>まあ、そう言えるかも…",
+                "Title": "About the \"Idol\"",
+                "Content": "<color=#37FFFF>Paimon:</color> Barbara's really popular, isn't she?<br><color=#37FFFF>Traveler:</color> Well, she is the idol of the people of Mondstadt.<br><color=#37FFFF>Paimon:</color> Come to think of it... Paimon doesn't really know what an \"idol\" is.<br><color=#37FFFF>Traveler:</color> It's an occupation in which one's work is to be cute, be well-loved, and earn a boat-load of Mora.<br><color=#37FFFF>Paimon:</color> Isn't that the same thing as being a mascot?<br><color=#37FFFF>Traveler:</color> That's... heh, one way to put it.",
                 "Tips": [
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "姉妹関係について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>リサさんとアンバーの関係は少し姉妹みたいだ。<br><color=#37FFFF>パイモン：</color>ん？なんでだ？<br><color=#37FFFF>{NICKNAME}：</color>アンバーはよくリサさんの使い走りをしてるだろ。姉が楽したいから妹を使い走りにすることは、よくある話だ…<br><color=#37FFFF>{NICKNAME}：</color>俺は妹と同い年だから、いつもじゃんけんで決めてたけど。<br><color=#37FFFF>パイモン：</color>そっか、ならおまえはオイラの弟だな！<br><color=#37FFFF>{NICKNAME}：</color>なんでそうなる？<br><color=#37FFFF>パイモン：</color>だってオイラは飛べるからな、実際「走っている」のはおまえだけだぞ！<br><color=#37FFFF>{NICKNAME}：</color>？？？",
+                "Title": "About Being Sisters",
+                "Content": "<color=#37FFFF>Traveler:</color> Lisa and Amber feel a bit like sisters.<br><color=#37FFFF>Paimon:</color> Huh? Why's that?<br><color=#37FFFF>Traveler:</color> Amber often runs errands for Lisa. Older siblings asking their younger siblings to do things for them so that they can slack off is a rather common practice...<br><color=#37FFFF>Traveler:</color> But my sister and I are the same age, so we had to decide these things via rock-paper-scissors.<br><color=#37FFFF>Paimon:</color> Whoa. So, doesn't that make you my younger brother?<br><color=#37FFFF>Traveler:</color> What do you mean?<br><color=#37FFFF>Paimon:</color> Well, since Paimon floats, you're the only one who can \"run\" any errands!<br><color=#37FFFF>Traveler:</color> ...Seriously?",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "ガイアの眼帯について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>パイモン、ガイアの眼帯の下って見たことある？<br><color=#37FFFF>パイモン：</color>見たことないな。<br><color=#37FFFF>{NICKNAME}：</color>そういえば、ガイアは1年中眼帯を外さない…<br><color=#37FFFF>パイモン：</color>フフン、賢いオイラはもう分かったぞ！<br><color=#37FFFF>{NICKNAME}：</color>ん？<br><color=#37FFFF>パイモン：</color>きっと大きな秘密があるんだ！<br><color=#37FFFF>{NICKNAME}：</color>大きな秘密？<br><color=#37FFFF>パイモン：</color>ほら、ガイアって外での仕事が多いんだろ。<br><color=#37FFFF>パイモン：</color>だからガイアの眼帯の下の肌は、他よりずっと白いに決まってる。<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、眼帯を外したら…<br><color=#37FFFF>パイモン：</color>きっとみんなに笑われるぞ！そして変なあだ名をつけられるんだ！<br><color=#37FFFF>パイモン：</color>たとえば——「三毛猫」とか！<br><color=#37FFFF>{NICKNAME}：</color>まだ眼帯を外してないのに、すでに変なあだ名をつけられてる…",
+                "Title": "About Kaeya's Eye Patch",
+                "Content": "<color=#37FFFF>Traveler:</color> Paimon, have you ever seen what Kaeya looks like under that eye patch?<br><color=#37FFFF>Paimon:</color> Nope.<br><color=#37FFFF>Traveler:</color> So, it would seem he never takes it off...<br><color=#37FFFF>Paimon:</color> Actually, Paimon already knows why!<br><color=#37FFFF>Traveler:</color> Oh?<br><color=#37FFFF>Paimon:</color> He must be hiding some big secret!<br><color=#37FFFF>Traveler:</color> Really, a secret?<br><color=#37FFFF>Paimon:</color> See, Kaeya heads out for assignments more than anyone else.<br><color=#37FFFF>Paimon:</color> So the skin under that eye patch has to be way lighter than the rest of him.<br><color=#37FFFF>Traveler:</color> So... if he ever takes that eye patch off...<br><color=#37FFFF>Paimon:</color> He'll definitely become the butt of everyone's jokes. Maybe he'll even get a weird nickname!<br><color=#37FFFF>Paimon:</color> Like, say, \"Pasty Eye\"!<br><color=#37FFFF>Traveler:</color> Guess he didn't need to take it off to get a weird nickname...",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "ディルックとガイアについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>おかしいなぁ…<br><color=#37FFFF>{NICKNAME}：</color>どうした？<br><color=#37FFFF>パイモン：</color>ディルックの旦那とガイアは似てるのに、仲があまりよくないみたいだな？<br><color=#37FFFF>{NICKNAME}：</color>どこが似てるの？<br><color=#37FFFF>パイモン：</color>ガイアは…正々堂々とインチキな小細工をするだろ。<br><color=#37FFFF>パイモン：</color>ディルックの旦那は…裏で正々堂々と戦うだろ。<br><color=#37FFFF>パイモン：</color>似てるよな？<br><color=#37FFFF>{NICKNAME}：</color>ごめん、よく分からない。",
+                "Title": "About Kaeya and Diluc",
+                "Content": "<color=#37FFFF>Paimon:</color> Strange...<br><color=#37FFFF>Traveler:</color> What's wrong?<br><color=#37FFFF>Paimon:</color> Diluc and Kaeya are really alike, so why don't they get along?<br><color=#37FFFF>Traveler:</color> How are they alike, again?<br><color=#37FFFF>Paimon:</color> Well, Kaeya's the kind of guy who acts shady in the light of day...<br><color=#37FFFF>Paimon:</color> While Diluc is a shining beacon of justice in the dark of night!<br><color=#37FFFF>Paimon:</color> Don't you think that's kinda the same thing...?<br><color=#37FFFF>Traveler:</color> Uhh... I still don't see it.",
                 "Tips": [
                     "Complete \"The Darknight Hero's Alibi\""
                 ]
             },
             {
-                "Title": "戦闘力の単位について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>1体のヒルチャールがイノシシ3匹を倒せるなら…<br><color=#37FFFF>{NICKNAME}：</color>ジン団長とディルックさんは、ヒルチャール何体分の戦力になるんだろう？<br><color=#37FFFF>パイモン：</color>モンドのみんなの話を聞くと、一番すごいのはジン団長だって分かるだろ。<br><color=#37FFFF>{NICKNAME}：</color>でもディルックさんが本気になれば、ジン団長も相手じゃないと思う。<br><color=#37FFFF>パイモン：</color>いや、ジン団長ならきっと大丈夫だ。<br><color=#37FFFF>{NICKNAME}：</color>きっと相手にならない。<br><color=#37FFFF>パイモン：</color>ジン団長の元素爆発は強いぞ。<br><color=#37FFFF>{NICKNAME}：</color>でも、あの「エリア」はかえってディルックさんの戦力を強めるだろ。<br><color=#37FFFF>パイモン：</color>ジン団長は神の目を使わなくてもディルックの旦那を倒せるぞ。<br><color=#37FFFF>{NICKNAME}：</color>ディルックさんだって訓練用大剣で簡単に…<br><color=#37FFFF>パイモン：</color>…<br><color=#37FFFF>{NICKNAME}：</color>…<br><color=#37FFFF>{NICKNAME}：</color>俺たち暇人だな。<br><color=#37FFFF>{NICKNAME}：</color>みんなモンドのために戦ってるんだから、喧嘩になるわけがない。<br><color=#37FFFF>パイモン：</color>だから、ヒルチャールを戦闘力の単位に使った方がいいって言ったんだろ。<br><color=#37FFFF>パイモン：</color>ちなみに、オイラは5分の1イノシシくらいだぞ。",
+                "Title": "About Measuring Fighting Strength",
+                "Content": "<color=#37FFFF>Traveler:</color> If one hilichurl could beat, say, three wild boars...<br><color=#37FFFF>Traveler:</color> Then how many hilichurls would it take to reach the fighting prowess of Master Jean and Master Diluc?<br><color=#37FFFF>Paimon:</color> Not sure... but if you heard the way everyone talks in Mondstadt, you'd know that Master Jean is the strongest.<br><color=#37FFFF>Traveler:</color> Uhh... I'd say that if Diluc strikes first, Master Jean wouldn't be able to counter.<br><color=#37FFFF>Paimon:</color> Oh, she'd find a way.<br><color=#37FFFF>Traveler:</color> There's no way.<br><color=#37FFFF>Paimon:</color> Master Jean's Elemental Burst is really strong, you know~<br><color=#37FFFF>Traveler:</color> Yes, but that \"field\" would also make Diluc stronger.<br><color=#37FFFF>Paimon:</color> Paimon doesn't think Master Jean would even need her Vision to take on Master Diluc, because—<br><color=#37FFFF>Traveler:</color> Diluc would only need a beginner's greatsword to—<br><color=#37FFFF>Paimon:</color> Argh...<br><color=#37FFFF>Traveler:</color> Ugh...<br><color=#37FFFF>Traveler:</color> *sigh* ...This is so dumb.<br><color=#37FFFF>Traveler:</color> They both fight for Mondstadt, so they wouldn't come to blows.<br><color=#37FFFF>Paimon:</color> That's why Paimon likes your idea of measuring their fighting strength in number of hilichurls.<br><color=#37FFFF>Paimon:</color> ...Or in Paimon's case, in fifths of a wild boar.",
                 "Tips": [
                     "Complete \"True Treasure\""
                 ]
             },
             {
-                "Title": "レザーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>{NICKNAME}、毛筆を知ってるか？<br><color=#37FFFF>{NICKNAME}：</color>動物の毛で作った筆で、字を書くのに使うものでしょ？<br><color=#37FFFF>パイモン：</color>ああ、正解だ！いい毛筆は璃月商人に高値で売れるって聞いたぞ！<br><color=#37FFFF>{NICKNAME}：</color>パイモンも毛筆を作りたい？<br><color=#37FFFF>パイモン：</color>おう！でも野生の狼は狂暴だからレザーの毛で作ろう！<br><color=#37FFFF>パイモン：</color>レザーはモフモフしてるし、きっといい狼の毛筆ができるはずだ！そしたらオイラたちもお金持ちになれるぞ！<br><color=#37FFFF>{NICKNAME}：</color>その材料だと筆に雷元素が含まれてて使えないと思うけど。<br><color=#37FFFF>{NICKNAME}：</color>それにレザーは狼じゃないし、そもそも高価な毛筆は狼じゃなくて狼毫の毛を使って作ったものだから…<br><color=#37FFFF>パイモン：</color>え——だって字で書くと狼って文字が入ってるじゃんかよ！<br><color=#37FFFF>{NICKNAME}：</color>ほら、シードル湖もシードルでできてるわけじゃないだろ。<br><color=#37FFFF>パイモン：</color>ああ——たしかに！",
+                "Title": "About Razor",
+                "Content": "<color=#37FFFF>Paimon:</color> Traveler, you know what a brush is, right?<br><color=#37FFFF>Traveler:</color> Of course! Kinda like pens but with animal hair at one end for calligraphy, right?<br><color=#37FFFF>Paimon:</color> That's correct! They say that finely-made brushes sell for high prices among Liyue's merchants!<br><color=#37FFFF>Traveler:</color> So, would you like to make some too?<br><color=#37FFFF>Paimon:</color> Uh-huh! But wild wolves are too fierce, so we should use Razor's fur to make brushes instead!<br><color=#37FFFF>Paimon:</color> Razor's fur is all downy and soft. It'll definitely make great wolf-fur brushes! We could make lots of Mora like this!<br><color=#37FFFF>Traveler:</color> Brushes made like that would conduct electricity. I'm not sure we could use them.<br><color=#37FFFF>Traveler:</color> Besides, Razor isn't a wolf, nor are wolf-fur brushes made from actual wolves' fur...<br><color=#37FFFF>Paimon:</color> Huh? Why are they called wolf-fur brushes, then?<br><color=#37FFFF>Traveler:</color> Well, does Cider Lake look like it's full of cider to you?<br><color=#37FFFF>Paimon:</color> Hmm. You have a point.",
                 "Tips": [
                     "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
-                "Title": "クレーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>クレーは面白い子だよな。<br><color=#37FFFF>パイモン：</color>騎士団のみんなに愛されてて、まさにマスコットと言っても過言じゃない。<br><color=#37FFFF>{NICKNAME}：</color>パイモンとクレー…どちらが上だろう？<br><color=#37FFFF>{NICKNAME}：</color>あっ、そうだった、パイモンはマスコットじゃなくて…<br><color=#37FFFF>パイモン：</color>おいっ、なにを言おうとしてるか分かってるぞ。その冗談、面白くないからな。",
+                "Title": "About Klee",
+                "Content": "<color=#37FFFF>Paimon:</color> Klee's a really interesting kid.<br><color=#37FFFF>Paimon:</color> All the Knights seem to like her a lot, too. You could even say they spoil her.<br><color=#37FFFF>Traveler:</color> I wonder who makes the better mascot: Paimon or Klee?<br><color=#37FFFF>Traveler:</color> Oh wait, I forgot. Paimon's not a mascot, Paimon's emergency—<br><color=#37FFFF>Paimon:</color> Hey! Paimon knows exactly what you're going to say. That joke stopped being funny a long time ago.",
                 "Tips": [
                     "Complete \"True Treasure\""
                 ]
             },
             {
-                "Title": "伝説の万能メイドについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>生活の豆知識の時間だ！<br><color=#37FFFF>{NICKNAME}：</color>生活の豆知識？<br><color=#37FFFF>パイモン：</color>モンドで、どう直しても直せない、もしくは何回洗っても落ちない汚れがあったら…<br><color=#37FFFF>パイモン：</color>空に向かって大声でこう叫ぶといいんだ。<br><color=#37FFFF>パイモン：</color>「ノーーエーールーーー！」<br><color=#37FFFF>パイモン：</color>そしたら悩み事はすぐ解決するぞ。<br><color=#37FFFF>{NICKNAME}：</color>それがモンドの生活の豆知識？すごい、勉強になった…",
+                "Title": "About the \"Wondermaid\"",
+                "Content": "<color=#37FFFF>Paimon:</color> It's time for Paimon's Little Life Tips!<br><color=#37FFFF>Traveler:</color> \"Little Life Tips\"?<br><color=#37FFFF>Paimon:</color> In Mondstadt, if there's something you can't fix, or there's something you can't get clean no matter what you do...<br><color=#37FFFF>Paimon:</color> If you ever run into something you can't handle yourself, you just need to shout this name into the skies:<br><color=#37FFFF>Paimon:</color> \"Noeeeelle!\"<br><color=#37FFFF>Paimon:</color> And everything that's troubling you will be swept away in an instant.<br><color=#37FFFF>Traveler:</color> So this is one of the tricks to living in Mondstadt... Pretty impressive...",
                 "Tips": [
                     "Unlock teleport waypoints in Mondstadt City"
                 ]
             },
             {
-                "Title": "フィッシュルについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>フィッシュルは他の人と違うよな。<br><color=#37FFFF>{NICKNAME}：</color>たとえば？<br><color=#37FFFF>パイモン：</color>たとえば、喋る鴉と共に行動してるとことか。<br><color=#37FFFF>{NICKNAME}：</color>うん、俺もパイモンと一緒に旅してるし、そんなに変わらないだろ。<br><color=#37FFFF>{NICKNAME}：</color>でも、オズはフィッシュルの言葉を翻訳できるのに、パイモンは…うん…<br><color=#37FFFF>パイモン：</color>なに言ってんだよ！？オイラは鴉よりずっとすごいぞ！<br><color=#37FFFF>{NICKNAME}：</color>たとえば？<br><color=#37FFFF>パイモン：</color>うっ…えっと…うーん…たとえば翼がなくても飛べるとことか！",
+                "Title": "About Fischl",
+                "Content": "<color=#37FFFF>Paimon:</color> Fischl makes a very unique impression, doesn't she?<br><color=#37FFFF>Traveler:</color> How so?<br><color=#37FFFF>Paimon:</color> Well, she travels together with a talking raven, for starters.<br><color=#37FFFF>Traveler:</color> Well, I'm traveling with you. It's not all that different.<br><color=#37FFFF>Traveler:</color> Still, Oz can also translate for Fischl. You, on the other hand...<br><color=#37FFFF>Paimon:</color> What!? Paimon's way better than some bird!<br><color=#37FFFF>Traveler:</color> Haha, how so?<br><color=#37FFFF>Paimon:</color> Well, um... uh... at least Paimon doesn't need wings to fly!",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "ペットについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>そういえば、フィッシュルも自分のことを「異世界の旅人」って言ってたな…<br><color=#37FFFF>{NICKNAME}：</color>この点は俺と同じだし、それにペットを連れてるとこも同じだ。<br><color=#37FFFF>パイモン：</color>ペット？違う違う…<br><color=#37FFFF>{NICKNAME}：</color>でも彼女の鴉「オズ」は…見た目がかっこいいし、言葉遣いも礼儀正しい。<br><color=#37FFFF>{NICKNAME}：</color>しかも偵察できるし、戦えるし、役に立つ。<br><color=#37FFFF>{NICKNAME}：</color>フィッシュルと話し合って、たまに交換してみるのも面白いかもしれない、1～2週間くらいさ。<br><color=#37FFFF>パイモン：</color>オイラの言い分は聞かないのかよ！？",
+                "Title": "About Pets",
+                "Content": "<color=#37FFFF>Traveler:</color> Speaking of Fischl, she also claims to be a \"visitor from another world\"...<br><color=#37FFFF>Traveler:</color> We're similar in that way. We even bring a pet along with us.<br><color=#37FFFF>Paimon:</color> Pet? Now, wait just a minute, here...<br><color=#37FFFF>Traveler:</color> But her raven, Oz... He looks cool, and is polite to boot.<br><color=#37FFFF>Traveler:</color> More importantly, he can both scout and fight — very useful indeed.<br><color=#37FFFF>Traveler:</color> Maybe I should make arrangements with Fischl to trade companions once in a while for, say, a week or two at a time. It should be quite interesting.<br><color=#37FFFF>Paimon:</color> Hey! Doesn't Paimon get a say in this!?",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "北斗について…",
-                "Content": "<color=#37FFFF>パイモン：</color>どうすれば北斗みたいにかっこよくて、カリスマ性のある人になれるかな！<br><color=#37FFFF>{NICKNAME}：</color>まずは見聞を広めて…<br><color=#37FFFF>パイモン：</color>おまえと一緒に旅して、オイラはたくさん見てきたぞ！<br><color=#37FFFF>{NICKNAME}：</color>挫折と苦難を経験して…<br><color=#37FFFF>パイモン：</color>オイラは溺れ死にそうになってたことがあっただろ…<br><color=#37FFFF>{NICKNAME}：</color>他人を励ます気概も…<br><color=#37FFFF>パイモン：</color>おう！オイラはずっとおまえの味方だぞ。<br><color=#37FFFF>{NICKNAME}：</color>問題を扱う時は大人らしく…<br><color=#37FFFF>パイモン：</color>おい！オイラには無理だって言いたいのか？",
+                "Title": "About Beidou",
+                "Content": "<color=#37FFFF>Paimon:</color> How do you become as popular and cool as Captain Beidou?<br><color=#37FFFF>Traveler:</color> With enough experience...?<br><color=#37FFFF>Paimon:</color> Paimon's already seen lots of things from adventuring together with you!<br><color=#37FFFF>Traveler:</color> One also needs to experience trials and setbacks...<br><color=#37FFFF>Paimon:</color> Paimon almost drowned that one time...<br><color=#37FFFF>Traveler:</color> ...Maintain an inspirational disposition...<br><color=#37FFFF>Paimon:</color> Uh-huh! Paimon's always rooted for you!<br><color=#37FFFF>Traveler:</color> One must also have a... mature outlook towards problems.<br><color=#37FFFF>Paimon:</color> Hey! Are you just trying to say that Paimon can't make it?",
                 "Tips": [
                     "Unlock teleport waypoints in Liyue Harbor"
                 ]
             },
             {
-                "Title": "凝光について…",
-                "Content": "<color=#37FFFF>パイモン：</color>どうすれば凝光みたいにお金を持った…お金持ちになれるかな！<br><color=#37FFFF>{NICKNAME}：</color>凝光のことはお金以外何も覚えてないのか…<br><color=#37FFFF>パイモン：</color>あと「群玉閣」も覚えてるぞ！でも、あれもモラで作ったものだろ。<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、まずは切れる頭が必要で…<br><color=#37FFFF>パイモン：</color>オイラはあだ名をつけるのが得意だぞ！<br><color=#37FFFF>{NICKNAME}：</color>市場のルールを熟知していて…<br><color=#37FFFF>パイモン：</color>漁師トーストは1025モラ、雨の日でも割引はない。<br><color=#37FFFF>{NICKNAME}：</color>それから他人より優れた仕事ぶり…<br><color=#37FFFF>パイモン：</color>——どうすればお金持ちと友達になれるかな？<br><color=#37FFFF>{NICKNAME}：</color>もう諦めたのか！？",
+                "Title": "About Ningguang",
+                "Content": "<color=#37FFFF>Paimon:</color> How does a person become as rich... no, as super rich as Lady Ningguang?<br><color=#37FFFF>Traveler:</color> Is that the only impression she gives you? Riches?<br><color=#37FFFF>Paimon:</color> Well, there's the huge Jade Chamber, too! But isn't that also made of Mora?<br><color=#37FFFF>Traveler:</color> Well, you need an excellent mind...<br><color=#37FFFF>Paimon:</color> Well... Paimon's really good at giving people nicknames!<br><color=#37FFFF>Traveler:</color> You need to be very familiar with the workings of the markets...<br><color=#37FFFF>Paimon:</color> A serving of Fisherman's Toast goes for 1,025 Mora, and no discounts — even on rainy days.<br><color=#37FFFF>Traveler:</color> You also need to be willing to work really hard...<br><color=#37FFFF>Paimon:</color> Okay then... so, how do you make friends with a really rich person?<br><color=#37FFFF>Traveler:</color> Wait, you're giving up already!?",
                 "Tips": [
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "七七がキョンシーの件について…",
-                "Content": "<color=#37FFFF>パイモン：</color>七七って…血を吸うのかな？<br><color=#37FFFF>{NICKNAME}：</color>それはキョンシーじゃなくて吸血鬼だ。<br><color=#37FFFF>パイモン：</color>じゃあ、腕が急に落ちたり？<br><color=#37FFFF>{NICKNAME}：</color>それもキョンシーじゃないゾンビ。<br><color=#37FFFF>パイモン：</color>さすが「旅人」、いろいろ知ってるんだな！<br><color=#37FFFF>パイモン：</color>じゃあさ、キョンシーは何するんだ？<br><color=#37FFFF>{NICKNAME}：</color>体操？<br><color=#37FFFF>パイモン：</color>なるほどな！じゃあ体操するやつはみんなキョンシーだ！",
+                "Title": "About Qiqi Being a Zombie",
+                "Content": "<color=#37FFFF>Paimon:</color> Umm... Do you think that Qiqi... needs to drink blood?<br><color=#37FFFF>Traveler:</color> Heh... That's not a zombie, Paimon. That's a vampire.<br><color=#37FFFF>Paimon:</color> Then, will she transform during a full moon?<br><color=#37FFFF>Traveler:</color> Werewolves, Paimon. Not zombies.<br><color=#37FFFF>Paimon:</color> Huh... As expected of a traveler, you really know a lot!<br><color=#37FFFF>Paimon:</color> So, what special things can zombies do?<br><color=#37FFFF>Traveler:</color> Exercises?<br><color=#37FFFF>Paimon:</color> Ah, that makes a lot of sense! So, the ones that do exercises are zombies — got it!",
                 "Tips": [
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "飛行について…",
-                "Content": "<color=#37FFFF>パイモン：</color>{NICKNAME}、オイラが飛ぶコツを教えてやるよ！<br><color=#37FFFF>パイモン：</color>3、2、1！<br><color=#37FFFF>{NICKNAME}：</color>えっ、もういない。<br><color=#37FFFF>{NICKNAME}：</color>まあ、疲れてるし、ここでもう少し休もう…<br><color=#37FFFF>{NICKNAME}：</color>心は一緒に飛んでるから…うん…",
+                "Title": "About Flying",
+                "Content": "<color=#37FFFF>Paimon:</color> Come on, Traveler, Paimon'll teach you how to fly!<br><color=#37FFFF>Paimon:</color> Three, two, one!<br><color=#37FFFF>Traveler:</color> Ah, Paimon's gone.<br><color=#37FFFF>Traveler:</color> Well, whatever. I'm tired. Let's just sit here for a bit...<br><color=#37FFFF>Traveler:</color> I'm flying with you in my heart... Mm...",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "スライムについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>{NICKNAME}、おまえはどのタイプのスライムが好きだ？<br><color=#37FFFF>{NICKNAME}：</color>炎スライムかな。近づくと熱気を感じるから、冬に役立つと思う。<br><color=#37FFFF>パイモン：</color>実用性で考えるのか、さすがだな。<br><color=#37FFFF>{NICKNAME}：</color>パイモンは？<br><color=#37FFFF>パイモン：</color>オイラはどれも好きだぞ！どれも美味しいからな！<br><color=#37FFFF>{NICKNAME}：</color>美味しい…<br><color=#37FFFF>パイモン：</color>スライムをくるくるして、しゃかしゃかして——オリジナルドリンクにすると、「パイモンスペシャル」になるぞ！<br><color=#37FFFF>{NICKNAME}：</color>そ、そうなんだ…<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、非常食ランキングのパイモンの順位をもう少し低くしようかな。<br><color=#37FFFF>パイモン：</color>その順位にオイラを入れないでくれるか——！？",
+                "Title": "About Slimes",
+                "Content": "<color=#37FFFF>Paimon:</color> What sort of slime do you like the most, Traveler?<br><color=#37FFFF>Traveler:</color> Pyro Slimes, I suppose. You can feel their warmth just by getting close. That's something you'll need in the winter.<br><color=#37FFFF>Paimon:</color> That's very practical, as expected of a traveler.<br><color=#37FFFF>Traveler:</color> What about you, Paimon?<br><color=#37FFFF>Paimon:</color> Paimon likes them all! They're all very tasty!<br><color=#37FFFF>Traveler:</color> Tasty? Hmm...<br><color=#37FFFF>Paimon:</color> Turning slimes into bubbly, lovely, jubbly meals is the Paimon Special!<br><color=#37FFFF>Traveler:</color> Well then...<br><color=#37FFFF>Traveler:</color> I suppose that's one more thing I can eat before you become emergency rations, huh, Paimon?<br><color=#37FFFF>Paimon:</color> Uhh... Paimon would rather not be on that list at all!",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "ヒルチャールについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>ヒルチャールに対して少しやりすぎたかな？<br><color=#37FFFF>パイモン：</color>確かに…たまにオイラたちって蜂の巣を見てどうしてもつつきたくなる子供みたいだよな。<br><color=#37FFFF>{NICKNAME}：</color>あっ、いや…「つつく」って程度だったかな？",
+                "Title": "About Hilichurls",
+                "Content": "<color=#37FFFF>Traveler:</color> Do you think that we're too harsh on the hilichurls?<br><color=#37FFFF>Paimon:</color> Well... sometimes we really do seem like children who just can't resist kicking the hornet's nest...<br><color=#37FFFF>Traveler:</color> I think we're doing more than just kicking it...",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "「好睡族」について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>「好睡族」…ヒルチャールの部族名は変わってる。<br><color=#37FFFF>パイモン：</color>好睡族のヒルチャールは隙を見つけては眠るんだぞ。<br><color=#37FFFF>パイモン：</color>やつらの獣皮ベッドはすごくふわふわだって聞いたけど、寝てみたいと思わないか？<br><color=#37FFFF>{NICKNAME}：</color>パイモンもそう思ってるの？<br><color=#37FFFF>パイモン：</color>オイラは浮いたまま寝れるぞ！空気は一番ふわふわなベッドだからな。へへっ、羨ましいか？<br><color=#37FFFF>{NICKNAME}：</color>…ちょっとだけ。",
+                "Title": "About the Sleepers",
+                "Content": "<color=#37FFFF>Traveler: </color> The \"Sleeper tribe\"... The hilichurls sure have interesting tribe names.<br><color=#37FFFF>Paimon:</color> The Sleeper tribe will take any opportunity they can to take a nap.<br><color=#37FFFF>Paimon:</color> Paimon's heard that their animal-skin beds are really soft. Would you like to try them?<br><color=#37FFFF>Traveler:</color> Not going to try it yourself, Paimon?<br><color=#37FFFF>Paimon:</color> Paimon can sleep while floating! The air is the softest bed. Pretty sweet, huh?<br><color=#37FFFF>Traveler:</color> ...Just a little.",
                 "Tips": [
                     "Unlock the teleport waypoint at Dadaupa Gorge, Mondstadt"
                 ]
             },
             {
-                "Title": "「好肉族」について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>「好肉族」…ヒルチャールの部族名は変わってる。<br><color=#37FFFF>パイモン：</color>好肉族のヒルチャールは定期的に祭事を行うんだ。やつらの祭壇はかなり壮観だぞ。<br><color=#37FFFF>{NICKNAME}：</color>何のために祭事を？<br><color=#37FFFF>パイモン：</color>「毎日肉が食べられますように」ってさ！いい願い事だろ？<br><color=#37FFFF>{NICKNAME}：</color>…想像通りの答えで、意外性がない。",
+                "Title": "About the Meaties",
+                "Content": "<color=#37FFFF>Traveler:</color> The \"Meaty tribe\"...? Hahaha, these hilichurls pick the funniest names.<br><color=#37FFFF>Paimon:</color> The hilichurls of the Meaty tribe make regular sacrifices. The altars they build are really huge.<br><color=#37FFFF>Traveler:</color> What do they pray for?<br><color=#37FFFF>Paimon:</color> \"For meat to eat every day\"! It's an awesome wish, isn't it?<br><color=#37FFFF>Traveler:</color> ...I suppose I should have expected that answer.",
                 "Tips": [
                     "Unlock the teleport waypoint at Dadaupa Gorge, Mondstadt"
                 ]
             },
             {
-                "Title": "「日食族」について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>「日食族」…ヒルチャールにも部族らしい部族名があるんだ。<br><color=#37FFFF>パイモン：</color>日食族のヒルチャールは謎に包まれてるぞ。<br><color=#37FFFF>パイモン：</color>あの部族のヒルチャールはみんな「日食」のマークが描けるんだ。<br><color=#37FFFF>パイモン：</color>でも日食族のシャーマンだけが、そのマークの意味を知ってるらしい…<br><color=#37FFFF>{NICKNAME}：</color>（日食…）<br><color=#37FFFF>パイモン：</color>ん？{NICKNAME}、なんか言ったか？<br><color=#37FFFF>{NICKNAME}：</color>ああ、今夜何肉のスープにするか聞いたんだ。<br><color=#37FFFF>パイモン：</color>なんで急にそんな話になるんだ、おまえは好肉族のヒルチャールかよ——イノシシ肉がいいぞ、サンキュー！",
+                "Title": "About the Eclipse Tribe",
+                "Content": "<color=#37FFFF>Traveler:</color> The \"Eclipse tribe\"... So the hilichurls have normal-sounding tribe names like these, too.<br><color=#37FFFF>Paimon:</color> The hilichurls of the Eclipse tribe are really mysterious.<br><color=#37FFFF>Paimon:</color> All the hilichurls of that tribe can draw an eclipse symbol.<br><color=#37FFFF>Paimon:</color> But rumor has it that only the Dada Samachurl of the Eclipse tribe knows why the eclipse symbol is so revered within their tribe.<br><color=#37FFFF>Traveler:</color> An eclipse symbol...<br><color=#37FFFF>Paimon:</color> Hmm? Did you say something, Traveler?<br><color=#37FFFF>Traveler:</color> Ah... I was... asking you what sort of soup you'd like to have tonight.<br><color=#37FFFF>Paimon:</color> Can't stop thinking about food, huh? Seems like you'd be more at home in the Meaty tribe than the Eclipse tribe. But anyway, Paimon wants boar soup. Thanks!",
                 "Tips": [
                     "Unlock the teleport waypoint at Dadaupa Gorge, Mondstadt"
                 ]
             },
             {
-                "Title": "財宝について…",
-                "Content": "<color=#37FFFF>パイモン：</color>オイラ…体調、ちょっとよくないかも…<br><color=#37FFFF>{NICKNAME}：</color>どうしたんだ？<br><color=#37FFFF>パイモン：</color>もう長いこと、この手で宝箱を開けてないんだ、このままだと…このままだと！<br><color=#37FFFF>{NICKNAME}：</color>このままだと、パイモンはいつかモラに釣られて罠を踏んじゃうだろうな。<br><color=#37FFFF>パイモン：</color>おい！オイラは飛べるんだぞ、そんなのに騙されない。",
+                "Title": "About Riches",
+                "Content": "<color=#37FFFF>Paimon:</color> Paimon doesn't feel so good...<br><color=#37FFFF>Traveler:</color> What's the matter?<br><color=#37FFFF>Paimon:</color> Paimon hasn't opened a treasure chest in so long. If this keeps up... *whimpers*<br><color=#37FFFF>Traveler:</color> If this keeps up, you'll one day get caught in a hunting trap with a single Mora as bait...<br><color=#37FFFF>Paimon:</color> Hey! Paimon floats, so that'll never work.",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "太ることについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>はぁああ、最近旅の途中で美味しいものをたくさん食べたよな。<br><color=#37FFFF>パイモン：</color>美味しいものを食べると、旅の疲れも一気に消えるってもんだ！<br><color=#37FFFF>{NICKNAME}：</color>うん、けど…パイモンって太ったら飛べなくなったりしないの？<br><color=#37FFFF>パイモン：</color>フン、そんなことないぞ！オイラは食べても太らない体質なんだ！<br><color=#37FFFF>{NICKNAME}：</color>へぇ…<br><color=#37FFFF>パイモン：</color>だからもっともっと美味しいものを食べるぞ！<br><color=#37FFFF>{NICKNAME}：</color>食べた分が肉にならないなんて、非常食として不合格じゃない？<br><color=#37FFFF>パイモン：</color>おい——！ま、まさか合格した非常食が他にあるのか？",
+                "Title": "About Weight Gain",
+                "Content": "<color=#37FFFF>Paimon:</color> Wow, we've really had a lot of good food recently, haven't we?<br><color=#37FFFF>Paimon:</color> You know what they say: \"Have food, will travel\"!<br><color=#37FFFF>Traveler:</color> Hmm... Won't you be unable to fly if you get fat?<br><color=#37FFFF>Paimon:</color> Nope! Paimon never gets fat!<br><color=#37FFFF>Traveler:</color> Huh...<br><color=#37FFFF>Paimon:</color> So Paimon demands more food!<br><color=#37FFFF>Traveler:</color> Ever eating but never growing... Don't you fail as emergency rations, then?<br><color=#37FFFF>Paimon:</color> Yeah, yeah... Well it sure doesn't look like you have any other candidates... So you'll have to make do with Paimon!",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "猫派と犬派について…",
-                "Content": "<color=#37FFFF>パイモン：</color>猫と犬、おまえはどっちが好きだ？<br><color=#37FFFF>{NICKNAME}：</color>パイモンの方が好きかな！<br><color=#37FFFF>パイモン：</color>うわっ。それ反則だぞ…<br><color=#37FFFF>パイモン：</color>いや、違う。オイラはペットじゃない！",
+                "Title": "About Cat People and Dog People",
+                "Content": "<color=#37FFFF>Paimon:</color> Which do you like more: cats or dogs?<br><color=#37FFFF>Traveler:</color> I prefer Paimon.<br><color=#37FFFF>Paimon:</color> Aww, that's cheating~!<br><color=#37FFFF>Paimon:</color> Wait, no! Paimon's not a pet!",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "海の音について…",
-                "Content": "<color=#37FFFF>パイモン：</color>星螺を耳に当てると、海の内緒話が聞こえるらしいぞ！<br><color=#37FFFF>{NICKNAME}：</color>パイモンも試してみたら？<br><color=#37FFFF>パイモン：</color>大丈夫だ！さっきもう聞いたからな！<br><color=#37FFFF>{NICKNAME}：</color>そうなんだ？じゃあ海はなんて言ってた？<br><color=#37FFFF>パイモン：</color>今はごはんの時間だって言ってたぞ——早く行こう、オイラ「漁師トースト」が食べたい！",
+                "Title": "About the Sound of the Ocean",
+                "Content": "<color=#37FFFF>Paimon:</color> People say that if you put a Starconch close to your ear, you can hear the whispers of the ocean!<br><color=#37FFFF>Traveler:</color> Do you want to give it a go, Paimon?<br><color=#37FFFF>Paimon:</color> No need, Paimon just heard it!<br><color=#37FFFF>Traveler:</color> Oh? And what did the ocean say?<br><color=#37FFFF>Paimon:</color> The ocean said... that it's time to eat, so let's go! Paimon wants some Fisherman's Toast!",
                 "Tips": [
                     "Unlock the teleport waypoint at Yaoguang Shoal, Liyue"
                 ]
             },
             {
-                "Title": "じゃんけんについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>今すぐ美味しいものが食べたい！でも、買いに行くのは面倒だ…<br><color=#37FFFF>{NICKNAME}：</color>じゃんけんで買いに行く人を決める？<br><color=#37FFFF>パイモン：</color>おう、いいぞ！<br><color=#37FFFF>{NICKNAME}：</color>よし、じゃんけん——<br><color=#37FFFF>パイモン：</color>「スーパーパイモン旋風」！<br><color=#37FFFF>{NICKNAME}：</color>…えっ？",
+                "Title": "About Rock, Paper, Scissors",
+                "Content": "<color=#37FFFF>Paimon:</color> We should get something tasty to eat! Uh, but Paimon doesn't wanna have to go get it...<br><color=#37FFFF>Traveler:</color> Shall we decide with a game of rock-paper-scissors, then?<br><color=#37FFFF>Paimon:</color> Ooh, okay!<br><color=#37FFFF>Traveler:</color> Alright then. Rock, paper—<br><color=#37FFFF>Paimon:</color> —Super Paimon Tornado!<br><color=#37FFFF>Traveler:</color> ...What!?",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "息抜きの方法…",
-                "Content": "<color=#37FFFF>パイモン：</color>最近疲れたな、おすすめのリラックス方法とかないか？<br><color=#37FFFF>{NICKNAME}：</color>寝るとか？<br><color=#37FFFF>パイモン：</color>寝るなんてつまらないぞ、チェンジ。<br><color=#37FFFF>{NICKNAME}：</color>本を読むとか？<br><color=#37FFFF>パイモン：</color>頭がクラクラするぞ、チェンジ。<br><color=#37FFFF>{NICKNAME}：</color>友達と話してみるとか？<br><color=#37FFFF>パイモン：</color>…むぅっ。<br><color=#37FFFF>パイモン：</color>でも、今は頭を使う話題を話してるよな。<br><color=#37FFFF>パイモン：</color>考えなければ、逆にリラックスできるのに。<br><color=#37FFFF>{NICKNAME}：</color>将来テイワット哲学史に名を残す「パイモンパラドックス」はこうして生まれましたとさ。",
+                "Title": "About Relaxing",
+                "Content": "<color=#37FFFF>Paimon:</color> Phew! Paimon's been working so hard recently. Any ideas on how to relax?<br><color=#37FFFF>Traveler:</color> ...Sleeping?<br><color=#37FFFF>Paimon:</color> Sleeping's boring.<br><color=#37FFFF>Traveler:</color> ...Reading?<br><color=#37FFFF>Paimon:</color> Paimon'll get dizzy.<br><color=#37FFFF>Traveler:</color> ...Having a chat with some friends?<br><color=#37FFFF>Paimon:</color> ...Ugh.<br><color=#37FFFF>Paimon:</color> But those're all things that require thinking.<br><color=#37FFFF>Paimon:</color> And not thinking is more relaxing.<br><color=#37FFFF>Traveler:</color> And thus the \"Paimon Paradox,\" famed in the histories of philosophy in Teyvat, was put forth...",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "食習慣の差について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>璃月の料理とモンドの料理はかなり違う気がする。<br><color=#37FFFF>{NICKNAME}：</color>たとえば辛口の炒め物は、モンドでは滅多に見られない。<br><color=#37FFFF>パイモン：</color>「環境は人を造る」ってやつだな！<br><color=#37FFFF>パイモン：</color>うっ…でもなんでテイワットのスライムはどれも同じ味なんだ？<br><color=#37FFFF>{NICKNAME}：</color>パイモンが同じ調理方法しか知らないからじゃないかな…",
+                "Title": "About Dietary Differences",
+                "Content": "<color=#37FFFF>Traveler:</color> Liyue's cuisine is very different from that of Mondstadt.<br><color=#37FFFF>Traveler:</color> For example, you can hardly find spicy fried dishes anywhere in Mondstadt.<br><color=#37FFFF>Paimon:</color> That's why they say \"climate creates cuisine,\" ya know?<br><color=#37FFFF>Paimon:</color> But wait... Why do all of Teyvat's slimes taste the same, then?<br><color=#37FFFF>Traveler:</color> That's because you only know one way of cooking them...",
                 "Tips": [
                     "Unlock teleport waypoints in Liyue Harbor"
                 ]
             },
             {
-                "Title": "隠し金について…",
-                "Content": "<color=#37FFFF>パイモン：</color>「宝盗イタチ」のカバンには、本当にモラがたくさん詰まってるんだぞ！<br><color=#37FFFF>{NICKNAME}：</color>ああ、イタチという動物は生まれつきキラキラしたものを集めるのが好きだから。<br><color=#37FFFF>パイモン：</color>「宝盗イタチ」の由来って「宝盗団」に関係があるって聞いたことあるぞ…<br><color=#37FFFF>パイモン：</color>そういえば、鴉もキラキラしたものを集めるのが好きな動物だよな。<br><color=#37FFFF>パイモン：</color>オズもフィッシュルに内緒で、モラをこっそり集めてたりして。<br><color=#37FFFF>{NICKNAME}：</color>それを言うなら、パイモンだって…<br><color=#37FFFF>{NICKNAME}：</color>内緒で…<br><color=#37FFFF>パイモン：</color>わあ、来るな。オイラはモラを靴に隠してたりしてないぞ！",
+                "Title": "About Saving Money",
+                "Content": "<color=#37FFFF>Paimon:</color> Wow, a weasel thief's backpack can really hide a lot of Mora!<br><color=#37FFFF>Traveler:</color> Well, it's because weasels, by nature, enjoy collecting shiny objects.<br><color=#37FFFF>Paimon:</color> Paimon's heard that the origin of the weasel thieves has something to do with the Treasure Hoarders...<br><color=#37FFFF>Paimon:</color> Also, aren't crows the type to collect shinies as well?<br><color=#37FFFF>Paimon:</color> Paimon wonders if Oz has a secret stash of Mora that he collects behind Fischl's back.<br><color=#37FFFF>Traveler:</color> Well, now that you mention it, Paimon...<br><color=#37FFFF>Traveler:</color> I wonder, do you—<br><color=#37FFFF>Paimon:</color>—Uhh... Nope. Nothing here! You won't find any Mora in Paimon's shoes, no way!",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "冒険の物語について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>パイモンは『少女ヴィーラの憂鬱』を読んだことある？<br><color=#37FFFF>パイモン：</color>タイトルは聞いたことあるな！<br><color=#37FFFF>{NICKNAME}：</color>あの本かなりの人気で、作者はだいぶ稼いだって聞いた…<br><color=#37FFFF>パイモン：</color>あーあ、オイラもモラをたくさん稼ぎたいなぁ。<br><color=#37FFFF>パイモン：</color>決めた！オイラも冒険の話を本にするぞ！<br><color=#37FFFF>{NICKNAME}：</color>パイモンの冒険の話？<br><color=#37FFFF>パイモン：</color>そうだ！勇敢な旅人が魔龍を倒して、世界を救った…<br><color=#37FFFF>パイモン：</color>そして、旅人は頼もしい仲間とニンジンとお肉のハニーソテーを10人前食べる話だ！<br><color=#37FFFF>{NICKNAME}：</color>10人前？<br><color=#37FFFF>パイモン：</color>おう！十全十美じゃないとみんな読んでくれないだろ、だから10なんだ！<br><color=#37FFFF>パイモン：</color>これで決まりだな！タイトルは『妖精パイモンの快楽』にするぞ。<br><color=#37FFFF>{NICKNAME}：</color>えっ？",
+                "Title": "About Adventure Stories",
+                "Content": "<color=#37FFFF>Traveler:</color> Paimon, have you ever read \"Vera's Melancholy\" before?<br><color=#37FFFF>Paimon:</color> Well, it sure sounds familiar!<br><color=#37FFFF>Traveler:</color> That book's pretty popular, and I've heard that the author made a tidy sum off of it...<br><color=#37FFFF>Paimon:</color> *sigh* Paimon would love to make lots and lots of Mora...<br><color=#37FFFF>Paimon:</color> Hmm... It's decided, then! Paimon will write an adventure story as well!<br><color=#37FFFF>Traveler:</color> A tale of adventure, by Paimon?<br><color=#37FFFF>Paimon:</color> Correct! It'll be a story in which the brave traveler defeats the dragon, saves the world...<br><color=#37FFFF>Paimon:</color> And then sits down with his reliable companion for ten servings of Sticky Honey Roast!<br><color=#37FFFF>Traveler:</color> Ten!?<br><color=#37FFFF>Paimon:</color> Uh-huh! A happy ending attracts the readers, after all!<br><color=#37FFFF>Paimon:</color> It's decided, then! We'll call it \"Paimon's Happiness!\"<br><color=#37FFFF>Traveler:</color> Wait, what?",
                 "Tips": [
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "悪夢について…",
-                "Content": "<color=#37FFFF>パイモン：</color>{NICKNAME}、すごく怖い悪夢を見たことってあるか？<br><color=#37FFFF>{NICKNAME}：</color>あるよ、果てしない闇の中に落ちていく夢を見たことある…<br><color=#37FFFF>{NICKNAME}：</color>風の翼もなしにね。<br><color=#37FFFF>パイモン：</color>うわぁ…<br><color=#37FFFF>{NICKNAME}：</color>妹が振り返ることなくどこかに行ってしまって、どんなに追いかけても追い付けない夢も見た。<br><color=#37FFFF>{NICKNAME}：</color>…夢の中で「来るのが遅すぎたよ」って言われた。<br><color=#37FFFF>パイモン：</color>うう…<br><color=#37FFFF>パイモン：</color>オイラとは違う感じの夢だな。<br><color=#37FFFF>パイモン：</color>オイラが見た一番怖い夢は、巨大スライムに丸呑みされる夢だったな。",
+                "Title": "About Nightmares",
+                "Content": "<color=#37FFFF>Paimon:</color> Have you ever had one of those super scary nightmares, Traveler?<br><color=#37FFFF>Traveler:</color> Um, I've dreamed of falling through endless darkness...<br><color=#37FFFF>Traveler:</color> Without a wind glider.<br><color=#37FFFF>Paimon:</color> Eek...<br><color=#37FFFF>Traveler:</color> I've also dreamed of my sister walking away from me, while I'm unable to catch up to her no matter how fast I run.<br><color=#37FFFF>Traveler:</color> ...She tells me that I've \"come too late.\"<br><color=#37FFFF>Paimon:</color> Oh...<br><color=#37FFFF>Paimon:</color> Yours are quite different from the ones that Paimon's had.<br><color=#37FFFF>Paimon:</color> Paimon's scariest dream was being eaten by a super giant slime.",
                 "Tips": [
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "「仙霊」について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>宝物を追う「仙霊」は一体どこから来たんだろう？<br><color=#37FFFF>パイモン：</color>土の中から生えてきたとか、それか木の上から落ちてきたとか？<br><color=#37FFFF>パイモン：</color>どこから来たかは分からないけど、「仙霊」がいればいいものがあるってことだ！<br><color=#37FFFF>{NICKNAME}：</color>でも…どうして「仙霊」自身が宝物に触れた時、悲しげな雰囲気があるんだろう？<br><color=#37FFFF>パイモン：</color>ん？<br><color=#37FFFF>{NICKNAME}：</color>なんでもない、気のせいかもしれない。<br><color=#37FFFF>パイモン：</color>うーん…お宝がいらないなら、オイラが代わりに保管するぞ！保管費は取らないから安心しろ！",
+                "Title": "About Seelie",
+                "Content": "<color=#37FFFF>Traveler:</color> Where do those treasure-chasing Seelie come from, I wonder?<br><color=#37FFFF>Paimon:</color> Maybe they grow out of the ground — or maybe they fall from trees?<br><color=#37FFFF>Paimon:</color> Well, Paimon doesn't know where they come from, but where there are Seelie, treasure's not far away!<br><color=#37FFFF>Traveler:</color> Still... why do I feel a certain sadness every time they touch those treasures?<br><color=#37FFFF>Paimon:</color> Hmm?<br><color=#37FFFF>Traveler:</color> No, it's probably just my imagination.<br><color=#37FFFF>Paimon:</color> Well... if you don't want the treasure, Paimon can hang onto it for you, free of charge!",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "一番印象に残った人について…",
-                "Content": "<color=#37FFFF>パイモン：</color>最近、旅の中で出会った印象深い人っているか？<br><color=#37FFFF>パイモン：</color>ちなみに、オイラはサラかな。<br><color=#37FFFF>{NICKNAME}：</color>ティミーかな。<br><color=#37FFFF>パイモン：</color>えっ！？なんでだ？<br><color=#37FFFF>{NICKNAME}：</color>最近、鳥肉のスイートフラワー漬け焼きを食べる度に彼を思い出すんだ…それで肉を美味しく味わえなくて。",
+                "Title": "About Someone Unforgettable",
+                "Content": "<color=#37FFFF>Paimon:</color> Has anyone left a big impression on you during our recent travels?<br><color=#37FFFF>Paimon:</color> For Paimon, that's Sara.<br><color=#37FFFF>Traveler:</color> Timmie.<br><color=#37FFFF>Paimon:</color> ...Huh? Why him?<br><color=#37FFFF>Traveler:</color> His face comes to mind every time I've eaten a Sweet Madame recently... Really makes it hard to chow down.",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "言語について…",
-                "Content": "<color=#37FFFF>パイモン：</color>おまえ、新しいものを覚えるスピードがほんとに早いよな。<br><color=#37FFFF>パイモン：</color>こんな短期間でテイワットの言語を覚えるなんて。<br><color=#37FFFF>{NICKNAME}：</color>パイモンの教え方が上手だったから。<br><color=#37FFFF>パイモン：</color>えへへっ。<br><color=#37FFFF>{NICKNAME}：</color>いつか俺もあだ名をつけるセンスが、パイモンみたいになるかもしれない。",
+                "Title": "About Language",
+                "Content": "<color=#37FFFF>Paimon:</color> You learn new things so quickly.<br><color=#37FFFF>Paimon:</color> You've already got such a good grasp of Teyvat's language.<br><color=#37FFFF>Traveler:</color> You're a good teacher, Paimon.<br><color=#37FFFF>Paimon:</color> Aww, hehehe...<br><color=#37FFFF>Traveler:</color> Who knows, maybe the quality of your nasty nicknames will improve someday.",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "パイモンの生物分類について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>パイモンにとって、どんな怪物が印象深かった？<br><color=#37FFFF>パイモン：</color>怪物か…うーん…遺跡守衛？<br><color=#37FFFF>{NICKNAME}：</color>遺跡守衛って怪物なのか？どちらかというと「機関」のようなものだと思うけど…<br><color=#37FFFF>パイモン：</color>人に迷惑をかけて、倒す必要があるやつはみんな「怪物」だと思うぞ？<br><color=#37FFFF>パイモン：</color>狩りで手に入れられるものは全て「獲物」みたいな。<br><color=#37FFFF>{NICKNAME}：</color>なるほど…それならパイモンがどのタイプか分かったよ。<br><color=#37FFFF>パイモン：</color>え？なんだなんだ？<br><color=#37FFFF>{NICKNAME}：</color>パイモンは釣られるから…「魚」だな。<br><color=#37FFFF>パイモン：</color>ん？<br>",
+                "Title": "About Paimon's Species",
+                "Content": "<color=#37FFFF>Traveler:</color> What monster made the deepest impression on you?<br><color=#37FFFF>Paimon:</color> Monsters, huh? Probably... Ruin Guards.<br><color=#37FFFF>Traveler:</color> Does a Ruin Guard really count as a monster? It's more like a machine...<br><color=#37FFFF>Paimon:</color> Paimon thinks that you can call anything that causes us trouble and needs to be defeated a \"monster.\"<br><color=#37FFFF>Paimon:</color> Just like how we call anything that can be hunted \"prey.\"<br><color=#37FFFF>Traveler:</color> Is that so... Well then, I think I'm finally able to classify you now, Paimon.<br><color=#37FFFF>Paimon:</color> Eh? What do you mean?<br><color=#37FFFF>Traveler:</color> You can be hooked and reeled in... therefore, you're a fish!<br><color=#37FFFF>Paimon:</color> Hmph!",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "武器の仕舞い方について…",
-                "Content": "<color=#37FFFF>パイモン：</color>なあ、もう一回あれを見せてくれないか？あれっ！<br><color=#37FFFF>{NICKNAME}：</color>どれ？<br><color=#37FFFF>パイモン：</color>だから…「シュッ」って武器を仕舞って、背後に戻すやつ！<br><color=#37FFFF>{NICKNAME}：</color>あれか…もう何回も見てると思うけど？<br><color=#37FFFF>パイモン：</color>でもその原理が分からないんだよ、説明してくれないか？<br><color=#37FFFF>{NICKNAME}：</color>逆にパイモンに聞きたいよ、いつもどうやって急に現れて、瞬時に消えてるの？<br><color=#37FFFF>パイモン：</color>うっ…それは…生まれつきできるもんだから、どう説明したらいいか分からないぞ…<br><color=#37FFFF>{NICKNAME}：</color>うん、武器を仕舞うのも同じ理屈だ。<br><color=#37FFFF>{NICKNAME}：</color>これがある種の仲良しの証なのかも。",
+                "Title": "About Storing Weapons",
+                "Content": "<color=#37FFFF>Paimon:</color> Hey, do that again! You know, that thing!<br><color=#37FFFF>Traveler:</color> Which one?<br><color=#37FFFF>Paimon:</color> The one where you make your weapon disappear with a swish, and then, fwoosh — you make it appear behind your back again!<br><color=#37FFFF>Traveler:</color> Oh, that? Haven't you seen that a ton already?<br><color=#37FFFF>Paimon:</color> But Paimon hasn't figured out how you do it yet. Could you explain it?<br><color=#37FFFF>Traveler:</color> Well, can you explain how you suddenly appear in front of me, and then disappear just as suddenly?<br><color=#37FFFF>Paimon:</color> Uh... well... Paimon seems to have always been able to do this. But Paimon doesn't know how...<br><color=#37FFFF>Traveler:</color> Precisely. I believe that the art of putting my weapon away follows the same principle.<br><color=#37FFFF>Traveler:</color> Maybe it's this similarity that makes us such good friends?",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "宝箱について…",
-                "Content": "<color=#37FFFF>パイモン：</color>{NICKNAME}、「宝箱」についてどう思う？<br><color=#37FFFF>{NICKNAME}：</color>かつての偉大な旅人が残した痕跡…俺はそう思ってる。<br><color=#37FFFF>{NICKNAME}：</color>箱を開ける度、中のものを見ると先人たちと同じ思いを感じるんだ…<br><color=#37FFFF>パイモン：</color>冒険の熟練度が上がってるな！",
+                "Title": "About Chests",
+                "Content": "<color=#37FFFF>Paimon:</color> Traveler, what do you think of treasure chests?<br><color=#37FFFF>Traveler:</color> I believe that they were left behind by great travelers who once passed this way.<br><color=#37FFFF>Traveler:</color> Every time I open one and look at its contents, I can feel a certain kinship with those who came before...<br><color=#37FFFF>Paimon:</color> And that's how you get adventure experience!",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "目について…",
-                "Content": "<color=#37FFFF>パイモン：</color>オイラの目を見てくれ！<br><color=#37FFFF>{NICKNAME}：</color>どうした？<br><color=#37FFFF>パイモン：</color>目は人を裏切るってガイアが言ったんだ。<br><color=#37FFFF>パイモン：</color>目を見れば、相手の言ってることが本当か嘘か分かるって。<br><color=#37FFFF>{NICKNAME}：</color>うん…<br><color=#37FFFF>パイモン：</color>オイラは漁師トーストが好きだ！<br><color=#37FFFF>{NICKNAME}：</color>本当だと思う。パイモンは食べ物ならなんでも好きそうだし。<br><color=#37FFFF>パイモン：</color>へへっ。<br><color=#37FFFF>{NICKNAME}：</color>そういえば、この間見た情熱的な目をしたヤツは——<br><color=#37FFFF>パイモン：</color>誰だ？<br><color=#37FFFF>{NICKNAME}：</color>遺跡守衛だよ。思わず突きたくなる…",
+                "Title": "About Eyes",
+                "Content": "<color=#37FFFF>Paimon:</color> Look into Paimon's eyes!<br><color=#37FFFF>Traveler:</color> Something the matter?<br><color=#37FFFF>Paimon:</color> Kaeya said that people's eyes will betray them.<br><color=#37FFFF>Paimon:</color> He can tell if someone is telling the truth or not just by looking into their eyes.<br><color=#37FFFF>Traveler:</color> Huh...<br><color=#37FFFF>Paimon:</color> Paimon loves Fisherman's Toast!<br><color=#37FFFF>Traveler:</color> That should be the truth. Haha, well, that's also because you love everything that can be eaten.<br><color=#37FFFF>Paimon:</color> Hehe.<br><color=#37FFFF>Traveler:</color> Speaking of looking into people's eyes... I remember one gaze that left a particularly deep impression on me.<br><color=#37FFFF>Paimon:</color> Whose gaze was that?<br><color=#37FFFF>Traveler:</color> A Ruin Guard's. Really made me want to poke its eye out...",
                 "Tips": [
                     "Complete \"Secret Pirate Treasure\""
                 ]
             },
             {
-                "Title": "他人を真似することについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>うううっ…退屈だ…元気が出ないぞ…<br><color=#37FFFF>{NICKNAME}：</color>暇だし、騎士団の人たちのものまねでもしてみない？<br><color=#37FFFF>パイモン：</color>えっ…？それって失礼だったりしないか？<br><color=#37FFFF>{NICKNAME}：</color>はははっ、騎士の「謙虚さ」も兼ね備えてるとはな。<br><color=#37FFFF>パイモン：</color>おい——！もう始まってるのか！",
+                "Title": "About Imitating Others",
+                "Content": "<color=#37FFFF>Paimon:</color> Ugh, Paimon's so bored... So tired...<br><color=#37FFFF>Traveler:</color> Well, since we're bored either way, wanna imitate the other Knights for fun?<br><color=#37FFFF>Paimon:</color> Huh? Isn't that a bit disrespectful?<br><color=#37FFFF>Traveler:</color> Haha, I see you already have the knightly virtue of modesty and politeness. Very impressive.<br><color=#37FFFF>Paimon:</color> Hey! Paimon sees what you're doing. Cut it out!",
                 "Tips": [
                     "Complete \"Secret Pirate Treasure\""
                 ]
             },
             {
-                "Title": "くじ引きについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>ぐぅうう…<br><color=#37FFFF>{NICKNAME}：</color>ん？近くに動物でもいるのか？<br><color=#37FFFF>パイモン：</color>違うよ、オイラお腹すいたぞ。<br><color=#37FFFF>パイモン：</color>よし…今からオイラのためにニンジンとお肉のハニーソテーを作れる幸運な旅人を一人決めるぞ。<br><color=#37FFFF>パイモン：</color>そんな幸運な旅人は一体誰になるのかな？",
+                "Title": "About the Luck of the Draw",
+                "Content": "<color=#37FFFF>Paimon:</color> Urrrrgh...<br><color=#37FFFF>Traveler:</color> Hmm? Are there pigeons around?<br><color=#37FFFF>Paimon:</color> No, Paimon's just hungry.<br><color=#37FFFF>Paimon:</color> What Paimon needs right now is a traveler who can whip up some delicious Sticky Honey Roast.<br><color=#37FFFF>Paimon:</color> So, who's going to be the lucky traveler? Hmm?",
                 "Tips": [
                     "Complete \"The Outlander Who Caught the Wind\""
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "…ハァ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Hah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "…セイ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Huh!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "風刃…！",
+                "Title": "Elemental Skill: III",
+                "Content": "Wind blade!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "ハァッ！",
+                "Title": "Elemental Skill: IV",
+                "Content": "Huh!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 5",
-                "Content": "落ちろ！",
+                "Title": "Elemental Skill: V",
+                "Content": "Hyah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 6",
-                "Content": "荒星！",
+                "Title": "Elemental Skill: VI",
+                "Content": "Terra-smash!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 7",
-                "Content": "はっ！",
+                "Title": "Elemental Skill: VII",
+                "Content": "Hah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 8",
-                "Content": "くらえ！",
+                "Title": "Elemental Skill: VIII",
+                "Content": "Take this!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 9",
-                "Content": "紫影！",
+                "Title": "Elemental Skill: IX",
+                "Content": "Lightning Slash!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 10",
-                "Content": "はっ！",
+                "Title": "Elemental Skill: Ⅹ",
+                "Content": "Hyah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 11",
-                "Content": "散！",
+                "Title": "Elemental Skill: Ⅺ",
+                "Content": "Scatter!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 12",
-                "Content": "蔓延れ！",
+                "Title": "Elemental Skill: Ⅻ",
+                "Content": "Propagate!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 13",
-                "Content": "ハァ！",
+                "Title": "Elemental Skill: XIII",
+                "Content": "Ha!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 14",
-                "Content": "行けっ！",
+                "Title": "Elemental Skill: XIV",
+                "Content": "Go!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 15",
-                "Content": "渦よ！",
+                "Title": "Elemental Skill: XV",
+                "Content": "Water jet!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "フッ—",
+                "Title": "Elemental Burst: I",
+                "Content": "Hyah!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "消えるんだ。",
+                "Title": "Elemental Burst: II",
+                "Content": "Disappear.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "風と共に去れ！",
+                "Title": "Elemental Burst: III",
+                "Content": "Go with the wind!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 4",
-                "Content": "ハーーッ！",
+                "Title": "Elemental Burst: IV",
+                "Content": "Haah!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 5",
-                "Content": "震えろ！",
+                "Title": "Elemental Burst: V",
+                "Content": "Quake!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 6",
-                "Content": "塵となれ！",
+                "Title": "Elemental Burst: VI",
+                "Content": "To dust!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 7",
-                "Content": "ふぁっ——！",
+                "Title": "Elemental Burst: VII",
+                "Content": "He!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 8",
-                "Content": "轟け！",
+                "Title": "Elemental Burst: VIII",
+                "Content": "Thunder Clap!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 9",
-                "Content": "天鼓雷音！",
+                "Title": "Elemental Burst: IX",
+                "Content": "Bellowing Thunder!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 10",
-                "Content": "はぁっ！",
+                "Title": "Elemental Burst: Ⅹ",
+                "Content": "Hyah!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 11",
-                "Content": "芽生えよ！",
+                "Title": "Elemental Burst: Ⅺ",
+                "Content": "Germinate!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 12",
-                "Content": "新蕾貫土！",
+                "Title": "Elemental Burst: Ⅻ",
+                "Content": "Spring forth!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 13",
-                "Content": "ハァ！",
+                "Title": "Elemental Burst: XIII",
+                "Content": "Ha!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 14",
-                "Content": "浄化せよ！",
+                "Title": "Elemental Burst: XIV",
+                "Content": "Wipeout!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 15",
-                "Content": "激流に飲まれろ！",
+                "Title": "Elemental Burst: XV",
+                "Content": "Bombs away!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "この世界も、俺に応えているのか？",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Is this... an answer from this world?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "旅の収穫だ。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "A reward on the road.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "きちんと仕舞っておこう。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I'll keep this close.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "待て…任せろ！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Let me at 'em!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "危ない！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Look out!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "ここは…ゴールじゃない…",
+                "Title": "Fallen: I",
+                "Content": "This is not the end...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "世界に…拒まれた…？",
+                "Title": "Fallen: II",
+                "Content": "Maybe... I wasn't meant for this world...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "次は何に会えるだろうか？",
+                "Title": "Joining Party: I",
+                "Content": "Just what will we come across this time?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "世界は、謎だらけだ…",
+                "Title": "Joining Party: II",
+                "Content": "This world is full of unsolved mysteries...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "やるべきことは、まだまだたくさんある。",
+                "Title": "Joining Party: III",
+                "Content": "There's still a long road ahead.",
                 "Tips": []
             },
             {
-                "Title": "目狩り令について…",
-                "Content": "<color=#37FFFF>パイモン：</color>稲妻で最近起きた大きな出来事って、やっぱり目狩り令だよな。<br><color=#37FFFF>パイモン：</color>おまえは神の目を持ってないから、奪われる心配はないけど。<br><color=#37FFFF>パイモン：</color>でもそれって逆に言えば、もしおまえが天領奉行に捕まっても、神の目を渡して身の安全を確保することができないってことだよな…<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、パイモンが俺の神の目だって言えば解決だね。<br><color=#37FFFF>パイモン：</color>パイモンは本当に便利なアイテムだな…って違うだろ！<br><color=#37FFFF>{NICKNAME}：</color>安心して、パイモンは渡さないよ。<br><color=#37FFFF>パイモン：</color>まあ、それなら許すけど。<br><color=#37FFFF>{NICKNAME}：</color>それで俺とパイモンが一緒に牢獄に入れられて、一緒に処刑されて…<br><color=#37FFFF>パイモン：</color>うぅ…も、もし本当にそうなるなら、やっぱりオイラを渡した方がいいかもな…<br><color=#37FFFF>パイモン：</color>…って、最初から捕まらなきゃいいじゃないか！",
+                "Title": "About the Vision Hunt Decree",
+                "Content": "<color=#37FFFF>Paimon: </color>It's hard to talk about the recent events in Inazuma and not mention the Vision Hunt Decree.<br><color=#37FFFF>Paimon: </color>But you don't have a Vision, so you don't have to worry about losing one.<br><color=#37FFFF>Paimon: </color>On the flip side, if you are caught by the Tenryou Commission, Traveler, you also can't surrender your Vision in exchange for your life...<br><color=#37FFFF>Traveler: </color>I can tell them that you are my Vision.<br><color=#37FFFF>Paimon: </color>Another reason to have Paimon around... Wait, WHAT!?<br><color=#37FFFF>Traveler: </color>Don't worry, I wouldn't let them take you, Paimon.<br><color=#37FFFF>Paimon: </color>That's more like it.<br><color=#37FFFF>Traveler: </color>We'd just go to jail and suffer punishment together...<br><color=#37FFFF>Paimon: </color>Uh... W—Well, if that's how it would go down, then maybe you should hand me over to them...<br><color=#37FFFF>Paimon: </color>...Wait a minute! How about we just don't get caught in the first place?",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "抵抗軍について…",
-                "Content": "<color=#37FFFF>パイモン：</color>抵抗の意志さえあれば、抵抗軍に入れるんだよな？<br><color=#37FFFF>パイモン：</color>じゃあ、オイラも立派な抵抗軍の兵士になれるぞ！<br><color=#37FFFF>{NICKNAME}：</color>パイモンも抵抗の意志を持ってるの？<br><color=#37FFFF>パイモン：</color>オイラはいつもいじられることに対して必死に抵抗してるぞ！<br><color=#37FFFF>{NICKNAME}：</color>パイモンは抵抗軍に入れないと思うけど。<br><color=#37FFFF>パイモン：</color>なんでだ？抵抗する内容が違うからか？<br><color=#37FFFF>{NICKNAME}：</color>パイモンの抵抗は全然効かないから…<br><color=#37FFFF>パイモン：</color>うぅ、ひどいぞ！",
+                "Title": "About the Resistance",
+                "Content": "<color=#37FFFF>Paimon: </color>Only the ones who have the will to fight back are allowed into the Resistance!<br><color=#37FFFF>Paimon: </color>Huh. In that case, Paimon also qualifies as a member.<br><color=#37FFFF>Traveler: </color>And what exactly are you trying to resist, Paimon?<br><color=#37FFFF>Paimon: </color>Paimon has been resisting against the fate of being squished all this time!<br><color=#37FFFF>Traveler: </color>Then you probably won't get in.<br><color=#37FFFF>Paimon: </color>Why? Is it because Paimon isn't fighting for the same cause as the Resistance?<br><color=#37FFFF>Traveler: </color>It's because you're fighting for a lost cause, I'm afraid...<br><color=#37FFFF>Paimon: </color>*sob* Y—You meanie!",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "神居島崩砲について…",
-                "Content": "<color=#37FFFF>パイモン：</color>神居島くずれほう、神居島ほうつつ、神居とりくずれつつ、神居島うにゃうにゃ…うぬぬ、読みにくい名前だな。<br><color=#37FFFF>{NICKNAME}：</color>パイモン、何読んでるの？<br><color=#37FFFF>パイモン：</color>ほら、あれだよ。幕府軍がたたら砂を守るためにその近くに建てたすっごい兵器。<br><color=#37FFFF>パイモン：</color>神居島、崩、砲！<br><color=#37FFFF>{NICKNAME}：</color>威力が凄そうだったよね…でも俺たちがたたら砂に行った時、動いてるところを一度も見なかったけど。<br><color=#37FFFF>パイモン：</color>抵抗軍もあれの凄さをわかってたから、開戦前に襲撃して陥落させたらしいぞ。<br><color=#37FFFF>パイモン：</color>でもこの神…もう言いにくいな…神居大砲でいっか。これを動かすには特殊な砲弾か雷元素を使う必要があるから、抵抗軍には扱えなかったみたいだ。<br><color=#37FFFF>パイモン：</color>あんなに力の入った兵器、いったいどんな威力が秘められてるんだろうな？せっかくだから見てみたかったぜ…<br><color=#37FFFF>{NICKNAME}：</color>雷元素なら俺も少し使えるけど。<br><color=#37FFFF>パイモン：</color>おお！そうだった！でもこの近くに砲弾はないし…<br><color=#37FFFF>パイモン：</color>ん？なんでじーっとオイラを見てるんだ？まさか——",
+                "Title": "About Kamuijima Cannons",
+                "Content": "<color=#37FFFF>Paimon: </color>Kamuileon... Cannon? Kamuijuicy... Cannon? Kamuijimmy... Cannon? Ugh... What a mouthful.<br><color=#37FFFF>Traveler: </color>What are you reading, Paimon?<br><color=#37FFFF>Paimon: </color>Look, it's the super weapon the Shogunate army has constructed nearby to protect Tatarasuna.<br><color=#37FFFF>Paimon: </color> Kamuijima! Cannon!<br><color=#37FFFF>Traveler: </color>It looks really powerful... And yet, we didn't see it do anything while we were in Tatarasuna.<br><color=#37FFFF>Paimon: </color>It seems like the Resistance knew how strong it was, so before formally waging war against the Shogunate, they had covertly occupied this place.<br><color=#37FFFF>Paimon: </color>But this Kamui... Kamuijima Cannon needs either special ammunition or Electro to work, so it's no use to the Resistance.<br><color=#37FFFF>Paimon: </color>The Shogunate army put so much time and effort into creating this weapon... Paimon really wants to see the extent of its power.<br><color=#37FFFF>Traveler: </color>If all you need is an Electro user, perhaps I can help.<br><color=#37FFFF>Paimon: </color>That's right! Now we just need something that would serve as our cannon ball...<br><color=#37FFFF>Paimon: </color>Huh? ...Why are you giving me that look? Hey—",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "太郎丸について…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば、オイラたちが木漏茶屋に初めて行った時、本当に太郎丸がしゃべってるのかと思ったよな…<br><color=#37FFFF>{NICKNAME}：</color>なんだかがっかりしてる？<br><color=#37FFFF>パイモン：</color>ああ、もし太郎丸が本当にしゃべれたら、なんかとんでもないことを言い出しそうな気がするだろ。<br><color=#37FFFF>{NICKNAME}：</color>例えば？<br><color=#37FFFF>パイモン：</color>例えば…「トーマ、そこに隠れられたら邪魔だワン！」<br><color=#37FFFF>{NICKNAME}：</color>うん、確かに。<br><color=#37FFFF>パイモン：</color>あとは…「梢、私たちの契約が終わるまで、お前は一生縛られたままだ、ワンワン！」<br><color=#37FFFF>{NICKNAME}：</color>梢さんが神秘的な契約のせいで茶屋で働いてるって、パイモン…まさか本当に信じてる…？<br><color=#37FFFF>パイモン：</color>あっ！それからそれから、もう一ついいの思いついたぜ——<br><color=#37FFFF>パイモン：</color>「このパイモンという客は賢くて可愛い、今日の食事代は全部免除だワン！」<br><color=#37FFFF>{NICKNAME}：</color>それはパイモンの願望でしょ。<br><color=#37FFFF>パイモン：</color>えへへ…",
+                "Title": "About Taroumaru",
+                "Content": "<color=#37FFFF>Paimon: </color>You know what? When we first arrived at the Komore Teahouse, Paimon really thought that Taroumaru would be able to speak...<br><color=#37FFFF>Traveler: </color>You sound a bit disappointed.<br><color=#37FFFF>Paimon: </color>Of course! If Taroumaru could speak, Paimon feels that he'd say something really interesting!<br><color=#37FFFF>Traveler: </color>For example?<br><color=#37FFFF>Paimon: </color>Hmm... \"Thoma, stop hiding around here, you're in my way! *woof*\"<br><color=#37FFFF>Traveler: </color>Huh, that makes sense.<br><color=#37FFFF>Paimon: </color>Or... \"Kozue, you're bound to me for the rest of your life, unless our contract is terminated! *woof* *woof*\"<br><color=#37FFFF>Traveler: </color>You didn't believe Kozue when she said she'd signed a secret contract forcing her to work part-time at the Teahouse, did you?<br><color=#37FFFF>Paimon: </color>Oh! Paimon just thought of another one. This one's quite good—<br><color=#37FFFF>Paimon: </color>\"Just look at this visitor! Paimon, is it? Look at how cute and clever she is. Today, all her meals are on the house! *woof*\"<br><color=#37FFFF>Traveler: </color>There's no way Taroumaru would say something like that.<br><color=#37FFFF>Paimon: </color>Hee-hee...",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "ゴローについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>うーん…<br><color=#37FFFF>{NICKNAME}：</color>パイモン、何か悩み事？<br><color=#37FFFF>パイモン：</color>ゴローのモフモフした耳は覚えてるか？<br><color=#37FFFF>パイモン：</color>オイラもあんなのが欲しいぞ…それか甘雨みたいな可愛い角でもいいな。<br><color=#37FFFF>パイモン：</color>なにかいい方法はないか？<br><color=#37FFFF>{NICKNAME}：</color>ちょっと待って…えーっと、あっ、あった。<br><color=#37FFFF>パイモン：</color>おっ、なにかあるのか？やっぱりおまえは頼りになるやつだって信じてたぜ！<br><color=#37FFFF>{NICKNAME}：</color>ジャジャーン～「呑天の鯨 · 只角」！<br><color=#37FFFF>パイモン：</color>そういうんじゃなくて！<br><color=#37FFFF>パイモン：</color>そうだ…よく考えたら、ゴローはモフモフした耳以外にも、しっぽがあったよな…<br><color=#37FFFF>{NICKNAME}：</color>ジャジャーン～「北風のしっぽ」！<br><color=#37FFFF>パイモン：</color>だから、そういうのはいいって！それにその二つの組み合わせ、どう考えても合わないぞ！",
+                "Title": "About Gorou",
+                "Content": "<color=#37FFFF>Paimon: </color>Hmm...<br><color=#37FFFF>Traveler: </color>What are you mulling over, Paimon?<br><color=#37FFFF>Paimon: </color>Traveler, do you remember Gorou's fluffy ears?<br><color=#37FFFF>Paimon: </color>Paimon really wants something like that... Or maybe horns similar to the ones Ganyu has. Ganyu's horns are pretty cute as well.<br><color=#37FFFF>Paimon: </color>Traveler, do you have any ideas?<br><color=#37FFFF>Traveler: </color>Let me see, hmm... Oh, I found something!<br><color=#37FFFF>Paimon: </color>Really? Aw, Traveler, Paimon always knew you were reliable!<br><color=#37FFFF>Traveler: </color>Ta-da! I present to you the Tusk of Monoceros Caeli!<br><color=#37FFFF>Paimon: </color>Paimon doesn't need that!<br><color=#37FFFF>Paimon: </color>*sigh* If Paimon can't have Gorou's fluffy ears, then maybe at least something like his fluffy tail...<br><color=#37FFFF>Traveler: </color>Bubadada! Here you go — Tail of Boreas!<br><color=#37FFFF>Paimon: </color>...Not that! Also, combining those two is definitely not the look Paimon is going for!",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "小説出版について…",
-                "Content": "<color=#37FFFF>パイモン：</color>稲妻には八重堂っていう小説を出版する場所があったのか。<br><color=#37FFFF>パイモン：</color>それにコンテストもあるみたいだし、すごいな！<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、前にパイモンが書くって言ってた『妖精パイモンの快楽』を応募すればいいんじゃない？<br><color=#37FFFF>パイモン：</color>うぅ、えっと、その、原稿は稲妻に来た時にうっかり失くして…<br><color=#37FFFF>{NICKNAME}：</color>…本当に？<br><color=#37FFFF>パイモン：</color>わかったよ、認めるよ、まだ書いてない。<br><color=#37FFFF>パイモン：</color>でもオイラが悪いんじゃないぞ！オイラもずっと書こうとしてたんだ、だけど何日か前にペンが折れちゃって、一昨日は手がつって、昨日は足をくじいて、今日は…えっと…お腹が空いた！<br><color=#37FFFF>{NICKNAME}：</color>もしかしたら『妖精パイモンの快楽』より『パイモンの言い訳集』の方が早く完成するかも。",
+                "Title": "About Publishing Novels",
+                "Content": "<color=#37FFFF>Paimon: </color>It's amazing that Inazuma has places like the Yae Publishing House which specializes in publishing novels!<br><color=#37FFFF>Paimon: </color>They even host competitions! Wow!<br><color=#37FFFF>Traveler: </color>If that's the case, then perhaps you can submit a draft of the book you've been working on, \"Paimon's Happiness.\"<br><color=#37FFFF>Paimon: </color>Well, about that... Paimon has misplaced the drafts on our way to Inazuma...<br><color=#37FFFF>Traveler: </color>...Really?<br><color=#37FFFF>Paimon: </color>Fine! Paimon hasn't started writing it yet...<br><color=#37FFFF>Paimon: </color>It's not Paimon's fault! Paimon's been meaning to do it but three days ago, Paimon's pen broke. The day before yesterday, Paimon had hand cramps. Yesterday — a sprained foot. Today... Paimon... Hmmm... Paimon's hungry!<br><color=#37FFFF>Traveler: </color>Hehe, it sounds like you'll sooner write \"A Thousand Excuses with Paimon\" than \"Paimon's Happiness.\"",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "楓原万葉について…",
-                "Content": "<color=#37FFFF>パイモン：</color>万葉って浮世離れな人だよな。<br><color=#37FFFF>{NICKNAME}：</color>うん。彼がよく一人で居るのを見かける。<br><color=#37FFFF>パイモン：</color>一人で世を渡り歩いて、自然と万物の音を聞く、けっこう悪くないかもな…<br><color=#37FFFF>パイモン：</color>お、おまえもオイラに内緒で冒険に行こうって考えてないだろうな？<br><color=#37FFFF>{NICKNAME}：</color>まさか。俺はずっとパイモンと一緒だよ。<br><color=#37FFFF>パイモン：</color>ならよかった。じゃあ…えへっ、これをおまえにやるよ…<br><color=#37FFFF>{NICKNAME}：</color>「今月の食事代金」…30万モラ！？<br><color=#37FFFF>パイモン：</color>お、おい、どこ行くんだよ！？<br><color=#37FFFF>{NICKNAME}：</color>一人で世を渡り歩くのも悪くない気がしてきた。<br><color=#37FFFF>パイモン：</color>おい待てよ！待ってくれ——",
+                "Title": "About Kaedehara Kazuha",
+                "Content": "<color=#37FFFF>Paimon: </color>Kazuha is a free spirit, wouldn't you say?<br><color=#37FFFF>Traveler: </color>Yeah, he seems to be a bit of a loner too.<br><color=#37FFFF>Paimon: </color>Being able to explore the world at his leisure while savoring the beauty of everything around him. That doesn't sound too shabby...<br><color=#37FFFF>Paimon: </color>Traveler, you aren't thinking of sneaking off to go on a solo adventure, right?<br><color=#37FFFF>Traveler: </color>Aw, I would never leave you, Paimon.<br><color=#37FFFF>Paimon: </color>Paimon's really happy to hear that. Here... Hee—hee, have this...<br><color=#37FFFF>Traveler: </color>Monthly food expenses... 300,000 Mora!?<br><color=#37FFFF>Paimon: </color>Hey! Wait! Traveler, Where are you going?<br><color=#37FFFF>Traveler: </color>I suddenly feel like going solo. Maybe it's not a bad idea after all.<br><color=#37FFFF>Paimon: </color>Please don't go! Wait for Paimon!",
                 "Tips": [
                     "Complete \"Autumn Winds, Scarlet Leaves\""
                 ]
             },
             {
-                "Title": "神里綾華について…",
-                "Content": "<color=#37FFFF>パイモン：</color>うーん…うーん…<br><color=#37FFFF>{NICKNAME}：</color>パイモン、今日はやけに難しい顔をしてるね。<br><color=#37FFFF>パイモン：</color>今、真剣なことを考えてるからな。<br><color=#37FFFF>パイモン：</color>オイラ、昔はお金持ちの生活に憧れてたんだ。使い切れないほどのモラがあって、食べきれないほどのご馳走にありつけるだろ…<br><color=#37FFFF>{NICKNAME}：</color>うん、全部パイモンが好きなものだね。<br><color=#37FFFF>パイモン：</color>でも綾華と知り合ってから、お嬢様の生活も大変なんだなって気づいたんだ。<br><color=#37FFFF>パイモン：</color>一族の使命と責任を背負わなきゃいけないだろ？それに、全力で仕事を終わらせなきゃ、自分の生活を楽しむ余裕もない。<br><color=#37FFFF>パイモン：</color>綾華は普段から苦労してるし、もっとリラックスした方がいいと思うんだ…<br><color=#37FFFF>パイモン：</color>そうだ！次のお祭り、綾華も誘ってみようぜ？<br><color=#37FFFF>パイモン：</color>オイラたちが誘えば、綾華も断れないだろ、えへへ。<br><color=#37FFFF>{NICKNAME}：</color>うん、俺ももう一回彼女と一緒にお祭りに行きたい。<br><color=#37FFFF>パイモン：</color>それに綾華がいれば、オイラたちが遊ぶためのモラも全部…<br><color=#37FFFF>{NICKNAME}：</color>…それが本当の目的だったんだ…",
+                "Title": "About Kamisato Ayaka",
+                "Content": "<color=#37FFFF>Paimon: </color>Hmmm...<br><color=#37FFFF>Traveler: </color>Paimon, you look so serious today.<br><color=#37FFFF>Paimon: </color>That's because Paimon's thinking about serious things.<br><color=#37FFFF>Paimon: </color>Paimon's jealous of people from wealthy and influential families. They have an endless supply of Mora and mountains of delicious food to eat...<br><color=#37FFFF>Traveler: </color>I can't disagree. Those are exactly the things you're fond of.<br><color=#37FFFF>Paimon: </color>But after getting to know Ayaka better, Paimon realized that a young lady from a noble family can also have her share of hardships.<br><color=#37FFFF>Paimon: </color>She needs to shoulder her clan's duties and responsibilities. She works so hard and has very little time for herself.<br><color=#37FFFF>Paimon: </color>Ayaka must be exhausted, she should try to relax a bit...<br><color=#37FFFF>Paimon: </color>Ah, that's right! Let's invite Ayaka to the next festival!<br><color=#37FFFF>Paimon: </color>If she got an invite from us, there's no way she'd refuse.<br><color=#37FFFF>Traveler: </color>Yeah, I'd like to go to another festival with her.<br><color=#37FFFF>Paimon: </color>Besides, if Ayaka's around, she can pick up the tab for us...<br><color=#37FFFF>Traveler: </color>...I should've seen that coming...",
                 "Tips": [
                     "Complete \"The Whispers of the Crane and the White Rabbit\""
                 ]
             },
             {
-                "Title": "綾華の真似について…",
-                "Content": "<color=#37FFFF>パイモン：</color>綾華って動き一つ一つに高貴なオーラが漂ってるよな。<br><color=#37FFFF>{NICKNAME}：</color>なんか急に、パイモンが綾華の真似をしてるところが見たくなってきた。<br><color=#37FFFF>パイモン：</color>えっ、よし、じゃあやってみるぞ。<br><color=#37FFFF>パイモン：</color>「おや、丁寧にキノコを採ってきたのは、私のために鳥肉と野生キノコの串焼きを作るためだったのですね。」<br><color=#37FFFF>パイモン：</color>「お可愛いこと。」<br><color=#37FFFF>{NICKNAME}：</color>全然綾華じゃない。でも、なんか…<br><color=#37FFFF>{NICKNAME}：</color>明らかにパイモンじゃないのに、それが当たり前であるかのような感覚はいったい…",
+                "Title": "About Imitating Ayaka",
+                "Content": "<color=#37FFFF>Paimon: </color>Ayaka gives a sense of noble elegance with every gesture she makes.<br><color=#37FFFF>Traveler: </color>Can you do an Ayaka impression, Paimon?<br><color=#37FFFF>Paimon: </color>Let's give it a try.<br><color=#37FFFF>Paimon: </color>\"Oh my, you've been picking mushrooms so earnestly just to make Chicken-Mushroom Skewers for me?\"<br><color=#37FFFF>Paimon: </color>\"How cute...\"<br><color=#37FFFF>Traveler: </color>That was nothing like Ayaka. But...<br><color=#37FFFF>Traveler: </color>Even though you didn't sound like yourself, it didn't feel completely out of place for you either...",
                 "Tips": [
                     "Complete \"The Whispers of the Crane and the White Rabbit\""
                 ]
             },
             {
-                "Title": "お祭りの伝統について…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば、稲妻のお祭りでは、みんなお面を被る伝統があるみたいだな。<br><color=#37FFFF>パイモン：</color>でも屋台を全部回っても、オイラに合うお面は見つけられなかった…<br><color=#37FFFF>{NICKNAME}：</color>パイモンは自分用のお面が欲しいの？<br><color=#37FFFF>パイモン：</color>もちろんだ！稲妻のお祭りでお面をつけないのは、風花祭で花束をもらえないのと同じようなもんだろ…<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、俺が作ってあげる。<br><color=#37FFFF>パイモン：</color>わぁ——おまえってホント、最高にいいやつだな！<br><color=#37FFFF>{NICKNAME}：</color>うん、お面のモデルは…パイモンの一番好きなスライムを参考にしよう。<br><color=#37FFFF>パイモン：</color>やったぁ！スライムパイモンだ！",
+                "Title": "About Festival Traditions",
+                "Content": "<color=#37FFFF>Paimon: </color>It's a well-established tradition that during Inazuman celebrations everyone's wearing festive masks.<br><color=#37FFFF>Paimon: </color>Paimon tried to look around the stalls, but hasn't found any mask that fits...<br><color=#37FFFF>Traveler: </color>So you really want a mask of your own?<br><color=#37FFFF>Paimon: </color>Of course! Not wearing a mask during an Inazuman festival is the same as not receiving a bouquet at the Windblume Festival...<br><color=#37FFFF>Traveler: </color>Let me make one for you.<br><color=#37FFFF>Paimon: </color>Whoa! Traveler, you're the best!<br><color=#37FFFF>Traveler: </color>Hmmm, I wonder what kind of mask will fit you best? How about... a slime mask?<br><color=#37FFFF>Paimon: </color>Yay, Paimon Slime!",
                 "Tips": [
                     "Complete \"The Whispers of the Crane and the White Rabbit\""
                 ]
             },
             {
-                "Title": "宵宮について…",
-                "Content": "<color=#37FFFF>パイモン：</color>宵宮の父ちゃんの耳が遠いのって、花火と関係あるのかな？<br><color=#37FFFF>パイモン：</color>長年花火を作ったり打ち上げたりして、毎日火薬が爆発する音を聞いてきたから耳が遠くなったんじゃ…<br><color=#37FFFF>パイモン：</color>あっ！じゃあ宵宮が家業を継いだら、最後はあいつの父ちゃんみたいに耳が遠くなるんじゃ…？<br><color=#37FFFF>パイモン：</color>だめだ、なにか対策を考えないと！<br><color=#37FFFF>{NICKNAME}：</color>パイモンは何かいい案ある？<br><color=#37FFFF>パイモン：</color>うーん…えっと…<br><color=#37FFFF>パイモン：</color>オイラが宵宮の後ろを飛びながら、あいつの耳を塞いでおく…<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、これからパイモンは俺について来れなくなるね。<br><color=#37FFFF>パイモン：</color>…オイラがいなくなったら、誰がおまえのガイドをするんだよ。やっぱりこれはだめだ！<br><color=#37FFFF>パイモン：</color>でも宵宮は…どうすれば…<br><color=#37FFFF>{NICKNAME}：</color>花火を作る時に耳栓すればいいと思う。<br><color=#37FFFF>パイモン：</color>おお、その手があった！おまえ頭いいな！<br><color=#37FFFF>{NICKNAME}：</color>ははっ…パイモンが困ってるのを見て、ちょっと楽しかったかも。<br><color=#37FFFF>パイモン：</color>えっ？まさかとっくに方法を思いついてて、わざとオイラに教えなかったのか！<br><color=#37FFFF>パイモン：</color>いじわるなやつだな！",
+                "Title": "About Yoimiya",
+                "Content": "<color=#37FFFF>Paimon: </color>Do you think Yoimiya's dad's poor hearing is related to fireworks?<br><color=#37FFFF>Paimon: </color>He's been making and testing fireworks for many years now, and being exposed to the sound of gunpowder explosions on a daily basis... Paimon can see how that might've worn down his ears...<br><color=#37FFFF>Paimon: </color>Yikes! Since Yoimiya is inheriting her family business, does that mean she'll have trouble hearing other people in the future, just like her dad?<br><color=#37FFFF>Paimon: </color>Paimon won't let that happen! Let's think of some way to help her!<br><color=#37FFFF>Traveler: </color>Do you have any suggestions, Paimon?<br><color=#37FFFF>Paimon: </color>Uh... Um...<br><color=#37FFFF>Paimon: </color>Paimon could follow Yoimiya around and cover her ears whenever needed...<br><color=#37FFFF>Traveler: </color>Then you'd need to leave me.<br><color=#37FFFF>Paimon: </color>...Without Paimon, you'd lose your guide. Paimon wouldn't leave you like that!<br><color=#37FFFF>Paimon: </color>But... What should we do for Yoimiya...<br><color=#37FFFF>Traveler: </color>Actually, she can simply wear earplugs while working with fireworks.<br><color=#37FFFF>Paimon: </color>Oh yeah! Paimon didn't think of that solution! You're so smart!<br><color=#37FFFF>Traveler: </color>Heh... That was the first thing that came to my mind, but I wanted to give you an opportunity for a mental workout.<br><color=#37FFFF>Paimon: </color>Eh? So you knew this whole time, but didn't tell Paimon?<br><color=#37FFFF>Paimon: </color>How could you! You bully!",
                 "Tips": [
                     "Complete \"Dreamlike Timelessness\""
                 ]
             },
             {
-                "Title": "早柚の悩みについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>早柚って悩みをいっぱい抱えてるみたいだな。<br><color=#37FFFF>パイモン：</color>オイラには理解できないけど。<br><color=#37FFFF>{NICKNAME}：</color>たぶん、成長の悩みっていうやつだね。<br><color=#37FFFF>パイモン：</color>うぅ、おまえの言うそれもわからない。<br><color=#37FFFF>パイモン：</color>だって、オイラには悩みがないからな。<br><color=#37FFFF>{NICKNAME}：</color>ふむ…<br><color=#37FFFF>{NICKNAME}：</color>しまった、もうモラが底を尽きる、これからは貧乏暮らしになるかも…<br><color=#37FFFF>パイモン：</color>えっ？そんなのいやだぞ——<br><color=#37FFFF>{NICKNAME}：</color>ほら、悩みができたでしょ。<br><color=#37FFFF>パイモン：</color>嘘なんだよな…？",
+                "Title": "About Sayu's Troubles",
+                "Content": "<color=#37FFFF>Paimon: </color>Sayu seems to have a lot on her mind.<br><color=#37FFFF>Paimon: </color>Paimon can't understand why she'd have so many worries.<br><color=#37FFFF>Traveler: </color>I guess this is what they call growing pains.<br><color=#37FFFF>Paimon: </color>Hmm, Paimon can't relate to that.<br><color=#37FFFF>Paimon: </color>After all, it's not Paimonly to worry too much.<br><color=#37FFFF>Traveler: </color>Hmmm...<br><color=#37FFFF>Traveler: </color>Bad news! We're almost out of Mora. I guess we'll have to tighten the purse strings for the next few days...<br><color=#37FFFF>Paimon: </color>Wh-What? Noooo!<br><color=#37FFFF>Traveler: </color>See, you're not as carefree as you thought.<br><color=#37FFFF>Paimon: </color>Ooh... How could you prank Paimon like that...",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City"
                 ]
             },
             {
-                "Title": "オニカブトムシについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>オニカブトムシってすごい見た目してるよな。特に背中の模様がおそろしいぞ！<br><color=#37FFFF>{NICKNAME}：</color>悪鬼の形をした模様のこと？戦いを好まないから、敵を威嚇するために鬼の形の模様に進化したらしいよ。<br><color=#37FFFF>パイモン：</color>へえ、かしこいな！オイラたちも見習ってみようぜ？<br><color=#37FFFF>パイモン：</color>魈のお面を借りるってのはどうだ？そうすればヒルチャールたちも驚くだろ。<br><color=#37FFFF>{NICKNAME}：</color>うーん…魈は貸してくれないと思うけど…<br><color=#37FFFF>パイモン：</color>たしかに…じゃあ——早柚に頼んで盗んでもらうってのはどうだ？<br><color=#37FFFF>パイモン：</color>早柚って忍術で突然姿を消すことできるだろ。あれを使えば絶対盗めるはずだ！<br><color=#37FFFF>パイモン：</color>でもまあ…あとのことを考えると怖いから…「公子」のお面を盗むっていうのもありかも！おまえならあいつに勝ったことあるし。<br><color=#37FFFF>{NICKNAME}：</color>盗みはよくないよ。それに早柚が嫌がったらどうするの？<br><color=#37FFFF>パイモン：</color>じゃ、じゃあ…アルベドのところに行こう！<br><color=#37FFFF>パイモン：</color>早柚の身長が伸びる薬をアルベドに研究してもらえたら、早柚も手助けしてくれると思う！<br><color=#37FFFF>{NICKNAME}：</color>それじゃあ、次はアルベドが手伝ってくれる理由を考えないと…<br><color=#37FFFF>パイモン：</color>うぅ！頭が痛くなってきたぞ。やっぱりお祭りで一つ買おう。",
+                "Title": "About Onikabuto",
+                "Content": "<color=#37FFFF>Paimon: </color>Those Onikabuto bugs look so scary! The patterns on their backs are terrifying!<br><color=#37FFFF>Traveler: </color>Do you mean those demonic patterns? It's because they don't like to fight, so they purposely evolved their patterns in a way that scares their enemies away.<br><color=#37FFFF>Paimon: </color>That's really smart. We should try to learn a thing or two from them!<br><color=#37FFFF>Paimon: </color>We could borrow Xiao's mask. If a hilichurl saw you wearing it, do you think they'd run in fear?<br><color=#37FFFF>Traveler: </color>Uh... I don't think Xiao would agree to that...<br><color=#37FFFF>Paimon: </color>Yeah... Hmm, how about we ask Sayu to steal his mask for us?<br><color=#37FFFF>Paimon: </color>She knows ninjutsu that allows her to vanish into thin air. She can steal it for sure! Problem solved!<br><color=#37FFFF>Paimon: </color>Uh... If we are afraid of Xiao evening the score with us, how about we steal Childe's mask? We've kicked his butt many times before!<br><color=#37FFFF>Traveler: </color>I don't think stealing other people's belongings is a good idea. Also, what if Sayu doesn't agree to all of this?<br><color=#37FFFF>Paimon: </color>Th—Then let's... Let's visit Albedo first.<br><color=#37FFFF>Paimon: </color>If Albedo can develop a growth serum for Sayu, she'll help us for sure!<br><color=#37FFFF>Traveler: </color>Brilliant, now we just need you to come up with a way to make Albedo help us.<br><color=#37FFFF>Paimon: </color>Ugh! Paimon's head is going to explode. Let's stick to festival masks for now.",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City"
                 ]
             },
             {
-                "Title": "鳴草について…",
-                "Content": "<color=#37FFFF>パイモン：</color>知ってるか？鳴草についてる花みたいなの、実は葉っぱなんだぞ。<br><color=#37FFFF>パイモン：</color>目立たない葉っぱも頑張って成長して、弱々しい花を守ってるんだな…<br><color=#37FFFF>パイモン：</color>へへっ、なんかオイラがおまえを守ってるのと一緒だな。<br><color=#37FFFF>{NICKNAME}：</color>でも鳴草の葉っぱって食べられないけど。<br><color=#37FFFF>パイモン：</color>そうだったのか…ん？それどういう意味だ！",
+                "Title": "About Naku Weed",
+                "Content": "<color=#37FFFF>Paimon: </color>Even though Naku Weed has a flower-like structure, its \"petals\" are in fact leaves.<br><color=#37FFFF>Paimon: </color>Its actual bloom is rather fragile, so the surrounding leaves try their hardest to grow strong and protect it...<br><color=#37FFFF>Paimon: </color>Hee-hee, just like Paimon is protecting you right now.<br><color=#37FFFF>Traveler: </color>Just like you? Oh, is Naku Weed edible too?<br><color=#37FFFF>Paimon: </color>Yeah, that's right! ...Wait? What are you trying to say?",
                 "Tips": [
                     "Unlock the Statue of the Seven (Electro) in Tatarasuna, Inazuma"
                 ]
             },
             {
-                "Title": "鳴草と雷について…",
-                "Content": "<color=#37FFFF>パイモン：</color>知ってるか？稲妻の人たちは鳴草の振動で雷雨を予報するらしいぞ。<br><color=#37FFFF>パイモン：</color>鳴草は雷元素の集まる場所に大体生えてるから、雷に対して強い感知能力を元々持ってるんだ。<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、鳴草ってパイモンと似てるね。<br><color=#37FFFF>パイモン：</color>えっ？どこが？<br><color=#37FFFF>{NICKNAME}：</color>だって、パイモンは美味しい物が集まる場所に出没するでしょ。ご馳走に対して強い感知能力を持ってる！<br><color=#37FFFF>パイモン：</color>えへへ、たしかにそうだな。<br><color=#37FFFF>{NICKNAME}：</color>それじゃ、パイモンレーダー、起動…<br><color=#37FFFF>パイモン：</color>ジー、ピピピッ、ご馳走に向かって、出発！",
+                "Title": "About Naku Weed and Storms",
+                "Content": "<color=#37FFFF>Paimon: </color>Did you know? The people in Inazuma use the vibrations of Naku Weed to forecast thunderstorms.<br><color=#37FFFF>Paimon: </color>Because Naku Weed grows in areas that are infused with Electro, it's naturally drawn to thunder and lightning.<br><color=#37FFFF>Traveler: </color>Does that mean Naku Weed is similar to you, Paimon?<br><color=#37FFFF>Paimon: </color>Eh? How so?<br><color=#37FFFF>Traveler: </color>You know, because you usually hang out in areas infused with gourmet food and are naturally drawn to tasty snacks!<br><color=#37FFFF>Paimon: </color>Hee-hee, that's true!<br><color=#37FFFF>Traveler: </color>Paimon radar activated...<br><color=#37FFFF>Paimon: </color>*beep* Delicacies, here we go!",
                 "Tips": [
                     "Unlock the Statue of the Seven (Electro) in Tatarasuna, Inazuma"
                 ]
             },
             {
-                "Title": "緋櫻毬について…",
-                "Content": "<color=#37FFFF>パイモン：</color>神櫻の木から舞い落ちる緋櫻毬、きれいだなぁ。<br><color=#37FFFF>パイモン：</color>花びらに雷元素が含まれてるから、長いこと空中に浮かんでいることができるらしいぞ。<br><color=#37FFFF>{NICKNAME}：</color>パイモンが空を飛べるのも、同じような原理を利用してるから？<br><color=#37FFFF>パイモン：</color>えっと…それは…その…<br><color=#37FFFF>{NICKNAME}：</color>まさか自分でもなんで飛べるか分からないの？<br><color=#37FFFF>パイモン：</color>オイラが飛べるのは、もちろん…不思議な力のおかげだ！<br><color=#37FFFF>{NICKNAME}：</color>分かった、何も知らないんだね。<br><color=#37FFFF>{NICKNAME}：</color>だったら、同じく不思議なアルベドに研究してもらわないと…<br><color=#37FFFF>パイモン：</color>やめてくれー！",
+                "Title": "About Sakura Blooms",
+                "Content": "<color=#37FFFF>Paimon: </color>The blossoms drifting down from the Sacred Sakura are so dazzling!<br><color=#37FFFF>Paimon: </color>Paimon heard that those flower petals can stay suspended in the air for so long because of being infused with Electro.<br><color=#37FFFF>Traveler: </color>Is it the same principle behind your levitation abilities?<br><color=#37FFFF>Paimon: </color>Uh... Ah... That's because...<br><color=#37FFFF>Traveler: </color>You do know what allows you to fly, don't you, Paimon?<br><color=#37FFFF>Paimon: </color>Paimon can fly because of... mysterious powers, obviously!<br><color=#37FFFF>Traveler: </color>Got it. Seems like you have no idea.<br><color=#37FFFF>Traveler: </color>How about we let Albedo do some research? He's good at cracking such mysteries...<br><color=#37FFFF>Paimon: </color>Please don't!",
                 "Tips": [
                     "Unlock teleport waypoints in Grand Narukami Shrine"
                 ]
             },
             {
-                "Title": "スミレウリについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>スミレウリって色んな用途があるよな！<br><color=#37FFFF>パイモン：</color>果肉は食べられるし、皮は染料に加工することもできる。<br><color=#37FFFF>{NICKNAME}：</color>パイモンも色んな用途があるよな！<br><color=#37FFFF>{NICKNAME}：</color>俺のガイドになってくれるし、他の人に嫌なあだ名をつけることができる！<br><color=#37FFFF>パイモン：</color>おう！オイラのことをそこまで理解してるなんてさすがだぜ！<br><color=#37FFFF>パイモン：</color>ちょっと待て、もしかして最後に「あのオチ」をオイラの使い道として言おうとしてないだろうな？<br><color=#37FFFF>パイモン：</color>こうして口を塞いでやる！言わせるもんかっ！",
+                "Title": "About Lavender Melons",
+                "Content": "<color=#37FFFF>Paimon: </color>Lavender Melons sure are useful!<br><color=#37FFFF>Paimon: </color>Their flesh can be eaten, and their skin can be processed to make dyes.<br><color=#37FFFF>Traveler: </color>Paimon sure is useful!<br><color=#37FFFF>Traveler: </color>She can serve as my guide, and she can also give other people ugly nicknames, haha.<br><color=#37FFFF>Paimon: </color>Yep! Thank you for your validation!<br><color=#37FFFF>Paimon: </color>Wait a minute, is there more? Is Paimon about to get roasted?<br><color=#37FFFF>Paimon: </color>Paimon's gonna cover your mouth to stop you from talking!",
                 "Tips": [
                     "Unlock teleport waypoints in Konda Village"
                 ]
             },
             {
-                "Title": "帯刀について…",
-                "Content": "<color=#37FFFF>パイモン：</color>気づいてたか？<br><color=#37FFFF>パイモン：</color>稲妻で刀を腰から下げてる人ってかなり少ないんだ。ほとんどの人が長槍を持ってる。<br><color=#37FFFF>パイモン：</color>もしかしたら、刀って身分の象徴なのかも…オイラも一本持ってみようかな。<br><color=#37FFFF>パイモン：</color>でも刀ってオイラには大きすぎるし…やっぱり名匠に頼んで専用のを作ってもらうのがいいかも！<br><color=#37FFFF>{NICKNAME}：</color>専用の刀を作るのって、結構モラがかかるんじゃない？<br><color=#37FFFF>パイモン：</color>まさか可愛い仲間の頼みよりも、モラの方が大事なのか？<br><color=#37FFFF>{NICKNAME}：</color>…実は、もうパイモンのために準備してあるよ。<br><color=#37FFFF>パイモン：</color>ホントかホントか？早く見せてくれよ！<br><color=#37FFFF>パイモン：</color>おい！それオイラたちが果物を切るのに使うナイフじゃないか！<br><color=#37FFFF>{NICKNAME}：</color>サイズはパイモンに合ってると思うよ…<br><color=#37FFFF>{NICKNAME}：</color>コホンッ、「重要なのは刀の価値ではない、武道を追い求める心だ」。<br><color=#37FFFF>パイモン：</color>かっこいいセリフで誤魔化すんじゃない！",
+                "Title": "About Swords",
+                "Content": "<color=#37FFFF>Paimon: </color>Traveler, have you noticed?<br><color=#37FFFF>Paimon: </color>In Inazuma, people who wear swords on their waists are a minority. Most soldiers use spears.<br><color=#37FFFF>Paimon: </color>Could it be that swords are a symbol of status... Should we wear them as well?<br><color=#37FFFF>Paimon: </color>But the swords here are all too big for Paimon... There's no other way, we'll have to find a famous swordsmith to make a custom one!<br><color=#37FFFF>Traveler: </color>A custom-made sword will cost a lot of Mora though.<br><color=#37FFFF>Paimon: </color>Are you saying that Mora is more important than the desires of your lovely companion?<br><color=#37FFFF>Traveler: </color>...Actually, I've already prepared something for you, Paimon.<br><color=#37FFFF>Paimon: </color>Really? Really? Let's have a look!<br><color=#37FFFF>Paimon: </color>Hey! Isn't that the knife we use to cut fruit?<br><color=#37FFFF>Traveler: </color>Well, at least it's the right size for you...<br><color=#37FFFF>Traveler: </color>Ahem, \"What matters isn't the value of the sword, it's the fighting spirit.\"<br><color=#37FFFF>Paimon: </color>Nice try, but Paimon won't fall for this, no matter how cool it sounds!",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City"
                 ]
             },
             {
-                "Title": "温泉について…",
-                "Content": "<color=#37FFFF>パイモン：</color>稲妻城に温泉があるなんてな！<br><color=#37FFFF>{NICKNAME}：</color>でも稲妻に火山はないよね。<br><color=#37FFFF>パイモン：</color>聞いたところ、なんかすごくデッカイかまどで加熱してるらしいぞ！<br><color=#37FFFF>パイモン：</color>機会があったら、オイラも温泉に入ってみたいなぁ。お偉いさんしか入れないみたいだけど。<br><color=#37FFFF>{NICKNAME}：</color>ふむ…<br><color=#37FFFF>{NICKNAME}：</color>よし、モンドのダダウパの谷に行こう！<br><color=#37FFFF>パイモン：</color>えっ？なんでいきなり？<br><color=#37FFFF>{NICKNAME}：</color>ダダウパの谷にあるヒルチャールの大釜は烈焔花で加熱されてるんだ。ある意味これも温泉と言える。パイモンもそこで温…出汁に浸かるといいよ。<br><color=#37FFFF>パイモン：</color>ん？…う…うん？",
+                "Title": "About Hot Springs",
+                "Content": "<color=#37FFFF>Paimon: </color>Did you know there are hot springs in Inazuma?<br><color=#37FFFF>Traveler: </color>...But there are no volcanoes.<br><color=#37FFFF>Paimon: </color>Umm, Paimon heard that the heat comes from a giant furnace!<br><color=#37FFFF>Paimon: </color>If we get the chance, Paimon also wants to check out a hot spring. Unfortunately, it seems like only the big shots are granted entry.<br><color=#37FFFF>Traveler: </color>Hmmm...<br><color=#37FFFF>Traveler: </color>Let's head back to the Dadaupa Gorge in Mondstadt!<br><color=#37FFFF>Paimon: </color>Eh? Why so sudden?<br><color=#37FFFF>Traveler: </color>Back in the Dadaupa Gorge, the hilichurls have a huge cauldron that's heated by Flaming Flowers. It should be similar to a hot spring, right? You can bathe in their... soup, I guess?<br><color=#37FFFF>Paimon: </color>???",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City"
                 ]
             },
             {
-                "Title": "「寿限無」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>稲妻の伝統では、親は子供に縁起の良い名前を付けるらしいぞ。<br><color=#37FFFF>{NICKNAME}：</color>その名前には自ずと皆からの期待が込められてる。財運向上とか、無病息災とかね。<br><color=#37FFFF>パイモン：</color>ある親が、子供にすっごく長い名前を付けたらしいんだ。縁起の良い言葉が全部入るように。<br><color=#37FFFF>{NICKNAME}：</color>でもある日の帰り道、その子供が川に落ちた。彼女の友達は慌てて家に帰って両親にこう言った。「大変だ、大変だ！」<br><color=#37FFFF>パイモン：</color>「どうしたんだ？」<br><color=#37FFFF>{NICKNAME}：</color>「助けてくれ！パイポ · シューリンガン · グーリンダイ · ポンポコピー · ポンポコナ · フィッシュル · ヴォン · ルフシュロス · ナフィードット · アストローギスト · モナ · メギストスが川に落ちたんだよ！」<br><color=#37FFFF>パイモン：</color>…モナが水の中に落ちたんなら、心配はいらないだろ。<br><color=#37FFFF>{NICKNAME}：</color>その通り。名前があまりにも長かったため、彼女の友達が話し終える頃には、泳ぎが得意なモナはもう家の前に着いてたとさ。",
+                "Title": "About Jugemu",
+                "Content": "<color=#37FFFF>Paimon: </color>In Inazuma, it's customary for parents to choose a lucky name for their child.<br><color=#37FFFF>Traveler: </color>Those names symbolize everyone's expectations and wishes for the child, like prosperity, wealth, good health, and safety.<br><color=#37FFFF>Paimon: </color>Because of these expectations, parents often pick extra long names, and cram all sorts of blessings into them.<br><color=#37FFFF>Traveler: </color>So hypothetically, if one day a little girl fell into a lake on her way back home, then her friends might rush to her house to tell everyone, \"Something bad happened!\"<br><color=#37FFFF>Paimon: </color>\"Oh, what happened?\"<br><color=#37FFFF>Traveler: </color>Ozvaldo Hrafnavins, Prinzessin der Verurteilung Fischl von Luftschloss Narfidort, come quick! Centennial Genius Astrologist Mona Megistus has fallen into the water!<br><color=#37FFFF>Paimon: </color>...Mona falling into the water doesn't sound like an emergency situation though.<br><color=#37FFFF>Traveler: </color>Precisely. The fast-swimming Mona would come back home around the same time her friends are done saying her name, haha.",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City"
                 ]
             },
             {
-                "Title": "稲妻の島について…",
-                "Content": "<color=#37FFFF>パイモン：</color>稲妻の風景って、今まで見てきたものとだいぶ違うよな。<br><color=#37FFFF>{NICKNAME}：</color>うん、島がたくさんある国だね。<br><color=#37FFFF>パイモン：</color>でも、船が発明されるまで、島同士はどうやって交流をしてたんだろう？<br><color=#37FFFF>{NICKNAME}：</color>宵宮のお父さんが言うには、花火を空に打ち上げてやり取りをしてたらしいよ。<br><color=#37FFFF>{NICKNAME}：</color>それか、もしかしたら…<br><color=#37FFFF>パイモン：</color>もしかしたら…？<br><color=#37FFFF>{NICKNAME}：</color>水面を凍らせることのできる人に、島から島へ手紙の配達を頼んでたのかも。<br><color=#37FFFF>パイモン：</color>うわっ、ガイアが稲妻にいなくてよかったな。じゃないとジン団長よりも忙しくて、くたくたになってたと思うぞ！",
+                "Title": "About Inazuma's Islands",
+                "Content": "<color=#37FFFF>Paimon: </color>Inazuma's scenery is quite different than what we've seen so far.<br><color=#37FFFF>Traveler: </color>Yeah, Inazuma's an island nation.<br><color=#37FFFF>Paimon: </color>Before the invention of boats, how did the people living on different islands communicate with one another?<br><color=#37FFFF>Traveler: </color>According to Yoimiya's dad, they probably used smoke signals to transmit information.<br><color=#37FFFF>Traveler: </color>Or, they would...<br><color=#37FFFF>Paimon: </color>Yeah...?<br><color=#37FFFF>Traveler: </color>They would commission people who could freeze the water surface to travel between the islands and deliver messages.<br><color=#37FFFF>Paimon: </color>Whoa! If Kaeya had lived in Inazuma back then, he would've been even busier than Master Jean now!",
                 "Tips": [
                     "Unlock teleport waypoints in Ritou"
                 ]
             },
             {
-                "Title": "タヌキについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>タヌキって不思議な生き物だな。<br><color=#37FFFF>{NICKNAME}：</color>タヌキって可愛いよね。<br><color=#37FFFF>パイモン：</color>でも人間の言葉をしゃべれるのがちょっと俗っぽいよな。<br><color=#37FFFF>{NICKNAME}：</color>パイモンが人間の言葉をしゃべらなかったら、神秘的で高貴な生き物に見えたかな？<br><color=#37FFFF>パイモン：</color>それ、オイラの悪口を言ってるのか？<br><color=#37FFFF>{NICKNAME}：</color>ふん～ふん～ふんふんふん、ふんふんふんふんふんふんふん～♪",
+                "Title": "About Tanuki",
+                "Content": "<color=#37FFFF>Paimon: </color>Tanuki are really mysterious creatures.<br><color=#37FFFF>Traveler: </color>I think they are really cute.<br><color=#37FFFF>Paimon: </color>Yeah, they're cute... until they start talking.<br><color=#37FFFF>Traveler: </color>Hmm, I wonder... If you couldn't talk, would you appear to be more mysterious and noble?<br><color=#37FFFF>Paimon: </color>Are you trying to mock me?<br><color=#37FFFF>Traveler: </color>*randomly humming innocently*",
                 "Tips": [
                     "Unlock teleport waypoints in Chinju Forest"
                 ]
             },
             {
-                "Title": "タヌキと幻術について…",
-                "Content": "<color=#37FFFF>パイモン：</color>稲妻には化けダヌキっていう妖怪がいるらしいぞ。どんなやつにも化けられるんだ！<br><color=#37FFFF>{NICKNAME}：</color>確かにそういった噂を聞いたことある。変化の術って不思議だ。<br><color=#37FFFF>パイモン：</color>もしそいつがオイラの姿になっておまえを騙しに来たらどうする？うぅ…オイラ心配だ！<br><color=#37FFFF>{NICKNAME}：</color>心配しないで、見分ける自信はある——待って！分かった！俺の財布が心配なんだろ？<br><color=#37FFFF>パイモン：</color>そうだぞ…——うわぁ！ち、ち、違うぞ！オイラは単純におまえの身の安全をだな！<br><color=#37FFFF>パイモン：</color>ふんっ、そんな目でオイラを見るなよ——それよりも対策を考えるのが先だぞ！オイラが二人いたら、どうやって本物を見分けるんだ。<br><color=#37FFFF>{NICKNAME}：</color>…えへっ。<br><color=#37FFFF>パイモン：</color>えへってなんだよ！<br><color=#37FFFF>{NICKNAME}：</color>ほら、こうやってツッコミをするのが本物のパイモン。<br><color=#37FFFF>パイモン：</color>あっ！無意識のうちに…",
+                "Title": "About Tanuki and Their Illusions",
+                "Content": "<color=#37FFFF>Paimon: </color>Did anyone tell you that there are monsters called tanuki in Inazuma that can take on the form of any human they see?<br><color=#37FFFF>Traveler: </color>I heard such rumors before. They must know some mysterious transformation techniques.<br><color=#37FFFF>Paimon: </color>What if one day a tanuki tricked you by transforming into Paimon? Oh no... Paimon's worried now! <br><color=#37FFFF>Traveler: </color>No worries, I'd surely be able to tell the difference— Wait! You're just concerned about my Mora, aren't you?<br><color=#37FFFF>Paimon: </color>Of course... Ah! ...No, no! Paimon's only concerned about your safety, Traveler!<br><color=#37FFFF>Paimon: </color>Hmph, stop looking at Paimon like that. *pouting* Look, just think about it! If there were two Paimons, how would you find out which one is the real one?<br><color=#37FFFF>Traveler: </color>...Eh-he.<br><color=#37FFFF>Paimon: </color>What do you mean \"eh-he\"!?<br><color=#37FFFF>Traveler:</color> See, only the real Paimon would respond like that.<br><color=#37FFFF>Paimon: </color>Ah! Paimon got tricked again...",
                 "Tips": [
                     "Unlock teleport waypoints in Chinju Forest"
                 ]
             },
             {
-                "Title": "他の祠について…",
-                "Content": "<color=#37FFFF>パイモン：</color>最近、小さな祠をたくさん見つけたよな。どれも雷神を祀るものじゃないみたいだったけど。<br><color=#37FFFF>{NICKNAME}：</color>たぶん民間で信仰されている神なんじゃない？稲妻の人々は、万物に魂が宿っていて肝心な時に助けてくれるって信じてるみたいだから。<br><color=#37FFFF>パイモン：</color>おお——だから祠を建ててお供えものをしてるのか。<br><color=#37FFFF>{NICKNAME}：</color>うん、一種のお祈りと感謝の印だね。<br><color=#37FFFF>パイモン：</color>オイラわかったぞ！綾華のところに行って、オイラたちのために祠を建ててもらおう！<br><color=#37FFFF>パイモン：</color>そうしたらタダでお供え物がたくさん手に入る！<br><color=#37FFFF>パイモン：</color>やったぜ！<br><color=#37FFFF>{NICKNAME}：</color>えっ？そ、そんなことしていいの？<br><color=#37FFFF>パイモン：</color>なんでだめなんだ？オイラたち、いつもみんなの手助けをしてるじゃないか。神よりも役に立ってるかもしれない！<br><color=#37FFFF>{NICKNAME}：</color>確かに…<br><color=#37FFFF>{NICKNAME}：</color>でも色んな人が花とか果物を俺の祠に供えるのを想像すると、なんだか少し変な感じが…",
+                "Title": "About Other Shrines",
+                "Content": "<color=#37FFFF>Paimon: </color>We've been passing by a lot of small shrines lately, but none of them seem to be dedicated to the Electro Archon.<br><color=#37FFFF>Traveler: </color>They were probably built for lesser deities. The people of Inazuma believe that everything around them has a spirit, and those spirits will help them in their time of need.<br><color=#37FFFF>Paimon: </color>Oh, so the people make shrines for them, and give them offerings.<br><color=#37FFFF>Traveler: </color>Yeah. In a way, it's a form of prayer and a token of appreciation.<br><color=#37FFFF>Paimon: </color>Paimon gets it now! Let's find Ayaka, and have her put up a shrine for us!<br><color=#37FFFF>Paimon: </color>If we do that, we'll be able to get lots of offerings as well!<br><color=#37FFFF>Paimon: </color>Paimon's so happy!<br><color=#37FFFF>Traveler: </color>Hehe. Uh... I—Is that an acceptable thing to do?<br><color=#37FFFF>Paimon: </color>What's wrong? Haven't we been helping out everyone this whole time? We may be doing an even better job than those deities!<br><color=#37FFFF>Traveler: </color>You do have a point...<br><color=#37FFFF>Traveler: </color>But when I picture people placing flowers or fruits in front of a shrine for me... it doesn't feel right.",
                 "Tips": [
                     "Unlock teleport waypoints in Araumi"
                 ]
             },
             {
-                "Title": "ヤシオリ島の雨について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>ヤシオリ島の大雨が止まないのは、「祟り神」の気配が原因らしいよ。<br><color=#37FFFF>パイモン：</color>「祟り神」？なんだそれ？なんかすごそうだな。<br><color=#37FFFF>{NICKNAME}：</color>魔神の残滓、つまり魔神の残骸。力がまだ完全に消えたわけじゃないから、色んな災いを引き起こす。だから「祟り神」って呼ばれてるんだ。<br><color=#37FFFF>パイモン：</color>そうなのか。でも雨って別に悪いことでもないだろ。<br><color=#37FFFF>パイモン：</color>それに、いじめられて悲しいから泣いてるようにオイラは感じたぞ。<br><color=#37FFFF>{NICKNAME}：</color>泣いてる？神は泣かないでしょ。ウェンティとか鍾離先生が泣いてるところなんて見たことがない。<br><color=#37FFFF>パイモン：</color>例外もあるかもしれないぞ！オイラをつねってみろ、泣いてる神が見れるから。<br><color=#37FFFF>{NICKNAME}：</color>ん？パイモンも神なの？<br><color=#37FFFF>パイモン：</color>そうだぞ！<br><color=#37FFFF>{NICKNAME}：</color>わかった。じゃあ何の神か当てるね。飛ぶのに夢中な神？スライムの神？水中で釣られる神？<br><color=#37FFFF>パイモン：</color>どの神もデタラメじゃないか！ふんっ！<br><color=#37FFFF>パイモン：</color>オイラは守護の神だぞ！おまえの守護神だ。",
+                "Title": "About the Rain on Yashiori Island",
+                "Content": "<color=#37FFFF>Traveler: </color>It never stops raining on Yashiori Island. I heard it's because of the lingering evil energy.<br><color=#37FFFF>Paimon: </color>\"Evil energy\"? What's that? Sounds terrifying.<br><color=#37FFFF>Traveler: </color>It's caused by the remains of an evil god somewhere on the island. Because its power hasn't fully dispersed, the remaining energy causes all sorts of misfortunes. That's what I meant when I said \"evil energy.\"<br><color=#37FFFF>Paimon: </color>Oh, that makes sense. But Paimon doesn't think rain is a bad thing.<br><color=#37FFFF>Paimon: </color>Maybe that god has been crying all this time because they were bullied.<br><color=#37FFFF>Traveler: </color>Crying? I don't think gods can cry. I mean, I've never seen Venti or Zhongli cry before.<br><color=#37FFFF>Paimon: </color>There are exceptions! If you pinch Paimon, you'll be able to see a crying god.<br><color=#37FFFF>Traveler: </color>Hmm? Are you a god?<br><color=#37FFFF>Paimon: </color>Paimon sure is!<br><color=#37FFFF>Traveler: </color>Okay, let me guess... The flying god of silly questions? The god of slimes? Or the god of being fished out from the water?<br><color=#37FFFF>Paimon: </color>Paimon's none of those! Hmph!<br><color=#37FFFF>Paimon: </color>As your bodyguard, Traveler, Paimon is the god of protection! Hehe.",
                 "Tips": [
                     "Unlock teleport waypoints in Nazuchi Beach"
                 ]
             },
             {
-                "Title": "万端珊瑚探偵所について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>そういえば、花見坂には「万端珊瑚探偵所」があったよね。<br><color=#37FFFF>パイモン：</color>オイラ覚えてるぞ。珊瑚と龍二が経営してる所だよな？みんなからの評判もいいらしいぞ。<br><color=#37FFFF>{NICKNAME}：</color>うん。でもあの人たちはいつも不思議な事件に遭遇するらしいから、出入りを禁止されてる場所もあるんだって…<br><color=#37FFFF>パイモン：</color>それはちょっとひどいと思うぞ。珊瑚と龍二はみんなの手助けをたくさんしてるのに…<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、パイモンはあの人たちをご飯に誘っても大丈夫？<br><color=#37FFFF>{NICKNAME}：</color>ご飯を食べてる最中に、隣のお客さんが突然叫び声を上げて倒れて…<br><color=#37FFFF>パイモン：</color>や、やっぱりやめよう。あいつらと一緒にいるのって危険なんだな…<br><color=#37FFFF>{NICKNAME}：</color>これが名探偵の宿命ってやつだね。",
+                "Title": "About Bantan Sango Detective Agency",
+                "Content": "<color=#37FFFF>Traveler: </color>In Hanamizaka, there's a place called the Bantan Sango Detective Agency.<br><color=#37FFFF>Paimon: </color>Paimon remembers. It's the one run by Sango and Ryuuji, right? Everyone speaks highly of them.<br><color=#37FFFF>Traveler: </color>Uh, I heard that they frequently get caught up in strange incidents, and some places have banned them from entering their premises...<br><color=#37FFFF>Paimon: </color>Paimon thinks that's undeserved. After all, Sango and Ryuuji have helped a lot of people...<br><color=#37FFFF>Traveler: </color>Would you invite them if you were organizing a dinner party?<br><color=#37FFFF>Traveler: </color>What if halfway through the meal, one of the guests suddenly shrieked and collapsed onto the ground...<br><color=#37FFFF>Paimon: </color>I—If that's the case, then Paimon thinks it's a bad idea. Paimon suddenly feels that hanging out with them could be dangerous...<br><color=#37FFFF>Traveler: </color>Well, that's the price you pay for being a famous detective.",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City: Streets"
                 ]
             },
             {
-                "Title": "おみくじについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば{NICKNAME}、神社のおみくじって引いたことあるか？<br><color=#37FFFF>パイモン：</color>なにかをやる前におみくじを引けば、ヒントを得られるかもしれないぞ。<br><color=#37FFFF>{NICKNAME}：</color>うーん、でも「凶」とか「大凶」を引く可能性もあるでしょ？やる気に影響しそう…<br><color=#37FFFF>パイモン：</color>大丈夫、巫女の話によると、悪いおみくじを引いたらおみくじ掛けに結べばいいらしいぞ。<br><color=#37FFFF>パイモン：</color>だから「大吉」が出るまでずっと引いて、他のはぜんぶおみくじ掛けに結ぼうぜ！<br><color=#37FFFF>{NICKNAME}：</color>みんながそうしたら、結ぶ場所がなくなるんじゃ…",
+                "Title": "About Drawing Fortune Slips",
+                "Content": "<color=#37FFFF>Paimon:</color> Oh yeah, have you drawn fortune slips at the shrine before, Traveler?<br><color=#37FFFF>Paimon:</color> If we draw them before our next adventure, they may provide us with some guidance.<br><color=#37FFFF>Traveler:</color> Hmm, but what if our draws are inauspicious or turn out to be a bad omen? If that happened, we'd probably end up in a bad mood...<br><color=#37FFFF>Paimon:</color> Oh, that's fine. According to the shrine maidens, if someone draws a bad omen, they just need to hang it on a tree in the shrine...<br><color=#37FFFF>Paimon:</color> So, we should keep on drawing and drawing, until we get a super lucky draw! Then, we'll hang all the bad ones on the tree!<br><color=#37FFFF>Traveler:</color> If everyone did that, there'd be no more space left to hang the slips...",
                 "Tips": [
                     "Unlock teleport waypoints in Inazuma City"
                 ]
             },
             {
-                "Title": "「無想の一太刀」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>「無想の一太刀」ってすごいな！<br><color=#37FFFF>パイモン：</color>どんな敵が来ても一太刀で倒せるんだぞ！<br><color=#37FFFF>{NICKNAME}：</color>うーん、でも「公子」だったら、たぶん三太刀いるかも…<br><color=#37FFFF>パイモン：</color>おぉ、そうだった！<br><color=#37FFFF>パイモン：</color>とにかく、おまえがそれを覚えたら、今後の旅先でオイラが手助する必要はもうないな！<br><color=#37FFFF>{NICKNAME}：</color>でも、どこに行けば学べるの？<br><color=#37FFFF>パイモン：</color>たしかに、どこに行けば学べるんだ？<br><color=#37FFFF>{NICKNAME}：</color>うーん…？<br><color=#37FFFF>パイモン：</color>そ、そんな目でオイラを見るなよ！わ、わかったよ、これからもオイラがおまえの世話をするから…",
+                "Title": "About Musou no Hitotachi",
+                "Content": "<color=#37FFFF>Paimon:</color> Musou no Hitotachi is amazing!<br><color=#37FFFF>Paimon:</color> It can beat any enemy with a single slash!<br><color=#37FFFF>Traveler:</color> Uh, but for Childe, it might need three slashes...<br><color=#37FFFF>Paimon:</color> Y—Yeah!<br><color=#37FFFF>Paimon:</color> Anyway, if you mastered that technique, Paimon wouldn't have to worry about you for the rest of our journey!<br><color=#37FFFF>Traveler:</color> So, where can one learn that technique?<br><color=#37FFFF>Paimon:</color> Yeah, where can one learn that technique?<br><color=#37FFFF>Traveler:</color> Hm?<br><color=#37FFFF>Paimon:</color> Quit looking at Paimon like that! O—Okay, Paimon will keep an eye on you during our adventures...",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "珊瑚宮心海について…",
-                "Content": "<color=#37FFFF>パイモン：</color>{NICKNAME}、知ってるか？あの珊瑚宮心海って人、海祇島の「現人神の巫女」なんだってな。<br><color=#37FFFF>パイモン：</color>つまり海祇島で一番偉い指揮官！海祇島は彼女が管理してるらしいぞ。<br><color=#37FFFF>パイモン：</color>オイラもそんな大物になりたいぜ…<br><color=#37FFFF>{NICKNAME}：</color>大物になってどうするの？<br><color=#37FFFF>パイモン：</color>正義の力を見せつけるんだ。たとえば…ゴホンッ。<br><color=#37FFFF>パイモン：</color>容疑者である旅人はお昼に三色団子を食べた時、自分は二つ食べたが、被害者パイモンには一つしかあげませんでした。「パイモン法令」第三十七条——「公平公正」に違反するものであります！<br><color=#37FFFF>{NICKNAME}：</color>ではパイモン様、このことを一体どう処理するつもりですか？<br><color=#37FFFF>パイモン：</color>それはもちろん、オイラにもっとたくさんの三色団子を作る罰を与えよう、えへへっ！",
+                "Title": "About Sangonomiya Kokomi",
+                "Content": "<color=#37FFFF>Paimon:</color> Did you know, Traveler? That Sangonomiya Kokomi, she's Watatsumi Island's Divine Priestess.<br><color=#37FFFF>Paimon:</color> In other words, she's the ruler of Watatsumi Island! The whole of Watatsumi Island is controlled by her.<br><color=#37FFFF>Paimon:</color> Paimon also wants to become a big shot like her...<br><color=#37FFFF>Traveler:</color> What will you do after you become a big shot?<br><color=#37FFFF>Paimon:</color> Then, Paimon will deliver justice. For example... Ahem.<br><color=#37FFFF>Paimon:</color> The suspect in question, known as the Traveler, ate two Dango for lunch and only gave one to the victim, Paimon. This is a serious violation of article thirty seven, \"Fairness and Justice,\" of the \"Paimon Decree.\"<br><color=#37FFFF>Traveler:</color> Oh... may I ask how Your Excellency Paimon plans to resolve this issue?<br><color=#37FFFF>Paimon:</color> Of course. As compensation for your wrongdoings, you will have to make even more Dango for Paimon, hee-hee!",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "「無常」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>先代将軍はどんな人だったんだろうな。<br><color=#37FFFF>{NICKNAME}：</color>花はいつか枯れるということを理解していて、自分がいつの日か居なくなるという運命を受け入れていた人みたいだね。<br><color=#37FFFF>パイモン：</color>目の前にある物の価値がわかるからこそ、大切にしようっていう気持ちが生まれるんだな。<br><color=#37FFFF>{NICKNAME}：</color>それも稲妻の美学に影響してるのかも。浮世の風景で、生きとし生けるものたちが流れゆく。過ごした楽しい時間、絆を交わし合った人々、共に食した美味。これこそ、本当に尊重すべき大切な物なのかも。<br><color=#37FFFF>パイモン：</color>おう…宴は必ず終わりが来る、楽しい時間がもっと長く続けばいいのにな。<br><color=#37FFFF>{NICKNAME}：</color>「白露も夢も、この世もまぼろしも、たとへていへば、久しかりけり。」<br><color=#37FFFF>パイモン：</color>なに言ってるんだ？<br><color=#37FFFF>{NICKNAME}：</color>パイモンと一緒に旅ができて嬉しいってこと。このままずっとこうしていたい。<br><color=#37FFFF>パイモン：</color>オイラを騙してないだろうな？えへへ。",
+                "Title": "About Transience",
+                "Content": "<color=#37FFFF>Paimon:</color> Paimon wonders what the previous Shogun was like.<br><color=#37FFFF>Traveler:</color> It appears that she was a person who understood the fleeting nature of things, and accepted the inevitable fate of departing this world one day.<br><color=#37FFFF>Paimon:</color> After all, realizing the fragility of things in front of you makes you treasure them even more.<br><color=#37FFFF>Traveler:</color> This way of thinking must've influenced Inazuma's aesthetics. This world is transient, people come and go. The fun times we shared, our companionship, and the delicious foods we got to savor — those emotions and experiences are real things that existed at some point in time, not just empty concepts.<br><color=#37FFFF>Paimon:</color> Even though... Even though every banquet must eventually come to an end, it'd be nice to enjoy those happy moments for a little longer.<br><color=#37FFFF>Traveler:</color> \"Shifting seasons and elusive dreams, the ephemeral and fleeting, with thine companionship, all are eternal.\"<br><color=#37FFFF>Paimon:</color> Paimon doesn't get it!<br><color=#37FFFF>Traveler:</color> I'm saying that I'm having a lot of fun traveling with you, Paimon. It'd be nice if we could just go on like this forever.<br><color=#37FFFF>Paimon:</color> Paimon'll take your word for it then.",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "巫女について…",
-                "Content": "<color=#37FFFF>パイモン：</color>巫女たちの服って特徴的だな。<br><color=#37FFFF>{NICKNAME}：</color>八重神子は、鎖国が終わったあとに巫女服の試着を観光事業として各地に設置しようとしてるらしい。フォンテーヌの新型写真技術も取り入れれば、一儲けできるかもね。<br><color=#37FFFF>パイモン：</color>へぇ～。<br><color=#37FFFF>{NICKNAME}：</color>この前大社の巫女さんから、容姿端麗でモデルになってくれる女の子を知らないか聞かれたんだ。巫女服を着て写真機に笑顔を向けるだけでいいとか。それか化粧した俺でもいいってさ。<br><color=#37FFFF>パイモン：</color>おい！<br><color=#37FFFF>{NICKNAME}：</color>その後、すぐにこのアイデアをロサリアさんに伝えたよ。西風教会のシスター服でも同じことができるからね。<br><color=#37FFFF>パイモン：</color>ちょっと待て！<br><color=#37FFFF>{NICKNAME}：</color>ロサリアさんは面倒がってたけど。<br><color=#37FFFF>パイモン：</color>ロサリアのとこで話が止まってよかったぜ…",
+                "Title": "About Shrine Maidens",
+                "Content": "<color=#37FFFF>Paimon:</color> The clothes that shrine maidens wear are quite unique.<br><color=#37FFFF>Traveler:</color> I heard that after the Sakoku Decree is lifted, Yae Miko plans to run a rental service where people can try on shrine maiden outfits as a tourist attraction in various places. Combined with the latest Kamera technology from Fontaine, it seems like a real Mora maker.<br><color=#37FFFF>Paimon:</color> Oh!<br><color=#37FFFF>Traveler:</color> {M#The shrine maidens in the Grand Shrine even asked me if I knew any pretty girls who are willing to become models. All they need to do is to dress up in a shrine maiden outfit and smile to the Kamera. They even asked me to be a model and said all I needed was some makeup.}{F#The shrine maidens in the Grand Shrine even asked me if I was interested in becoming a model! All I need to do is wear a shrine maiden outfit and smile to the Kamera. They also asked me if I knew any other cute girls.}<br><color=#37FFFF>Paimon:</color> What!?<br><color=#37FFFF>Traveler:</color> I immediately shared this idea with Rosaria. I feel like they can do something similar at the Church of Favonius with the garments they wear.<br><color=#37FFFF>Paimon:</color> Wait, Paimon doesn't think that a...<br><color=#37FFFF>Traveler:</color> Sadly, Rosaria found the idea of it too troublesome.<br><color=#37FFFF>Paimon:</color> Maybe it's for the better...",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "画家歌麿について…",
-                "Content": "<color=#37FFFF>パイモン：</color>最近、葵から一枚の絵を貰ったんだ。食べられないけど、けっこう嬉しいもんだな！<br><color=#37FFFF>{NICKNAME}：</color>あの雑貨屋の店主から？見せて。<br><color=#37FFFF>パイモン：</color>ほらこれ。気をつけろよ、名画家の歌麿が描いた作品だから、すごく価値が高いんだ！<br><color=#37FFFF>{NICKNAME}：</color>歌麿？うーん…どこかで聞いたことあるような…<br><color=#37FFFF>パイモン：</color>当たり前だろ。歌麿ほどの大先生なら、とうに名作が稲妻全土に広まってるはずだ！<br><color=#37FFFF>パイモン：</color>おまえは綾華の家で見たんじゃないか？オイラのはそれに引けを取らないけどな。<br><color=#37FFFF>{NICKNAME}：</color>違う、思い出した！前に宵宮が火起こしにそれを使ってたよね？<br><color=#37FFFF>パイモン：</color>えっ？火起こし？<br><color=#37FFFF>{NICKNAME}：</color>トーマも机の脚の下敷きにしてたことがあったような…<br><color=#37FFFF>パイモン：</color>なんだって？机の脚？<br><color=#37FFFF>{NICKNAME}：</color>記憶が正しければ、早柚が昼寝する時にもそれを何枚か使って枕代わりにしてた。<br><color=#37FFFF>パイモン：</color>早柚ですら何枚も持ってるのか？ウソだろ…<br><color=#37FFFF>{NICKNAME}：</color>だから歌麿って別に大先生なんかじゃないんじゃない？本物の名作がこんなにありふれてるわけないよ。<br><color=#37FFFF>パイモン：</color>ええー",
+                "Title": "About the Artist Utamarou",
+                "Content": "<color=#37FFFF>Paimon:</color> Aoi gave Paimon a painting. Turns out it's not edible, but Paimon is still very happy with that gift!<br><color=#37FFFF>Traveler:</color> Aoi? The general goods shop owner? Let me see.<br><color=#37FFFF>Paimon:</color> Here, but be careful. It was painted by a famous artist, Utamarou. It's quite valuable!<br><color=#37FFFF>Traveler:</color> Utamarou? Hmm... I think I've heard that name before...<br><color=#37FFFF>Paimon:</color> Of course, master Utamarou's works can be found all around Inazuma after all!<br><color=#37FFFF>Paimon:</color> Did you see one of them in Ayaka's residence? The one that Paimon has right now isn't too shabby either.<br><color=#37FFFF>Traveler:</color> Oh, I remember now! One of those paintings was used by Yoimiya as kindling, right?<br><color=#37FFFF>Paimon:</color> Eh? Kindling?<br><color=#37FFFF>Traveler:</color> Uh, yeah! I think Thoma used it as padding for table legs as well.<br><color=#37FFFF>Paimon:</color> What? Padding?<br><color=#37FFFF>Traveler:</color> And, if I remember correctly, I also saw Sayu use a stack of those paintings as a cushion for her nap.<br><color=#37FFFF>Paimon:</color> Sayu has several of those works? That can't be right...<br><color=#37FFFF>Traveler:</color> Real masterpieces aren't mass-produced. If you ask me, that Utamarou isn't a real master at all.<br><color=#37FFFF>Paimon:</color> Hey—",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "茶屋と店主について…",
-                "Content": "<color=#37FFFF>パイモン：</color>「木漏茶屋」ってけっこう商売が上手くいってるみたいだな。毎日たくさんのお客さんが来てる。<br><color=#37FFFF>パイモン：</color>{NICKNAME}、機会があったらオイラたちも茶屋を開こうぜ、儲かる気がするぞ！<br><color=#37FFFF>{NICKNAME}：</color>うん…もし茶屋を開くなら、店主はパイモンに決まりだね。<br><color=#37FFFF>パイモン：</color>えっ？やったー！<br><color=#37FFFF>パイモン：</color>オイラの経営能力をそこまで信用してるなんて…オイラ、ぜったいに立派な店主になって、テイワットで一番のお店を目指すぞ！<br><color=#37FFFF>{NICKNAME}：</color>経営は別にやらなくてもいいよ…パイモン、太郎丸は覚えてる？<br><color=#37FFFF>パイモン：</color>覚えてるぞ、茶屋の店主だろ。お茶を飲みに来るんじゃなくて、そいつを見にくるお客さんもいるほどだ。<br><color=#37FFFF>{NICKNAME}：</color>パイモンを店主にすれば、太郎丸より人気が出るんじゃないかな。<br><color=#37FFFF>パイモン：</color>えへへ、それはもちろん…っておい！オイラの経営能力を信用してるんじゃなくて、単にマスコットにしようとしてたのかよ！",
+                "Title": "About the Teahouse and Its Owner",
+                "Content": "<color=#37FFFF>Paimon:</color> The Komore Teahouse is doing surprisingly well. They have a great number of visitors every day.<br><color=#37FFFF>Paimon:</color> We should also open a teahouse. Paimon feels that it'd be really profitable!<br><color=#37FFFF>Traveler:</color> Hmm... Well, if we do end up opening a teahouse, then you're gonna be the boss, for sure.<br><color=#37FFFF>Paimon:</color> Eh? Deal!<br><color=#37FFFF>Paimon:</color> Paimon didn't think that you'd have so much faith in Paimon's abilities... Paimon will make sure to be a responsible manager, and make our shop the best teahouse in Teyvat!<br><color=#37FFFF>Traveler:</color> Uhh, I don't think it'd need to be managed... Do you remember Taroumaru?<br><color=#37FFFF>Paimon:</color> Yup, he's the owner of the Komore Teahouse, right? A lot of the clients go to the Teahouse to play with him rather than drink tea.<br><color=#37FFFF>Traveler:</color> So I was thinking, if you were running the shop, you'd definitely be more popular than Taroumaru.<br><color=#37FFFF>Paimon:</color> Hee-hee, of course... Hey! So you don't really trust Paimon's management skills, you just want a mascot!?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "鎖国について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>目狩り令も終わったし、もうすぐ鎖国も解除されるんじゃないかな？<br><color=#37FFFF>パイモン：</color>事態がいい方向に向かってるといいな。<br><color=#37FFFF>{NICKNAME}：</color>希望はすぐ目の前にあるから、もう少し耐えるよう皆を励まさないと。<br><color=#37FFFF>パイモン：</color>そうだな。<br><color=#37FFFF>{NICKNAME}：</color>機会があったら竺子さんにも教えよう、故郷の櫻が満開だって。<br><color=#37FFFF>パイモン：</color>おう、なんかわかんないけどいいと思うぞ！",
+                "Title": "About the Sakoku Decree",
+                "Content": "<color=#37FFFF>Traveler:</color> With the abolishment of the Vision Hunt Decree, I guess the Sakoku Decree will be the next one to go.<br><color=#37FFFF>Paimon:</color> Here's hoping that everything goes well.<br><color=#37FFFF>Traveler:</color> Let's encourage everyone to hold on for just a bit longer.<br><color=#37FFFF>Paimon:</color> Yeah!<br><color=#37FFFF>Traveler:</color> If we get the chance, let's find Atsuko and tell her that the sakura trees in her homeland are blooming.<br><color=#37FFFF>Paimon:</color> How is that supposed to comfort her!?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "着物について…",
-                "Content": "<color=#37FFFF>パイモン：</color>はぁ…小倉澪から聞いたんだけど、高級な着物の在庫が少なくなってて、モラがあってもなかなか買えないみたいだぞ。<br><color=#37FFFF>パイモン：</color>残念だよな…オイラもああいう綺麗な服が着たかったのに…<br><color=#37FFFF>{NICKNAME}：</color>でも、鎖国令も解かれたんだし、「小倉屋」も璃月から絹を輸入できるようになったんじゃない？<br><color=#37FFFF>パイモン：</color>そっか！じゃあ、新しい着物も買えるようになるかもな！<br><color=#37FFFF>パイモン：</color>想像してみろ、「小倉屋」で仕立てた着物を身にまとうオイラを。きっと、いつもと全然違う雰囲気になると思うぞ！<br><color=#37FFFF>パイモン：</color>伝説によくある、主人公のお供っていう枠から抜けだして、英雄と運命を共にする友にレベルアップするんだ！<br><color=#37FFFF>パイモン：</color>ほわー、考えただけでゾクゾクしてくるだろ！<br><color=#37FFFF>パイモン：</color>{NICKNAME}、おまえもそう思うよな？だから…<br><color=#37FFFF>{NICKNAME}：</color>つまり、俺に買ってほしいってことだろ。<br><color=#37FFFF>パイモン：</color>こんなに早くオイラの気持ちを察してくれるなんて、さすが「運命を共にする友」だな！<br><color=#37FFFF>パイモン：</color>オイラ、違った柄の着物を七着手に入れて、日替わりで着替えるんだ！柄は…そうだな…<br><color=#37FFFF>{NICKNAME}：</color>…急に買いたくなくなってきた！",
+                "Title": "About Kimonos",
+                "Content": "<color=#37FFFF>Paimon</color>: *sigh* Ogura Mio says that she hardly has any fancy kimonos in stock these days. So, chances are that you won't be able to buy one, even if you can afford it.<br><color=#37FFFF>Paimon</color>: It's a real tragedy... Paimon wants to look glamorous, too.<br><color=#37FFFF>Traveler</color>: But the Sakoku Decree's been abolished... She should be able to import silk from Liyue now.<br><color=#37FFFF>Paimon</color>: *gasp* You're right! Great, so there's hope for Paimon's kimono-dream after all!<br><color=#37FFFF>Paimon</color>: Just imagine it... Paimon emerges from Ogura's shop wearing a custom-made pure-silk one-of-a-kind kimono. Total transformation! This Paimon's going places!<br><color=#37FFFF>Paimon</color>: No longer just a sidekick in the legendary Traveler's adventure story... Oh no, say hello to Paimon the Elegant, wearer of fine silks and fated friend of heroes!<br><color=#37FFFF>Paimon</color>: Ahhh... Wouldn't that be amazing?<br><color=#37FFFF>Paimon</color>: ...It would, wouldn't it, Traveler? Um, so—<br><color=#37FFFF>Traveler</color>: What I'm hearing is... you want me to pay for your new wardrobe.<br><color=#37FFFF>Paimon</color>: Exactly, you read Paimon's mind! See, that's what being \"fated friends\" is all about!<br><color=#37FFFF>Paimon</color>: Um, so Paimon was thinking seven different styles, one for each day of the week. Still not sure on the specific designs though, let Paimon think...<br><color=#37FFFF>Traveler</color>: ...Uh, suddenly, I'm not so interested in buying.",
                 "Tips": [
                     "Complete \"Transient Dreams\""
                 ]
             },
             {
-                "Title": "缶詰知識について…",
-                "Content": "<color=#37FFFF>パイモン：</color>勉強しなくてもなんでもわかるようになるなんて、缶詰知識ってほんとに便利だよな！<br><color=#37FFFF>パイモン：</color>スメールには、七国の風土と人情に関する缶詰知識とかもあるのかな…？<br><color=#37FFFF>パイモン：</color>もしあるなら、新しい場所に行くたびに、その缶詰をオイラが開けてやるぜ！そうすれば、オイラもあんなに長々と話をしなくて済むだろ！<br><color=#37FFFF>{NICKNAME}：</color>だったら、新しい場所に着く前に、スメールで全部開けたほうが手っ取り早くない？<br><color=#37FFFF>パイモン：</color>た、旅のワクワク感とかも残しておかないとダメだろ！<br><color=#37FFFF>{NICKNAME}：</color>でもそうすれば、パイモンもガイドをしなくて済むし…<br><color=#37FFFF>パイモン：</color>ダメダメ！やっぱり、缶詰を買うモラはとっておこう！<br><color=#37FFFF>パイモン：</color>そのモラは…オイラに渡すチップにしてくれ！へへっ、そのほうが合理的だろ。",
+                "Title": "About Canned Knowledge",
+                "Content": "<color=#37FFFF>Paimon:</color> Free knowledge without having to study at all? Canned Knowledge is amazing!<br><color=#37FFFF>Paimon:</color> Could Sumeru have Canned Knowledge about the different customs of the seven nations, too?<br><color=#37FFFF>Paimon:</color> If so, Paimon could just open a can every time we get to a new place. Paimon wouldn't have to explain things ever again!<br><color=#37FFFF>Traveler:</color> Or we could just open them all here in Sumeru.<br><color=#37FFFF>Paimon:</color> But... but traveling wouldn't be any fun without surprises to look forward to!<br><color=#37FFFF>Traveler:</color> Ooh, plus, if we opened them all here, I wouldn't even need Paimon as a guide anymore.<br><color=#37FFFF>Paimon:</color> Okay scrap that idea! No more Canned Knowledge, let's save our Mora for something else!<br><color=#37FFFF>Paimon:</color> Something like... Oh! Tipping Paimon for guide services! Heehee, seems fair, right?",
                 "Tips": [
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "エルマイト旅団について…",
-                "Content": "<color=#37FFFF>パイモン：</color>エルマイト旅団の内部って、本当に色んなやつが混在してるよな…<br><color=#37FFFF>{NICKNAME}：</color>これがいわゆる、多様性ってやつなのかも。<br><color=#37FFFF>パイモン：</color>おう、おまえがなにを言ってるのか、オイラにもわかるぜ！オイラも色んな姿を持ってるからな！<br><color=#37FFFF>パイモン：</color>鋭くコメントする姿、博識で頼りになる姿、人助けに励む姿…<br><color=#37FFFF>{NICKNAME}：</color>まったく分かってない姿、なんだよな…",
+                "Title": "About The Eremites",
+                "Content": "<color=#37FFFF>Paimon: </color>The Eremites are a real motley crew...<br><color=#37FFFF>Traveler: </color>There's certainly a diverse range of characters.<br><color=#37FFFF>Paimon: </color>Hmmm... yeah, that could explain it! Paimon can play lots of different characters too.<br><color=#37FFFF>Paimon: </color>Judgy Paimon, knowledgeable Paimon, helpful Paimon...<br><color=#37FFFF>Traveler: </color>...And of course the classic, completely-misses-the-point Paimon.",
                 "Tips": [
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "信仰について…",
-                "Content": "<color=#37FFFF>パイモン：</color>気づいたか？スメール人って、あんまりクラクサナリデビのことを信仰してないみたいだぞ。<br><color=#37FFFF>パイモン：</color>これまで璃月でも稲妻でも、みんな岩王帝君や将軍様を信じてたのに。<br><color=#37FFFF>パイモン：</color>あの変な学者たちはともかく、下に住んでる人たちですら、毎日「マハールッカデヴァータ様」のことしか口にしないし…<br><color=#37FFFF>{NICKNAME}：</color>うん、美味しいキノコが生えるのも、マハールッカデヴァータの恩恵だって言ってた。<br><color=#37FFFF>パイモン：</color>そういえば、オイラたちが璃月にいた時も美味しいものがいっぱいあったけど、あれって岩王帝君に認められて教えを受けたものだったみたいだぞ！<br><color=#37FFFF>パイモン：</color>そっか、オイラ、わかった！美味しいものをくれるってだけで、みんなその神のことを好きになるんじゃないか。<br><color=#37FFFF>{NICKNAME}：</color>それはパイモンだけだと思うけど。<br><color=#37FFFF>パイモン：</color>えっ？じゃあ、{NICKNAME}はなにを信じてるんだよ？<br><color=#37FFFF>{NICKNAME}：</color>俺はもちろん、パイモンのことを信じてるよ。<br><color=#37FFFF>パイモン：</color>えへへ、それは言われなくてもわかってるぜ！",
+                "Title": "About Beliefs",
+                "Content": "<color=#37FFFF>Paimon: </color>Have you noticed something? People in Sumeru don't seem to have a lot of faith in Lesser Lord Kusanali.<br><color=#37FFFF>Paimon: </color>Back in Liyue and Inazuma, people were pretty enthusiastic about Rex Lapis and the Almighty Shogun.<br><color=#37FFFF>Paimon: </color>Those strange scholars are one thing, but even everyone living downtown only ever seems to talk about Greater Lord Rukkhadevata.<br><color=#37FFFF>Traveler: </color>Yeah. And the most delicious mushrooms are said to be Greater Lord Rukkhadevata's blessing.<br><color=#37FFFF>Paimon: </color>Speaking of which, lots of the dishes in Liyue are said to have been taught and approved by Rex Lapis himself...<br><color=#37FFFF>Paimon: </color>Aha! So as long as a god blesses their people with delicious food, people will worship them!<br><color=#37FFFF>Traveler: </color>Hehe, if their name is Paimon, sure.<br><color=#37FFFF>Paimon: </color>Huh? Wait, so... Traveler, what do you believe in, then?<br><color=#37FFFF>Traveler: </color>Me? Hmm... Paimon, of course.<br><color=#37FFFF>Paimon: </color>Heehee, that's right!",
                 "Tips": [
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "防砂壁について…",
-                "Content": "<color=#37FFFF>パイモン：</color>防砂壁って、初めて見た時はびっくりしたよな…まったく先が見えないし…<br><color=#37FFFF>{NICKNAME}：</color>元々、雨林を丸ごと守るために造られたものみたいだからね。<br><color=#37FFFF>パイモン：</color>それに、すっごく高いよな。<br><color=#37FFFF>パイモン：</color>{NICKNAME}がてっぺんまで登れるか心配だぜ。<br><color=#37FFFF>{NICKNAME}：</color>無理だと思う…けど、なんで登らないといけないの？<br><color=#37FFFF>パイモン：</color>えっ、だってそこに防砂壁があるから。<br><color=#37FFFF>{NICKNAME}：</color>いや、そう言われても…<br><color=#37FFFF>パイモン：</color>そこに防砂壁があるんだぞ！<br><color=#37FFFF>{NICKNAME}：</color>分かった分かった、でもいくら何でも防砂壁は…<br><color=#37FFFF>パイモン：</color>でも防砂壁が…<br><color=#37FFFF>{NICKNAME}：</color>分かったよ！今すぐ登るって！",
+                "Title": "About the Wall of Samiel",
+                "Content": "<color=#37FFFF>Paimon: </color>The first time we saw the Wall of Samiel, Paimon was stunned... It seems to go on forever.<br><color=#37FFFF>Traveler: </color>Well, it was built to protect the entire rainforest, after all.<br><color=#37FFFF>Paimon: </color>And, it's so, so tall...<br><color=#37FFFF>Paimon: </color>Who knows if Traveler'll be able to climb all the way to the top.<br><color=#37FFFF>Traveler: </color>I doubt it...? Also, why do I have to climb it, exactly?<br><color=#37FFFF>Paimon: </color>Uh... because it's right there?<br><color=#37FFFF>Traveler: </color>Hmm, even so... No.<br><color=#37FFFF>Paimon: </color>The Wall of Samiel is right there in front of us!<br><color=#37FFFF>Traveler: </color>I know, I know, but it's way too—<br><color=#37FFFF>Paimon: </color>But it's the Wall of Samiel...<br><color=#37FFFF>Traveler: </color>Fine! I'll go, okay?",
                 "Tips": [
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "アーカーシャ端末について…",
-                "Content": "<color=#37FFFF>パイモン：</color>スメールの学者たちって、みんなアーカーシャ端末を身に付けてて、そこから知識を得てるんだってな。<br><color=#37FFFF>パイモン：</color>なんか生きた百科事典を持ち歩いてるみたいで、ちょっと羨ましいぜ。<br><color=#37FFFF>{NICKNAME}：</color>俺はそんなに羨ましくないかな。だって、もっと高度な百科事典を持ち歩いてるしね。自動でついて来てくれる上に、会話もできる。<br><color=#37FFFF>パイモン：</color>えっ？それってオイラを褒めてるのか？えへへ、ちょっと照れるな。でも、ほんとはなんでも知ってるってわけじゃないから、せいぜい九十九科辞典ってところだな。<br><color=#37FFFF>{NICKNAME}：</color>その九十九科辞典が、何も食べなければなおいいんだけど。<br><color=#37FFFF>パイモン：</color>おい——！",
+                "Title": "About Akasha Terminals",
+                "Content": "<color=#37FFFF>Paimon: </color>All these Sumeru scholars seem to wear Akasha Terminals so they can get information from the Akasha system.<br><color=#37FFFF>Paimon: </color>It's like they're carrying an interactive encyclopedia with them wherever they go. Paimon's kinda jealous.<br><color=#37FFFF>Traveler: </color>Well, I'm not jealous. I have an even better encyclopedia that automatically follows me around, gives me the A-to-Z on everything in Teyvat, and the best part is, it can even talk!<br><color=#37FFFF>Paimon: </color>Huh? Was that a compliment? Aw, you're making Paimon blush... Paimon definitely doesn't know as much as an encyclopedia! A-to-Y at most.<br><color=#37FFFF>Traveler: </color>Well, you know... maybe if you ate a little less, you'd have room for Z, too.<br><color=#37FFFF>Paimon: </color>Hey!!!",
                 "Tips": [
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "アランナラの呼び方について…",
-                "Content": "<color=#37FFFF>パイモン：</color>アランマ、アランラナ、アランラジャ、アランカヴィ…うぅ、アランナラの名前って本当に覚えづらいよな…<br><color=#37FFFF>パイモン：</color>けど唯一たしかなのは、最初が必ず「アラン」で始まるってことだ！<br><color=#37FFFF>{NICKNAME}：</color>もしもパイモンがアランナラだったら、アランパイモンになるね。<br><color=#37FFFF>パイモン：</color>そうだな、おまえだったら…<br><color=#37FFFF>パイモン：</color>あれ、そういえば、あいつらがおまえを呼ぶ時って、ナラ{NICKNAME}って言ってるよな…<br><color=#37FFFF>{NICKNAME}：</color>ナラは俺たちに対する呼び名みたいだね…<br><color=#37FFFF>パイモン：</color>じゃあ、もし名前がナラってやつがいたら、どんな呼び方になっちゃうんだ？<br><color=#37FFFF>{NICKNAME}：</color>ナラナラ…かな。ちょっとかわいいね。<br><color=#37FFFF>パイモン：</color>へへっ、そうだな。",
+                "Title": "About Aranara Names",
+                "Content": "<color=#37FFFF>Paimon: </color>Arama, Arana, Araja, Arakavi... Whew, Aranara names are so hard to remember...<br><color=#37FFFF>Paimon: </color>The only bit Paimon's sure of is that they all start with \"Ara\"!<br><color=#37FFFF>Traveler: </color>Right, so if you were an Aranara, your name would be \"Arapaimon.\"<br><color=#37FFFF>Paimon: </color>Yup, and as for Traveler...<br><color=#37FFFF>Paimon: </color>Hmm, actually, they'd probably call you Nara Traveler...<br><color=#37FFFF>Traveler: </color>Yeah, we're all Nara to them...<br><color=#37FFFF>Paimon:</color> So if there was someone whose actual name was \"Nara,\" what would the Aranara call them?<br><color=#37FFFF>Traveler: </color>\"Nara Nara\"... I guess. Sounds kinda cute.<br><color=#37FFFF>Paimon: </color>Hehe, yeah.",
                 "Tips": [
                     "Complete \"???\""
                 ]
             },
             {
-                "Title": "アランナラの料理について…",
-                "Content": "<color=#37FFFF>パイモン：</color>なんでかわかんないけど、アランナラの料理って…味に混じりっけがない気がする。<br><color=#37FFFF>パイモン：</color>普段食べてるのと、まったく違う感じがするんだよな。<br><color=#37FFFF>{NICKNAME}：</color>うん、でも食材はどれもいいものを使ってるよね…<br><color=#37FFFF>パイモン：</color>おう。キノコも、果物も、食べてるうちに口の中で新しいのが生えてくるんじゃないかって感じがしてくるぜ！<br><color=#37FFFF>{NICKNAME}：</color>それはちょっと大げさでしょ…でも確かに、食材が良ければ複雑な調理は必要ないのかも。<br><color=#37FFFF>パイモン：</color>そうだな。元々の食材がよければ、簡単な調理でも美味しい味が手に入るってことだ！<br><color=#37FFFF>{NICKNAME}：</color>そうそう、パイモンも、ちょっとした一手間を加えれば…<br><color=#37FFFF>パイモン：</color>おい！オイラたちの旅はもうスメールまで来たんだぞ。まだそんな古いネタを引っ張るのかよ！",
+                "Title": "About Aranara Cuisine",
+                "Content": "<color=#37FFFF>Paimon: </color>For some reason, the Aranara's food all tasted a little too... um, how to put this... a little too \"fresh.\"<br><color=#37FFFF>Paimon: </color>It's totally different from what we usually eat.<br><color=#37FFFF>Traveler: </color>Yeah, but their ingredients are top-quality.<br><color=#37FFFF>Paimon: </color>Yeah, that's true. Still, those mushrooms and fruits were so raw, it felt like they were gonna keep growing in Paimon's stomach!<br><color=#37FFFF>Traveler: </color>Heh, you're exaggerating, right? You do have a point, though — maybe the best ingredients don't need a lot of fancy cooking.<br><color=#37FFFF>Paimon: </color>You're right. If the ingredients are good enough, they'll taste great even when cooked with the simplest methods.<br><color=#37FFFF>Traveler: </color>Just like Paimon. Just a little salt and pepper, and—<br><color=#37FFFF>Paimon: </color>Hey! For crying out loud, we're in Sumeru now! Don't you think that joke's getting a little old?",
                 "Tips": [
                     "Complete \"???\""
                 ]
             },
             {
-                "Title": "ドリーのジンニーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>あんな大きな精霊、どうやってランプの中に入れたんだろうな？<br><color=#37FFFF>{NICKNAME}：</color>パイモンも試しに入ってみてよ。<br><color=#37FFFF>パイモン：</color>——入るか！どう考えても入るわけないだろ！<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、塵歌壺で試してみるのは？<br><color=#37FFFF>パイモン：</color>おお、その手があったな。さっそくやってみるぜ！<br><color=#37FFFF>{NICKNAME}：</color>結構、ノリ気だね…<br><color=#37FFFF>パイモン：</color>前々からこんな場面をやってみたかったんだ——ふふっ！我を呼んだか？異郷の旅人よ。<br><color=#37FFFF>パイモン：</color>我の願いを三つ叶えるがいい！一つ目は…美味しいもんを食べに連れていくことだ！<br><color=#37FFFF>{NICKNAME}：</color>どうしてパイモンが願い事をしてるんだよ！",
+                "Title": "About Dori's Genie",
+                "Content": "<color=#37FFFF>Paimon: </color>How did a genie that big get into Dori's lamp?<br><color=#37FFFF>Traveler: </color>Only one way to find out: In you go, Paimon.<br><color=#37FFFF>Paimon: </color>Not a chance! There's no way Paimon would fit in there!<br><color=#37FFFF>Traveler: </color>Okay, well... if you want, you can be the genie of the Serenitea Pot instead?<br><color=#37FFFF>Paimon: </color>Oooh, great idea! Paimon's down!<br><color=#37FFFF>Traveler: </color>You seem pretty excited about this...<br><color=#37FFFF>Paimon: </color>Uh, yeah! Paimon's been wanting to try this for ages! ...Poof! Didst thou summon me, O Traveler from a distant land?<br><color=#37FFFF>Paimon: </color>Come on, come on, now you have to grant Paimon three wishes! Paimon's first wish is... bring Paimon lots of delicious food!<br><color=#37FFFF>Traveler: </color>Hey, you're not supposed to be the one making wishes!",
                 "Tips": [
                     "Complete \"A Teapot to Call Home: Part I\""
                 ]
             },
             {
-                "Title": "ビマリスタンについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>わぁ、スメールって…タダで病気を診てもらえるのか！<br><color=#37FFFF>{NICKNAME}：</color>パイモン、どこか具合が悪いの？<br><color=#37FFFF>パイモン：</color>今はまだなんともないぞ。心配してくれてありがとな。<br><color=#37FFFF>パイモン：</color>けどオイラ、昔からずっとやってみたかったことがあるんだ——アイスを食べながら鍋を食べたい！<br><color=#37FFFF>{NICKNAME}：</color>絶対にお腹壊すでしょ！<br><color=#37FFFF>パイモン：</color>でもタダで診てくれるし、逆に診てもらわないと損した気分にならないか？<br><color=#37FFFF>{NICKNAME}：</color>うん…でも別の視点から考えてみて。病気を治す時って、食事も制限されるんだよ。<br><color=#37FFFF>パイモン：</color>えっ！ってことは、美味しいもんが食べられなくなるのか？<br><color=#37FFFF>{NICKNAME}：</color>それに、すごーく苦い薬も飲まなきゃいけない。<br><color=#37FFFF>パイモン：</color>そ、そういうことなら！もうちょっと考えることにするぜ…",
+                "Title": "About Bimarstan",
+                "Content": "<color=#37FFFF>Paimon: </color>Whoa, healthcare is FREE in Sumeru?<br><color=#37FFFF>Traveler: </color>Are you feeling unwell, Paimon?<br><color=#37FFFF>Paimon: </color>No, not right now. Thanks for asking, though.<br><color=#37FFFF>Paimon: </color>Hehe... Eating the street food on every corner has never sounded so tempting!<br><color=#37FFFF>Traveler: </color>Hehe, your stomach is gonna punish you for that!<br><color=#37FFFF>Paimon: </color>If so, Paimon'll go see a doctor and get treated — it's all for free! It'd be a waste not to take advantage of this, don't you think?<br><color=#37FFFF>Traveler: </color>Maybe... but then again, the treatment would likely include a restricted diet.<br><color=#37FFFF>Paimon: </color>*gasp* Oh no! So no more delicious food, then?<br><color=#37FFFF>Traveler: </color>That, plus the doctor would make you take the most bitter-tasting medicine ever.<br><color=#37FFFF>Paimon: </color>O—Okay... Maybe Paimon needs to reconsider this idea...",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "学者について…",
-                "Content": "<color=#37FFFF>パイモン：</color>スメールシティには、学者になりたいって人がたくさんいるよな。<br><color=#37FFFF>パイモン：</color>その願いに突き動かされて、勉強をすごく頑張ってるみたいだ…<br><color=#37FFFF>パイモン：</color>でも、一番最初の学者の願いは、きっと「学者」になることじゃなかったと思う。<br><color=#37FFFF>パイモン：</color>うーん…最初の学者の願いって、なんだったんだろうな…<br><color=#37FFFF>{NICKNAME}：</color>たぶん、「早くこの論文を終わらせたい」じゃないかな。<br><color=#37FFFF>パイモン：</color>えっ？普通はなんかこう、もっとすごい、これぞ究極！みたいな知識を求めてるもんじゃないのか？<br><color=#37FFFF>パイモン：</color>そういう知識欲があったからこそ、本当の意味で最初の学者になれたんだろ…？<br><color=#37FFFF>{NICKNAME}：</color>その具体的な方法こそが、論文だよ。<br><color=#37FFFF>パイモン：</color>でも、そのすごい究極の知識は…<br><color=#37FFFF>{NICKNAME}：</color>そのことを証明するのにも、論文が必要なんだ。<br><color=#37FFFF>{NICKNAME}：</color>それで、その論文を証明するために、また新たな論文を書かなきゃいけない…<br><color=#37FFFF>パイモン：</color>わ、わかったよ！そんな悲しい表情するなって！おまえは論文を書く必要なんてないだろ！<br><color=#37FFFF>パイモン：</color>か、書いたことないよな…？",
+                "Title": "About the Scholars",
+                "Content": "<color=#37FFFF>Paimon: </color>So many people in Sumeru want to become scholars.<br><color=#37FFFF>Paimon: </color>Motivated by this ambition, they all study really hard to try and achieve it...<br><color=#37FFFF>Paimon: </color>But Paimon bets that the first ever scholar didn't set out to become a scholar...<br><color=#37FFFF>Paimon: </color>Hmm... so what do you think the first ever scholar's ambition was?<br><color=#37FFFF>Traveler: </color>Probably... to get their research paper written as quickly as possible.<br><color=#37FFFF>Paimon: </color>Huh? But isn't a scholar's ultimate goal supposed to be \"pursuing the highest and greatest knowledge\" or something?<br><color=#37FFFF>Paimon: </color>Paimon's sure that it must have been because of a fervent desire for knowledge that they became Sumeru's first true scholar.<br><color=#37FFFF>Traveler: </color>Writing papers is how you pursue knowledge.<br><color=#37FFFF>Paimon: </color>But what about when it's the highest and greatest knowledge of all...<br><color=#37FFFF>Traveler: </color>Even then, if you wanted to prove it, you'd need a research paper.<br><color=#37FFFF>Traveler: </color>And after that, you'd need to start working on another paper to validate your original thesis...<br><color=#37FFFF>Paimon: </color>O—Okay, Paimon's got it! Come on, don't look so sad! It's not like you have to worry about writing papers yourself!<br><color=#37FFFF>Paimon: </color>...Y—You've never had to write a paper before, right...?",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "生論派について…",
-                "Content": "<color=#37FFFF>パイモン：</color>オイラ、生論派の学者たちのところに行きたい！<br><color=#37FFFF>{NICKNAME}：</color>いつの間にそんな勉強熱心になったの？<br><color=#37FFFF>パイモン：</color>だって、生論派の学者たちの主な研究内容って、自然と生態なんだろ。<br><color=#37FFFF>パイモン：</color>つまり、どの動物が食べられて、どの動物が美味しいのか、みたいな研究をしてる学者がいるってことだよな！<br><color=#37FFFF>パイモン：</color>そういう学者の研究を手伝うのって、きっとすごく面白いと思うんだ。<br><color=#37FFFF>{NICKNAME}：</color>パイモンは、カレーが食べたくなっただけでしょ？<br><color=#37FFFF>パイモン：</color>いや、オイラは本気でやりがいのあることだと思ってるぞ。<br><color=#37FFFF>{NICKNAME}：</color>でも…きっとそういう学者はまず最初に、パイモンがなんて種族で、どんな行動習性を持っているかに興味が湧くんじゃないかな。<br><color=#37FFFF>パイモン：</color>オ、オイラ、やらなきゃいけない大事な用事を思い出したぜ！",
+                "Title": "About Amurta",
+                "Content": "<color=#37FFFF>Paimon: </color>Paimon wants to go visit the Amurta scholars!<br><color=#37FFFF>Traveler: </color>Hehe, when did you become such an avid student, Paimon?<br><color=#37FFFF>Paimon: </color>Well, Paimon heard that the Amurta scholars' research is all about nature.<br><color=#37FFFF>Paimon: </color>Which means... they must have to research which animals are edible, and which ones taste the best, and... y'know that kind of thing!<br><color=#37FFFF>Paimon: </color>Paimon thinks it'd be really fun to help them out with their research.<br><color=#37FFFF>Traveler: </color>In other words, you've got a craving for some tasty, organic dishes.<br><color=#37FFFF>Paimon: </color>No! Paimon genuinely thinks that it's a really meaningful research topic and wants to help out!<br><color=#37FFFF>Traveler: </color>Hmm, well in that case... I think the Amurta scholars might be more interested to find out about Paimon's species and behavioral patterns.<br><color=#37FFFF>Paimon: </color>Uh... Gee is that the time? Paimon just remembered we have something else more important to do!",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "駄獣について…",
-                "Content": "<color=#37FFFF>パイモン：</color>あの駄獣たち、すごくかわいいよな。飼ってる人も、駄獣の特徴に合わせて特別な名前をつけてるみたいだぞ。<br><color=#37FFFF>{NICKNAME}：</color>もしかしたら、駄獣も俺たちに名前をつけてて、それでこっちの呼びかけに反応してるのかもね。<br><color=#37FFFF>パイモン：</color>えっ？じゃあ、オイラたちってどんな名前がついてるんだろう？<br><color=#37FFFF>{NICKNAME}：</color>モォ——<br><color=#37FFFF>パイモン：</color>いやいや、わかるわけないだろ！<br><color=#37FFFF>{NICKNAME}：</color>意味は…<br><color=#37FFFF>{NICKNAME}：</color>「白くてちっこくていい匂いでうるさくて面倒くさい二足獣」。<br><color=#37FFFF>{NICKNAME}：</color>でも、これは学名であって、省略されていない正式な名称だ。<br><color=#37FFFF>パイモン：</color>おおっ、じゃあ略すとどうなるんだ？<br><color=#37FFFF>{NICKNAME}：</color>「うるさい二足獣」。<br><color=#37FFFF>パイモン：</color>おい！悪い特徴しか残ってないじゃないか！",
+                "Title": "About Sumpter Beasts",
+                "Content": "<color=#37FFFF>Paimon: </color>Sumpter Beasts are adorable! Paimon likes how the people who keep them give them each a special name based on their most distinctive traits!<br><color=#37FFFF>Traveler: </color>For all we know, the Sumpter Beasts might be giving each of us a name in return. Maybe that's how they respond when we call their name.<br><color=#37FFFF>Paimon: </color>Really? So what kind of name do think they'd give us?<br><color=#37FFFF>Traveler: </color>(Sumpter Beast noises)<br><color=#37FFFF>Paimon: </color>How is anyone supposed to understand that!<br><color=#37FFFF>Traveler: </color>A rough translation would be...<br><color=#37FFFF>Traveler: </color>\"Vociferous Pestiferous Melliculus Niveous Micro-Bipedal.\"<br><color=#37FFFF>Traveler: </color>That's the scientific name, of course.<br><color=#37FFFF>Paimon: </color>Oh? What would the common name be then?<br><color=#37FFFF>Traveler: </color>\"Noisy Two-Legged Critter\"<br><color=#37FFFF>Paimon: </color>Hey! Why keep only the negative traits?",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "第七学派について…",
-                "Content": "<color=#37FFFF>パイモン：</color>スメールには六大学派があるんだよな。<br><color=#37FFFF>パイモン：</color>なんか面白そうだし、オイラも自分の学派がほしいぞ！<br><color=#37FFFF>パイモン：</color>そうだな…よし、パイモン派って名前にしよう！<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、パイモン派が扱ってる代表的な知識ってどんなものなの？<br><color=#37FFFF>パイモン：</color>えっと…生活に役立つ実用的な知識だ！<br><color=#37FFFF>{NICKNAME}：</color>なら学科の特徴は、スライムの食べ方100選、目に入ったモラを見逃さない方法、他人にカッコ悪いあだ名をつける方法…とか？<br><color=#37FFFF>パイモン：</color>おおっ、さすがオイラのことがよくわかってるな！あと、「テイワット一のガイドになる方法」もつけ加えてくれ！<br><color=#37FFFF>パイモン：</color>この学派、オイラすっごくいいと思うぞ。今すぐ教令院に行って申請をしようぜ！{NICKNAME}もこれからは、パイモン派の大賢者だ！<br><color=#37FFFF>{NICKNAME}：</color>遠慮してもいいかな…",
+                "Title": "About the Seventh Darshan",
+                "Content": "<color=#37FFFF>Paimon: </color>There are six Darshans in Sumeru.<br><color=#37FFFF>Paimon: </color>It would be cool if Paimon had her own Darshan too!<br><color=#37FFFF>Paimon: </color>It'll be called... Paimonology!<br><color=#37FFFF>Traveler: </color>What wisdom would Paimonology stand for?<br><color=#37FFFF>Paimon: </color>Uh... practical wisdom for everyday life!<br><color=#37FFFF>Traveler: </color>So Paimonology scholars would specialize in the art of cooking slimes in a hundred different ways, never letting a single Mora escape their grasp, giving people ugly nicknames... et cetera?<br><color=#37FFFF>Paimon: </color>Whoa, you read Paimon's mind! Also, don't forget \"How to Become the Best Travel Guide in Teyvat\"!<br><color=#37FFFF>Paimon: </color>This is a fantastic idea! Come on, let's go submit a Darshan application to the Akademiya! From this day on, Traveler'll be the Grand Sage of Paimonology!<br><color=#37FFFF>Traveler: </color>I'd like to decline the honor, please...",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "キノシシについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>知ってるか、スメールには独特なキノコが色々あるんだぜ。<br><color=#37FFFF>{NICKNAME}：</color>うん、しかも面白いことに、キノコ類から離れられないイノシシもいるみたいだ。それが次第に共生関係を結び、キノシシと呼ばれるようになったんだとか。<br><color=#37FFFF>パイモン：</color>わぁ、オイラたちと似てるな！オイラも、{NICKNAME}から離れられないからな。<br><color=#37FFFF>{NICKNAME}：</color>パイモンは俺から離れられない…俺がキノコだとすると、パイモンは…<br><color=#37FFFF>パイモン：</color>イノシシだ！ <br><color=#37FFFF>パイモン：</color>って、あれ？おい——",
+                "Title": "About Shroomboars",
+                "Content": "<color=#37FFFF>Paimon: </color>Did you know that there are all kinds of strange Shroom-Kin in Sumeru?<br><color=#37FFFF>Traveler: </color>Oh, yeah. Here's a fun one — legend has it that there were some forest boars who couldn't live without mushrooms, and the two species gradually formed a symbiotic relationship with each other. Now they're known as \"Shroomboars.\"<br><color=#37FFFF>Paimon: </color>Woah, that's a lot like us! Paimon can't live without Traveler either.<br><color=#37FFFF>Traveler: </color>If you can't live without me, that means... I'm the shroom, and Paimon's the...<br><color=#37FFFF>Paimon: </color>Boar!<br><color=#37FFFF>Paimon: </color>Hey, wait a second...",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "グランドバザールについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>グランドバザールの住民って、みんな多才だよな！<br><color=#37FFFF>パイモン：</color>自分で作った織物を売ってるし、キレイな瓶とか缶も…それに、匂いだけでお腹が空く香料だって…<br><color=#37FFFF>パイモン：</color>しかも、みんな歌って踊れるんだぜ。羨ましいよな！<br><color=#37FFFF>{NICKNAME}：</color>地道に頑張れば、パイモンにだって出来るよ。<br><color=#37FFFF>パイモン：</color>えっ？ほんとか？<br><color=#37FFFF>{NICKNAME}：</color>それに踊りだったら、パイモンには元々優位な点がある。<br><color=#37FFFF>{NICKNAME}：</color>足が引っかかって転ぶこともないし、相手の足を踏むこともない…<br><color=#37FFFF>パイモン：</color>そうだった！オイラ、飛べるのがこんなに便利なことだってすっかり忘れてたぜ！<br><color=#37FFFF>パイモン：</color>はやくグランドバザールに行こうぜ！で、みんなに羨ましがられるんだ！<br><color=#37FFFF>{NICKNAME}：</color>自慢するために行くの？",
+                "Title": "About the Grand Bazaar",
+                "Content": "<color=#37FFFF>Paimon: </color>The residents of the Grand Bazaar are all so talented!<br><color=#37FFFF>Paimon: </color>They sell their own woven goods, beautiful vases and jars, and delicious-smelling spices that make Paimon's tummy start rumbling...<br><color=#37FFFF>Paimon: </color>And they all sing and dance really well! Paimon wishes she could do that.<br><color=#37FFFF>Traveler: </color>Well, if you're serious about it, there's no reason you couldn't learn.<br><color=#37FFFF>Paimon: </color>What? Really?<br><color=#37FFFF>Traveler: </color>Well for starters, you have a natural advantage when it comes to dancing.<br><color=#37FFFF>Traveler: </color>You won't trip over yourself, or accidentally step on someone else's foot...<br><color=#37FFFF>Paimon: </color>Oh yeah! Paimon always forgets how useful flying can be!<br><color=#37FFFF>Paimon: </color>Alright then! Let's go bust a move at the Grand Bazaar and watch everyone shower Paimon with admiration!<br><color=#37FFFF>Traveler: </color>Aha, so that's what this is all about.",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "占いについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば、スメールの人って占いに対して熱心だよな。<br><color=#37FFFF>パイモン：</color>占星術は学者たちにしかできないけど、普通のスメール人でもコーヒーで占いができるみたいだぞ！<br><color=#37FFFF>{NICKNAME}：</color>なんと言っても、ここは知恵の国だからね。みんな好奇心が強いんだと思う。<br><color=#37FFFF>パイモン：</color>噂によると、コーヒーを飲んだ後、カップの底にある飲み残しがどんな形をしているか見るだけで、相手の運命がわかるらしいぞ…<br><color=#37FFFF>パイモン：</color>塔の上に登って一晩中星を眺めるより、ずっと使い勝手がいいよな！<br><color=#37FFFF>{NICKNAME}：</color>パイモンも自分の運命を知りたいの？<br><color=#37FFFF>パイモン：</color>おう…でも運命よりも、オイラはコーヒーが美味いかどうかのほうが気になるぞ。",
+                "Title": "About Divination",
+                "Content": "<color=#37FFFF>Paimon: </color>People in Sumeru seem to take divination and fortune-telling pretty seriously.<br><color=#37FFFF>Paimon: </color>For starters, there's astrology, although only the scholars get to practice that. But ordinary citizens have their ways, too. They can do divinations with just a cup of coffee!<br><color=#37FFFF>Traveler: </color>It's the nation of wisdom after all. It seems like people have an insatiable curiosity to learn about everything, including their own future.<br><color=#37FFFF>Paimon: </color>Paimon heard that they can tell your fate just by looking at the bottom of a finished cup of coffee...<br><color=#37FFFF>Paimon: </color>Sounds way easier than climbing to the top of a tower and staring at the stars all night!<br><color=#37FFFF>Traveler: </color>Oh, so you're interested in learning your fate now?<br><color=#37FFFF>Paimon: </color>Yeah... although, Paimon's really more interested in finding out what the coffee tastes like.",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "「プルビルニ」と「プルシナ」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>うーん…前にヘディーヴとアニサから聞いた「プルビルニ」一門とか、「プルシナ」一門のことだけど…<br><color=#37FFFF>パイモン：</color>その…プルなんとかってやつ、いったいなんなんだろうな？<br><color=#37FFFF>{NICKNAME}：</color>「プル」っていうのは「末裔」のことで、「学徒」っていう意味もある…つまり、彼らはみな、古代の大賢者を引き継ぐ者を意味してるんだ。<br><color=#37FFFF>パイモン：</color>そうだったのか…あいつら、得意気に名前を言ってたから、てっきりすごく誇れる呼び名なのかと思ってたぜ。<br><color=#37FFFF>{NICKNAME}：</color>ん…？<br><color=#37FFFF>パイモン：</color>だって、誰かにお父さんとかお母さんって呼ばれたらオイラは嬉しいけど…適当に他の人をお父さん、お母さんって呼ぶのは気まずいだろ？<br><color=#37FFFF>{NICKNAME}：</color>えっと…そんな問題は考えたこともなかったよ…",
+                "Title": "About Purbiruni and Pursina",
+                "Content": "<color=#37FFFF>Paimon: </color>Khedive and Anisa kept talking about \"Purbiruni\" this and \"Pursina\" that...<br><color=#37FFFF>Paimon: </color>Why do all these words have \"pur\" at the front?<br><color=#37FFFF>Traveler: </color>Well, \"Pur\" means \"descendant,\" and also \"student\"... So in this case, they're referring to themselves as the children and students of the great sages of old.<br><color=#37FFFF>Paimon: </color>Huh, so that's what it means... From the way they were throwing these words around, Paimon was sure it'd be something to be proud of.<br><color=#37FFFF>Traveler: </color>Wait... But isn't it?<br><color=#37FFFF>Paimon: </color>Well, Paimon for one would much rather be known as the founding father than have a name that basically says \"So-and-so's my daddy.\" Pretty embarrassing, don't you think?<br><color=#37FFFF>Traveler: </color>Um... I have to admit, I've never thought about it like that...",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "留学について…",
-                "Content": "<color=#37FFFF>パイモン：</color>教令院にはスメールの人だけじゃなくて、他の国から来た留学生もいるけど。<br><color=#37FFFF>パイモン：</color>知識を学ぶために故郷を離れて、自分の知らない場所に行くなんて、すごいことだよな！<br><color=#37FFFF>{NICKNAME}：</color>俺たちもよく新しい場所に行ってるよ。<br><color=#37FFFF>パイモン：</color>そうだな。じゃあ…オイラたちもすごい！<br><color=#37FFFF>{NICKNAME}：</color>でも俺たちは、知識を学ぶために行くわけじゃない。<br><color=#37FFFF>パイモン：</color>うーん…じゃあ、やっぱり留学生たちには負けてる気がするな。<br><color=#37FFFF>パイモン：</color>でもオイラたち、スメールのどこに美味しいものがあって、どこに頼りになる人がいるのかを覚えたよな。これも知識って呼べるんじゃないか？<br><color=#37FFFF>{NICKNAME}：</color>うーん、まあそうだね。むしろ、大半の人にとって貴重な知識といえるかも。<br><color=#37FFFF>パイモン：</color>じゃあ、やっぱりオイラたちもすごいな！",
+                "Title": "About Studying Abroad",
+                "Content": "<color=#37FFFF>Paimon: </color>It's not only Sumeru locals at the Akademiya, huh. There are students from other nations too.<br><color=#37FFFF>Paimon: </color>Imagine leaving your hometown behind and traveling to a faraway and unfamiliar land in the pursuit of learning... How inspiring!<br><color=#37FFFF>Traveler: </color>We travel to unfamiliar lands pretty often, too.<br><color=#37FFFF>Paimon: </color>Huh, you're right! That means we're also super inspiring!<br><color=#37FFFF>Traveler: </color>Not in the pursuit of learning, though.<br><color=#37FFFF>Paimon: </color>Oh... So we're not as inspiring as the students after all...<br><color=#37FFFF>Paimon: </color>Buuut we do know the best places to eat in Sumeru, and who you can rely on to help you out! That counts as knowledge, right?<br><color=#37FFFF>Traveler: </color>Yeah, and to many people, it could be extremely valuable knowledge.<br><color=#37FFFF>Paimon: </color>Great, so we're just as inspiring as them after all!",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "聖樹について…",
-                "Content": "<color=#37FFFF>パイモン：</color>スメールシティって丸ごと大樹の上に建ってて、なんだかすごく不思議な感じがするよな！<br><color=#37FFFF>パイモン：</color>そういえばオイラたち、今までにもすごい樹をたくさん見てきただろ。風立ちの地の「いつもの場所」とか、雪山の「冬忍びの樹」とか、稲妻の「神櫻」とか！<br><color=#37FFFF>パイモン：</color>でもみんなこの樹のことは、シンプルに聖樹って呼んでるよな…<br><color=#37FFFF>{NICKNAME}：</color>重要なものであればあるほど、名前が簡単になることってあるからね。<br><color=#37FFFF>パイモン：</color>そういうもんなのか？うん、それもそうだな。名前が長いと、毎日言うのも面倒だし。<br><color=#37FFFF>パイモン：</color>それにここの人が「樹の下」って言ったら、みんなこの樹のことだってわかるから、間違ったところに行く心配もない。<br><color=#37FFFF>パイモン：</color>えっと、なんて言うんだっけあの言葉…「名前はコードネームに過ぎない」だっけか？<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、パイモンもコードネームだったりするの？<br><color=#37FFFF>パイモン：</color>うっ、実はそうなんだ…って、違うぞ！オイラはパイモンで間違いないからな！",
+                "Title": "About the Divine Tree",
+                "Content": "<color=#37FFFF>Paimon: </color>The whole of Sumeru City is built on top of a giant tree. How amazing is that!<br><color=#37FFFF>Paimon: </color>We've seen lots of incredible trees on our journey, haven't we? There's our old stomping ground at Windrise, the Frostbearing Tree on Dragonspine, and the Sacred Sakura in Inazuma!<br><color=#37FFFF>Paimon: </color>Sumeru's tree doesn't seem to have a fancy name though. People just call it \"the Divine Tree\"...<br><color=#37FFFF>Traveler: </color>Sometimes, the most important things have the simplest names.<br><color=#37FFFF>Paimon: </color>Really? Hmm, maybe you have a point. Long names would be kinda inconvenient if you had to say them every day.<br><color=#37FFFF>Paimon: </color>Anyway, people in the city only have to say \"down below\" and everyone knows they mean the bottom of the tree.<br><color=#37FFFF>Paimon: </color>What's that saying again? \"Names aren't things themselves, they're just words for things.\"<br><color=#37FFFF>Traveler: </color>So is Paimon just a word for a thing, too?<br><color=#37FFFF>Paimon: </color>Yeah. Well, uh, kinda. But... wait, no! No, Paimon is just Paimon!",
                 "Tips": [
                     "Unlock the Statue of The Seven at Mondstadt - Windrise – Anemo",
                     "Unlock the Statue of The Seven at Mondstadt Entombed City - Ancient Palace – Anemo",
@@ -1059,186 +1059,186 @@ var _AvatarFetterConfig_ = {
                 ]
             },
             {
-                "Title": "学派の関係について…",
-                "Content": "<color=#37FFFF>パイモン：</color>スメールって、こんだけたくさんの学派の学者がいて、議論の時に揉めたりしないのかな？<br><color=#37FFFF>パイモン：</color>ほら、璃月の璃菜と月菜の争いみたいに。<br><color=#37FFFF>{NICKNAME}：</color>たぶん、そういったことはあると思うよ。学派間で対立が生まれるのは、自然なことだからね。璃月の武侠小説にもあったでしょ——「人がいる所に、争いあり」って。<br><color=#37FFFF>パイモン：</color>うわぁ、重たい言葉だな。でも、あいつらは侠客みたいに戦ったりしないだろ。<br><color=#37FFFF>{NICKNAME}：</color>たぶん「七聖召喚」をやるんじゃないかな。<br><color=#37FFFF>パイモン：</color>おお、それがあったな！知恵を使って対決するのか。<br><color=#37FFFF>パイモン：</color>よし、想像してみようぜ——相手を説得できない時、カードをすっと取り出し、冷静な思考を巡らせて勝利するシーンを。<br><color=#37FFFF>{NICKNAME}：</color>確かにスメールっぽいね。<br><color=#37FFFF>パイモン：</color>勝った人は「見事な戦い方だったぜ！」って言って、相手への敬意を表しながら、最後は仲直りするんだ！<br><color=#37FFFF>{NICKNAME}：</color>いや…その言葉はさらに対立をエスカレートさせるだけだと思うよ。<br><color=#37FFFF>パイモン：</color>えっ…なんでだ？",
+                "Title": "About Inter-Darshan Relations",
+                "Content": "<color=#37FFFF>Paimon: </color>So, with Sumeru having so many scholars in different Darshans, do you think they end up arguing a lot?<br><color=#37FFFF>Paimon: </color>You know, just like the rivalry between Li cuisine and Yue cuisine in Liyue.<br><color=#37FFFF>Traveler: </color>I'm sure they do. Conflict between different schools of thought is the most normal thing ever. As the Liyue martial arts novels say: \"Wherever there are people, there will be conflict.\"<br><color=#37FFFF>Paimon: </color>Wow, what a line. That's heavy... But the scholars in Sumeru probably don't duel like Liyue martial artists, right?<br><color=#37FFFF>Traveler: </color>Maybe they settle things with a game of Genius Invokation TCG.<br><color=#37FFFF>Paimon: </color>Ohh, good point! A duel of wits!<br><color=#37FFFF>Paimon: </color>Paimon can just imagine it: When one scholar can't convince another in an argument, he takes out his deck of cards, calmly sits down opposite his opponent, thinks for a moment, and then secures his victory!<br><color=#37FFFF>Traveler: </color>That does sound like something that would happen in Sumeru.<br><color=#37FFFF>Paimon: </color>The game ends, and the winner says \"good game\" as a sign of respect to his opponent. After that, both sides are back on good terms.<br><color=#37FFFF>Traveler: </color>Um... saying that would probably only escalate the conflict.<br><color=#37FFFF>Paimon: </color>Huh? Why?",
                 "Tips": [
                     "Unlock teleport waypoints in Liyue Harbor",
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "オルモス港について…",
-                "Content": "<color=#37FFFF>パイモン：</color>うーん、オルモス港の雰囲気ってスメールシティとは全然違うよな…<br><color=#37FFFF>パイモン：</color>賑やかで、外国の人もたくさんいるし、がむしゃらに勉強してる人もいないみたいだから、気が楽だぜ。<br><color=#37FFFF>{NICKNAME}：</color>ちゃんと勉強しないから、彼らはあのナーヴェドたちに叱られるのだ。あの者たちを見習ってはならないぞ、パイモン！<br><color=#37FFFF>パイモン：</color>お、おお…<br><color=#37FFFF>パイモン：</color>い、いや！なんだよその口調！",
+                "Title": "About Port Ormos",
+                "Content": "<color=#37FFFF>Paimon: </color>Whew, Port Ormos definitely has a different vibe to Sumeru City...<br><color=#37FFFF>Paimon: </color>It's a bustling area, and there's so many outlanders. Plus, no one needs to spend all their time buried in their studies, which is nice.<br><color=#37FFFF>Traveler: </color>Yes, but that's why they end up being disciplined by the port authorities. So you see, Paimon? If you don't study hard, you'll end up just like them!<br><color=#37FFFF>Paimon: </color>Oh...<br><color=#37FFFF>Paimon: </color>Wait! What was that tone of voice for!?",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru -Port Ormos"
                 ]
             },
             {
-                "Title": "「二十九オーシャンデイズ連盟」について…",
-                "Content": "<color=#37FFFF>パイモン：</color>オルモス港は元々、「二十九」…えっと…なんとか連盟が残した要塞遺跡なんだってな。<br><color=#37FFFF>パイモン：</color>ああもう、長い名前だな！覚えられないぞ！とにかく、スメールのガリ勉たちがそう言ってたぜ。<br><color=#37FFFF>{NICKNAME}：</color>「二十九オーシャンデイズ連盟」ね。<br><color=#37FFFF>{NICKNAME}：</color>どこにも属していない、手に負えない海賊の頭たちが集結してできた海賊団らしいよ。昔から互いに争いや略奪を繰り返して、海の秩序を乱してたみたい…<br><color=#37FFFF>{NICKNAME}：</color>けどある日、彼らは均等に権力を分け合った。平和的な「連盟」を締結し、「連盟」の「リーダー」たちを「デイズ」と呼んだんだ…<br><color=#37FFFF>パイモン：</color>えっと…つまりそいつらは…もうケンカも略奪もしなくなって、みんな平和に暮らして、お金を一緒に稼ぐようになったんだな！<br><color=#37FFFF>{NICKNAME}：</color>……<br><color=#37FFFF>パイモン：</color>そうなんだよな…？<br><color=#37FFFF>{NICKNAME}：</color>ああ…少なくとも彼らはそうしたかったはず…<br><color=#37FFFF>パイモン：</color>えっ…？<br><color=#37FFFF>{NICKNAME}：</color>その後、内部で派閥争いが生まれ、大きな内戦が起きたんだ。そのせいでオルモス港の要塞は廃墟と化し、「デイズ」も全員いなくなった。<br><color=#37FFFF>パイモン：</color>ええ——！<br><color=#37FFFF>{NICKNAME}：</color>こうして、オルモス港はかつてない平和の中、再び発展していった。そして、今の姿になったんだ…<br><color=#37FFFF>パイモン：</color>なんだ…結局ただの悪者たちだったのか…",
+                "Title": "About the Alliance of the Twenty-Nine Ocean Deys",
+                "Content": "<color=#37FFFF>Paimon: </color>Port Ormos is built on the ruins of the fortress of The Alliance of the... the... the alliance of something, anyway.<br><color=#37FFFF>Paimon: </color>Ugh, the name's too long, Paimon can't remember it! Anyway, that's what all the bookish people in Sumeru say.<br><color=#37FFFF>Traveler: </color>Oh, you mean \"The Alliance of the Twenty-Nine Ocean Deys\"?<br><color=#37FFFF>Traveler: </color>Apparently, the alliance was formed by a bunch of arrogant pirate leaders, none of whom wanted to work for any of the others. They fought and looted each other constantly, causing endless chaos in coastal Sumeru...<br><color=#37FFFF>Traveler: </color>Finally, one day, they decided to enter into an alliance with one another and divide power equally between themselves. The members of the alliance were called \"Deys\"...<br><color=#37FFFF>Paimon: </color>Oh... And so after that... there was no more fighting and no more stealing, so everyone could get along happily and make a boatload of Mora together! Right?<br><color=#37FFFF>Traveler: </color>...<br><color=#37FFFF>Paimon: </color>Right...?<br><color=#37FFFF>Traveler: </color>Well... presumably that's what they were hoping...<br><color=#37FFFF>Paimon: </color>Huh...?<br><color=#37FFFF>Traveler: </color>Before long, they were forming factions again, and the infighting between them escalated into the biggest internal battle they'd seen yet. Their fortress at Port Ormos was completely destroyed, and all the Deys were done for!<br><color=#37FFFF>Paimon: </color>Whaaat?<br><color=#37FFFF>Traveler: </color>Following that, an unprecedented period of peace finally came to Port Ormos, and the area began to develop into what we see today...<br><color=#37FFFF>Paimon: </color>Huh... So the Alliance was just a bunch of dumb bad guys...",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru -Port Ormos"
                 ]
             },
             {
-                "Title": "セノと七聖召喚について…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば、セノってあの「七聖召喚」とかいうカードゲームがすごく好きらしいな？<br><color=#37FFFF>パイモン：</color>「大マハマトラ」なのに、カードゲームに夢中になるなんて変わったやつだぜ…<br><color=#37FFFF>{NICKNAME}：</color>俺はセノの髪形を見た後、変わってるだなんて思わなくなったけどね。<br><color=#37FFFF>パイモン：</color>ん？カードゲームと髪形になんの関係があるんだよ？<br><color=#37FFFF>{NICKNAME}：</color>勝負中、髪形が派手であればあるほど、相手の注意を引きやすくなるでしょ。<br><color=#37FFFF>{NICKNAME}：</color>「なんなんだこいつ。こんな奇抜な髪形、どうやってセットしてるんだ？」ってね。<br><color=#37FFFF>{NICKNAME}：</color>そして、相手の頭をそんな考えで一杯にさせれば、勝負中、こちらが優位に立てる。<br><color=#37FFFF>パイモン：</color>う～ん、そういうもんなのか？じゃあ、今度からセノとは安易にカードゲームしないほうがよさそうだな…<br><color=#37FFFF>{NICKNAME}：</color>でも俺だったら、むしろカードゲームでセノの優位に立てると思う。<br><color=#37FFFF>パイモン：</color>なんでだよ？髪形は普通だし、別に変な衣装だって着てないだろ…<br><color=#37FFFF>{NICKNAME}：</color>いや、俺にはパイモンがいるからね。<br><color=#37FFFF>{NICKNAME}：</color>「なんだこいつは、後ろで浮いてるあの小さいのは何者だ？」<br><color=#37FFFF>{NICKNAME}：</color>パイモンが俺の横で浮いてる限り、セノの頭はこんな考えで一杯になる。<br><color=#37FFFF>{NICKNAME}：</color>そして俺は彼の髪形に気を取られることなく、あっさりと勝負をものにできるはずだ。<br><color=#37FFFF>パイモン：</color>おまえ…それなら奇抜な髪形にしたほうがまだ効果あるだろ！",
+                "Title": "About Cyno and Genius Invokation TCG...",
+                "Content": "<color=#37FFFF>Paimon: </color>Cyno's super into that card game \"Genius Invokation TCG,\" isn't he?<br><color=#37FFFF>Paimon: </color>Doesn't it seem kinda weird for the General Mahamatra to be into playing cards...?<br><color=#37FFFF>Traveler: </color>Hmm... not when you consider his hairstyle.<br><color=#37FFFF>Paimon: </color>Huh? What has his hairstyle got to do with it?<br><color=#37FFFF>Traveler: </color>When you're playing a card game, the fancier your hairstyle, the more distracting it is for your opponent.<br><color=#37FFFF>Traveler: </color>\"What's going on with this guy? How did he manage to shape his hair like that?\"<br><color=#37FFFF>Traveler: </color>When your opponent's mind is consumed with thoughts like this, you'll quickly gain the upper hand.<br><color=#37FFFF>Paimon: </color>Hmm, really? Then we'd better think twice before playing against him...<br><color=#37FFFF>Traveler: </color>I don't know... I think I might just have an advantage over him.<br><color=#37FFFF>Paimon: </color>But you don't have a fancy hairstyle at all. And your clothes look pretty normal too...<br><color=#37FFFF>Traveler: </color>But I do have Paimon.<br><color=#37FFFF>Traveler: </color>You know, he'd be like: \"What's up with this guy? And what's that pesky flying companion of his up to?\"<br><color=#37FFFF>Traveler: </color>As long as you're floating by my side, Cyno's mind will be consumed with thoughts like this.<br><color=#37FFFF>Traveler: </color>I, on the other hand, would be completely unfazed by his hairstyle. So I'd be able to focus, and victory would be mine.<br><color=#37FFFF>Paimon: </color>Forget it! If you wanna play cards, go get a funny haircut!",
                 "Tips": [
                     "Unlock teleport waypoints in Sumeru City"
                 ]
             },
             {
-                "Title": "スメールの童謡について…",
-                "Content": "<color=#37FFFF>パイモン：</color>「カレー～カレーの香りは～子供たちが帰るサイン～♪」<br><color=#37FFFF>{NICKNAME}：</color>「カレーの香りは～♪」<br><color=#37FFFF>パイモン：</color>おお！いい感じだぞ！おまえもこのメロディーを忘れずに覚えてたんだな！<br><color=#37FFFF>{NICKNAME}：</color>パイモンも上手に歌えてたよ。<br><color=#37FFFF>パイモン：</color>へへっ、なんたってオイラには壮大な計画があるからな！<br><color=#37FFFF>パイモン：</color>おまえはこんな話を知ってるか？遠い昔、あるところにイヌチャールがいた。そのイヌチャールは、ヒルチャールシャーマンが踊るたびに肉を食べることができたんだ。そして、イヌチャールは踊りの音を聞くだけで、よだれが出るようになった。<br><color=#37FFFF>パイモン：</color>カレーの歌を聞けばカレーが食べられる。つまり、カレーが食べたくなったら、事前にオイラがこの歌を歌えばいいってことだろ。だから、オイラはこの歌を忘れないようにしてるんだ。<br><color=#37FFFF>パイモン：</color>あれ、どうして急に黙るんだよ？<br><color=#37FFFF>パイモン：</color>…「カレー～カレーの香りは～子供たちが帰るサイン～♪」",
+                "Title": "About Sumeru Nursery Rhymes...",
+                "Content": "<color=#37FFFF>Paimon: </color>♪ Curry, curry, in the air~ Hungry children it's time to come home~ ♪<br><color=#37FFFF>Traveler: </color>♪ Curry, curry, in the air~ ♪<br><color=#37FFFF>Paimon: </color>Wow! Good job, so you remember the tune as well!<br><color=#37FFFF>Traveler: </color>Good job to you too, Paimon. You sing really well.<br><color=#37FFFF>Paimon: </color>Heehee, that's because Paimon's got a great plan!<br><color=#37FFFF>Paimon: </color>Have you heard this story? Once upon a time, there was a hilihound who was given meat to eat whenever the samachurls started dancing. Eventually, the hilihound started drooling whenever it heard the sound of dancing.<br><color=#37FFFF>Paimon: </color>Whenever we hear the curry song, we get curry to eat. So, all Paimon has to do is learn the song by heart, and then in the future, whenever Paimon is craving a big bowl of tasty curry, all she has to do is sing it!<br><color=#37FFFF>Paimon: </color>Hey, aren't you gonna say something?<br><color=#37FFFF>Paimon: </color>♪ Curry, curry, in the air~ Hungry children it's time to come home~ ♪",
                 "Tips": [
                     "Complete \"???\""
                 ]
             },
             {
-                "Title": "アランナラの早口言葉について…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>パイモンは「アランナラ」っていう名前、なんだか言いにくいと思わない？<br><color=#37FFFF>パイモン：</color>ん？言いにくいか？おまえが普段喋らなすぎだからだろ。<br><color=#37FFFF>パイモン：</color>オイラのように毎日喋ってれば、舌を噛むことなんてまったくないし、なんでもすらすらと言えるぜ。<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、これ読んでみて。<br><color=#37FFFF>パイモン：</color>ふふ～ん、見せてみろ。<br><color=#37FFFF>パイモン：</color>アランラナはアランラカラリをやりながら南から来た。<br><color=#37FFFF>パイモン：</color>ナララナはパティサラを抱えながら北から来た。<br><color=#37FFFF>パイモン：</color>パティサラを抱えてたナララナはアランラカラリをやってたアランラナを連れて酒場でランバドを探そうとしたが、アランラカラリをやってたアランラナはパティサラを抱えてたナララナを連れてヴァナラーナに行きたかった。<br><color=#37FFFF>パイモン：</color>ナララナはアランラナに逆らえず、アランラナと一緒にヴァナラーナへ行ってアランマという名のアランナラに会った…<br><color=#37FFFF>パイモン：</color>こ、こんがらがってきた。<br><color=#37FFFF>パイモン：</color>オイラ、なんだか目の前に…星が見えてきたぞ…",
+                "Title": "About Aranara Tongue Twisters...",
+                "Content": "<color=#37FFFF>Traveler: </color>Paimon, do you ever find that the word \"Aranara\" trips you up?<br><color=#37FFFF>Paimon: </color>Hmm? Why, does it trip you up? Maybe that's because you don't really say anything most of the time.<br><color=#37FFFF>Paimon: </color>Unlike Paimon! Paimon has to talk all the time, so she never gets stuck on words.<br><color=#37FFFF>Traveler: </color>Okay, well, try reading this then.<br><color=#37FFFF>Paimon: </color>What is it? Let's see here...<br><color=#37FFFF>Paimon: </color>Arana the Aranara exercises Ararakalari in the nearby area.<br><color=#37FFFF>Paimon: </color>Narana the Nara picks Padisarahs in a parallel area further afield.<br><color=#37FFFF>Paimon: </color>Narana the Padisarah-picking Nara had arranged to invite Arana the Aranara to the bar to befriend Lambad, but alas, Arana the Ararakalari-exercising Aranara professed a preference to Padisarah-picking Nara, Narana, for venturing to Vanarana to view the panorama.<br><color=#37FFFF>Paimon: </color>On account of Arana the Aranara's antipathy to bar drama, Narana the Nara relented and, upon accompanying the latter on a Vanarana-panorama adventure, encountered another Aranara, named \"Arama.\"<br><color=#37FFFF>Paimon: </color>This must be one of those really weird dreams, right...<br><color=#37FFFF>Paimon: </color>Ugh, but this headache feels pretty real...",
                 "Tips": [
                     "Complete \"???\""
                 ]
             },
             {
-                "Title": "「予言の危機」への対処について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌの「予言の危機」をどう対処したらいいか、名案を思いついたぞ！<br><color=#37FFFF>{NICKNAME}：</color>へぇ、じゃあパイモンのその「名案」とやらを聞かせてもらおうかな。<br><color=#37FFFF>パイモン：</color>フォンテーヌって、トンネルを掘る大型クロックワーク · マシナリーがあるだろ。それを水中の一番深いところまで持っていって、穴を掘ったらいいんじゃないか？水が抜ける穴を掘れば、水面がいくら上昇したって怖くないだろ？<br><color=#37FFFF>{NICKNAME}：</color>なるほどね、確かに筋は通ってるかも。でも、その穴から抜けた水はどこに行くの？<br><color=#37FFFF>パイモン：</color>へへっ、そんなの考える必要ないぞ！ほら、もしおまえの財布に穴が開いてたら、モラがどこに行ったかいくら考えても財布が元通り膨らむことはないだろ？<br><color=#37FFFF>{NICKNAME}：</color>パイモンは、俺が貯金できない理由をよく分かってるみたいだね。<br><color=#37FFFF>パイモン：</color>お、おい…なんでオイラを見ながらそんなこと言うんだよ…おまえの財布の穴は、オ、オイラと…関係ないだろ…そうだよな？",
+                "Title": "About the Prophesied Crisis...",
+                "Content": "<color=#37FFFF>Paimon: </color>Paimon just thought of a great way to deal with Fontaine's prophesied crisis!<br><color=#37FFFF>Traveler: </color>Okay, let's hear it.<br><color=#37FFFF>Paimon: </color>You know those great big clockwork meka they use for digging tunnels? Well, why not send them deep underwater and get them to dig a load of drainage holes? Then no one'll have to worry about the water level rising anymore.<br><color=#37FFFF>Traveler: </color>Sounds logical enough, but where do you think the water will go?<br><color=#37FFFF>Paimon: </color>Ah, what does that matter! Think of it like... a coin pouch. When there's a hole in it, what's the use in racking your brains trying to figure out where all the Mora went? 'Cause the fact is, a coin pouch with a hole wouldn't be able to hold it all anyway.<br><color=#37FFFF>Traveler: </color>Well, I'd certainly like to know where all my Mora goes. But from what you're saying, it doesn't sound like you keep track...<br><color=#37FFFF>Paimon: </color>Hey, what's that supposed to mean? Paimon doesn't know where your... uh, P—Paimon doesn't know where your... Mora goes... hehe, heh...",
                 "Tips": [
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "マジックについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>リネのマジックショー、すごかったよな！種明かしされるまで、どうやったのか全然わかんなかったぞ！<br><color=#37FFFF>{NICKNAME}：</color>あっ、ひとついいマジックを思いついた。<br><color=#37FFFF>パイモン：</color>へぇ？おまえ、マジックもできたんだな？<br><color=#37FFFF>{NICKNAME}：</color>うん、大きなマジックハットを空中に浮かせて、思い通り動かすマジックをね。<br><color=#37FFFF>パイモン：</color>おおっ！ホントか？どうやるんだ？<br><color=#37FFFF>{NICKNAME}：</color>ふっふっふっ、マジックハットの中にパイモンを仕込めばいいんだよ。<br><color=#37FFFF>パイモン：</color>ん？オイラを中に…？って、それオイラが浮かせてるだけじゃんかよ！<br><color=#37FFFF>パイモン：</color>へへっ…なら、オイラもマジックを思いついたぞ！<br><color=#37FFFF>{NICKNAME}：</color>へぇ、どんなの？<br><color=#37FFFF>パイモン：</color>そのマジックハットに美味しいもんをどんだけ詰め込んでも中身が溢れないんだ！<br><color=#37FFFF>{NICKNAME}：</color>えーっと…じゃあ、お皿は？<br><color=#37FFFF>パイモン：</color>そ、そうだった！そのマジックハットはなんと、皿を勝手に吐き出すんだ。不思議だろ？",
+                "Title": "About Magic...",
+                "Content": "<color=#37FFFF>Paimon: </color>Lyney's magic shows are amazing! Paimon never would've guessed how he did it before he revealed his secret.<br><color=#37FFFF>Traveler: </color>Hold on... I just thought of a magic trick!<br><color=#37FFFF>Paimon: </color>Huh? You know how to do magic too?<br><color=#37FFFF>Traveler: </color>Yep. I can make a big magician's hat float in the air, and even make it move at my command.<br><color=#37FFFF>Paimon: </color>Whoa! Really? How do you do that?<br><color=#37FFFF>Traveler: </color>Hehe, simple! I put Paimon inside the hat.<br><color=#37FFFF>Paimon: </color>What? Why would Paimon be... Ohhh, so Paimon's the one making it float!<br><color=#37FFFF>Paimon: </color>Hehe, in that case, Paimon has an idea for an even better magic trick!<br><color=#37FFFF>Traveler: </color>Huh? What is it?<br><color=#37FFFF>Paimon: </color>Behold, the bottomless hat! No matter how many plates of delicious food you throw into it, it'll never get full!<br><color=#37FFFF>Traveler: </color>Uh... Wait, so where would the plates go?<br><color=#37FFFF>Paimon: </color>Oh, good point! Umm... Oh, the hat spits the empty plates back out! Tada! Whaddya think?",
                 "Tips": [
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "飛行特許について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌの「巡水船」って便利だよな！専用の水路がなくても使えたらいいのに…そしたら、どこへ行くにも楽チンだし！<br><color=#37FFFF>{NICKNAME}：</color>パイモンはずっと飛んでるでしょ？それなのに疲れるの？<br><color=#37FFFF>パイモン：</color>…飛ぶ…飛ぶ…そうだ！もし「巡水船」を飛ばすことができたら、水路が要らなくなるんじゃないか！へへっ、これを「飛空船」って名付けよう！<br><color=#37FFFF>パイモン：</color>よし、さっそくアレを申請するぞ…えーっと、そう「特許」！こんな天才的なアイデア、他の誰かに先を越されるわけにはいかないからな！<br><color=#37FFFF>{NICKNAME}：</color>名前だけじゃ特許は申請できないんじゃない？船を飛ばす方法も考えないと。<br><color=#37FFFF>パイモン：</color>ん？飛ばす方法か？うーん…そうだな…あっ、船のてっぺんに巨大なプロペラをつけるのはどうだ！<br><color=#37FFFF>{NICKNAME}：</color>それじゃあ、どうやって船がプロペラと一緒に回らないようにするの？それと、進行方向をコントロールする方法は？<br><color=#37FFFF>パイモン：</color>それは…えーっと…はぁ、空を飛ぶのってこんな面倒なことだったんだな。普段、全然そんなこと気にしてなかったぞ…<br><color=#37FFFF>{NICKNAME}：</color>あ…もし進行方向や速度を考えなくてもいいなら、簡単に実現できる方法が一つあるよ。<br><color=#37FFFF>パイモン：</color>えっ？本当か！？<br><color=#37FFFF>{NICKNAME}：</color>どこか高い場所を見つけて、下に向かって加速しながら飛ぶっていう方法がね。<br><color=#37FFFF>パイモン：</color>おい！それってただの落下だろ！",
+                "Title": "About Patented Flying Technology...",
+                "Content": "<color=#37FFFF>Paimon: </color>Fontaine's aquabuses are pretty cool. But imagine if they could run without tracks. Then you could go anywhere you want pretty much without having to move a muscle! Traveling would be way less tiring.<br><color=#37FFFF>Traveler: </color>But you already fly everywhere. Does that even get tiring?<br><color=#37FFFF>Paimon: </color>Fly... Fly? Wait, that's it! If we could find a way to make the boats float in the air, then they wouldn't need rails anymore. Hehe, and we could call them \"airboats\"!<br><color=#37FFFF>Paimon: </color>C'mon, let's go apply for one of those, uh... oh yeah — \"patents\"! We can't let Paimon's genius go to waste. Quick, before someone else beats us to it!<br><color=#37FFFF>Traveler: </color>Patents don't work like that... You can't just have a name for your invention. You also need to provide details of the original technical solution that makes your airboats float.<br><color=#37FFFF>Paimon: </color>Technical, huh? Hmm... Okay, got it! We just need to attach a giant propeller on top of the boats!<br><color=#37FFFF>Traveler: </color>Okay... But how would you prevent the boat from spinning along with the propeller? And how would you control the direction of movement?<br><color=#37FFFF>Paimon: </color>Um... Uh... Ugh. Paimon never realized flying was so complicated! It's always been second nature to Paimon...<br><color=#37FFFF>Traveler: </color>Hmm... Well, there might be an easier solution if we ditch the direction and speed control requirements?<br><color=#37FFFF>Paimon: </color>Huh? Really!?<br><color=#37FFFF>Traveler: </color>Yeah. It involves starting at a high altitude and flying downwards at a rapidly-increasing velocity.<br><color=#37FFFF>Paimon: </color>Hey! That isn't flying, that's free-falling!",
                 "Tips": [
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "出版業界の闇について…",
-                "Content": "<color=#37FFFF>パイモン：</color>『スチームバード新聞』で連載されてる『名探偵ハーロック』って、最終的には八重堂が出版するんだよな？<br><color=#37FFFF>{NICKNAME}：</color>うん、そうらしいね。<br><color=#37FFFF>パイモン：</color>あんなにすごい印刷技術と配送力を持ってるのに、どうして自社で出版しないんだ？<br><color=#37FFFF>{NICKNAME}：</color>ふふんっ、それがいわゆる「出版業界の闇」ってやつだろうね。<br><color=#37FFFF>パイモン：</color>なんだよ、そのすべてお見通しだって顔は！？じゃあ、大陸を股にかける『スチームバード新聞』が、どうして自分んとこから小説を出版しないのか言ってみろよ。<br><color=#37FFFF>{NICKNAME}：</color>なぜなら、小説において最も重要なのは——<br><color=#37FFFF>パイモン：</color>最も重要なのは…？<br><color=#37FFFF>{NICKNAME}：</color>挿絵だからだ！<br><color=#37FFFF>パイモン：</color>おいっ！苦労してアイデアを捻り出して、作品を書いてる大陸中の作家と編集に謝れ！<br><color=#37FFFF>{NICKNAME}：</color>八重堂は優秀な絵師をたくさん抱えてるでしょ？その人たちを引き抜くのは容易なことじゃない。例えば白亜先生の場合、八重堂以外に連絡手段を持ってるところなんてないしね。<br><color=#37FFFF>パイモン：</color>た、確かにそうだな。<br><color=#37FFFF>{NICKNAME}：</color>それと…<br><color=#37FFFF>パイモン：</color>それと？<br><color=#37FFFF>{NICKNAME}：</color>八重堂から出版されることで、『七聖召喚』とのコラボが可能になる！<br><color=#37FFFF>パイモン：</color>そ、そんなことまで！？<br><color=#37FFFF>{NICKNAME}：</color>出版業界の最大の闇は——物語そのものは重要じゃなくて、そこに商業的な価値を生み出せるかどうかが重要になってる点なんだ！<br><color=#37FFFF>パイモン：</color>闇が深すぎるぞ！",
+                "Title": "About the Dark Side of Publishing...",
+                "Content": "<color=#37FFFF>Paimon: </color>The Steambird's Great Detective Hurlock series is gonna be published by Yae Publishing House, right?<br><color=#37FFFF>Traveler: </color>Seems like it.<br><color=#37FFFF>Paimon: </color>But The Steambird clearly doesn't need help with printing and distribution. Why don't they just publish it themselves?<br><color=#37FFFF>Traveler: </color>Hehehe, you still have a lot to learn about the dark side of the publishing industry...<br><color=#37FFFF>Paimon: </color>Ugh, okay, you know-it-all! Go on then, give Paimon one good reason why The Steambird can't publish its own novels, when it already publishes a newspaper that's read all over Teyvat.<br><color=#37FFFF>Traveler: </color>Because the key to a successful light novel is...<br><color=#37FFFF>Paimon: </color>Uh-huh?<br><color=#37FFFF>Traveler: </color>The illustrations!<br><color=#37FFFF>Paimon: </color>What!? No way. Try telling that to all the writers and editors in Teyvat! They're the ones working their butts off coming up with ideas!<br><color=#37FFFF>Traveler: </color>Maybe so, but the Yae Publishing House has all the best illustrators on their payroll, and poaching them can't be easy. Artists like Calx must be virtually impossible to contact without going through them.<br><color=#37FFFF>Paimon: </color>Ohhh... Yeah, that's a fair point.<br><color=#37FFFF>Traveler: </color>Mm-hmm. But there's another reason, too...<br><color=#37FFFF>Paimon: </color>Hm?<br><color=#37FFFF>Traveler: </color>Only works published by the Yae Publishing House make it into Genius Invokation TCG crossovers!<br><color=#37FFFF>Paimon: </color>Huh, Paimon never knew!<br><color=#37FFFF>Traveler: </color>That's the deepest, darkest secret of the publishing industry: It's not about stories anymore, it's about products and how to commercialize them.<br><color=#37FFFF>Paimon: </color>Hmph! That's just... sickening!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "安楽椅子探偵について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌ廷には、家から出ずに真相を言い当てる探偵がいるらしいぞ。<br><color=#37FFFF>パイモン：</color>これがいわゆる在宅勤務ってやつだよな？楽そうでいいな！<br><color=#37FFFF>パイモン：</color>でも、自分で現場を調査しないでどうやって真相を突き止めるんだろ…あっ、わかった！たぶん占いをしてるんじゃないか？<br><color=#37FFFF>{NICKNAME}：</color>それって、占い師であって探偵じゃないでしょ？<br><color=#37FFFF>パイモン：</color>そ、それもそうだな…<br><color=#37FFFF>{NICKNAME}：</color>事件の手がかりは、勝手に探偵の家までやって来ないから…<br><color=#37FFFF>パイモン：</color>つまり、誰かが探偵のために手がかりを集めてるってことか…<br><color=#37FFFF>{NICKNAME}：</color>ひょっとすると、冒険者協会で受けてきたいくつかの依頼が…<br><color=#37FFFF>パイモン：</color>えっ？じゃあ、オイラたちがもらうべき報酬の一部が、探偵に持っていかれてるってことか？そんなのダメだぞ！今すぐ、その探偵んとこに抗議しに行こうぜ！",
+                "Title": "About Armchair Detectives...",
+                "Content": "<color=#37FFFF>Paimon: </color>So apparently, some detectives in Fontaine manage to solve cases without ever setting foot outside their homes. They call them \"armchair detectives\"...<br><color=#37FFFF>Paimon: </color>That's what they call \"working from home,\" right? Sounds pretty cushy.<br><color=#37FFFF>Paimon: </color>Still, how do they figure out the truth if they never even go to the crime scene? ...Oh, Paimon knows! They must be using divination.<br><color=#37FFFF>Traveler: </color>You're thinking of fortune-tellers, Paimon. Not detectives.<br><color=#37FFFF>Paimon: </color>Oh... yeah...<br><color=#37FFFF>Traveler: </color>In any case, surely the evidence isn't just dropping itself off at the detective's doorstep.<br><color=#37FFFF>Paimon: </color>You mean... Oh, the detective must have people collecting information for them...<br><color=#37FFFF>Traveler: </color>Perhaps, or... Maybe they post commissions at the Adventurers' Guild?<br><color=#37FFFF>Paimon: </color>Huh? But... that would mean the detective gets all the credit for our hard work! Bet they make a tidy sum of Mora off of it, too! Hmph, Paimon won't stand for that. Let's go have a little talk with Detective Armchair right now!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "フォンテーヌ科学院の秘宝について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌ科学院って、クロックワーク · マシナリーと各種エネルギーを研究する学術機関なんだよな？なんで秘宝に関する噂なんかがあるんだ…<br><color=#37FFFF>パイモン：</color>怪盗の秘宝とか、海賊の秘宝とかならまだわかるけど…<br><color=#37FFFF>パイモン：</color>研究員の秘宝、上級技術官の秘宝って言われても…いまいちインパクトに欠けるよな…<br><color=#37FFFF>{NICKNAME}：</color>昼は研究員で、夜は怪盗をやってる…っていう謎の人物が残した秘宝だとしたら？<br><color=#37FFFF>パイモン：</color>うーん…なんだか大変そうだな…昼も夜も働かなきゃいけないなんて…いったい、いつ休んでるんだよ？<br><color=#37FFFF>{NICKNAME}：</color>もしかしたら、その謎の人物の正体はクロックワーク · マシナリーだったりしてね。それなら休まず働けるし。<br><color=#37FFFF>パイモン：</color>昼は研究員で、夜は怪盗をやってる謎のクロックワーク · マシナリー…そいつが残した秘宝か…おお、これなら確かに神秘的な響きになるな！",
+                "Title": "About the Mysterious Treasure of the Fontaine Research Institute...",
+                "Content": "<color=#37FFFF>Paimon: </color>At the Fontaine Research Institute, they research clockwork and different energy sources, right? So how come there are rumors about a mystery treasure?<br><color=#37FFFF>Paimon: </color>It'd make more sense if the treasure was owned by a bandit or a pirate.<br><color=#37FFFF>Paimon: </color>But Paimon's not sure that the researchers' and technicians' definition of \"treasure\" is really mysterious enough to get excited about...<br><color=#37FFFF>Traveler: </color>Hmm... What about \"researcher by day, bandit by night\"? Does that sound mysterious enough?<br><color=#37FFFF>Paimon: </color>Umm... Well for starters, it sounds exhausting. Imagine finishing your day job, then working a whole other job all night... When would they get time to rest?<br><color=#37FFFF>Traveler: </color>Maybe they wouldn't need to rest... If they were actually a clockwork meka in disguise!<br><color=#37FFFF>Paimon: </color>Ooh! A mystery treasure left by a clockwork meka who's a researcher by day and a bandit by night... Now that sounds more like it!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "探偵小説のタブーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>『名探偵ハーロック』、『オルツィ嬢事件簿』…フォンテーヌでは、こういった探偵ものやミステリー小説が流行ってるみたいだな。<br><color=#37FFFF>{NICKNAME}：</color>パイモンは、そういうの読んで理解できるの？<br><color=#37FFFF>パイモン：</color>オイラをバカにするなって！オイラが読んだら、きっと途中で犯人がわかっちゃうと思うぞ。<br><color=#37FFFF>{NICKNAME}：</color>絶対、ネタバレしないでね。<br><color=#37FFFF>パイモン：</color>そんなことするわけないだろ。<br><color=#37FFFF>{NICKNAME}：</color>そういえば作品のことで話が盛り上がってると、「ネタバレしないで」って言いながら横やりを入れてくる人がたまにいるよね。実際は、自分の嫌いな作品に人気が出るのを見たくないってだけなんだけど。<br><color=#37FFFF>パイモン：</color>うーん、オイラあんまり本を読まないから、そういった状況はイメージできないな。<br><color=#37FFFF>{NICKNAME}：</color>ほら、例えばある二人のファンが『鬼武道』について話してたとするでしょ？その時、こう話に割り込んでくるんだ——「一巻の二章はまだ読んでないから、ネタバレしないで！」ってね。<br><color=#37FFFF>パイモン：</color>それって、ほぼ読んでないじゃんか！<br><color=#37FFFF>{NICKNAME}：</color>そうだ、パイモン、一つ秘密を教えてあげるよ。<br><color=#37FFFF>パイモン：</color>なんだよ、急に…<br><color=#37FFFF>{NICKNAME}：</color>実は…<br><color=#37FFFF>パイモン：</color>じ、実は…？<br><color=#37FFFF>{NICKNAME}：</color>実は、鍾離先生が岩王帝君なんだ。<br><color=#37FFFF>パイモン：</color>なんだってー！？ネタバレをくらっ…てない？そんなのとっくのとうに知ってるぞ！",
+                "Title": "About the Big No-No of Detective Novels...",
+                "Content": "<color=#37FFFF>Paimon: </color>Detective stories like \"Great Detective Hurlock\" and \"The Case Files of Miss Orith\" are really popular in Fontaine.<br><color=#37FFFF>Traveler: </color>They're also pretty complex. Can you even follow the plot?<br><color=#37FFFF>Paimon: </color>Don't you underestimate Paimon! If Paimon read any of those novels, she'd definitely solve the mystery before she's even halfway through.<br><color=#37FFFF>Traveler: </color>Okay, well if you do, then keep it to yourself. You don't want to spoil the story for anyone else.<br><color=#37FFFF>Paimon: </color>Paimon would never do that!<br><color=#37FFFF>Traveler: </color>Although you also have to watch out for people who use \"no spoilers\" as an excuse to shut down discussions, when the truth is, they're just annoyed that a story they can't stand is getting so much attention.<br><color=#37FFFF>Paimon: </color>Huh. Well, Paimon doesn't read much, so she wouldn't know anything about that kinda thing.<br><color=#37FFFF>Traveler: </color>You see it a lot when two fans of Onibudou get talking. Someone'll butt in and say something like, \"Stop, don't spoil it for me! I'm only up to chapter two of volume one!\"<br><color=#37FFFF>Paimon: </color>Chapter two? Hah, yeah, clearly they have no intention of reading any further.<br><color=#37FFFF>Traveler</color>Hey Paimon... You wanna hear a secret?<br><color=#37FFFF>Paimon: </color>Um... sure?<br><color=#37FFFF>Traveler: </color>Listen carefully...<br><color=#37FFFF>Paimon: </color>Mm-hmm?<br><color=#37FFFF>Traveler: </color>...Zhongli is Rex Lapis.<br><color=#37FFFF>Paimon: </color>*gasp* What a crazy twist! Why would you spoil— Wait a second, we figured out that one ages ago!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "正当防衛と殴り合いについて…",
-                "Content": "<color=#37FFFF>{NICKNAME}：</color>フォンテーヌで殴られたら、目撃者がいない限りは無闇に殴り返さないほうがいいよ、絶対にね。<br><color=#37FFFF>パイモン：</color>ん？なんでだ？<br><color=#37FFFF>{NICKNAME}：</color>もし証拠がなければ、それは正当防衛じゃなくて、ただの暴行として判断される可能性が高いんだ。<br><color=#37FFFF>パイモン：</color>じゃ…じゃあ、もしそうなったら、どうなっちゃうんだ？<br><color=#37FFFF>{NICKNAME}：</color>おそらく、最終的には決闘による審判になるだろうね。<br><color=#37FFFF>{NICKNAME}：</color>自分の手でその人と戦うか、決闘代理人に戦ってもらうことになると思う。<br><color=#37FFFF>パイモン：</color>…おまえの腕っぷしが強くてよかったぜ。",
+                "Title": "About Claiming Self-Defense...",
+                "Content": "<color=#37FFFF>Traveler: </color>Pro tip. While we're in Fontaine, if someone ever picks a fight with you, you should never fight back unless there are witnesses around.<br><color=#37FFFF>Paimon: </color>Huh? Why's that?<br><color=#37FFFF>Traveler: </color>'Cause without any evidence, the court'll probably reject your claim of self-defense, and they'll just rule that it was an intentional street fight.<br><color=#37FFFF>Paimon: </color>Okay, and then what?<br><color=#37FFFF>Traveler: </color>Well if that happens, you'll almost certainly end up having to duel before you're put to trial.<br><color=#37FFFF>Traveler: </color>At that point, you'll either have to fight the same person all over again, or go head-to-head with their Champion Duelist.<br><color=#37FFFF>Paimon: </color>...Paimon just feels bad for whoever has to fight you.",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "『スチームバード新聞』の編集部について…",
-                "Content": "<color=#37FFFF>パイモン：</color>えっ、昨日の出来事がもう今日の『スチームバード新聞』に載ってるぞ…<br><color=#37FFFF>パイモン：</color>それに、昨夜遅くに街の外で起きた事故まで…この記事、一体いつ書いてるんだ？<br><color=#37FFFF>{NICKNAME}：</color>しかも、それを早朝に出すなんてね。<br><color=#37FFFF>パイモン：</color>ふふん、オイラわかったぞ！『スチームバード新聞』には、魔法のタイプライターがあるんじゃないか？各地の記者が原稿を提出したら、そのタイプライターが文章をぱくぱく食べて、時間になったらそれを全部吐き出すんだ！<br><color=#37FFFF>パイモン：</color>もしかしたら印刷の時間になって、「待って、食べてもらってない原稿がまだ一つあるんだ」って、叫びながら駆け込んでくる記者もいるかもな。<br><color=#37FFFF>{NICKNAME}：</color>まあ、そういった締め切り間際のシーンは簡単に想像できるけど、俺の知る限りだと、そんなタイプライターは存在しないと思うよ。毎日新聞が無事に刊行できるのは、すべて『スチームバード新聞』の社員のおかげなんだ。黙々と誤字をチェックしたり、サササッと文章のレイアウトを決めたりね。それから「もうダメ、あと五分待ってください」って関係者各所に連絡したりもする——これこそ「編集部」っていう名前の魔法だ。<br><color=#37FFFF>パイモン：</color>『スチームバード新聞』の編集部って、すごいんだな。たった一日でこんな新聞を刊行できるなんて。あいつら全員、寝てなかったりして…",
+                "Title": "About The Steambird's Editors...",
+                "Content": "<color=#37FFFF>Paimon: </color>Pretty crazy how things that happened only yesterday show up in today's issue of The Steambird...<br><color=#37FFFF>Paimon: </color>Even stuff that happened late at night way outside the city makes it in. How do they manage to get these articles written up so quickly?<br><color=#37FFFF>Traveler: </color>Yeah, not to mention printed first thing in the morning.<br><color=#37FFFF>Paimon: </color>Hehe, Paimon gets it! There must be a magic printer at The Steambird's office. As soon as the reporters bring in the latest news, they feed it to the printer, and it goes om-nom-nom-nom-nom, gobbling all the writing up ready to spit it back out when it's printing time!<br><color=#37FFFF>Paimon: </color>They probably have some reporters bursting in through the doors at the last minute, yelling \"WAIT! There's one last article to feed to the printer!\"<br><color=#37FFFF>Traveler: </color>That's definitely a very compelling image. But as far as I know, magic printers like that don't exist — it's all thanks to the tireless work of the editing team that The Steambird gets printed on time every day. They sit there going \"Huh? Hmph! Uhh... Oh no!\" as they race through correcting spelling errors, then they squeeeeeeeze it all into neat vertical columns of text, and run to their colleagues shouting \"Just give me five more minutes, please!\" That's the real magic behind meeting publishing deadlines.<br><color=#37FFFF>Paimon: </color>Whoa... It's pretty amazing that they're able to make a whole newspaper in just one day. Do they ever get time to sleep?",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "フォンテーヌの小説について…",
-                "Content": "<color=#37FFFF>パイモン：</color>うーん、『クロックワーク · マシナリーはギア整体師の夢を見るか？』。フォンテーヌにもタイトルの長い変な小説があるんだな。<br><color=#37FFFF>パイモン：</color>でも稲妻の娯楽小説と比べて、書き方も題材もちょっと違うみたいだ。<br><color=#37FFFF>{NICKNAME}：</color>あらすじを読んだけど、長年かがんでたせいで背中を痛めたクロックワーク · マシナリーが、とうとう重い負荷に耐えられず新聞の挿絵を描く仕事を辞めるんだって。それで、その機械の背中を直してくれる整体師を探す旅に出る、っていう物語らしいよ…<br><color=#37FFFF>パイモン：</color>なんだか面白そうだな。<br><color=#37FFFF>{NICKNAME}：</color>ただ、ちょっとおかしいと思わない？このクロックワーク · マシナリー、なんでその整体師をわざわざ探すんだろ？だって、エンジニアに修理してもらえば済む話でしょ？例えば…フォンテーヌ科学院のエンジニアとかにさ。<br><color=#37FFFF>パイモン：</color>ええと…でもあれだろ、フォンテーヌ科学院のエンジニアってちょっと…<br><color=#37FFFF>{NICKNAME}：</color>…確かにそっか。うーん、この物語はクロックワーク · マシナリーを主人公にしてるけど、一目見て人間が書いたものだって分かるよね。もしクロックワーク · マシナリーに本を書かせたら、どんな物語になるんだろう？<br><color=#37FFFF>パイモン：</color>そうだな…『目が覚めたら、生身の人間になってた！』とか？<br><color=#37FFFF>{NICKNAME}：</color>なるほど…パイモンは想像力が豊かだね。",
+                "Title": "About Fontaine's Novels...",
+                "Content": "<color=#37FFFF>Paimon: </color>Huh, novels in Fontaine have weirdly long names. This one's called \"Do Clockwork Meka Dream of Cogwheel Chiropractors?\"<br><color=#37FFFF>Paimon: </color>But the writing style and themes are pretty different from Inazuma's light novels.<br><color=#37FFFF>Traveler: </color>According to the synopsis, this novel is about a clockwork meka experiencing back pain due to bending over for extended periods. It finally gives in, quits its job as an illustrator, then goes on a long journey looking for a chiropractor to cure its mechanical spine...<br><color=#37FFFF>Paimon: </color>That actually sounds pretty interesting.<br><color=#37FFFF>Traveler: </color>But why a chiropractor, though? Wouldn't an engineer do the job better? They could just go to the Fontaine Research Institute, and save themselves the long journey.<br><color=#37FFFF>Paimon: </color>Well yeah, but... Having met some of the engineers from the institute, Paimon can see why they wouldn't want to...<br><color=#37FFFF>Traveler: </color>Oh yeah, that's true. But anyway, even though the protagonist of the story is a clockwork meka, you can still tell that it was written by a human. Imagine if they got a real clockwork meka to write a novel... I wonder what they'd write about?<br><color=#37FFFF>Paimon: </color>Hmm... How about this: \"I Awoke One Morning and Found Myself Human!\"<br><color=#37FFFF>Traveler: </color>Hey, that's a good one, Paimon.",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "裁判とショーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌ人って、しょっちゅうエピクレシス歌劇場で裁判をしてるけど、たまにそこでショーもやってるよな。でも…<br><color=#37FFFF>{NICKNAME}：</color>どうかした、パイモン？何か気になることでもあるの？<br><color=#37FFFF>パイモン：</color>もし誰かがエピクレシス歌劇場で裁判のショーをやったらどうなるんだ？みんな、それを本物の裁判だって思うんじゃないか？それとも、ショーだって気づくのかな？<br><color=#37FFFF>{NICKNAME}：</color>確かに…目の付けどころが良いね、パイモン。もしかすると、被告人を演じた役者が次の日街を歩いてたら、「こいつ、昨日審判されてたやつじゃないか？」って指をさされるかも。<br><color=#37FFFF>パイモン：</color>だろ！それってすごく困るんじゃないか？<br><color=#37FFFF>{NICKNAME}：</color>けど、仮にそんなことになっても大声でこう言えばいいんじゃない？「ショーの内容を現実と混同するな！」って。<br><color=#37FFFF>パイモン：</color>でも裁判のショーを演じた人たちは、本物の裁判だと思い込ませたかったりしてな…ひどいやつらだぜ。<br><color=#37FFFF>{NICKNAME}：</color>うわっ、本当にひどい、パイモン。よくそんなひどいこと思いつくね…<br><color=#37FFFF>パイモン：</color>えっ、あれ、オイラが悪いのか！？",
+                "Title": "About Trials and Shows...",
+                "Content": "<color=#37FFFF>Paimon: </color>The Opera Epiclese is used for both criminal trials and performances, so... wait...<br><color=#37FFFF>Traveler: </color>Hmm? What's bothering you, Paimon?<br><color=#37FFFF>Paimon: </color>Well, what if someone did a show about a criminal trial there? How would the audience be able to tell whether it's a real trial or not?<br><color=#37FFFF>Traveler: </color>That's a very good question. Can you imagine the looks that the actor playing the criminal would get out on the street the following day? Everyone who recognized them would say \"Hey! Weren't you the one on trial yesterday!?\"<br><color=#37FFFF>Paimon: </color>Yeah, exactly! It would get sooo confusing!<br><color=#37FFFF>Traveler: </color>The actor would constantly be telling everyone: \"It was just a show, for goodness' sake! Stop treating it like it's real!\"<br><color=#37FFFF>Paimon: </color>Hmph, well they'd only have themselves to blame. What do they expect, staging a show about a trial in the Opera Epiclese? Clearly they're just trying to confuse people. What a terrible idea.<br><color=#37FFFF>Traveler: </color>Yeah, it is a terrible idea. What were you thinking, Paimon!?<br><color=#37FFFF>Paimon: </color>Wait, what? Nothing! Just... what a terrible idea it would be if... someone... came up with that idea...",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "フォンタについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンタって飲むとスッキリするよな。おまえもそう思わないか？<br><color=#37FFFF>{NICKNAME}：</color>うん、一気に喉に流し込むと、気分爽快だよね。<br><color=#37FFFF>パイモン：</color>なあ旅人、一杯買ってきてくれないか？オイラ、前々からあれをやってみたくて！<br><color=#37FFFF>{NICKNAME}：</color>「あれ」って？<br><color=#37FFFF>パイモン：</color>ふふーん、あとでオイラが見せてやるぜ。<br><color=#37FFFF>パイモン：</color>ゴクッ、ゴクッ、ゴクッ、ゴクッ——<br><color=#37FFFF>パイモン：</color>ぷは——っ！<br><color=#37FFFF>パイモン：</color>酒飲みたちが乾杯すると、いつもこんな感じだろ？オイラ、これを一度やってみたかったんだ！<br><color=#37FFFF>{NICKNAME}：</color>おじさんみたいなことしないでよ…",
+                "Title": "About Fonta...",
+                "Content": "<color=#37FFFF>Paimon: </color>Fonta tastes amazing, don't you think?<br><color=#37FFFF>Traveler: </color>Yep. It's so refreshing, especially when you down the whole thing in one big gulp.<br><color=#37FFFF>Paimon: </color>Can you buy a glass for Paimon? Paimon's always wanted to try that thing.<br><color=#37FFFF>Traveler: </color>What thing?<br><color=#37FFFF>Paimon: </color>Just buy it, you'll see in a minute!<br><color=#37FFFF>Paimon: </color>Glug glug glug glug...<br><color=#37FFFF>Paimon: </color>Ahhhhh.<br><color=#37FFFF>Paimon: </color>That's what those drunkards do after they clink their glasses together. Paimon's been itching to try it for ages!<br><color=#37FFFF>Traveler: </color>Don't imitate them, Paimon... It's not a good look on you.",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "警備ロボについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>警備ロボは設定された任務を実行するらしいぜ。つまり、事前にコマンドを入力しておけば、あいつらはなんでもできるってことだ。<br><color=#37FFFF>{NICKNAME}：</color>もしかして、また何か新しいアイデアでも思い付いたの？<br><color=#37FFFF>パイモン：</color>おう！「依頼処理警備ロボ」に「素材採集警備ロボ」、「秘境探索警備ロボ」…<br><color=#37FFFF>パイモン：</color>それから「料理上手警備ロボ」をゲットしたら、オイラたち全自動冒険時代に突入できるぞ！<br><color=#37FFFF>{NICKNAME}：</color>でも、警備ロボって所有と使用にかかるコストが高いし、その後のメンテナンスや修理の費用を含めると…<br><color=#37FFFF>{NICKNAME}：</color>ざっと計算して…うん、ミントを一つ採集するのにかかる平均コストは六千三百モラになるかな…<br><color=#37FFFF>パイモン：</color>うぇっ、たかっ！？<br><color=#37FFFF>パイモン：</color>…オイラたちの冒険ライフって、すごい価値の高いものだったんだな！今になって気づいたぞ！",
+                "Title": "About Gardemeks...",
+                "Content": "<color=#37FFFF>Paimon: </color>Gardemeks carry out whatever task they're programmed to do. So basically, they can do whatever you tell them to!<br><color=#37FFFF>Traveler: </color>Got another bright idea, Paimon?<br><color=#37FFFF>Paimon: </color>Yep! Paimon needs a commission-handling Gardemek, a material-harvesting Gardemek, and a domain-exploring Gardemek...<br><color=#37FFFF>Paimon: </color>Ooh, and a gourmet-chef Gardemek, too! Then we can sit back and enjoy our new, fully automated lifestyle!<br><color=#37FFFF>Traveler: </color>They're extremely expensive to own and operate, though. And don't forget there's maintenance and repair costs as well.<br><color=#37FFFF>Traveler: </color>Okay, lemme do some quick napkin-math here... Using a Gardemek, the average cost to harvest a single Mint would come to around 6,300 Mora...<br><color=#37FFFF>Paimon: </color>What!? That's eye wateringly expensive...<br><color=#37FFFF>Paimon: </color>...Suddenly, Paimon feels like we adventurers don't get paid enough for the high-value work we do!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "ダイビングについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌの水中世界ってキレイだよな。見たこともない魚がいっぱいいるぞ！<br><color=#37FFFF>{NICKNAME}：</color>他の場所でもダイビングできたらいいのにね。<br><color=#37FFFF>パイモン：</color>そうだな。オイラもちょっと残念だぜ…<br><color=#37FFFF>パイモン：</color>もし他の場所でも潜れたら、おまえはどこでする？<br><color=#37FFFF>{NICKNAME}：</color>うーん…璃月港か孤雲閣の近くかな？<br><color=#37FFFF>パイモン：</color>おっ！わかるぞ！沈没船とかがあったら、財宝がざっくざっく見つかるからだろ？<br><color=#37FFFF>{NICKNAME}：</color>それと稲妻の珊瑚宮もいいよね。あそこは水の中がきっとキレイだろうし。パイモンは？<br><color=#37FFFF>パイモン：</color>うーん…そうだな、おまえが璃月と稲妻にしたから、オイラはモンドのシードル湖にするぜ！<br><color=#37FFFF>{NICKNAME}：</color>うん、そこも悪くないね。けど、パイモンが泳いでると…<br><color=#37FFFF>パイモン：</color>な…なんだよ？<br><color=#37FFFF>{NICKNAME}：</color>何かがゆっくりと、目の前を沈んでいくのに気づく…<br><color=#37FFFF>パイモン：</color>えっ！？<br><color=#37FFFF>{NICKNAME}：</color>それはまん丸とふっくらしていて、赤と白の模様がある。そしてパイモンは気づいた、それは——<br><color=#37FFFF>パイモン：</color>ボンボン爆弾！！<br><color=#37FFFF>{NICKNAME}：</color>ドッカ——ン！<br><color=#37FFFF>パイモン：</color>うわぁああッ！ドカーンされちゃったぞ——！",
+                "Title": "About Diving...",
+                "Content": "<color=#37FFFF>Paimon: </color>Fontaine's underwater world is so pretty! There's so many kinds of fish that Paimon's never seen before.<br><color=#37FFFF>Traveler: </color>If only we could swim underwater in other places too.<br><color=#37FFFF>Paimon: </color>Yeah, it's a real shame...<br><color=#37FFFF>Paimon: </color>If you could go diving anywhere you wanted, where would you choose?<br><color=#37FFFF>Traveler: </color>Hmm... Probably... either Liyue Harbor or Guyun Stone Forest.<br><color=#37FFFF>Paimon: </color>Ooh, great idea! There's gotta be some sunken ships around there full of treasure! We could make a fortune!<br><color=#37FFFF>Traveler: </color>Ooh, there's also Sangonomiya Shrine in Inazuma. The view underwater must be stunning around there. So, what about you, Paimon? Where would you go?<br><color=#37FFFF>Paimon: </color>Let Paimon think... Well, since you already chose places in Liyue and Inazuma, Paimon's gonna go for... Cider Lake!<br><color=#37FFFF>Traveler: </color>Not a bad choice. But you gotta be careful, because just when you're swimming along, minding your own business...<br><color=#37FFFF>Paimon: </color>Y—Yeah?<br><color=#37FFFF>Traveler: </color>Suddenly, you notice something slowly sinking in front of you...<br><color=#37FFFF>Paimon: </color>Huh!?<br><color=#37FFFF>Traveler: </color>It's round and chubby, with a red-and-white pattern on its surface. The moment you realize what it is, you know it's already too late...<br><color=#37FFFF>Paimon: </color>A Jumpy Dumpty!<br><color=#37FFFF>Traveler: </color>BOOM!<br><color=#37FFFF>Paimon: </color>Waaaaaah! And Paimon goes flying into the sky!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "芸術について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌ廷の街中って、変な芸術家で溢れてるよな。それに歌劇場で芸術家がよくパフォーマンスをやってるらしいぞ。<br><color=#37FFFF>パイモン：</color>フォンテーヌ人は本当に芸術を重視してるみたいだ。さすが芸術の都ってだけあるぜ。<br><color=#37FFFF>パイモン：</color>スメールじゃ、ショーをやるにもこっそりする必要があったけど…<br><color=#37FFFF>{NICKNAME}：</color>パイモンは芸術に興味があるんだね。<br><color=#37FFFF>パイモン：</color>当然だろ！オイラは芸術にこだわりを持ってるからな！<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、パイモンが思う芸術ってどんなもの？<br><color=#37FFFF>パイモン：</color>そうだな…芸術って普段見るものと違って、星みたいにキラキラしてるものだと思うぜ！<br><color=#37FFFF>{NICKNAME}：</color>うーん…それだったら、俺の目の前にちょうどいるね。<br><color=#37FFFF>パイモン：</color>へっ…？<br><color=#37FFFF>パイモン：</color>まさか、オイラのことか！？<br><color=#37FFFF>{NICKNAME}：</color>うん、パイモンを歌劇場に連れて行ってショーをやらせたら、ウケがいいかもしれないって気づいたんだよね！<br><color=#37FFFF>パイモン：</color>おい、オイラはいやだぞ！",
+                "Title": "About Art...",
+                "Content": "<color=#37FFFF>Paimon: </color>There seems to be a lot of eccentric artists in the Court of Fontaine. Apparently, they often stage artistic performances at the opera house, too.<br><color=#37FFFF>Paimon: </color>The people of Fontaine sure place a lot of importance on the arts. Guess that's why they call it the \"City of the Arts\"!<br><color=#37FFFF>Paimon: </color>It's nothing like Sumeru, where people had to do their performances in secret...<br><color=#37FFFF>Traveler: </color>You're pretty into the arts, huh?<br><color=#37FFFF>Paimon: </color>Of course! Paimon's pretty much a connoisseur.<br><color=#37FFFF>Traveler: </color>Okay, so what makes something \"art\" in your opinion?<br><color=#37FFFF>Paimon: </color>Well... Art should be something that's out of the ordinary. Something that sparkles like the stars at night!<br><color=#37FFFF>Traveler: </color>Hmm... By that definition, I have a work of art following me around wherever I go.<br><color=#37FFFF>Paimon: </color>...Huh?<br><color=#37FFFF>Paimon: </color>Wait... You don't mean Paimon, do you?<br><color=#37FFFF>Traveler: </color>Yup! And now that I think about it, you should consider doing a performance some time. Paimon, live at the opera house... I bet a lot of people would go to see that.<br><color=#37FFFF>Paimon: </color>No way! Not gonna happen!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "故障の修理について…",
-                "Content": "<color=#37FFFF>パイモン：</color>おかしいな…クロックワーク · マシナリーの構造ってすごく複雑なのに、どうして叩くとたまに故障が直るんだ？<br><color=#37FFFF>{NICKNAME}：</color>そういうのは、マシナリーのどっかの歯車かレバーがズレてただけなんだ。叩いたり振ったりして、それがカチッとハマったんだと思うよ。<br><color=#37FFFF>パイモン：</color>えーっと、やっぱりよくわかんないぞ…<br><color=#37FFFF>{NICKNAME}：</color>そうだな…簡単に言うと、マシナリーそのものに大きな故障はなくて、叩くだけでパーツが元の位置に戻って直るんだ。<br><color=#37FFFF>{NICKNAME}：</color>でも逆に、パーツそのものが壊れてたら、いくら叩こうと直らない。<br><color=#37FFFF>パイモン：</color>なるほど…つまり、たまにボーっとしちゃう一部のやつは、頭を叩けば目が覚めるんだな！んで、元々ボーっとしてるやつは、いくら叩いても変わらないってことか！<br><color=#37FFFF>パイモン：</color>…おい、ちょっと待った。なんでオイラの頭をじっと見てるんだよ？<br><color=#37FFFF>{NICKNAME}：</color>安心して、叩いたりしないよ。どうせ叩いても変わらないから。<br><color=#37FFFF>パイモン：</color>そうそう、わかれば…って、おい！",
+                "Title": "About Fixing Malfunctions...",
+                "Content": "<color=#37FFFF>Paimon: </color>You know what's strange? Clockwork meka are extremely intricate, and yet people regularly manage to fix them just by whacking them a few times. How does that work?<br><color=#37FFFF>Traveler: </color>I guess if a gear or drive shaft comes loose, sometimes whacking it or giving it a shake is enough to make the parts latch back on to each other.<br><color=#37FFFF>Paimon: </color>Huh? Paimon didn't follow that...<br><color=#37FFFF>Traveler: </color>Well, simply put, if the meka isn't actually broken, a little tap can nudge the parts back into the right places.<br><color=#37FFFF>Traveler: </color>But on the other hand, if one of the parts is damaged, then no amount of whacking is ever gonna fix it.<br><color=#37FFFF>Paimon: </color>Ohh! So it's like knocking sense into people. It works fine as long as they've got a brain, and they're just having a dumb moment. But if they're a total airhead, there's nowhere for the sense to go!<br><color=#37FFFF>Paimon: </color>...Wait, why are you staring at Paimon's forehead?<br><color=#37FFFF>Traveler: </color>Don't worry, I'm not gonna whack you in the head. It wouldn't work anyway.<br><color=#37FFFF>Paimon: </color>Phew, well that's a relief— Wait... Hey!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "メロピデ要塞について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌには、メロピデ要塞っていう場所があるって聞いたぞ。メロピデっていうやつを記念して建てられたものなのかな？<br><color=#37FFFF>{NICKNAME}：</color>事実はどうか知らないけど、その可能性は高いね。<br><color=#37FFFF>パイモン：</color>はぁ～、羨ましい。オイラも自分の名前がついた要塞があったらなぁ。なあ、今度時間があったら、塵歌壺で一つ作ってくれよ。オイラもパイモン要塞が欲しいぞ！<br><color=#37FFFF>{NICKNAME}：</color>いや、塵歌壺に建てる必要なんてないよ。フォンテーヌ廷の街に行こう。<br><color=#37FFFF>パイモン：</color>えっ？まさか、フォンテーヌ廷に土地を買って建ててくれるのか？でも、それってモラがめちゃくちゃかかるだろ？<br><color=#37FFFF>{NICKNAME}：</color>ううん、大丈夫、そんなにかからないから。<br><color=#37FFFF>パイモン：</color>へへっ、おまえがオイラのためにそんな太っ腹なことしてくれるなんて！<br><color=#37FFFF>{NICKNAME}：</color>だってドレッシングを買いさえすれば…あとは…<br><color=#37FFFF>パイモン：</color>おい！そっちの洋菜じゃないぞ！って、オイラでサラダを作る気か！本当に同じネタを七国でやり続けるんだな！？",
+                "Title": "About the Fortress of Meropide...",
+                "Content": "<color=#37FFFF>Paimon: </color>So there's this place in Fontaine called the Fortress of Meropide. Was it named after someone called Meropide?<br><color=#37FFFF>Traveler: </color>I've never heard anything about that, but you could be right.<br><color=#37FFFF>Paimon: </color>Paimon's kinda envious. Having a building named after you must be an amazing feeling... When you have the time, can you build something in your Serenitea Pot and name it \"the Fortress of Paimon\"?<br><color=#37FFFF>Traveler: </color>Sure. In fact, I can do one better — I'll build it in downtown Fontaine.<br><color=#37FFFF>Paimon: </color>Really? But surely that'd be way too expensive. Are you sure you can afford it?<br><color=#37FFFF>Traveler: </color>Oh, absolutely. It won't actually cost that much.<br><color=#37FFFF>Paimon: </color>Wow, you're so generous! So, what're you gonna build...?<br><color=#37FFFF>Traveler: </color>I was thinking a cozy little clay... bungalow, with a wood-burner for under-floor heating, a waterbed... a few chopped onions, salt and pepper, some greens... and, um...<br><color=#37FFFF>Paimon: </color>Hey! Ugh, you are unbelievable! Can't we get through one nation without you cracking this stupid joke!?",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine",
                     "Complete \"A Teapot to Call Home: Part I\""
                 ]
             },
             {
-                "Title": "スーパーマシナリーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>最初のクロックワークの動作原理は、とても簡単なものだったらしいぜ！<br><color=#37FFFF>パイモン：</color>長くて丈夫なものを曲げて、それが元に戻る時の力を利用することで、歯車を動かし機械を動作させてたみたいだぞ！<br><color=#37FFFF>{NICKNAME}：</color>長くて丈夫なもの…どこかで見覚えがあるような…<br><color=#37FFFF>{NICKNAME}：</color>あっ、その条件なら急凍樹と爆炎樹も当てはまるよね？<br><color=#37FFFF>パイモン：</color>おいおい、なんでそんなデカいやつらのことを思い出すんだよ！？<br><color=#37FFFF>パイモン：</color>いや…でもそう言われてみると、確かにあいつらってよく回ってるよな…<br><color=#37FFFF>{NICKNAME}：</color>しかも、すごい力でね。力を溜めて全力で回りでもしたら…<br><color=#37FFFF>{NICKNAME}：</color>さすがに俺も吹き飛ぶと思う。<br><color=#37FFFF>パイモン：</color>もしかして、急凍樹と爆炎樹も…クロックワークとして利用できるのか？<br><color=#37FFFF>{NICKNAME}：</color>うーん…氷元素生物と炎元素生物が互いに嫌う習性を上手く使って、急凍樹と爆炎樹を斜めに配置すれば…<br><color=#37FFFF>{NICKNAME}：</color>相手を遠ざけようとして、ずっと回り続ける！<br><color=#37FFFF>{NICKNAME}：</color>これって、スーパー · クロックワーク · マシナリーの誕生かも！この力を利用すれば、フォンテーヌ廷の大半の機械はそのエネルギー問題を解決できるんじゃない？<br><color=#37FFFF>パイモン：</color>おおっ！確かに理屈は通ってるな！<br><color=#37FFFF>パイモン：</color>ガチで天才的なアイデアなんじゃないか！フォンテーヌ科学院の院長だって、こんなの思いつかないぞ！<br><color=#37FFFF>パイモン：</color>あとはなんとかして、急凍樹と爆炎樹をフォンテーヌまで連れて来て、一緒に置けば…<br><color=#37FFFF>パイモン：</color>って、待った。どうやってあいつらをフォンテーヌまで連れてくるんだよ？<br><color=#37FFFF>{NICKNAME}：</color>コストと実現方法の問題については…<br><color=#37FFFF>{NICKNAME}：</color>また後で考えよう。今は他を検討しよう！",
+                "Title": "About Supermeka...",
+                "Content": "<color=#37FFFF>Paimon: </color>Paimon's heard that the earliest clockwork components ever invented actually work on a very simple principle!<br><color=#37FFFF>Paimon: </color>You take a long object made from a durable material, bend it, and wait for it to return to its original shape. As it rebounds, you can use the energy it gives off to power gears and stuff, and then you basically have an engine!<br><color=#37FFFF>Traveler: </color>Hmm... A long object made from a durable material... *gasp* You know what that reminds me of?<br><color=#37FFFF>Traveler: </color>Cryo and Pyro Regisvines! Don't you think?<br><color=#37FFFF>Paimon: </color>Eek! Of all the things you could've thought of, why those two?<br><color=#37FFFF>Paimon: </color>Huh, but come to think of it, the regisvines are pretty good at whipping their stalks around...<br><color=#37FFFF>Traveler: </color>And they're really strong too. If you let them charge up their energy and swing at you...<br><color=#37FFFF>Traveler: </color>They'll knock down anyone in their path. Even me — and we both know how strong I am!<br><color=#37FFFF>Paimon: </color>So are you saying that... you could turn the Regisvines into a clockwork mechanism?<br><color=#37FFFF>Traveler: </color>Well, think about it. Since Cryo and Pyro lifeforms are highly incompatible, if we put them both next to each other at a slight incline, so their necks are tilted towards one another...<br><color=#37FFFF>Traveler: </color>They'd spin non-stop to avoid touching each other!<br><color=#37FFFF>Traveler: </color>It would be the world's most powerful clockwork mechanism! Once we found a way to harness it, it would generate enough energy to power most of the machines in Fontaine!<br><color=#37FFFF>Paimon: </color>Ohhh! Yeah, you're right!<br><color=#37FFFF>Paimon: </color>This is a genius idea! Eat your heart out, Fontaine Research Institute!<br><color=#37FFFF>Paimon: </color>All we need to do now is find a way to bring the Regisvines to Fontaine, put them in position, and...<br><color=#37FFFF>Paimon: </color>Wait a sec... How the heck are we gonna get those overgrown ferns to Fontaine?<br><color=#37FFFF>Traveler: </color>As soon as we've tackled the minor issues of practicality and cost-effectiveness...<br><color=#37FFFF>Traveler: </color>...How about we explore the details ahead of us later?",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "水中カフェについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>前にスメールで素敵なカフェを見たけど、フォンテーヌ人もコーヒーが大好きみたいだし、スメール人とあんま変わんないんだな！<br><color=#37FFFF>{NICKNAME}：</color>うん、コーヒーは眠気覚ましの効果が高いんだよね。それに作業中であれば気力を回復させて、効率よく仕事できるようサポートしてくれるって、そう新聞にも書いてあったよ。<br><color=#37FFFF>パイモン：</color>コーヒーを飲んでまで気力を回復させないといけない仕事なんて、聞いただけで疲れてくるぞ…<br><color=#37FFFF>パイモン：</color>例えば…鍛冶屋なんかそうなのかな？あと料理人とか、あちこち走り回る冒険者もいつもコーヒーを飲んでるはずだよな？それから…潜水士？<br><color=#37FFFF>{NICKNAME}：</color>あー、潜水士か…パイモン、それはまたコーヒーを飲むのが難しい仕事を言ったね…<br><color=#37FFFF>{NICKNAME}：</color>水中で作業する潜水士が、どうやってコーヒーを飲むの？<br><color=#37FFFF>パイモン：</color>確かに…この問題って、結構重要なんじゃないか！？<br><color=#37FFFF>パイモン：</color>水中だとヘルメットを外せないから…大きなガラスケースを用意して、その中の水を全部抜いた後、ボトルに入れといたコーヒーをそこでゆっくり飲むとか…？<br><color=#37FFFF>パイモン：</color>いや、それならボトルに入れたコーヒーになが～いストローをつければいいな！そのストローの口をヘルメットの内側に入れれば、吸うだけでコーヒーが飲めるし！<br><color=#37FFFF>{NICKNAME}：</color>でも、それだとコーヒーがぬるくなるんじゃない？<br><color=#37FFFF>{NICKNAME}：</color>ホットでもアイスでもないコーヒーなんて、全然美味しくないでしょ。<br><color=#37FFFF>パイモン：</color>なら、かまどを持ってけば解決だぞ！<br><color=#37FFFF>パイモン：</color>ほら、フォンテーヌ人が料理を作るかまどって、開口部が一つしかないだろ？そこをしっかり密閉すれば、水の中に入れても火は消えないはずだ…<br><color=#37FFFF>パイモン：</color>って、待った…こんな偶然、普通ないような？もしかして…フォンテーヌのかまどって、元々この使い方を意図したものだったのか？<br><color=#37FFFF>{NICKNAME}：</color>てってれー！パイモンはフォンテーヌのかまどの設計意図に気づいた！<br><color=#37FFFF>パイモン：</color>さすがはオイラだぜ！<br><color=#37FFFF>パイモン：</color>となると、水中カフェを開店するのも不可能じゃないな！きっと潜水士がたくさん来てくれるぞ。これって、ビッグビジネスのチャンスなんじゃないか！<br><color=#37FFFF>パイモン：</color>水中カフェの一号店をオープンしたら、モラがたんまりポケットに入ってくるぞ。もしかしたら、水中商店街なんてものまでできちゃったりして…<br><color=#37FFFF>パイモン：</color>へへっ！頭を働かせてモラを稼ぐのって、達成感があっていいな！<br><color=#37FFFF>{NICKNAME}：</color>パイモン、一つだけ気を付けてほしいんだけどさ…絶対に俺の名義で銀行からお金を借りないでね！",
+                "Title": "About Underwater Cafés...",
+                "Content": "<color=#37FFFF>Paimon: </color>Paimon thought we'd be saying goodbye to the amazing cafés after we left Sumeru. But it seems like people in Fontaine are big coffee drinkers too!<br><color=#37FFFF>Traveler: </color>They sure are. Even the newspapers run articles about how great coffee is at keeping you awake and alert. And at boosting your energy levels, so you can keep performing at peak efficiency during a long working day.<br><color=#37FFFF>Paimon: </color>Whew, any job where you need coffee to stay energized must be exhausting...<br><color=#37FFFF>Paimon: </color>Like, umm... Blacksmiths? Maybe chefs too... And adventurers — they're always running around all over the place. Hey, and what about divers?<br><color=#37FFFF>Traveler: </color>Divers, huh? That's definitely the odd one out here...<br><color=#37FFFF>Traveler: </color>How are divers supposed to drink coffee when they work underwater the entire time?<br><color=#37FFFF>Paimon: </color>Yeah, that's a good question!<br><color=#37FFFF>Paimon: </color>They can't take off their helmets underwater, so they'd probably have to shut themselves inside an even bigger glass box and drain all the water out before they could finally drink their coffee. Probably from a bottle...<br><color=#37FFFF>Paimon: </color>No, wait... If the coffee's already in a bottle, all they'd need is a long straw that goes from the bottle into their helmet. Then they'd be able to take a sip of coffee whenever they want!<br><color=#37FFFF>Traveler: </color>Hehe, eww, haha. But then the coffee would go cold!<br><color=#37FFFF>Traveler: </color>Cold coffee is just gross. With the important exception of iced coffee, but that's its own thing.<br><color=#37FFFF>Paimon: </color>Well that's no problem. They can just bring a stove with them underwater.<br><color=#37FFFF>Paimon: </color>You've seen the kind of stove that most people use in Fontaine, right? It only has one small opening up at the top. As long as that's sealed nice and tight, it won't go out even underwater!<br><color=#37FFFF>Paimon: </color>Wait a second... No way, is that... That's it! That must be the whole reason stoves in Fontaine are made that way!<br><color=#37FFFF>Traveler: </color>Ding ding ding, right answer! That is indeed the reason behind the design of the Fontaine-style stove.<br><color=#37FFFF>Paimon: </color>Hehe, Paimon's the smartest!<br><color=#37FFFF>Paimon: </color>Hey, how about we open an underwater café? Paimon bets there's lots of divers out there craving some coffee while they're down in the depths... Yeah, this could be a huge opportunity for us!<br><color=#37FFFF>Paimon: </color>Once we open the world's first-ever underwater café, the Mora will come rolling in! Heck, and why stop at cafés? The ocean's our oyster! We could build a whole shopping mall down there! Then a whole underwater business district...<br><color=#37FFFF>Paimon: </color>Hee-hee! Ah, it's gotta be the best feeling in the world, making Mora through your very own stroke of business genius!<br><color=#37FFFF>Traveler: </color>Just one thing, okay? ...Don't go taking out a loan in my name!",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "スチームバード新聞について…",
-                "Content": "<color=#37FFFF>パイモン：</color>「スチームバード新聞社」って、フォンテーヌ廷の街中にあるらしいぞ。普段はどんな記事を書いてるんだろうな？<br><color=#37FFFF>パイモン：</color>もしかしたら、過去にオイラたちが解決したトワリンのこととか、雷電将軍とのことを載せたこともあったりして…あっ、あと教令院のことも！<br><color=#37FFFF>{NICKNAME}：</color>スチームバード新聞は複数の紙面に分かれてるし、取り上げてる内容も各面で違うだろうね。<br><color=#37FFFF>パイモン：</color>なるほど！じゃあ、一面を飾るのはきっとオイラたちの冒険談だと思うぜ。そりゃもう見事な活躍で、みんなの注目を集めたからな！<br><color=#37FFFF>{NICKNAME}：</color>うーん…そうとも限らないんじゃないかな。たまに一面を飾ることはあったかもしれないけど…一面って、だいたい歌劇や役者に関するニュースが書いてあるから。<br><color=#37FFFF>{NICKNAME}：</color>例えば、とある役者が道端でコーヒーを飲んでたとか、どこかの役者が真剣交際を発表したとか、某役者が引退宣言をしたみたいな…<br><color=#37FFFF>パイモン：</color>なんでそんな価値のないニュースを一番目立つところに載せるんだよ？<br><color=#37FFFF>{NICKNAME}：</color>いや、価値がないってことはないよ。むしろ、こういうのってみんなが一番楽しみながら話せる内容でしょ。だから、みんなつい勢いで買ってじっくり読んじゃうんだ。<br><color=#37FFFF>パイモン：</color>ふーん…そういうもんなのか。じゃあ…内側の紙面の内容は？新聞を買わせる以上、続けて読んでもらうためには魅力的な内容がないとダメだろ？<br><color=#37FFFF>{NICKNAME}：</color>それはもちろん、フォンテーヌ廷に関する耳より情報だね。食料品や材料の割引、水路がどこの地域まで拡がったとか…<br><color=#37FFFF>{NICKNAME}：</color>こういった記事は、新聞を開いたらすぐ目に入るところに配置してあって、「暇つぶし」の役割を果たすんだ。<br><color=#37FFFF>{NICKNAME}：</color>それに教令院の一件は確かに重大ニュースだったけど、フォンテーヌ人の生活とは直接関係がないしね。<br><color=#37FFFF>パイモン：</color>うぅ…じゃあ、オイラたちの冒険談はどこに載るんだよ？<br><color=#37FFFF>{NICKNAME}：</color>たぶん、新聞を完全に開いた状態で出てくる面だと思う。<br><color=#37FFFF>パイモン：</color>なんでそんな後ろになっちゃうんだよ！？<br><color=#37FFFF>{NICKNAME}：</color>これがいわゆる、「大トリ」のニュースってやつだからだよ。<br><color=#37FFFF>{NICKNAME}：</color>しかも、その冒険談には尾ひれがついてて、一つの物事をいくつかに分けて、三日から五日は続けさせるんだ。<br><color=#37FFFF>パイモン：</color>じゃあ、その紙面の役割ってなんなんだ？<br><color=#37FFFF>{NICKNAME}：</color>うん、それは…この新聞に「存在する価値」を与えることだね。",
+                "Title": "About The Steambird...",
+                "Content": "<color=#37FFFF>Paimon: </color>The Steambird's head office is in Fontaine, right? Paimon wonders what stories make it into their newspapers.<br><color=#37FFFF>Paimon: </color>Do you think they reported on our adventures with Dvalin? Or our duel with the Raiden Shogun? Oh, and everything that happened at the Akademiya!<br><color=#37FFFF>Traveler: </color>I'm sure they cover just about everything that goes on. It's more a question of where it would appear — they probably have different sections reserved for different topics.<br><color=#37FFFF>Paimon: </color>Ooh, well in that case, we must make it onto the front page all the time! Surely that's where all the most exciting stories go.<br><color=#37FFFF>Traveler: </color>Hmm... I'm not so sure. We might've made front-page news once or twice, I guess. But I wouldn't be surprised if the headlines focus mostly on hit new operas or well-known actors.<br><color=#37FFFF>Traveler: </color>You know, stuff like, \"Actor X Spotted Drinking Coffee on Street,\" \"Actor Y Goes Public About New Relationship,\" or \"Actor Z to Retire From Performing.\"<br><color=#37FFFF>Paimon: </color>Why would they fill the best page with stuff like that? It's completely pointless.<br><color=#37FFFF>Traveler: </color>Well... trivial, maybe, but not pointless. Those are the stories that grab people's attention and convince them to buy the paper to get all the details.<br><color=#37FFFF>Paimon: </color>*sigh* ...Fine. Well... Maybe we'll be on the first few pages then? Surely, they've gotta put some real news in there. And it's gotta be interesting enough to keep people reading after they've gotten their dose of celebrity gossip. Right?<br><color=#37FFFF>Traveler: </color>The first few pages cover positive local news stories in the Court of Fontaine. Things like food and commodity prices going down, or progress updates on the aquabus expansions.<br><color=#37FFFF>Traveler: </color>They put these reports at the most prominent locations inside the newspaper. The point of them is mostly just to kill time.<br><color=#37FFFF>Traveler: </color>What goes on at the Akademiya might be important, but it doesn't directly impact the lives of people in Fontaine.<br><color=#37FFFF>Paimon: </color>Huh... So, where would they put our stories then?<br><color=#37FFFF>Traveler: </color>I'd guess on the very back page, after everything else.<br><color=#37FFFF>Paimon: </color>Aww... Why so far back!?<br><color=#37FFFF>Traveler: </color>I think they call it... \"saving the best till last.\"<br><color=#37FFFF>Traveler: </color>The editors probably embellish things a lot to flesh the story out, then break it into several chunks to make it into a series that runs over several days.<br><color=#37FFFF>Paimon: </color>Alright, so... what's the \"point\" of the final page, then?<br><color=#37FFFF>Traveler: </color>It gives the newspaper its \"raison d'etre.\"",
                 "Tips": [
                     "Unlock the \"Court of Fontaine\" Teleport Waypoint in Fontaine",
                     "Complete \"Omnipresence Over Mortals\"",
@@ -1246,36 +1246,36 @@ var _AvatarFetterConfig_ = {
                 ]
             },
             {
-                "Title": "クロックワーク · マシナリーについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>ダンスを踊るクロックワーク · マシナリーまであるなんて…近づくと危ないけど、客席から観る分には悪くないな。<br><color=#37FFFF>パイモン：</color>あと演奏するクロックワーク · マシナリーとか、歌うクロックワーク · マシナリーとかもいれば…きっと賑やかになるぞ！<br><color=#37FFFF>{NICKNAME}：</color>それから、観客クロックワーク · マシナリーもね。ショーをやるのも鑑賞するのも、すべてクロックワーク · マシナリーで、あらゆることはクロックワーク · マシナリーのためにある…<br><color=#37FFFF>パイモン：</color>なんだか、ちょっと不気味になってきたぞ…<br><color=#37FFFF>パイモン：</color>や…やっぱり、クロックワーク · マシナリーには他のことをさせようぜ！そうだな…あっ！お絵かきのできるやつがいたら、まるで写真機で撮ったみたいに精巧な絵を描くんじゃないか？<br><color=#37FFFF>{NICKNAME}：</color>でもそれって、写真機を使えばいいんじゃない？<br><color=#37FFFF>パイモン：</color>た、確かにそうだな…うーん…<br><color=#37FFFF>パイモン：</color>ダ、ダメだ…頭が回らなくなってきたぞ。おまえはなにかあるか？クロックワーク · マシナリーにどんなことをさせたい？<br><color=#37FFFF>{NICKNAME}：</color>そうだな、例えばガイドとか…<br><color=#37FFFF>{NICKNAME}：</color>ピピッ——オイラはガイドクロックワーク · マシナリー。このまま直進してくれ、ピーガガ——<br><color=#37FFFF>パイモン：</color>そ、そういえば、クロックワーク · マシナリーのメンテナンスって専門知識が必要だし、コストも高いんだよな！しかも、フォンテーヌを離れたら正常に動作するかわからないし…<br><color=#37FFFF>パイモン：</color>テイワット一のガイドは失業しないぞ！たぶん…しないよな？",
+                "Title": "About Clockwork Meka...",
+                "Content": "<color=#37FFFF>Paimon: </color>Paimon was not expecting to see clockwork meka dancing... As dangerous as it is to get too close to them, it sure is nice to watch them from a distance.<br><color=#37FFFF>Paimon: </color>Hehe, imagine if they had ones that could sing and play musical instruments, too. That'd be really cool!<br><color=#37FFFF>Traveler: </color>Then you'd just need some meka for the audience, and you'd have a show by meka, for meka.<br><color=#37FFFF>Paimon: </color>Uhhh... Somehow, that's a pretty scary thought...<br><color=#37FFFF>Paimon: </color>Anyway, meka are meant to do stuff, not sit there and watch a show... Ooh! How about meka that can paint? Paimon bets their paintings would look just like photos taken with a Kamera.<br><color=#37FFFF>Traveler: </color>Sounds like you could just use a Kamera.<br><color=#37FFFF>Paimon: </color>Oh, right, yeah... Hmm...<br><color=#37FFFF>Paimon: </color>Ugh, Paimon's brain's stopped working. What about you? If you could make a clockwork meka do anything at all, what would it be?<br><color=#37FFFF>Traveler: </color>Hmm... Travel guiding, perhaps.<br><color=#37FFFF>Traveler: </color>Bleep-blorp. This is your guidebot speaking. Please go straight on at the next crossroads. Bloop-blerp.<br><color=#37FFFF>Paimon: </color>Uh, P—Paimon's just remembered how much training you need before you can own a clockwork meka! And how expensive they are! Also, who knows if they even work outside of Fontaine, heh...<br><color=#37FFFF>Paimon: </color>The best travel guide in Teyvat will not lose her job to some machine! At least... at least not yet!",
                 "Tips": [
                     "Unlock the \"Erinnyes\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "噴水について…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば、毎日エリニュス島の噴水にモラを投げてる人を見かけるよな。<br><color=#37FFFF>{NICKNAME}：</color>うん、泉の精霊がみんなの願いごとを聞いてくれるみたいだし、そういう風習なんだと思う。<br><color=#37FFFF>パイモン：</color>えっ！泉の精霊もモラが必要なのか？<br><color=#37FFFF>パイモン：</color>いいなぁ～泉に住んでるだけで、毎日なにもしなくてもみんなからモラをもらえるなんて…<br><color=#37FFFF>{NICKNAME}：</color>そういうことじゃないと思うけど…<br><color=#37FFFF>パイモン：</color>「若き旅人よ。おまえの願いは聞き届けた。おまえが落としたのはこの無鋒の剣か？それとも、この銀の剣か？」<br><color=#37FFFF>{NICKNAME}：</color>どっちもお金にならなそうなものだね…<br><color=#37FFFF>パイモン：</color>ほら、はやく選べよ。<br><color=#37FFFF>{NICKNAME}：</color>「泉の少女よ、俺が落としたのは無鋒の剣でも、銀の剣でもない。俺と一緒に旅をしてる仲間だ。」<br><color=#37FFFF>パイモン：</color>えっ？しょ、しょうがないな…それじゃあ、この泉の精霊が最高の仲間としておまえに付いてってやるよ！",
+                "Title": "About Fountains...",
+                "Content": "<color=#37FFFF>Paimon: </color>There always seems to be people throwing Mora into the fountain on Erinnyes.<br><color=#37FFFF>Traveler: </color>Yeah. Supposedly, the fountain fairies listen to people's wishes. That's probably how the custom began.<br><color=#37FFFF>Paimon: </color>Huh? So even fountain fairies need Mora?<br><color=#37FFFF>Paimon: </color>Whoa, they must be living the dream! All they need to do is find a fountain to live in, and they're all set! No need to work, just sit back and wait for people to literally throw Mora to you.<br><color=#37FFFF>Traveler: </color>I don't think that's quite how it works... You have to grant wishes, remember?<br><color=#37FFFF>Paimon: </color>Oh, okay, well... \"Oh young traveler, your wishes have been heard. Which lost sword is it that you seek? The Dull Blade, or the Silver Sword?\"<br><color=#37FFFF>Traveler: </color>They both look like trash, to be honest.<br><color=#37FFFF>Paimon: </color>Just choose one.<br><color=#37FFFF>Traveler: </color>\"Oh fair maiden of the fountain, neither of these swords is mine, and neither do I desire, for what I seek is my lost travel companion.\"<br><color=#37FFFF>Paimon: </color>Huh? You... You are a sneaky one, young traveler... Okay then, the fountain fairy shall grant your wish and become your best travel companion ever!",
                 "Tips": [
                     "Unlock the \"Opera Epiclese\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "歌劇について…",
-                "Content": "<color=#37FFFF>パイモン：</color>フォンテーヌの歌劇って題材がいろいろあるな。歴史に関する物語や伝説以外にも、童話や現代ロマン劇まであるぞ…<br><color=#37FFFF>{NICKNAME}：</color>うん、それに冒険物語もたくさんあるみたいだ。<br><color=#37FFFF>パイモン：</color>そうだな。例えばさっき観た「タンクレードとカリクレア」だけど、もしあの時、主人公があの人をヒロインだって気づいてたら…<br><color=#37FFFF>{NICKNAME}：</color>あれって実話に基づいた物語らしいね。<br><color=#37FFFF>パイモン：</color>あっ、だったらオイラたちの冒険談も、いつか歌劇化されるんじゃないか？<br><color=#37FFFF>パイモン：</color>なんたってオイラたち、たくさん冒険をしてきたからな。そういった話に興味のある脚本家が、オイラたちの物語をステージで披露してくれるかもしれないぞ！<br><color=#37FFFF>パイモン：</color>そうすれば、脚本家たちも脳みそを振り絞って、どんでん返しの悲しい物語を書かなくて済むはずだ。みんなハッピーエンドのほうがいいだろうしな？<br><color=#37FFFF>{NICKNAME}：</color>なら、事前に声の振り分けを考えとこうか？<br><color=#37FFFF>パイモン：</color>うーん、おまえだったらテノールだよな？そして、オイラは——<br><color=#37FFFF>{NICKNAME}：</color>コロラトゥーラソプラノ？<br><color=#37FFFF>パイモン：</color>なんでだよ！",
+                "Title": "About Opera...",
+                "Content": "<color=#37FFFF>Paimon: </color>Operas in Fontaine come in so many different genres. Historical, myths and legends, even fairytales and modern romances...<br><color=#37FFFF>Traveler: </color>And lots of adventure stories too.<br><color=#37FFFF>Paimon: </color>Oh yeah, like \"Tancrede et Chariclea\"! Oh Tancrede, you fool! If only you'd recognized Chariclea before it was too late...<br><color=#37FFFF>Traveler: </color>Apparently, the story's based on true events.<br><color=#37FFFF>Paimon: </color>Ooh... Does that mean that there'll be opera adaptations of our adventures one day?<br><color=#37FFFF>Paimon: </color>We've been through so many adventures together. There's gotta be a scriptwriter out there who's interested in taking our story to the stage!<br><color=#37FFFF>Paimon: </color>And they won't have to worry about crafting the perfect tragedy, either. Everyone loves a happy ending, right?<br><color=#37FFFF>Traveler: </color>Ooh, how about we get a head start and assign voices to ourselves?<br><color=#37FFFF>Paimon: </color>Hmm... Paimon thinks you have a baritone voice. What do you think Paimon should be?<br><color=#37FFFF>Traveler: </color>Remind me — what's that shrill voice that most prima donnas have?<br><color=#37FFFF>Paimon: </color>Oh, you must be thinking of coloratura soprano— Hey!",
                 "Tips": [
                     "Unlock the \"Opera Epiclese\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "メリュジーヌについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>メリュジーヌって生まれながらにして自分を象徴する物があって、それを精神的な拠り所にするらしいぞ。<br><color=#37FFFF>{NICKNAME}：</color>じゃあ、もしパイモンがメリュジーヌだったら、自分を象徴する物って何？<br><color=#37FFFF>パイモン：</color>フォークだな！世界中のグルメを食べ尽くすっていう意味で！<br><color=#37FFFF>{NICKNAME}：</color>へぇ、モラじゃないんだ？<br><color=#37FFFF>パイモン：</color>あっ、そうだった…もしモラなら、オイラは億万長者になって、なんでも買えるってことになるよな？<br><color=#37FFFF>パイモン：</color>うーん…悩ましいぞ。どっちも欲しい！<br><color=#37FFFF>{NICKNAME}：</color>だったら、モラでできたフォークは？これなら、どっちの意味も持つでしょ？<br><color=#37FFFF>パイモン：</color>おお、ナイスアイデアだぜ！<br><color=#37FFFF>パイモン：</color>じゃあ、おまえを象徴する物は鍋だ。オイラに美味しいもんを作るためのな！<br><color=#37FFFF>{NICKNAME}：</color>ううん、俺を象徴する物はパイモンだよ。<br><color=#37FFFF>パイモン：</color>ふぇっ、ほ…本当か？<br><color=#37FFFF>{NICKNAME}：</color>そしたら、パイモンのものは俺のものになる。<br><color=#37FFFF>パイモン：</color>うっ——ま、まあいいぞ、友達は分かち合うものだからな。<br><color=#37FFFF>{NICKNAME}：</color>そして、俺のものも俺のもの。<br><color=#37FFFF>パイモン：</color>おいっ！",
+                "Title": "About Melusines...",
+                "Content": "<color=#37FFFF>Paimon: </color>Apparently, every Melusine gets their own special token when they're born. They treat it as a symbol of their very being.<br><color=#37FFFF>Traveler: </color>If you were a Melusine, what would your token be?<br><color=#37FFFF>Paimon: </color>Definitely a fork! To represent Paimon's lifelong mission to taste all the delicious food in the whole world!<br><color=#37FFFF>Traveler: </color>Not Mora, then?<br><color=#37FFFF>Paimon: </color>Ooh, good point... Yeah, if it were Mora, it'd mean that Paimon's destined to be a super rich person. Then Paimon could buy anything she wants!<br><color=#37FFFF>Paimon: </color>Hmmmmm... Argh, Paimon's so torn! Both are so tempting...<br><color=#37FFFF>Traveler: </color>How about a fork made from Mora? Then you can have your cake and eat it, so to speak.<br><color=#37FFFF>Paimon: </color>Wow, that's a great idea!<br><color=#37FFFF>Paimon: </color>Anyway, enough about Paimon. Your token would probably be... a cooking pot, to represent being Paimon's personal gourmet chef!<br><color=#37FFFF>Traveler: </color>No no no, my token would be Paimon.<br><color=#37FFFF>Paimon: </color>Aw, really?<br><color=#37FFFF>Traveler: </color>With Paimon as my token, everything that you have would ultimately belong to me.<br><color=#37FFFF>Paimon: </color>Uh... Okay sure. Friends share everything, right?<br><color=#37FFFF>Traveler: </color>Haha, yeah... My stuff would still be mine...<br><color=#37FFFF>Paimon: </color>Hey, no fair!",
                 "Tips": [
                     "Unlock the \"Merusea Village\" Teleport Waypoint in Fontaine"
                 ]
             },
             {
-                "Title": "パレ · メルモニアについて…",
-                "Content": "<color=#37FFFF>パイモン：</color>そういえば街で小耳に挟んだんだけど、パレ · メルモニアで働いてる人ってみんな忙しいんだってさ。<br><color=#37FFFF>パイモン：</color>でも前にパレ · メルモニアに行った時、あそこに人ってあんまいなかったよな。<br><color=#37FFFF>パイモン：</color>まだ残ってた人ものんびりしてる感じだったし…何をどう見て忙しいって言ってるんだろう…？<br><color=#37FFFF>{NICKNAME}：</color>もしかしたら、「大至急だけどどうでもいい」ことで忙しくしてるのかも。<br><color=#37FFFF>パイモン：</color>ん？大至急なのにどうでもいいことなんて、あるわけないだろ？<br><color=#37FFFF>{NICKNAME}：</color>いや、あるよ。例えば…ある日突然、パイモンが飛べなくなって空から落ちたとして…<br><color=#37FFFF>パイモン：</color>いやいや、そんなことあり得ないだろ？オイラ、楽々飛んでるんだけど…<br><color=#37FFFF>{NICKNAME}：</color>そうなったら、柔らかいクッション付きの台車を買って、パイモンの下に置く必要がある。<br><color=#37FFFF>{NICKNAME}：</color>この台車はとても丈夫で、どんな状況であってもパイモンと一緒に移動して、クッションの柔らかさも満足のいくものじゃないといけない…<br><color=#37FFFF>{NICKNAME}：</color>それから台車を引くためのロープの質や、台車の素材もしっかり考えて、あと医療品とお菓子も用意するんだ…<br><color=#37FFFF>{NICKNAME}：</color>なぜなら、パイモンを怪我させないためにも、これは「大至急」と呼べる案件だから。<br><color=#37FFFF>パイモン：</color>そ、そうか？えへへっ、そこまで考えてくれなくても…<br><color=#37FFFF>パイモン：</color>けど、これまでずっと飛んできたし、急に飛べなくなるなんてことないと思うぞ。心配する必要ないって。<br><color=#37FFFF>{NICKNAME}：</color>そう、そこが「どうでもいい」ところってわけ。<br><color=#37FFFF>{NICKNAME}：</color>もしこの件が本当に起こったら、重大な影響を及ぼすから「大至急」になる。<br><color=#37FFFF>{NICKNAME}：</color>でも、さまざまな視点から考えて、この件が起こる可能性は限りなくゼロに等しいから「どうでもいい」。<br><color=#37FFFF>{NICKNAME}：</color>仮にこういったことの処理を任された人がいたら、それをサボろうと真面目にやろうと、その人が決めて良いことだと思わない？<br><color=#37FFFF>パイモン：</color>で、でも！もしオイラが急に飛べなくなって、落っこちたらどうするんだ！？<br><color=#37FFFF>{NICKNAME}：</color>その時は俺が受け止めるよ。パイモンは俺の大切な仲間だし、「大至急だけどどうでもいい」ことじゃないからね。",
+                "Title": "About the Palais Mermonia...",
+                "Content": "<color=#37FFFF>Paimon: </color>People in the city keep telling us how Palais Mermonia is a suuuper stressful place to work.<br><color=#37FFFF>Paimon: </color>But when we went to see it for ourselves, it seemed like hardly anyone works there, and the few people who do work there were hardly working.<br><color=#37FFFF>Paimon: </color>In fact, they looked like they didn't have a care in the world... What part of working there is supposed to be so stressful, exactly?<br><color=#37FFFF>Traveler: </color>Maybe the work they carry out is essential, but insignificant.<br><color=#37FFFF>Paimon: </color>How can something be both of those things at the same time?<br><color=#37FFFF>Traveler: </color>Well... Okay, so imagine that one day, you suddenly forgot how to fly and fell to the ground...<br><color=#37FFFF>Paimon: </color>That'll never happen. Flying's a piece of cake for Paimon.<br><color=#37FFFF>Traveler: </color>Probably not — but just in case, we should make sure that there's a cart loaded with cushions ready to catch you at all times.<br><color=#37FFFF>Traveler: </color>The cart would have to be designed to withstand any environment and weather conditions, and the cushions would need to be soft enough to break your fall gently...<br><color=#37FFFF>Traveler: </color>It would need to be built from the sturdiest timber and strongest rope, and packed with plenty of medical supplies and snacks...<br><color=#37FFFF>Traveler: </color>And all because keeping Paimon safe and sound is absolutely essential.<br><color=#37FFFF>Paimon: </color>You really mean that? Aw, thanks, hehe... But there's really no need to go to all that trouble.<br><color=#37FFFF>Paimon: </color>Paimon's been flying for a really long time. There's no way Paimon's gonna suddenly drop out of the air. So you don't need to worry about it.<br><color=#37FFFF>Traveler: </color>See? That's why it's insignificant.<br><color=#37FFFF>Traveler: </color>If it ever did happen, the consequences would be disastrous — hence why it's essential to be prepared.<br><color=#37FFFF>Traveler: </color>But practically speaking, the chances of it happening are next to nothing. So it's insignificant at the same time.<br><color=#37FFFF>Traveler: </color>If someone in the Palais Mermonia was assigned a task like that, it'd be up to them to decide how busy they wanna get. Chances are, they'd probably just sit back and do nothing.<br><color=#37FFFF>Paimon: </color>But... What if Paimon really does forget how to fly one day? What's gonna happen when Paimon falls to the ground?<br><color=#37FFFF>Traveler: </color>I'll be here to catch you, no matter what. Because you're not \"essential but insignificant\" — you're the best travel companion ever!",
                 "Tips": [
                     "Unlock the Statue of the Seven (Hydro) at the Palais Mermonia in Fontaine"
                 ]

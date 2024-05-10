@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Шёпот воды",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов пузырями, наносящих <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#80C0FF;'>Гидро урон по площади</color>, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию воды, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>.",
+                        "Name": "Normal Attack: Whisper of Water",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 water splash attacks that deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Barbara plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.84%",
                                     "40.678%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "35.52%",
                                     "38.184%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "41.04%",
                                     "44.118%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "55.2%",
                                     "59.34%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "166.24%",
                                     "178.708%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,54 +184,54 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Да начнётся шоу♪",
-                        "Desc": "Создаёт водяные пузыри в форме музыкальных нот, которые складываются в кольцо и наносят <color style='color:#80C0FF;'>Гидро урон</color> окружающим врагам, а также накладывают на них статус <color style='color:#80C0FF;'>Мокрый</color>.<br><br><color style='color:#FFD780;'>Кольцо мелодии:</color><br> ·  Обычные атаки Барбары восстанавливают всем членам отряда и ближайшим союзникам определённое количество HP, которое зависит от макс. HP Барбары;<br> ·  Заряженная атака восстанавливает в 4 раза больше HP;<br> ·  Регулярно восстанавливает определённое количество HP вашему активному персонажу;<br> ·  При касании с союзниками и врагами накладывает на них статус <color style='color:#80C0FF;'>Мокрый</color>.<br><br><i> Музыка Барбары - это магия, исцеляющая её спутников.</i>",
+                        "Name": "Let the Show Begin♪",
+                        "Desc": "Summons water droplets resembling musical notes that form a Melody Loop, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and applying the <color style='color:#80C0FF;'>Wet</color> status to them.<br><br><color style='color:#FFD780;'>Melody Loop</color><br> · On hit, Barbara's Normal Attacks heal your own party members and nearby teammates for a certain amount of HP, which scales with Barbara's Max HP.<br> · On hit, Barbara's Charged Attack generates 4 times the amount of healing.<br> · Periodically regenerates your own active character's HP.<br> · Applies the <color style='color:#80C0FF;'>Wet</color> status to the character and to opponents who come in contact with them.<br><br><i>Barbara's music is the magic that heals her companions.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Barbara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Лечение/удар",
+                                "Desc": "HP Regeneration Per Hit",
                                 "ParamLevelList": [
-                                    "0.75% макс. HP + 72.2227",
-                                    "0.806% макс. HP + 79.44598",
-                                    "0.863% макс. HP + 87.27119",
-                                    "0.937% макс. HP + 95.69834",
-                                    "0.994% макс. HP + 104.72743",
-                                    "1.05% макс. HP + 114.35847",
-                                    "1.125% макс. HP + 124.59144",
-                                    "1.2% макс. HP + 135.42635",
-                                    "1.275% макс. HP + 146.8632",
-                                    "1.35% макс. HP + 158.90199",
-                                    "1.425% макс. HP + 171.54272",
-                                    "1.5% макс. HP + 184.78539",
-                                    "1.594% макс. HP + 198.63",
-                                    "1.688% макс. HP + 213.07655",
-                                    "1.781% макс. HP + 228.12503"
+                                    "0.75% Max HP+72.2227",
+                                    "0.806% Max HP+79.44598",
+                                    "0.863% Max HP+87.27119",
+                                    "0.937% Max HP+95.69834",
+                                    "0.994% Max HP+104.72743",
+                                    "1.05% Max HP+114.35847",
+                                    "1.125% Max HP+124.59144",
+                                    "1.2% Max HP+135.42635",
+                                    "1.275% Max HP+146.8632",
+                                    "1.35% Max HP+158.90199",
+                                    "1.425% Max HP+171.54272",
+                                    "1.5% Max HP+184.78539",
+                                    "1.594% Max HP+198.63",
+                                    "1.688% Max HP+213.07655",
+                                    "1.781% Max HP+228.12503"
                                 ]
                             },
                             {
-                                "Desc": "Регенерация",
+                                "Desc": "Continuous Regeneration",
                                 "ParamLevelList": [
-                                    "4.0% макс. HP +385.18774",
-                                    "4.3% макс. HP +423.71188",
-                                    "4.6% макс. HP +465.44635",
-                                    "5.0% макс. HP +510.39117",
-                                    "5.3% макс. HP +558.54633",
-                                    "5.6% макс. HP +609.9118",
-                                    "6.0% макс. HP +664.48767",
-                                    "6.4% макс. HP +722.27386",
-                                    "6.8% макс. HP +783.27039",
-                                    "7.2% макс. HP +847.47729",
-                                    "7.6% макс. HP +914.89453",
-                                    "8.0% макс. HP +985.52209",
-                                    "8.5% макс. HP +1059.35999",
-                                    "9.0% макс. HP +1136.4082",
-                                    "9.5% макс. HP +1216.66687"
+                                    "4.0% Max HP+385.18774",
+                                    "4.3% Max HP+423.71188",
+                                    "4.6% Max HP+465.44635",
+                                    "5.0% Max HP+510.39117",
+                                    "5.3% Max HP+558.54633",
+                                    "5.6% Max HP+609.9118",
+                                    "6.0% Max HP+664.48767",
+                                    "6.4% Max HP+722.27386",
+                                    "6.8% Max HP+783.27039",
+                                    "7.2% Max HP+847.47729",
+                                    "7.6% Max HP+914.89453",
+                                    "8.0% Max HP+985.52209",
+                                    "8.5% Max HP+1059.35999",
+                                    "9.0% Max HP+1136.4082",
+                                    "9.5% Max HP+1216.66687"
                                 ]
                             },
                             {
-                                "Desc": "Урон пузырей",
+                                "Desc": "Droplet DMG",
                                 "ParamLevelList": [
                                     "58.4%",
                                     "62.78%",
@@ -251,96 +251,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек.",
-                                    "32.0 сек."
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s",
+                                    "32.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Чудесное сияние♪",
-                        "Desc": "Восстанавливает всем союзникам и членам отряда определённое количество HP, которое зависит от макс. HP Барбары.<br><br><i>Желание Барбары исцелять придаёт ей уверенности в пении и в бою.</i>",
+                        "Name": "Shining Miracle♪",
+                        "Desc": "Heals your own party members and nearby teammates for a large amount of HP that scales with Barbara's Max HP.<br><br><i>Barbara's desire to heal strengthens her will to fight and sing.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Barbara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Лечение",
+                                "Desc": "Regeneration",
                                 "ParamLevelList": [
-                                    "17.6% макс. HP + 1694.28186",
-                                    "18.92% макс. HP + 1863.73364",
-                                    "20.24% макс. HP + 2047.30627",
-                                    "22.0% макс. HP + 2245.0",
-                                    "23.32% макс. HP + 2456.8147",
-                                    "24.64% макс. HP + 2682.75024",
-                                    "26.4% макс. HP + 2922.80688",
-                                    "28.16% макс. HP + 3176.98462",
-                                    "29.92% макс. HP + 3445.2832",
-                                    "31.68% макс. HP + 3727.70264",
-                                    "33.44% макс. HP + 4024.24316",
-                                    "35.2% макс. HP + 4334.90479",
-                                    "37.4% макс. HP + 4659.68701",
-                                    "39.6% макс. HP + 4998.59082",
-                                    "41.8% макс. HP + 5351.61523"
+                                    "17.6% Max HP+1694.28186",
+                                    "18.92% Max HP+1863.73364",
+                                    "20.24% Max HP+2047.30627",
+                                    "22.0% Max HP+2245.0",
+                                    "23.32% Max HP+2456.8147",
+                                    "24.64% Max HP+2682.75024",
+                                    "26.4% Max HP+2922.80688",
+                                    "28.16% Max HP+3176.98462",
+                                    "29.92% Max HP+3445.2832",
+                                    "31.68% Max HP+3727.70264",
+                                    "33.44% Max HP+4024.24316",
+                                    "35.2% Max HP+4334.90479",
+                                    "37.4% Max HP+4659.68701",
+                                    "39.6% Max HP+4998.59082",
+                                    "41.8% Max HP+5351.61523"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Урожайный сезон",
-                        "Desc": "Уменьшает потребление выносливости персонажей в Кольце мелодии навыка <color style='color:#FFD780;'>Да начнётся шоу♪</color> на 12%.",
+                        "Name": "Glorious Season",
+                        "Desc": "The Stamina Consumption of characters within <color style='color:#FFD780;'>Let the Show Begin♪</color>'s Melody Loop is reduced by 12%.",
                         "Icon": "UI_Talent_S_Barbara_05"
                     },
                     {
-                        "Name": "На бис",
-                        "Desc": "Подобранные вашими персонажами элементальные сферы и частицы увеличивают длительность Кольца мелодии навыка <color style='color:#FFD780;'>Да начнётся шоу♪</color> на 1 сек.<br>Нельзя увеличить больше чем на 5 сек.",
+                        "Name": "Encore",
+                        "Desc": "When your active character gains an Elemental Orb/Particle, the duration of the Melody Loop of <color style='color:#FFD780;'>Let the Show Begin♪</color> is extended by 1s.<br>The maximum extension is 5s.",
                         "Icon": "UI_Talent_S_Barbara_06"
                     },
                     {
-                        "Name": "Со всей душой♪",
-                        "Desc": "При приготовлении идеального блюда с восстанавливающими свойствами имеет 12% шанс получить дополнительное блюдо.",
+                        "Name": "With My Whole Heart♪",
+                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Баллада счастья",
-                        "Desc": "Барбара каждые 10 сек. восстанавливает 1 ед. энергии.",
+                        "Name": "Gleeful Songs",
+                        "Desc": "Barbara regenerates 1 Energy every 10s.",
                         "Icon": "UI_Talent_S_Barbara_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Прилив сил",
-                        "Desc": "Уменьшает время отката навыка <color style='color:#FFD780;'>Да начнётся шоу♪</color> на 15%;<br>Пока навык активен, ваш текущий персонаж получает 15% <color style='color:#80C0FF;'>бонус Гидро урона</color>.",
+                        "Name": "Vitality Burst",
+                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Let the Show Begin♪</color> by 15%.<br>During the ability's duration, your active character gains a 15% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Barbara_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Утренняя звезда",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Чудесное сияние♪</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Star of Tomorrow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Shining Miracle♪</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Barbara_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Магия усердия",
-                        "Desc": "При каждом попадании заряженной атакой Барбара восстанавливает 1 единицу энергии.<br>Не более 5 ед. энергии за раз.",
+                        "Name": "Attentiveness Be My Power",
+                        "Desc": "Every opponent Barbara hits with her Charged Attack regenerates 1 Energy for her.<br>A maximum of 5 energy can be regenerated in this manner with any one Charged Attack.",
                         "Icon": "UI_Talent_S_Barbara_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Воля к жизни",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Да начнётся шоу♪</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Purest Companionship",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Let the Show Begin♪</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Barbara_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "В твою честь",
-                        "Desc": "Когда член отряда Барбары погибает, и она не находится на поле боя:<br>Автоматически воскрешает павшего персонажа вашего отряда;<br>Восстанавливает его HP до 100%.<br>Может возникнуть раз в 15 мин.",
+                        "Name": "Dedicating Everything to You",
+                        "Desc": "When Barbara is in the party but not on the field, and one of your own party members falls:<br> · Automatically revives the fallen character.<br> · Fully restores the revived character's HP to 100%.<br>This effect can only occur once every 15 mins.",
                         "Icon": "UI_Talent_S_Barbara_04"
                     }
                 ]

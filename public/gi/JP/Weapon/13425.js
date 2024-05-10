@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "治療を受けた時、元素エネルギーを <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color> ポイント回復する。この効果は10秒毎に1回のみ発動可能。キャラクターが待機中でも発動できる。"
+                    " "
                 ]
             }
         }

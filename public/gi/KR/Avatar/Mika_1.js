@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 페보니우스 창술 · 화살촉",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>석궁과 창술을 결합해서 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Spear of Favonius - Arrow's Passage",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes using his crossbow and spear.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.263%",
                                     "46.785%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.502%",
                                     "44.88%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.503%",
                                     "58.94%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "27.615%+27.615%",
                                     "29.862%+29.862%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "70.874%",
                                     "76.643%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.746%",
                                     "121.923%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "별서리 소용돌이",
-                        "Desc": "석궁으로 적을 공격하고 근처에 있는 파티 내 모든 캐릭터에게 영혼의 바람 상태를 부여한다. 해당 상태의 캐릭터가 필드 위에 있을 시 공격 속도가 증가한다.<br>짧은 터치 또는 홀드에 따라 각기 다른 효과가 발생한다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>적을 관통하는 서리흐름 화살을 빠른 속도로 발사해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 모드로 진입한 다음 조준한 1명의 적에게 얼음별 비콘을 발사해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다. 얼음별 비콘이 대상에게 명중하면 상승 후 공중에서 폭발하여 주변에 있는 최대 3명의 다른 적에게 얼음별 파편을 발사하고 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>서리 내린 하늘 아래 별빛이 반짝인다</i>",
+                        "Name": "Starfrost Swirl",
+                        "Desc": "Mika uses his crossbow to attack, granting all nearby characters in your party Soulwind. When characters in the Soulwind state are on the field, their ATK SPD will be increased.<br>Will take effect in different ways if Tapped or Held.<br><br><color style='color:#FFD780;'>Tap</color><br>Fires a Flowfrost Arrow that can pierce through opponents, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to enemies it comes into contact with.<br><br><color style='color:#FFD780;'>Hold</color><br>Goes into Aiming Mode, locking on to an opponent and firing a Rimestar Flare at them, dealing <color style='color:#99FFFF;'>Cryo DMG</color>. When the Rimestar Flare hits, it will rise before exploding, launching Rimestar Shards into a maximum of 3 other opponents, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>Stars burst 'neath the frosted skies.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Mika_01",
                         "ParamDesc": [
                             {
-                                "Desc": "서리흐름 화살 피해",
+                                "Desc": "Flowfrost Arrow DMG",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "얼음별 비콘 피해",
+                                "Desc": "Rimestar Flare DMG",
                                 "ParamLevelList": [
                                     "84.0%",
                                     "90.3%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "얼음별 파편 피해",
+                                "Desc": "Rimestar Shard DMG",
                                 "ParamLevelList": [
                                     "25.2%",
                                     "27.09%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "공격 속도 증가",
+                                "Desc": "ATK SPD Bonus",
                                 "ParamLevelList": [
                                     "13.0%",
                                     "14.0%",
@@ -291,156 +291,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "영혼의 바람 지속 시간",
+                                "Desc": "Soulwind Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "푸른 깃털의 기도",
-                        "Desc": "기사단의 기도로부터 동료들이 앞으로 나아갈 용기를 끌어낸 뒤, 근처에 있는 파티 내 모든 캐릭터의 HP를 회복하고 매의 깃털 상태를 부여한다. HP 회복량은 미카의 HP 최대치에 따라 결정된다.<br><br><color style='color:#FFD780;'>매의 깃털</color><br>매의 깃털 상태인 필드 위 캐릭터의 일반 공격이 적에게 명중 시, 미카가 해당 캐릭터의 HP를 회복한다. HP 회복량은 미카의 HP 최대치에 따라 결정된다.<br>해당 상태의 캐릭터는 짧은 시간 내에 해당 방식으로 HP를 최대 1번 회복할 수 있다.<br><br><i>「역경 속에서는 희망을 잃지 말고, 순조로울 때는 경계를 늦추지 말자…. 그 순백의 깃털이 결국에는 길 잃은 나그네를 인도할 것이기에」</i>",
+                        "Name": "Skyfeather Song",
+                        "Desc": "Derives the ability to spur his teammates on from the recited prayers of the knightly order, regenerating HP for all nearby party members. This healing is based on Mika's Max HP and will grant them the Eagleplume state.<br><br><color style='color:#FFD780;'>Eagleplume</color><br>When the Normal Attacks of active characters affected by Eagleplume hit an opponent, Mika will help them regenerate HP based on his Max HP.<br>Characters affected by this state can only regenerate HP in this way once per short interval of time.<br><br><i>\"Carry hope when in dire straits, and keep vigil when all is well... For that pure white plume shall at last guide the lost wayfarers.\"</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Mika_01",
                         "ParamDesc": [
                             {
-                                "Desc": "발동 시 치유량",
+                                "Desc": "Cast Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 12.168%+1172.03552",
-                                    "HP 최대치의 13.081%+1289.25537",
-                                    "HP 최대치의 13.993%+1416.24353",
-                                    "HP 최대치의 15.21%+1553.0",
-                                    "HP 최대치의 16.123%+1699.52478",
-                                    "HP 최대치의 17.035%+1855.81787",
-                                    "HP 최대치의 18.252%+2021.87939",
-                                    "HP 최대치의 19.469%+2197.70923",
-                                    "HP 최대치의 20.686%+2383.30713",
-                                    "HP 최대치의 21.902%+2578.67358",
-                                    "HP 최대치의 23.119%+2783.80835",
-                                    "HP 최대치의 24.336%+2998.71143",
-                                    "HP 최대치의 25.857%+3223.38281",
-                                    "HP 최대치의 27.378%+3457.82251",
-                                    "HP 최대치의 28.899%+3702.03052"
+                                    "12.168% Max HP+1172.03552",
+                                    "13.081% Max HP+1289.25537",
+                                    "13.993% Max HP+1416.24353",
+                                    "15.21% Max HP+1553.0",
+                                    "16.123% Max HP+1699.52478",
+                                    "17.035% Max HP+1855.81787",
+                                    "18.252% Max HP+2021.87939",
+                                    "19.469% Max HP+2197.70923",
+                                    "20.686% Max HP+2383.30713",
+                                    "21.902% Max HP+2578.67358",
+                                    "23.119% Max HP+2783.80835",
+                                    "24.336% Max HP+2998.71143",
+                                    "25.857% Max HP+3223.38281",
+                                    "27.378% Max HP+3457.82251",
+                                    "28.899% Max HP+3702.03052"
                                 ]
                             },
                             {
-                                "Desc": "매의 깃털 치유량",
+                                "Desc": "Eagleplume Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 2.432%+233.95428",
-                                    "HP 최대치의 2.614%+257.35297",
-                                    "HP 최대치의 2.797%+282.70154",
-                                    "HP 최대치의 3.04%+310.0",
-                                    "HP 최대치의 3.222%+339.24835",
-                                    "HP 최대치의 3.405%+370.44659",
-                                    "HP 최대치의 3.648%+403.59473",
-                                    "HP 최대치의 3.891%+438.69275",
-                                    "HP 최대치의 4.134%+475.74066",
-                                    "HP 최대치의 4.378%+514.73846",
-                                    "HP 최대치의 4.621%+555.68616",
-                                    "HP 최대치의 4.864%+598.58374",
-                                    "HP 최대치의 5.168%+643.43121",
-                                    "HP 최대치의 5.472%+690.22858",
-                                    "HP 최대치의 5.776%+738.97583"
+                                    "2.432% Max HP+233.95428",
+                                    "2.614% Max HP+257.35297",
+                                    "2.797% Max HP+282.70154",
+                                    "3.04% Max HP+310.0",
+                                    "3.222% Max HP+339.24835",
+                                    "3.405% Max HP+370.44659",
+                                    "3.648% Max HP+403.59473",
+                                    "3.891% Max HP+438.69275",
+                                    "4.134% Max HP+475.74066",
+                                    "4.378% Max HP+514.73846",
+                                    "4.621% Max HP+555.68616",
+                                    "4.864% Max HP+598.58374",
+                                    "5.168% Max HP+643.43121",
+                                    "5.472% Max HP+690.22858",
+                                    "5.776% Max HP+738.97583"
                                 ]
                             },
                             {
-                                "Desc": "매의 깃털 치유 간격",
+                                "Desc": "Eagleplume Healing Interval",
                                 "ParamLevelList": [
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초"
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "매의 깃털 지속 시간",
+                                "Desc": "Eagleplume Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "견제 사격",
-                        "Desc": "<color style='color:#FFD780;'>별서리 소용돌이</color>의 영혼의 바람 상태는 아래 상황에서 필드 위 캐릭터의 물리 피해가 10% 증가하는 탐지 효과를 획득한다:<br> · 서리흐름 화살에 명중한 적이 1명을 초과할 경우, 추가로 명중한 적 1명당 탐지 효과 1스택을 생성한다.<br> · 얼음별 파편이 적에게 명중 시 탐지 효과를 1스택 생성한다. 해당 효과는 얼음별 파편당 1회만 발동한다.<br><br>영혼의 바람 상태의 탐지 효과는 최대 3스택 중첩되며, 지속 시간 동안 별서리 소용돌이를 중복 발동하면 기존 영혼의 바람 상태와 탐지 효과는 사라진다",
+                        "Name": "Suppressive Barrage",
+                        "Desc": "Per the following circumstances, the Soulwind state caused by <color style='color:#FFD780;'>Starfrost Swirl</color> will grant characters the Detector effect, increasing their Physical DMG by 10% when they are on the field.<br> · If the Flowfrost Arrow hits more than one opponent, each additional opponent hit will generate 1 Detector stack.<br> · When a Rimestar Shard hits an opponent, it will generate 1 Detector stack. Each Rimestar Shard can trigger the effect 1 time.<br><br>The Soulwind state can have a maximum of 3 Detector stacks, and if Starfrost Swirl is cast again during this duration, the pre-existing Soulwind state and all its Detector stacks will be cleared.",
                         "Icon": "UI_Talent_S_Mika_05"
                     },
                     {
-                        "Name": "지형 측량",
-                        "Desc": "동시에 <color style='color:#FFD780;'>푸른 깃털의 기도</color>의 매의 깃털 상태와 <color style='color:#FFD780;'>별서리 소용돌이</color>의 영혼의 바람 상태 중인 필드 위 캐릭터의 공격으로 치명타 발생 시, 고유 특성 「견제 사격」의 탐지 효과를 1스택 생성한다. 1번의 영혼의 바람 상태 지속 시간 내에, 해당 방식으로 탐지 효과를 최대 1스택 생성한다.<br>또한 영혼의 바람 상태의 탐지 효과 최대 중첩수가 1스택 증가한다.<br>고유 특성 「견제 사격」을 해금해야 한다",
+                        "Name": "Topographical Mapping",
+                        "Desc": "When an active character affected by both <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume and <color style='color:#FFD780;'>Starfrost Swirl</color>'s Soulwind at once scores a CRIT Hit with their attacks, Soulwind will grant them 1 stack of Detector from Suppressive Barrage. During a single instance of Soulwind, 1 Detector stack can be gained in this manner.<br>Additionally, the maximum number of stacks that can be gained through Soulwind alone is increased by 1.<br>Requires Suppressive Barrage to be unlocked first.",
                         "Icon": "UI_Talent_S_Mika_06"
                     },
                     {
-                        "Name": "경계 확정",
-                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>몬드 지역 특산물</color> 위치가 나타난다",
+                        "Name": "Demarcation",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Mondstadt</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Local_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "마주친 인연",
-                        "Desc": "<color style='color:#FFD780;'>별서리 소용돌이</color>로 생성된 영혼의 바람 상태가 <color style='color:#FFD780;'>푸른 깃털의 기도</color>로 부여된 매의 깃털 상태의 HP 회복 간격을 감소시킨다. 감소 비율은 영혼의 바람 상태가 제공하는 공격 속도 증가 비율과 동일하다",
+                        "Name": "Factor Confluence",
+                        "Desc": "The Soulwind state of <color style='color:#FFD780;'>Starfrost Swirl</color> can decrease the healing interval between instances caused by <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume state. This decrease percentage is equal to the ATK SPD increase provided by Soulwind.",
                         "Icon": "UI_Talent_S_Mika_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "여행길 동반",
-                        "Desc": "<color style='color:#FFD780;'>별서리 소용돌이</color>의 서리흐름 화살이 처음으로 적에게 명중하거나 얼음별 비콘이 적에게 명중 시, 고유 특성 「견제 사격」의 탐지 효과를 1스택 생성한다.<br>고유 특성 「견제 사격」을 해금해야 한다",
+                        "Name": "Companion's Ingress",
+                        "Desc": "When <color style='color:#FFD780;'>Starfrost Swirl</color>'s Flowfrost Arrow first hits an opponent, or its Rimestar Flare hits an opponent, 1 Detector stack from Passive Talent \"Suppressive Barrage\" will be generated.<br>You must have unlocked the Passive Talent \"Suppressive Barrage\" first.",
                         "Icon": "UI_Talent_S_Mika_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "유격 노하우",
-                        "Desc": "<color style='color:#FFD780;'>푸른 깃털의 기도</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Reconnaissance Experience",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Skyfeather Song</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mika_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "맑은 서리 축복",
-                        "Desc": "미카 자신의 <color style='color:#FFD780;'>푸른 깃털의 기도</color>의 매의 깃털 상태로 파티 내 캐릭터를 치유 시, 미카가 원소 에너지를 3pt 회복한다. 푸른 깃털의 기도를 1번 발동해서 생성한 매의 깃털 상태는 원소 에너지를 최대 5회 회복할 수 있다",
+                        "Name": "Sunfrost Encomium",
+                        "Desc": "When Mika's own <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume state heals party members, this will restore 3 Energy to Mika. This form of Energy restoration can occur 5 times during the Eagleplume state created by 1 use of Skyfeather Song.",
                         "Icon": "UI_Talent_S_Mika_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "신호 화살",
-                        "Desc": "<color style='color:#FFD780;'>별서리 소용돌이</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Signal Arrow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starfrost Swirl</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mika_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "동반 도우미",
-                        "Desc": "<color style='color:#FFD780;'>별서리 소용돌이</color>의 영혼의 바람 상태에서 탐지 효과 최대 중첩수가 1스택 증가한다. 고유 특성 「견제 사격」을 해금해야 한다.<br>또한 영혼의 바람 상태인 필드 위 캐릭터 물리 피해의 치명타 피해가 60% 증가한다",
+                        "Name": "Companion's Counsel",
+                        "Desc": "The maximum number of Detector stacks that <color style='color:#FFD780;'>Starfrost Swirl</color>'s Soulwind can gain is increased by 1. You need to have unlocked the Passive Talent \"Suppressive Barrage\" first.<br>Additionally, active characters affected by Soulwind will deal 60% more Physical CRIT DMG.",
                         "Icon": "UI_Talent_S_Mika_04"
                     }
                 ]

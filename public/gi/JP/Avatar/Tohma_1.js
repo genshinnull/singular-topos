@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 瞬破槍勢",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Swiftshatter Spear",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.393%",
                                     "48.007%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "43.628%",
                                     "47.179%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "26.789%×2",
                                     "28.969%×2",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "67.355%",
                                     "72.838%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.746%",
                                     "121.923%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "烈炎侍立",
-                        "Desc": "地に刺した槍を支点とし、烈炎の力を注いで素早く蹴りを繰り出す。<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与え、身を守る烈炎侍立シールドを召喚する。スキル発動の瞬間、トーマ自身に<color style='color:#FF9999;'>炎元素付着</color>を与える。<br>シールドのダメージ吸収量はトーマのHP上限によって決まる。<br>烈炎侍立シールドは以下の特性を持つ。<br> · <color style='color:#FF9999;'>炎元素ダメージ</color>に対して250%の吸収効果がある。<br> · シールドの残りダメージ吸収量は、新しく烈炎侍立シールドを獲得した時に重ね掛けされ、継続時間が更新される。<br><br>シールドのダメージ吸収量は、トーマのHP上限の一定割合を超えることはできない。<br><br><i>異郷からの訪問者である彼が生粋の稲妻槍術を習得するには、情熱の炎を灯す必要がある。そして、トーマの功績は「最速の習得」と「槍術の豪傑」に留まらなかった。「守護」を信念に掲げる彼は、防御の技術と甲胄の特性を自身の槍術に上手く取り入れたのだ。</i>",
+                        "Name": "Blazing Blessing",
+                        "Desc": "Thoma vaults forward with his polearm and delivers a flame-filled flying kick that deals <color style='color:#FF9999;'>AoE Pyro DMG</color>, while also summoning a defensive Blazing Barrier. At the moment of casting, Thoma's Elemental Skill applies <color style='color:#FF9999;'>Pyro</color> to himself.<br>The DMG Absorption of the Blazing Barrier scales off Thoma's Max HP.<br>The Blazing Barrier has the following traits:<br> · Absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.<br> · When a new Blazing Barrier is obtained, the remaining DMG Absorption of an existing Blazing Barrier will stack and its duration will be refreshed.<br><br>The maximum DMG Absorption of the Blazing Barrier will not exceed a certain percentage of Thoma's Max HP.<br><br><i>As a guest from afar, only the most burning passion would allow one to master the pure and precise spear arts of Inazuma. Thoma's mastery, indeed, is not limited to being the \"swiftest-studying student\" or \"a master of the spear,\" but he has imbued his will to protect others and fend off foes into his art as well.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Tohma_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "146.4%",
                                     "157.38%",
@@ -211,96 +211,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "シールド吸収量",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "7.2%HP上限+693.33484",
-                                    "7.74%HP上限+762.67798",
-                                    "8.28%HP上限+837.79968",
-                                    "9.0%HP上限+918.7",
-                                    "9.54%HP上限+1005.37891",
-                                    "10.08%HP上限+1097.83643",
-                                    "10.8%HP上限+1196.07251",
-                                    "11.52%HP上限+1300.08716",
-                                    "12.24%HP上限+1409.88049",
-                                    "12.96%HP上限+1525.45227",
-                                    "13.68%HP上限+1646.80273",
-                                    "14.4%HP上限+1773.93188",
-                                    "15.3%HP上限+1906.83948",
-                                    "16.2%HP上限+2045.52576",
-                                    "17.1%HP上限+2189.99048"
+                                    "7.2% Max HP+693.33484",
+                                    "7.74% Max HP+762.67798",
+                                    "8.28% Max HP+837.79968",
+                                    "9.0% Max HP+918.7",
+                                    "9.54% Max HP+1005.37891",
+                                    "10.08% Max HP+1097.83643",
+                                    "10.8% Max HP+1196.07251",
+                                    "11.52% Max HP+1300.08716",
+                                    "12.24% Max HP+1409.88049",
+                                    "12.96% Max HP+1525.45227",
+                                    "13.68% Max HP+1646.80273",
+                                    "14.4% Max HP+1773.93188",
+                                    "15.3% Max HP+1906.83948",
+                                    "16.2% Max HP+2045.52576",
+                                    "17.1% Max HP+2189.99048"
                                 ]
                             },
                             {
-                                "Desc": "シールド継続時間",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "シールド吸収量上限",
+                                "Desc": "Max Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "19.6%HP上限+1887.41992",
-                                    "21.07%HP上限+2076.18823",
-                                    "22.54%HP上限+2280.68701",
-                                    "24.5%HP上限+2500.91675",
-                                    "25.97%HP上限+2736.87695",
-                                    "27.44%HP上限+2988.56787",
-                                    "29.4%HP上限+3255.98975",
-                                    "31.36%HP上限+3539.14209",
-                                    "33.32%HP上限+3838.0249",
-                                    "35.28%HP上限+4152.63867",
-                                    "37.24%HP上限+4482.98291",
-                                    "39.2%HP上限+4829.05811",
-                                    "41.65%HP上限+5190.86426",
-                                    "44.1%HP上限+5568.40039",
-                                    "46.55%HP上限+5961.66748"
+                                    "19.6% Max HP+1887.41992",
+                                    "21.07% Max HP+2076.18823",
+                                    "22.54% Max HP+2280.68701",
+                                    "24.5% Max HP+2500.91675",
+                                    "25.97% Max HP+2736.87695",
+                                    "27.44% Max HP+2988.56787",
+                                    "29.4% Max HP+3255.98975",
+                                    "31.36% Max HP+3539.14209",
+                                    "33.32% Max HP+3838.0249",
+                                    "35.28% Max HP+4152.63867",
+                                    "37.24% Max HP+4482.98291",
+                                    "39.2% Max HP+4829.05811",
+                                    "41.65% Max HP+5190.86426",
+                                    "44.1% Max HP+5568.40039",
+                                    "46.55% Max HP+5961.66748"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "真紅熾炎の大鎧",
-                        "Desc": "長槍を回し、熾烈なる炎で周囲の敵を叩き斬る。<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与え、熾炎の大鎧を創造する。<br><br><color style='color:#FFD780;'>熾炎の大鎧</color><br>熾炎の大鎧効果にあるフィールド上キャラクターが通常攻撃を行う時、熾炎崩滅を発動し、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与え、身を守る烈炎侍立シールドを生成する。<br>熾炎崩滅は1秒毎に1回のみ発動可能。<br><br>生成したシールドはダメージ吸収量以外、元素スキル「烈炎侍立」のシールドと同じ特性を持つ。<br> · <color style='color:#FF9999;'>炎元素ダメージ</color>に対して250%の吸収効果がある。<br> · シールドの残りダメージ吸収量は、新しく烈炎侍立シールドを獲得した時に重ね掛けされ、継続時間が更新される。<br><br>シールドのダメージ吸収量は、トーマのHP上限の一定割合を超えることはできない。<br><br>トーマが戦闘不能になった時、熾炎の大鎧の効果がクリアされる。<br><br><i>「オレはあの時の約束を決して忘れない。この烈炎は決して消えない、そしてオレの大切な人を守り抜く。」</i>",
+                        "Name": "Crimson Ooyoroi",
+                        "Desc": "Thoma spins his polearm, slicing at his foes with roaring flames that deal <color style='color:#FF9999;'>AoE Pyro DMG</color> and weave themselves into a Scorching Ooyoroi.<br><br><color style='color:#FFD780;'>Scorching Ooyoroi</color><br>While Scorching Ooyoroi is in effect, the active character's Normal Attacks will trigger Fiery Collapse, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> and summoning a Blazing Barrier.<br>Fiery Collapse can be triggered once every 1s.<br><br>Except for the amount of DMG they can absorb, the Blazing Barriers created in this way are identical to those created by Thoma's Elemental Skill, Blazing Blessing:<br> · Absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.<br> · When a new Blazing Barrier is obtained, the remaining DMG Absorption of an existing Blazing Barrier will stack and its duration will be refreshed.<br><br>The maximum DMG Absorption of the Blazing Barrier will not exceed a certain percentage of Thoma's Max HP.<br><br>If Thoma falls, the effects of Scorching Ooyoroi will be cleared.<br><br><i>\"I will not forget my initial promise. Let this burning flame protect those I cherish, and may it never be extinguished.\"</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Tohma_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "熾炎崩滅ダメージ",
+                                "Desc": "Fiery Collapse DMG",
                                 "ParamLevelList": [
                                     "58.0%",
                                     "62.35%",
@@ -340,87 +340,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "シールド吸収量",
+                                "Desc": "Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "1.144%HP上限+110.03398",
-                                    "1.23%HP上限+121.03891",
-                                    "1.316%HP上限+132.96092",
-                                    "1.43%HP上限+145.8",
-                                    "1.516%HP上限+159.55617",
-                                    "1.602%HP上限+174.2294",
-                                    "1.716%HP上限+189.81972",
-                                    "1.83%HP上限+206.3271",
-                                    "1.945%HP上限+223.75157",
-                                    "2.059%HP上限+242.09312",
-                                    "2.174%HP上限+261.35175",
-                                    "2.288%HP上限+281.52744",
-                                    "2.431%HP上限+302.62021",
-                                    "2.574%HP上限+324.63007",
-                                    "2.717%HP上限+347.55701"
+                                    "1.144% Max HP+110.03398",
+                                    "1.23% Max HP+121.03891",
+                                    "1.316% Max HP+132.96092",
+                                    "1.43% Max HP+145.8",
+                                    "1.516% Max HP+159.55617",
+                                    "1.602% Max HP+174.2294",
+                                    "1.716% Max HP+189.81972",
+                                    "1.83% Max HP+206.3271",
+                                    "1.945% Max HP+223.75157",
+                                    "2.059% Max HP+242.09312",
+                                    "2.174% Max HP+261.35175",
+                                    "2.288% Max HP+281.52744",
+                                    "2.431% Max HP+302.62021",
+                                    "2.574% Max HP+324.63007",
+                                    "2.717% Max HP+347.55701"
                                 ]
                             },
                             {
-                                "Desc": "シールド継続時間",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "熾炎の大鎧継続時間",
+                                "Desc": "Scorching Ooyoroi Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "重装甲胄",
-                        "Desc": "フィールド上キャラクターが<color style='color:#FFD780;'>烈炎侍立シールド</color>を獲得または更新した時、シールド強化+5%、継続時間6秒。<br>この効果は0.3秒毎に1回のみ発動可能、最大5重まで。",
+                        "Name": "Imbricated Armor",
+                        "Desc": "When your current active character obtains or refreshes a <color style='color:#FFD780;'>Blazing Barrier</color>, this character's Shield Strength will increase by 5% for 6s.<br>This effect can be triggered once every 0.3s seconds. Max 5 stacks.",
                         "Icon": "UI_Talent_S_Tohma_05"
                     },
                     {
-                        "Name": "進撃の烈炎",
-                        "Desc": "<color style='color:#FFD780;'>真紅熾炎の大鎧</color>の熾炎崩滅によるダメージがトーマのHP上限2.2%分アップする。",
+                        "Name": "Flaming Assault",
+                        "Desc": "DMG dealt by <color style='color:#FFD780;'>Crimson Ooyoroi</color>'s Fiery Collapse is increased by 2.2% of Thoma's Max HP.",
                         "Icon": "UI_Talent_S_Tohma_06"
                     },
                     {
-                        "Name": "懸鯛狩り",
-                        "Desc": "旅人が稲妻地域で<color style='color:#FFD780;'>釣り</color>に成功した時、トーマの協力によって20%の確率で魚を2倍獲得する。",
+                        "Name": "Snap and Swing",
+                        "Desc": "When you <color style='color:#FFD780;'>fish</color> successfully in Inazuma, Thoma's help grants a 20% chance of scoring a double catch.",
                         "Icon": "UI_Talent_S_Tohma_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "同袍の義理",
-                        "Desc": "トーマ自身の<color style='color:#FFD780;'>烈炎侍立シールド</color>に守られたキャラクター（トーマ自身を除く）が攻撃を受けた時、トーマ自身の<color style='color:#FFD780;'>烈炎侍立</color>のクールタイム-3秒、<color style='color:#FFD780;'>真紅熾炎の大鎧</color>のクールタイム-3秒。<br>この効果は20秒毎に1回のみ発動可能。",
+                        "Name": "A Comrade's Duty",
+                        "Desc": "When a character protected by Thoma's own <color style='color:#FFD780;'>Blazing Barrier</color> (Thoma excluded) is attacked, Thoma's own <color style='color:#FFD780;'>Blazing Blessing</color> CD is decreased by 3s, while his own <color style='color:#FFD780;'>Crimson Ooyoroi</color>'s CD is decreased by 3s.<br>This effect can be triggered once every 20s.",
                         "Icon": "UI_Talent_S_Tohma_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "官吏の才知",
-                        "Desc": "<color style='color:#FFD780;'>真紅熾炎の大鎧</color>の継続時間+3秒。",
+                        "Name": "A Subordinate's Skills",
+                        "Desc": "<color style='color:#FFD780;'>Crimson Ooyoroi</color>'s duration is increased by 3s.",
                         "Icon": "UI_Talent_S_Tohma_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "揺るがぬ用心",
-                        "Desc": "<color style='color:#FFD780;'>烈炎侍立</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Fortified Resolve",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Blazing Blessing</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Tohma_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "家臣の方策",
-                        "Desc": "<color style='color:#FFD780;'>真紅熾炎の大鎧</color>を発動すると、トーマの元素エネルギーを15ポイント回復する。",
+                        "Name": "Long-Term Planning",
+                        "Desc": "After using <color style='color:#FFD780;'>Crimson Ooyoroi</color>, 15 Energy will be restored to Thoma.",
                         "Icon": "UI_Talent_S_Tohma_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "烈々たる野火",
-                        "Desc": "<color style='color:#FFD780;'>真紅熾炎の大鎧</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Raging Wildfire",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Crimson Ooyoroi</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Tohma_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "燃え立つ誠心",
-                        "Desc": "<color style='color:#FFD780;'>烈炎侍立シールド</color>を獲得または更新した時、チーム全員の通常攻撃、重撃及び落下攻撃ダメージ+15%、継続時間6秒。",
+                        "Name": "Burning Heart",
+                        "Desc": "When a <color style='color:#FFD780;'>Blazing Barrier</color> is obtained or refreshed, the DMG dealt by all party members' Normal, Charged, and Plunging Attacks is increased by 15% for 6s.",
                         "Icon": "UI_Talent_S_Tohma_04"
                     }
                 ]

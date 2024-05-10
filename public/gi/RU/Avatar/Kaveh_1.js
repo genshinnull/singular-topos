@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Схематическая настройка",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Выполняет до четырёх атак, используя Мехрак.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Комбо-атака, на которую непрерывно тратится выносливость.<br>После комбо-атаки проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Schematic Setup",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Uses Mehrak to perform up to 4 consecutive attacks.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "76.186%",
                                     "82.387%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "69.639%",
                                     "75.307%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "84.261%",
                                     "91.119%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "102.688%",
                                     "111.047%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "53.148%",
                                     "57.474%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Финальный урон заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "96.148%",
                                     "103.974%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек.",
-                                    "40.0 ед/сек."
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Творческое мастерство",
-                        "Desc": "Использует способность картографирования Мехрака для атаки, проводя круговое сканирование и нанося <color style='color:#99FF88;'>Дендро урон по площади</color>. Также сканирует все Дендро ядра в области действия и заставляет их мгновенно взорваться.<br><br><i>Мехрак - модифицированная древняя технология, и может обладать другими функциями, помимо картографирования...</i>",
+                        "Name": "Artistic Ingenuity",
+                        "Desc": "Uses Mehrak's mapping ability for offensive purposes, initiating a radial scan that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>. It will also scan all Dendro Cores in its AoE and cause them to immediately burst.<br><br><i>Mehrak was created through the modification of ancient technology and may have some other functions apart from mapping work...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Kaveh_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Расписной купол",
-                        "Desc": "Полностью высвобождает энергию Мехрака и создаёт сканируемое пространство в форме куба, нанося находящимся в нём противникам <color style='color:#99FF88;'>Дендро урон по площади</color> и заставляя все Дендро ядра в области действия взорваться, а также на некоторое время даёт Кавеху следующие боевые усиления:<br> ·  Увеличивает область поражения обычной атаки, заряженной атаки и атаки в падении Кавеха, а также конвертирует урон атак в <color style='color:#99FF88;'>Дендро урон</color>, который не может быть отменён другими инфузиями.<br> ·  Повышает урон взрыва Дендро ядер, создаваемых персонажами вашего отряда с помощью реакции Бутонизация.<br> ·  Увеличивает сопротивление прерыванию Кавеха.<br>Эти эффекты исчезают, когда Кавех покидает поле боя.<br><br><i>«В здании каждого стиля заключено уникальное мировоззрение его архитектора. Исходя из этого, можно сказать, что здания - застывшие человеческие воспоминания».</i>",
+                        "Name": "Painted Dome",
+                        "Desc": "Completely unleashes Mehrak's energy and creates a cubic scanned space, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color> to all opponents within it, causing all Dendro Cores in its AoE to immediately burst, and granting Kaveh the following enhanced combat abilities for a specific duration:<br> · Increases Kaveh's Normal, Charged, and Plunging Attack AoE, and converts his attack DMG to <color style='color:#99FF88;'>Dendro DMG</color> that cannot be overridden.<br> · All Dendro Cores created by all your own party members through Bloom reactions will deal additional DMG when they burst.<br> · Increases Kaveh's resistance to interruption.<br>These effects will be canceled once Kaveh leaves the field.<br><br><i>\"Every building style includes the architect's unique worldview, and from this angle, one can say that the buildings themselves are coalescences of human memories.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Kaveh_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Бонус урона взрыва Дендро ядер",
+                                "Desc": "Dendro Core Burst DMG Bonus",
                                 "ParamLevelList": [
                                     "27.488%",
                                     "29.55%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Ответственность строителя",
-                        "Desc": "Когда Кавех получает урон от Дендро ядер (включая урон от реакций Цветение и Вегетация), он восстанавливает HP в размере 300% от собственного мастерства стихий. Эффект может возникнуть один раз в 0,5 сек.",
+                        "Name": "An Architect's Undertaking",
+                        "Desc": "When DMG dealt by a Dendro Core (including DMG from Burgeon and Hyperbloom) hits Kaveh, Kaveh will regain HP equal to 300% of his Elemental Mastery. This effect can be triggered once every 0.5s.",
                         "Icon": "UI_Talent_S_Kaveh_05"
                     },
                     {
-                        "Name": "Причуды мастера",
-                        "Desc": "Попадания по врагам обычных атак, заряженных атак или атак в падении Кавеха во время действия <color style='color:#FFD780;'>Расписного купола</color> увеличивают его мастерство стихий на 25 ед. Этот эффект может возникнуть один раз в 0,1 сек. и складывается до 4 раз.<br>Когда Расписной купол заканчивается, эффект исчезает.",
+                        "Name": "A Craftsman's Curious Conceptions",
+                        "Desc": "During <color style='color:#FFD780;'>Painted Dome</color>, after Kaveh's Normal, Charged, or Plunging Attacks hit opponents, his Elemental Mastery will increase by 25. This effect can be triggered once every 0.1s. Max 4 stacks.<br>This effect will be canceled when Painted Dome's effects end.",
                         "Icon": "UI_Talent_S_Kaveh_06"
                     },
                     {
-                        "Name": "Искусство составления сметы",
-                        "Desc": "При создании предметов декора типа «пейзаж», «строения» и «двор» имеет 100% шанс восстановить часть использованных материалов.",
+                        "Name": "The Art of Budgeting",
+                        "Desc": "When Kaveh crafts Landscape, Building, and Courtyard-type Furnishings, he has a 100% chance to refund a portion of the materials used.",
                         "Icon": "UI_Talent_S_Yoimiya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Возвышенные приветствия",
-                        "Desc": "На 3 сек. после активации <color style='color:#FFD780;'>Творческого мастерства</color> <color style='color:#99FF88;'>Дендро сопротивление</color> Кавеха повышается на 50%, а бонус получаемого лечения - на 25%.",
+                        "Name": "Sublime Salutations",
+                        "Desc": "Within 3s after using <color style='color:#FFD780;'>Artistic Ingenuity</color>, Kaveh's <color style='color:#99FF88;'>Dendro RES</color> and Incoming Healing Bonus will be increased by 50% and 25% respectively.",
                         "Icon": "UI_Talent_S_Kaveh_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Изящество королевских путей",
-                        "Desc": "Во время действия <color style='color:#FFD780;'>Расписного купола</color> скорость обычной атаки Кавеха повышается на 15%.",
+                        "Name": "Grace of Royal Roads",
+                        "Desc": "Kaveh's Normal Attack SPD increases by 15% during <color style='color:#FFD780;'>Painted Dome</color>.",
                         "Icon": "UI_Talent_S_Kaveh_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Подношения Дур-Унташ",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Расписной купол</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Profferings of Dur Untash",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Painted Dome</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaveh_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Пиршество Ападаны",
-                        "Desc": "Урон взрыва Дендро ядер, которые создаются вызванной Кавехом реакцией Бутонизация, повышается на 60%.",
+                        "Name": "Feast of Apadana",
+                        "Desc": "Dendro Cores created from Bloom reactions Kaveh triggers will deal 60% more DMG when they burst.",
                         "Icon": "UI_Talent_S_Kaveh_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Сокровища Бон-Ханак",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Творческое мастерство</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Treasures of Bonkhanak",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Artistic Ingenuity</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaveh_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Мечты Пайридаэзы",
-                        "Desc": "Попадания по врагам обычной атакой, заряженной атакой и атакой в падении Кавеха во время действия <color style='color:#FFD780;'>Расписного купола</color> вызывают на позиции противника Свет Пайридаэзы, который наносит <color style='color:#99FF88;'>Дендро урон по площади</color>, равный 61,8% от силы атаки Кавеха, и взрывает все Дендро ядра в области действия. Этот эффект может возникнуть раз в 3 сек.",
+                        "Name": "Pairidaeza's Dreams",
+                        "Desc": "When Kaveh's Normal, Charged, or Plunging Attacks hit opponents during <color style='color:#FFD780;'>Painted Dome</color>, they will unleash Pairidaeza's Light upon the opponent's position, dealing 61.8% of Kaveh's ATK as <color style='color:#99FF88;'>AoE Dendro DMG</color> and causing all Dendro Cores within that AoE to burst. This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Kaveh_04"
                     }
                 ]

@@ -32,14 +32,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Первоклассный стрелок",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается огнём. Полностью заряженная огнём стрела наносит <color style='color:#FF9999;'>Пиро урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
+                        "Name": "Normal Attack: Sharpshooter",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will accumulate on the arrowhead. A fully charged flaming arrow will deal <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -59,7 +59,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -79,7 +79,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "46.44%",
                                     "50.22%",
@@ -99,7 +99,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "47.3%",
                                     "51.15%",
@@ -119,7 +119,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "59.34%",
                                     "64.17%",
@@ -139,7 +139,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -159,7 +159,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Заряженный выстрел",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -179,7 +179,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -199,7 +199,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -221,14 +221,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Барон Зайчик",
-                        "Desc": "На Барона Зайчика всегда можно положиться.<br><br><color style='color:#FFD780;'>Барон Зайчик:</color><br> ·  Непрерывно дразнит врагов, привлекая их огонь на себя;<br> ·  Макс. HP Барона Зайчика зависит от макс. HP Эмбер;<br> ·  Если Барон Зайчик уничтожен, либо его время заканчивается, он взрывается, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Позволяет выбрать направление броска.<br>Чем дольше удерживать кнопку, тем дальше будет бросок.<br><br><i>Барон Зайчик - наследник величественной и весьма запутанной родословной. Насколько запутанной? Эмбер смогла досчитать только до барона Зайчика 893-го, героически пожертвовавшего собой в бою.</i>",
+                        "Name": "Explosive Puppet",
+                        "Desc": "The ever-reliable Baron Bunny takes the stage.<br><br><color style='color:#FFD780;'>Baron Bunny</color><br> · Continuously taunts the enemy, drawing their fire.<br> · Baron Bunny's HP scales with Amber's Max HP.<br> · When destroyed or when its timer expires, Baron Bunny explodes, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjusts the throwing direction of Baron Bunny.<br>The longer the button is held, the further the throw.<br><br><i>Baron Bunny hails from a storied lineage, but Amber has stopped keeping count since Baron Bunny the 893rd.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Ambor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP куклы",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "41.36%",
                                     "44.462%",
@@ -248,7 +248,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон от взрыва",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "123.2%",
                                     "132.44%",
@@ -268,36 +268,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Огненный дождь",
-                        "Desc": "Эмбер выпускает град огненных стрел, который наносит периодический <color style='color:#FF9999;'>Пиро урон по площади</color>.<br><br><i>Говорят, что Эмбер полна горящей страсти, поэтому будьте осторожны, иначе она сожжёт и вас.</i>",
+                        "Name": "Fiery Rain",
+                        "Desc": "Fires off a shower of arrows, dealing continuous <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>Amber's passion truly burns hot.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ambor",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон одной стрелы",
+                                "Desc": "Fiery Rain DMG Per Wave",
                                 "ParamLevelList": [
                                     "28.08%",
                                     "30.186%",
@@ -317,7 +317,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Конечный урон",
+                                "Desc": "Total Fiery Rain DMG",
                                 "ParamLevelList": [
                                     "505.44%",
                                     "543.348%",
@@ -337,47 +337,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек.",
-                                    "2.0 сек."
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s",
+                                    "2.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -401,56 +401,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Сто стрел - все в цель!",
-                        "Desc": "Шанс критического попадания навыка <color style='color:#FFD780;'>Огненный дождь</color> увеличивается на 10%, а его зона поражения - на 30%.",
+                        "Name": "Every Arrow Finds Its Target",
+                        "Desc": "Increases the CRIT Rate of <color style='color:#FFD780;'>Fiery Rain</color> by 10% and widens its AoE by 30%.",
                         "Icon": "UI_Talent_S_Ambor_05"
                     },
                     {
-                        "Name": "Подавляющий огонь",
-                        "Desc": "Прицельные выстрелы по уязвимым местам противника увеличивают силу атаки на 15% на 10 сек.",
+                        "Name": "Precise Shot",
+                        "Desc": "Aimed Shot hits on weak points increase ATK by 15% for 10s.",
                         "Icon": "UI_Talent_S_Ambor_06"
                     },
                     {
-                        "Name": "Чемпион Полётов",
-                        "Desc": "Уменьшает потребление выносливости активного персонажа во время полёта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Gliding Champion",
+                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Двух зайцев...",
-                        "Desc": "Во время <color style='color:#FFD780;'>прицельной стрельбы</color> выпускает по две стрелы за выстрел. Вторая стрела наносит 20% от урона первой стрелы.",
+                        "Name": "One Arrow to Rule Them All",
+                        "Desc": "Fires 2 arrows per <color style='color:#FFD780;'>Aimed Shot</color>. The second arrow deals 20% of the first arrow's DMG.",
                         "Icon": "UI_Talent_S_Ambor_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Зайчик активирован",
-                        "Desc": "Барон Зайчик, свежий и навороченный! Попадание по его ногам полностью заряженным прицельным выстрелом заставляет его моментально взорваться.<br>Такой взрыв наносит дополнительные 200% урона.",
+                        "Name": "Bunny Triggered",
+                        "Desc": "Baron Bunny, new and improved! Hitting Baron Bunny's foot with a fully-charged Aimed Shot manually detonates it.<br>Explosion via manual detonation deals 200% additional DMG.",
                         "Icon": "UI_Talent_S_Ambor_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Оно горит!",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Огненный дождь</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "It Burns!",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fiery Rain</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ambor_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Это не просто кукла",
-                        "Desc": "Уменьшает время отката навыка <color style='color:#FFD780;'>Барон Зайчик</color> на 20%. Также даёт одну дополнительную куклу.",
+                        "Name": "It's Not Just Any Doll...",
+                        "Desc": "Decreases <color style='color:#FFD780;'>Explosive Puppet</color>'s CD by 20%. Adds 1 additional charge.",
                         "Icon": "UI_Talent_S_Ambor_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Взрывная кукла!",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Барон Зайчик</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "It's Baron Bunny!",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Explosive Puppet</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ambor_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Горящие пятки",
-                        "Desc": "Использование навыка <color style='color:#FFD780;'>Огненный дождь</color> увеличивает скорость передвижения всех членов отряда и их атаку на 15% в течение 10 сек.",
+                        "Name": "Wildfire",
+                        "Desc": "<color style='color:#FFD780;'>Fiery Rain</color> increases all party members' Movement SPD by 15% and ATK by 15% for 10s.",
                         "Icon": "UI_Talent_S_Ambor_04"
                     }
                 ]

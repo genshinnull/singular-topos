@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Меч сияющей тропы",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До трёх быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости на два быстрых взмаха мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Sword of the Radiant Path",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "51.217%",
                                     "55.386%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "48.483%",
                                     "52.43%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "72.974%",
                                     "78.913%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "47.73%+52.546%",
                                     "51.615%+56.823%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ночи почтенного сосредоточения",
-                        "Desc": "Создаёт щит, который называется Пологом сновидений, нанося <color style='color:#99FFFF;'>Крио урон по площади</color>.<br>Поглощаемый Пологом сновидений урон зависит от максимального HP Лайлы, при этом он поглощает <color style='color:#99FFFF;'>Крио урон с 250% эффективностью</color>. При активации Полога Лайла получает кратковременный <color style='color:#99FFFF;'>эффект Крио</color>.<br><br><color style='color:#FFD780;'>Ночные звёзды и Метеоры</color><br>Каждые 1,5 сек. во время своего действия Полог сновидений создаёт 1 Ночную звезду, которая прикрепляется к нему. Когда персонаж под защитой Полога сновидений активирует элементальный навык, создаются 2 Ночные звезды. Ночные звёзды таким способом можно создавать один раз каждые 0,3 сек. Одновременно может существовать до 4 Ночных звёзд.<br>Когда на Пологе сновидений 4 Ночные звезды, а поблизости есть враги, звёзды по очереди превращаются в Метеоры, которые самостоятельно находят и поражают врагов, нанося <color style='color:#99FFFF;'>Крио урон</color>.<br>Когда действие Полога сновидений истекает или он разрушается, Ночные звёзды исчезают вместе с ним. Если они уже превратились в Метеоры, которые начали поражать врагов, эти Метеоры просуществуют до окончания своего действия.<br><br>Пока Метеоры не закончат поражать врагов, новые Ночные звёзды не появятся.<br><br><i>«Мы с ней как два мастера, которые никогда не встречались, но сидели на одной подушке и вышивали одни и те же цветы снов».</i>",
+                        "Name": "Nights of Formal Focus",
+                        "Desc": "Puts forth a shield known as the Curtain of Slumber, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br>The Curtain of Slumber's DMG Absorption is based on Layla's Max HP and absorbs <color style='color:#99FFFF;'>Cryo DMG</color> with 250% effectiveness. When the shield is deployed, Layla will have <color style='color:#99FFFF;'>Cryo</color> applied to her briefly.<br><br><color style='color:#FFD780;'>Night Stars and Shooting Stars</color><br>While the Curtain of Slumber is active, it will create 1 Night Star that will be attached to it every 1.5s. When a character protected by this shield uses an Elemental Skill, 2 Night Stars will be created. Night Stars can be created once every 0.3s in this way. A maximum of 4 Night Stars can be accumulated at any one time.<br>Once the Curtain of Slumber has accumulated 4 Night Stars and there are opponents nearby, these Night Stars will transform into homing Shooting Stars that will be fired off in sequence, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to any opponents hit.<br>If the Curtain of Slumber's duration ends or it is destroyed, the Night Stars will disappear. If they are already being fired off as Shooting Stars, these Shooting Stars will last until this wave of shots ends.<br><br>New Night Stars cannot be created until the previous wave of Shooting Stars has been fired completely.<br><br><i>\"She and I are like two master artisans who have never met, yet who sit at the same cushioned seat, embroidering the same dream-flower.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Layla_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "12.8%",
                                     "13.76%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Метеора",
+                                "Desc": "Shooting Star DMG",
                                 "ParamLevelList": [
                                     "14.72%",
                                     "15.824%",
@@ -211,136 +211,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Базовое поглощение щита",
+                                "Desc": "Base Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "10.8% от макс. HP + 1040.00696",
-                                    "11.61% от макс. HP + 1144.02209",
-                                    "12.42% от макс. HP + 1256.7052",
-                                    "13.5% от макс. HP + 1378.05615",
-                                    "14.31% от макс. HP + 1508.07507",
-                                    "15.12% от макс. HP + 1646.76196",
-                                    "16.2% от макс. HP + 1794.1167",
-                                    "17.28% от макс. HP + 1950.1394",
-                                    "18.36% от макс. HP + 2114.83008",
-                                    "19.44% от макс. HP + 2288.18872",
-                                    "20.52% от макс. HP + 2470.21509",
-                                    "21.6% от макс. HP + 2660.90967",
-                                    "22.95% от макс. HP + 2860.27197",
-                                    "24.3% от макс. HP + 3068.30225",
-                                    "25.65% от макс. HP + 3285.0"
+                                    "10.8% Max HP+1040.00696",
+                                    "11.61% Max HP+1144.02209",
+                                    "12.42% Max HP+1256.7052",
+                                    "13.5% Max HP+1378.05615",
+                                    "14.31% Max HP+1508.07507",
+                                    "15.12% Max HP+1646.76196",
+                                    "16.2% Max HP+1794.1167",
+                                    "17.28% Max HP+1950.1394",
+                                    "18.36% Max HP+2114.83008",
+                                    "19.44% Max HP+2288.18872",
+                                    "20.52% Max HP+2470.21509",
+                                    "21.6% Max HP+2660.90967",
+                                    "22.95% Max HP+2860.27197",
+                                    "24.3% Max HP+3068.30225",
+                                    "25.65% Max HP+3285.0"
                                 ]
                             },
                             {
-                                "Desc": "Длительность щита",
+                                "Desc": "Shield Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Сон колыбели звёзд",
-                        "Desc": "Создаёт Небесную сферу снов, которая постоянно выпускает по противникам в области действия Заряды звёздного света, нанося <color style='color:#99FFFF;'>Крио урон</color>.<br>При попадании Заряд звёздного света создаёт 1 Ночную звезду на Пологе сновидений поблизости. Подобным образом каждый Полог сновидений может получать по 1 Ночной звезде каждые 0,5 сек.<br><br><i>«Засыпай, засыпай. Пусть пред твоими спящими глазами на звёздных тропах снов развернутся мириады судеб».</i>",
+                        "Name": "Dream of the Star-Stream Shaker",
+                        "Desc": "Unleashes a Celestial Dreamsphere that constantly fires Starlight Slugs at opponents within its AoE, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When a Starlight Slug hits, it will generate 1 Night Star for nearby Curtains of Slumber. Each Curtain of Slumber can gain 1 Night Star this way every 0.5s.<br><br><i>\"Sleep now, sleep now; and may many destinies be revealed before your slumbering eyes, within your star-paved dreams.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Layla_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Заряда звёздного света",
+                                "Desc": "Starlight Slug DMG",
                                 "ParamLevelList": [
-                                    "4.649% макс. HP",
-                                    "4.997% макс. HP",
-                                    "5.346% макс. HP",
-                                    "5.811% макс. HP",
-                                    "6.16% макс. HP",
-                                    "6.508% макс. HP",
-                                    "6.973% макс. HP",
-                                    "7.438% макс. HP",
-                                    "7.903% макс. HP",
-                                    "8.368% макс. HP",
-                                    "8.833% макс. HP",
-                                    "9.298% макс. HP",
-                                    "9.879% макс. HP",
-                                    "10.46% макс. HP",
-                                    "11.041% макс. HP"
+                                    "4.649% Max HP",
+                                    "4.997% Max HP",
+                                    "5.346% Max HP",
+                                    "5.811% Max HP",
+                                    "6.16% Max HP",
+                                    "6.508% Max HP",
+                                    "6.973% Max HP",
+                                    "7.438% Max HP",
+                                    "7.903% Max HP",
+                                    "8.368% Max HP",
+                                    "8.833% Max HP",
+                                    "9.298% Max HP",
+                                    "9.879% Max HP",
+                                    "10.46% Max HP",
+                                    "11.041% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Зарождающийся свет",
-                        "Desc": "Пока активен <color style='color:#FFD780;'>Полог сновидений</color>, с каждой новой Ночной звездой на Пологе активируется Глубокий сон:<br> ·  Прочность щита персонажа под воздействием Полога сновидений увеличивается на 6%.<br> ·  Эффект складывается до 4 раз и существует до тех пор, пока не исчезнет Полог сновидений.",
+                        "Name": "Like Nascent Light",
+                        "Desc": "While the <color style='color:#FFD780;'>Curtain of Slumber</color> is active, the Deep Sleep effect will activate each time the Curtain gains 1 Night Star:<br> · The Shield Strength of a character under the effect of the Curtain of Slumber increases by 6%.<br> · This effect can have a maximum of 4 stacks and persists until the Curtain of Slumber disappears.",
                         "Icon": "UI_Talent_S_Layla_05"
                     },
                     {
-                        "Name": "Непотревоженный сон",
-                        "Desc": "Урон Метеоров <color style='color:#FFD780;'>Ночей почтенного сосредоточения</color> повышается на 1,5% от макс. HP Лайлы.",
+                        "Name": "Sweet Slumber Undisturbed",
+                        "Desc": "The DMG dealt by the Shooting Stars fired by <color style='color:#FFD780;'>Nights of Formal Focus</color> is increased by 1.5% of Layla's Max HP.",
                         "Icon": "UI_Talent_S_Layla_06"
                     },
                     {
-                        "Name": "Призрачные вещие сны",
-                        "Desc": "При создании материалов повышения талантов персонажей есть 10% шанс создать дополнительный предмет.",
+                        "Name": "Shadowy Dream-Signs",
+                        "Desc": "When Layla crafts Character Talent Materials, she has a 10% chance to receive double the product.",
                         "Icon": "UI_Talent_Eula_Combine"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Крепость фантазий",
-                        "Desc": "Поглощение урона Полога сновидений навыка <color style='color:#FFD780;'>Ночи почтенного сосредоточения</color> увеличивается на 20%.<br>Активация навыка Ночи почтенного сосредоточения на 12 сек. наделит не защищённых Пологом сновидений персонажей щитом, поглощение урона которого составляет 35% от поглощения Полога сновидений. <color style='color:#99FFFF;'>Крио урон</color> поглощается им с эффективностью 250%.",
+                        "Name": "Fortress of Fantasy",
+                        "Desc": "The Shield Absorption of the Curtain of Slumber generated by <color style='color:#FFD780;'>Nights of Formal Focus</color> is increased by 20%.<br>Additionally, when unleashing Nights of Formal Focus, she will generate a shield for any nearby party members who are not being protected by a Curtain of Slumber. This shield will have 35% of the absorption of a Curtain of Slumber, will last for 12s, and will absorb <color style='color:#99FFFF;'>Cryo DMG</color> with 250% effectiveness.",
                         "Icon": "UI_Talent_S_Layla_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Власть света",
-                        "Desc": "Попадая по противникам, каждый Метеор навыка <color style='color:#FFD780;'>Ночи почтенного сосредоточения</color> восстанавливает 1 ед. элементальной энергии Лайлы. Каждый Метеор может таким образом восстановить энергию Лайлы один раз.",
+                        "Name": "Light's Remit",
+                        "Desc": "When Shooting Stars from <color style='color:#FFD780;'>Nights of Formal Focus</color> strike opponents, they will each restore 1 Energy to Layla. Each Shooting Star can restore Energy to her in this manner once.",
                         "Icon": "UI_Talent_S_Layla_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Тайны долгой ночи",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ночи почтенного сосредоточения</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Secrets of the Night",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nights of Formal Focus</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Layla_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Звёздный свет",
-                        "Desc": "Когда навык <color style='color:#FFD780;'>Ночи почтенного сосредоточения</color> начинает запускать Метеоры, он наделяет всех окружающих членов отряда Сумеречной звездой, что увеличивает урон их обычных и заряженных атак на 5% от макс. HP Лайлы.<br>Сумеречная звезда длится до 3 сек. и исчезает через 0,05 сек. после нанесения урона обычной или заряженной атакой.",
+                        "Name": "Starry Illumination",
+                        "Desc": "When <color style='color:#FFD780;'>Nights of Formal Focus</color> starts to fire off Shooting Stars, it will grant all nearby party members the Dawn Star effect, causing their Normal and Charged Attack DMG to increase based on 5% of Layla's Max HP.<br>Dawn Star can last up to 3s and will be removed 0.05s after dealing Normal or Charged Attack DMG.",
                         "Icon": "UI_Talent_S_Layla_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Ручей сознания",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Сон колыбели звёзд</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Stream of Consciousness",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dream of the Star-Stream Shaker</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Layla_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Лучезарное пламя души",
-                        "Desc": "Урон Метеоров навыка <color style='color:#FFD780;'>Ночи почтенного сосредоточения</color> и Зарядов звёздного света навыка <color style='color:#FFD780;'>Сон колыбели звёзд</color> повышается на 40%.<br>Кроме того, интервал создания Ночных звёзд навыка Ночи почтенного сосредоточения сокращается на 20%.",
+                        "Name": "Radiant Soulfire",
+                        "Desc": "Shooting Stars from <color style='color:#FFD780;'>Nights of Formal Focus</color> deal 40% increased DMG, and Starlight Slugs from <color style='color:#FFD780;'>Dream of the Star-Stream Shaker</color> deal 40% increased DMG.<br>Additionally, the interval between the creation of Night Stars via Nights of Formal Focus is decreased by 20%.",
                         "Icon": "UI_Talent_S_Layla_04"
                     }
                 ]

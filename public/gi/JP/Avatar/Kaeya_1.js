@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 儀典の剣術",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Ceremonial Bladework",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "53.75%",
                                     "58.125%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "51.686%",
                                     "55.893%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "65.274%",
                                     "70.587%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "70.864%",
                                     "76.632%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "88.236%",
                                     "95.418%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "55.04%+73.1%",
                                     "59.52%+79.05%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "霜の襲撃",
-                        "Desc": "急速に凍結する寒気を放ち、前方の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>優しくて親切なガイアだが、本当は誰にも溶かすことができない固い氷である。</i>",
+                        "Name": "Frostgnaw",
+                        "Desc": "Unleashes a frigid blast, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in front of Kaeya.<br><br><i>Kaeya seems affable, but his nature is that of unyielding ice.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Kaeya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "191.2%",
                                     "205.54%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "凛冽なる輪舞",
-                        "Desc": "空気中の霜を凝集させ、自身を囲む氷柱を3本召喚する。<br>スキル継続中、氷柱はキャラクターと共に動き、経路上の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>親切な笑顔と優しい言葉、そしてその二つに隠された無情の氷霜、それらは全てガイアの武器である。</i>",
+                        "Name": "Glacial Waltz",
+                        "Desc": "Coalescing the frost in the air, Kaeya summons 3 icicles that revolve around him.<br>These icicles will follow the character around and deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in their path for the ability's duration.<br><br><i>A winsome smile, genial words, and the merciless hoarfrost that lies beneath... These are all Kaeya's weapons.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kaeya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "77.6%",
                                     "83.42%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "冷血の剣",
-                        "Desc": "<color style='color:#FFD780;'>霜の襲撃</color>が敵1体に命中する度、攻撃力15%分のHPを回復する。",
+                        "Name": "Cold-Blooded Strike",
+                        "Desc": "Every hit with <color style='color:#FFD780;'>Frostgnaw</color> regenerates HP for Kaeya equal to 15% of his ATK.",
                         "Icon": "UI_Talent_S_Kaeya_05"
                     },
                     {
-                        "Name": "氷淵の心",
-                        "Desc": "<color style='color:#FFD780;'>霜の襲撃</color>が敵を<color style='color:#99FFFF;'>凍結</color>状態にした場合、凍結された敵から追加の元素粒子が落ちる。<br>1回の霜襲は2つの元素粒子が追加で発生する。",
+                        "Name": "Glacial Heart",
+                        "Desc": "Opponents <color style='color:#99FFFF;'>Frozen</color> by <color style='color:#FFD780;'>Frostgnaw</color> will drop additional Elemental Particles.<br>Frostgnaw may only produce a maximum of 2 additional Elemental Particles per use.",
                         "Icon": "UI_Talent_S_Kaeya_06"
                     },
                     {
-                        "Name": "秘められた実力",
-                        "Desc": "チーム内の自身のキャラクター全員がダッシュに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Hidden Strength",
+                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "優れた血筋",
-                        "Desc": "<color style='color:#99FFFF;'>氷元素</color>の影響を受けた敵に対して、ガイアの通常攻撃と重撃の会心率+15%。",
+                        "Name": "Excellent Blood",
+                        "Desc": "The CRIT Rate of Kaeya's Normal and Charge Attacks against opponents affected by <color style='color:#99FFFF;'>Cryo</color> is increased by 15%.",
                         "Icon": "UI_Talent_S_Kaeya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "無尽なる霜舞",
-                        "Desc": "<color style='color:#FFD780;'>凛冽なる輪舞</color>継続中に敵を撃破した時、継続時間+2.5秒。最大15秒まで。",
+                        "Name": "Never-Ending Performance",
+                        "Desc": "While <color style='color:#FFD780;'>Glacial Waltz</color> is in effect, for each opponent defeated, its duration is increased by 2.5s, up to a maximum of 15s.",
                         "Icon": "UI_Talent_S_Kaeya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "凛冽なる戯れ",
-                        "Desc": "<color style='color:#FFD780;'>霜の襲撃</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Dance of Frost",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Frostgnaw</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaeya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "極寒の口付け",
-                        "Desc": "ガイアのHPが20%未満の時、下記の効果が発動される。<br>ダメージ吸収量がHP上限の30%に値するシールドを生成する。持続時間20秒。<br>このシールドは<color style='color:#99FFFF;'>氷元素ダメージ</color>に対して250%の吸収効果がある。<br>この効果は60秒毎に1回のみ発動可能。",
+                        "Name": "Frozen Kiss",
+                        "Desc": "Triggers automatically when Kaeya's HP falls below 20%:<br>Creates a shield that absorbs damage equal to 30% of Kaeya's Max HP. Lasts for 20s.<br>This shield absorbs <color style='color:#99FFFF;'>Cryo DMG</color> with 250% efficiency.<br>Can only occur once every 60s.",
                         "Icon": "UI_Talent_S_Kaeya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "冷たい抱擁",
-                        "Desc": "<color style='color:#FFD780;'>凛冽なる輪舞</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Frostbiting Embrace",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Glacial Waltz</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kaeya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "輪旋の氷",
-                        "Desc": "<color style='color:#FFD780;'>凛冽なる輪舞</color>の氷柱が1本追加され、発動時に元素エネルギーが15回復する。",
+                        "Name": "Glacial Whirlwind",
+                        "Desc": "<color style='color:#FFD780;'>Glacial Waltz</color> will generate 1 additional icicle, and will regenerate 15 Energy when cast.",
                         "Icon": "UI_Talent_S_Kaeya_04"
                     }
                 ]

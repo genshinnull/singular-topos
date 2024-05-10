@@ -3,7 +3,7 @@
 var relic_story_cache_ = {
     "15012": [
         {
-            "Desc": "Ритуальный головной убор того, кому в древние времена доверяли церемонию жертвоприношения. Он обладает высоким сопротивлением к ветру благодаря дырам в нём, сквозь которые проходит воздух.",
+            "Desc": "A tiara worn by those tasked with offering sacrifices in ancient times. Wind once freely flowed through the various openings in the headdress.",
             "Story": [
                 ""
             ],

@@ -2363,14 +2363,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Слово ветра и цветка",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Призывает кружащие ветра, и выполняет до четырёх атак, наносящих <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости и по прямой линии выпускает кольцо ветра, наносящее врагам на пути <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Собрав мощь Анемо, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.",
+                        "Name": "Normal Attack: Word of Wind and Flower",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Summons swirling winds to perform up to 4 attacks, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and launches a Breeze Bolt in a straight line that deals <color style='color:#80FFD7;'>Anemo DMG</color> to opponents along its path.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathers the power of Anemo and plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.302%",
                                     "43.325%",
@@ -2390,7 +2390,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.855%",
                                     "41.769%",
@@ -2410,7 +2410,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "48.878%",
                                     "52.543%",
@@ -2430,7 +2430,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "64.917%",
                                     "69.786%",
@@ -2450,7 +2450,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "123.12%",
                                     "132.354%",
@@ -2470,27 +2470,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -2510,7 +2510,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -2532,14 +2532,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Белые облака на заре",
-                        "Desc": "Сянь Юнь входит в состояние Превращения облаков, в котором она не получает урон от падения, и один раз использует Небесную лестницу.<br>В этом состоянии её атака в падении превращается в Волну плывущих облаков, которая наносит <color style='color:#80FFD7;'>Анемо урон по площади</color> и завершает состояние Превращения облаков. Её урон считается уроном атаки в падении.<br>Каждое применение Небесной лестницы в этом состоянии увеличивает урон и площадь поражения следующей Волны плывущих облаков.<br><br><color style='color:#FFD780;'>Небесная лестница</color><br>Может быть активирована в воздухе. Сянь Юнь совершает рывок вперёд, нанося целям на пути <color style='color:#80FFD7;'>Анемо урон</color>.<br>В течение одного состояния Превращения облаков Небесную лестницу можно использовать до 3 раз, причём один и тот же противник может получить урон Небесной лестницы только один раз.<br>Если в течение короткого промежутка времени не активировать Небесную лестницу, состояние Превращения облаков исчезает.<br><br>Если во время текущего состояния Превращения облаков не вызывать Волну плывущих облаков, последующий откат навыка Белые облака на заре сокращается на 3 сек.<br><br><i>Пожимая Хранителю Облаков руку, будьте осторожны - это всё-таки рука Адепта.</i>",
+                        "Name": "White Clouds at Dawn",
+                        "Desc": "Xianyun enters the Cloud Transmogrification state, in which she will not take Fall DMG, and uses Skyladder once.<br>In this state, her Plunging Attack will be converted into Driftcloud Wave instead, which deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and ends the Cloud Transmogrification state. This DMG is considered Plunging Attack DMG.<br>Each use of Skyladder while in this state increases the DMG and AoE of the next Driftcloud Wave used.<br><br><color style='color:#FFD780;'>Skyladder</color><br>Can be used while in mid-air. Xianyun leaps forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color> to targets along her path.<br>During each Cloud Transmogrification state Xianyun enters, Skyladder may be used up to 3 times and only 1 instance of Skyladder DMG can be dealt to any one opponent.<br>If Skyladder is not used again in a short period, the Cloud Transmogrification state will be canceled.<br><br>If Xianyun does not use Driftcloud Wave while in this state, the next CD of White Clouds at Dawn will be decreased by 3s.<br><br><i>Do not shake Cloud Retainer's hand too tightly; cranes are quite adept at gripping.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Liuyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "24.8%",
                                     "26.66%",
@@ -2559,7 +2559,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Волны плывущих облаков",
+                                "Desc": "Driftcloud Wave DMG",
                                 "ParamLevelList": [
                                     "116.0%/148.0%/337.6%",
                                     "124.7%/159.1%/362.92%",
@@ -2579,36 +2579,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Сумеречное собрание звёзд",
-                        "Desc": "Призывает божественный ветер, который наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>, восстанавливает HP всем окружающим членам отряда пропорционально силе атаки Сянь Юнь и призывает механизм «Сплетение звёзд».<br><br><color style='color:#FFD780;'>Сплетение звёзд</color><br> ·  Следует за активным персонажем и периодически восстанавливает HP всем членам отряда поблизости пропорционально силе атаки Сянь Юнь.<br> ·  Изначально имеет 8 уровней Поддержки Адептов. Во время действия Поддержки Адептов высота прыжка активных членов отряда поблизости повышена.<br> ·  Когда активный персонаж завершает атаку в падении, Сплетение звёзд расходует 1 уровень Поддержки Адептов и наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.<br>На поле боя одновременно может быть только одно Сплетение звёзд.<br><br><i>Это последнее из серии чудесных изобретений звезды и луны, которому предшествуют Чудо кулинарной машинерии, Скорый снегоход, Волшебный домработник, Парящий переносной механизм и Садовник. Образчики из этой серии должны были стать подарками юным людям, обожаемых Хранителем Облаков, и к одному полуадепту отношения не имели. К сожалению, некая ученица, которой предстояло принять сей дар, с отсутствующим выражением молвила «Нет, спасибо».<br>Так что Хранителю Облаков пришлось оставить его у себя.</i>",
+                        "Name": "Stars Gather at Dusk",
+                        "Desc": "Brings forth a sacred breeze that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and heals all nearby characters based on Xianyun's ATK. It will also summon the \"Starwicker\" mechanism.<br><br><color style='color:#FFD780;'>Starwicker</color><br> · Continuously follows the active character and periodically heals all nearby party members based on Xianyun's ATK.<br> · Starts with 8 stacks of Adeptal Assistance. While Adeptal Assistance is active, nearby active characters in the party will have their jump height increased.<br> · When the active character completes a Plunging Attack, Starwicker will consume 1 stack of Adeptal Assistance and deal <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>Only 1 Starwicker can exist simultaneously.<br><br><i>This is the newest invention in the \"Lunastar Artifices\" series, of which previous creations include the Supreme Cuisine Machine, the Snowdrift Mechanism, the Supreme Housekeeping Machine, the Floating Toting Device, and the Bloom Pruner. This series was intended for young humans Cloud Retainer held in great esteem, and so was not designed with a certain half-adeptus in mind. However, when offered Starwicker, a certain female disciple of hers had these emotionless words to say: \"No thank you.\"<br>Cloud Retainer thus had no choice but to keep it herself.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Liuyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "108.0%",
                                     "116.1%",
@@ -2628,7 +2628,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Сплетения звёзд",
+                                "Desc": "Starwicker DMG",
                                 "ParamLevelList": [
                                     "39.2%",
                                     "42.14%",
@@ -2648,87 +2648,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Лечение",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "92.16% силы атаки + 577.78162",
-                                    "99.072% силы атаки + 635.56781",
-                                    "105.984% силы атаки + 698.16949",
-                                    "115.2% силы атаки + 765.58673",
-                                    "122.112% силы атаки + 837.81952",
-                                    "129.024% силы атаки + 914.86774",
-                                    "138.24% силы атаки + 996.73151",
-                                    "147.456% силы атаки + 1083.41077",
-                                    "156.672% силы атаки + 1174.90564",
-                                    "165.888% силы атаки + 1271.21594",
-                                    "175.104% силы атаки + 1372.3418",
-                                    "184.32% силы атаки + 1478.28308",
-                                    "195.84% силы атаки + 1589.04004",
-                                    "207.36% силы атаки + 1704.61243",
-                                    "218.88% силы атаки + 1825.0"
+                                    "92.16% ATK+577.78162",
+                                    "99.072% ATK+635.56781",
+                                    "105.984% ATK+698.16949",
+                                    "115.2% ATK+765.58673",
+                                    "122.112% ATK+837.81952",
+                                    "129.024% ATK+914.86774",
+                                    "138.24% ATK+996.73151",
+                                    "147.456% ATK+1083.41077",
+                                    "156.672% ATK+1174.90564",
+                                    "165.888% ATK+1271.21594",
+                                    "175.104% ATK+1372.3418",
+                                    "184.32% ATK+1478.28308",
+                                    "195.84% ATK+1589.04004",
+                                    "207.36% ATK+1704.61243",
+                                    "218.88% ATK+1825.0"
                                 ]
                             },
                             {
-                                "Desc": "Периодическое лечение",
+                                "Desc": "Continuous Healing",
                                 "ParamLevelList": [
-                                    "43.008% силы атаки + 269.63141",
-                                    "46.234% силы атаки + 296.59833",
-                                    "49.459% силы атаки + 325.81244",
-                                    "53.76% силы атаки + 357.2738",
-                                    "56.986% силы атаки + 390.98242",
-                                    "60.211% силы атаки + 426.93829",
-                                    "64.512% силы атаки + 465.14139",
-                                    "68.813% силы атаки + 505.59171",
-                                    "73.114% силы атаки + 548.28931",
-                                    "77.414% силы атаки + 593.23413",
-                                    "81.715% силы атаки + 640.42615",
-                                    "86.016% силы атаки + 689.86548",
-                                    "91.392% силы атаки + 741.552",
-                                    "96.768% силы атаки + 795.48578",
-                                    "102.144% силы атаки + 851.66681"
+                                    "43.008% ATK+269.63141",
+                                    "46.234% ATK+296.59833",
+                                    "49.459% ATK+325.81244",
+                                    "53.76% ATK+357.2738",
+                                    "56.986% ATK+390.98242",
+                                    "60.211% ATK+426.93829",
+                                    "64.512% ATK+465.14139",
+                                    "68.813% ATK+505.59171",
+                                    "73.114% ATK+548.28931",
+                                    "77.414% ATK+593.23413",
+                                    "81.715% ATK+640.42615",
+                                    "86.016% ATK+689.86548",
+                                    "91.392% ATK+741.552",
+                                    "96.768% ATK+795.48578",
+                                    "102.144% ATK+851.66681"
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек.",
-                                    "16.0 сек."
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -2752,56 +2752,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Белое перо на благом ветру",
-                        "Desc": "Каждый противник, поражённый Волной плывущих облаков навыка <color style='color:#FFD780;'>Белые облака на заре</color>, на 20 сек. наделяет всех членов отряда поблизости 1 уровнем эффекта Перо на ветру. Этот эффект складывается до 4 раз и увеличивает шанс крит. попадания атаки в падении на 4%/6%/8%/10% соответственно.<br>Длительность уровней Пера на ветру, возникающих при попадании по противнику, рассчитывается отдельно друг от друга.",
+                        "Name": "Galefeather Pursuit",
+                        "Desc": "Each opponent hit by Driftcloud Waves from <color style='color:#FFD780;'>White Clouds at Dawn</color> will grant all nearby party members 1 stack of Storm Pinion for 20s. Max 4 stacks. These will cause the characters' Plunging Attack CRIT Rate to increase by 4%/6%/8%/10% respectively.<br>Each Storm Pinion created by hitting an opponent has an independent duration.",
                         "Icon": "UI_Talent_S_Liuyun_05"
                     },
                     {
-                        "Name": "Адепт в своей обители",
-                        "Desc": "Сплетение звёзд <color style='color:#FFD780;'>Сумеречного собрания звёзд</color> с действующей Поддержкой Адептов повышает урон ударной волны атаки в падении активных персонажей отряда поблизости на 200% от силы атаки Сянь Юнь. Максимальное увеличение урона, полученное таким образом, не может превышать 9000.<br>Одна ударная волна атаки в падении может нанести данный повышенный урон только одному противнику. Каждый персонаж может активировать этот эффект один раз в 0,4 сек.",
+                        "Name": "Consider, the Adeptus in Her Realm",
+                        "Desc": "When the Starwicker created by <color style='color:#FFD780;'>Stars Gather at Dusk</color> has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 200% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 9,000.<br>Each Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.",
                         "Icon": "UI_Talent_S_Liuyun_06"
                     },
                     {
-                        "Name": "Форма журавля",
-                        "Desc": "Увеличивает скорость парения всех членов отряда на 15%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Crane Form",
+                        "Desc": "Increases gliding SPD for your own party members by 15%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_S_Liuyun_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Ветер очищения",
-                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Белые облака на заре</color> на 1.",
+                        "Name": "Purifying Wind",
+                        "Desc": "<color style='color:#FFD780;'>White Clouds at Dawn</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Liuyun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Отстранившись от мира",
-                        "Desc": "После применения Небесной лестницы навыка <color style='color:#FFD780;'>Белые облака на заре</color> сила атаки Сянь Юнь повышается на 20% на 15 сек.<br>Кроме того, эффект пассивного таланта Адепт в своей обители становится сильнее: Сплетение звёзд <color style='color:#FFD780;'>Сумеречного собрания звёзд</color> с действующей Поддержкой Адептов повышает урон ударной волны атак в падении активных персонажей отряда поблизости на 400% от силы атаки Сянь Юнь. Максимальное увеличение урона, полученное таким образом, не может превышать 18 000.<br>Одна ударная волна атаки в падении может нанести данный повышенный урон только одному противнику. Каждый персонаж может активировать этот эффект один раз в 0,4 сек.<br>Требуется разблокировать пассивный талант Адепт в своей обители.",
+                        "Name": "Aloof From the World",
+                        "Desc": "After using a Skyladder from <color style='color:#FFD780;'>White Clouds at Dawn</color>, Xianyun's ATK will be increased by 20% for 15s.<br>Additionally, the effects of the Passive Talent \"Consider, the Adeptus in Her Realm\" will be enhanced: When the Starwicker created by <color style='color:#FFD780;'>Stars Gather at Dusk</color> has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 400% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 18,000.<br>Each Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.<br>You must first unlock the Passive Talent \"Consider, the Adeptus in Her Realm.\"",
                         "Icon": "UI_Talent_S_Liuyun_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Создания звезды и луны",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Сумеречное собрание звёзд</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Creations of Star and Moon",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stars Gather at Dusk</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liuyun_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Таинственное жемчужное просо",
-                        "Desc": "Попадания Волны плывущих облаков по противнику во время одного и того же Превращения облаков навыка <color style='color:#FFD780;'>Белые облака на заре</color>, во время которого Небесная лестница была задействована 1/2/3 раза, восстанавливают HP всем членам отряда поблизости в размере 50%/80%/150% от силы атаки Сянь Юнь соответственно. Этот эффект может возникнуть раз в 5 сек.",
+                        "Name": "Mystery Millet Gourmet",
+                        "Desc": "After using Skyladder 1/2/3 times during one <color style='color:#FFD780;'>White Clouds at Dawn</color> Cloud Transmogrification state, when a Driftcloud Wave unleashed during that instance hits an opponent, it will heal all nearby party members for 50%/80%/150% of Xianyun's ATK. This effect can be triggered once every 5s.",
                         "Icon": "UI_Talent_S_Liuyun_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Верхом на розовых облаках",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Белые облака на заре</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Astride Rose-Colored Clouds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>White Clouds at Dawn</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liuyun_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Дух Хранителя Облаков",
-                        "Desc": "После того как Сянь Юнь использует Небесную лестницу 1/2/3 раза во время действия одного и того же Превращения облаков навыка <color style='color:#FFD780;'>Белые облака на заре</color>, крит. урон Волны плывущих облаков этого Превращения облаков повышается на 15%/35%/70% соответственно.<br>В течение 16 сек. после применения <color style='color:#FFD780;'>Сумеречного собрания звёзд</color> навык Белые облака на заре не переходит в режим отката. После 8 активаций Белых облаков на заре Сянь Юнь этот эффект исчезает.",
+                        "Name": "They Call Her Cloud Retainer",
+                        "Desc": "After Xianyun uses 1/2/3 Skyladders within one Cloud Transmogrification caused by <color style='color:#FFD780;'>White Clouds at Dawn</color>, the CRIT DMG of a Driftcloud Wave created in this instance of Cloud Transmogrification will be increased by 15%/35%/70%.<br>Within 16s after Xianyun has used <color style='color:#FFD780;'>Stars Gather at Dusk</color>, White Clouds at Dawn will not enter CD. This effect will be canceled once she has used White Clouds at Dawn 8 times.",
                         "Icon": "UI_Talent_S_Liuyun_04"
                     }
                 ]

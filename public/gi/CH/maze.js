@@ -3,12 +3,12 @@
 var _overall = [
     {
         "Initial": [
-            "UI_AvatarIcon_Wanderer",
-            "UI_AvatarIcon_Sayu",
             "UI_AvatarIcon_Arlecchino",
-            "UI_AvatarIcon_Chevreuse",
+            "UI_AvatarIcon_Tohma",
             "UI_AvatarIcon_Clorinde",
-            "UI_AvatarIcon_Beidou"
+            "UI_AvatarIcon_Shinobu",
+            "UI_AvatarIcon_Wanderer",
+            "UI_AvatarIcon_Faruzan"
         ],
         "Invitation": [
             "UI_AvatarIcon_Baizhuer",
@@ -116,13 +116,13 @@ var _events = [
     {
         "_id": 3,
         "Name": "助益 · 奇妙多多",
-        "Desc": "选择奇妙助益事件时，待选事件增加<color style='color:#f39001'>1</color>",
+        "Desc": "选择奇妙助益事件时，待选事件增加<color style='color:#f39001'>1</color>项",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 4,
         "Name": "惊喜 · 神秘多多",
-        "Desc": "选择神秘收获事件时，待选事件增加<color style='color:#f39001'>1</color>",
+        "Desc": "选择神秘收获事件时，待选事件增加<color style='color:#f39001'>1</color>项",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
@@ -146,13 +146,13 @@ var _events = [
     {
         "_id": 8,
         "Name": "伙伴 · 灵巧阵容",
-        "Desc": "战斗事件结束后，抽选角色加入待命队伍时，可以重置<color style='color:#f39001'>1</color>次待选阵容",
+        "Desc": "战斗事件结束后，邀请角色加入可出战角色时，可以重置<color style='color:#f39001'>1</color>次待选阵容",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 9,
         "Name": "伙伴 · 演员多多",
-        "Desc": "战斗事件结束后，抽选角色加入待命队伍时，待选阵容中的角色增加<color style='color:#f39001'>1</color>名",
+        "Desc": "战斗事件结束后，邀请角色加入可出战角色时，待选阵容中的角色增加<color style='color:#f39001'>1</color>名",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
@@ -170,13 +170,13 @@ var _events = [
     {
         "_id": 1001,
         "Name": "伙伴 · 即兴重演",
-        "Desc": "随机<color style='color:#f39001'>1</color>名耐力值为0的角色返回预备队伍，但角色将以<color style='color:#f39001'>50%</color>生命值开启当前战斗挑战",
+        "Desc": "随机<color style='color:#f39001'>1</color>名耐力值为0的角色返回待命角色，但角色将以<color style='color:#f39001'>50%</color>生命值开启当前战斗挑战",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1002,
         "Name": "伙伴 · 盛情再演",
-        "Desc": "为随机<color style='color:#f39001'>1</color>名角色回复1点耐力值，但当前战斗挑战中，角色每次造成暴击，将损失<color style='color:#f39001'>5%</color>最大生命值，此效果每1秒最多触发1次",
+        "Desc": "为随机<color style='color:#f39001'>1</color>名角色恢复1点耐力值，但当前战斗事件中，角色造成暴击后将损失生命值，损失量相当于生命值上限的<color style='color:#f39001'>5%</color>，此效果每1秒最多触发1次",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
@@ -188,43 +188,43 @@ var _events = [
     {
         "_id": 1004,
         "Name": "伙伴 · 华丽阵容",
-        "Desc": "消耗当前持有的所有「幻剧之花」，随机选择<color style='color:#f39001'>1</color>名角色加入待命队伍",
+        "Desc": "消耗当前持有的所有「幻剧之花」，随机邀请<color style='color:#f39001'>1</color>名角色加入可出战角色",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 2001,
         "Name": "助益 · 连拍对策",
-        "Desc": "随机获得<color style='color:#f39001'>1</color>个奇妙助益，但战斗事件结束后，将跳过邀请角色加入待命队伍的环节",
+        "Desc": "随机获得<color style='color:#f39001'>1</color>个奇妙助益，但跳过当前战斗事件结束后的邀请角色环节",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2002,
         "Name": "伙伴 · 灵活阵容",
-        "Desc": "随机邀请<color style='color:#f39001'>1</color>名角色加入待命队伍，但战斗事件结束后，将跳过邀请角色加入待命队伍的环节",
+        "Desc": "随机邀请<color style='color:#f39001'>1</color>名角色加入可出战角色，但跳过当前战斗事件结束后的邀请角色环节",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2003,
         "Name": "伙伴 · 加时演出",
-        "Desc": "随机<color style='color:#f39001'>1</color>名角色恢复<color style='color:#f39001'>1</color>点耐力值，但战斗事件结束后获得的「幻剧之花」减少<color style='color:#f39001'>30</color>",
+        "Desc": "随机<color style='color:#f39001'>1</color>名可出战角色恢复<color style='color:#f39001'>1</color>点耐力值，但战斗事件结束后获得的「幻剧之花」减少<color style='color:#f39001'>30</color>",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2004,
         "Name": "伙伴 · 特别重演",
-        "Desc": "随机<color style='color:#f39001'>1</color>名耐力值为0的角色返回待命队伍，但战斗事件结束后获得的「幻剧之花」减少<color style='color:#f39001'>20</color>",
+        "Desc": "随机<color style='color:#f39001'>1</color>名耐力值为0的角色返回待命角色，但战斗事件结束后获得的「幻剧之花」减少<color style='color:#f39001'>20</color>",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 3001,
         "Name": "惊喜 · 幕间嘉奖",
-        "Desc": "随机获得以下奖励：获得<color style='color:#f39001'>20</color>「幻剧之花」/获得<color style='color:#f39001'>60</color>「幻剧之花」/获得<color style='color:#f39001'>90</color>「幻剧之花」",
+        "Desc": "随机等概率获得以下奖励：获得<color style='color:#f39001'>20</color>「幻剧之花」/获得<color style='color:#f39001'>60</color>「幻剧之花」/获得<color style='color:#f39001'>90</color>「幻剧之花」",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3002,
         "Name": "礼物 · 碰碰运气",
-        "Desc": "有可能获得<color style='color:#f39001'>90</color>「幻剧之花」",
+        "Desc": "有<color style='color:#f39001'>0</color>概率获得<color style='color:#f39001'>90</color>「幻剧之花」",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
@@ -236,19 +236,19 @@ var _events = [
     {
         "_id": 3004,
         "Name": "助益 · 礼物魔盒",
-        "Desc": "随机获取<color style='color:#f39001'>1</color>个奇妙助益",
+        "Desc": "随机获得<color style='color:#f39001'>1</color>个奇妙助益",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3005,
         "Name": "伙伴 · 精神振奋",
-        "Desc": "随机<color style='color:#f39001'>2</color>名耐力值为0的角色回到预备队伍",
+        "Desc": "随机<color style='color:#f39001'>2</color>名耐力值为0的角色回到待命角色",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3006,
         "Name": "伙伴 · 色调搭配",
-        "Desc": "<color style='color:#f39001'>4</color>名随机元素且耐力值为0的角色回到预备队伍",
+        "Desc": "<color style='color:#f39001'>4</color>名随机元素且耐力值为0的角色回到待命角色",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     }
 ]
@@ -257,8 +257,8 @@ var _blessings = [
     {
         "_id": 1,
         "Name": "热烈通场",
-        "Desc1": "击败敌人后，该角色获得<color style='color:#f39001'>10%</color>所有元素伤害加成与物理伤害加成，持续<color style='color:#f39001'>15</color>秒，此效果至多叠加<color style='color:#f39001'>3</color>层",
-        "Desc2": "击败敌人后，该角色获得<color style='color:#f39001'>15%</color>所有元素伤害加成与物理伤害加成，持续<color style='color:#f39001'>15</color>秒，此效果至多叠加<color style='color:#f39001'>3</color>层",
+        "Desc1": "击败敌人后，该角色获得<color style='color:#f39001'>10%</color>所有元素伤害与物理伤害加成，持续<color style='color:#f39001'>15</color>秒，此效果至多叠加<color style='color:#f39001'>3</color>层，每层独立计时",
+        "Desc2": "击败敌人后，该角色获得<color style='color:#f39001'>15%</color>所有元素伤害与物理伤害加成，持续<color style='color:#f39001'>15</color>秒，此效果至多叠加<color style='color:#f39001'>3</color>层，每层独立计时",
         "Icon": "UI_Icon_RoleCombat_FightBuff_01"
     },
     {

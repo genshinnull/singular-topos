@@ -4,448 +4,448 @@ var _AvatarFetterConfig_ = {
     "45": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "ロサリアは、モンドの西風教会に所属するシスター。<br>同じ聖職者でも、バーバラやジリアンナたちとは違った目で見られることが多い。<br>服装こそは聖職者だが、普段の言葉使いや所作は聖職者とかけ離れている。<br>モンドの一般市民たちよりも信仰心が低く、普段も教会の活動に参加しない。<br>彼女は単独行動を好む。稀に大聖堂に姿を現すこともあるが、一番後ろの長椅子で黙々とタバコをくゆらすだけ。<br>他人を頼らず、いつも一人で行動するロサリアは名ばかりのシスターである。",
+                "Title": "Character Details",
+                "Content": "Rosaria is one of the sisters of Mondstadt's Church of Favonius.<br>Though she is just as much a woman of the cloth as the likes of Barbara and Jilliana, people tend to make a mental distinction between Rosaria and other members of the clergy.<br>While she might dress the part — at least, to a certain extent — her speech and actions do not reflect her office in the slightest.<br>Furthermore, she displays even less reverence towards the gods than the ordinary citizens, and she routinely skips her various church engagements.<br>She comes, goes, and acts in solitude, and if she were ever to make an appearance in the Cathedral, it would be to smoke in the rearmost pew.<br>Such a lone wolf is Rosaria that perhaps she should be considered a clergywoman in name only.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "ロサリアの規則違反は、教会に百回以上記録されている。<br>しかし、彼女がそれを気に病んだことは一度もない。同僚と一緒に行動することもなければ、市民と交流する場にもめったに現れない彼女。<br>変わり者で謎の多いロサリアは、まるで黒い煙が立ち上るかのように、目を離すとすぐに消えてしまう。<br>さらに人付き合いをすることがほぼなく、誰とも関わり合おうとしない。<br>シスターヴィクトリアによると、心優しいバーバラだけはロサリアと交流を図ろうとしているらしい。<br>「教会でタバコを吸わないでください」、「時間通りに式典に出席してください…」<br>「あの…話を聞いてください！」といった具合に。<br>ロサリアの後を追いかけては、仕事をするよういつも優しく彼女を諭すバーバラ。<br>しかし、モンド城の人々が愛すアイドルであろうとも、ロサリアは無関心な態度を貫く。<br>彼女は…冷酷な人間なのだろうか？",
+                "Title": "Character Story 1",
+                "Content": "If Rosaria has been lectured once, she has been lectured a thousand times before concerning her unorthodox behavior.<br>For some reason, however, she has never faced any serious consequences for her transgressions. She does not work together with her church colleagues and only rarely shows up to celebratory events in the city.<br>The strange and mysterious Rosaria moves about almost like a wisp of black smoke — blink, and you'll miss her as she disappears into thin air.<br>Her social interactions are never more than superficial, and the rest of the time she keeps herself to herself.<br>However, Sister Victoria would say that the ever good-natured Barbara is one person who has always made the effort to get close to Rosaria.<br>\"Please don't smoke in the Cathedral...\" \"Could you try to attend the ceremony on time next time...?\"<br>\"And... Hey, come back, I'm still talking to you!\"<br>Barbara is forever anxiously chasing after Rosaria, urging her to complete her various daily tasks.<br>Yet even when faced with Barbara, the beloved idol of Mondstadt, Rosaria remains completely unmoved.<br>Surely her heart can't be completely made of stone?",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "ロサリアはよく姿をくらます。居場所を告げることなく姿を消しては、数日間戻ってこないことも珍しくない。<br>彼女が姿を消すたび、教会のシスターたちもどこを探せばいいのか見当がつかないという。<br>あるシスターが彼女を監視していた時、「拾われた野良猫だって、逃げる時に一言いうわよ！」と、ため息交じりに愚痴をこぼしたそうだ。<br>姿を消した後、ロサリアは人知れぬ場所で、彼女にしかできない仕事を処理している。<br>見たことのない商人、怪しげな旅人、これら人物がモンドに害をなすか否かを見定めているのだ。<br>調査、追跡、必要とあらば拷問も。<br>モンドにとって好ましくない人物がいれば、最後に会う人物は必ずロサリアとなるだろう。<br>日の目を浴びることのない影の仕事を、ロサリアは全て担っている。<br>彼女は日が沈むと同時に仕事に出て、処理すべき問題を一息に片付ける。そして、帰りが夜明け頃となれば、朝日が昇ると同時に一杯のワインを嗜む。<br>モンド人は金色の日差しの下で日常を享受するが、ロサリアは銀色の月光の下で息をする。<br>透き通るような凛冽なる月光は…まさしく彼女が操る氷元素と同じだ。<br>「若者が知る必要のない事よ」<br>ロサリアにとって、太陽の下で暮らすモンド人は老若男女問わず「若者」なのだ。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "あらゆる物事に対して関心を持たないロサリアは、まるで捉えどころのない煙のようだ。<br>しかし、そんな彼女も仕事になると纏う空気が一変し、任務を果たすため全力を尽くす。<br>普段は怠惰な態度が目立つロサリアだが、不審人物を拷問する際にはそれもなりを潜め、決して手を抜くことがない。<br>また彼女は並外れた腕力の持ち主であり、人体の急所にも精通している。人を痛めつけることに対し躊躇いがなく、殺すことも厭わない。<br>怠惰で、ヘビースモーカーで、シスター…しかし、その裏の顔は優秀な処刑人なのだ。<br>神の威光のもと生きる彼女だが、その背には重い使命がある。<br>その手を血に染め、死刑執行人になったのはなぜなのか？なぜ神の祝福を拒絶するのか？<br>ましてや、ロサリアはモンド生まれではない、そんな彼女がこういった暗部を担っていることにも疑問が残る。<br>「このような幸せで退屈な街には、汚い仕事をする人がいても当然」<br>ロサリアは紫煙をくゆらせながら、気怠げにそう言う。<br>「私にとって、この種の仕事は真っ当なシスターとして過ごすよりもよほど簡単だわ。」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "祈りを捧げることのないロサリアだが、神学に対して独特の見解を持っている。<br>彼女曰く、自由はモンドの人々にとって心の支えであり、彼女が今ここにいるのも自由のおかげだという。<br>ロサリアは人里離れた山奥にある村の出身だ。だが、彼女が生まれて間もない頃、盗賊が村を襲い、ロサリアはその盗賊に拾われることになる。<br>盗賊に育てられた彼女は幼い頃より戦うすべを叩き込まれ、盗賊として活動しながら雑用係をし生きることになった。<br>その生活はまさしく奴隷であり機械のよう。彼女は子供でありながら盗賊であった。<br>外からの脅威と戦うだけでなく、時には仲間であった者とも戦い、飢えと寒さに苦しみながら、弱肉強食の世界で育ったのだ。<br>ロサリアの青春時代は、まるでモンドの夕日の如く——視界に入る全てが血の色であった。ある日、その日々を振り返ったロサリアは、手遅れであることにようやく気づいた。<br>その数年後、西風騎士団の活躍によりその盗賊団は壊滅する。ロサリアは盗賊団の中で最も若く、更生の余地があると判断された。<br>彼女をモンドへ連れてきたのは騎士団の大団長ファルカ。彼はロサリアがモンドに馴染むことを期待し、こう告げる——<br>「教会の神の光でその身を洗え。そうすれば生まれ変わって、普通の人と同じように生きていける」<br>しかし、ロサリアはファルカの期待を裏切るかのように、教会のミサや合唱を理由もなく欠席した。<br>平和に過ごすシスターではなく、彼女が選んだのは外での狩り。彼女にとって、金色の太陽は眩しすぎたのだ。<br>ロサリアははるか昔から理解していた——月の下で生まれた自分は、いずれ闇へ帰るのだと。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "怠惰さにおいて、教会内でロサリアの右に出る者はいない。修習時代からすでにその怠惰な態度は有名であった。<br>「ロサリアさん、分別ある行動をお願いします！教会のシスターとして、合唱に参加しないなんて許しません！」<br>「落ち着いて、シスターオルフィラ。ロサリアさん、必修科目に一つも出ていないと聞きましたが本当でしょうか？」<br>「ええ、本当よ」<br>「そういえばマレア婦人、こちらをご覧ください…ロサリアさんが書いた神学の論文ですが、目も当てられません！」<br>「ロサリアさん、失礼ですが…この先、教会に仕える気はありますか？」<br>「ないわ。仕事はもう見つかっているもの」<br>あまりにも真剣味に欠けるロサリア、彼女の背景を考えれば確かに影の仕事の方が向いているのかもしれない。<br>ただ意外だったことに、その仕事のために教会に属すことになる。<br>聖職者の身分から逃れられなかった彼女は、「見習いシスター」ロサリアから「シスター」ロサリアとなった。<br>だが任務がなくとも、彼女は教会の行事を避け——酒場で酒を飲んだり、城壁の上から景色を眺めたりしていた。<br>避けようがない状況でも残業を忌避し、定時になるとすぐに姿を消す。<br>表の仕事でも、裏の仕事でも、彼女は「残業」をしないのだ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "教会から配られたノート",
-                "Content": "白いカバーのノート。表紙には「西風教会」と書かれている。<br>ノートの中には綺麗な字が並んでいるが、内容は至極どうでもいいもの。<br>「蒲公英酒はどうだい、ただいま20%オフだよ！」<br>「漁師トースト、お値段以上のおいしさ！」<br>「小麦の大セール！小麦粉にしたい場合は店主までお声がけを！」<br>「3個買ったら1個おまけ！」<br>「新鮮なイグサはどう、トイレの照明に使えるよ！お客さん見てらっしゃい…！」<br>均整の取れた美しい筆跡だが、書かれているのは呼び込みの言葉やお店の広告ばかり。<br>このノートはロサリアが見習い時代に持っていた物だ。<br>当時、彼女は授業を抜け出すと商店の屋上へと行き、陽の光を浴びながら下から聞こえてくる様々な声をノートにただただ書いていた。そんな風に過ごす彼女の姿は、想像に難くないだろう。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "ロサリアの「神の目」は、とある寒い日の夜に現れた。<br>盗賊にとって最も厄介な季節、全員が生きていくには食料が足りなかった。<br>常に空腹に苦しんでいた彼女は、寒風吹き荒ぶ中での雑用に耐えかね逃げ出した。<br>しかし、盗賊の一人である老人に捕まり連れ戻されてしまう。彼こそが、過去に彼女を村で拾い、人を殺す技を教えた張本人である。<br>「逃げる奴は全員裏切り者だ。裏切り者は決闘に勝たなければ自由になれない」<br>そう言うと、老人は古いナイフをロサリアに投げた。「来い、俺を殺せばここから逃げられる。俺はただの年老いた獅子だ、お前はまだ若い。お前なら容易いことだろう？」<br>ロサリアが勝つなど、誰一人として想像していなかった。しかし、確かに老いた獅子は若き野獣の爪の前に敗れた。<br>その夜、盗賊団は古株の一人を失ったが、新たなメンバーを迎え入れることにした。<br>老人を殺したロサリアは盗賊たちに避けられたが、面白いことに彼女の持つ「神の目」を見た途端態度が豹変した。<br>——「神の目」を持つ者なら、きっとあのジジイよりも強い。それにお前は小食だ、食料の節約にもなる。<br>氷のように固く凍ったロサリアの心に、ふとある疑問が浮かんだ——<br>彼はわざと私を勝たせたんじゃないかと…拾った子に対し、偽りながらも父としての気持ちが彼に生まれていたのかもしれない。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "そこの信徒、何か困っていることがあれば私を頼るといいわ。祈祷がしたいだけなら、他のシスターに…<br>うん？信徒じゃない？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 退屈",
-                "Content": "まだ行かないの？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 残業",
-                "Content": "なんでもいいわ、残業以外ならね。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · モンドの生活",
-                "Content": "しっかり働いて、まじめに生きる。モンドってそういうところでしょ？",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "仕事に響くわ。",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "ちっ、面倒ね。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "雪の中は、足元に気を付けなさい。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "風神ブットバースの加護か？いや待って、バルバトスか…",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよう、ふあ～もう朝のお祈りが始まってるの？勘弁してほしいわ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "午後の日光は睡眠の質を上げるの。君もためしてみたら。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんばんは。晩祷なら参加しないわ。理由はどうだっていいでしょ。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "もう休んでおきなさい。心配しなくても、後のことは私がやっておくから。",
-                "Tips": []
-            },
-            {
-                "Title": "ロサリア自身について · 仕事",
-                "Content": "私？ただのつまらない人間よ。見ての通り、教会も仕事も好きじゃないし。",
-                "Tips": []
-            },
-            {
-                "Title": "ロサリア自身について · 面倒",
-                "Content": "あのシスターたち本当に鬱陶しいわね。隙あらば私を捕まえてお祈りだの合唱だの…私がここにいること絶対に教えないでよ。",
-                "Tips": []
-            },
-            {
-                "Title": "信仰について…",
-                "Content": "神は全ての人に加護を与えることができるかもしれない。けど、絶対にそれをすることはないわ。だって、そんなことしたら人の苦難なんて笑い話になるでしょ。",
-                "Tips": []
-            },
-            {
-                "Title": "祈りについて…",
-                "Content": "祈りなさい。神や他の誰かのためでなく、自分のために。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "戦いについて…",
-                "Content": "無理しないで、困っていることがあれば私を頼るといいわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "「神の目」は実力を示す証であり、生き残ったことへの勲章でもある…なんてね。本当にいいものには常に裏があるの。私には「神の目」を定義することはできない。ただお互いに、証明し合う関係なだけ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "私が嬉しく感じることは何かって…もし仮に、どんなに頑張ろうと解決できない問題に君がぶつかっても、この世の終わりだなんて思わないこと。だって、他の誰かが君を助けにくるかもしれないでしょ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "花にはまったく興味がないの。でも、蒲公英だけは例外。すごく美味しい蒲公英酒が造れるからね。休憩時間に一杯飲めば、朝の二度寝より気持ちいいわ。",
-                "Tips": []
-            },
-            {
-                "Title": "ディルックについて…",
-                "Content": "一目で分かるでしょ？あのお金持ちの坊ちゃんはただ者じゃないって。慎み深い上に、自信にも満ち溢れている…それと少し、危険な香りもね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ガイアについて…",
-                "Content": "人は酒に酔った時、本性を現すもの。ガイアの口がよく回るのは、その本性を隠すためよ。ふふっ、分かりやすいカモフラージュね。彼が酔っぱらった姿を君にも見せてあげたいわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ウェンティについて…",
-                "Content": "あの吟遊詩人からはとても特別な気配がするわ…それが何なのかはまだ分からないけど、他の一般市民とは明確に違うってことだけは確かね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "バーバラについて…",
-                "Content": "バーバラはいつも私に張り付いて、やれ礼拝だのやれ合唱だの言ってくるわ。もしかして、私がちゃんと仕事をしているか見張るために、ヴィクトリアが寄越した監視役じゃないわよね？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ジンについて…",
-                "Content": "自分の本職だけでなく、他人の後始末までする。称賛に値する女性ね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "アルベドについて…",
-                "Content": "彼は、古びた屋敷に飾られた絵画のように…重みがあって、神秘的で、一目じゃ見透かすことのできない人物よ。人生経験が豊富な人は嫌いじゃないわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "仕事をさぼる人は好きじゃないけど、定時で帰りたい気持ちは、とても分かるわ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "クレーについて…",
-                "Content": "面倒くさい、とにかく面倒くさい。まあ、可愛い意味でね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ファルカについて…",
-                "Content": "ファルカは他人の世話を焼いてばっかの、ジジ臭くて面倒な人よ。悪気はないんだろうけど。周りの人を気にかけるのが好きなのよ、あいつ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "父について…",
-                "Content": "父親？私には縁遠い言葉ね。私にとってはないに等しいもの、もしくはたくさんあるものとも言える。どう？おどろいたかしら？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ロサリアを知る · 1",
-                "Content": "あいさつはいらないわ。私がここに来たのは仕事を全うするため、君にできないことは私がやるわ。",
-                "Tips": []
-            },
-            {
-                "Title": "ロサリアを知る · 2",
-                "Content": "神を信仰しないシスターは何も珍しいものじゃないわ、肉が好きじゃない狩人もいるし、魚が嫌いな漁師だっている。何かをするのに好きになる必要はないの。かといって、嫌いなものから離れる必要もない。仕事ってそういうものよ。",
+                "Title": "Character Story 2",
+                "Content": "Rosaria's movements are unpredictable. She often leaves without notifying anyone and can be gone for up to several days on end.<br>During these times, none of her church colleagues know where to find her.<br>One of the sisters who took it upon herself to observe Rosaria once groused that \"even a stray cat should at least give you notice before running off...\"<br>Rosaria uses these disappearances to do work that only she can do in corners unseen by others.<br>An unfamiliar merchant, a suspicious traveler — are these people threats to Mondstadt?<br>She investigates, shadows, and if necessary, interrogates.<br>If they must disappear, then Rosaria shall be the last person they meet.<br>Such dark work, which cannot see the light of day, is to be done by her hand alone.<br>She always sets out after the sun has set, finishing her work in one fell swoop. Sometimes, if she makes it back by the crack of dawn, she gets to usher in the day ahead with a glass of breakfast wine.<br>The people of Mondstadt live in the golden sunlight, but Rosaria dwells under the silver moonlight.<br>It is a cold, piercing light... just like that of the ice she forms with her Cryo abilities.<br>\"There are some things that young people need not know,\" Rosaria thinks.<br>Though, in her eyes, \"young people\" means all citizens of Mondstadt who live in the light of the sun, regardless of their age.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ロサリアを知る · 3",
-                "Content": "一杯どう？今年の蒲公英酒は格段に美味しいわよ。",
+                "Title": "Character Story 3",
+                "Content": "Like a puff of smoke, the lackadaisical Rosaria is impossible to pin down.<br>Nevertheless, once she takes on a job, she can be relied on to handle it with the utmost professionalism.<br>\"Lazy\" is the last word that anyone would use to describe her ruthless interrogations of suspicious individuals.<br>She also possesses exceptional strength and knows the weaknesses of the human body like the back of her hand — and has no reservations about using this knowledge to kill.<br>People know her as the lazy, chain-smoking sister, but behind the scenes, she is a formidable purveyor of justice.<br>A strange fate for one who ostensibly basks in the light of the gods.<br>What led her to become a blood-soaked slayer? Why does she stay silent while others praise the gods for their protection?<br>Perhaps it should come as no surprise that Rosaria was not born and bred in Mondstadt.<br>\"A city that is fortunate enough to be boring always needs someone to do the dirty work...\"<br>Rosaria stubs her cigarette out as she speaks in her characteristically languid manner.<br>\"And as far as I'm concerned, the things I deal with are far simpler than living the life of a traditional sister.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ロサリアを知る · 4",
-                "Content": "モンドは、人々の介護が必要なほど老いぼれているのに、独立して生存もできないほど若くて未熟。そんな矛盾を持った真っ白な獣よ。こんな場所だからこそ、私みたいな人が必要とされるの。他のシスターたちが人々を手伝うように、私もモンドを手伝っている。モンドが自由に向かって突き進んでいけるためにね。なんで白なのかって？…黒っていうのは…私みたいな人を言うからよ。",
+                "Title": "Character Story 4",
+                "Content": "Rosaria may not be one to attend prayer meetings, but that does not mean she doesn't have her own theological viewpoints.<br>In her view, freedom is the spiritual pillar of Mondstadt's people, and it is the very thing that caused her to end up here in the first place.<br>Rosaria was born in a remote mountain village, but was taken from her home shortly after birth by the very same bandits who drenched it in blood.<br>Raised by those crooks, she learned how to fight, sometimes thieving, other times doing odd jobs for the crew.<br>She was their servant, but also their tool, a crook, yet still a child.<br>She fought against outsiders and her comrades alike, and growing up was a constant battle for survival against the hunger and cold.<br>Rosaria's youth was just like Mondstadt's sunset — blood-red from horizon to horizon, and so fleeting that night had fallen before she'd had the chance to stop and take in the view.<br>Ultimately, the bandit crew was wiped out by the Knights of Favonius. As their youngest member, Rosaria was judged to have a chance of rehabilitation.<br>Grand Master Varka brought her to Mondstadt. Sincerely hoping that she might someday fit in here, he advised her:<br>\"Go to the Cathedral and be cleansed by the light of our archon. You still have the chance to turn your fate around and live a normal life.\"<br>But Varka had not counted on Rosaria constantly skipping classes and dodging hymnal.<br>She would rather hunt in the wild than settle into a life of dutiful service as a sister. As far as she was concerned, the golden sunlight was not so much cleansing as blinding.<br>For Rosaria had long since come to understand that she was a child of the moonlight, and it was inevitable that she would someday return to the embrace of darkness.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "ロサリアを知る · 5",
-                "Content": "様々な過去の自分が今の自分の隣にいて、すがる思いで何かを託してくる、たまにそんなことを感じるの。きっと君も経験があるでしょ。だから、これから君が違う道を歩んでも、昔の自分を否定しないで。昔の君は、今の君の礎。過去に怯えず、向き合うことを恐れないでね。",
+                "Title": "Character Story 5",
+                "Content": "Rosaria, the Church's number one truant, became infamous for her absence very early on.<br>\"Miss Rosaria, please, show a little more circumspection in your actions! You are a member of the Church. How is it appropriate that you simply never turn up for hymn practice?\"<br>\"Please calm down, Sister Ophila. Miss Rosaria, I'm told that you have never attended a single one of your compulsory classes. Is that so?\"<br>\"Yes.\"<br>\"Mother Maria, please look at this... Rosaria's theological essay is an utter mess!\"<br>\"Miss Rosaria, if I may ask frankly... do you intend to do any work at all here at the Church?\"<br>\"No. I've already found other work.\"<br>Rosaria never showed so much as a hint of anxiety in any of these exchanges. What's more, it was true — she had indeed found other work for herself, and much darker work at that.<br>The unexpected twist was that she would ultimately end up doing this work under the aegis of the Church.<br>Rosaria the novice did not leave the clergy, but instead became Sister Rosaria without much incident.<br>Nevertheless, when she's not on a mission, she does everything she can to avoid attending church activities, instead heading to the taverns to drink or scaling the city walls to view the scenery.<br>And when she simply cannot escape a church engagement, you can be sure that she will be the first to leave.<br>The instant the workday is done, Rosaria vanishes.<br>Whether by bright day or dark night, there is one principle that she will never transgress: no overtime.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "ロサリアの趣味…",
-                "Content": "一杯飲めば、嫌なことも消えてなくなるわ。とはいっても、酔ったことないけど。",
+                "Title": "Church-Issue Journal",
+                "Content": "A journal with a white cover. The words \"Church of Favonius\" are inscribed on the cover.<br>The handwriting is beautiful, but the content is the most of the most banal variety imaginable.<br>\"Dandelion Wine — now eighty percent off!\"<br>\"Fisherman's Toast — an incredible flavor at an unbelievable price!\"<br>\"Crazy discounts on Wheat — ask at the counter and we'll grind it into Flour for you.\"<br>\"Buy three Tomatoes and get one free!\"<br>\"Fresh Small Lamp Grass! Use it to light up your bathroom! Come on, Sir, have a look!\"<br>There is something incongruous about a random assortment of marketplace cries and advertising slogans having been penned by such a graceful and elegant hand.<br>This journal is a relic from Rosaria's novice days.<br>Clearly, she must have skipped class and headed to the rooftops on the merchant street, bathing in the sun, listening to the eclectic cries of the street vendors, and committing them to paper.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Rosaria's Vision came to her on a particularly frigid night.<br>Things were getting desperate for the bandit gang — people were starving and the food supplies were dwindling.<br>Never able to eat her fill, Rosaria was driven by hunger to flee into the freezing wind rather than continue another second with the hard labor she was forced to endure.<br>One of the elders of the gang pursued her and brought her back.<br>He was the very person who had taken her from the village of her birth, and the one who had taught her how to kill.<br>\"Fleeing makes you a traitor, and traitors can only earn their freedom through victory in combat.\"<br>The old bandit tossed Rosaria an old dagger.<br>\"Well, come on then! Kill me, and you can leave this place. I'm long in the tooth now, while you've got youth on your side. You can do this, can't ya?\"<br>No one thought that she would be able to kill him — and yet, the old lion would indeed fall by the newborn cub's claws.<br>Thus did the bandits lose an old member and welcome a new one that very night.<br>The bandits were reluctant to accept Rosaria at first since she had slain one of their own, but they quickly had a change of heart after seeing the Vision in her hand.<br>Surely, a Vision wielder had to be far stronger than some old coot who was about to kick the bucket right? And she ate less, to boot... They could save some food this way.<br>Meanwhile, a question crept into Rosaria's frozen heart:<br>Did he let me replace him on purpose? ...Could a false father have harbored genuine affection for a child he stole so arbitrarily?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Listen disciple, if you've got a problem you can't handle, then I'm the one for the job. But if you're looking for prayer, you'd better find some other Sister<br>...Huh? You're not a disciple?",
                 "Tips": []
             },
             {
-                "Title": "ロサリアの悩み…",
-                "Content": "はぁ…来月の合唱コンクール、参加したくなかったのにヴィクトリアに名指しで指名されたわ…",
+                "Title": "Chat: Boredom",
+                "Content": "Don't we have a job to do?",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "獣肉のワイン煮込みは食べたことある？お酒と大きなお肉を一つの皿でいただけるの、最高の一品よ。",
+                "Title": "Chat: Overtime",
+                "Content": "Everything is negotiable, except overtime.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "ハ…ハッシュドポテトにジャム？信じられない！",
+                "Title": "Chat: Life in Mondstadt",
+                "Content": "Work hard and live each day to the fullest. That is what life in Mondstadt is all about, isn't it?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "どうやら、私たちって好みが合うみたいね。",
+                "Title": "When It Rains",
+                "Content": "This will slow things down.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "少なくとも、お腹は満たせるわね。",
+                "Title": "When Thunder Strikes",
+                "Content": "...What a nuisance.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "君、こういう食べ物に興味があるの？",
+                "Title": "When It Snows",
+                "Content": "We should keep moving, but watch your step in the snow.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "今日は君の誕生日ね、何か片付けてほしい人や用事はある？手伝ってあげてもいいわ、もちろん内緒でね。",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Blessings from the Anemo Archon Barsibato? Wait... no, it's Bartobas...?",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "うん、いい感じね。",
+                "Title": "Good Morning",
+                "Content": "*yawn* Good morning... I've missed morning mass, haven't I? Ugh, it starts too early anyway.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "I'd say I sleep even better in the afternoon sun. You should try it sometime.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening. Don't expect to see me at prayer tonight... And don't ask why.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Go ahead, take a break. I'll handle things here.",
+                "Tips": []
+            },
+            {
+                "Title": "About Rosaria: Sister",
+                "Content": "Me? I'm just another ordinary person. Church, work... I just do what I have to do.",
+                "Tips": []
+            },
+            {
+                "Title": "About Rosaria: Troubles",
+                "Content": "Each of the Sisters is worse than the next. If it's not about prayer, then it's about choir or some other thing I'm supposed to participate in... I'm trying to stay out of sight, so don't you dare tell them you saw me here.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Beliefs",
+                "Content": "Perhaps a god has the power to protect everyone if they would choose to do so, but that would never happen. Otherwise, people's suffering couldn't ever be taken seriously.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Prayer",
+                "Content": "Pray. Not for the gods, nor the betterment of others... but for yourself.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Battle",
+                "Content": "Don't overdo it. Let me take care of the dirty work.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "A Vision... Could be proof of strength, or a medal for having survived... who knows? There're two sides to every coin. I won't limit my Vision with ceremonies and definitions. It witnesses me, and I witness it, that's all.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "You don't always know why good things happen, or why we should be happy about them. Heh... But if you ever face a problem too big to handle, don't give up hope. You never know, someone may be there to help, even if you can't see them.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "I take no interest in plant life and the sort, but the dandelion is an exception. How such a simple flower could turn into such a delectable wine is beyond me. A glass of dandelion wine after work is even better than sleeping in on Sunday.",
+                "Tips": []
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "Isn't it obvious? There's more than meets the eye to that rich tycoon. He's confident, yet discreet... and even a little bit dangerous.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaeya",
+                "Content": "Wine has its uses... like revealing someone's true colors, for example. Smooth talk is Kaeya's veil, but being me, I can see right through it. Hah, you should see him when he's drunk.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Venti",
+                "Content": "There's something extremely interesting about this bard... I can't quite put my finger on it. There's something that makes him different from the others in Mondstadt.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Barbara",
+                "Content": "Barbara is like a thorn in my side, always nagging me about mass and choir practice. I wouldn't be surprised if Sister Victoria specifically asked her to keep an eye on me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Jean",
+                "Content": "She's not only competent in her own work but also somehow manages to clear up various matters for others... Huh. Now that's a woman who deserves admiration.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Albedo",
+                "Content": "He's like an oil painting you find hanging on the wall in some ancient hall, profound and mysterious... hard to see through. But what can I say, I find people with stories... interesting.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "Although I deplore those who play truant on a job, I respect her punctuality when it comes to closing up for the day.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Klee",
+                "Content": "Trouble, and lots of it. Although, it is sort of a cute kind of trouble...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Varka",
+                "Content": "I'm sure Varka means well, but his long-winded conversations get real old real quick. Although, he does really care for those around him, doesn't he?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Her Father",
+                "Content": "Father? I'm not familiar with the word. You could say that I don't have one — could also say I have many, too. What's it to you?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Rosaria: I",
+                "Content": "Let's forgo the formalities. I'm here to finish a job. Just leave the dirty work to me.",
+                "Tips": []
+            },
+            {
+                "Title": "More About Rosaria: II",
+                "Content": "What's weird about a Sister without reverence for the gods? There are hunters who don't eat pork, and fisherman who don't eat fish, aren't there? Just because you do something doesn't mean you love to do it. That's how every job goes.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Rosaria: III",
+                "Content": "This year's Dandelion Wine is sinfully good. Care for a glass?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Rosaria: IV",
+                "Content": "Mondstadt is a beast of light, both old and young. Old in the sense that it constantly requires someone's protection, yet too young to ever survive on its own. That's why there's people like me. I care for Mondstadt just as the other Sisters care for the believers, we are all guiding that which we love onward on the path towards freedom. Huh? Why do I call it a beast of light? Because people like myself can only be found in the dark...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Rosaria: V",
+                "Content": "I sometimes feel that my former selves from years past still exist alongside me, urging me on. I'm sure you know the feeling, too. Even if you decide to venture down a new path, don't just abandon the former you. For that is the foundation upon which you now take footing. Do not fear your past, and do not be scared to come to grips with it.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Rosaria's Hobbies",
+                "Content": "There are some troubles that only a stiff drink can take away. That being said, I never get drunk.",
+                "Tips": []
+            },
+            {
+                "Title": "Rosaria's Troubles",
+                "Content": "Ugh, definitely skipping next month's choir concert, but I bet Sister Victoria will be personally taking roll... What a nuisance.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "Have you ever tried Beef Bourguignon? Big chunks of meat with the smooth taste of alcohol... Mmm, it's delectable.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "You mean I'm supposed to dip this hash brown in jam? Ugh, this is sacrilege!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "It seems that our tastes are aligned when it comes to food.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "At least I'll be able to eat my fill with this.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Do you really like this food?",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Today's your birthday, so if you have any dirty work that needs taking care of, I can give you a hand... Just don't tell anybody, got it?",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Hmm, just what I needed.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "何か手伝ってほしいことはある？今ちょうど手が空いてるの。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "You have a job for me? I've got time.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "能力が高くなれば、仕事の効率も上がるわね。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Good. Getting stronger means finishing jobs quicker.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "戦闘と殺戮に長けている私でも、これほどの力を持ったことはないわね…祝福してくれてありがとう。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I'm no stranger to spilling blood, but never have I possessed such power before. For such blessings, I give you thanks.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "はっ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Hyah!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "許さない！",
+                "Title": "Elemental Skill: II",
+                "Content": "Judgment!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "あきらめて！",
+                "Title": "Elemental Skill: III",
+                "Content": "You can't run!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "ヴァーディクト！",
+                "Title": "Elemental Burst: I",
+                "Content": "Punishment!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "震えなさい！",
+                "Title": "Elemental Burst: II",
+                "Content": "Shiver!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "眠るのよ…",
+                "Title": "Elemental Burst: III",
+                "Content": "Lights out...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "…悪くないんじゃない。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "...Hm, there are a few interesting trinkets here.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "まあまあかしら。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I suppose it wasn't too much trouble.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "いい気分ね。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "That felt... pretty good.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "こいつ…ふんっ。",
+                "Title": "Low HP: I",
+                "Content": "Hmph. Things are getting interesting...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "残業ね。",
+                "Title": "Low HP: II",
+                "Content": "Looks like overtime today.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "やるわねっ！",
+                "Title": "Low HP: III",
+                "Content": "So you know your stuff, huh?",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "さがって！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Let me handle this!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "落ち着いて！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Don't try to be a hero!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "これも悪くないわ…",
+                "Title": "Fallen: I",
+                "Content": "At least... no more... work.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "これも…運命なの…",
+                "Title": "Fallen: II",
+                "Content": "Maybe this is just... fate's dark design.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "うっ…ここまでなの…",
+                "Title": "Fallen: III",
+                "Content": "Is this... my final job?",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "なんの。",
+                "Title": "Light Hit Taken: I",
+                "Content": "I see how it is.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "ちっ、面倒ね！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Ugh, what a nuisance!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "また新しい仕事？",
+                "Title": "Joining Party: I",
+                "Content": "I hear you've got a job for me.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "うまくいくといいわね。",
+                "Title": "Joining Party: II",
+                "Content": "Make sure to keep up.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "ふぅ…さっさと片付けるわよ。",
+                "Title": "Joining Party: III",
+                "Content": "Sooner we're done, the better.",
                 "Tips": []
             }
         ]
@@ -457,15 +457,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340009,
-                "Name": "教会の自由人へ",
-                "Desc": "ロサリアの衣装。彼女のためだけに教会から贈られた特注品のようだ。",
+                "Name": "To the Church's Free Spirit",
+                "Desc": "Rosaria's outfit. This seems to have been custom-made for her by the Church.",
                 "Icon": "UI_AvatarIcon_RosariaCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "棘の処刑",
-                "Desc": "ロサリアの衣装。ロサリアによる改造を施された西風教会シスターの制服。",
+                "Name": "Executor's Thorns",
+                "Desc": "Rosaria's outfit. Rosaria has heavily modified this particular Church of Favonius uniform.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -473,17 +473,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108234,
             "JD": 108033,
-            "Name": "<b>ヴァーディクトディナー</b>",
-            "Eff": "選択したキャラのHP上限の30%を回復し、さらにHPを1750回復する。",
-            "Desc": "ロサリアのオリジナル料理。「暗黒」のとげが付いているため、最初はどこから食べたらいいのかわからない。周りの飾り物をやっとのことで外し、口にすると驚きの美味しさがやわらかい鳥肉から炸裂する。食す者の表情をロサリアは決して見逃さない。相手のリアクションを見た彼女はご満悦のようだ。",
+            "Name": "<b></b>",
+            "Eff": "Restores 30% of Max HP and an additional 1,750 HP to the selected character.",
+            "Desc": "Rosaria's specialty. The seemingly dark thorns make it hard to know how to begin tucking in. After some effort, you manage to clear the ornamentation away... and to your surprise, the first taste of the tender chicken unveils a shockingly lovely taste. As Rosaria studies your reaction, she seems pleased.",
             "Recipe": {
                 "100064": 2,
                 "100012": 2
             }
         },
         "Namecard": {
-            "Name": "<b>ロサリア·苦役</b>",
-            "Desc": "名刺の飾り紋。<br>人々が醸し出す暖かさと優しさは、彼女にとって必ず返さなければいけない恩恵。同時に、彼女に一生付きまとう苦役でもある。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>The unselfish warmth and goodwill of the people is, to her, a kindness that she must repay, and so it is an indenture that follows her forever.",
             "Pic": "UI_NameCardPic_Rosaria_P"
         }
     }

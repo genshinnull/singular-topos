@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 금궤 침술",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>전방을 향해 최대 4번 공격해 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해, 짧은 영창 후 전방 구역에 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>풀 원소의 힘을 모아, 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다",
+                        "Name": "Normal Attack: The Classics of Acupuncture",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks that deal <color style='color:#99FF88;'>Dendro DMG</color> to opponents in front of him.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#99FF88;'>AoE Dendro DMG</color> to opponents in front of him after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the might of Dendro, Baizhu plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "37.37%",
                                     "40.173%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "36.425%",
                                     "39.157%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
-                                    "22.542%*2",
-                                    "24.232%*2",
-                                    "25.923%*2",
-                                    "28.177%*2",
-                                    "29.868%*2",
-                                    "31.558%*2",
-                                    "33.812%*2",
-                                    "36.067%*2",
-                                    "38.321%*2",
-                                    "40.575%*2",
-                                    "42.829%*2",
-                                    "45.083%*2",
-                                    "47.901%*2",
-                                    "50.719%*2",
-                                    "53.536%*2"
+                                    "22.542%×2",
+                                    "24.232%×2",
+                                    "25.923%×2",
+                                    "28.177%×2",
+                                    "29.868%×2",
+                                    "31.558%×2",
+                                    "33.812%×2",
+                                    "36.067%×2",
+                                    "38.321%×2",
+                                    "40.575%×2",
+                                    "42.829%×2",
+                                    "45.083%×2",
+                                    "47.901%×2",
+                                    "50.719%×2",
+                                    "53.536%×2"
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "54.138%",
                                     "58.198%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "121.04%",
                                     "130.118%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt",
-                                    "50.0pt"
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "태소 진단",
-                        "Desc": "사역령이 적 사이를 오가며 공격해 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br>최대 3번 공격하거나 혹은 주변에 적이 없는 경우 사역령은 돌아와서 근처에 있는 파티 내 모든 캐릭터의 HP를 회복시킨다. 회복량은 백출 HP 최대치의 영향을 받는다.<br><br><i>의사가 허와 실을 구분할 수 있으면 「사전에 병의 근원을 해결」할 수 있다</i>",
+                        "Name": "Universal Diagnosis",
+                        "Desc": "Controls a Gossamer Sprite that cruises and attacks nearby opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color>.<br>After it performs 3 attacks or if there are no opponents nearby, the Sprite will return, healing all nearby party members based on Baizhu's Max HP.<br><br><i>Those in the medical field who can read true signs of illness from false ones may even cure people before any symptoms can show.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Baizhuer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "79.2%",
                                     "85.14%",
@@ -211,116 +211,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "치유량",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 8.0%+770.37549",
-                                    "HP 최대치의 8.6%+847.42377",
-                                    "HP 최대치의 9.2%+930.8927",
-                                    "HP 최대치의 10.0%+1020.78235",
-                                    "HP 최대치의 10.6%+1117.09265",
-                                    "HP 최대치의 11.2%+1219.82361",
-                                    "HP 최대치의 12.0%+1328.97534",
-                                    "HP 최대치의 12.8%+1444.54773",
-                                    "HP 최대치의 13.6%+1566.54077",
-                                    "HP 최대치의 14.4%+1694.95459",
-                                    "HP 최대치의 15.2%+1829.78906",
-                                    "HP 최대치의 16.0%+1971.04419",
-                                    "HP 최대치의 17.0%+2118.71997",
-                                    "HP 최대치의 18.0%+2272.81641",
-                                    "HP 최대치의 19.0%+2433.33374"
+                                    "8.0% Max HP+770.37549",
+                                    "8.6% Max HP+847.42377",
+                                    "9.2% Max HP+930.8927",
+                                    "10.0% Max HP+1020.78235",
+                                    "10.6% Max HP+1117.09265",
+                                    "11.2% Max HP+1219.82361",
+                                    "12.0% Max HP+1328.97534",
+                                    "12.8% Max HP+1444.54773",
+                                    "13.6% Max HP+1566.54077",
+                                    "14.4% Max HP+1694.95459",
+                                    "15.2% Max HP+1829.78906",
+                                    "16.0% Max HP+1971.04419",
+                                    "17.0% Max HP+2118.71997",
+                                    "18.0% Max HP+2272.81641",
+                                    "19.0% Max HP+2433.33374"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "치유 전형론",
-                        "Desc": "진맥 상태에 진입해 <color style='color:#99FF88;'>풀 원소 피해</color>에 250%의 흡수 효과가 있는 무간 보호막을 생성한다.<br>진맥 상태에서는 2.5초마다 새로운 무간 보호막을 생성한다.<br><br>무간 보호막은 다음 상황에서 현재 필드 위에 있는 자신의 캐릭터의 HP를 회복시키고, 영맥 공격을 발동해 적에게 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 회복량은 백출 HP 최대치에 영향을 받는다:<br> · 캐릭터가 무간 보호막의 보호를 받는 상태에서 새로운 무간 보호막이 생성될 경우<br> · 무간 보호막의 효과가 종료되거나 피해를 받아 파괴된 경우<br><br><i>천지의 이치에 통달하고 기로 체외를 지키며 맑은 정신을 유지한다면 천수를 누리리라</i>",
+                        "Name": "Holistic Revivification",
+                        "Desc": "Enters the Pulsing Clarity state, creating a Seamless Shield that absorbs <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness.<br>While in this state, Baizhu will generate a new Seamless Shield every 2.5s.<br><br>The Seamless Shield will heal your own active character based on Baizhu's Max HP and attack opponents by unleashing Spiritveins, dealing <color style='color:#99FF88;'>Dendro DMG</color> under the following circumstances:<br> · When a character is under the protection of a Seamless Shield and a new Seamless Shield is generated.<br> · When the Seamless Shield's effects expire, or when it is shattered.<br><br><i>If you can perceive the heavens and the earth, defend against malignant auras with the flow of qi, and keep your mind clear, surely nothing can hinder you.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_E_Baizhuer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "무간 보호막 흡수량",
+                                "Desc": "Seamless Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "HP 최대치의 0.8%+77.03752",
-                                    "HP 최대치의 0.86%+84.74235",
-                                    "HP 최대치의 0.92%+93.08924",
-                                    "HP 최대치의 1.0%+102.0782",
-                                    "HP 최대치의 1.06%+111.70923",
-                                    "HP 최대치의 1.12%+121.98233",
-                                    "HP 최대치의 1.2%+132.89749",
-                                    "HP 최대치의 1.28%+144.45473",
-                                    "HP 최대치의 1.36%+156.65404",
-                                    "HP 최대치의 1.44%+169.49541",
-                                    "HP 최대치의 1.52%+182.97885",
-                                    "HP 최대치의 1.6%+197.10435",
-                                    "HP 최대치의 1.7%+211.87193",
-                                    "HP 최대치의 1.8%+227.28157",
-                                    "HP 최대치의 1.9%+243.3333"
+                                    "0.8% Max HP+77.03752",
+                                    "0.86% Max HP+84.74235",
+                                    "0.92% Max HP+93.08924",
+                                    "1.0% Max HP+102.0782",
+                                    "1.06% Max HP+111.70923",
+                                    "1.12% Max HP+121.98233",
+                                    "1.2% Max HP+132.89749",
+                                    "1.28% Max HP+144.45473",
+                                    "1.36% Max HP+156.65404",
+                                    "1.44% Max HP+169.49541",
+                                    "1.52% Max HP+182.97885",
+                                    "1.6% Max HP+197.10435",
+                                    "1.7% Max HP+211.87193",
+                                    "1.8% Max HP+227.28157",
+                                    "1.9% Max HP+243.3333"
                                 ]
                             },
                             {
-                                "Desc": "무간 보호막 지속 시간",
+                                "Desc": "Seamless Shield Duration",
                                 "ParamLevelList": [
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초",
-                                    "2.5초"
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "무간 보호막 치유량",
+                                "Desc": "Seamless Shield Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 5.2%+500.74408",
-                                    "HP 최대치의 5.59%+550.82544",
-                                    "HP 최대치의 5.98%+605.08026",
-                                    "HP 최대치의 6.5%+663.50854",
-                                    "HP 최대치의 6.89%+726.11023",
-                                    "HP 최대치의 7.28%+792.88538",
-                                    "HP 최대치의 7.8%+863.83398",
-                                    "HP 최대치의 8.32%+938.95605",
-                                    "HP 최대치의 8.84%+1018.25153",
-                                    "HP 최대치의 9.36%+1101.72046",
-                                    "HP 최대치의 9.88%+1189.36292",
-                                    "HP 최대치의 10.4%+1281.17871",
-                                    "HP 최대치의 11.05%+1377.16797",
-                                    "HP 최대치의 11.7%+1477.33069",
-                                    "HP 최대치의 12.35%+1581.66687"
+                                    "5.2% Max HP+500.74408",
+                                    "5.59% Max HP+550.82544",
+                                    "5.98% Max HP+605.08026",
+                                    "6.5% Max HP+663.50854",
+                                    "6.89% Max HP+726.11023",
+                                    "7.28% Max HP+792.88538",
+                                    "7.8% Max HP+863.83398",
+                                    "8.32% Max HP+938.95605",
+                                    "8.84% Max HP+1018.25153",
+                                    "9.36% Max HP+1101.72046",
+                                    "9.88% Max HP+1189.36292",
+                                    "10.4% Max HP+1281.17871",
+                                    "11.05% Max HP+1377.16797",
+                                    "11.7% Max HP+1477.33069",
+                                    "12.35% Max HP+1581.66687"
                                 ]
                             },
                             {
-                                "Desc": "영맥 스킬 피해",
+                                "Desc": "Spiritvein DMG",
                                 "ParamLevelList": [
                                     "97.064%",
                                     "104.344%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "진맥 지속 시간",
+                                "Desc": "Pulsing Clarity Duration",
                                 "ParamLevelList": [
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초",
-                                    "14.0초"
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s",
+                                    "14.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "오운의 순환",
-                        "Desc": "파티 내 자신의 현재 필드 위 캐릭터의 HP에 따라 백출은 다양한 효과를 획득한다:<br> · HP 50% 미만 시, 백출은 치유 보너스를 20% 획득한다.<br> · HP 50% 이상 시, 백출은 <color style='color:#99FF88;'>풀 원소 피해 보너스</color>를 25% 획득한다",
+                        "Name": "Five Fortunes Forever",
+                        "Desc": "Baizhu gains different effects according to the current HP of your current active character:<br> · When their HP is less than 50%, Baizhu gains 20% Healing Bonus.<br> · When their HP is equal to or more than 50%, Baizhu gains 25% <color style='color:#99FF88;'>Dendro DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Baizhuer_05"
                     },
                     {
-                        "Name": "변화의 법칙",
-                        "Desc": "<color style='color:#FFD780;'>무간 보호막</color>의 치유를 받은 캐릭터는 「목운의 해」 효과를 획득한다: 백출 HP 최대치의 50000pt 범위 내에서 1000pt마다 해당 캐릭터가 연소, 개화, 만개, 발화 반응으로 주는 피해가 2% 증가하고 촉진, 발산 반응으로 주는 피해가 0.8% 증가한다. 지속 시간: 6초",
+                        "Name": "All Things Are of the Earth",
+                        "Desc": "Characters who are healed by <color style='color:#FFD780;'>Seamless Shields</color> will gain the Year of Verdant Favor effect: Each 1,000 Max HP that Baizhu possesses that does not exceed 50,000 will increase the Burning, Bloom, Hyperbloom, and Burgeon reaction DMG dealt by these characters by 2%, and will increase the DMG Bonus provided by Aggravate and Spread by 0.8%. This effect lasts 6s.",
                         "Icon": "UI_Talent_S_Baizhuer_06"
                     },
                     {
-                        "Name": "약초 음미",
-                        "Desc": "백출이 파티에 존재하는 상황에서 일부 채집물과 상호작용하면 파티 내 자신의 현재 필드 위 캐릭터가 백출 HP 최대치의 2.5%만큼 HP를 회복한다",
+                        "Name": "Herbal Nourishment",
+                        "Desc": "When Baizhu is in the party, interacting with certain harvestable items will heal your current active character for 2.5% of Baizhu's Max HP.",
                         "Icon": "UI_Talent_S_Baizhuer_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "고통 감지",
-                        "Desc": "<color style='color:#FFD780;'>태소 진단</color>의 사용 가능 횟수가 1회 증가한다",
+                        "Name": "Attentive Observation",
+                        "Desc": "<color style='color:#FFD780;'>Universal Diagnosis</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Baizhuer_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "환자 진단",
-                        "Desc": "파티 내 현재 자신의 필드 위 캐릭터의 공격이 주변 적에게 명중 시, 백출은 사역령 · 절을 발동한다.<br>사역령 · 절은 최대 1회 공격 후 돌아오며 백출 공격력의 250%만큼 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 또한 <color style='color:#FFD780;'>태소 진단</color> 사역령 회복량의 20%만큼 HP를 회복시킨다.<br>해당 방식으로 주는 피해는 원소전투 스킬 피해로 간주한다.<br>5초마다 최대 1회 발동된다",
+                        "Name": "Incisive Discernment",
+                        "Desc": "When your own active character hits a nearby opponent with their attacks, Baizhu will unleash a Gossamer Sprite: Splice.<br>Gossamer Sprite: Splice will initiate 1 attack before returning, dealing 250% of Baizhu's ATK as <color style='color:#99FF88;'>Dendro DMG</color> and healing for 20% of <color style='color:#FFD780;'>Universal Diagnosis</color>'s Gossamer Sprite's normal healing.<br>DMG dealt this way is considered Elemental Skill DMG.<br>This effect can be triggered once every 5s.",
                         "Icon": "UI_Talent_S_Baizhuer_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "기운 안정",
-                        "Desc": "<color style='color:#FFD780;'>치유 전형론</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "All Aspects Stabilized",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Holistic Revivification</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Baizhuer_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "죽음 고찰",
-                        "Desc": "<color style='color:#FFD780;'>치유 전형론</color> 발동 후 15초 동안 근처에 있는 파티 내 모든 캐릭터의 원소 마스터리가 80pt 증가한다",
+                        "Name": "Ancient Art of Perception",
+                        "Desc": "For 15s after <color style='color:#FFD780;'>Holistic Revivification</color> is used, Baizhu will increase all nearby party members' Elemental Mastery by 80.",
                         "Icon": "UI_Talent_S_Baizhuer_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "숨은 병",
-                        "Desc": "<color style='color:#FFD780;'>태소 진단</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "The Hidden Ebb and Flow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Universal Diagnosis</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Baizhuer_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "병과 건강",
-                        "Desc": "<color style='color:#FFD780;'>치유 전형론</color>의 영맥으로 주는 피해가 백출 HP 최대치의 8%만큼 증가한다.<br>또한 <color style='color:#FFD780;'>사역령</color> 또는 사역령 · 절이 적에게 명중 시 100% 확률로 <color style='color:#FFD780;'>치유 전형론</color>의 무간 보호막이 생성된다. 해당 효과는 사역령 또는 사역령 · 절 1개당 1번만 발동된다",
+                        "Name": "Elimination of Malicious Qi",
+                        "Desc": "Increases the DMG dealt by <color style='color:#FFD780;'>Holistic Revivification</color>'s Spiritveins by 8% of Baizhu's Max HP.<br>Additionally, when a <color style='color:#FFD780;'>Gossamer Sprite</color> or Gossamer Sprite: Splice hits opponents, there is a 100% chance of generating one of <color style='color:#FFD780;'>Holistic Revivification</color>'s Seamless Shields. This effect can only be triggered once by each Gossamer Sprite or Gossamer Sprite: Splice.",
                         "Icon": "UI_Talent_S_Baizhuer_04"
                     }
                 ]

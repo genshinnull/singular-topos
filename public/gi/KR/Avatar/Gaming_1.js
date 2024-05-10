@@ -2280,14 +2280,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 별의 발톱",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속적으로 소모해 대검을 휘둘러 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Stellar Rend",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "83.856%",
                                     "90.681%",
@@ -2307,7 +2307,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "79.044%",
                                     "85.478%",
@@ -2327,7 +2327,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "106.646%",
                                     "115.326%",
@@ -2347,7 +2347,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "127.949%",
                                     "138.364%",
@@ -2367,7 +2367,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -2387,7 +2387,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -2407,47 +2407,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "64.146%",
                                     "69.367%",
@@ -2467,7 +2467,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "128.264%/160.208%",
                                     "138.704%/173.249%",
@@ -2489,14 +2489,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "도약하는 영물",
-                        "Desc": "짐승춤 기술로 전방으로 돌진하고 목표 또는 지형에 접촉하면 공중으로 높이 도약한다.<br>가명이 원소전투 스킬 · 도약하는 영물로 도약한 후, 즉시 낙하 공격을 진행하면 더 강력한 낙하 공격 · 태평 기원을 발동한다.<br><br><color style='color:#FFD780;'>낙하 공격 · 태평 기원</color><br>원소전투 스킬 · 도약하는 영물로 발동한 낙하 공격으로 주는 피해가 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#FF9999;'>불 원소 피해</color>로 전환된다. 또한 착지 시 가명의 일정 HP를 소모한다. 해당 방식으로 가명의 HP는 최대 10%까지 감소한다.<br>태평 기원으로 주는 피해는 낙하 공격 피해로 간주한다.<br><br><i>「상서로운 짐승이 높이 뛰어오르는 건, 상서로운 기운과 재물운이 도착했다는 것을 상징해. 다들 더 정진하기 바랄게!」</i>",
+                        "Name": "Bestial Ascent",
+                        "Desc": "Pounces forward using the Wushou arts, leaping high into the air after coming into contact with a target or surface.<br>After Gaming has used Bestial Ascent to rise into the air, if he immediately uses a Plunging Attack, he will use the especially powerful Plunging Attack: Charmed Cloudstrider instead.<br><br><color style='color:#FFD780;'>Plunging Attack: Charmed Cloudstrider</color><br>The DMG from Plunging Attacks caused by Bestial Ascent is converted to <color style='color:#FF9999;'>Pyro DMG</color> that cannot be overridden by other elemental infusions. Upon landing, Gaming will consume a fixed amount of HP. Gaming's HP cannot be reduced below 10% by this method.<br>Charmed Cloudstrider DMG is considered Plunging Attack DMG.<br><br><i>\"Auspicious beasts leap high to pluck the greens — that symbolizes good fortune and knowing how to make some serious green, y'know — so may we all rise to new heights, one step at a time!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Gaming_01",
                         "ParamDesc": [
                             {
-                                "Desc": "낙하 공격 · 태평 기원 피해",
+                                "Desc": "Plunging Attack: Charmed Cloudstrider DMG",
                                 "ParamLevelList": [
                                     "230.4%",
                                     "247.68%",
@@ -2516,56 +2516,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP 소모",
+                                "Desc": "HP Cost",
                                 "ParamLevelList": [
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%",
-                                    "HP 최대치의 15.0%"
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP",
+                                    "15.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "찬란한 금예춤",
-                        "Desc": "짐승춤 태세를 취한 가명이 잠시 <color style='color:#FF9999;'>불 원소를 부착</color>한다. 또한 일정 HP를 회복하고, 든든한 동료 산예 · 문동이를 소환해 목표를 내려찍어 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>내려찍기를 완료한 후, 산예 · 문동이는 주변으로 굴러 떨어진 다음 가명의 위치로 이동한다. 가명과 합류에 성공하면 산예 · 문동이는 퇴장하고 가명의 원소전투 스킬 「도약하는 영물」의 재사용 대기시간이 갱신된다.<br>짐승춤 태세 지속 시간 동안 가명의 경직 저항력이 증가한다. 또한 낙하 공격 · 태평 기원으로 착지하거나 도약하는 영물의 전방 돌진 종료 시, 가명의 HP가 50%를 초과한 상태일 경우 다시 산예 · 문동이를 소환한다.<br>가명 자신의 산예 · 문동이는 필드 위에 최대 1마리만 동시에 존재할 수 있다.<br>효과는 가명이 필드를 떠나면 사라진다.<br><br><i>「금예가 상서로운 기운을 뿜어내고 불나무에 은꽃이 피네. 봐, 이건 번성과 재물운을 상징해」</i>",
+                        "Name": "Suanni's Gilded Dance",
+                        "Desc": "Gaming enters Wushou Stance, briefly applying <color style='color:#FF9999;'>Pyro</color> to him, recovering a fixed amount of HP, and summons his companion, the Suanni Man Chai, to smash into his target, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>After bashing its target, Man Chai will roll to a nearby location before moving towards Gaming. When it links up with Gaming, Man Chai will leave the field and reset the CD for Gaming's Elemental Skill, Bestial Ascent.<br>While Wushou Stance is active, his resistance to interruption is increased, and when Gaming lands with Charmed Cloudstrider attack or completes the forward pounce attack from Bestial Ascent with over 50% HP, he will summon Man Chai again.<br>Each Gaming can only have 1 Man Chai on the field simultaneously.<br>This effect will be canceled once Gaming leaves the field.<br><br><i>\"The gilded Suanni spits out fortune like a fireworks show! Hey, now that's what's called prosperity, when business is really 'booming'!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Gaming_01",
                         "ParamDesc": [
                             {
-                                "Desc": "산예 · 문동이 내려찍기 피해",
+                                "Desc": "Suanni Man Chai Smash DMG",
                                 "ParamLevelList": [
                                     "370.4%",
                                     "398.18%",
@@ -2585,67 +2585,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "스킬 치유량",
+                                "Desc": "Skill Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%",
-                                    "HP 최대치의 30.0%"
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP",
+                                    "30.0% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "짐승춤 태세 지속 시간",
+                                "Desc": "Wushou Stance Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2669,56 +2669,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "태평의 춤",
-                        "Desc": "<color style='color:#FFD780;'>도약하는 영물</color>의 낙하 공격 · 태평 기원이 적에게 명중한 후, 가명이 0.2초마다 자신의 HP 최대치의 1.5%에 해당하는 HP를 1회 회복한다. 지속 시간: 0.8초",
+                        "Name": "Dance of Amity",
+                        "Desc": "After <color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider hits an opponent, Gaming will regain 1.5% of his Max HP once every 0.2s for 0.8s.",
                         "Icon": "UI_Talent_S_Gaming_05"
                     },
                     {
-                        "Name": "상서로운 연기",
-                        "Desc": "가명의 HP가 50% 미만 시, 받는 치유 보너스를 20% 획득한다. 가명의 HP가 50% 이상 시, 낙하 공격 · 태평 기원으로 주는 피해가 20% 증가한다",
+                        "Name": "Air of Prosperity",
+                        "Desc": "When Gaming has less than 50% HP, he will receive a 20% Incoming Healing Bonus. When Gaming has 50% HP or more, Plunging Attack: Charmed Cloudstrider will deal 20% more DMG.",
                         "Icon": "UI_Talent_S_Gaming_06"
                     },
                     {
-                        "Name": "돌진하는 영물",
-                        "Desc": "낮(6시-18시)에 파티 내 자신의 캐릭터가 속행 효과를 획득한다: 이동 속도 10% 증가<br>속행 효과는 비경, 영역 토벌, 나선 비경에서 적용되지 않는다. 또한 속행 효과는 중첩되지 않는다",
+                        "Name": "The Striding Beast",
+                        "Desc": "During the day (06:00 – 18:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
                         "Icon": "UI_Talent_S_Dehya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "통명의 가호",
-                        "Desc": "<color style='color:#FFD780;'>찬란한 금예춤</color>의 산예 · 문동이가 가명과 합류에 성공하면 가명이 HP를 15% 회복한다",
+                        "Name": "Bringer of Blessing",
+                        "Desc": "When the Suanni Man Chai from <color style='color:#FFD780;'>Suanni's Gilded Dance</color> meets back up with Gaming, it will heal 15% of Gaming's HP.",
                         "Icon": "UI_Talent_S_Gaming_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "매화 밟기",
-                        "Desc": "가명이 치유 받을 시 이번 치유 회복량이 초과된 경우, 가명의 공격력이 20% 증가한다. 지속 시간: 5초",
+                        "Name": "Plum Blossoms Underfoot",
+                        "Desc": "When Gaming receives healing and this instance of healing overflows, his ATK will be increased by 20% for 5s.",
                         "Icon": "UI_Talent_S_Gaming_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "무대 울리기",
-                        "Desc": "<color style='color:#FFD780;'>도약하는 영물</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Awakening Spirit",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Bestial Ascent</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Gaming_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "높은 공중제비",
-                        "Desc": "<color style='color:#FFD780;'>도약하는 영물</color>의 낙하 공격 · 태평 기원이 적에게 명중 시, 가명이 원소 에너지를 2pt 회복한다. 해당 효과는 0.2초마다 최대 1회 발동된다",
+                        "Name": "Soar Across Mountains",
+                        "Desc": "When <color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider hits an opponent, it will restore 2 Energy to Gaming. This effect can be triggered once every 0.2s.",
                         "Icon": "UI_Talent_S_Gaming_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "퇴마의 포효",
-                        "Desc": "<color style='color:#FFD780;'>찬란한 금예춤</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Evil-Daunting Roar",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Suanni's Gilded Dance</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Gaming_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "조련의 달인",
-                        "Desc": "<color style='color:#FFD780;'>도약하는 영물</color>의 낙하 공격 · 태평 기원의 치명타 확률이 20% 증가하고 치명타 피해가 40% 증가하며 공격 범위도 증가한다",
+                        "Name": "To Tame All Beasts",
+                        "Desc": "<color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider CRIT Rate increased by 20% and CRIT DMG increased by 40%, and its attack radius will be increased.",
                         "Icon": "UI_Talent_S_Gaming_04"
                     }
                 ]

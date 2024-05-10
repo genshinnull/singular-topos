@@ -57,14 +57,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Подобно водной глади",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>Легко помахивает тростью, приказывая волнам выполнить до 3 атак, которые наносят <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака Облечение: Судебная оценка</color><br>Заряжаясь, Нёвиллет собирает силу вод и создаёт Печать арбитража. В этом состоянии Нёвиллет может передвигаться и менять направление перемещения, а также поглощать Капли источника в определённом радиусе.<br>Каждая поглощённая Капля увеличивает скорость создания Печати и восстанавливает HP Нёвиллета.<br>Когда заряжание остановлено, а создание Печати арбитража ещё не завершено, он проведёт заряженную атаку. Если создание завершено, он выполнит заряженную атаку: Взвешенный вердикт.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Тратит определённое количество выносливости и атакует врагов яростным кольцом воды, нанося <color style='color:#80C0FF;'>Гидро урон по площади</color>.<br><br><color style='color:#FFD780;'>Заряженная атака: Взвешенный вердикт</color><br>Выпускает клокочущие потоки, которые наносят периодический <color style='color:#80C0FF;'>Гидро урон по площади</color> по прямой линии врагам впереди.<br>Заряженная атака: Взвешенный вердикт не расходует выносливость и длится 3 сек.<br>Если HP выше 50%, во время применения этой атаки Нёвиллет постоянно теряет HP.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Собрав мощь гидро, Нёвиллет Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>.",
+                        "Name": "Normal Attack: As Water Seeks Equilibrium",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>With light flourishes, Neuvillette commands the tides to unleash a maximum of 3 attacks, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack Empowerment: Legal Evaluation</color><br>While charging up, Neuvillette will gather the power of water, forming it into a Seal of Arbitration. In this state, Neuvillette can move and change facing, and also absorb any Sourcewater Droplets in a certain AoE.<br>Every Droplet he absorbs will increase the formation speed of the Seal, and will heal Neuvillette.<br>When the charging is stopped, if the Symbol has yet to be formed, then a Charged Attack will be unleashed. If it has been formed, then a Charged Attack: Equitable Judgment will be unleashed.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina to attack opponents with a rupturing blast of water, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack: Equitable Judgment</color><br>Unleashes surging torrents, dealing continuous <color style='color:#80C0FF;'>AoE Hydro DMG</color> to all opponents in a straight-line area in front of him.<br>Equitable Judgment will not consume any Stamina and lasts 3s.<br>If Neuvillette's HP is above 50%, he will continuously lose HP while using this attack.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Neuvillette plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "54.577%",
                                     "58.67%",
@@ -84,7 +84,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "46.246%",
                                     "49.714%",
@@ -104,7 +104,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "72.338%",
                                     "77.763%",
@@ -124,7 +124,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "136.8%",
                                     "147.06%",
@@ -144,87 +144,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Периодический урон заряженной атаки: Взвешенный вердикт",
+                                "Desc": "Charged Attack: Equitable Judgment",
                                 "ParamLevelList": [
-                                    "7.319% макс. HP",
-                                    "7.914% макс. HP",
-                                    "8.51% макс. HP",
-                                    "9.361% макс. HP",
-                                    "9.957% макс. HP",
-                                    "10.638% макс. HP",
-                                    "11.574% макс. HP",
-                                    "12.51% макс. HP",
-                                    "13.446% макс. HP",
-                                    "14.467% макс. HP",
-                                    "15.488% макс. HP",
-                                    "16.509% макс. HP",
-                                    "17.531% макс. HP",
-                                    "18.552% макс. HP",
-                                    "19.573% макс. HP"
+                                    "7.319% Max HP",
+                                    "7.914% Max HP",
+                                    "8.51% Max HP",
+                                    "9.361% Max HP",
+                                    "9.957% Max HP",
+                                    "10.638% Max HP",
+                                    "11.574% Max HP",
+                                    "12.51% Max HP",
+                                    "13.446% Max HP",
+                                    "14.467% Max HP",
+                                    "15.488% Max HP",
+                                    "16.509% Max HP",
+                                    "17.531% Max HP",
+                                    "18.552% Max HP",
+                                    "19.573% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Восстановление HP",
+                                "Desc": "HP Restored",
                                 "ParamLevelList": [
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля",
-                                    "16.0% макс. HP/капля"
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet",
+                                    "16.0% Max HP/Droplet"
                                 ]
                             },
                             {
-                                "Desc": "Потеря HP",
+                                "Desc": "HP Loss",
                                 "ParamLevelList": [
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек.",
-                                    "8.0% макс. HP/0.5 сек."
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s",
+                                    "8.0% Max HP/0.5s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -244,7 +244,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -266,34 +266,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "О слёзы, я воздам",
-                        "Desc": "Призывает Бушующий ливень, который наносит врагам впереди <color style='color:#80C0FF;'>Гидро урон по площади</color>, зависящий от макс. HP Нёвиллета. После попадания по врагу будет создано 3 Капли источника поблизости.<br><br><color style='color:#FFD780;'>Архэ: Пневма</color><br>С некоторым интервалом, после Бушующего ливня нисходит пронзающая врагов Игла дыхания душ, которая наносит <color style='color:#80C0FF;'>Гидро урон</color> пневмы.<br><br><i>«Закон может пресечь всевозможные преступления, но искоренить само зло он не способен».</i>",
+                        "Name": "O Tears, I Shall Repay",
+                        "Desc": "Summons a Raging Waterfall that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> to opponents in front of Neuvillette based on his Max HP. After hitting an opponent, this skill will generate 3 Sourcewater Droplets near that opponent.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, when the Raging Waterfall descends, a Spiritbreath Thorn will descend that will pierce opponents, dealing Pneuma-aligned <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><i>\"The law can restrict all manner of crimes, but it cannot extirpate evil itself.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Neuvillette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "12.864% макс. HP",
-                                    "13.829% макс. HP",
-                                    "14.794% макс. HP",
-                                    "16.08% макс. HP",
-                                    "17.045% макс. HP",
-                                    "18.01% макс. HP",
-                                    "19.296% макс. HP",
-                                    "20.582% макс. HP",
-                                    "21.869% макс. HP",
-                                    "23.155% макс. HP",
-                                    "24.442% макс. HP",
-                                    "25.728% макс. HP",
-                                    "27.336% макс. HP",
-                                    "28.944% макс. HP",
-                                    "30.552% макс. HP"
+                                    "12.864% Max HP",
+                                    "13.829% Max HP",
+                                    "14.794% Max HP",
+                                    "16.08% Max HP",
+                                    "17.045% Max HP",
+                                    "18.01% Max HP",
+                                    "19.296% Max HP",
+                                    "20.582% Max HP",
+                                    "21.869% Max HP",
+                                    "23.155% Max HP",
+                                    "24.442% Max HP",
+                                    "25.728% Max HP",
+                                    "27.336% Max HP",
+                                    "28.944% Max HP",
+                                    "30.552% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Урон Иглы дыхания душ",
+                                "Desc": "Spiritbreath Thorn DMG",
                                 "ParamLevelList": [
                                     "20.8%",
                                     "22.36%",
@@ -313,136 +313,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Интервал Иглы дыхания душ",
+                                "Desc": "Spiritbreath Thorn Interval",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность Капли источника",
+                                "Desc": "Sourcewater Droplet Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "О волны, я возвратился",
-                        "Desc": "Выпускает сокрушающую волну, которая наносит <color style='color:#80C0FF;'>Гидро урон по площади</color> пропорциональный макс. HP Нёвиллета. Вскоре поблизости нисходит 2 ливня, наносящие <color style='color:#80C0FF;'>Гидро урон</color> по несколько меньшей площади, а в определённом радиусе впереди создаётся 6 Капель источника.<br><br><i>«Законы вступают в силу только после их оглашения. Более того, а законы природы управляли жизнью всех созданий с незапамятных времён».</i>",
+                        "Name": "O Tides, I Have Returned",
+                        "Desc": "Unleashes waves that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Neuvillette's Max HP. After a short interval, 2 waterfalls will descend and deal <color style='color:#80C0FF;'>Hydro DMG</color> in a somewhat smaller AoE, and will generate 6 Sourcewater Droplets within an area in front.<br><br><i>\"The law is only established after its publication, and above that, the laws of nature have governed all species and eras since ancient times.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Neuvillette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
-                                    "22.258% макс. HP",
-                                    "23.927% макс. HP",
-                                    "25.596% макс. HP",
-                                    "27.822% макс. HP",
-                                    "29.492% макс. HP",
-                                    "31.161% макс. HP",
-                                    "33.387% макс. HP",
-                                    "35.612% макс. HP",
-                                    "37.838% макс. HP",
-                                    "40.064% макс. HP",
-                                    "42.29% макс. HP",
-                                    "44.516% макс. HP",
-                                    "47.298% макс. HP",
-                                    "50.08% макс. HP",
-                                    "52.862% макс. HP"
+                                    "22.258% Max HP",
+                                    "23.927% Max HP",
+                                    "25.596% Max HP",
+                                    "27.822% Max HP",
+                                    "29.492% Max HP",
+                                    "31.161% Max HP",
+                                    "33.387% Max HP",
+                                    "35.612% Max HP",
+                                    "37.838% Max HP",
+                                    "40.064% Max HP",
+                                    "42.29% Max HP",
+                                    "44.516% Max HP",
+                                    "47.298% Max HP",
+                                    "50.08% Max HP",
+                                    "52.862% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Урон ливня",
+                                "Desc": "Waterfall DMG",
                                 "ParamLevelList": [
-                                    "9.105% макс. HP",
-                                    "9.788% макс. HP",
-                                    "10.471% макс. HP",
-                                    "11.382% макс. HP",
-                                    "12.065% макс. HP",
-                                    "12.748% макс. HP",
-                                    "13.658% макс. HP",
-                                    "14.569% макс. HP",
-                                    "15.479% макс. HP",
-                                    "16.39% макс. HP",
-                                    "17.3% макс. HP",
-                                    "18.211% макс. HP",
-                                    "19.349% макс. HP",
-                                    "20.487% макс. HP",
-                                    "21.625% макс. HP"
+                                    "9.105% Max HP",
+                                    "9.788% Max HP",
+                                    "10.471% Max HP",
+                                    "11.382% Max HP",
+                                    "12.065% Max HP",
+                                    "12.748% Max HP",
+                                    "13.658% Max HP",
+                                    "14.569% Max HP",
+                                    "15.479% Max HP",
+                                    "16.39% Max HP",
+                                    "17.3% Max HP",
+                                    "18.211% Max HP",
+                                    "19.349% Max HP",
+                                    "20.487% Max HP",
+                                    "21.625% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек.",
-                                    "18.0 сек."
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -466,56 +466,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Наследник древнего моря",
-                        "Desc": "Когда персонаж в отряде активирует на противнике реакции Пар, Заморозка, Заряжен, Бутонизация, Гидро Рассеивание или Гидро Кристалл, Нёвиллет получает 1 уровень Былой славы драконов. Эффект длится 30 сек. и складывается до 3 раз. Эффект повышает урон заряженной атаки: Взвешенный вердикт на 110%/125%/160% соответственно от её первоначального урона.<br>Уровни Былой славы драконов каждого типа реакции существуют независимо друг от друга.",
+                        "Name": "Heir to the Ancient Sea's Authority",
+                        "Desc": "When a party member triggers a Vaporize, Frozen, Electro-Charged, Bloom, Hydro Swirl, or a Hydro Crystallize reaction on opponents, 1 stack of Past Draconic Glories will be granted to Neuvillette for 30s. Max 3 stacks. Past Draconic Glories causes Charged Attack: Equitable Judgment to deal 110%/125%/160% of its original DMG.<br>The stacks of Past Draconic Glories created by each kind of Elemental Reaction exist independently.",
                         "Icon": "UI_Talent_S_Neuvillette_05"
                     },
                     {
-                        "Name": "Дисциплина высшего арбитра",
-                        "Desc": "За каждый 1% текущего HP свыше 30% макс. HP Нёвиллет получает 0,6% <color style='color:#80C0FF;'>бонус Гидро урона</color>. Полученный таким образом бонус может составлять до 30%.",
+                        "Name": "Discipline of the Supreme Arbitration",
+                        "Desc": "For each 1% of Neuvillette's current HP greater than 30% of Max HP, he will gain 0.6% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>. A maximum bonus of 30% can be obtained this way.",
                         "Icon": "UI_Talent_S_Neuvillette_06"
                     },
                     {
-                        "Name": "Собирайтесь подобно волнам",
-                        "Desc": "Увеличивает скорость спринта всех членов отряда под водой на 15%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Gather Like the Tide",
+                        "Desc": "Increases underwater Sprint SPD for your own party members by 15%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_S_Neuvillette_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Основа почёта",
-                        "Desc": "Когда Нёвиллет выходит на поле боя, он получает 1 уровень Былой славы драконов пассивного таланта Наследник древнего моря. Требуется разблокировать пассивный талант «Наследник древнего моря».<br>Кроме того, во время применения заряженной атаки Облечение: Судебная оценка и заряженной атаки: Взвешенный вердикт его сопротивление прерыванию увеличивается.",
+                        "Name": "Venerable Institution",
+                        "Desc": "When Neuvillette takes the field, he will obtain 1 stack of Past Draconic Glories from the Passive Talent \"Heir to the Ancient Sea's Authority.\" You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"<br>Additionally, his interruption resistance will be increased while using the Charged Attack Empowerment: Legal Evaluation and the Charged Attack: Equitable Judgment.",
                         "Icon": "UI_Talent_S_Neuvillette_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Приказание закона",
-                        "Desc": "Усиливает пассивный талант Наследник древнего моря: каждый уровень Былой славы драконов повышает крит. урон заряженной атаки: Взвешенный вердикт на 14%. Увеличение, полученное таким образом, не может превышать 42%.<br>Требуется разблокировать пассивный талант «Наследник древнего моря».",
+                        "Name": "Juridical Exhortation",
+                        "Desc": "The Passive Talent \"Heir to the Ancient Sea's Authority\" will be enhanced: Each stack of Past Draconic Glories will increase the CRIT DMG of Charged Attack: Equitable Judgment by 14%. The maximum increase that can be achieved this way is 42%.<br>You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"",
                         "Icon": "UI_Talent_S_Neuvillette_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Древний вымысел",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Подобно водной глади</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Ancient Postulation",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: As Water Seeks Equilibrium</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Neuvillette_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Венец сострадания",
-                        "Desc": "Когда Нёвиллет находится на поле боя и получает лечение, создаётся 1 Капля источника. Эффект может возникнуть раз в 4 сек.",
+                        "Name": "Crown of Commiseration",
+                        "Desc": "When Neuvillette is on the field and is healed, 1 Sourcewater Droplet will be generated. This effect can occur once every 4s.",
                         "Icon": "UI_Talent_S_Neuvillette_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Общепризнанный приговор",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>О волны, я возвратился</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Axiomatic Judgment",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>O Tides, I Have Returned</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Neuvillette_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Гневное воздаяние",
-                        "Desc": "Во время применения заряженной атаки: Взвешенный вердикт Нёвиллет может поглощать Капли источника в определённом радиусе. Каждая поглощённая Капля увеличивает длительность заряженной атаки: Взвешенный вердикт на 1 сек.<br>Кроме того, при попадании заряженной атаки: Взвешенный вердикт каждые 2 сек. будут дополнительно выпускаться 2 течения, каждое из которых наносит <color style='color:#80C0FF;'>Гидро урон</color>, равный 10% от макс. HP Нёвиллета. Этот урон считается уроном заряженной атаки: Взвешенный вердикт.",
+                        "Name": "Wrathful Recompense",
+                        "Desc": "When using Charged Attack: Equitable Judgment, Neuvillette can absorb nearby Sourcewater Droplets in an AoE. Each absorbed Droplet will increase the duration of Charged Attack: Equitable Judgment by 1s.<br>Additionally, when Equitable Judgment hits opponents, it will fire off 2 additional currents every 2s, each of which will deal 10% of Neuvillette's Max HP as <color style='color:#80C0FF;'>Hydro DMG</color>. DMG dealt this way will count as DMG dealt by Equitable Judgment.",
                         "Icon": "UI_Talent_S_Neuvillette_04"
                     }
                 ]

@@ -4,465 +4,465 @@ var _AvatarFetterConfig_ = {
     "82": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "「불복려」의 주인 백출은 의술에 통달했고 세상을 구하고자 하는 어진 마음도 갖고 있지만, 미스터리한 사람이다.<br>제자를 신청하는 자가 많지만 약초 채집조차 힘겨워하는 강시를 제자로 삼았다.<br>일개 평범한 인간이면서 몸에는 인간 말을 할 줄 아는 선인의 기운을 풍기는 하얀 뱀이 똬리를 틀고 있다.<br>크고 작은 병을 모두 치료할 수 있으나 자기 몸의 병만큼은 치료하지 못한다.<br>리월 각계 인사들은 이 사실을 주시하고 있다. 능력 있는 사람이 나쁜 마음을 품으면 큰 화를 일으키기 때문이다.<br>하지만 그들은 아무리 백출을 앞뒤로 조사해봐도 백출의 악행을 찾아내지 못했다. 오히려 백출이 어진 의사라는 명성만 드높였을 뿐이다.<br>세간의 의문에 대해 백출은 웃으며 이렇게 대답했다:<br>「몸에 좋은 약은 쓴 법이니, 좋은 의사가 씁쓸한 비밀을 품고 있는 것도 괜찮지 않을까요?」",
+                "Title": "Character Details",
+                "Content": "Baizhu, the owner of \"Bubu Pharmacy,\" is a master of the medicinal arts. He is benevolent and kind, yet also shrouded in mystery and other contradictions.<br>Despite having countless admiring physicians begging for his attention, he has insisted on choosing a zombie who can barely sort medicinal ingredients to be his apprentice.<br>And though only a mortal, a talking snake with powerful spiritual energy is always wrapped around his shoulders.<br>Maladies major and minor may all be mitigated with his medicine, but the physician seems unable to cure himself.<br>Such a person does not go unnoticed in Liyue, for the greater a person's capabilities, the greater the calamity they could cause should their heart harbor any evil intent.<br>Yet both public observation and private investigation have not only found no trace of any hidden wickedness, but have seemed to confirm time and time again that his unimpeachable reputation as a benevolent doctor was, in fact, the unvarnished truth.<br>As for all those inscrutable secrets, Baizhu simply smiles and laughs:<br>\"Good medicine is so bitter, so it shouldn't be a problem to let a good doctor keep a few secrets, no?\"",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "백출은 백 씨가 아니지만 「백 선생님」이라는 호칭은 널리 알려졌다. 이 성씨의 기원은 불복려의 제자 치치까지 거슬러 올라가야 한다.<br>막 불복려로 온 치치는 지금보다 기억력이 나빠서 낮에 약초를 채집하러 나갔다가 밤에 돌아오는 것을 깜빡하곤 했다.<br>다행히 백출은 병 치료에 인내심이 있고 치치를 대할 때는 더 그러했다. 그는 치치를 쉬게 하려 했으나 치치는 약초 채집을 자신의 「책임」이라면서 어떻게든 나가려 했다. 백출은 어쩔 수 없이 매번 직접 치치를 찾아내고, 그녀가 불복려에서 살고 있다는 사실을 반복해서 상기시켰다.<br>이런 나쁜 기억력 탓에 치치는 사람 이름을 기억할 수 없어서 한동안 백출과 장생의 이름을 「그 사람」, 「그 뱀」이라고 불렀다.<br>해결법으로 백출은 노트를 하나 준비해서 치치에게 시간 날 때마다 펼쳐보라고 했다. 드디어 어느 날 아침, 치치는 백출을 알아봤다:<br>「안녕하세요. 백… 백…」<br>장생은 백출보다 더 신나서 몸을 내밀었다: 「백 그다음은? 그리고 내 이름도 기억나니——」<br>「백 선생님」 「그리고 장(長) 뱀이요」<br>「——날 장 뱀이라고 부르다니!」<br>「…기억이란 병을 치유하는 것과 같아서 급해선 안 돼. 천천히 하자」 백출은 미소를 지으며 고개를 끄덕였다. 「백 선생님」이라는 칭호를 암묵적으로 받아들인 셈이다.<br>그 후 치치는 「백 선생님이 말했다」 「백 선생님이 하지 말라고 했다」를 입에 달고 살았다…. 방문하는 손님은 끊이지 않았고, 치치가 말한 그 호칭을 리월항 전체에 퍼뜨렸다.<br>치치의 노트는 가득 찼고 드디어 오늘날 노트 없이도 백출과 장생의 이름을 정확하게 부를 수 있게 됐다.<br>하지만 「백 선생님」이라는 호칭은 이미 널리 퍼져 바꿀 수 없었다",
+                "Title": "Character Story 1",
+                "Content": "Though he was widely known by the moniker \"Mr. Bai,\" Baizhu's last name isn't \"Bai.\" The origins of this misnomer can be traced back to his apprentice at Bubu Pharmacy, Qiqi, and her sieve-like memory. <br>When she first arrived at Bubu, her memory was even worse than it is now, and she would even forget to return to the Pharmacy at night after going out to gather herbs and ingredients during the day.<br>Fortunately, Baizhu is always patient when dealing with patients, and doubly so when dealing with Qiqi. At first, he attempted to have her stay at the Pharmacy and rest, but Qiqi was always resolute and could not be dissuaded from harvesting materials, saying: \"My responsibility.\" Helpless to stop her, Baizhu would personally go out to find her each and every time, and remind her of the fact she lived with him at Bubu Pharmacy over and over and over and...<br>With a memory like what Qiqi sported then, remembering anyone's full name was beyond the realm of possibility. So for a long time, the names \"Baizhu\" and \"Changsheng\" were simply replaced with \"that person\" and \"that snake.\"<br>Ever one to prescribe just the right medicine for the disease, Baizhu prepared a notebook for Qiqi to write in and review whenever she had time. Finally, there came a morning when Qiqi saw Baizhu and did not cock her head and ask who he was, but said:<br>\"Good, morning. Bai... Bai...\" <br>Changsheng was ecstatic, and immediately extended her body outward, even more excited than Baizhu: \"Yes, yes, Bai-what now? And how about me? Don't forget about me—\"<br>\"Mr. Bai.\" Qiqi answered earnestly. \"And, long... long, snake.\"<br>\"—Outrageous! My name isn't 'long snake'—\"<br>\"Remembering things is like curing an illness. One cannot be too greedy for progress, but be satisfied with gradual improvement.\" Baizhu smiled slightly and nodded, as though having accepted the name \"Mr. Bai.\"<br>In the days that followed, the phrases \"Mr. Bai said\" and \"Mr. Bai won't allow it\" were never far from her lips, and the endless stream of customers asking after medicine soon brought the name \"Mr. Bai\" out of Bubu Pharmacy to every corner of Liyue Harbor.<br>Qiqi's notebook has been filled to bursting and then some, and today she no longer needs to consult it before recalling Baizhu and Changsheng's names. <br>But \"Mr. Bai\" had already found its home in the hearts of some, and it was too late to change it.",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "백출은 의술이 뛰어날 뿐만 아니라 사업에도 일가견 있다.<br>이는 이상한 일이 아니다——불복려처럼 거대한 약방은 의술만으로 경영할 수 있는 것이 아니기 때문이다.<br>불복려의 상품은 합리적인 가격에 박리다매를 추구한다. 하지만 일부 상품은 가격이 특출나게 높다——예를 들면 할인가가 299만 모라인 「영생향」 말이다.<br>일반적으로 이런 상품을 구매하는 손님은 가격보단 품질과 효율을 따진다.<br>시장 이곳저곳에서 구매하는 것보단 불복려에서 한꺼번에 구매하는 것을 선호하며, 백 선생님의 명성까지 감안해서 조금 비싸도 받아들인다.<br>물론 혼자서 이득을 독차지해서는 안 되는 법. 손님 중에는 행상이 많았는데, 그들은 훗날 불복려의 「사업 파트너」가 되어 백출에게 각 나라의 진귀한 약재를 가져다줬고, 백출이 신약을 개발하면 다시 전 세계로 판매했다. 「사업 파트너」들이 부유해짐에 따라 불복려의 매출도 늘어났다.<br>하지만 백출의 목적은 모라 그 자체가 아닌 것 같다. 불복려가 아무런 수익도 창출할 수 없는 치치를 데리고 있는 것만 봐도 그렇다.<br>심지어 처음 보는 병을 치료할 때 백출은 「희귀병이니 치료비를 계산하기 어렵다」며 상징적으로 일부 처방 비용만 받는다.<br>시간이 흐르고 소문이 퍼지자 리월 밖에 있는 환자들도 불복려에 병을 보러 왔다. 어진 백출은 환자들을 거부하지 않고 흔쾌히 각종 희귀병을 치료해줬다. 사람들은 백 선생님은 어지시니까 모라를 모으는 것은 더 큰 선행을 위함이라고 생각했다.<br>하지만 백출 본인은 잘 알고 있다. 불복려는 절대 밑지는 장사를 하지 않는다는 것을 말이다.<br>어떤 목적은… 막대한 재력과 각지 특산물 공급이 없으면 시작조차 할 수 없다. 큰 부자가 되어도 「기연」이 따르지 않는다면 이룰 수 없다.<br>그리고 선인의 비술과 각종 희귀병 연구가 바로… 모라로 살 수 없는 「기연」이다",
+                "Title": "Character Story 2",
+                "Content": "Baizhu is not only a brilliant physician, but possesses considerable business acumen.<br>This should not come as a surprise — it would be impossible to operate a such a large pharmacy on the strength of one's medical skills alone.<br>The prices at Bubu Pharmacy are generally fair, and the pricing strategy for most products is one of high sales with low margins on each transaction. But there is some merchandise priced at a curious premium — such as the \"Everlasting Incense,\" which was 2,990,000 Mora even after a discount.<br>Usually, the customers for goods like these aren't picky about price, and only care about the quality and effectiveness.<br>So why head to the market to haggle and search, when you can get everything you need at Bubu Pharmacy? Even if it's a bit more expensive, the peace of mind provided by Mr. Bai's reputation is worth it.<br>Naturally, price is not Bubu Pharmacy's only competitive advantage. Many of the customers are businesspeople who have become \"partners,\" bringing Baizhu rare herbs from across the land and exporting the medicines he develops to every corner of the world. As the pockets of Bubu's business partners began to bulge, so too did the Pharmacy's ledgers.<br>But the objectives of Baizhu's plans do not seem to revolve solely around Mora itself. If they did, why would Bubu Pharmacy take care of someone with no positive impact on income flow like Qiqi? It makes no sense from a business perspective.<br>When encountering unusual or novel diseases, Baizhu often accepts only a token fee, saying \"It is difficult to assess a fee for such a rare ailment.\"<br>As this practice has persisted, clients from far beyond Liyue have come to seek treatment at Bubu Pharmacy. Baizhu never refuses a patient, and is very willing to treat people from all walks of life, regardless of the disease that afflicts them. Thus has the good doctor cultivated a reputation as a selfless and benevolent healer who makes money elsewhere, presumably so that he can continue to perform acts of kindness far into the future.<br>But only Baizhu himself understands the truth: Bubu Pharmacy never engages in unprofitable transactions.<br>Some goals are impossible to even think about without massive financial backing and a reliable network supplying resources from across the world. Even with sufficient wealth, those goals would have little chance of success without the right opportunities and a bit of luck.<br>As for the chance to research the secret arts of the adepti and strange diseases... these are opportunities no amount of Mora could ever buy.",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "아침에 일어나면 백출은 습관적으로 물 한 잔 마시고 차 한 잔을 끓인다. 디저트는 늘 부족함이 없으며 종류도 단짠 다 있다. 주변 이웃이나 상인들이 일 년 내내 빠짐없이 선물한 것들이다.<br>디저트는 큰 접시 두 개와 작은 접시 하나에 담는데, 큰 접시는 백출과 아규의 몫이고 작은 접시는 치치와 장생 중 내키는 자가 가져간다. 이런 식으로 다 함께 아침을 먹는다.<br>그밖에도 매일 아침 약방을 열면 문 앞에는 사람들이 선물한 물건, 야채, 쌀, 물고기, 과일… 등이 있어서 불복려는 늘 식재료가 부족할 일 없다.<br>백출은 남의 물건을 공짜로 받는 걸 싫어해서 선물을 주지 말라고 설득했으나, 사람들은 백 선생님은 진찰비를 안 받을 때도 있고, 서민들을 아끼시며 아이에서 노인까지… 모두 신세를 졌기 때문에 선물을 받는 건 당연하다고 역으로 설득했다. 백출은 어쩔 줄 몰라 했고 아규가 재빨리 나서서 그 선물들을 약방에 들이고서야 상황이 해결됐다.<br>아침을 먹으면 문진 시간이다. 백출은 약방에 앉아 아규에게 어제 처방한 약을 포장하여 거동이 불편한 어르신들에게 배달하라고 한다. 약에는 쪽지가 달려 있는데, 환자가 언제 얼마나 먹어야 하는지 자세히 적혀 있다.<br>환자가 오면 장생은 자리를 피하고 혼자 돌아다닌다. 그러다 유연 체조를 하고 있는 치치를 보면 치치의 어깨 위에 올라가 박자를 세준다. 복도에서 약을 배달하고 돌아온 아규를 만나면 그의 팔에 기대 잡담을 나눈다.<br>잡담과 약 제조가 끝나고 차도 식을 무렵이면 점심시간이다. 백출은 틈이 나면 직접 맛도 좋고 몸에도 좋은 약선과 달콤한 탕을 만든다.<br>리월항 오후는 한가해서 남녀노소에서 병사들까지… 불복려에 발길이 끊이지 않는다. 장생과 치치는 약방 문 옆에서 해를 쬐며 인파를 몰래 구경하고 이야기를 나눈다: 왼쪽 사람은 머리가 기니 잘라야 할 것이고, 오른쪽 사람은 반점이 났으니 아마 화기가 많을 것이다. 둘의 이야기를 들은 아규는 손님을 방해할까 봐 걸상을 갖고 와 둘을 방 안으로 옮긴다.<br>그러자 소란은 백출의 진찰실까지 퍼진다. 백출은 투정 소리를 들으며 처방전을 작성한다. 시간은 구리 주전자 속의 끓는 물처럼 들끓다가 곁에서 조용해진다.<br>밤이 되면 불복려는 문을 닫는다. 아규는 남아서 저녁을 먹을 때도 있고 집에 돌아가서 먹을 때도 있다. 남은 백출과 장생 그리고 치치는 저녁을 먹고 달빛 따라 방으로 돌아가 쉰다.<br>이렇듯 약방의 일상은 특별한 점이 없다. 다만 가끔 아규가 깜빡한 게 있어서 약방으로 돌아오면 백출이 뒤뜰에서 치치에게 새로운 유연 체조를 가르치는 걸 보곤 한다.<br>하나 둘 셋, 하나 둘 셋. 아침 점심 저녁. 봄 여름 가을 그리고 겨울…. 어찌 보면 체조와 삶은 다를 것 없어 보인다",
+                "Title": "Character Story 3",
+                "Content": "Baizhu habitually has a pot of water before boiling a pot of tea after waking up early in the morning. There is never a shortage of pastries at the Pharmacy, both sweet and salty, delivered from nearby shops and from around the neighborhood. This routine has never ceased, and is unchanged through all four seasons.<br>The snacks are divided into three portions, two large and one small. The large plates are for Baizhu and Herbalist Gui, and the small plate is for Qiqi and Changsheng. Whichever of them so desires can take a bite, and this counts as having had breakfast with everyone.<br>In addition, the doors of the Pharmacy are always lined with fresh supplies when it opens in the morning: vegetables, rice, fresh fish, melons and fruits... there is always an abundance of food at Bubu Pharmacy.<br>Baizhu has repeatedly attempted to persuade the community not to give him such gifts, as he does not like to take things from others for free. But the public knows that Dr. Baizhu doesn't always charge for his consultations, and offers steep discounts upon already reduced prices to the people. The child of this family, the grandfather of that household... The number of people who have benefited from his care is beyond count. Of course, since cheaper healthcare means more Mora in the pocket, using the savings to give gifts by way of thanks is a perfectly sensible thing to do. Baizhu's attempts to dissuade his well-wishers were defeated by this logic, and his only remaining response was to ask Herbalist Gui to bring all the gifts from the door into the shop.<br>After breakfast, the clinic opens for consultations. Baizhu remains in the shop to see patients, and Herbalist Gui delivers medicines wrapped and prepared the previous night to elderly patients who have difficulty walking. Each package comes with a detailed note explaining clearly both the frequency and quantity of medicine to be taken for the convenience of the patient.<br>When patients begin arriving at the clinic, Changsheng takes leave of her perch on Baizhu's body and wanders about the clinic. If she catches Qiqi performing her calisthenics in the courtyard, she will wind about Qiqi's shoulders and help her keep time with a \"one two three one two three,\" and so on. If she runs into Herbalist Gui delivering medicine in the corridor, she will rest on his arm and ask after the latest neighborhood gossip.<br>After the talking is done, the medicine weighted and packaged, and the tea has cooled, it is time for lunch. At this time, Baizhu is at leisure to personally prepare a nutritious meal and sweet soup that are both healthy and tasty for all who come to call.<br>Afternoons in Liyue Harbor are a leisurely affair, with studying children, tottering old grandparents, Millelith carrying spears... An endless patter of footfalls. Changsheng and Qiqi lie by the pharmacy door, basking in the sun and watching the flow of people. They idly observe that the one on the left has let their hair grow too long and needs a haircut, while that one on the right has a rash on their face, and might be suffering from an internal imbalance. The sound of their chatter reaches Herbalist Gui's ears, and fearing disturbing others, he brings over a bench and moves Changsheng and Qiqi back inside the pharmacy.<br>The commotion reaches Baizhu's clinic, and he listens to their exchange as he writes a prescription. Time is like boiling water in a copper kettle: at once both a turbulent tumult but also sitting quietly beside you.<br>As night falls, Bubu Pharmacy closes for the day. Herbalist Gui sometimes stays for dinner, and sometimes goes home to eat with his family. Then only Baizhu, Qiqi, and Changsheng remain, and the two people and one snake may eat and drink to their hearts' content, returning to their rooms to rest by the light of the moon.<br>One cannot call such a day anything out of the ordinary. It is simply a day at Bubu Pharmacy. Though, if Herbalist Gui suddenly had the thought to come back and take a peek before going to bed, more likely than not he would happen upon Baizhu teaching Qiqi new exercises in the courtyard to keep her limber.<br>One-two-three, one-two-three... Morning, noon, and night, spring, summer, and fall — oh, and also winter... Calisthenics and life both have their rhythm.",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "캐릭터 스토리4",
-                "Content": "리월항의 이야기꾼이 탁자를 치고 입을 열면 신과 귀신 그리고 선인과 요마에 관한 기이한 이야기가 펼쳐진다. 청중들은 좋아했지만, 듣다 보면 질려서 묻곤 한다: 「다른 이야기는 없어? 보물 파는 이야기나 도적 이야기는 저번에 했잖아?」<br>마침 지나가던 백출을 본 청중들은 속으로 생각했다. 백 선생님은 어진 의사니까 흥미로운 이야깃거리라고 해봤자 몰래 선인의 술법을 구하고 있다는 소문 정도밖에 없다고 말이다. 백출도 딱히 이 일을 숨기지 않는다.<br>불복려는 왕래하는 사람들이 많다. 그중 눈썰미 좋은 사람이라면 백출이 한가할 때 의학 서적 외에 선인의 술법에 관한 고서도 읽는다는 걸 눈치챌 것이다. 뿐만 아니라 불복려의 약재함에는 각종 희귀한 약재가 있는데 아무리 봐도 일반적인 병에 쓰이지 않을 것처럼 보이지만 늘 주기적으로 소진과 보충을 반복한다. 일반인은 모르겠지만, 방술사 출신이라면 그 약재는 각종 전설 속의 「불사의 약」을 만드는 데 사용되는 약재라는 것을 한눈에 알아볼 수 있을 것이다.<br>일반인들에게 불사란 굉장히 놀라운 개념이다. 과연 백출은 어떤 방식으로 불사를 추구하고 어떤 경지에 도달했을까…. 아무도 모른다.<br>시간이 흐르고 이 소식은 널리 퍼졌다. 소식을 들은 자들 중엔 훔쳐보려는 이와, 반대하는 이, 그리고 불사가 야기할 문제를 걱정하는 이가 있었다.<br>백출은 약방에서 밖의 상황을 진작에 파악했다. 크나큰 리월에서 가장 위험한 건 3번째 유형의 사람이다. 그는 나중에 이 일을 처리하려 했는데, 총무부의 감시 명단에 자신의 이름 「백출」이 적힌 바람에 움직일 수밖에 없었다. 다행히 백출은 평소에 세심하고 문진할 때 자주 환자들과 이야기를 나누기 때문에, 그는 환자의 입을 통해 자신의 연구에 문제가 없다는 소식을 퍼뜨렸다.<br>소문은 병처럼 빠르게 퍼졌다. 이윽고 백출은 위험을 넘기고, 암상 찻집 주인 야란의 첩보 명단에 기록되는 걸 피했다.<br>앞서 말한 2번째 유형의 사람은 관념이 고정되어 있다. 대부분은 종가의 후손인데 생사는 정해져 있다고 믿어 백출의 이념과는 배치됐다. 공교롭게도 불복려와 한 길 떨어진 왕생당이 바로 이런 유형이다.<br>이웃은 친구와도 같다는 말이 있다. 불복려와 왕생당은 오랜 인연이 있다. 평소에 만나면 서로 살갑게 대한다. 하지만 생과 사를 논하면 말이 다른데, 호두 말을 빌리자면 「한두 마디로 말이 안 통하니 논하는 것보다 백사장이 밥 한 끼 사는 게 더 실속 있어 보이는구나! 백출처럼 현명한 사람의 연회는 참여해야 마땅하다. 생각해보니 이념이 다른 집안끼리 용케 오래도 친하게 지냈으니, 속을 안 나누는 친구라고 할 수 있겠구나」라고 한다.<br>평소에 왕생당과 불복려는 예의만 차리지만, 같이 일할 땐 서로 속을 나눈다. 불복려에서는 수명을 다한 사람이나 치료할 수 없는 환자가 죽기도 한다. 보통 시신은 가족이 거두어 가지만, 운이 없는 망자는 불복려와 왕생당이 함께 마지막을 배웅해준다.<br>장례식은 중대 사항이라 당주 호두가 가장 신뢰하는 객경 종려 선생이 맡는다. 불복려 측에서는 장례를 중시하고 있다는 걸 보여주기 위해 백출이 직접 나선다. 양측은 보통 조용한 초가집에서 의식을 진행한다. 백출이 시신을 보내면 객경이 식을 차리고 예를 행한다. 의식이 끝나면 시신은 땅에 묻힌다.<br>아쉽게도 죽은 자는 말이 없다. 아무도 불복려와 왕생당에게 감사를 전하지 않는다. 천지가 순환하듯이 생사도 순환한다. 의사와 객경은 평소엔 이웃이고 식탁에서는 친구지만, 망령을 배웅하는 자리에서만 마음을 나눈다. 초가집을 벗어나면 다시 원래 관계로 돌아간다.<br>앞서 말한 1번째 유형의 사람은 수가 많고 수단이 거칠지만 상대하기 쉽다.<br>산과 들은 어수선해 강도가 많이 출몰한다. 주제모르는 놈들은 산길에서 혼자 약을 달이는 백출을 보곤, 그가 불사의 선약을 만드는 줄 알고 매복했다가 약탈하려 했다. 몇 시간 뒤 신고를 받고 온 천암군 눈앞엔 쓰러진 강도와 미소를 짓고 있는 백출이 보였다. 누가 피해자인지 구분할 수 없을 정도였다.<br>「사건은 일단 제쳐두고 한 가지 묻고 싶은 게 있습니다. 선생님…」 천암군은 머뭇거리다가 입을 열었다. 「이렇게 외딴곳에서 달인 게 정녕 감기약입니까?」<br>「정말 특별한 약을 달이는 것이었다면…」 백출은 웃으며 고개를 저었다. 「——저들이 어떻게 절 발견할 수 있겠습니까?」<br>청중들이 나누는 이야기가 이야기꾼 귀까지 들려왔다. 이야기꾼은 잠깐 생각해보더니 고개를 저었다. 「백 선생님은 의사인데 무슨 흥미로운 이야기가 있겠습니까?」",
+                "Title": "Character Story 4",
+                "Content": "The storyteller rapped the wooden table, opened his mouth, and began to tell a tale of ghosts and demons. Though the public loves to hear these stories, they get old after too many tellings, and so people asked, \"is there anything else? You've told the one about the jewel-seller and the one about the thief, what else is there?\"<br>At that moment, Baizhu came down the stairs, and the audience saw him and thought to themselves: Dr. Baizhu has many stories, surely, but putting them into a book might be far too difficult. Other than discussing his exemplary behavior and medical ethics, if one wishes to say a few words about him over tea or after dinner, the most that can be talked about is the Doctor's private pursuit of the adeptal arts and the like, a matter that Baizhu has never intended to conceal.<br>There are a multitude of visitors to Bubu Pharmacy, and those with sharp eyes cannot avoid noticing the books Baizhu reads in his spare time. In addition to medical treatises are ancient tomes which record the ways in which the adepti may be sought out. In addition, the medicine chests at Bubu Pharmacy contain a multitude of rare herbs and ingredients which are of no use in treating common illnesses, but are constantly used and replenished in an endless cycle. Though the average patient may not understand the arcane implications, those from families which practice alchemy or thaumaturgical arts can instantly recognize that all of these are ingredients used to refine various \"Elixirs of Immortality\" spoken of in legend.<br>For most ordinary people, \"immortality\" is simply too strange a concept. But there are people whose curiosity will be aroused, and who will seek to know just how Baizhu wishes to attain immortality and how far along the road he has come... But this has proved akin to walking on a tightrope at night — it is difficult to take even a single step.<br>Eventually, news of Baizhu's quest spread. Once the news was leaked, people formed an opinion. Some coveted his knowledge, some opposed this pursuit, and others didn't particularly care about his goal of immortality, but were concerned about the trouble his methods might cause.<br>Baizhu himself was in his clinic, but his fingers were on the pulse of the street, and he had anticipated this would happen. In the vast land of Liyue, the concerns of the third group of people would be the most difficult to assuage. He had initially planned to quietly dispel any doubts, but the name \"Baizhu\" had already appeared on the Ministry of Civil Affairs' persons of special interest list. Fortunately, Baizhu always conducted himself impeccably in his daily life, and is amiable and willing to chat with his patients during their consultations. From these visits, he learned that the Ministry of Civil Affairs was keeping a close eye on him. He saw through their methods, and turned the ears and mouths of the people to his own ends, letting them spread the word on his behalf that his research and approach had no ill intent and would cause no trouble.<br>Rumors spread more quickly than the most infectious pathogen, and soon the fact his quest was benign had spread to every corner. This push and pull between Baizhu and Ministry continued for some time, but eventually he was able to avoid unwanted attention and his name avoided appearing in the top secret intelligence reports of the owner of Yanshang Teahouse, Yelan.<br>As for the aforementioned second group of people, their beliefs are already a known quantity, and set in stone. Many are the descendants of a clan that believes firmly in the principle that some things are divinely ordained, and that the impermanence of life and permanence of death are among those immutable truths. It must be pure coincidence that the representative of this second group lives but a street away at Wangsheng Funeral Parlor.<br>As the saying goes, neighbors are like relatives and friends, and Bubu Pharmacy and Wangsheng Funeral Parlor have had many interactions over the years, and both parties greet each other with a smile when their paths cross in the street. As for those questions of life and death, death and life, the opinion of the 77th Director of the Wangsheng Funeral Parlor Hu Tao is as follows: If the matter cannot be explained or settled in a couple words, it's better to have Baizhu over for dinner! And as for a sensible person like Baizhu? Of course one should attend the banquet! Season after season, year after year, without going into too much detail, the two households with very different views have spent many a day together, and could be considered close friends, albeit with each keeping their secrets.<br>When two parties do not align closely, they merely speak of etiquette. But when they align, one may speak of duty. For Bubu Pharmacy is in the business of healing the sick, and in the course of business it is inevitable that there will be those beyond saving or at the end of their lives. Those with good fortune are cared for by their family, but those less lucky will breathe their last in Bubu Pharmacy. When this happens, Bubu Pharmacy and Wangsheng Funeral Parlor will jointly ensure their final rest is peaceful.<br>The last rites and journey of the deceased is of great importance, and Director Hu Tao entrusts this to her most dependable consultant, Zhongli. For Bubu Pharmacy, Baizhu cares greatly for those patients who pass away under his care, and personally sees to their arrangements. The two parties hold a ceremony in a secluded thatched cottage in the dead of night. Baizhu sends the deceased there, and the Wangsheng Funeral Parlor consultant holds the ceremony and performs the final rites, carrying out each step in an orderly manner. Even if it is simply going through the motions, the departed may rest in peace.<br>It is a pity that though the soul has passed on, no living soul will ever thank Bubu Pharmacy or Wangsheng Funeral Parlor on the deceased's behalf. But the heavens wheel ever onward, and so too does the cycle of life and death continue unceasingly. Doctor and Funeral Director and consultant are neighbors by coincidence, friends over the dinner table, but only truly meet heart-to-heart when conducting the solemn duty of seeing off the souls of the deceased. Once they walk out of that thatched cottage, they return to their former selves.<br>As for the aforementioned first type of people, those who covet the secret of immortality, though they are many in number, their methods are crude, and they are easy to deal with.<br>Bandits are common in the wilderness and in the mountains, and a few particularly stupid and shortsighted ones once ran into Baizhu alone on a mountain road. Baizhu was refining medicine, and the bandits, having heard rumors of Baizhu's quest, came to the conclusion that he had made something of value here in this remote location. They struck, expecting to plunder the secret medicine Baizhu had created. A few hours later, the Millelith arrived at the scene of the crime, having received a report. It was difficult to tell who was the real victim, with the ruffians laid out upon the ground and Baizhu standing beside them with a smile.<br>\"The facts of the case come first, so forgive me for asking,\" the Millelith soldier began hesitantly, \"but did you really come to place this remote just to make cold medicine?\"<br>\"If I was refining some special medicine...\" Baizhu laughed and shook his head. \"Would they ever have found me?\"<br>These stories traveled round and round, eventually returning to the ears of the storyteller. He thought for a moment, then shook his head and sighed: \"Forget it. At the end of the day, Dr. Baizhu is just a doctor. What fascinating tales could there be?\"",
                 "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "캐릭터 스토리5",
-                "Content": "날씨가 추워질 때마다, 불복려는 의사를 찾는 환자들로 가득하다. 그러던 어느 날, 불복려 의사의 모습은 사라지고, 조수 아규만이 카운터 앞에서 약을 지으며 처방전을 적고 있다. 지병을 앓고 있던 환자들은 「또 그렇다」는 걸 알아채고는, 아규가 처방한 약을 챙긴 다음 「백 선생님께 몸조심하라고 전해주세요」라고 말한 후 휘청거리며 발걸음을 옮긴다.<br>치치는 우연히 입구에서 들어오다 할아버지의 다리에 부딪혔고, 모자를 든 채로 고개를 끄덕이고는 경직된 발걸음으로 안쪽 방으로 빠르게 이동했다.<br>「또 그렇다」는 건 특정 시간이나 특정 장소를 말하는 게 아니라, 여러 번 말했던 어떤 말을 의미한다: 백 선생님이 아프셔서, 오늘은 진료를 볼 수 없습니다. 어렵게 발걸음해 주셨겠지만, 오늘은 돌아가 주세요.<br>의사도 자기 병은 고치기 힘들다는 말이 있듯, 백 선생님도 마찬가지이다. 백출은 대외적으로 우연히 몸살감기에 걸렸다고 하지만, 사실 그는 체질이 허약하고 오장육부 중 멀쩡한 곳이 없다. 비록 지금 당장은 생명에 지장이 있진 않지만, 다른 의사에게 진료를 받게 된다면 열 명 중 아홉 명은 그 누구도 치료할 수 없는 보기 드문 고질병이라며 경악할 것이다. 그러므로 병이 발작할 때마다 아규와 치치 모두 속수무책인 채로 뜨거운 물, 수건, 과일 등을 준비하며 미약하게나마 보살필 뿐이다. 백출은 다른 사람이 걱정하는 걸 원치 않기에 스스로를 방 안에 가두고는 장생과만 함께 한다.<br>문과 창문은 굳게 닫혀있고, 방 안은 밤이 온 것처럼 어둠으로 가득했다. 백출은 발작하면 온몸에 오한이 났다가 열이 나기도 하고, 또 숨쉬기가 힘들었다가 몸 전체에 심한 통증이 느껴지기도 했다. 고통이 한바탕 지나간 후, 백출은 침상에 누워 장생과 농담을 했다: 「언젠가 내가 버티지 못한다면, 일이 골치 아파지겠네」<br>하얀 뱀은 혀를 내밀며 침대맡까지 기어갔다. 마치 사람의 눈동자처럼 생긴 눈으로 병 때문에 식은땀을 가득 흘리고 있는 백출의 얼굴을 내려다보았다. 「너도 참! 눕는 건 되지만, 쓰러져선 안 돼. 영원히 살고 싶은 사람이 누군데? 네 나이도 그리 많지 않으니, 분명 아직 충분히 살지 못했잖아」<br>사람 한 명과 뱀 한 마리, 사람에게는 뱀의 눈동자가, 뱀에게는 사람의 눈동자가 있어, 기괴하기 짝이 없다. 이에 대해 아는 사람은 매우 적었기에, 이 오묘함을 간파할 수 있는 사람은 거의 없었다. 사실, 두 눈은 백출과 장생의 가장 큰 비밀이었다. 둘은 눈동자를 증거로 계약을 맺었고, 그 결과 지금의 백출은 의술로 병을 치료하며 세상 사람들을 구할 수 있게 됐지만, 동시에 자신도 중태에서 벗어날 수 없게 되었다.<br>암왕제군의 뜻에 따라, 모든 법과 계약은 지켜져야 한다. 리월의 선인들은 흔적을 감추었다. 고대법의 기원은 다양하고, 계약 내용은 더욱이 가지각색이다. 백출과 장생은 늘 계약 내용을 상기했다. 「계약? 하나의 약속에 불과해. 알려져서는 안 될 비법이라고 해도 되겠지. 제약은 매우 많은 편이야. 어린이와 노인에게 전해선 안 된다. 성실하지 않은 자에게 전해선 안 된다. 인간이 아닌 자에게 전해선 안 된다… 그리고 또 뭐더라?」 「인연이 없는 자에게 전해선 안 된다!」<br>차 쟁반과 뜨거운 물을 내려놓은 후, 치치는 문을 닫고 나갔다. 백출은 그녀가 나가는 것을 보며, 길게 한숨을 내쉬었다. 마치 오만가지 생각이 떠오르지만, 또 어디서부터 말해야 할지 모르겠다는 듯, 화두를 머나먼 소문으로 돌릴 뿐이다——<br>고대에 약군산이 있었는데, 산의 주인은 한때 찻잔 속의 옛 친구와 만나고, 산의 차 나무가 다 자라면 차를 우리고 연회를 열어 선인들을 초대했다. 이 얼마나 아름다운 일인가. 아쉽게도 약속을 했던 두 선인 중 한 명은 찻잔 바닥에 가라앉은 찻잎처럼 물속에 빠졌고, 또 한 명은 찻잎을 딸 열 손가락을 잃어버리고 옛 과거까지 함께 잊어버렸다.<br>장생은 혀를 날름거리며 말했다: 「신기할 게 뭐가 있어? 선인은 이제 없어졌지만, 산에 차 나무는 아직 있잖아. 나뭇잎과 찻잎이 그들 대신 오래된 약속을 기억할 거야. 넌 자기 자신만 걱정하면 돼. 네가 없으면 아규, 치치, 나무집, 벽돌 바닥이 우릴 기억할 테니까」<br>장생과 한 계약은 「이사타룡(珥蛇拖龍) 법」이라고 한다. 장생 본인조차 이름만 알뿐, 전에 배웠다고만 하고 자세한 내용은 알지 못한다. 누가 전수했냐고 물어봐도, 도저히 아무것도 떠오르지 않는다고 한다.<br>장생과 옛날 일에 대해 얘기를 한다면 이런 일이 자주 발생하기 마련이다. 백출은 그녀의 지적에 이미 적응되었고, 장생도 좋은 마음으로 지적한 걸 알고 있다. 백출은 목구멍을 막고 있던 피를 뱉어내고는, 침대맡을 잡고 몸을 일으켜 세웠다.<br>장생은 백출이 자신을 보고 있는 걸 눈치채고는 투덜댔다: 「뭘 봐? 내가 도와줄 손이 어디 있다고?」<br>백출은 아규가 끓이고 치치가 가져온 수프를 들고 천천히 마셨다. 한 숟가락, 또 한 숟가락 뜨며, 두 눈은 한시코 떼지 않았다. 마치 그릇 바닥에 아름다운 풍경이 있는 것처럼.<br>인생은 뜨거운 수프처럼, 계속해서 견디는 것이다",
+                "Title": "Character Story 5",
+                "Content": "Every time the weather turns cold, the threshold of Bubu Pharmacy is crowded with patients seeking a consultation. But today, Baizhu's silhouette was nowhere to be seen. Only his assistant Herbalist Gui was at the counter, prescribing medicine and dispensing medicine. Those with recurring illnesses who visited frequently knew what this meant. It was \"one of those days\" again, and so they took the medicine carefully wrapped by Herbalist Gui. They offered their best wishes, such as \"Please tell Dr. Baizhu to care of himself,\" and shuffled out the door.<br>At that moment, Qiqi came in from the doorway and bumped into an old man's calf. Holding her hat tight, she nodded and hurried to the back room with her stiff steps as quickly as she could.<br>\"It's one of those days\" isn't a particular time or place, but rather is shorthand for an oft-used statement: The Doctor is ill, and cannot see patients today, so we are sorry you came all the way here for nothing, please come back some other time.<br>It is hard for physicians to cure themselves, and this is true for Baizhu as well. Baizhu claims that it is simply a chill, but he knows that he has a weak constitution, and all of his internal organs are diseased. Though his life is not in imminent danger, nine out of ten doctors would be dumbstruck, only able to gape in wonder at the nature of this rare and incurable disease. Therefore, whenever his symptoms flare up, all Herbalist Gui and Qiqi can do is bring him hot water, cloth towels, and plates of fruit to show their concern. Baizhu does not wish others to worry on his behalf, and insists on being alone in his room with only Changsheng for company.<br>With the curtains pulled over the tightly closed windows, the room was dark and gloomy. Baizhu lay down, tormented by the chills and following hot flashes, occasional breathing problems, and intermittent yet intense full-body pains that often came whenever his symptoms flared up. After a bout of agony, he joked to Changsheng, \"If I don't make it one of these days, it'll be a giant hassle, won't it?\"<br>Changsheng slithered up the head of the bed and looked down at Baizhu's sweat-soaked visage with human-like pupils. \"Oh you, oh you, you may lie, but you may not die. Who is it that wishes to live forever? You are not yet old, and haven't yet experienced a full life.\"<br>A man and a snake, the snake with human eyes and the man with snake eyes. A strange phenomenon indeed. Few know the truth behind such an enigmatic anomaly. In fact, the pupils in their eyes are proof of their greatest secret — the contract between them. The result of this contract is the Baizhu of today — practicing medicine to save lives and alleviate the pains and aches of humanity, but also embedding illness deep into his own bones, where they reside forever with no hope of relief.<br>And in the land of Rex Lapis, God of Contracts, the law is supreme and contracts must be abided by. Liyue is an ancient country with a multitude of spiritual beings and magic, and the contents and types of contracts are equally varied. But Baizhu and Changsheng never discuss the contents of their own contract, and always share the same response: Contract? It's just an agreement, you could say it's just a secret technique with a couple of restrictions on how it can be passed down. Those too old or young, those who are insincere of heart, the inhuman, all of these cannot inherit this technique... What else is there? Oh, yes. \"Those not fated to cannot inherit it!\"<br>Qiqi put down the tea tray and hot water, closing the door behind her as she left. Baizhu watched her leave before let out a long sigh, as though he had a thousand worries caught in his throat, but was unable to give voice to a single one. All he could do was shift the conversation to a distant rumor—<br>In ancient times, there was once a Mt. Yaojun, and the master of the mountain and their tea-loving friend once made a pact to wait until the tea trees on the mountain had grown, then hold a tea banquet, inviting all the adepti to partake of their tea. What a beautiful thing that might have been! But alas, of the two Adepti who made the agreement, one sank into the water like the residual remnants of tea leaves, and the other lost all ten of their fingers for picking tea, and even their memories of the past faded and were forgotten.<br>Changsheng hissed an impatient reply: \"What's so strange about that? The adepti are gone, but don't their tea trees remain? The tree and tea leaves will remember their ancient agreement in their stead. You should worry more about yourself, for if you and I leave, only Herbalist Gui, Qiqi, and the wood of the house and bricks on the floor will remember the two of us.\"<br>The name of the contract with Changsheng is known as \"Way of the Dragon-Dragging Jade Snake.\" Only the name of contract is known, and not even Changsheng can explain the details, only that she learned it long ago. If you ask who she learned it from, she cannot recall even a bit of tangential information. Talking about the distant past with Changsheng is often like this. Baizhu is used to listening to her advice, though, and understands she has good intentions. Thus did he vomit up the blood stuck in his throat before sitting up straight against the head of the bed.<br>Changsheng glanced over: \"What're you looking at me for? I don't have hands to support you with.\"<br>Cradling the soup made for him by Herbalist Gui and Qiqi, Baizhu slowly drank it. He got through it one spoonful at a time, his eyes never leaving the soup for a moment, as though there was an entrancing scene of spring flowers and autumn leaves at the bottom of the bowl.<br>The small things, one at a time. The basic essentials of daily life. Life is like soup, boiling and cooking.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「불복」",
-                "Content": "리월 사람들은 「점괘」를 통해 미래의 길흉을 예측하고 신에게 답을 구한다.<br>전해지는 바에 따르면 아주 오래전에는 의술과 점술이 같은 취급을 받기도 했다. 옛날 사람들은 생로병사에 대한 인지가 아직 부족했기에 신에게 건강을 기원할 수밖에 없었고, 약초를 복용하며 이를 위안으로 삼았다.<br>사람들이 무수한 고통과 호전을 반복하며 규칙을 정리해 후세에 남기고, 또 무수한 세대에 걸쳐 인간들이 규칙을 파괴하고 다시 세운 뒤에야 지금의 의술이 정립될 수 있었다.<br>계승을 받은 백출은 장생을 데리고 리월항에 도착하였고, 이 번화한 항구에서 자리를 잡아 의술의 길을 걷기로 했다. 당시, 다음과 같은 일이 일어났는데:<br>리월의 관습에 따라, 새 가게는 점으로 길일을 쳐야 개업하여 손님을 맞이할 수 있었다. 길일에 개업을 해야만 장사가 잘되고 돈이 끊이질 않는다는 것이었다.<br>하지만 아직 예정된 길일이 되지 않은 어느 날 밤, 한 어머니가 열이 난 자기 딸을 안고 허둥지둥 백출의 약방의 문을 두드렸다.<br>……<br>다음날 이른 아침, 이웃들은 이 약방이 묵묵히 예정보다 수일 앞당겨 개업했으며, 가게 내외에서도 축하하는 분위기가 아닌 것에 놀랐다.<br>「사부님한테 영향이 갈 정도로 손해를 보면 어떡하게?」 장생은 아쉬운 투로 말했다. 「어젯밤에 응급 진료를 본 것뿐인데, 앞당겨서 개업할 필요까진 없잖아?」<br>백출은 처방전을 쓰며 대답했다: 「하루 늦게 개업하면, 환자가 하루 더 기다려야 할 수도 있잖아. 게다가, 약방이 장사가 잘돼봤자 얼마나 잘되겠어? 손님들이 병에 많이 걸리라고 바랄 수도 없잖아」<br>「그래도 가게 이름도 정하지 않은 상태에서 개업할 필요는 없잖아! 게다가, 축사는?」<br>「가게 이름과 축사라… 그럼 이 약방의 화복과 손님의 호전을 기원하며…」 백출은 처방전을 집고는, 문밖에서 떠오르는 해를 바라보며 말했다. 「…너와 나의 운수는, 신에게 빌거나 점을 볼 필요는 없겠지」<br>햇살이 종이의 뒷면을 비추자 낙관하는 곳에 적힌 글씨가 더욱 힘차게 돋보였다——<br>「불복려, 백출」",
+                "Title": "Bubu",
+                "Content": "In Liyue, a form of divination is often used to predict fortune and peril or ask the gods for guidance. The people of Liyue call their particular art \"Zhanbu.\"<br>It is said that in ancient times, medicine and \"Zhanbu\" were tightly linked and often confused. With no scientific understanding of birth, old age, sickness, or death, the ancestors could do naught but pray to the gods for wellness and take medicinal herbs for comfort.<br>Over time, countless generations experiencing sickness and recovering upon taking different herbs were able to distill their knowledge into a set of rules, making breakthroughs in their understanding of medicine. Thus was medicine born, with trained physicians curing the sick.<br>After becoming an heir to this medical tradition, Baizhu brought Changsheng to Liyue Harbor to open a pharmacy and practice medicine in the bustling port city. At that time, the following story took place:<br>According to the traditions of Liyue, new businesses must divine an auspicious time for their grand opening using the art of \"Zhanbu.\" By sticking to the preordained opening day, the business will prosper and enjoy fame and fortune.<br>But Baizhu did not wait until the day of good fortune. One night, a mother brought her fever-stricken daughter to the door of the pharmacy, frantically pounding on the door.<br>...<br>Early the next morning, the neighbors were shocked to discover that the pharmacy had opened several days early, with no fanfare or celebration.<br>\"Aren't you afraid of going bankrupt and losing everything?\" Changsheng's voice was full of regret. \"All you did was treat an emergency case last night, why would you need to open up shop early?\"<br>Baizhu replied as he wrote a prescription: \"Every day delayed is another day the patients must wait for their consultation. Besides, what pharmacy wants business to boom? We aren't hoping for more people to get sick, are we?\"<br>\"That doesn't mean you should just throw open the doors without even thinking of a name for our shop! And what about a celebratory message for the grand opening?\"<br>\"A name and a message... Then let us send the message that no matter the fortunes of this shop, or the diseases afflicting our patients...\" Baizhu picked up the prescription note and faced the rising sun framed through the door. \"...Or our fates, we don't need to ask the gods or use divination any longer.\"<br>In the language of Liyue, \"Zhanbu\" is divination, but \"bu\" can also be the word for a refusal or negation. Thus, he chose a name that enshrined his beliefs.<br>The rays of sunlight were shining through the door and the thin paper in his hand, with the words written by his hand clear and confident—<br>\"Bubu Pharmacy, Baizhu.\"",
                 "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "신의 눈",
-                "Content": "백출이 어렸을 적, 백출의 고향에는 역병이 돌았다.<br>다행히도 백출의 사부는 그곳에서 진료를 하고 있었기에, 역병이 더 이상 퍼지진 않았다.<br>하지만 이미 목숨을 잃은 자들을 되살릴 수 있는 기적 따윈 없었다. 부모를 잃은 백출은 이후 사부를 따르며 의술을 배우기 시작했다.<br>세상에는 온갖 난치병이 너무나도 많았지만, 사부님은 이를 치료할 방법이 언제나 있는 듯했다. 당시 백출은 사부님을 따라다니며 공부했는데, 사부님으로부터 한 가지 사실을 배웠다: 병마는 위험하지만, 인간의 지혜로 결국 극복할 수 있다.<br>…결국, 사부님은 계약 때문에 몸이 더 이상 버티지 못하는 상태가 되었다.<br>1년 동안, 백출은 이미 지식을 충분히 쌓았음에도 불구하고, 휘감긴 나뭇가지처럼 복잡한 병 앞에서는 여전히 어찌할 방법이 없었다.<br>세상에서 가장 해결책이 없는 병——죽음이 결국 은사에게 강림한 것이다.<br>평범한 인간은 정말로 생로병사에서 벗어날 수 없는 걸까?<br>어렸을 적의 희미한 기억을 떠올리자, 부모님의 각혈 소리가 떠올랐고, 눈앞을 보니 사부님의 차가운 비석만이 더욱 선명해질 뿐이었다.<br>사부님의 묘 앞에서, 항상 활기 넘치던 장생의 말투에도 눈치채기 어려운 실의가 묻어났다.<br>「앞으로 몇 명이나 더 이 계약을 거쳐 가려나」<br>백출은 귀중한 생명이 더 이상 눈앞에서 사라지는 모습을 보고 싶지 않았다.<br>「——아니, 내가 마지막 계약자가 될 거야」<br>다시 눈을 떴을 때, 그의 눈은 마치 꺼지지 않는 촛불처럼, 금빛 광휘가 빛나고 있었다.<br>이때 그의 눈에 먼저 들어온 것은 「신의 눈」이었다. 마치 한 마리의 반딧불처럼, 갑자기 비석 위에 나타난 것이다.<br>마치 모든 것을 지켜보고 있었다는 듯한 신의 시선처럼, 또 마치 따스한 기대가 담긴 사부님의 시선처럼",
+                "Title": "Vision",
+                "Content": "When Baizhu was young, his hometown was struck by a horrific plague.<br>Fortunately, his master was practicing medicine there, and was able to contain the spread.<br>But no miracle could bring back the lives that had already been lost. Having lost both his parents, Baizhu began to follow in the footsteps of his master, learning the physician's art.<br>The world is full of strange and complicated diseases, but Baizhu's master was always able to provide treatment. Studying with his master, Baizhu learned a simple truth: Disease is dangerous, but it can ultimately be overcome with human intellect.<br>...Until the day finally came that Baizhu's master was completely exhausted by the maladies brought on by a contract, and could hold on no longer.<br>Though Baizhu had learned much in those years, he was still unable to do anything in the face of such a complicated and serious affliction.<br>That most intractable disease in the world, the one with no cure or answer — death — had finally come for his master.<br>Was there really no escape from sickness and death for mortals?<br>The memories of his parents coughing blood from his youth had grown hazier over the years, but the scene of the cold tombstone of his master was crystal clear before his eyes.<br>Standing before his master's grave, Changsheng's normally playful words were tinged with an imperceptible sense of melancholy.<br>\"Who knows how many more people will take on this contract...\"<br>Baizhu did not want to see yet another precious life slip away before his eyes.<br>\"No. This contract will end with me.\"<br>When he next opened his eyes, they shone with a golden light, as though they were unquenchable candles.<br>The first thing reflected in his now vertical pupils was a Vision, appearing briefly like a firefly on his master's tombstone.<br>The Vision was like the gaze of a god who had witness to everything, but it was also like those of his master, gentle and full of expectation.",
                 "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "첫 만남…",
-                "Content": "네, 저는 「불복려」의 의사 백출입니다. 어디가 불편하시죠? 언제부터 아팠나요? 편하게 말해주세요… 네? 그냥 절 만나러 오신 거라고요? 죄송하지만 조금 기다려주세요. 기다리고 계신 환자분 먼저 봐 드리고 다시 얘기하죠",
+                "Title": "Hello",
+                "Content": "Hello. I am Baizhu, a practitioner of medicine at Bubu Pharmacy. So, are you experiencing any discomfort? If so, where? And how many days have the symptoms persisted? Hmm? You don't require medical attention? Oh, so you came to see me... Ah, then I'm sorry, I'm afraid I must ask you to wait. I'd like to see the other patients first before discussing things any further.",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 느린 템포",
-                "Content": "<color=#37FFFF>백출:</color> 햇살도 좋고 바람도 선선하니 천천히 즐기며 가죠<br><color=#37FFFF>장생:</color> 너 숨차서 그러는 거지?",
+                "Title": "Chat: Let's Slow Down",
+                "Content": "<color=#37FFFF>Baizhu:</color> *huffing* When on the road, one should take ample time to pause and appreciate the wondrous scenery along the way.<br><color=#37FFFF>Changsheng:</color> You're about to collapse, aren't you?",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 자연의 섭리",
-                "Content": "삶과 죽음은 자연의 섭리니 거스를 수 없다라, 후후… 해보지 않으면 그 섭리의 한계가 어디인지 누가 알겠습니까?",
+                "Title": "Chat: Natural Laws",
+                "Content": "Life, death... and the world around us all follow a set of laws... Hehe, but if you never test the limits, how can anyone know where the boundaries of these laws are?",
                 "Tips": []
             },
             {
-                "Title": "잡담 · 체질",
-                "Content": "콜록… 콜록… 오랜 고질병입니다. 별일 아니니 걱정하지 마세요",
+                "Title": "Chat: Physical Condition",
+                "Content": "*coughing violently* Ah, it's just some chronic problem I have flaring up again, nothing to worry about.",
                 "Tips": []
             },
             {
-                "Title": "비가 올 때…",
-                "Content": "비가 오면 습하고 추워지니 적당히 피할 곳을 찾도록 하죠",
+                "Title": "When It Rains",
+                "Content": "The weather is damp and chilly. I suggest getting indoors to avoid these conditions, if possible.",
                 "Tips": []
             },
             {
-                "Title": "번개가 칠 때…",
-                "Content": "무서워하지 말고 앞을 보세요. 나무 아래는 피하고 조심하면 벼락에 맞을 일은 없을 겁니다",
+                "Title": "When Thunder Strikes",
+                "Content": "Don't worry. As long as we watch the road ahead, and avoid walking under the trees, then the lightning should not pose any problems for us.",
                 "Tips": []
             },
             {
-                "Title": "눈이 올 때…",
-                "Content": "<color=#37FFFF>장생:</color> …춥고, 졸려<br><color=#37FFFF>백출:</color> 장생? 벌써 잠든 건가…",
+                "Title": "When It Snows",
+                "Content": "<color=#37FFFF>Changsheng:</color> S—So c—cold, s—so s—sleepy...<br><color=#37FFFF>Baizhu:</color> Changsheng? Changsheng? Heh, out like a light...",
                 "Tips": []
             },
             {
-                "Title": "햇살이 좋을 때…",
-                "Content": "<color=#37FFFF>백출:</color> 날이 좋네. 「불복려」에 새로 들인 약초는…<br><color=#37FFFF>장생:</color> 걱정하지 마. 치치가 까먹었어도 아규가 알아서 잘 널어뒀겠지. 그러니까 햇볕이나 쬐자<br><color=#37FFFF>백출:</color> 그렇겠네",
+                "Title": "When the Sun Is Out",
+                "Content": "<color=#37FFFF>Baizhu:</color> What lovely weather. Which reminds me, we just received a batch of herbs...<br><color=#37FFFF>Changsheng:</color> Don't worry, even if Qiqi forgot to dry out the herbs, Herbalist Gui will certainly remember to put them out in the sun.<br><color=#37FFFF>Baizhu:</color> Hehe. Yes, you're right.",
                 "Tips": []
             },
             {
-                "Title": "강풍이 불 때…",
-                "Content": "바람이 이렇게 센데도 몸을 피하지 않는 건가요? 이런, 몸을 아끼셔야죠",
+                "Title": "When the Wind Is Blowing",
+                "Content": "I would advise you to stay out of such windy conditions... *sigh* Don't forget to always consider your health first.",
                 "Tips": []
             },
             {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침입니다. 전 식사하기 전 차를 마시곤 하는데, 한 잔 드릴까요?",
+                "Title": "Good Morning",
+                "Content": "Good morning. I'm in the habit of enjoying a cup of tea before breakfast. Shall I pour some for you?",
                 "Tips": []
             },
             {
-                "Title": "점심 인사…",
-                "Content": "식사 후엔 오래 앉아 계시지 마세요. 가볍게 걷는 편이 소화에 도움이 된답니다",
+                "Title": "Good Afternoon",
+                "Content": "You mustn't sit for extended periods of time after eating lunch. Instead, I recommend going for a walk, it's good for digestion.",
                 "Tips": []
             },
             {
-                "Title": "저녁 인사…",
-                "Content": "좋은 저녁이군요. 진료 때문이라면 죄송하지만 「불복려」 의사의 진료 시간은 끝났습니다. 물론 급한 일이라면 얘기가 다르겠지만요. 단지 절 보러 오신 거라면… 마침 잘됐군요. 지금부턴 제 개인 시간이니까요",
+                "Title": "Good Evening",
+                "Content": "Good evening. If you're here for treatment, then I'm afraid that Bubu Pharmacy's clinic has already closed for the day. However, if you are experiencing a medical emergency, then I'll see what I can do for you, of course. If you happen to be here just to see me, then you're right on time! I'm off duty now.",
                 "Tips": []
             },
             {
-                "Title": "굿나잇…",
-                "Content": "잠자리에 들기 싫다고요? 하품하고 계신데요",
+                "Title": "Good Night",
+                "Content": "Ah, you're still awake. Haha, is that a yawn I see?",
                 "Tips": []
             },
             {
-                "Title": "백출 자신에 대해 · 고금 의학",
-                "Content": "스승님께서 선조들의 귀한 처방을 정리해 주시긴 했죠. 고대 의학이 오랫동안 그 효과를 입증해왔지만, 그렇다고 옛것에 얽매여선 안 돼요. 옛날과 지금은 환경도 풍속도 다르기 때문에 과거의 처방이 여전히 효과적이란 법은 없으니까요. 환자의 귀중한 생명 앞에서 옛 처방만 고수해서야 되겠습니까",
+                "Title": "About Baizhu: Modern vs. Ancient Medicine",
+                "Content": "Yes, my master did entrust to me many medical formulas from the ancient era. However, although the ancient prescriptions were compiled by our ancestors and have stood the test of time, we mustn't also forget to look forward. Times have changed, and so have our surroundings and customs. Treatments that were effective in the bygone times may not prove to be as effective now. Clinging to the classic prescriptions of the past may not ultimately serve the best interest of the patients nowadays.",
                 "Tips": []
             },
             {
-                "Title": "백출 자신에 대해 · 의사의 마음",
-                "Content": "오랜 시간 병을 앓은 사람은 정신이 무너지기 마련이에요. 심각한 병이라면 더 말할 것도 없죠. 이때 가장 중요한 건 몸의 치료가 아닌 믿음을 주는 거예요. 환자 본인이 살 수 없다고 생각하며 삶에 대한 의지를 잃으면 아무리 뛰어난 의술도 소용없게 되니까요",
+                "Title": "About Baizhu: Bolstering Hope",
+                "Content": "People who suffer from chronic illnesses are often mentally exhausted, and if their condition becomes critical, they may find themselves clinging to life with only a final, thin thread of hope. At such a moment, healing their body is not the priority; the doctor should focus on bolstering their faith in themselves. After all, if the patient believes they aren't going to make it and gives up on themselves, then no medical treatment will be able to help them, no matter how sophisticated the treatment may be.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "우리에 대해 · 환자",
-                "Content": "「불복려」에 오신 모든 분은 귀천을 가리지 않고 동등하게 대합니다. 당신도 마찬가지예요. 최선을 다해 진료할 겁니다",
+                "Title": "About Us: Doctor-Patient Relationship",
+                "Content": "I tend to anyone who comes to Bubu Pharmacy seeking medical attention, regardless of their wealth or status. I treat everyone fairly, and I do my best to heal them. You are no exception, either.",
                 "Tips": []
             },
             {
-                "Title": "우리에 대해 · 약 테스트",
-                "Content": "누군가에게는 독인 것이 다른 누군가에겐 명약이 되기도 하죠. 약리학적으로 성립하는 일입니다. 하지만 일반 환자에겐 말하면 안 돼요. 제가 독약을 처방했다는 걸 알면 다시는 오려고 하지 않을 테니까요.<br>알면서도 두려워하지 않는 건 당신이 처음입니다. 식견이 넓은 여행자님답달까, 그럼 저도 안심하고 센 약들을 드려도 되겠군요? 안 그래도 테스트해볼 사람이 없어서 곤란하던 참이거든요, 후후",
+                "Title": "About Us: Medicine Testing",
+                "Content": "A poison to one may be a boon to another. What may be considered to be a universally harmful substance to one group of people may prove to be the perfect medicine needed to save another room of patients. The mechanism behind this is easily understood by those well-versed in pharmacology. It's just that I can't ever tell my patients these kinds of details. If they were to find out that I gave them a poisonous substance as a prescription, it might scare them away for good.<br>Hehe, you're the first person who's never flinched at hearing this. You are the wise Traveler after all — I'm sure you've seen a lot on your adventures. So, ahem, I suppose you'll be fine with more... potent prescriptions in the future, then? I've been worried about finding people to test my medicine on, hehe.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "후후, 신께서도 이 오만한 자가 생사의 길을 탐구하는 걸 허락하셨나 봅니다. 고맙게도, 때마침 신의 눈이 와줬거든요",
+                "Title": "About the Vision",
+                "Content": "Hehe, the gods have somehow allowed a delusional person such as myself to explore the nature of life and death. This Vision was just the thing I need, and I'm most thankful.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기 · 정과",
-                "Content": "비웃으실지도 모르겠지만 사실 전 쓴 약을 싫어합니다. 아시다시피 체질이 이런 터라 약을 입에 달고 사는데, 약을 다 먹고 정과로 쓴맛을 달래고 있죠",
+                "Title": "Something to Share: Candied Fruit",
+                "Content": "It might sound ironic, but even I don't like taking bitter medicine. You're aware of my weak physical condition... I've been routinely taking medicine for some years now. All I can really do is eat some candied fruit afterward to get rid of the bitter aftertaste.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기 · 비약",
-                "Content": "전에 몸이 조금만 불편해도 큰 병을 얻은 줄 아는 분들이 있었는데, 아무리 설명해도 들은 체도 하지 않길래 달콤달콤꽃과 청심으로 백색 무취 환약을 만들어 그 의심이 과한 「환자」분들께 처방해 드렸어요. 안정을 되찾은 그들은 「병세」가 나아졌다며 제 「비약」의 효과를 칭찬하더군요. 그럴 수 있죠, 이해합니다",
+                "Title": "Something to Share: Secret Medication",
+                "Content": "I've met some people who jump to conclusions and believe they've contracted some deadly disease the moment they experience even the slightest discomfort. Reasoning with them is useless. Eventually, I came up with some tasteless pills made of Sweet Flower and Qingxin, and prescribed them to these patients. After they calmed down and their \"symptoms\" subsided, they praised the effectiveness of my secret medication. But I suppose I can't fault them for prioritizing their health.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "흥미있는 일…",
-                "Content": "수메르의 우림에는 다양한 종류의 버섯이 있다더군요. 환각을 일으키는 버섯도 있다던데, 약재로서 가치가 있겠어요. 다만 직접 가볼 기회가 오질 않네요. 나중에 직접 볼 수 있으면 얼마나 좋을까요?",
+                "Title": "Interesting Things",
+                "Content": "It's said that there are a wide variety of mushroom species native to Sumeru's rainforests, and that some species can even cause hallucinatory effects, which may have medicinal value. However, I've never had the opportunity to study these mushrooms in detail. I'm thinking to go and have a look for myself the next time I'm on vacation.",
                 "Tips": []
             },
             {
-                "Title": "치치에 대해…",
-                "Content": "맞아요. 치치의 의식을 봉인한 건 선인의 비술입니다. 전 치치 덕분에 죽어가는 사람을 붙잡는 법을 알게 됐죠. 선인마저도 아이를 불쌍히 여겨 억지로 「이 세상」에 붙들어놓았는데, 제가 겸사겸사 그 아이를 거두는 것도 안 될 게 없겠죠",
+                "Title": "About Qiqi",
+                "Content": "Yes, you've guessed correctly. The preservation of a thread of Qiqi's consciousness was in fact the work of the adepti. It's also thanks to Qiqi that I managed to come up with a way to save someone on the brink of death. Since the adepti took pity on this child and even used their arts to keep her on this side of existence, I thought I'd take the opportunity to keep her around the pharmacy. There's no harm in that, is there?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "호두에 대해 · 각자의 길",
-                "Content": "가는 길이 다를 뿐, 호 당주님께 불만은 없습니다. 굳이 따지자면 오히려 호 당주님께서 절 경계하시죠",
+                "Title": "About Hu Tao: Different Approach",
+                "Content": "We have some differences in ideology, that's all. I don't harbor any ill-will toward Director Hu. If anything, I think she's more wary of me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "호두에 대해 · 피로",
-                "Content": "<color=#37FFFF>백출:</color> 호 당주님께서 장사하실 때 방식이나 방법에 신경을 써주시면 좋을 텐데 말이야<br><color=#37FFFF>장생:</color> 아, 「불복려」 앞에 와서 광고했던 일 말이구나?<br><color=#37FFFF>백출:</color> 하아, 할일 없다고 치치를 귀찮게 구는 것도 그만하셔야 할 텐데<br><color=#37FFFF>장생:</color> 사실 호 당주한테 불만이 잔뜩이지?<br><color=#37FFFF>백출:</color> 그럴 리가. 다만 당주님께서 치치를 데려가실 때마다 총무부에 부탁해서 찾아야 하니까, 조금 많이 피곤할 뿐이야",
+                "Title": "About Hu Tao: Exhausting Encounters",
+                "Content": "<color=#37FFFF>Baizhu:</color> If possible, I sincerely wish that Director Hu would be more sensible about her business practices.<br><color=#37FFFF>Changsheng:</color> Oh, so you haven't forgotten about the time when she was disseminating flyers right outside of Bubu Pharmacy.<br><color=#37FFFF>Baizhu:</color> *sigh* I just wish that she wouldn't be so concerned about Qiqi whenever she has nothing better to do.<br><color=#37FFFF>Changsheng:</color> Sounds like you have something against her...<br><color=#37FFFF>Baizhu:</color> It's not that I take issue with Director Hu... It's just that every time she kidnaps Qiqi, I have to go all the way to the Ministry of Civil Affairs to get someone to sort it all out. It's... quite exhausting.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "감우에 대해…",
-                "Content": "선인들은 선천적으로 몸이 강해 설사 병에 걸려도 약의 도움 없이 자연적으로 치유돼요. 다쳤을 때 의사의 도움 없이는 나을 수 없는 평범한 사람들과는 다르죠",
+                "Title": "About Ganyu",
+                "Content": "Those with the blood of the adepti have strong constitutions. Even when she is ill or injured, she does not require any medicine to recover. She isn't like your average mortal, who would be left with long-term residual issues if they did not receive medical treatment after a serious injury.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "각청에 대해…",
-                "Content": "종종 피로감이 드러나는 안면부 상태로 봤을 때 옥형성은 자주 밤을 새우는 데다 근심이 많은 것 같군요. 건강을 지키려면 일을 내려놓고 가만히 쉬어야 하지만, 워낙 진취적인 분이라 건강과 업무를 등가교환 하기로 마음먹으신 것 같았어요. 제가 말해봤자 듣지 않으시겠죠",
+                "Title": "About Keqing",
+                "Content": "If I were to hazard a guess about her health from a face reading, I would presume the Yuheng's frequent looks of exhaustion are due to her long-time habits of burning the midnight oil and never giving her mind a rest. If she wishes to maintain her health, she should stop working and relax from time to time. Unfortunately, she is overly ambitious, and seems to be completely willing to trade her health for her career. Even if I were to tell her this myself, I'm afraid she would not listen to me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "요요에 대해…",
-                "Content": "…같이 놀자며 치치를 찾아올 때마다 약이 쓰다고 불평하더군요. 그러면서 안 쓴 약은 없냐고 묻던데, 사람 살리는 약이 안 쓸 수도 있나요?",
+                "Title": "About Yaoyao",
+                "Content": "Every time she comes to play with Qiqi, she complains about the taste of medicine and asks me if I have anything that isn't bitter. If the medicine will save someone's life, who cares how bitter it tastes, hmm?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "종려에 대해…",
-                "Content": "종려 씨는 워낙 박학다식하셔서 그런지 비주류 고대 의학에 관한 얘기가 나와도 막힘없이 대화를 이어가시더군요. 저한테 오지 않아도 분명 자신만의 치료 방법으로 발열 두통 같은 잔병들은 스스로 해결하실 것 같네요",
+                "Title": "About Zhongli",
+                "Content": "Ah, Zhongli... Yes, I can tell he is very knowledgeable. He can carry a conversation even when discussing niche topics like ancient medicine. He must also have some habits and practices for himself when it comes to healthy living. The common headache or fever should pose no problem for him, so he doesn't need a prescription from me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "소에 대해…",
-                "Content": "<color=#37FFFF>백출:</color> 항마대성은 지키기 위해 싸우시죠. 참 자비로운 분이세요. 그분을 직접 뵌 적이 있는데, 기절하신 상태라 불복려로 모셔와 하루 동안 보살펴드렸죠. 다만 아쉽게도, 당시엔 그분의 정체를 몰랐고, 몇 마디 나눠보기도 전에 떠나셨습니다<br><color=#37FFFF>장생:</color> 그 후에 또 만났잖아. 아쉬울 건 또 뭐야<br><color=#37FFFF>백출:</color> 그것도 그렇네",
+                "Title": "About Xiao",
+                "Content": "<color=#37FFFF>Baizhu:</color> Only the most magnanimous soul could labor to preserve life by slaying evil spirits. I was once fortunate enough to see the Conqueror of Demons with my own eyes. We even brought him back to the pharmacy to take care of him for a day. Unfortunately, I did not know his true identity at the time, and didn't even have a chance to speak with him before he left on his own.<br><color=#37FFFF>Changsheng:</color> But you've seen him since then, haven't you? There's no reason to be upset.<br><color=#37FFFF>Baizhu:</color> Yes, you're right.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "타이나리에 대해…",
-                "Content": "수메르 아카데미아에 지인이 있으시다고요? 그러면 타이나리라는 분과 연결해주실 수 있을까요? 약초와 관련해서 여쭤보고 싶은 게 잔뜩 있거든요",
+                "Title": "About Tighnari",
+                "Content": "Ah, so you have an acquaintance from the Sumeru Akademiya? In that case, could I trouble you to introduce me to this Tighnari? I have many questions about herbal medicine that I would like to ask him.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "가명에 대해…",
-                "Content": "다른 또래들에 비해 몸에 오래된 상처와 병이 많은 편인데, 올 때마다 꼭 새로 멍이 들거나 어딜 접질려서 오더군요. 하아… 말로 설득하는 건 안 통합니다. 전에 붕대 감는 법과 기본적인 상처 관리법을 알려줬는데 그거라도 도움이 됐으면 좋겠네요",
+                "Title": "About Gaming",
+                "Content": "Gaming has quite a lot of scars and old injuries compared to other people his age. And every time he comes to see me, he always seems to have a new bruise here, and a new sprain there... *sigh* No matter how many times I insist that he needs to be more careful, it always goes in one ear and out the other. All I can do is teach him some useful techniques for dressing and treating his wounds. I hope he finds them useful.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "백출에 대해 알기 · 첫 번째",
-                "Content": "병을 고치는 의사에게 재밌는 게 뭐가 있겠습니까. 전설에 관심 있으신 거라면, 차라리 화유다관의 이야기꾼을 찾아가는 게 좋을 것 같네요",
+                "Title": "More About Baizhu: I",
+                "Content": "I am merely a mortal doctor, so I'm afraid I don't have many interesting stories to share. If you're looking for legends, then you should go to the Heyu Tea House and listen to the storytellers there.",
                 "Tips": []
             },
             {
-                "Title": "백출에 대해 알기 · 두 번째",
-                "Content": "심금을 울리는 이야기라니, 정말 모르겠는걸요. 스승님께 의학을 배우는 과정에서도 딱히 고난이랄 게 없었거든요. 그럭저럭 머리가 돌아간다는 것을 아시고는, 제게 맹세를 하게 하신 뒤 바로 제자로 받아주셨죠",
+                "Title": "More About Baizhu: II",
+                "Content": "If you're looking for some kind of thrilling story, I'm afraid I don't have one. Even when I was studying medicine under my late Master, I didn't experience any particularly dire situations. My master saw that I had a good head on my shoulders, had me swear a simple oath, and took me in... That's all there was to it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "백출에 대해 알기 · 세 번째",
-                "Content": "맹세는 단순했어요. 대략 이랬죠.<br>「…병으로 고통받는 이가 도움을 청할 때 그의 귀천을 묻지 않고, 앞뒤를 재지 않으며, 좋고 나쁨을 따지지 않는다. 환자의 고통을 자신의 것으로 여기며, 그렇게 만인의 의사가 될 것이다」",
+                "Title": "More About Baizhu: III",
+                "Content": "The oath wasn't complicated. I still remember some of it:<br>\"...When a person comes seeking medical attention, I will not consider his status, nor will I be suspicious of or worry about any subsequent consequences. I shall strive to witness the patient's distress and feel it as if were my own, for this is the hallmark of a great physician.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "백출에 대해 알기 · 네 번째",
-                "Content": "스승님의 말씀은 이해합니다. 외부 요소에 흔들리지 말고, 환자를 위해 더 고민하라는 거겠죠. 환자들을 위해 스스로를 희생하는, 참으로 정직하고 인자한 어르신이셨죠. 천수를 누리시기도 전에 떠나버리셨지만요",
+                "Title": "More About Baizhu: IV",
+                "Content": "I understand my master's intentions. He hoped that I would be able to put myself more in the patients' shoes, and not ever be swayed by external factors. *sigh* He really did have a compassionate heart, and was always ready to sacrifice himself for others. It's unfortunate that he passed so early and never had the chance to live his years to their fullest.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "백출에 대해 알기 · 다섯 번째",
-                "Content": "의사란 만인을 구하는 직업이죠. 하지만 저는 만인에 의사 본인도 포함된다고 생각합니다. 의사로서 다른 사람뿐만 아니라 자신도 돌봐야 해요. 타인을 위해 희생하는 건 존경할 만한 일이지만, 희생하기 위해 태어난 사람은 없어요. 그래서는 안 됩니다",
+                "Title": "More About Baizhu: V",
+                "Content": "While it is a doctor's duty to save others, the doctor is also themselves a person who deserves to be saved. If we wish to preserve lives, we should strive for an outcome where everyone will live to see another day. Those who willingly give themselves up for others are worthy of our respect, but we should not accept their sacrifice as predestined or an inevitable part of life.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "백출의 취미…",
-                "Content": "약재를 분류하고 특성에 맞춰 환약이나 연고를 만들죠. 이젠 너무나도 익숙한 과정이랄까요. 세상 사람들은 그 과정이 어렵고 복잡하다 말하지만, 사실 무한한 재미가 숨겨져 있답니다. 하늘과 땅이 만들어낸 것들을 작은 약으로 압축해 생명을 구하다니, 정말 신기하지 않나요?",
+                "Title": "Baizhu's Hobbies",
+                "Content": "I enjoy sorting medicinal ingredients and using each ingredient's unique properties to produce pills or ointments. I know this process like the back of my hand. People think that the process of making medicine is difficult and complicated, but to me, it brings endless enjoyment. Amazing, isn't it? That we can condense the bounties of heaven and earth into a tiny, unremarkable pill, and use it to bring people back from the verge of death.",
                 "Tips": []
             },
             {
-                "Title": "백출의 고민…",
-                "Content": "병을 치료할 때 가장 힘든 건 처방이 아니라 원인을 찾는 거예요. 하… 환자들의 몸이 불편한 이유는 셀 수 없을 만큼 다양하거든요. 절운고추 먹기 대회에 나가서 위장병에 걸린 사람, 물을 너무 많이 마셔서 어지럼증과 구토를 겪는 사람까지… 전 사람들이 쓸데없이 몸을 혹사시키지 말고 건강을 챙겼으면 합니다",
+                "Title": "Baizhu's Troubles",
+                "Content": "The most difficult part of seeing patients isn't prescribing medication, but identifying the cause of the disease. *sigh* There could be a million reasons why someone may feel unwell. Maybe they were having a friendly Jueyun Chili-eating contest with someone, and ended up damaging their stomach without realizing it. Or maybe, circumstances led them to drink too much water, which caused them to start feeling nauseous. I just wish people would take better care of themselves, and find something better to do than repeatedly put their bodies through so much distress.",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "편식은 좋지 않아요. 고기, 달걀, 우유, 채소, 과일 등… 영양소가 풍부한 음식은 골고루 챙겨 먹어야죠. 그렇다고 과하면 안 됩니다. 폭식도 몸에 해롭거든요. 잔소리로 여기지 마세요. 의사이니까 그만큼 식습관의 중요성을 아는 겁니다",
+                "Title": "Favorite Food",
+                "Content": "You shouldn't be a picky eater. Meat, eggs, milk, vegetables, fruit... they all have nutritional value and should be a regular part of your diet, but you should also avoid eating too much. Eating or drinking excessively can also be detrimental to your health. Take it from me. As a doctor, I know all too well that many health crises find their way into the body from the mouth.",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "사탕을 잔뜩 사셨군요? 치아 건강에 좋지 않으니 한 번에 너무 많이 먹진 마세요. 저 말인가요? 단 걸 과하게 섭취하는 편은 아니죠. 매운 음식도 자주 먹지 않습니다. 맞아요, 전 식단 관리를 하는 편이에요. 제 식단도 지키지 못하면, 환자에게 무슨 건의를 하겠습니까?",
+                "Title": "Least Favorite Food",
+                "Content": "Why would you ever purchase so much candy? *sigh* Just be sure not to eat it too quickly, and remember that too much candy can give you cavities. Me? I seldom indulge in sweets, and I don't often eat spicy food, either. After all, if I don't watch what I eat, then how can I expect that of my patients?",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "<color=#37FFFF>장생:</color> 또 있어? 더 내놔봐!<br><color=#37FFFF>백출:</color> 정말 맛있네요",
+                "Title": "Receiving a Gift: I",
+                "Content": "<color=#37FFFF>Changsheng:</color> Superb! More please!<br><color=#37FFFF>Baizhu:</color> It is good, isn't it?",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "요리 실력이 느셨군요. 축하드립니다",
+                "Title": "Receiving a Gift: II",
+                "Content": "Well done. Your culinary skills have improved.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "안심하세요. 약보단 맛있으니까요",
+                "Title": "Receiving a Gift: III",
+                "Content": "Well, at least it still tastes better than medicine.",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "<color=#37FFFF>장생:</color> 뭐라고 하지… 으, 백출. 말 좀 해봐<br><color=#37FFFF>백출:</color> 아, 생일 축하 말 말이야?<br><color=#37FFFF>장생:</color> 바로 그거야<br><color=#37FFFF>백출:</color> 매일 오늘처럼 즐겁길 바라며, 늘 행운이 함께하길. 여행자, 생일 축하해~<br><color=#37FFFF>장생:</color> 그렇게 다 말해버리면 난 어떡하라고? 됐어, 난 다른 걸 고민해봐야지. 그러니까 여행자… 음… 음… 으, 적당한 말이 떠오르지 않네. 그냥 항상 행복하라고!<br><color=#37FFFF>장생:</color> 왜 웃는 건데, 인간들은 정말 번거로워, 뱀보다 더 비비 꼬였다니까",
+                "Title": "Birthday",
+                "Content": "<color=#37FFFF>Changsheng:</color> Sss. Refresh my memory, Baizhu. How do we say that again...?<br><color=#37FFFF>Baizhu:</color> Hehe. You mean how to wish someone a happy birthday?<br><color=#37FFFF>Changsheng:</color> Yes, precisely!<br><color=#37FFFF>Baizhu:</color> I hope that this day will be one filled with joy every year, and that you would always keep these times near. Happy Birthday, Traveler!<br><color=#37FFFF>Changsheng:</color> Hey, so what should I say now? Let me think... Um, uh... *sigh* I can't think of anything. I sincerely wish you a happy birthday, too.<br><color=#37FFFF>Changsheng:</color> What are you laughing at? People are so bothersome, with more traditions and twists than even a snake.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "모든 일엔 순서가 있으니 조급해하지 말아요",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Everything must take its due course. No need to be impatient.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "신경 써주신 덕분에 전보다 건강해진 것 같군요",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Thanks to your hard work, I think I'm feeling stronger than ever.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "체질이 변해서 그런지 정신이 전보다 맑아졌어요. 종일 진료를 봐도 피곤하지 않네요. 모두 여행자님 덕분입니다",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "My energy is on the rise... I suppose it is due to the recent improvements in my condition. I don't feel so weary, even after a full day of seeing patients. This is all thanks to your efforts.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "그동안 고생하셨습니다. 분명 의사는 저인데 제 몸을 위해 여행자님이 애써주셨네요. 콜록콜록… 송구합니다. 걱정하지 마세요. 앞으로는 이럴 일은 없을 테니, 제가 보살펴 드릴게요",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "You've been working hard day after day. Even though I'm the doctor, I've still had to trouble you with my health. *cough* How shameful... But don't worry. From this day on, I will take care of you.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "<color=#37FFFF>장생:</color> 약을 먹어야지~",
+                "Title": "Elemental Skill: I",
+                "Content": "<color=#37FFFF>Changsheng:</color> The doctor will see you now~",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "몸에 좋은 약은 쓴 법이죠",
+                "Title": "Elemental Skill: II",
+                "Content": "A bitter pill to swallow.",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "약의 삼 할은 독이랍니다",
+                "Title": "Elemental Skill: III",
+                "Content": "Mind the side effects.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "병은 빨리 치료해야 해요",
+                "Title": "Elemental Burst: I",
+                "Content": "Seems like an emergency.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "목숨을 소중히 여겨야죠",
+                "Title": "Elemental Burst: II",
+                "Content": "Remember, health comes first.",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "시도하는 것 자체로 값진 것입니다",
+                "Title": "Elemental Burst: III",
+                "Content": "Taking a turn for the better.",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 첫 번째",
-                "Content": "콜록… 콜록",
+                "Title": "Sprint Start: I",
+                "Content": "*coughing*",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "<color=#37FFFF>장생:</color> 그 고생을 한 게 겨우 이거 때문이야?<br><color=#37FFFF>백출:</color> 장생…",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "<color=#37FFFF>Changsheng:</color> What? So all that running around was for this?<br><color=#37FFFF>Baizhu:</color> Changsheng, behave...",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "모험은 참 쉽지 않네요",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "The life of an adventurer certainly isn't easy.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "혹시 모르니 돌아가면 손을 꼭 씻도록 하죠",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Don't forget to wash your hands. Goodness knows where these things have been.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "…아직 견딜 만합니다",
+                "Title": "Low HP: I",
+                "Content": "...I can still keep going.",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "<color=#37FFFF>장생:</color> 안 좋아! 안 좋다고!",
+                "Title": "Low HP: II",
+                "Content": "<color=#37FFFF>Changsheng:</color> A slippery situation!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "아직… 쓰러질 순 없어요",
+                "Title": "Low HP: III",
+                "Content": "I can't... fall here.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "조급해하지 말아요",
+                "Title": "Ally at Low HP: I",
+                "Content": "Exercise caution.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "상처를 돌봐야겠군요…",
+                "Title": "Ally at Low HP: II",
+                "Content": "Be mindful of your injuries.",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "생명은 마치 등불처럼…",
+                "Title": "Fallen: I",
+                "Content": "I shed... this mortal coil...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "장생, 미안해…",
+                "Title": "Fallen: II",
+                "Content": "I'm sorry... Changsheng...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "의사로서 부끄럽구나…",
+                "Title": "Fallen: III",
+                "Content": "Some doctor... I am...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "아… 안경이",
+                "Title": "Light Hit Taken: I",
+                "Content": "Not my glasses...",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "…이 정도 고통 따위",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Hmph, this is nothing.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "상처는 제게 맡기세요",
+                "Title": "Joining Party: I",
+                "Content": "I'll treat your wounds.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "왕진 나갈 시간이네요",
+                "Title": "Joining Party: II",
+                "Content": "Time for a house call.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "너무 멀리 가진 않았으면 좋겠네요…",
+                "Title": "Joining Party: III",
+                "Content": "Hopefully, this won't take long.",
                 "Tips": []
             }
         ]
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "군신좌사",
-                "Desc": "백출의 코스튬. 어깨 위의 외투는 장생이 좋아하는 식물들로 염색한 것이다. 은은하게 남은 향기가 마음을 편안하게 해준다",
+                "Name": "The Applications of Medicine",
+                "Desc": "Baizhu's outfit. The cloak on his shoulder is dyed using Changsheng's favorite plants. Its fragrance lingers and soothes the senses.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -483,9 +483,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108510,
             "JD": 108508,
-            "Name": "<b>해열탕</b>",
-            "Eff": "파티 내 모든 캐릭터의 치유 보너스가 25% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "백출의 특제 요리. 「이건 약이 아닙니다. 다만 건조한 기운을 완화하는 효과가 있을 뿐이죠」 백출의 걱정스러운 목소리가 귓가에 울리고 투명한 과일탕 한 그릇이 시야에 들어왔다. 「원래 설탕은 안 넣는데, 이 녀석이 네가 쓰다고 안 먹을까 봐 조금 넣었어」 장생이 한 마디 덧붙였다",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Baizhu's specialty. \"This isn't actually medicine, merely something that can alleviate dryness.\" As Baizhu's concerned voice echoes in your ears, a bowl of lustrous fruit soup greets your gaze. \"This dish didn't use to have sugar, but he was worried that you wouldn't be used to the bitter taste, so he added some to it,\" added Changsheng.",
             "Recipe": {
                 "100002": 3,
                 "110006": 1,
@@ -494,8 +494,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>백출·거풍</b>",
-            "Desc": "명함 스킨.<br>「양생의 도를 지키면, 건강하게 장수할 수 있습니다」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Sincerity begets longevity.",
             "Pic": "UI_NameCardPic_Baizhuer_P"
         }
     }

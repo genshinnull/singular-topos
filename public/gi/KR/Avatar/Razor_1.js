@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 강철 마루",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Steel Fang",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "95.92%",
                                     "102.46%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "82.632%",
                                     "88.266%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "103.312%",
                                     "110.356%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "136.048%",
                                     "145.324%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "62.539%",
                                     "67.63%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "82.047%",
                                     "88.725%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "164.058%/204.918%",
                                     "177.412%/221.597%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "날카로운 발톱과 창뢰",
-                        "Desc": "스승과 그의 「가족」이 가르쳐준 방법으로 사냥감을 처치한다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>썬더울프의 발톱으로 전방의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>적에게 명중 시 번개의 인장이 한 개 쌓여 레이저의 원소 충전 효율이 증가한다.<br>번개의 인장은 최대 동시에 3개 존재할 수 있으며 새로운 인장을 획득할 때마다 모든 인장의 지속 시간이 갱신된다.<br><br><color style='color:#FFD780;'>홀드</color><br>뇌전의 힘을 모은 후 폭발시켜 주변 작은 범위의 적에게 대량의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 번개의 인장을 지운다.<br>번개의 인장을 지울 때마다 레이저의 원소 에너지로 전환된다.<br><br><i>벼락이 떨어지는 순간, 가끔 레이저의 영혼 깊은 곳에 있는 늑대가 사냥감을 훑는 눈빛을 볼 수 있다</i>",
+                        "Name": "Claw and Thunder",
+                        "Desc": "Hunts his prey using the techniques taught to him by his master and his lupical.<br><br><color style='color:#FFD780;'>Press</color><br>Swings the Thunder Wolf Claw, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents in front of Razor.<br>Upon striking an opponent, Razor will gain an Electro Sigil, which increases his Energy Recharge rate.<br>Razor can have up to 3 Electro Sigils simultaneously, and gaining a new Electro Sigil refreshes their duration.<br><br><color style='color:#FFD780;'>Hold</color><br>Gathers Electro energy to unleash a lightning storm over a small AoE, causing massive <color style='color:#FFACFF;'>Electro DMG</color>, and clears all of Razor's Electro Sigils.<br>Each Electro Sigil cleared in this manner will be converted into Energy for Razor.<br><br><i>In the moment when lightning strikes, you can sometimes glimpse the look of a predator sizing up his prey deep within Razor's eyes.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Razor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "짧은 터치 스킬 피해",
+                                "Desc": "Press Skill DMG",
                                 "ParamLevelList": [
                                     "199.2%",
                                     "214.14%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "차지 스킬 피해",
+                                "Desc": "Hold Skill DMG",
                                 "ParamLevelList": [
                                     "295.2%",
                                     "317.34%",
@@ -271,116 +271,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "번개의 인장 충전 효율 증가",
+                                "Desc": "Energy Recharge Bonus",
                                 "ParamLevelList": [
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%",
-                                    "개당 20.0%"
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil",
+                                    "20.0% per Electro Sigil"
                                 ]
                             },
                             {
-                                "Desc": "번개의 인장 에너지 회복량",
+                                "Desc": "Energy Regenerated",
                                 "ParamLevelList": [
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt",
-                                    "개당 5.0pt"
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed",
+                                    "5.0 per Electro Sigil Absorbed"
                                 ]
                             },
                             {
-                                "Desc": "번개의 인장 지속 시간",
+                                "Desc": "Electro Sigil duration",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "짧은 터치 재사용 대기시간",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초",
-                                    "6.0초"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "홀드 재사용 대기시간",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "뇌아",
-                        "Desc": "무형의 썬더울프를 깨워 주변의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 모든 번개의 인장을 소모하여 레이저의 원소 에너지를 회복한다.<br>썬더울프가 존재할 때 레이저와 함께 싸운다.<br><br><color style='color:#FFD780;'>썬더울프</color><br> · 레이저가 일반 공격 시 썬더울프도 같이 공격하여 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br> · 레이저의 공격속도, <color style='color:#FFACFF;'>번개 원소 내성</color>이 증가한다.<br> · 레이저가 <color style='color:#FFACFF;'>감전</color> 반응의 피해를 받지 않는다.<br> · 강공격을 발동할 수 없다.<br> · 레이저의 경직 저항력이 증가한다.<br><br>효과는 레이저 퇴장 시 사라진다.<br>퇴장 시 잔여 지속 시간에 따라 최대 10pt의 원소 에너지를 반환한다.<br><br><i>늑대가 깨어나고 사냥의 시간이 도래했다</i>",
+                        "Name": "Lightning Fang",
+                        "Desc": "Summons the Wolf Within, which deals <color style='color:#FFACFF;'>Electro DMG</color> to all nearby opponents. This clears all of Razor's Electro Sigils, which will be converted into Elemental Energy for him.<br>The Wolf Within will fight alongside Razor for the skill's duration.<br><br><color style='color:#FFD780;'>The Wolf Within</color><br> · Strikes alongside Razor's normal attacks, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Raises Razor's ATK SPD and <color style='color:#FFACFF;'>Electro RES</color>.<br> · Causes Razor to be immune to DMG inflicted by the <color style='color:#FFACFF;'>Electro-Charged</color> status.<br> · Disables Razor's Charged Attacks.<br> · Increases Razor's resistance to interruption.<br><br>These effects end when Razor leaves the battlefield.<br>When Razor leaves the field, a maximum of 10 Energy will be returned to him based off the duration remaining on this skill.<br><br><i>The wolf has awoken. The hunt is on.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Razor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "버스트 피해",
+                                "Desc": "Burst DMG",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -400,27 +400,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "늑대 영혼 피해",
+                                "Desc": "Soul Companion DMG",
                                 "ParamLevelList": [
-                                    "일반 공격 피해의 24.0%",
-                                    "일반 공격 피해의 25.8%",
-                                    "일반 공격 피해의 27.6%",
-                                    "일반 공격 피해의 30.0%",
-                                    "일반 공격 피해의 31.8%",
-                                    "일반 공격 피해의 33.6%",
-                                    "일반 공격 피해의 36.0%",
-                                    "일반 공격 피해의 38.4%",
-                                    "일반 공격 피해의 40.8%",
-                                    "일반 공격 피해의 43.2%",
-                                    "일반 공격 피해의 45.6%",
-                                    "일반 공격 피해의 48.0%",
-                                    "일반 공격 피해의 51.0%",
-                                    "일반 공격 피해의 54.0%",
-                                    "일반 공격 피해의 57.0%"
+                                    "24.0% Normal Attack DMG",
+                                    "25.8% Normal Attack DMG",
+                                    "27.6% Normal Attack DMG",
+                                    "30.0% Normal Attack DMG",
+                                    "31.8% Normal Attack DMG",
+                                    "33.6% Normal Attack DMG",
+                                    "36.0% Normal Attack DMG",
+                                    "38.4% Normal Attack DMG",
+                                    "40.8% Normal Attack DMG",
+                                    "43.2% Normal Attack DMG",
+                                    "45.6% Normal Attack DMG",
+                                    "48.0% Normal Attack DMG",
+                                    "51.0% Normal Attack DMG",
+                                    "54.0% Normal Attack DMG",
+                                    "57.0% Normal Attack DMG"
                                 ]
                             },
                             {
-                                "Desc": "일반 공격의 공격 속도 증가",
+                                "Desc": "Normal ATK SPD Bonus",
                                 "ParamLevelList": [
                                     "26.0%",
                                     "28.0%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "번개 원소 내성 증가",
+                                "Desc": "Electro RES Bonus",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "80.0%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "각성",
-                        "Desc": "<color style='color:#FFD780;'>날카로운 발톱과 창뢰</color>의 재사용 대기시간이 18% 감소한다.<br><color style='color:#FFD780;'>뇌아</color> 발동 시 <color style='color:#FFD780;'>날카로운 발톱과 창뢰</color>의 재사용 대기시간이 초기화된다",
+                        "Name": "Awakening",
+                        "Desc": "Decreases <color style='color:#FFD780;'>Claw and Thunder</color>'s CD by 18%.<br>Using <color style='color:#FFD780;'>Lightning Fang</color> resets the CD of <color style='color:#FFD780;'>Claw and Thunder</color>.",
                         "Icon": "UI_Talent_S_Razor_05"
                     },
                     {
-                        "Name": "굶주림",
-                        "Desc": "레이저의 원소 에너지가 50% 미만일 때 원소 충전 효율이 30% 증가한다",
+                        "Name": "Hunger",
+                        "Desc": "When Razor's Energy is below 50%, increases Energy Recharge by 30%.",
                         "Icon": "UI_Talent_S_Razor_06"
                     },
                     {
-                        "Name": "늑대의 질주",
-                        "Desc": "파티 내 자신의 캐릭터의 대시 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
+                        "Name": "Wolvensprint",
+                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "늑대의 본성",
-                        "Desc": "레이저가 원소 구슬 혹은 원소 입자 획득 후 8초 동안 주는 피해가 10% 증가한다",
+                        "Name": "Wolf's Instinct",
+                        "Desc": "Picking up an Elemental Orb or Particle increases Razor's DMG by 10% for 8s.",
                         "Icon": "UI_Talent_S_Razor_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "진압",
-                        "Desc": "레이저가 HP 30% 미만의 적을 공격 시 치명타 확률이 10% 증가한다",
+                        "Name": "Suppression",
+                        "Desc": "Increases CRIT Rate against opponents with less than 30% HP by 10%.",
                         "Icon": "UI_Talent_S_Razor_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "야수의 혼",
-                        "Desc": "<color style='color:#FFD780;'>뇌아</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Soul Companion",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lightning Fang</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Razor_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "물어뜯기",
-                        "Desc": "<color style='color:#FFD780;'>날카로운 발톱과 창뢰</color>를 짧게 터치하면 명중한 적의 방어력이 15% 감소한다. 지속 시간: 7초",
+                        "Name": "Bite",
+                        "Desc": "When casting <color style='color:#FFD780;'>Claw and Thunder</color> (Press), opponents hit will have their DEF decreased by 15% for 7s.",
                         "Icon": "UI_Talent_S_Razor_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "날카로운 발톱",
-                        "Desc": "<color style='color:#FFD780;'>날카로운 발톱과 창뢰</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Sharpened Claws",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Claw and Thunder</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Razor_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "천랑",
-                        "Desc": "10초마다 레이저의 대검이 자동으로 충전되어 다음 일반 공격 시 낙뢰가 발생해 공격력 100%의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><color style='color:#FFD780;'>뇌아</color> 상태가 아닐 경우 낙뢰가 적에게 명중하면 레이저는 <color style='color:#FFD780;'>날카로운 발톱과 창뢰</color>의 번개의 인장을 1개 획득한다",
+                        "Name": "Lupus Fulguris",
+                        "Desc": "Every 10s, Razor's sword charges up, causing the next Normal Attack to release lightning that deals 100% of Razor's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.<br>When Razor is not using <color style='color:#FFD780;'>Lightning Fang</color>, a lightning strike on an opponent will grant Razor an Electro Sigil for <color style='color:#FFD780;'>Claw and Thunder</color>.",
                         "Icon": "UI_Talent_S_Razor_04"
                     }
                 ]

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 돌격 연환창",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하여 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Toss 'N' Turn Spear",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "51.001%",
                                     "55.153%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "47.443%",
                                     "51.304%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "31.377%+32.946%",
                                     "33.931%+35.627%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "77.931%",
                                     "84.275%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.66%",
                                     "121.83%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "하늘에서 무가 내려와",
-                        "Desc": "어떤 선인이 만든 「월계 · 투척형」 기관을 출전시켜 요요를 돕는다.<br>홀드 시 다른 방식으로 발동한다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 상태로 진입해 투척할 방향을 결정한다.<br><br><color style='color:#FFD780;'>월계 · 투척형</color><br>하얀 무를 투척한다. 하얀 무는 캐릭터나 적에게 명중 시, 폭발하여 일정 범위 내의 적에게 <color style='color:#99FF88;'>풀 원소 피해</color>를 주고, 범위 내 캐릭터의 HP를 회복한다. HP 회복량은 요요의 HP 최대치에 따라 결정된다. 적이나 캐릭터에게 명중하지 못할 경우, 하얀 무는 낙하한 곳에 남아서 적이나 캐릭터와 접촉하거나 지속 시간이 끝나면 폭발한다.<br>월계 · 투척형은 주변 상황에 따라 하얀 무를 투척할 목표를 선택한다:<br> · 모든 주변 캐릭터의 HP가 70%를 초과하면 주변의 적 1명에게 하얀 무를 투척한다.<br> · 주변에 HP가 70% 이하인 캐릭터가 존재하면, 주변 필드 위 캐릭터 중 HP 비율이 가장 낮은 캐릭터에게 하얀 무를 투척한다. 주변에 적이 존재하지 않으며, 모든 캐릭터의 HP가 70%를 초과하고 100% 미만인 경우, 캐릭터를 향해 하얀 무를 투척한다. 그렇지 않은 경우, 주위를 향해 랜덤으로 투척한다.<br><br>월계 · 투척형은 동시에 최대 2개까지 존재할 수 있다.<br><br><i>「몸에 좋고 맛도 좋은 무가 왔어! 아, 무가 만병통치약이라는 뜻은 아니야. 그래도 먹으면 몸에 좋을 거라구!」</i>",
+                        "Name": "Raphanus Sky Cluster",
+                        "Desc": "Calls upon \"Yuegui: Throwing Mode,\" a special device created by a certain adeptus to help Yaoyao solve her problems.<br>This skill will be used differently in Holding Mode.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode to adjust the throw direction.<br><br><color style='color:#FFD780;'>Yuegui: Throwing Mode</color><br>Throws out White Jade Radishes that will explode upon hitting characters or opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> to opponents within a certain AoE, and healing characters within that same AoE based on Yaoyao's Max HP. If a radish does not hit either an opponent or a character, the radish will remain where it is and explode on contact with a character or opponent, or will explode after its duration expires.<br>Yuegui: Throwing Mode will choose its radish-throw targets.<br> · If all nearby characters have more than 70% HP remaining, then it will throw the radish at a nearby opponent.<br> · If nearby characters have 70% or less HP remaining, it will throw a radish at the character with the lowest HP percentage remaining. If no opponents exist nearby, Yuegui will also throw White Jade Radishes at characters if they all have more than 70% HP and less than 100% HP remaining. Otherwise, it will throw radishes into the area at random.<br><br>A maximum of 2 instances of Yuegui: Throwing Mode can exist at any one time.<br><br><i>\"A radish a day keeps trouble away! ... Oh, this isn't about a radish's medical properties, exactly, but it does have some health benefits, yeah!\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yaoyao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "하얀 무 피해",
+                                "Desc": "White Jade Radish DMG",
                                 "ParamLevelList": [
                                     "29.92%",
                                     "32.164%",
@@ -211,96 +211,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "하얀 무 치유량",
+                                "Desc": "White Jade Radish Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 1.714%+165.07991",
-                                    "HP 최대치의 1.843%+181.59019",
-                                    "HP 최대치의 1.971%+199.47635",
-                                    "HP 최대치의 2.143%+218.73834",
-                                    "HP 최대치의 2.271%+239.37621",
-                                    "HP 최대치의 2.4%+261.38992",
-                                    "HP 최대치의 2.571%+284.77948",
-                                    "HP 최대치의 2.743%+309.54492",
-                                    "HP 최대치의 2.914%+335.68619",
-                                    "HP 최대치의 3.086%+363.20334",
-                                    "HP 최대치의 3.257%+392.09634",
-                                    "HP 최대치의 3.429%+422.3652",
-                                    "HP 최대치의 3.643%+454.00992",
-                                    "HP 최대치의 3.857%+487.03049",
-                                    "HP 최대치의 4.071%+521.42694"
+                                    "1.714% Max HP+165.07991",
+                                    "1.843% Max HP+181.59019",
+                                    "1.971% Max HP+199.47635",
+                                    "2.143% Max HP+218.73834",
+                                    "2.271% Max HP+239.37621",
+                                    "2.4% Max HP+261.38992",
+                                    "2.571% Max HP+284.77948",
+                                    "2.743% Max HP+309.54492",
+                                    "2.914% Max HP+335.68619",
+                                    "3.086% Max HP+363.20334",
+                                    "3.257% Max HP+392.09634",
+                                    "3.429% Max HP+422.3652",
+                                    "3.643% Max HP+454.00992",
+                                    "3.857% Max HP+487.03049",
+                                    "4.071% Max HP+521.42694"
                                 ]
                             },
                             {
-                                "Desc": "월계 · 투척형 지속 시간",
+                                "Desc": "Yuegui: Throwing Mode Duration",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "하얀 무 지속 시간",
+                                "Desc": "White Jade Radish Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "달빛 아래 떨어지는 옥구슬",
-                        "Desc": "어떤 선인의 당부에 따라, 긴급 상황이 발생하면 월계의 잠재력을 전부 해방해 주위 적에게 <color style='color:#99FF88;'>풀 원소 피해</color>를 주고, 어떤 의미에서는 천하무적인 「선인의 슬기」 상태에 진입한다.<br><br><color style='color:#FFD780;'>선인의 슬기</color><br> · 생성된 하얀 무가 해당 스킬의 상세 속성에 따른 피해를 주고 치유 한다. 폭발 시 근처에 있는 파티 내 모든 캐릭터의 HP를 회복하고, 적에게 주는 <color style='color:#99FF88;'>풀 원소 피해</color>는 원소폭발 피해로 간주한다.<br> · 수량이 최대치에 도달할 때까지 주기적으로 「월계 · 도약형」을 소환한다. 월계 · 도약형은 원소전투 스킬 「하늘에서 무가 내려와」로 소환한 월계 · 투척형과 동일한 방식으로 행동한다. 월계 · 도약형은 동시에 최대 3개까지 존재할 수 있다.<br> · 요요의 이동 속도가 15% 증가한다.<br> · 요요가 <color style='color:#99FF88;'>풀 원소 내성</color> 증가를 획득한다.<br><br>요요가 퇴장하면 선인의 슬기 상태가 종료된다. 선인의 슬기 상태가 종료되면 남은 월계 · 도약형이 모두 사라진다.<br><br><i>「응? 저거랑 이거 중 어느 게 월계냐고? 전부 다 월계잖아!」</i>",
+                        "Name": "Moonjade Descent",
+                        "Desc": "At the enjoinment of a certain adeptus, Yuegui's full potential can be unleashed in an emergency, dealing <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents and entering an (in some sense) unsurpassed Adeptal Legacy state.<br><br><color style='color:#FFD780;'>Adeptal Legacy</color><br> · White Jade Radishes generated will be changed to heal and deal DMG according to this skill. Explosions will heal all nearby party members, and the <color style='color:#99FF88;'>Dendro DMG</color> that they deal will be viewed as Elemental Burst DMG instead.<br> · Summons \"Yuegui: Jumping Mode\" at intervals until their limit has been reached. The behavior of this version of Yuegui is the same as that of \"Yuegui: Throwing Mode\" in the Elemental Skill, Raphanus Sky Cluster. A maximum of 3 Yuegui: Jumping Mode can exist at any one time.<br> · Yaoyao's Movement SPD is increased by 15%.<br> · Yaoyao's <color style='color:#99FF88;'>Dendro RES</color> will be increased.<br><br>The Adeptal Legacy state will end once Yaoyao is off-field, and all remaining Yuegui: Jumping Mode will be cleared once this state ends.<br><br><i>\"Eh? Which one of these is actually Yuegui, you ask? Aren't they all Yuegui?\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Yaoyao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "114.56%",
                                     "123.152%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "선인의 슬기 하얀 무 피해",
+                                "Desc": "Adeptal Legacy White Jade Radish DMG",
                                 "ParamLevelList": [
                                     "72.16%",
                                     "77.572%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "선인의 슬기 하얀 무 치유량",
+                                "Desc": "Adeptal Legacy White Jade Radish Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 2.017%+194.21231",
-                                    "HP 최대치의 2.168%+213.63625",
-                                    "HP 최대치의 2.319%+234.67883",
-                                    "HP 최대치의 2.521%+257.34009",
-                                    "HP 최대치의 2.672%+281.62",
-                                    "HP 최대치의 2.823%+307.51859",
-                                    "HP 최대치의 3.025%+335.0358",
-                                    "HP 최대치의 3.227%+364.17169",
-                                    "HP 최대치의 3.429%+394.92627",
-                                    "HP 최대치의 3.63%+427.29947",
-                                    "HP 최대치의 3.832%+461.29135",
-                                    "HP 최대치의 4.034%+496.90189",
-                                    "HP 최대치의 4.286%+534.1311",
-                                    "HP 최대치의 4.538%+572.97894",
-                                    "HP 최대치의 4.79%+613.4455"
+                                    "2.017% Max HP+194.21231",
+                                    "2.168% Max HP+213.63625",
+                                    "2.319% Max HP+234.67883",
+                                    "2.521% Max HP+257.34009",
+                                    "2.672% Max HP+281.62",
+                                    "2.823% Max HP+307.51859",
+                                    "3.025% Max HP+335.0358",
+                                    "3.227% Max HP+364.17169",
+                                    "3.429% Max HP+394.92627",
+                                    "3.63% Max HP+427.29947",
+                                    "3.832% Max HP+461.29135",
+                                    "4.034% Max HP+496.90189",
+                                    "4.286% Max HP+534.1311",
+                                    "4.538% Max HP+572.97894",
+                                    "4.79% Max HP+613.4455"
                                 ]
                             },
                             {
-                                "Desc": "풀 원소 내성 증가",
+                                "Desc": "Dendro RES Bonus",
                                 "ParamLevelList": [
                                     "50.0%",
                                     "50.0%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "선인의 슬기 지속 시간",
+                                "Desc": "Adeptal Legacy Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "별 뿌리기",
-                        "Desc": "<color style='color:#FFD780;'>달빛 아래 떨어지는 옥구슬</color>의 선인의 슬기 상태 시, 요요가 달리기, 대시 또는 점프 중에 끊임없이 근처의 적을 향해 하얀 무를 던진다. 해당 방식으로 하얀 무를 0.6초마다 최대 1개 던질 수 있다",
+                        "Name": "Starscatter",
+                        "Desc": "While affected by the Adeptal Legacy state caused by <color style='color:#FFD780;'>Moonjade Descent</color>, Yaoyao will constantly throw White Jade Radishes at nearby opponents when she is sprinting, jumping, or running. She can throw 1 White Jade Radish this way once every 0.6s.",
                         "Icon": "UI_Talent_S_Yaoyao_05"
                     },
                     {
-                        "Name": "역지사지",
-                        "Desc": "<color style='color:#FFD780;'>하얀 무</color>가 폭발 시 영향 범위 내에 있는 필드 위의 캐릭터가 HP를 1초마다 1회 회복한다. 회복량은 요요 HP 최대치의 0.8%를 기반으로 한다. 지속 시간: 5초",
+                        "Name": "In Others' Shoes",
+                        "Desc": "When <color style='color:#FFD780;'>White Jade Radishes</color> explode, active characters within their AoE will regain HP every 1s based on 0.8% of Yaoyao's Max HP. This effect lasts 5s.",
                         "Icon": "UI_Talent_S_Yaoyao_06"
                     },
                     {
-                        "Name": "까치발 · 살금살금",
-                        "Desc": "요요가 파티에 있을 시, 수정 나비 등 일부 생물은 파티 내 자신의 캐릭터가 접근해도 놀라지 않는다.<br>해당 효과의 유효 대상은 도감에 있는 「생물지 / 야생 생물」의 「기타」 분류에서 확인할 수 있다",
+                        "Name": "Tailing on Tiptoes",
+                        "Desc": "When Yaoyao is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.<br>Check the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
                         "Icon": "UI_Talent_S_Yaoyao_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "선인의 가르침",
-                        "Desc": "<color style='color:#FFD780;'>하얀 무</color>가 폭발 시, 영향 범위 안에 있는 필드 위의 캐릭터가 <color style='color:#99FF88;'>풀 원소 피해 보너스</color>를 15% 획득한다. 지속 시간: 8초. 또한 스태미나를 15pt 회복한다. 해당 방식으로 스태미나를 5초마다 최대 1회 회복할 수 있다",
+                        "Name": "Adeptus' Tutelage",
+                        "Desc": "When <color style='color:#FFD780;'>White Jade Radishes</color> explode, active characters within their AoE will gain 15% <color style='color:#99FF88;'>Dendro DMG Bonus</color> for 8s and have 15 Stamina restored to them. This form of Stamina Restoration can only be triggered every 5s.",
                         "Icon": "UI_Talent_S_Yaoyao_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "바르고 착한 마음",
-                        "Desc": "<color style='color:#FFD780;'>달빛 아래 떨어지는 옥구슬</color>의 선인의 슬기 상태에서, 하얀 무의 폭발이 적에게 명중 시, 요요가 원소 에너지를 3pt 회복한다. 해당 방식으로 원소 에너지를 0.8초마다 최대 1회 회복할 수 있다",
+                        "Name": "Innocent",
+                        "Desc": "While affected by the Adeptal Legacy state caused by <color style='color:#FFD780;'>Moonjade Descent</color>, if White Jade Radish explosions hit opponents, 3 Energy will be restored to Yaoyao. This form of Energy regeneration can occur once every 0.8s.",
                         "Icon": "UI_Talent_S_Yaoyao_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "올곧은 길",
-                        "Desc": "<color style='color:#FFD780;'>하늘에서 무가 내려와</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Loyal and Kind",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Raphanus Sky Cluster</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yaoyao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "귀염둥이",
-                        "Desc": "<color style='color:#FFD780;'>하늘에서 무가 내려와</color> 또는 <color style='color:#FFD780;'>달빛 아래 떨어지는 옥구슬</color> 발동 후, 요요 HP 최대치의 0.3%만큼 요요의 원소 마스터리가 증가한다. 지속 시간: 8초. 해당 방식으로 원소 마스터리는 최대 120pt까지 증가한다",
+                        "Name": "Winsome",
+                        "Desc": "After using <color style='color:#FFD780;'>Raphanus Sky Cluster</color> or <color style='color:#FFD780;'>Moonjade Descent</color>, Yaoyao's Elemental Mastery will be increased based on 0.3% of her Max HP for 8s. The maximum Elemental Mastery she can gain this way is 120.",
                         "Icon": "UI_Talent_S_Yaoyao_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "동정심",
-                        "Desc": "<color style='color:#FFD780;'>달빛 아래 떨어지는 옥구슬</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Compassionate",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Moonjade Descent</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Yaoyao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "자애롭고 어진 마음",
-                        "Desc": "<color style='color:#FFD780;'>월계 · 투척형</color>이 하얀 무를 2회 투척하면, 그다음 투척 시 초특대 · 짱짱무 1개를 추가로 투척한다. 초특대 · 짱짱무는 하얀 무보다 영향 범위가 넓으며, 폭발 시 다음과 같은 효과가 발생한다:<br> · 요요 공격력의 75%만큼 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br> · 요요 HP 최대치의 7.5%만큼 필드 위 캐릭터의 HP를 회복한다.<br><br>각 월계 · 투척형은 초특대 · 짱짱무를 최대 2회만 투척할 수 있다",
+                        "Name": "Beneficent",
+                        "Desc": "For every 2 White Jade Radishes <color style='color:#FFD780;'>Yuegui: Throwing Mode</color> throws out, the next throw will also release a Mega Radish that will have a larger AoE than the standard White Jade Radish and have the following effects upon exploding:<br> · Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> based on 75% of Yaoyao's ATK.<br> · Restores HP for the active character based on 7.5% of Yaoyao's Max HP.<br><br>Every Yuegui: Throwing Mode can throw out a maximum of 2 Mega Radishes.",
                         "Icon": "UI_Talent_S_Yaoyao_04"
                     }
                 ]

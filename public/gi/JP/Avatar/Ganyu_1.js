@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 流天射術",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大6段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、氷寒の気が矢先に集まり、攻撃と共に発射される。チャージの時間により、異なる効果を発動する。<br> · 1段チャージ：氷寒の気が集まった矢を放ち、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br> · 2段チャージ：霜華の矢を放ち、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。命中後、霜華満開が発生し、さらに<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Liutian Archery",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, an icy aura will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an icy arrow that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · Charge Level 2: Fires off a Frostflake Arrow that deals <color style='color:#99FFFF;'>Cryo DMG</color>. The Frostflake Arrow blooms after hitting its target, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "31.734%",
                                     "34.317%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "35.604%",
                                     "38.502%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "45.494%",
                                     "49.197%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "45.494%",
                                     "49.197%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "48.246%",
                                     "52.173%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6段ダメージ",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "57.62%",
                                     "62.31%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "狙い撃ち",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1段チャージ狙い撃ち",
+                                "Desc": "Aimed Shot Charge Level 1",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "霜華の矢の命中ダメージ",
+                                "Desc": "Frostflake Arrow DMG",
                                 "ParamLevelList": [
                                     "128.0%",
                                     "137.6%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "霜華の矢 · 霜華満開ダメージ",
+                                "Desc": "Frostflake Arrow Bloom DMG",
                                 "ParamLevelList": [
                                     "217.6%",
                                     "233.92%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -242,7 +242,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -264,14 +264,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "山沢麟跡",
-                        "Desc": "一輪の氷蓮を残して後退し、全ての魑魅魍魎から離れ、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>氷蓮</color><br> · 持続的に周囲の敵を挑発し、攻撃を引き付ける。<br> · 耐久度は甘雨のHP上限によって決まる。<br> · 破壊された時または継続時間終了後に激しく開花し、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><i>「私を見かけたと？それは気のせいでしょう。その時間はまだ残業中です。」</i>",
+                        "Name": "Trail of the Qilin",
+                        "Desc": "Leaving a single Ice Lotus behind, Ganyu dashes backward, shunning all impurity and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Ice Lotus</color><br> · Continuously taunts surrounding opponents, attracting them to attack it.<br> · Endurance scales based on Ganyu's Max HP.<br> · Blooms profusely when destroyed or once its duration ends, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"You saw me, you say? You must be mistaken. I was working overtime then.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Ganyu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP継承",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -311,56 +311,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "降衆天華",
-                        "Desc": "大気中の霜雪を集め、退魔の氷霊珠を召喚する。<br>氷霊珠が存在している間、持続的に氷柱を降らし、範囲内の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>甘雨は甘い雨を降らすことができる。だが、邪魔者や外道にとってその甘い雨は、寒苦の雨でもある。</i>",
+                        "Name": "Celestial Shower",
+                        "Desc": "Coalesces atmospheric frost and snow to summon a Sacred Cryo Pearl that exorcises evil.<br>During its ability duration, the Sacred Cryo Pearl will continuously rain down shards of ice, striking opponents within an AoE and dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>Ganyu can bring down sweet rains as a matter of course. But against demons and heretics, they become bitter, freezing snow.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ganyu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "氷柱ダメージ",
+                                "Desc": "Ice Shard DMG",
                                 "ParamLevelList": [
                                     "70.272%",
                                     "75.542%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "唯一の心",
-                        "Desc": "霜華の矢を放った後の5秒以内に放たれた霜華の矢と霜華満開の会心率+20%。",
+                        "Name": "Undivided Heart",
+                        "Desc": "After firing a Frostflake Arrow, the CRIT Rate of subsequent Frostflake Arrows and their resulting bloom effects is increased by 20% for 5s.",
                         "Icon": "UI_Talent_S_Ganyu_05"
                     },
                     {
-                        "Name": "天地安泰",
-                        "Desc": "<color style='color:#FFD780;'>降衆天華</color>エリア内のキャラクターの<color style='color:#99FFFF;'>氷元素ダメージ</color>+20%。",
+                        "Name": "Harmony Between Heaven and Earth",
+                        "Desc": "<color style='color:#FFD780;'>Celestial Shower</color> grants a 20% <color style='color:#99FFFF;'>Cryo DMG Bonus</color> to active party members in the AoE.",
                         "Icon": "UI_Talent_S_Ganyu_06"
                     },
                     {
-                        "Name": "弓蔵待命",
-                        "Desc": "弓を鍛造する時、消費した鉱石の15%が返還される。",
+                        "Name": "Preserved for the Hunt",
+                        "Desc": "Refunds 15% of the ore used when crafting Bow-type weapons.",
                         "Icon": "UI_Talent_Forge_Bow"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "飲露",
-                        "Desc": "二段チャージ重撃の霜華の矢または霜華満開が命中した時、敵の<color style='color:#99FFFF;'>氷元素耐性</color>-15%、継続時間6秒。<br>命中時に甘雨の元素エネルギーを2回復。二段チャージの重撃による元素エネルギーの回復効果は、1回の重撃で1度のみ発動可能。",
+                        "Name": "Dew-Drinker",
+                        "Desc": "Charge Level 2 Frostflake Arrows or Frostflake Arrow Blooms decrease opponents' <color style='color:#99FFFF;'>Cryo RES</color> by 15% for 6s upon hit.<br>A hit also regenerates 2 Energy for Ganyu. This effect can only occur once per Charge Level 2 Frostflake Arrow, regardless if Frostflake Arrow itself or its Bloom hits the target.",
                         "Icon": "UI_Talent_S_Ganyu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "獲麟",
-                        "Desc": "<color style='color:#FFD780;'>山沢麟跡</color>の使用可能回数+1。",
+                        "Name": "The Auspicious",
+                        "Desc": "<color style='color:#FFD780;'>Trail of the Qilin</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Ganyu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "雲行",
-                        "Desc": "<color style='color:#FFD780;'>降衆天華</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Cloud-Strider",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Celestial Shower</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ganyu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "西狩",
-                        "Desc": "<color style='color:#FFD780;'>降衆天華</color>エリア内、敵の受けるダメージがアップする。<br>受けるダメージのアップ量は初期が5%、3秒毎に5%アップし、最大25%までアップできる。<br>敵がエリアを出た後、エリアによる効果は3秒続く。",
+                        "Name": "Westward Sojourn",
+                        "Desc": "Opponents standing within the AoE of <color style='color:#FFD780;'>Celestial Shower</color> take increased DMG. This effect strengthens over time.<br>Increased DMG taken begins at 5% and increases by 5% every 3s, up to a maximum of 25%.<br>The effect lingers for 3s after the opponent leaves the AoE.",
                         "Icon": "UI_Talent_S_Ganyu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "折草",
-                        "Desc": "<color style='color:#FFD780;'>山沢麟跡</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "The Merciful",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Trail of the Qilin</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ganyu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "履虫",
-                        "Desc": "<color style='color:#FFD780;'>山沢麟跡</color>を発動すると、30秒以内に放つ最初の霜華の矢が、チャージせずに発動可能になる。",
+                        "Name": "The Clement",
+                        "Desc": "Using <color style='color:#FFD780;'>Trail of the Qilin</color> causes the next Frostflake Arrow shot within 30s to not require charging.",
                         "Icon": "UI_Talent_S_Ganyu_04"
                     }
                 ]

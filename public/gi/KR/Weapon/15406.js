@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "강공격이 약점에 명중하면 이동 속도가 10% 증가하고 공격력이 <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>63%</color> / <color style='color:#99FFFFFF'>72%</color>  증가한다. 지속 시간: 10초"
+                    " "
                 ]
             }
         }

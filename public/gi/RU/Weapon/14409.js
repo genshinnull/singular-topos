@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "При попадании обычной или заряженной атакой появляется 50% шанс запустить Око сознания, которое наносит <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>270%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>330%</color> / <color style='color:#99FFFFFF'>360%</color>  урона силы атаки. Оно способно отразиться от противника к противнику до 4 раз. Может возникнуть раз в <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>8</color>  сек."
+                    " "
                 ]
             }
         }

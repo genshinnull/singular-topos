@@ -5,53 +5,53 @@ var _codex = [
         "ID": 1,
         "Codex": [
             {
-                "Name": "울부짖는 고대 폐허 도시",
-                "Desc": "높은 탑의 주인은 이제 없다. 폐허 도시의 바람이 아무도 모르는 먼 옛이야기를 속삭인다. 그의 주인, 바람 속 이름 없는 정령, 그리고 탑을 흔든 군중들의 노래…",
+                "Name": "Abandoned Capital of Howling Winds",
+                "Desc": "The one who once dwelt in that lonely tower is no more. The murmuring winds that shroud the desolate city tell of that most ancient of stories, which no mortal now remembers: they tell of their erstwhile master, the nameless wind sprite, and the chorus that caused the tower to quail...",
                 "Image": "UI_Codex_Scenery_MDfenglongfeixu"
             },
             {
-                "Name": "유구한 천풍 신전",
-                "Desc": "환형의 고대 유적. 천풍이 무수한 이야기들을 가져오고 또 무수한 이야기들을 먼 곳으로 실어 날랐다",
+                "Name": "Ancient Thousand Winds Temple",
+                "Desc": "The ruins of an ancient amphitheater. A thousand melodious winds gather here, bringing with them countless tales, and carrying those tales far and wide.",
                 "Image": "UI_Codex_Scenery_MDqianfengshendian"
             },
             {
-                "Name": "서광이 비치는 장원",
-                "Desc": "포도의 짙은 향기가 물씬 풍기는 몬드의 명망 높은 가문의 장원 저택. 한 번 마시면 잊을 수 없는 맛으로 몬드의 술꾼들을 사로잡았다. 어떻게 보면 이곳은 술꾼의 성지라 할 수 있을 것이다",
+                "Name": "Manor of Daybreak",
+                "Desc": "Filled with the fragrance of grapes and wine, this is the estate of one of Mondstadt's distinguished houses. It has conquered drinkers the city over with its unmatched wines, and is in some ways the holy land to which all who love the bottle must make pilgrimage.",
                 "Image": "UI_Codex_Scenery_MDchenxijiuzhuang"
             },
             {
-                "Name": "샘물이 흐르는 곳",
-                "Desc": "교외에 있는 조용한 마을. 사냥꾼과 달콤한 샘물, 그리고 그 샘에 있는 선량한 정령의 전설을 간직하고 있다",
+                "Name": "Land of Clear Springs",
+                "Desc": "A peaceful and idyllic suburban town. It has a long history of hunting, of sweet spring water, and of passing down the legend of a beneficent spirit dwelling within the waters.",
                 "Image": "UI_Codex_Scenery_MDqingquanzhen"
             },
             {
-                "Name": "이름없는 검무덤",
-                "Desc": "수백 년이 흐른 뒤 세상은 평화를 되찾았다. 강철이 섞인 시, 전사가 남긴 노래, 요마와 천둥이 흔든 대지의 고동, 피처럼 붉은 하늘, 그 모든 것을 이 검총은 기억하고 있다",
+                "Name": "Forgotten Sword Cemetery",
+                "Desc": "Hundreds of years have passed, and the world is once again at peace. This forest of blades stands as testament to the song of clashing swords, the battle-hymns of warriors, the thundering footfalls of monsters, and the crimson sky, as red as blood.",
                 "Image": "UI_Codex_Scenery_MDdadawupagu"
             },
             {
-                "Name": "바람이 부는 들판",
-                "Desc": "그칠 줄 모르는 미풍이 이 들판을 어루만지고 옛 영웅이 남긴 거목이 불어오는 바람에 희미하게 웅성거린다",
+                "Name": "Windswept Wilderness",
+                "Desc": "This plain bathes in an everlasting breeze. An ancient, monumental tree left behind by an ancient heroine speaks softly amidst the winds.",
                 "Image": "UI_Codex_Scenery_MDfengqidi"
             },
             {
-                "Name": "페보니우스 대성당",
-                "Desc": "바람 신의 경건한 신도가 경영하는 웅대한 성당으로 예전에는 귀족들이 권력을 과시하기 위한 건물이었다",
+                "Name": "Favonius Cathedral",
+                "Desc": "A holy place managed by the devoted adherents of the Anemo Archon.<br>It was once a palatial estate from which the aristocracy flaunted their authority.",
                 "Image": "UI_Codex_Scenery_MDxifengdajiaotang"
             },
             {
-                "Name": "페보니우스 기사단 · 도서관",
-                "Desc": "북대륙에서 가장 장서가 많은 도서관. 「금서 지역」을 제외하면 모든 장서를 자유롭게 열람할 수 있다",
+                "Name": "Knights of Favonius - Library",
+                "Desc": "The library with the most books in all the northern lands. Other than those collected in the restricted section, all the books here are open for public reading.",
                 "Image": "UI_Codex_Scenery_MDtushuguan"
             },
             {
-                "Name": "바람의 도시",
-                "Desc": "바람은 민들레의 씨앗과 시노래, 그리고 이야기를 먼 곳으로 실어 나르고 온화한 나그네를 데려오기도 한다. 몬드에 온 걸 환영해",
+                "Name": "The City of Wind",
+                "Desc": "The wind will carry Dandelion Seeds, songs, and stories far afield, and it also guides gentle Travelers to its realm. Welcome to Mondstadt.",
                 "Image": "UI_Codex_Scenery_MDmengdecheng"
             },
             {
-                "Name": "신상을 수호하는 호수",
-                "Desc": "시노래에서 말하길: 별들이 이곳에 떨어져 호수를 만들었다고 한다. 하지만 다른 시에서는 별들조차 바람 신의 눈처럼 맑은 경치에 취해서 호수에 빠졌을 것이라고 말한다",
+                "Name": "The Marsh of Celestial Guardians",
+                "Desc": "A poem says that a star once fell to the earth, forming this lake. But other tales say that even the stars would descend to apprehend this sight, which shines as brightly as the Anemo Archon's eyes.",
                 "Image": "UI_Codex_Scenery_MDxingluohu"
             }
         ]
@@ -60,203 +60,203 @@ var _codex = [
         "ID": 2,
         "Codex": [
             {
-                "Name": "푸른 물속으로 가라앉은 노을",
-                "Desc": "마지막 롱옥이 이곳에서 깊은 곳으로 가라앉았고, 최초의 소원이 이곳에서 물안개가 되어 사라졌다",
+                "Name": "Bishui's Twilight Luster",
+                "Desc": "The final jade fell from here into the bottomless abyss. Here did the first wish become as but a river of smoke.",
                 "Image": "UI_Codex_Scenery_LYZhuShiJue"
             },
             {
-                "Name": "교영의 봄날과 휘날리는 꽃잎",
-                "Desc": "따스한 봄바람이 다시 침옥의 산과 들을 어루만지자, 짙은 차 향기도 흔들리는 혼향꽃의 꽃잎에 실려 평화로운 거리 사이로 퍼져간다. 지난날 그러했던 것처럼…",
+                "Name": "The Blossoming Warmth of Qiaoying Sunlight",
+                "Desc": "When the gentle spring sun and winds caress the mountains of Chenyu, there will the rich fragrance of tea be accompanied by the dance of the Spiritscent Flower, just as in days past, drifting together through peaceful streets...",
                 "Image": "UI_Codex_Scenery_LYQiaoYingZhuang"
             },
             {
-                "Name": "먼 과거의 약속",
-                "Desc": "「…이 나무가 좀 더 자라면, 찻잎을 따고 이곳에서 차를 내려 줄게…」",
+                "Name": "Ancient Pact",
+                "Desc": "\"...Once this tree gets a bit larger, I'll pick its leaves and make some tea for all of you...\"",
                 "Image": "UI_Codex_Scenery_LYGuShuChaWang"
             },
             {
-                "Name": "적망 언덕",
-                "Desc": "잊힌 먼 옛날에 침옥의 선조들은 이곳을 「현포」라고 불렀다. 과거 찬란했던 나라는 여러 개의 부족으로 흩어졌다가 다시 통일되어 번창한 나라를 이루었으나, 침옥 협곡의 영맥은 여전히 변함없이 충실하게 이곳으로 모일 뿐이다",
+                "Name": "Chiwang Peak",
+                "Desc": "In the long-forgotten mists of time, the ancestors of Chenyu Vale named this place the \"Hanging Garden.\" Once-prosperous realms became divided into many tribes, and the tribes would later again unite into a prosperous realm, but the spirit veins of Chenyu Vale are as they ever were, gathering faithfully in this place.",
                 "Image": "UI_Codex_Scenery_LYLaiXinShanDing"
             },
             {
-                "Name": "내흠의 흔적",
-                "Desc": "「굳센 심지가 가라앉아 제사의 날을 기다리네」",
+                "Name": "Trails of Laixin",
+                "Desc": "\"Though stalwart stone may sink, it shall return rite-rightly.\"",
                 "Image": "UI_Codex_Scenery_LYLaiXinShan"
             },
             {
-                "Name": "산기슭의 사당 폐허",
-                "Desc": "전설에 따르면 침옥 협곡의 선조는 먼 남쪽에서 이곳으로 이주하여 높은 하늘로 통하는 제단을 짓고, 수많은 웅장한 전당을 남겼다고 한다. 현재 옥으로 만든 제단은 찾아볼 수 없지만, 말없는 고대 폐허는 여전히 짙은 안개로 둘러싸인 산속에서 이제는 아무도 모르는 비밀을 지키고 있다",
+                "Name": "Desolate Foothill Shrines",
+                "Desc": "In the tales told by older folks, the ancestral peoples of Chenyu Vale migrated here from the far south, and they built a mighty ritual tower to touch the heavens and left many mighty temples. The jade tower is no more, and only silent, ancient ruins stand amidst the thick fog that shrouds the mountains, watching over a secret none now shall know.",
                 "Image": "UI_Codex_Scenery_LYXianMingYiJi"
             },
             {
-                "Name": "맑은 현련 하늘",
-                "Desc": "「짙게 피어오른 산안개가 낮에 그림자를 만들고, 높은 폭포 위 하늘이 맑게 개네」",
+                "Name": "Clear Skies Over Xuanlian",
+                "Desc": "\"The weighty winds blow, yon' day is dark, the cascading falls flow clear.\"",
                 "Image": "UI_Codex_Scenery_LYXuanLianShan"
             },
             {
-                "Name": "왕산의 남은 위광",
-                "Desc": "과거 고화파의 세력이 왕성하던 시절, 각지의 호걸들은 이곳에 모여 술잔을 주고받았으며 노래가 끊이지 않았다. 현재 문파는 몰락했으나 웅장한 대청은 여전히 이곳에 서서 「협의」라 불리는 과거를 새기고 있다",
+                "Name": "Past Glories of Wangshan",
+                "Desc": "In days gone by, when Guhua was at the height of its strength, various heroes from all walks of life would gather here, mingle, and drink, and the sound of song would never cease. Though the school's reputation has since waned, its magnificent hall still stands, inscribed with the \"chivalry\" of yesteryear.",
                 "Image": "UI_Codex_Scenery_LYGuHuaPaiDaMen"
             },
             {
-                "Name": "깊고 맑은 여음",
-                "Desc": "「…옥고리가 가라앉으면 롱옥이 나타난다…. 인간사의 득과 실은 뗄 수 없는 관계고 세간의 번영과 쇠퇴 또한 마찬가지다. 흥망성쇠는 모두 꿈에 불과하며, 강물은 처음처럼 흐른다…」",
+                "Name": "Clarion Echo",
+                "Desc": "\"...Jade shall rise from sunken mouth... Gain and loss are inextricable, rise and fall, inseparable. Wax and wane is but a dream — the river flows as it ever has...\"",
                 "Image": "UI_Codex_Scenery_LYHuDiMiJing"
             },
             {
-                "Name": "약항아리 궁정",
-                "Desc": "「약군」으로 불리던 선인이 떠나고, 이곳에는 수많은 약항아리만 남았다. 전쟁이 끝날 때까지도 어려운 사람을 도우려던 그 비장한 소망은 흔들리지 않았다",
+                "Name": "Herb-Housing Hall",
+                "Desc": "The adeptus once revered as the \"Herblord\" has long since departed, and only empty medicinal containers remain. Even at war's very end, that desire to help those in need never once wavered.",
                 "Image": "UI_Codex_Scenery_LYYaoGuanZiDong"
             },
             {
-                "Name": "오색 나비가 펄럭이는 협곡",
-                "Desc": "시끌벅적한 속세를 멀리한 선인의 동굴. 먼 옛날에 전쟁으로 터전을 잃은 선조들이 「부금」이란 선인의 가호를 받아 이곳에서 외부의 재앙을 피했다고 한다. 덕분에 문명의 불씨는 하늘을 뒤덮는 산의 홍수 속에서 사라지지 않고 보존될 수 있었다",
+                "Name": "Valley of Vibrant Butterflies",
+                "Desc": "An adeptus's abode, far from the din of mortal comings and goings. In the distant past, it is said that the ancestral peoples who had lost their home due to war were taken in by an adeptus named Fujin, and here did they avoid the disaster that raged without. Thus did the flame of civilization endure rather than be snuffed out under titanic floods.",
                 "Image": "UI_Codex_Scenery_LYYaoDieGu"
             },
             {
-                "Name": "잃은 롱옥을 찾는 구름폭포",
-                "Desc": "벽수강을 따라 올라가다 보면 넓은 바다와 맞닿은 높은 폭포 사이에 번화한 상업 항구가 자리 잡고 있다. 인구가 많고 물자가 넘쳐나는 이곳에는 상인과 선원들의 웃음소리가 거리의 호객 소리와 함께 리월 북쪽 지방의 색다른 풍경을 이룬다",
+                "Name": "The Clouds Cascade Around the Wharf",
+                "Desc": "If one follows the Bishui River upstream, the prosperous merchant port built next to a vast waterfall will come into view. Here, the laughter of countless sailors and merchants and the calls of people buying and selling on every street form a unique scenic tapestry here at Liyue's northern edge.",
                 "Image": "UI_Codex_Scenery_LYYiLongBu"
             },
             {
-                "Name": "푸른 물과 옥고리의 노래",
-                "Desc": "「…샘물이 흐르는 고요한 계곡 속, 감실은 북동쪽 기슭에 서 있고, 고요한 산봉우리와 가파른 기슭은 남서쪽에 숨었네. 건양과 임곤은 갈라져 있으니, 긴 물줄기의 소용돌이는 멈추고, 아름다운 옥은 그 속에 숨었구나…」",
+                "Name": "Jade Elegy of Bishui",
+                "Desc": "\"...The spring's cries ripple through the vales, the shrines depart from northeast shores. The heights and shallows in the southwest hide, sun and earth from each other divide, the eternal whirlpool that never churns, the beautiful jade concealed within...\"",
                 "Image": "UI_Codex_Scenery_LYBaoJueKou"
             },
             {
-                "Name": "거대 기둥 암궁",
-                "Desc": "「선배가 몇 번이나 경고했지만 선배의 자취를 따라 이 구역에 왔다」<br>「하늘처럼 푸른 수정석으로 만들어진 거대한 기둥, 이해하기 어려운 광경이다…. 이건 절대 대지의 창조물이 아닌 푸른 하늘의 창조물일 것이다」<br>「수수께끼를 풀기 위해 은밀한 통로를 통해 더 깊은 곳으로 나아가기로 결심했다…. 얼마나 더 멀리 갈 수 있을지, 또 어떤 기록을 남길 수 있을지 전혀 모르겠다…」",
+                "Name": "The Court of Pillars",
+                "Desc": "#\"Despite the Traveler's warnings, I still followed in {M#his}{F#her} footsteps to arrive at this place.\"<br>\"I can barely comprehend the sight of this huge sky-blue crystal pillar before me. It cannot be from this continent — only the heavens, with which it shares its shade, could have been its home.\"<br>\"I have decided to explore deeper within through secret paths to uncover its secrets... I wonder how far I can press on, and what further records I shall leave behind...\"",
                 "Image": "UI_Codex_Scenery_JYDaSuiPianJieSuo"
             },
             {
-                "Name": "커다란 버섯의 땅",
-                "Desc": "「이상한 거대 버섯이 서식하고 있는 지하 동굴. 기괴한 울음소리가 들리는 것 같은데, 아마 환각인 것 같다. 환각을 느낀다는 건 이곳에 유독 가스가 가득 차 있다는 뜻이니, 어서 이곳을 벗어나야겠다」",
+                "Name": "The Great Mushroom's Place",
+                "Desc": "\"An underground cavern where a strange, gigantic mushroom grows. I could've sworn that I heard something strange calling to me. Perhaps it is just an illusion — or a hallucination, in which case this place must be full of poisonous gas, and I must leave as soon as possible.\"",
                 "Image": "UI_Codex_Scenery_JYDaMoGu"
             },
             {
-                "Name": "뒤집어진 고성",
-                "Desc": "「홀로 탐사를 하던 도중 이 웅장하고 공포스러운 유적을 발견했다. 수천수백 년 전에 벌을 받아 사라진 고대 문명으로 보인다. 이 고성은 외부인의 존재를 거부하는 듯한데… 아마 저 출처를 알 수 없는 자흑색 결정체와 진흙에 관련된 것 같다」<br>「잠시 발길을 멈추었다가 불길함으로 가득한 뒤집어진 실루엣을 멀리할 수밖에 없었다」",
+                "Name": "The Inverted City",
+                "Desc": "\"As I was traveling alone, I discovered this vast and terrible ruin. Perhaps this is all that remains of an ancient civilization that was punished and destroyed. This ancient city seems to resist the presence of any outsiders... It might even have something to do with those purple-black crystals, or that mud-like substance.\"<br>\"I stayed for a time, but I had to leave its ominous, upended silhouette behind.\"",
                 "Image": "UI_Codex_Scenery_JYDianDaoYiJiJieSuo"
             },
             {
-                "Name": "수정석 파편",
-                "Desc": "「한때 이곳에 존재했던 수정석이 바로 당시에 층암거연을 폐쇄시킬 수밖에 없게 했던 『원흉』이다. 오늘날 그것의 이상한 움직임이 총무부를 들썩이게 하고 있다」<br>「선배의 도움 덕분에 수정석은 더 깊은 지하로 돌아갔고, 이곳에는 『암석 궁전』만이 덩그러니 남아있다」",
+                "Name": "Crystal Fragment",
+                "Desc": "\"The crystal that was once here was the very same 'culprit' that caused the closure of The Chasm back then. Its strange movements have again caused the Ministry of Civil Affairs much distress.\"<br>\"Fortunately, the Traveler was on hand to return it to a place deeper below, leaving us with nothing but this empty, grim hall of stone.\"",
                 "Image": "UI_Codex_Scenery_JYXiaoSuiPianJieSuo"
             },
             {
-                "Name": "지하 연못",
-                "Desc": "「홀로 탐사를 하는 길에 이 연못을 발견했다. 연못의 물은 맑고 청량해서 이곳에서 잠시 쉬면서 안 좋은 기운들을 씻어내리는 것도 좋을 것 같다」<br>「주변에는 온순한 원소 생물들이 느긋하게 돌아다니며, 평화롭게 살아가고 있었다…. 생물들을 지도에다 그려두었는데 선배가 지도를 가지고 이곳에 와서 볼 수 있었으면 좋겠다」",
+                "Name": "Underground Waterway",
+                "Desc": "\"As I was exploring by myself, I discovered this waterway. The waters here are clean and cool, perfect for taking a break and wash all the ill-fortune accumulated on the way off.\"<br>\"There are some gentle elemental creatures nearby who move most slowly, rare beings who have no quarrel with the rest of the world... I drew the waterway on the map. I hope the Traveler can follow it and find this place.\"",
                 "Image": "UI_Codex_Scenery_JYDiXiaShuiZe"
             },
             {
-                "Name": "막힌 갱도",
-                "Desc": "「당시에 층암거연을 떠난 광부들은 더 깊은 곳으로 통하는 갱도를 봉쇄했지만 『개산포』 한 대를 남겨두었다」<br>「어쩌면 그 당시의 높으신 분의 특별 지령일지도… 리월의 상업에는 유리 모래의 자양분이 없어서는 안 되기 때문일 것이다」",
+                "Name": "The Blocked Path",
+                "Desc": "\"The miners sealed the tunnels that led further within when they dispersed, but they did leave one 'Mountainator' here.\"<br>\"Perhaps it was the orders of the higher-ups... It's not as if it would be practical to separate Liyue's mercantile pursuits from Glazed Sand Crystal for too long.\"",
                 "Image": "UI_Codex_Scenery_JYQianXianZhanDao"
             },
             {
-                "Name": "지하 광구",
-                "Desc": "「난 명온 마을의 광갱에서 자랐다. 광부들이 즐겁게 일하며 대를 이어왔고, 광부들의 희로애락에 나의 어린 시절이 묻어나 있다」<br>「지금은 훨씬 광활하지만 인기척이 느껴지지 않는 지하 갱도를 마주하고 있노라면 더욱이 씁쓸하고 우울한 과거만 떠오르는 듯하다…」",
+                "Name": "The Underground Mines",
+                "Desc": "\"I once grew up at the mines of Mingyun Village. The miners' rowdy labor, their joys and sorrows... Those encompassed my entire childhood.\"<br>\"Looking upon these underground tunnels, far more vast yet silent and deserted, these memories of yesteryear resurface in my mind... albeit sadder and more lonesome.\"",
                 "Image": "UI_Codex_Scenery_JYKaiCaiKuangQuZhu"
             },
             {
-                "Name": "용귀 골짜기 옛 전장",
-                "Desc": "「이곳은 야타용왕과 암왕제군이 사투를 벌였던 전장이다. 난 아직 새내기 모험가라서 글로 잘 써내지는 못하지만… 이런 훌륭한 광경을 목도할 때면 언제나 감개무량할 따름이다」<br>「밤낮으로 쉬지 않고 움직이는 시공간과, 천지를 뒤흔드는 거대한 신에 비한다면 우리 같은 평범한 인간이 어찌나 작게 느껴지는지…」",
+                "Name": "The Ancient Battlefield of Fuao Vale",
+                "Desc": "\"This is the site of the deadly battle between Azhdaha and Rex Lapis. I'm just a young and inexperienced adventurer, and writing is not my forte... But I cannot help but stand in awe of this place.\"<br>\"How small we mortals are before time, which respects neither night nor day, or gods, who can shake heaven and earth...\"",
                 "Image": "UI_Codex_Scenery_CYGuZhanChang"
             },
             {
-                "Name": "광갱 입구",
-                "Desc": "「층암거연의 광갱 입구, 광부들은 경외심을 담아 『거연 입구』라고 부른다. 최근 지진이 발생한 후, 칠성에게 봉인당한 광갱 입구가 더 변화무쌍하게 변해버렸다…」<br>「선배가 바쁘게 움직여 거대한 입구를 봉인하던 법인을 풀었다. 『칠성』이 죄를 묻지 않았으면 좋겠다…」",
+                "Name": "Mouth of the Great Mine",
+                "Desc": "\"The entrance to The Chasm's mines, known to the miners as 'The Chasm's Maw.' Since the latest earthquake, the tunnels, which were already sealed by the Qixing, have been even more treacherous and inscrutable than ever...\"<br>\"But with the Traveler's help, the array sealing the opening has been broken. Let's just hope that the Qixing don't come down too hard on us...\"",
                 "Image": "UI_Codex_Scenery_CYJuYuanDongKouJieSuo"
             },
             {
-                "Name": "층암거연의 지상 경관",
-                "Desc": "「이곳에 처음 왔을 때 기적과도 같은 공포스러운 지형을 보고 경악을 금치 못했다…. 그 당시의 두려움과 경외감은 지금도 잊히지 않는다」<br>「하지만 오랜 기간 총무부에 시달리며 왕래하다 보니 아무리 그 엄청난 경관이라도 질려버렸다…」<br>「그러고 보면 선배 덕분에 모험을 계속할 수 있었던 거 같다…」",
+                "Name": "View from The Chasm's Surface",
+                "Desc": "\"When I first came here, the miraculous, terrifying geography silenced me... I have never forgotten the sense of utter awe and respect that I felt.\"<br>\"But even such wondrous visions became monotonous after too much hustle and bustle on behalf of the Ministry of Civil Affairs...\"<br>\"Speaking of which, I must thank the Traveler for helping me continue with my own adventure...\"",
                 "Image": "UI_Codex_Scenery_CYCengYanJuYuanZhu"
             },
             {
-                "Name": "해원의 고운",
-                "Desc": "제군이 바다의 요괴를 진압할 때 남긴 전설의 석봉이다. 소문에 따르면 예민한 사람은 꿈속에서 바다 밑에서 흘러나오는 고동을 들을 수 있다고 한다",
+                "Name": "A Drop in the Ocean",
+                "Desc": "The proud, lonely stone mountains here are said to have been the place where Rex Lapis subdued a great sea monster. They say that those sensitive of heart can sometimes hear a strange, stirring rhythm emanating from deep within the oceanic abyss.",
                 "Image": "UI_Codex_Scenery_LYguyunge"
             },
             {
-                "Name": "비운 언덕",
-                "Desc": "모든 상점이 번창하고 주민들은 풍족하고 근심 걱정이 없다. 밝은 불빛들은 꺼질 기미가 보이지 않는다",
+                "Name": "Feiyun Slope",
+                "Desc": "Here live those merchants who have made it. Here, the residents are prosperous and carefree. Here, the lights are bright and never go out.",
                 "Image": "UI_Codex_Scenery_LYfeiyunpo"
             },
             {
-                "Name": "흘호암",
-                "Desc": "혈액을 계속 공급하는 리월항의 영원한 심장. 활기찬 도시의 풍경은 리월항의 무한한 활력의 원천이다",
+                "Name": "Chihu Rock",
+                "Desc": "The ever-pulsating heart of Liyue Harbor that pumps lifeblood into its veins. The lively city scene here is the source of Liyue Harbor's limitless vitality.",
                 "Image": "UI_Codex_Scenery_LYchihuyan"
             },
             {
-                "Name": "옥경대",
-                "Desc": "번화한 항구에서 멀리 떨어져 있고 천형산에 기대어 높이 솟아 있다. 칠성과 상회의 수뇌들은 여기서 리월을 움직이며 영원한 평온과 번영을 향해 나아가고 있다",
+                "Name": "Yujing Terrace",
+                "Desc": "Far from the bustling harbor, the Yujing Terrace rises along with Mt. Tianheng. Here, the Qixing and the leaders of many enterprises tirelessly drive Liyue's prosperity and stability.",
                 "Image": "UI_Codex_Scenery_LYyujingtai"
             },
             {
-                "Name": "배들과 상회가 운집하는 곳",
-                "Desc": "천 개의 배가 모이는 번창한 항구. 무수한 계약과 규정의 보호 아래 수많은 상품이 일곱 나라에 수출된다. 리월에 온 걸 환영합니다, 여행자",
+                "Name": "Where Merchants Flock And All Ships Dock",
+                "Desc": "A prosperous port city where a thousand ships drop anchor. Under the aegis of countless contracts and regulations, innumerable goods change hands and grace the seven nations with their presence. Welcome to Liyue, wayfaring Traveler.",
                 "Image": "UI_Codex_Scenery_LYliyuegang"
             },
             {
-                "Name": "층암거연 주변",
-                "Desc": "리월항과 층암거연이라 불리는 거대한 광갱을 잇는 중간 지점이다. 최근 층암거연은 어떤 원인으로 인해 운영이 전면 중단됐다",
+                "Name": "Beyond the Chasm",
+                "Desc": "The junction between Liyue Harbor and the great mines of the Chasm. Work has ceased here as of late due a shift deep within the Chasm.",
                 "Image": "UI_Codex_Scenery_LYkuangchang"
             },
             {
-                "Name": "둔옥 고릉",
-                "Desc": "아름다운 옥이 감춰진 땅. 옛날의 전투는 이미 끝났고, 옥빛이 비치던 왕릉도 옛 모습을 찾기 어렵다. 지금은 흐르는 물이 낮은 목소리로 속삭이고 있을 뿐이다",
+                "Name": "Dunyu Ruins",
+                "Desc": "The Land of Hidden Jade. But the war of ages past is long over, and the mounds of glittering jade have long been destroyed. Now, only the whisper of flowing water remains.",
                 "Image": "UI_Codex_Scenery_LYdunyuling"
             },
             {
-                "Name": "청허의 버려진 탑",
-                "Desc": "푸른빛의 깊은 못 사이에 우뚝 서 있는 허름한 성으로, 아직도 잃어버린 자긍심을 간직하고 있다",
+                "Name": "Qingxu's Forsaken Tower",
+                "Desc": "A ruined tower amid a verdant field. It still stands, defending a bygone age long returned to dust.",
                 "Image": "UI_Codex_Scenery_LYqingxupu"
             },
             {
-                "Name": "정세의 아홉 기둥",
-                "Desc": "취결 언덕 깊숙이 잠들어 있는 속세의 사악함을 정화하는 아홉 개의 돌기둥",
+                "Name": "Nine Pillars of Peace",
+                "Desc": "Nine shackles of stone were said to have been laid down deep in the valleys of Cuijue Slope to drive off evil and cleanse the world.",
                 "Image": "UI_Codex_Scenery_LYjingshijiuzhu"
             },
             {
-                "Name": "눈물의 옛땅",
-                "Desc": "전설에 따르면 깊고 맑은 그리움이 논밭을 채워 오늘날 녹화 연못의 아름다운 경치를 만들어 낸 것이라고 한다",
+                "Name": "Weeping Garden",
+                "Desc": "Legend has it that a deep, pure affection filled this ancient garden, creating the Luhua Pool as it is known today.",
                 "Image": "UI_Codex_Scenery_LYluhuachi"
             },
             {
-                "Name": "귀리 폐허",
-                "Desc": "예전에는 온갖 꽃이 만발한 번화한 도시였다. 하지만 꿈은 깨어나기 마련이다. 낙원은 전란에 휩싸였고 사람들도 뿔뿔이 흩어졌다",
+                "Name": "Ruins of Guili",
+                "Desc": "Once, this was a thriving city where a certain flower bloomed in abundance. But all dreams must turn to waking. This earthly paradise was consumed by war, and those who gathered here were once again scattered.",
                 "Image": "UI_Codex_Scenery_LYguiliyuan"
             },
             {
-                "Name": "달빛을 받는 나무",
-                "Desc": "가지에서 차가운 달빛이 흐르는 기묘한 나무. 땅속 깊숙이 파고든 뿌리도 다시 달빛을 받기를 기다리고 있을까…",
+                "Name": "Moonlit Tree",
+                "Desc": "A strange tree whose branches flow with clear, cold moonlight. Perhaps its roots, which reach deep into the heart of the earth, are connected to something that awaits an opportunity to once again emerge and bask in the moon's light.",
                 "Image": "UI_Codex_Scenery_LYnantianmen"
             },
             {
-                "Name": "안개 속의 석림",
-                "Desc": "구름 속에 정자처럼 우뚝 솟은 돌봉우리가 있다. 비범한 사람들의 땅임을 알지만, 이 아름답고 소용돌이치는 빛과 안개의 바다는 높은 하늘과 선인의 거처를 동경하는 사람을 매료시킨다",
+                "Name": "Mist-Veiled Stone Forest",
+                "Desc": "These stone spires poke out of the clouds like great pavilions. Though this place is forbidden to mortal steps, such a beauteous sight is bound to attract the eyes of those who yearn for the sky, and for those who dwell in adepti realms.",
                 "Image": "UI_Codex_Scenery_LYhuaguanglin"
             },
             {
-                "Name": "멋진 산과 구름의 땅",
-                "Desc": "전설에 따르면 선인들의 거처가 수천 개에 이르는 돌과 구름 사이에 있다고 한다. 범인이 도달하기 어려운 장소다",
+                "Name": "Where Mountains Peak Beyond the Clouds",
+                "Desc": "They say that the adepti dwell somewhere within these countless towering, cloud-ringed peaks. Few mortals may set foot here.",
                 "Image": "UI_Codex_Scenery_LYjueyunjian"
             },
             {
-                "Name": "다습한 물억새 뜰",
-                "Desc": "부스럭거리는 물억새와 노래하는 개구리의 땅이자 옛 협객들의 마지막 안식처이다",
+                "Name": "Marsh of Rustling Reeds",
+                "Desc": "This is where the sifting of the wavy silvergrass and the croaking of frogs join in song, and it is also the final resting place of many a martial nomad.",
                 "Image": "UI_Codex_Scenery_LYdihuazhou"
             },
             {
-                "Name": "경책 산간",
-                "Desc": "높고 큰 경책산은 평온한 마을을 자비롭게 감싸 안으며 노인, 어린아이, 그리고 풍요의 밭들을 조용히 지켜보고 있다. 그리고 산이 봉인하고 있는 오래된 요괴의 전설은 전승자들과 함께 늙어 이제 돌아오지 않는다",
+                "Name": "A Home in the Hills",
+                "Desc": "Mighty Mt. Qingce gently cradles this peaceful village, silently protecting the old, the young, and the abundant croplands within its embrace. The legend of the ancient threat subdued beneath the mountain has been consigned to legend along with those who know of it, never again to return.",
                 "Image": "UI_Codex_Scenery_LYqingcezhuang"
             },
             {
-                "Name": "멀리 마차가 보이는 곳",
-                "Desc": "적화주 남단에 있는 객잔은 객잔 외에도 숨겨진 사명이 있는 것 같다. 소문에 의하면 망서객잔은 연인과 함께 달구경을 할 수 있는 최고의 장소라고 한다. 그리고 고귀한 선인조차 가끔 이곳에 들러 달빛을 받는다고 한다",
+                "Name": "Vigilant Guardians' Vantage Point",
+                "Desc": "The inn that stands at the southern end of Dihua Marsh seems to serve as something other than a resting place for guests. They say that Wangshu Inn is a haven for lovers' moonlit rendezvous. Folk stories also have it that even ones as august as the adepti sometimes bask in the moonlight here.",
                 "Image": "UI_Codex_Scenery_LYwangshukezhan"
             }
         ]
@@ -265,93 +265,93 @@ var _codex = [
         "ID": 3,
         "Codex": [
             {
-                "Name": "츠루미",
-                "Desc": "「아아, 아름다운 새야, 마치 신의 독수리 같구나」<br>「거미줄 같은 안개의 둥지에 함께 잠들 자꾸나」",
+                "Name": "Tsurumi Island",
+                "Desc": "\"Pirka chikappo! Kapatcir kamuy!\"<br>\"We slumber together in a spider-silk nest of fog.\"",
                 "Image": "UI_Codex_Scenery_DQ3heguan"
             },
             {
-                "Name": "대리 궁사 네코님의 거처",
-                "Desc": "「『히비키』는 돌아올 거야」<br>「네 덕분에 신사가 깔끔해졌어. 그녀는 곧 돌아올 거야」",
+                "Name": "Where the Provisional Head Priestess Lives",
+                "Desc": "\"Hibiki will return.\"<br>\"The shrine looks wonderful now, thanks to you. She will return very soon.\"",
                 "Image": "UI_Codex_Scenery_DQ2qianlaishenshe"
             },
             {
-                "Name": "고요한 어촌",
-                "Desc": "지난날의 웃음소리와 매미 소리는 천둥 번개에 잊히고 오늘날 이곳은 번개에 의해 폐허가 된 마을로만 기억되고 있다",
+                "Name": "The Silent Fishing Village",
+                "Desc": "The laughter of the old days and the cries of cicadas were at last lost to the thunder. The people of today only remember that this place was abandoned due to the furious, unchecked storms.",
                 "Image": "UI_Codex_Scenery_DQ2yueshicun"
             },
             {
-                "Name": "좌초된 함대",
-                "Desc": "낡은 안택선에도 눈부신 시절이 있었다. 별빛이 내린 유골에서 과거 무녀와 장로의 축복을 받으며 닻을 올리는 광경이 희미하게나마 보인다",
+                "Name": "The Stranded Flagship",
+                "Desc": "This rundown atakebune warship was mighty once upon a time. In its remains, marked by starlit tears, one can still vaguely see the image of a vessel proudly sailing, blessed by the shrine maidens and villagers of a bygone age.",
                 "Image": "UI_Codex_Scenery_DQ2qinglaiwan"
             },
             {
-                "Name": "뇌운이 모이는 곳",
-                "Desc": "하늘과 바다의 싸움은 이미 잊힌 과거가 되었다. 부름을 받고 온 아득한 뇌폭은 여전히 이곳에 머물러 있다",
+                "Name": "Where Swirling Storm Clouds Gather",
+                "Desc": "The great battle where the sea and sky changed color have become lost to time, but the vast storms that were called upon at this time still remain.",
                 "Image": "UI_Codex_Scenery_DQ2leibao"
             },
             {
-                "Name": "해연 주민의 마을",
-                "Desc": "와타츠미섬의 오래된 마을. 주민들의 선조는 해연에서 왔다고 한다.<br>「안수령」에 반기를 든 사람들의 중요한 거점이기도 하다",
+                "Name": "Village of the People of the Deep",
+                "Desc": "An ancient village on Watatsumi Island. It is said that the ancestors of its people came from deep beneath the waves.<br>It is also an important rallying point for those who are opposed to the Vision Hunt Decree.",
                 "Image": "UI_Codex_Scenery_DQ2wanglongcun"
             },
             {
-                "Name": "월광욕 연못",
-                "Desc": "「연하궁」 입구가 있는 곳. 연못이 일 년 내내 달빛처럼 반짝여 「월광욕」이라 불린다",
+                "Name": "The Moon-Bathed Deep",
+                "Desc": "The entrance to Enkanomiya. The water in this pool shine year in and year out with light akin to that of the moon, hence the name \"Moon-Bathed.\"",
                 "Image": "UI_Codex_Scenery_DQ2yuanxiagong"
             },
             {
-                "Name": "진주빛 가득한 궁궐",
-                "Desc": "와타츠미섬 주민들의 정치 중심지이자 종교 집결지. 암초와 거대 조개로 둘러싸인 궁궐에는 뱀신의 생존자가 은거하고 있다",
+                "Name": "The Pearlescent Palace",
+                "Desc": "This is the center of government and religion alike on Watatsumi Island. Shells and skerries flank the palace in which lie the relics of the serpent god.",
                 "Image": "UI_Codex_Scenery_DQ2shanhugong"
             },
             {
-                "Name": "야시오리섬 · 열곡",
-                "Desc": "전설에 따르면 이곳에서 뱀 신을 베었다고 한다. 야시오리섬을 관통하는 깊은 협곡에는 마치 번개 원소의 정령이 쉬지 않고 수천 년 전의 천지를 가르던 전설적인 광경을 얘기하듯 뇌광의 잔향이 아직도 끊이질 않는다",
+                "Name": "Rift Valley, Yashiori Island",
+                "Desc": "According to legend, the blow that brought an end to the serpent god was struck right here. Even to this day, the remnant reverberations of lightning continue to ring across this deep canyon in Yashiori Island, as if the spirits of thunder still chatter about the legendary scene that tore through the sky and the earth thousands of years ago...",
                 "Image": "UI_Codex_Scenery_DQwuxiangrenxiajian"
             },
             {
-                "Name": "전화 속 갯벌",
-                "Desc": "「나즈치」는 이나즈마 선조들의 고대 언어로 「신령의 따뜻한 보살핌」이라는 뜻을 가지고 있다. 아이러니한 점은 천여 년 전부터 현재까지 나즈치 해안에는 전란이 끊이질 않았고 주민들이 떠나며 넝마주이와 해적들의 땅이 됐다",
+                "Name": "Tidal Flat Amidst the Flames of War",
+                "Desc": "In the ancient language of the Inazuma ancestors, \"Nazuchi\" means \"to be tenderly caressed by the hands of the gods.\" Ironically, Nazuchi Beach has been ravaged by war since a thousand years ago and has become a place for scavengers and pirates, with few inhabitants.",
                 "Image": "UI_Codex_Scenery_DQmingzhuitan"
             },
             {
-                "Name": "멀리서 본 뱀 머리",
-                "Desc": "과거 심해에 살던 거대한 뱀이 야시오리섬에서 최후를 맞이했다고 전해진다. 또 다른 설에 의하면 바닷바람이 거대한 뱀의 두 눈과 날카로운 이빨을 지나며 나는 피리 같은 소리는 뱀이 자신을 위해 쓴 진혼시라고 한다. 오늘날 이 진혼시는 전쟁에서 쓰러지거나 실종된 이들을 위해 읊어진다",
+                "Name": "Overlooking Serpent Head",
+                "Desc": "According to legend, the giant serpent that once ventured into the deep sea was finally slain on Yashiori Island. It is also said that when the sea breeze passes through the eyes and sharp fangs of the giant snake, sounds of a whistle will ring in the wind. That is the requiem it composed for itself. Now, this requiem also provides repose for those who have fallen or were displaced in the war.",
                 "Image": "UI_Codex_Scenery_DQlongtou"
             },
             {
-                "Name": "칸나즈카 · 진두",
-                "Desc": "수백 년 전의 재해에서 쇼군이 신임하는 명장 쿠죠 시게요리는 하룻밤 사이에 성을 축조하여 칠흑의 군세와 대항하며 「번개의 삼파문」의 문양을 드높였다. 수백 년이 지난 지금도 쿠죠가의 후인들은 여전히 뛰어난 공병학 기술을 전승해 오고 있다",
+                "Name": "Front Line, Kannazuka",
+                "Desc": "Legend has it that during a disaster hundreds of years ago, Kujou Shigeyori, a mortal general whom Her Highness valued greatly, built a battlefront fortress in just one night and fought valiantly against the forces of darkness, flying the banner of the Electro Mitsudomoe high. Hundreds of years later, the descendants of the Kujou family have also inherited outstanding military engineering skills.",
                 "Image": "UI_Codex_Scenery_DQjiutiaozhenwu"
             },
             {
-                "Name": "타타라섬 조망",
-                "Desc": "이 첩첩산중의 동그란 섬은 막부의 제련 시설을 보호하는 가장 좋은 천연 장벽이다. 이곳의 웅장한 용광로는 이나즈마를 위해 고품질 옥철을 계속해서 생산한다. 하지만 최근에는 전쟁으로 인해 생산의 핵심이던 「미카게 용광로」가 파괴됐다",
+                "Name": "Tatara Islands' Vantage Point",
+                "Desc": "This ring of islands surrounded by jagged, rocky terrain.is the perfect topographic barrier to the Shogunate's smelting facilities. The magnificent giant Blast Furnace here is used to produce a steady stream of high-quality Jade Steel for Inazuma. Recently, however, due to the war, the Mikage Furnace that drove the production has been damaged.",
                 "Image": "UI_Codex_Scenery_DQgaolu"
             },
             {
-                "Name": "요고우산 · 나루카미 다이샤",
-                "Desc": "나루카미 다이샤는 요고우산 정상에 자리하며 유일무이한 신성한 벚나무를 수호하는 이나즈마 최대의 신사이다. 태평하지 않은 오늘날 이나즈마 백성들을 위해 귀중한 위로와 안정을 제공한다",
+                "Name": "Grand Narukami Shrine, Mt. Yougou",
+                "Desc": "The Grand Narukami Shrine is located at the peak of Mt. Yougou and is the largest shrine in Inazuma, guarding the Sacred Sakura. It provides much-needed comfort and peace to the people of Inazuma in these unsettling times.",
                 "Image": "UI_Codex_Scenery_DQmingshendashe"
             },
             {
-                "Name": "이나즈마성 · 교외",
-                "Desc": "오래된 비탈길을 따라 올라가면 이나즈마성 교외의 고풍적이고 한적한 풍경이 펼쳐진다. 마치 성 안의 번화로움이 이곳을 오염시키지 않은 것만 같다. 쇼군의 위세와 은혜가 이곳에도 펼쳐지며 평온하면서도 다른 생기를 가져왔다",
+                "Name": "Suburbs, Inazuma City",
+                "Desc": "The outskirts of Inazuma City exude a time-worn and leisurely atmosphere as you make your way up the old paths. It seems that the prosperity of the city has not influenced the scenery here. The power and grace of the Shogun can also be observed here, bringing a quiet and different kind of vitality.",
                 "Image": "UI_Codex_Scenery_DQdaoqichengyangjiao"
             },
             {
-                "Name": "이나즈마성 · 텐료",
-                "Desc": "수많은 골목과 비탈길이 천수 앞까지 이어져있다. 천수는 엄연히 이나즈마 권력의 중심지로 나루카미 쇼군의 영원한 주시 아래 북적이는 민중들은 결국 집념과 번뇌에서 벗어나 더 이상 경쟁할 필요 없는 낙토로 나아갈 것이다——그저 쇼군이 바라보는 정토는 대체 어떤 풍경일까?",
+                "Name": "Tenryou, Inazuma City",
+                "Desc": "The many streets and lanes of Tenryou intersect and cross paths, and finally gather in front of the Tenshukaku - the undisputed center of power in Inazuma. Under the eternal and silent gaze of Her Highness, the Ogosho Shogun, the people living in the hustle and bustle of the city will finally be free from the worries of obsession, and move to a paradise where they no longer need to chase and compete for their aspirations — but what is the view of the eternal paradise that the Shogun sees?",
                 "Image": "UI_Codex_Scenery_DQdaoqichengfujiao"
             },
             {
-                "Name": "달빛 아래 신성한 숲",
-                "Desc": "과거 이 신의 숲은 수많은 요괴들의 은신처였다고 전해진다. 오늘날, 이 고요한 숲에는 아직도 너구리 요괴의 「타누키바야시」 전설이 전해 내려오고 있다",
+                "Name": "The Sacred Forest in the Moonlight",
+                "Desc": "Legend has it that in the past, this sacred forest was once home to many demons. To this day, the legend of the \"tanuki-bayashi\" still surrounds this tranquil woodland.",
                 "Image": "UI_Codex_Scenery_DQshouhuzhisen"
             },
             {
-                "Name": "나루카미 · 이도",
-                "Desc": "수백 년 전, 간조 봉행의 히이라기 히로시가 기적처럼 무인도를 번영된 무역 중심지를 건설하여 쇼군이 괄목상대하게 했다고 전해진다. 「쇄국령」이 실행되던 날 동안 간조 봉행부의 등불은 여전히 밝게 빛나고 있었지만 타국의 상인들은 이미 발길을 끊어 더는 백 년 전의 번성하던 모습을 찾아보기 힘들다. 어쩌면 이게 바로 소위 '하룻밤에 대박 나면 하루아침에 망한다'일지도",
+                "Name": "Ritou, Narukami Island",
+                "Desc": "Legend has it that hundreds of years ago, Lord Hiiragi Hiroshi of the Kanjou Commission miraculously built a prosperous trade center from a deserted island, and greatly impressed the Shogun. In the days when the Sakoku Decree was in force, the headquarters of the Kanjou Commission still flourished. However, the merchants from faraway nations languished, and the streets were no longer the bustling appearance of a century ago. Perhaps this is the best reflection of the business of mortals: those who become successful overnight will also lose everything in a day.",
                 "Image": "UI_Codex_Scenery_DQlidao"
             }
         ]
@@ -360,263 +360,263 @@ var _codex = [
         "ID": 4,
         "Codex": [
             {
-                "Name": "원천의 나라",
-                "Desc": "정의는 진리를 밝히고 악한 자에게는 처벌을, 선한 자에게는 보상을 내린다. 다만 너와 나는 그저 원천 속 물 한 방울일 뿐이며 최초의 염원도 결국 급류를 따라 잊힌 음표 및 암호와 함께 가라앉을 것이다",
+                "Name": "Sourcewater Nation",
+                "Desc": "Justice reveals the truth. Evil shall be punished, good shall be rewarded. You and I are but drops of water within the sourcewater, our original wishes carried into the depths on the rapid currents, buried alongside forgotten notes and codes.",
                 "Image": "UI_Codex_Scenery_FDFengDanGang"
             },
             {
-                "Name": "모든 씨앗의 어머니 나무",
-                "Desc": "「모든 씨앗의 어머니 나무를 칭송하라. 하늘을 태우려는 겁화를 끄고, 더러운 것을 씻는 단비를 내리시니, 크바레나의 찬란한 신의 빛은 마치 어두운 산에서 떠오르는 아침 해와도 같도다」",
+                "Name": "Harvisptokhm",
+                "Desc": "\"Praise be the Harvisptokhm, extinguisher of the flaming sign searing the sky, and caller of the timely rains that will cleanse the land of its filth. The days that bask in the Khvarena's resplendence are as dawn rising through the murky fog crowning the mountains.\"",
                 "Image": "UI_Codex_Scenery_XMWanZhongMuShu"
             },
             {
-                "Name": "감로를 머금은 보금자리",
-                "Desc": "페리의 고향은 지극히 순수한 감로에서 피어났고, 그곳은 순결한 용사들만이 발을 들일 수 있는 금지된 성역이다. 사방에 흩어진 크바레나 씨앗들은 결국 이곳에 모일 것이다",
+                "Name": "Amrita-Nourished Nest",
+                "Desc": "The purest Amrita nourishes the homeland of the Pari, with only unbesmirched warriors allowed entry into these forbidden grounds. The countless scattered kindred of the Khvarena are fated to converge here in eventuality.",
                 "Image": "UI_Codex_Scenery_XMHuaHai"
             },
             {
-                "Name": "정화된 깊은 골짜기",
-                "Desc": "「…골짜기 아래에 가득했던 더러운 진흙이 드디어 물러갔고, 다흐리의 후예도 올바른 법 앞에 굴복했다. 천 개의 노래가 일제히 울려 퍼졌고, 장마가 멈췄다」",
+                "Name": "Valley of the Unsullied",
+                "Desc": "\"...The filth pouring out from the abyss will eventually recede and the lost descendants of the Dahri will be shocked into uprightness. As a chorus of thousands sing their song, there will come a lull to the rains.\"",
                 "Image": "UI_Codex_Scenery_XMTuMiHeiYuan"
             },
             {
-                "Name": "영원한 탄식의 문",
-                "Desc": "이 웅대하고 숭고한 문은 지하 세계로 향하는 곁문에 불과하다. 지금은 굳게 잠겼으며, 문 뒤에서 한때 번영했던 고대 국가도 지금은 폐허로 전락했다",
+                "Name": "Gate of Everlasting Mourning",
+                "Desc": "A grand and majestic gate leading to a world beneath the soil. It is sealed tight as of the present, and the once prosperous kingdom that lay behind the door has also long since turned to rubble.",
                 "Image": "UI_Codex_Scenery_XMKanRuiYaDaMen"
             },
             {
-                "Name": "버려진 공방의 용광로",
-                "Desc": "과거에 인간은 자신의 힘으로 신을 초월하려 했으며, 이 거대한 용광로는 마치 그에 대한 상징과도 같다.<br>비록 더 이상 오래된 공방을 지키는 자는 없지만, 용광로의 불빛은 여전히 빛나고 있다",
+                "Name": "Forge of the Abandoned Foundry",
+                "Desc": "In the past, there were humans that yearned to use their own might to surpass the gods. This massive furnace stands as some manner of symbol relating to that desire.<br>Although the ancient foundry has long been abandoned, the sparks within the forge yet flicker still.",
                 "Image": "UI_Codex_Scenery_XMShenKengYiJiDaLuZi"
             },
             {
-                "Name": "황야 정상의 노송나무",
-                "Desc": "높이 솟은 바르솜에 서식 중인 선한 생령은 한때 수많은 귀향 용사들을 보호했다. 하지만, 더 이상 오래된 맹약을 알고 있는 자는 없다…",
+                "Name": "Elder Pine Atop the Wastes",
+                "Desc": "The kind spirit residing within the towering Barsom has sheltered a great many warriors returning from their trials. But now none remember the details of that ancient compact...",
                 "Image": "UI_Codex_Scenery_XMJuanShuJuShu"
             },
             {
-                "Name": "영원한 고요의 낙원",
-                "Desc": "「…그 푸른 잎은 가을바람을 견딜 것이며, 새봄의 즐거움이 순환하는 시간에도 노쇠한 잔상으로 변하지 않을지니…」",
+                "Name": "The Paradise of Eternal Peace",
+                "Desc": "\"...Its leaves shall not be seized by autumn's arms, and the circles of time shall not avail to subject its newborn spring-joy to the curse of years...\"",
                 "Image": "UI_Codex_Scenery_XMyonghenglvzhou"
             },
             {
-                "Name": "우인단 원정대 임시 본부",
-                "Desc": "나지막이 웅얼거리는 오래된 감실 사이, 그곳에 북쪽 저 먼 설국에서 온 선발대가 진을 쳤다",
+                "Name": "Ad-Hoc Headquarters of the Fatui Expeditionary Force",
+                "Desc": "A vanguard troop from the snowy land in the far north has set up camp here amidst the whispers of ancient shrines.",
                 "Image": "UI_Codex_Scenery_XMyurenzhonglinshidian"
             },
             {
-                "Name": "오래된 과수원의 흔적",
-                "Desc": "어두운 계곡 아래로 내려앉기 전, 구라바드 성문은 시인과 미인들이 모이는 곳이었다.<br>오직 뛰어난 능력을 가진 자만이 과수원을 방문하고, 고귀한 왕을 알현할 수 있었다…",
+                "Name": "Remnants of the Ancient Orchard",
+                "Desc": "Before it fell into the dark valley rift, the great gate of Gurabad was once a place where poetry and beauty gathered.<br>Only the cream of the crop had the privilege of standing here and beholding the noble mortal lord...",
                 "Image": "UI_Codex_Scenery_XMjuerchengdamen"
             },
             {
-                "Name": "릴루페르의 감옥",
-                "Desc": "지금은 오아시스로 변해버린 감옥. 과거에는 대체 누가 이곳에 갇혀있던 것인가?<br>그녀의 각성은 고독한 사막 부족에게 어떤 변화를 가져다줄 것인가?",
+                "Name": "Liloupar's Gaol",
+                "Desc": "What sort of dire criminal did this prison that has now become an oasis once hold?<br>And what changes will her awakening bring to the lonesome desert tribes?",
                 "Image": "UI_Codex_Scenery_XMdashufang"
             },
             {
-                "Name": "「신의 장기판」",
-                "Desc": "사막 부족민들이 「신의 장기판」이라 불렀던 광장은 오늘날 이미 자취를 감췄다.<br>학자들은 그곳이 실전 훈련을 위한 「훈련장」이었다고 주장한다",
+                "Name": "Safhe Shatranj",
+                "Desc": "To the desert tribes, this abandoned, ruined square goes by the name \"Safhe Shatranj.\"<br>Researchers believe that this was once a \"training field\" for ancient war machines.",
                 "Image": "UI_Codex_Scenery_XMshenzhiqipan"
             },
             {
-                "Name": "거인의 정강이가 부러진 곳",
-                "Desc": "「부러진 정강이 협곡」이라는 이름은 오래전부터 사용되어 왔다. 이제 강철 거인이 이곳에서 발을 헛디뎌 떨어졌으니, 그 이름에 무게가 더해지지 않았겠는가?",
+                "Name": "Where a Titan's Shins Were Broken",
+                "Desc": "Wounded Shin Valley has been its moniker for a long time, but now that an iron giant has lost its footing in this place, its name surely bears some extra weight now, no?",
                 "Image": "UI_Codex_Scenery_XMjiqirenshakeng"
             },
             {
-                "Name": "메마른 생명의 전당",
-                "Desc": "구라바드의 고대인들은 이곳의 복도와 전당에서 각양각색의 식물과 버섯을 키워냈다. 그러나 망각은 생기와 새싹을 모두 말라붙게 하였다…",
+                "Name": "The Court of Withered Life",
+                "Desc": "The ancient people of Gurabad once planted many-hued plants and succulent fungi along these halls and courts, but forgetting caused all life here to become barren...",
                 "Image": "UI_Codex_Scenery_XMcaoshendong"
             },
             {
-                "Name": "말라붙은 감미로운 샘의 전당",
-                "Desc": "구라바드의 고대인들은 이곳의 복도와 전당에서 술과 노래로 화원의 아름다운 시절을 노래했다. 그러나 망각은 음악과 웃음소리를 모두 모래 먼지로 만들었다…",
+                "Name": "The Court of Dried Springs",
+                "Desc": "The ancient people of Gurabad memorialized the years of the gardens with wine, song, and dance. But forgetting caused all joys to wither and crumble to dust...",
                 "Image": "UI_Codex_Scenery_XMhuashendong"
             },
             {
-                "Name": "유적이 잠든 틈새",
-                "Desc": "웅장했던 구라바드와 그곳에 우뚝 솟아있던 커다란 건물들은 결국 칠흑 같은 골짜기로 가라앉고 말았다.<br>멸망만으로는 충분히 굴욕적이지 않기라도 한 것처럼, 오래된 저택과 장원은 사막의 도적 떼들에게 점령당하고 말았다…",
+                "Name": "The Gap of the Hidden Ruins",
+                "Desc": "Mighty Gurabad and the monumental buildings raised in its heyday could not, in the end, escape falling into the dark valley rift.<br>And as if their destruction was not humiliation enough, their mansions and estates would come to be nests for roving bandits...",
                 "Image": "UI_Codex_Scenery_XMjurenxiagu"
             },
             {
-                "Name": "잊힌 계곡",
-                "Desc": "과거 「다섯 오아시스」에 물줄기를 대었던 위대한 계곡. 구라바드의 귀족들은 배를 타고 이곳을 노닐며 매를 날렸다….<br>그러나 자랑스러운 사냥매의 후손은 결국 사막의 붉은 독수리로 변해 버렸다…",
+                "Name": "The Forgotten River Valley",
+                "Desc": "This great river valley once irrigated Panjvahe. Here, the nobles of Gurabad once sailed in ornate boats, releasing their sleek hunting falcons...<br>But even those proud hawks would devolve into the wild red vultures of the desert.",
                 "Image": "UI_Codex_Scenery_XMtujiuchaoxue"
             },
             {
-                "Name": "빛바랜 은거 별궁",
-                "Desc": "전설에 따르면 적왕의 친우가 모래 언덕 아래 거대한 공동에 별궁을 지었다고 한다…<br>모래 벌레는 그의 충신이었고, 날뱀은 그의 친구였다. 그러나 오늘날, 그들의 고귀한 지혜와 광채는 모두 사라져 버렸다",
+                "Name": "The Lost Hermitage",
+                "Desc": "It is said that a friend of King Deshret once built their court in a great cavern beneath the dunes.<br>Wenut served here as court officials, and flying serpents as companions. But today, both creatures have lost their noble wit and vigor.",
                 "Image": "UI_Codex_Scenery_XMcaolongdong"
             },
             {
-                "Name": "모래 벌레 터널",
-                "Desc": "인간의 전당은 오래전에 무너졌고, 모래 벌레가 이곳을 차지했다. 이제 이곳은 벌레의 궁전이자 화원이 되어버렸다…",
+                "Name": "Wenut Tunnels",
+                "Desc": "The mortal palaces have long fallen, and the Wenut rule here now, transforming it into a court and garden more to their liking.",
                 "Image": "UI_Codex_Scenery_XMshachongdong"
             },
             {
-                "Name": "권위가 묻힌 전당",
-                "Desc": "구라바드의 고대인들은 이곳의 복도와 전당에서 사막의 신왕에게 제사를 올렸다. 그러나 망각은 귀한 것과 천한 것의 의미를 모두 앗아갔다…",
+                "Name": "The Temple of Buried Dominion",
+                "Desc": "The ancient people of Gurabad used to worship their God King of the desert in these long halls and grand courts. But forgetting caused the gulf between the noble and the base to lose its meaning...",
                 "Image": "UI_Codex_Scenery_XMchiwangdong"
             },
             {
-                "Name": "신에게 버림받은 신전",
-                "Desc": "구라바드 신전의 폐허. 사막인들의 민요에 따르면 이곳은 오랜 세월을 살아온 거인의 거처였던 것 같다.<br>하지만 어느 날 밤, 거인은 대지의 균열 사이로 추락해버렸고… 웅장했던 사원 역시 계곡에 자리한 폐허로 변해버렸다",
+                "Name": "The Palace Abandoned by the Gods",
+                "Desc": "The ruins of the temple of Gurabad. The desert songs say that long-lived giants once dwelled here.<br>But they were cast down into a rift in the earth within a single night, never to be seen again... and so did the great temple also become some ruins in a valley rift.",
                 "Image": "UI_Codex_Scenery_XMliushayiji"
             },
             {
-                "Name": "타니트 부족 야영지",
-                "Desc": "오래된 건물의 폐허. 한때 고대인의 망령이 이곳에 살았던 듯하다….<br>그러나 지금 이곳을 차지하고 있는 것은 「타니트」라 불리는 사막 부족이다",
+                "Name": "The Tanit Encampment",
+                "Desc": "Part of an ancient structure's ruins, once home to the ghosts of people of old...<br>Now, it is the home of a desert tribe known as the Tanit.",
                 "Image": "UI_Codex_Scenery_XMheishi"
             },
             {
-                "Name": "「푸른 달 운하」",
-                "Desc": "사막인들의 고전 민요에 따르면 이곳은 한때 세 개의 운하가 만나던 곳이자, 비옥한 농지와 부유한 장원이 늘어서 있던 곳이라 한다.<br>하지만 오늘날, 과거의 번영은 한낱 꿈속의 광경이 되어버렸다…",
+                "Name": "The Moonblue Canals",
+                "Desc": "The ancient tales of the desert people tell of this place being the site where three canals met, nourishing fertile fields and rich gardens.<br>But nothing remains now of those halcyon days, only the dulled shades of a dream...",
                 "Image": "UI_Codex_Scenery_XMsanyunhe"
             },
             {
-                "Name": "모래폭풍이 휘몰아치는 다마반드산",
-                "Desc": "다마반드산 중심부에는 절대 사그라들지 않는 모래폭풍이 휘몰아치고 있다.<br>사막인들의 전설에 의하면 모래 폭풍의 한가운데에는 「영원의 오아시스」가 숨겨져 있다고 한다",
+                "Name": "Mt. Damavand, Where Sandstorms Never Cease",
+                "Desc": "An unending sandstorm swirls at the heart of Mt. Damavand.<br>The desert people say that this sandstorm hides the location of the Eternal Oasis.",
                 "Image": "UI_Codex_Scenery_XMshavbaoyuanjing"
             },
             {
-                "Name": "저 멀리 보이는 푸른 벌판",
-                "Desc": "황량한 사막 너머로 펼쳐진, 지혜를 숨기고 있는 숲의 나라. 그곳은 모래폭풍을 막아주는 푸른 진녹색 장벽 뒤에서 뜨거운 바람에 흔들리는 사막의 나라를 차가운 눈으로 바라보고 있다….<br>적왕의 나라가 무너지고 수많은 나라가 산산조각이 났던 시대, 왕들 또한 질투 어린 눈으로 이 풍요로운 땅을 바라보았으리라…",
+                "Name": "Verdant Fields' Vantage Point",
+                "Desc": "From the barren desert, you can behold the forest realm of hidden wisdom, its verdant silhouette secure behind the mighty wall that blocks out the sandstorms, coldly looking down its nose at the desert realm swept by searing winds...<br>Surely, the vassal lords whose fragmented kingdoms survived King Deshret's fall must also have looked upon that land of plenty with bitter jealousy...",
                 "Image": "UI_Codex_Scenery_XMYuanTiaoXuMiCheng"
             },
             {
-                "Name": "활력이 없는 다르알시파",
-                "Desc": "환자의 완치를 기원하는 마음을 담아 이름 지어진 병원이다. 그러나 지금은 의사의 모습도, 완치된 환자의 환호 소리도 모두 사라진 채 그 흔적만이 남아 있다",
+                "Name": "Lifeless Dar al-Shifa",
+                "Desc": "The hospital, named after a prayer for patients, is now missing the busy figures of the doctors and the glad songs of those who have recovered, leaving naught but dilapidated remains.",
                 "Image": "UI_Codex_Scenery_XMMoLinBingYiYuan"
             },
             {
-                "Name": "바람 침식지 산골짜기의 거인",
-                "Desc": "거인은 산골짜기 사이로 종적을 감추었다. 검은 심연을 오가던 마물들은 노래 구절에나 나오는 과장된 이야기가 되었다. 다만 산을 무너뜨리고도 충분한 그 괴력은 학자의 말이 거짓이 아님을 증명하는 최고의 증거다",
+                "Name": "The Giant of the Wind-Eroded Valley",
+                "Desc": "The giant lies silent in the valley, and the demonic swarms from the abyss now seem almost like poetic exaggerations. Only a power great enough to destroy mountains serves as the best proof that what the researchers say is nothing but the truth.",
                 "Image": "UI_Codex_Scenery_XMDaJiQiRen"
             },
             {
-                "Name": "아루의 그림자",
-                "Desc": "적왕의 무덤 최상부의 꼭대기에는 누군가가 탐낼만한 보물도, 보석이 박힌 전당도 없다. 그저 사막과 다를 것이 없는 황폐함과 쇠퇴, 그리고 거대한 꿈이 깨진 흔적만이 있을 뿐이다",
+                "Name": "Aaru's Shut",
+                "Desc": "There are neither coveted treasures nor gem-laden chambers at the pinnacle of the Mausoleum of King Deshret — only the desolation and decay of the desert, and the shreds of a grand dream.",
                 "Image": "UI_Codex_Scenery_XMARuDeDaoYing"
             },
             {
-                "Name": "끝없이 깊은 전당",
-                "Desc": "전설에 따르면 고대의 신은 사막의 깊숙한 곳에 신화 속의 유명(幽冥)과 천국을 그대로 재현하려 했다고 한다. 죄인은 유명에 빠뜨리고, 자신의 보살핌을 받는 자는 낙원에 보내기 위해서 말이다",
+                "Name": "The Bottomless Hall",
+                "Desc": "Legend has it that in the depths of the desert, an ancient god tried to recreate the underworld and the heavens, so that sinners would fall into the underworld and the ones favored by him would live in paradise.",
                 "Image": "UI_Codex_Scenery_XMDuETing"
             },
             {
-                "Name": "성현의 전당",
-                "Desc": "「황금빛 꿈이 떠도는 모래를 부르네. 이곳에서는 더 이상 쓴 소금물을 마시지 않아도 돼. 이곳에서는 더 이상 내일에 대한 걱정을 하지 않아도 돼」",
+                "Name": "Khaj-Nisut",
+                "Desc": "\"Yon golden slumber summons thee, wandering sand. Drink not that bitter salt water, for the sorrows of tomorrow have gone away.\"",
                 "Image": "UI_Codex_Scenery_XMSengXianTing"
             },
             {
-                "Name": "깊이 파묻힌 천 칸의 궁전",
-                "Desc": "모래바람이 기승을 부릴 수 없는 어두운 곳에서 오랫동안 잠들어 있던 무수한 방과 조각상은 주인이 다시 이곳을 거닐 날만을 기다리고 있다…",
+                "Name": "The Thousands of Entombed Chambers",
+                "Desc": "In dark places where the sands do not ravage, countless chambers and statues slumber, waiting for the time when their master shall visit them again...",
                 "Image": "UI_Codex_Scenery_XMDiXiaDongXue"
             },
             {
-                "Name": "적왕의 무덤",
-                "Desc": "거대한 원뿔이 마치 저 높은 하늘과 사막의 사이를 지탱하는 기둥처럼, 과거의 어느 시점에서인가부터 사막 한가운데 우뚝 서 있다. 그 앞에 서 있으면 평민이든, 부유한 자든, 박식한 학자든 상관없이 모두 자신이 모래알처럼 느껴지게 된다",
+                "Name": "The Mausoleum of King Deshret",
+                "Desc": "The huge cone is like a supporting pillar between the high sky and the yellow sands that has stood in the middle of the desert since time immemorial. Standing in front of it, be you a commoner, a wealthy man, or a well-informed researcher, you shall feel that you are but a few grains of sand all the same.",
                 "Image": "UI_Codex_Scenery_XMChiWangLing"
             },
             {
-                "Name": "사무드 오아시스",
-                "Desc": "금빛 눈동자를 가진 사무드인들은 그들의 웅장한 칠중 성벽의 도시 국가와 함께 고대 국가의 유해를 밟고 일어섰다. 그러나 그들은 여러 나라 사이에서 일어난 전쟁의 소용돌이에 휩쓸려 결국 무너지고 말았다….<br>단명한 왕국은 오래전에 멸망했지만, 오아시스는 예전의 모습 그대로 마치 보석처럼 모래바다 위에 흩뿌려진 채 오가는 캐러밴과 방랑자를 달콤한 샘물로 반기고 있다",
+                "Name": "Thamud Oasis",
+                "Desc": "The golden-eyed Thamudians and the seven walls of their magnificent city-state rose up over the corpses of ancient kingdoms, and would itself be sucked down into the vortex of wars between nations and obliterated...<br>The short-lived kingdom has been lost for a long time, but the oases are still like gems that adorn the sea of sand, accommodating caravans and wanderers with springs and plants alike.",
                 "Image": "UI_Codex_Scenery_XMLvZhou"
             },
             {
-                "Name": "유민이 모여 사는 곳",
-                "Desc": "「사파이어의 도시」 툴레이툴라의 언변 좋은 시인, 살레성의 금빛 눈동자를 가진 사무드 검투사, 아이 · 하눔의 지니… 적왕의 위대한 나라가 무너진 이후 태어나고 사라진 수많은 왕국과 영웅의 이야기는 이 마을에서 하나의 동요가 되어 어린이들의 자장가로 쓰였다….<br>오랜 세월 동안 적왕의 유민들은 역사와 전설의 경계를 흔들어서는, 그것을 뒤섞어 하나의 추억으로 바꿔왔다…",
+                "Name": "Refugee Shelters",
+                "Desc": "The well-versed poets of Tulaytullah, \"the city of sapphire,\" Thamudian gladiators with golden eyes in Saleh, Jinn in Ay-Khanoum... Countless kingdoms that rose and fell after the great kingdom of King Deshret collapsed, together with their heroes and legends, were all immortalized in ancient nursery rhymes in this village, echoing around the children's beds...<br>After all those years, the remnants of King Deshret have long muddled the boundaries between histories and myths, blending them all seamlessly into their memories...",
                 "Image": "UI_Codex_Scenery_XMARuCun"
             },
             {
-                "Name": "「배신의 탑」",
-                "Desc": "사막의 주민들은 적왕의 죽음 이후 이곳에 세워진 거대한 오벨리스크를 「배신의 탑」이라 부르며 이를 수치의 상징으로 여겼다. 그것은 사막의 왕들이 적왕과의 서약을 저버렸다는 것을 의미했다….<br>그들의 실제 역사는 어쩌면 단명했던 여러 사막 국가들보다 훨씬 앞섰을지도 모르지만, 오늘날의 사람들에게는 이미 잊힌 지 오래다",
+                "Name": "Towers of Betrayal",
+                "Desc": "These huge obelisks have been standing here since the death of King Deshret. The desert dwellers call them the \"Towers of Betrayal\" and regard them as symbols of shame that serve as constant reminders of the fact that the desert kings had broken their oath with King Deshret...<br>The obelisks' true history could date back to a period preceding that of those short-lived desert kingdoms, but it has unfortunately long been forgotten.",
                 "Image": "UI_Codex_Scenery_XMJuDaFangJianBei"
             },
             {
-                "Name": "모래가 흩날리는 불모지",
-                "Desc": "방사벽 서쪽도 한때 어떤 신이 머무는 곳이었다. 어쩌면 당시 사막은 지금처럼 이렇게 어딜 둘러봐도 오래된 흔적이나 폭풍밖에 없는 한숨만 나오는 곳이 아니라, 생명의 낙원이자 지혜가 모이는 곳이었을지도 모른다",
+                "Name": "The Barren Land Where Sand Dances",
+                "Desc": "Once, a god resided to the west of the Wall of Samiel. Perhaps the desert was also a paradise for all living beings and a place where wisdom gathered at that time. It is indeed a shame that nothing but endless sandstorms and bleak ruins remain to be seen here today.",
                 "Image": "UI_Codex_Scenery_XMShaMoQuanJing"
             },
             {
-                "Name": "모밭의 새싹",
-                "Desc": "숲이 모든 걸 기억할 테니까",
+                "Name": "The Garden's New Sprouts",
+                "Desc": "The forest will remember.",
                 "Image": "UI_Codex_Scenery_XMWuLiuTuoBOSSZhanChang"
             },
             {
-                "Name": "아주 작은 꿈",
-                "Desc": "비록 보잘것없지만 그는 나라 친구를 환대하기 위해 많은 준비를 한 듯하다",
+                "Name": "The Littlest Dream",
+                "Desc": "They might have done so clumsily, but they made many preparations to welcome their Nara friend nonetheless.",
                 "Image": "UI_Codex_Scenery_XMShaZhongGuLiMengJing"
             },
             {
-                "Name": "꿈을 잃은 모밭",
-                "Desc": "「친구들과 다시 무성한 숲속을 걷게 될 거야. 시냇물이 자신을 정화하고 시든 나무에 새로운 새싹이 피어나듯, 아름다운 것들은 결국 돌아오고 고통의 기억은 모두 사라질 거야」",
+                "Name": "Nursery of Lost Dreams",
+                "Desc": "\"Friends will stroll through the forest again. That which is good will return, and the painful memories will vanish. Just like a stream purifying itself or a withered tree sprouting once more.\"",
                 "Image": "UI_Codex_Scenery_XMWangXiDeHengNaLanNa"
             },
             {
-                "Name": "아란나라의 세계",
-                "Desc": "「하늘과 대지가 아무리 어두워도 네 마음이 태양처럼 금빛의 따뜻한 빛을 발한다면 언제나 희망이 함께 할 거야」",
+                "Name": "The World of the Aranara",
+                "Desc": "\"No matter how dark the sky and land may get, as long as your spirit emits warmth like a golden sun, there will always be hope.\"",
                 "Image": "UI_Codex_Scenery_XMHengNaLanNAMengJing"
             },
             {
-                "Name": "아란나가의 작은 텃밭",
-                "Desc": "이곳에서 석류는 노래하고, 사과는 박수를 치네",
+                "Name": "Aranaga's Little Garden",
+                "Desc": "Here, the pomegranate sings and the apples clap.",
                 "Image": "UI_Codex_Scenery_XMZhengFaJuShuDeMiaoPu"
             },
             {
-                "Name": "마우티이마의 땅",
-                "Desc": "숲의 기억과 꿈이 모이는 곳. 자신의 의식을 가지고 있는 듯하다",
+                "Name": "The Land of Mawtiyima",
+                "Desc": "This is where the memories and dreams of the forest gather. It seems to have its own consciousness.",
                 "Image": "UI_Codex_Scenery_XMDianDaoJuRenZhiBei"
             },
             {
-                "Name": "비의 끝자락",
-                "Desc": "「비는 없지만 비가 태어난 이곳. 바나를 정화하는 비 역시 이곳에서 시작되어 이곳에서 끝나리」",
+                "Name": "The Rain's End",
+                "Desc": "\"There is no rain here, and yet it is the birthplace of rain. The purification of Vana rains begins — and ends — here.\"",
                 "Image": "UI_Codex_Scenery_XMYuDeJinTou"
             },
             {
-                "Name": "바루나 법보",
-                "Desc": "세상에 발현된 바루나 신기의 힘은 생명의 물을 불러 일으키고 바루카를 바나로 바꾸어 불모지에 생기가 넘치도록 하였다",
+                "Name": "Varunastra",
+                "Desc": "The Varuna Contraption shows forth its power, bringing forth the water of life and turning Valuka into Vana, turning the barren lands into a land full of life.",
                 "Image": "UI_Codex_Scenery_XMHuiLiuZhiZhu"
             },
             {
-                "Name": "데반타카를 바라보는 거인",
-                "Desc": "「여러분, 고대 국가 켄리아의 수천 년 역사가 우리를 지켜보고 있습니다!」",
+                "Name": "The Colossus Watching Devantaka",
+                "Desc": "\"Behold. Thousands of years of ancient Khaenri'ah history lie before us!\"",
                 "Image": "UI_Codex_Scenery_XMDaJiQiRenYuanJin"
             },
             {
-                "Name": "드높은 장벽 아래의 역참",
-                "Desc": "드높은 장벽은 뜨거운 모래 폭풍만 아니라 지식의 은총까지도 가로막았다. 하지만 신이 내리는 지혜의 빛은 모든 이에게 비추어져야 하는 것이 아닌가?",
+                "Name": "The Frontier Beneath the High Wall",
+                "Desc": "The mighty wall defends against the searing sandstorms but has also blocked the spread of wisdom's blessing. Is divine wisdom not meant to shine on all people?",
                 "Image": "UI_Codex_Scenery_XMFangShaBi"
             },
             {
-                "Name": "명상의 화원",
-                "Desc": "화원에 뿌리내린 수많은 꽃들이 하나같이 수정 나비가 무색할 정도의 화려함을 뽐낸다. 이곳은 선량한 이들이 꿈꾸는 낙원이다",
+                "Name": "The Garden of Deep Thought",
+                "Desc": "Countless flowers lie within the garden, each more lovely than the most beautiful crystalfly. This is the paradise of people of goodwill.",
                 "Image": "UI_Codex_Scenery_XMChanNaHuaYuan"
             },
             {
-                "Name": "카자르자레궁의 기억",
-                "Desc": "깊은 숲속 궁전 앞에 펼쳐진 보라색 정원에는 흐드러지게 핀 꽃과 노래하는 새들이 있다. 아름다운 해후를 하기에 걸맞은 곳이다",
+                "Name": "Memory of Alcazarzaray",
+                "Desc": "A purple garden lies before the palace in the depths of the woods. The flowers dance and the warblers sing — a more fitting scene for a lovely encounter one could not find.",
                 "Image": "UI_Codex_Scenery_XMDaBieShu"
             },
             {
-                "Name": "두 나무가 지키는 항구",
-                "Desc": "「따분한 현자의 설교를 듣느니, 꽃으로 빚은 술을 마시며 칠해를 정복하는 항해를 떠나리」",
+                "Name": "The Harbor Betwixt the Two Trees",
+                "Desc": "\"Bah! The lectures of the sages are beyond boring. Why don't we get ourselves some fine wine garnished with floral honey and set out on a journey across the seven seas?\"",
                 "Image": "UI_Codex_Scenery_XMAoMoSiGang"
             },
             {
-                "Name": "강가의 마을",
-                "Desc": "비마라 마을에는 오직 평온한 생활만이 있을 뿐이다. 지친 여행자여, 이곳에서 편히 쉬었다 가기를",
+                "Name": "The Village by the River",
+                "Desc": "There is nothing to Vimara Village apart from a tranquil life. Come, exhausted traveler, rest here awhile.",
                 "Image": "UI_Codex_Scenery_XMWeiMoZhuang"
             },
             {
-                "Name": "숲 위의 성곽",
-                "Desc": "「지혜의 성곽과 끝을 알 수 없는 밀림은 모두 우리의 것. 진귀한 나무 위를 가득 채운 것은 꿈을 잃은 나라의 유물이로다」",
+                "Name": "The City Above the Forest",
+                "Desc": "\"The city of wisdom is ours, as is the forest of ignorance. Atop the tree lies the remnants of the kingdom of lost dreams.\"",
                 "Image": "UI_Codex_Scenery_XMHuaChengGuo"
             },
             {
-                "Name": "세상의 모든 지혜를 보유한 성",
-                "Desc": "세상의 모든 지혜가 모인 곳. 무성한 가지와 잎이 달린 신성한 나무 아래, 학문의 도시의 현자들은 세상의 모든 지식을 기록해 두었다. 답을 찾고 있는 여행자여, 수메르에 온 것을 환영한다",
+                "Name": "The City Where All Wisdom Resides",
+                "Desc": "The root of all wisdom on earth. Under the luxuriant Divine Tree, the sages of the academy city have accumulated all the knowledge there is to be gathered. Welcome to Sumeru, O Traveler seeking answers.",
                 "Image": "UI_Codex_Scenery_XMXuMiChengYuanJing"
             }
         ]
@@ -625,188 +625,188 @@ var _codex = [
         "ID": 5,
         "Codex": [
             {
-                "Name": "지난 꿈의 종착점",
-                "Desc": "「난 꿈을 꿨다. 그 꿈에서는 평범한 인간도 자유로운 의지와 정해지지 않은 운명을 가질 수 있었지…」",
+                "Name": "The End of An Ancient Dream",
+                "Desc": "\"I had a dream... In that dream, even mortals had free will and their fates were undecided...\"",
                 "Image": "UI_Codex_Scenery_FDJinSeDaTingYiCeng"
             },
             {
-                "Name": "조화의 투영",
-                "Desc": "「운명은 행복의 그림자를 언뜻 보여주시다가 파멸의 구렁텅이에 빠뜨리시는 경우가 비일비재하다」",
+                "Name": "Harmony's Shadow",
+                "Desc": "\"Fate is often naught but a shadow in which humans may glimpse happiness, all the better to push them upon the path to destruction.\"",
                 "Image": "UI_Codex_Scenery_FDBiHuaDongXue"
             },
             {
-                "Name": "안식을 찾은 전당",
-                "Desc": "「그들에게 영원한 휴식을 내려 주소서. 그들에게 영원한 빛을 내려 주소서」",
+                "Name": "Domus Requiem",
+                "Desc": "\"Please grant them eternal rest, and may the light ever shine upon them.\"",
                 "Image": "UI_Codex_Scenery_FDJinSeDaTingErCeng"
             },
             {
-                "Name": "카피톨륨으로 향하는 계단",
-                "Desc": "눈부신 영혼 이슬은 한때 수로를 따라 북부의 대호수까지 이동해 정의와 행복을 높은 바다 전역에 퍼뜨렸다. 그것은 레무리아가 이루어낸 평화였고, 영광과 희망으로 가득 찬 아름다운 시대였다",
+                "Name": "Gradus ad Capitolium",
+                "Desc": "The dazzling Ichor once ran through the waterways to the great lake in the north, carrying justice and gladness all across the High Sea. That was Pax Remuria — a wondrous time of glory and hope.",
                 "Image": "UI_Codex_Scenery_FDJinSeHangDao"
             },
             {
-                "Name": "종소리만 남은 곳",
-                "Desc": "바다 밑에 가라앉은 암굴은 한때 번성했던 수도의 거대한 항구였다. 지난날의 종소리가 바닷물로 이루어진 장벽을 뚫어낼 수 있다면, 길 잃은 영혼은 고향으로 돌아가는 길을 찾을 수 있을지도 모른다",
+                "Name": "Where Only the Bell Tolls",
+                "Desc": "This great cavern that sank beneath the waves was once a prosperous royal port. If the ancient bells' tolling could pierce the barrier of ocean, lost souls may yet find their homeward road.",
                 "Image": "UI_Codex_Scenery_FDDaZhongDongXue"
             },
             {
-                "Name": "잠든 영원의 성",
-                "Desc": "「파도 밑에도 도성이 있사옵니다」",
+                "Name": "Slumbering Eternal City",
+                "Desc": "\"There is a capital under the sea.\"",
                 "Image": "UI_Codex_Scenery_FDPoSuiDeHaiYuZhuView"
             },
             {
-                "Name": "고대 교단의 비밀 집회소",
-                "Desc": "그들은 수많은 비밀을 발견했지만, 답을 찾아내지는 못했다",
+                "Name": "Secret Locale of the Ancient Order",
+                "Desc": "Many secrets they uncovered here, but no answers.",
                 "Image": "UI_Codex_Scenery_FDJiaoShiYi"
             },
             {
-                "Name": "빛바랜 황금의 무대",
-                "Desc": "모든 위대함과 영광이 끝난 후, 악장을 잃은 악사는 그곳에서 다시는 돌아오지 않을 과거를 애도했다",
+                "Name": "Stage of Faded Gold",
+                "Desc": "The conductor bereft of music once lamented a past that could never return here, at the end of all greatness and glory.",
                 "Image": "UI_Codex_Scenery_FDXueYuanBiHua"
             },
             {
-                "Name": "페트리코의 아름다운 전설",
-                "Desc": "페트리코에는 아름다운 꿈과 감동적인 전설이 많지만, 그 어떤 것도 이 작은 마을의 평온한 삶을 바꾸지는 못했다.<br>바닷바람이 밤의 종소리를 실어 나를 때마다 마을 사람들은 이렇게 또다시 여유로운 하루가 지나갔음을 깨닫는다",
+                "Name": "The Lovely Legends of Petrichor",
+                "Desc": "There are many beautiful and moving legends about Petrichor, but none of them have changed life in the little town.<br>Whenever the sea breeze carries the sound of the evening bell away, the townsfolk know that another leisurely day has passed.",
                 "Image": "UI_Codex_Scenery_FDPeiTeLiKeZhen"
             },
             {
-                "Name": "세계의 양수",
-                "Desc": "이것은 한때 다시 한번 모든 생물의 요람이 될 뻔했다",
+                "Name": "The World's Amniotic Fluid",
+                "Desc": "This was once to be, again, the cradle for all life.",
                 "Image": "UI_Codex_Scenery_FDYuanShiTaiHai"
             },
             {
-                "Name": "게슈탈트의 탑",
-                "Desc": "이것은 한때 많은 사물이었으며, 또한 많은 꿈이었다",
+                "Name": "Tower of Gestalt",
+                "Desc": "This was once many things and many dreams.",
                 "Image": "UI_Codex_Scenery_FDFengYinTower"
             },
             {
-                "Name": "머나먼 항구",
-                "Desc": "다른 나라와 교류하는 주요 항구이다. 한때 등방울 항구와 폰타인성을 잇는 네 번째 레일보트 노선을 건설하려 했으나 계획의 주요 집행자의 죽음으로 무기한 연기되었다",
+                "Name": "A Distant Harbor",
+                "Desc": "The main port leading to other nations. They say that there was once a plan to build a fourth aquabus line that would connect Lumidouce Harbor and the Court of Fontaine, but this plan died with the aquabus's most powerful backer.",
                 "Image": "UI_Codex_Scenery_FDRouDengGang"
             },
             {
-                "Name": "취기를 실은 배",
-                "Desc": "한때 햇빛 아래에서 순백의 빛을 내며 빛나던 함선은 완전히 부식되어 버렸다. 이곳엔 금화만큼이나 많은 이야기가 전해지지만 감히 발을 들일 만큼 용감한 이방인은 달빛만큼 드물다",
+                "Name": "The Drunkard's Ship",
+                "Desc": "A white ship that once glittered in the sun has now utterly rusted away. There are as many tales to be found here as currency, but outlanders who would step inside are as few as the moon.",
                 "Image": "UI_Codex_Scenery_FDJiuDianChuanDian"
             },
             {
-                "Name": "에리니에스의 물빛 버드나무",
-                "Desc": "오래전, 호수의 버드나무는 공경과 두려움의 대상이었다. 모든 수맥은 에리니에스에 모였고 버드나무는 수맥의 달콤함과 씁쓸함을 따라 번영하거나 쇠퇴했다. 호수 속 나라 또한 그러했으나 그저 징조가 재앙의 달보다 먼저 모습을 드러냈을 뿐이다",
+                "Name": "Erinnyes's Watery Weeping Willow",
+                "Desc": "In ancient times, the weeping willow of the lake was an object of reverence. All the water veins converge upon Erinnyes and the weeping willow flourishes or withers when the waters are sweet or bitter. The land of the lake is the same... Shame, then, that omens only arrive on the same moon as calamity.",
                 "Image": "UI_Codex_Scenery_FDDaPenQuanShu"
             },
             {
-                "Name": "남은 참고작",
-                "Desc": "사고의 여파는 그것을 완전히 파괴하진 못했다. 그것은 초기 설계 목적에 반하는 형식으로 존재를 이어갔으나, 어쩌면 이 또한 정신적 계승이라 부를 수 있을지도 모르겠다",
+                "Name": "Scattered References",
+                "Desc": "The aftershocks of that incident could not completely destroy it, and it would continue to exist in a form contrary to its original design. Perhaps this might be considered a form of continuation as well.",
                 "Image": "UI_Codex_Scenery_FDShenMiGangTanKe"
             },
             {
-                "Name": "황동 요새",
-                "Desc": "「황동과 강철의 요새는 언젠가 무너지기 마련이지만, 법과 정의는 영원할 것이다」",
+                "Name": "The Copper Keep",
+                "Desc": "\"A fastness of bronze and iron will collapse one day, but a city of law and justice will never fall.\"",
                 "Image": "UI_Codex_Scenery_FDDianYuZhangBanGongShi"
             },
             {
-                "Name": "유배의 바다",
-                "Desc": "「그 어떠한 죄도 마치 모래알처럼 바다로 흐르기 마련이다」",
+                "Name": "A Sea of Exile",
+                "Desc": "\"No matter what the sin, it shall eventually be lost to the waves like sand.\"",
                 "Image": "UI_Codex_Scenery_FDJianYu"
             },
             {
-                "Name": "부서진 꿈의 잔해",
-                "Desc": "이상이 파괴된 후, 침묵은 그것의 가장 중요한 임무가 되었다.<br>하지만 누군가는 여전히 이 작열하는 에너지에 특별한 용도가 있을 거라 믿고 있다…",
+                "Name": "The Wreck of Shattered Dreams",
+                "Desc": "When an ideal is destroyed, its most important responsibility is to hold its peace.<br>However, some seem to believe that this burning energy serves some other purpose...",
                 "Image": "UI_Codex_Scenery_FDYiBianDaTing"
             },
             {
-                "Name": "찬란한 지혜의 유적",
-                "Desc": "과도한 지혜와 열정 아래 모든 이의 예상을 뛰어넘는 방식으로 연구 결과를 끌어냈으나, 현재는 환호하는 이 하나 없다",
+                "Name": "The Remnants of Brilliant Wisdom",
+                "Desc": "When excess intelligence and passion came together, research brought about results in a manner that surpassed everyone's expectations. Now, however, there remains no one to applaud that achievement.",
                 "Image": "UI_Codex_Scenery_FDKongZhongShuiTi"
             },
             {
-                "Name": "배의 무덤",
-                "Desc": "어두운 밤하늘의 별자리처럼 옅은 빛을 흩뿌리는 백색 철갑 기함을 따라, 무수히 많은 전함이 괴수와의 혈투 속에 바다 깊이 가라앉았다. 이 때문에 이곳과 위쪽 수역에는 유령과 관련된 전설이 돌았지만, 한편으론 비밀을 추구하는 자들에게 최고의 은신처가 되어 주었다",
+                "Name": "Graveyard of Ships",
+                "Desc": "Following the white ironclad flagship, like tiny shimmering stars scattered through the velvet night, the battleships of the armada sank into the bowels of the trench in their clash with the great beast. The surface and depths are haunted by ghostly legends, but this makes it the perfect place to hide for those who seek secrecy.",
                 "Image": "UI_Codex_Scenery_FDChuanZhongJiHuiTing"
             },
             {
-                "Name": "「해변 마을의 풍경」",
-                "Desc": "사샤는 한때 이곳에서 스케치를 했다.<br>풍광이 아름다운 해변가 마을의 방해받지 않는 평화로운 삶은 보는 이를 부럽게 만든다",
+                "Name": "\"The Seaside Village\"",
+                "Desc": "Salsa once painted the scenery here.<br>A beautiful seaside village whose peace and serenity evoke yearning for such a tranquil life in those who see it.",
                 "Image": "UI_Codex_Scenery_FDXiaoZhen"
             },
             {
-                "Name": "「푸른 수정 산지의 아침」",
-                "Desc": "사샤는 한때 이곳에서 스케치를 했다.<br>촉촉한 밤바람이 남긴 이슬이 사라지기도 전에, 푸른 수정 산지에 맑은 아침이 찾아왔다…",
+                "Name": "\"Morning in the Beryl Mountains, Clear Weather\"",
+                "Desc": "Salsa once painted the scenery here.<br>A clear morning in the Beryl Mountains, the dew left by the previous night's autumn winds has not yet evaporated...",
                 "Image": "UI_Codex_Scenery_FDJuShenHouShan"
             },
             {
-                "Name": "「폰타인의 온천」",
-                "Desc": "사샤는 한때 이곳에서 스케치를 했다.<br>뜨거운 온천에서 피어오른 안개 사이로 구름까지 높게 솟은 오똔산과 그곳을 지나는 클레멘타인선이 보인다",
+                "Name": "\"Fontaine Hot Springs\"",
+                "Desc": "Salsa once painted the scenery here.<br>Through the mist steaming upwards from the hot springs, towering Mont Automnequi rises into the clouds, with the Clementine Line piercing through its base.",
                 "Image": "UI_Codex_Scenery_FDFeiTengHu"
             },
             {
-                "Name": "「오똔산에서 바라본 풍경」",
-                "Desc": "사샤는 한때 이곳에서 스케치를 했다.<br>오똔산에서 바라보면 엘리나스 산마루가 보이는데, 그 무수한 산봉우리와 호수 아래에 멜뤼진들의 고향이 숨겨져 있다",
+                "Name": "\"View From Mont Automnequi\"",
+                "Desc": "Salsa once painted the scenery here.<br>From Mont Automnequi, one can see the ridge of Elynas. Beneath the peaks and lakes, the homeland of the Melusines is hidden.",
                 "Image": "UI_Codex_Scenery_FDXiaoBaoDao"
             },
             {
-                "Name": "「에수스 산기슭의 추억」",
-                "Desc": "사샤는 한때 이곳에서 스케치를 했다.<br>부드러운 바람이 에수스 산기슭의 만개한 꽃과 초목 사이로 불자 풍차도 따라서 흔들린다. 이곳의 편안한 분위기는 보는 이로 하여금 아름다운 추억 속으로 빠져들게 한다",
+                "Name": "\"Memories of Mont Esus\"",
+                "Desc": "Salsa once painted the scenery here.<br>The gentle breeze winds through the flowery meadows in Mont Esus, setting the creaking arms of the windmill turning lazily. The peaceful and relaxed atmosphere here causes people to naturally find themselves dwelling on their most pleasant memories.",
                 "Image": "UI_Codex_Scenery_FDLieShuiHouShan"
             },
             {
-                "Name": "에리니에스섬의 춤",
-                "Desc": "오래된 민요 속 순수한 물을 찾던 어느 기사는 이곳에서 정령과 만나 함께 구원의 여정에 올랐다. 천 년의 세월은 이슬처럼 흘렀고, 웃음과 눈물, 기쁨과 고난 모두 결국 꿈같은 춤사위가 되어 시끌벅적한 갈채 속으로 사라졌다",
+                "Name": "Erinnyes' Whirling Dance",
+                "Desc": "In this ancient ballad, the knight searching for water most pure encountered the spirit here, and they embarked upon a journey of redemption together. A thousand years pass like a dewy dawn, and whether laughter or tears, joy or sorrow, it all turns into a whirling illusory dance, disappearing into a sea of applause.",
                 "Image": "UI_Codex_Scenery_FDGeJuYuan"
             },
             {
-                "Name": "「수선화 십자 왕국」",
-                "Desc": "「옛날 옛적 아주 머나먼 곳에 아름다운 『수선화 십자 왕국』이 있었다…」",
+                "Name": "\"Narzissenkreuz Kingdom\"",
+                "Desc": "\"A long, long time in the future, in a place far, far away... There was the beautiful Narzissenkreuz Kingdom...\"",
                 "Image": "UI_Codex_Scenery_FDLieShui"
             },
             {
-                "Name": "바다를 삼키는 동굴",
-                "Desc": "산처럼 거대한 턱뼈는 바다도 삼킬 수 있을 듯하다. 이 정도 크기의 생물이 한때 세상을 활보했다는 것이 믿기지 않는다",
+                "Name": "Seaworn Cavern",
+                "Desc": "A jawbone as massive as a mountain, that could seemingly drink in and spew forth the tides. It is difficult to imagine such a massive creature ever walking this world.",
                 "Image": "UI_Codex_Scenery_FDLongTou"
             },
             {
-                "Name": "어두운 그림자와 탁한 흐름의 땅",
-                "Desc": "폰타인의 빛 아래 숨겨진 혼탁한 그림자는 추방자들의 서식지이다.<br>「법에 의해 걸러진 잔해도 결국 하나의 강으로 흘러들어갈 것이니」",
+                "Name": "Land of Corroded Shadows and Tainted Currents",
+                "Desc": "A tainted shadow hidden beneath the clear waters of Fontaine, a place of rest for outcasts.<br>\"Even the ashes and the dregs cast off by the sifting of the law all return to the same river.\"",
                 "Image": "UI_Codex_Scenery_FDXiaShuiDao"
             },
             {
-                "Name": "흰 이슬과 샘물의 도시",
-                "Desc": "「모든 물 위에는 오직 이 도시가 존재할 뿐이다」",
+                "Name": "Court of Dew and Springs",
+                "Desc": "\"This city alone stands above all waters.\"",
                 "Image": "UI_Codex_Scenery_FDFengDanCheng"
             },
             {
-                "Name": "물속의 영광",
-                "Desc": "한때 번화했던 거리는 그곳이 자랑하던 모든 것과 함께 물속에 잠겨버렸고, 오늘날 회랑을 배회하는 것은 물고기 떼와 고독한 파도 소리뿐이다",
+                "Name": "Sunken Glory",
+                "Desc": "The once-prosperous avenues and alleys have now vanished into the depths along with all that was worthy of praise. Now, only schools of fish parade through the promenades, along with the lonely sound of the tides.",
                 "Image": "UI_Codex_Scenery_FDXinShouGuanKa"
             },
             {
-                "Name": "검은 파도가 메아리치는 곳",
-                "Desc": "가시 장미회의 근원지. 언젠간 독수리가 될 새끼 새가 알을 깨고 나오듯, 위대하고 빛나는 야망은 좁고 어두운 곳에서 잉태되었다.<br>푸아송 마을 사람들은 잿빛의 강 주민들처럼 역사를 통해 깨달았다. 피를 흘려서라도 꼭 쟁취해야만 하는 가치 있는 일들이 있다는 것을",
+                "Name": "Where Dark Tides Echo",
+                "Desc": "Where the Spina di Rosula was born. Just as a tiny chick that will one day become a soaring eagle is hatched from an egg, so are grand and radiant ambitions hatched in a dark and cramped place.<br>The people of Poisson are like the residents of the Fleuve Cendre, and from the history of these places they understand that some things are worth being, and indeed must be, fought for and bought by blood.",
                 "Image": "UI_Codex_Scenery_FDYuSengZhen"
             },
             {
-                "Name": "옛 소라의 악장",
-                "Desc": "「위대했던 레무리아는 공허한 악장만을 남겼다. 한때 만인을 이끌던 선율은 더 이상 누구에게도 기억되지 않는다…」",
+                "Name": "Ancient Conch Melody of Yore",
+                "Desc": "\"Of the once-great empire of Remuria, today there remains but a lonely melody. Once heard by multitudes, but long lost to mortal ears...\"",
                 "Image": "UI_Codex_Scenery_FDHaiLuoWu"
             },
             {
-                "Name": "바다 거품의 고향",
-                "Desc": "초목이 무성한 푸른 수정 산 아래엔 멜뤼진들의 따스한 집들이 곳곳에 흩어져 있다. 기이한 형태가 상당히 인상적인데, 대체 누가 그녀들에게 이런 독특한 건축 방식을 알려준 걸까?",
+                "Name": "Foamy Home",
+                "Desc": "Beneath the verdant Beryl Mountains is the welcoming home of the Melusines. Little homes of fantastic and odd design are omnipresent, leaving a deep impression. Though, just who taught them these unique architectural styles?",
                 "Image": "UI_Codex_Scenery_FDRenYuCun"
             },
             {
-                "Name": "「계시의 판결 추기 장치」",
-                "Desc": "「법이 있기 전부터 죄는 모든 물 위에 행해졌다. 하지만 만약 법이 없었다면 죄가 어찌 죄라는 이름으로 용서를 받았겠는가?」",
+                "Name": "\"Oratrice Mecanique d'Analyse Cardinale\"",
+                "Desc": "\"Before there was law, sins already ran rampant above the waters. But without law, how can sins be forgiven in the name of sin?\"",
                 "Image": "UI_Codex_Scenery_FDGeJuYuanShiNei"
             },
             {
-                "Name": "엘리나스 가장 깊은 곳의 풍경",
-                "Desc": "「만나서 반가워!」",
+                "Name": "Scenery Within Elynas' Deepest Depths",
+                "Desc": "\"Nice to meet you!\"",
                 "Image": "UI_Codex_Scenery_FDXinZangNeiBu"
             },
             {
-                "Name": "엘리나스 깊은 곳의 풍경",
-                "Desc": "깨어나려 했던 심장은 다시금 침묵에 잠겼다",
+                "Name": "Scenery Within Elynas' Depths",
+                "Desc": "The heart that was nearly awakened has now gone silent once more.",
                 "Image": "UI_Codex_Scenery_FDXinZang"
             }
         ]

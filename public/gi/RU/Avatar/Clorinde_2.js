@@ -33,21 +33,21 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    ""
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
@@ -427,16 +427,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108678,
             "JD": 108677,
-            "Name": "<b>«Промаркированно и упакованно»</b>",
-            "Eff": "Восстанавливает 80 ед. выносливости.",
-            "Desc": "Особое блюдо Клоринды. Не просто мясо птицы, а свежепойманный деликатес, едва коснувшийся сковороды. Ваше первоначальное недоверие исчезает так же быстро, как тает лёгкое, освежающее послевкусие. Как бы то ни было, Клоринда уже попробовала. Наверняка пищеварительная система у вас такая же крепкая, как у опытного охотника... не так ли?",
+            "Name": "<b></b>",
+            "Eff": "Restores 80 Stamina.",
+            "Desc": "Clorinde's specialty. It consists of freshly caught Fowl that has been but only very slightly roasted. Your initial apprehension quickly vanishes after experiencing its tender texture and refreshing aftertaste for yourself. Anyway, Clorinde already took a bite herself. Surely your digestive system is as robust as a seasoned hunter's is... right?",
             "Recipe": {
                 "101230": 2,
                 "100064": 2
             }
         },
         "Namecard": {
-            "Name": "<b>???</b>",
+            "Name": "<b></b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Clorinde_P"
         }

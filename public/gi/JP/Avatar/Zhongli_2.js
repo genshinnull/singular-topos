@@ -4,525 +4,525 @@ var _AvatarFetterConfig_ = {
     "30": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "璃月の伝統において、「仙人を送る」ことは「仙人を迎える」ことと同じくらい重要な意味合いを持つ。<br>その璃月で、最も「送別」が得意なのは七十七代続く胡家の「往生堂」である。しかし「往生堂」の堂主、胡桃は、主に凡人を送ることを得意としていた。<br>仙人を送る儀式は、鍾離に託すことが多い。<br>仙人は璃月と共に長い年月を過ごしていたため、3000年にも及ぶ歳月の中、天に召した仙人は極めて少ない。そのため、伝統に関するしきたりは、紙に書くことでしか伝えることができない。あまりに間隔が空き過ぎているのだ。幼い頃に1回見て、死ぬ前にもう一度見れるようなものではない。<br>だが、最もしきたりに厳しく、古い伝統に夢中な学者たちでも、「往生堂」の送仙の儀式の失敗を見つけることはできない。<br>儀式の服装、儀式を行う時間、場所、道具、その日の天気、儀式の長さ、参加者の人数、職業、年齢などなど、全てが規則に則っているからだ。<br>人々が「博学多識」などと鍾離を褒めると、いつも彼は苦笑を浮かべこう返す、「ただ…記憶力がいいだけだ」と。",
+                "Title": "Character Details",
+                "Content": "In Liyue's traditional customs, \"receiving adepti\" and \"sending adepti off\" are equally important.<br>The Hus of the Wangsheng Funeral Parlor, who have been in this business for 77 generations, are the masters of handling funerals. However, Hu Tao, the current owner of Wangsheng Funeral Parlor, primarily focuses on the art of sending mortals on their way.<br>For the various ceremonies for sending adepti off, Hu Tao usually employs the help of a friend in more or less the same business. That person's name is Zhongli. The adepti have been with Liyue for millennia, but only a handful have ascended in the past three thousand years, which means that everything regarding the traditions now only exists in texts. This is not something one would likely witness twice in their entire lifetime.<br>Not even the most particular and learned of researchers or scholars could find one fault in Wangsheng Funeral Parlor's ceremonies for sending adepti off.<br>Everything must be perfect, from the costumes, the time, the place, the items, the weather, the scheduled length, the size of the permitted audience, to the stature, profession, and age of said audience. Nothing can be overlooked.<br>When folk describe Zhongli as \"living history,\" the latter usually only smiles and sighs.<br>\"I... just have a good memory.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "璃月では、細部を必要以上に気にして、特定の物事に譲れない判別基準がある人を形容する時「こだわり」という言葉が使われる。<br>誰もが自分なりのこだわりを持っている。辛いものを食べない、魚を食べない、豆腐は甘い物でなければいけないなど…<br>鍾離もこだわりを持つ人である。<br>たとえば、芝居を観る時は一番人気な役者のものを観る、鳥は最も高いガビチョウを買う、「明月の玉子」を食べる時は、台所に行って料理人に卵液に入れる貝柱と魚肉の比率を、自ら指導するなどだ。<br>鍾離は服飾、珠玉、瓷器、食、茶、香料、花や鳥など全てに精通しており、貿易や政治、七国の話題でも問題なく語れる。<br>しかし普段の彼は、使い道のわからない知識しか披露しない。なぜなら、彼は面白いことを共有したいからだ。",
+                "Title": "Character Story 1",
+                "Content": "In Liyue, if a person pays great attention to details, and has insuperable criteria by which they judge certain matters, then they are called \"particular.\"<br>In truth, everyone is \"particular\" about something. Some people hate spicy food, others don't eat fish, and some want their tofu served sweet...<br>But as for Zhongli, he is particular about everything.<br>He attends operas performed by only the most celebrated stars, takes only the most luxuriant thrushes out for walks, and he goes into the kitchen personally to instruct the cooks as to the ratio of shrimp and fish required to make the most authentic Fullmoon Egg.<br>Zhongli has expertise in all manner of things, from fashion to daily essentials, to fine wines and delicacies, to teas and spices, and to flora and fauna. He is also more than capable of participating in discussions on commerce, politics, and international relations.<br>But on a typical day, all you will glean from him is a few pieces of useless trivia, because he particularly enjoys sharing these fun tidbits with you.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "買い物に値切りは必要不可欠である。<br>これは璃月の常識である。店主が商品をどう紹介しても、まずは値切りから始まるのだ。そして半額から切ることが多い。<br>しかし、鍾離が支払う（というより支払ってもらう）時はいつも値段を見ない。彼は気に入った物を、いつも店主の言い値で買っている。店主より高い値を言い出すこともある。<br>しかし、なぜか鍾離はいつも財布を忘れる。<br>小額のものなら友人に支払ってもらうが、高額のものなら、彼は何らかの理由で経費で落とすようにしている。<br>口ではお世辞を言い、内心喜んでいる商人たちには、鍾離にはある変わった特徴があるように見えた。彼は金の本当の価値や意味を分かっており、人間の苦についても理解しているが、自分にも「貧乏」が訪れる可能性があるということを、理解していないようだ。<br>言い方を変えると、彼は金を持っていない自分自身を想像できないようだ。<br>こんな人が、なぜ今日まで生きてこられたのか、不思議である。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "鍾離が餓死することはない。<br>富の損益は、鍾離が心配することではない。七国と世界こそが、彼が力を入れる領域である。<br>なぜなら、彼自身が富そのものだからだ。<br>璃月を統御する「岩王帝君」、七神の中の岩の神、モラクス。テイワット大陸の共通貨幣「モラ」の名はここから取られた。<br>夜が訪れ、賑やかな璃月港が眠りについた時、時折彼は岩山に立ち、自分の手で作ったこの都市を眺める。<br>璃月の人々にとって、「岩王帝君」は様々な偉業を成し遂げた存在だ。<br>神力を用いて璃月港に法律を作った時、彼は「契約の神」になった。<br>最初の1枚の「モラ」を作り、商業を礎に璃月港を大きく発展させた彼を、商人たちは「商業の神」として崇めるようになった。<br>無数の年月を経て、七神の最年長である彼を、歴史学者たちは「歴史の神」と呼ぶようになった。<br>数千年前、璃月港の先民たちが荒れ地を開拓した時、石で火を起こし、岩でかまどを作った時から、岩の神は「炉火の神」となった。<br>外国人は彼を「モラクス」と呼ぶが、璃月の人々は彼を「岩王帝君」と呼ぶ。<br>そして、芝居好きや子供たちにとって、数々の偉業の中でも、やっぱり魔神軍を一掃し、璃月を作り守る「武神」の彼が、一番人気がある。<br>「岩王帝君」が道に迷った時に出会ったグルメ、「岩王帝君」が書いた扁額、「岩王帝君」がエキストラとして出演した演劇…璃月のたくさんの文化や歴史を細かく分析すると、どんな時代もこの神が深く関わっていた。そして、璃月の人々はこの神と共にある歴史を誇りとしている。",
-                "Tips": [
-                    "好感度Lv.4後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "璃月港の創建者として、この商業の城でモラクスが最も重視しているのは「契約」である。<br>単純な「金での売買」から、商人たちが結ぶ契約、璃月港創建時にモラクスが自ら制定した律法まで、「契約」はこの都市のあらゆるところに存在する。<br>商人たちにとっても、引渡しの時間、金額、場所などを定める「契約」は、最も重要な規準である。<br>良好で厳格な秩序だけが、商業活動を盛り上げられる。そして商業は璃月港の支えとなる。<br>そのため、モラクスの神託を守るだけでなく、璃月港が常に活力を維持できるよう、法律を違反した人を「璃月七星」は簡単には許さない。<br>数千年の歴史の中で、歴代の「璃月七星」は法律の解釈に力を注ぎ、様々な「補充条項」で法律をより完全なものにしてきた。気付かれていない法の抜け穴は、商人たちに「禁止されていないから」と黙認され、気付いた「璃月七星」によって、新たな補充条項が追加されるまで、大儲けの道具にされた。<br>こうしたやり取りの中で、璃月港の法律の解釈本である「補充条項」は、すでに279ページにも及んだ。<br>この本の改訂を担当する当代の「天権」——凝光は人々からこっそりと「璃月の裁縫師」と呼ばれている。<br>しかし、凡人たちの法律がいくら複雑に解釈されても、「岩王帝君」本人にとって、大事な法律はただ一つだけだ。<br>「契約を違えた者は厳罰されるべし」",
-                "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "七神で最も古い一柱として、「岩王帝君」はすでに長すぎる時間を過ごした。<br>「岩王帝君」は今でも、魔神戦争が終わったばかりのことを覚えている。最後の七人の魔神は、それぞれ「神」の座に登り、「魔神戦争」の時代を終わらせた。彼らの性格はそれぞれ異なり、互いとの距離も離れているが、どれも「人類を導く」という責任を背負っている。<br>時代が変わり、七神の世代交代も少なくなかった。今となっては、最初の七神の中で残っているのは二名だけだ。「岩王帝君」とあの自由で快活な風神。<br>七神の中で二番目に古いのが自由で快活な風神、バルバトスだ。<br>2000年前、バルバトスが初めて璃月を訪れた時、「岩王帝君」は最初、この同僚は困っている、自分の助けが必要なのだと思った。<br>そのため、バルバトスが風から降りる前、岩の神はすでに出迎えの用意を済ませて、彼が口を開けば力を貸せるようにした。<br>しかし、風の神は彼に酒を渡した。<br>「これはモンドの酒だけど、君も飲んでみる？」<br>——酒を渡すために己の責務を放棄することは、岩の神には理解できないことだ。<br>しかしその後、風神は何度も訪れ、璃月港を巡り歩きながら、様々な質問を彼にぶつけた。この風神の好奇心は彼の手にある酒と同じで、終わりがないのだ。<br>その時から、あの時代の七神はよく璃月で集まるようになった。<br>今でも「岩王帝君」は、あの時の酒の味を覚えている。<br>世界は変わり続け、馴染みのあるものは徐々に消えていく。七神の世代交代も続き、酒の席にいた七人は二人になった。<br>最初七神の「人類を導く」という責務も、新たに就任した神に重視されなくなりつつある。<br>3000年余りの時間は、丈夫な岩をも削る。<br>風も、彼のそばを訪れなくなった。<br>ある小雨の日、古の帝君は璃月港を歩き、商人が部下を褒める言葉をたまたま耳にした。<br>「君は君の責務を果たした。今はゆっくりと休むがいい」<br>……<br>賑やかな人の群れの中で「岩王帝君」はその足を止めた。<br>「俺の責務は…果たされたのだろうか？」<br>神はそう自分自身に問いかけた。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "七神で最も古い一柱として、「岩王帝君」はすでに長すぎる時間を過ごした。<br>「岩王帝君」は今でも、魔神戦争が終わったばかりのことを覚えている。最後の七人の魔神は、それぞれ「神」の座に登り、「魔神戦争」の時代を終わらせた。彼らの性格はそれぞれ異なり、互いとの距離も離れているが、どれも「人類を導く」という責任を背負っている。<br>時代が変わり、七神の世代交代も少なくなかった。今となっては、最初の七神の中で未だに執政しているのは二名だけだ。「岩王帝君」とあの自由で快活な風神。<br>七神の中で二番目に古いのが自由で快活な風神、バルバトスだ。<br>2000年前、バルバトスが初めて璃月を訪れた時、「岩王帝君」は最初、この同僚は困っている、自分の助けが必要なのだと思った。<br>そのため、バルバトスが風から降りる前、岩の神はすでに出迎えの用意を済ませて、彼が口を開けば力を貸せるようにした。<br>しかし、風の神は彼に酒を渡した。<br>「これはモンドの酒だけど、君も飲んでみる？」<br>——酒を渡すために己の責務を放棄することは、岩の神には理解できないことだ。<br>しかしその後、風神は何度も訪れ、璃月港を巡り歩きながら、様々な質問を彼にぶつけた。この風神の好奇心は彼の手にある酒と同じで、終わりがないのだ。<br>その時から、あの時代の七神はよく璃月で集まるようになった。<br>今でも「岩王帝君」は、あの時の酒の味を覚えている。<br>世界は変わり続け、馴染みのあるものは徐々に消えていく。七神の世代交代も続き、酒の席にいた七人は二人になった。<br>最初にあった七神の「人類を導く」という責務も、新たに就任した神に重視されなくなりつつある。<br>3000年余りの時間は、丈夫な岩をも削る。<br>風も、彼のそばを訪れなくなった。<br>ある小雨の日、古の帝君は璃月港を歩き、商人が部下を褒める言葉をたまたま耳にした。<br>「君は君の責務を果たした。今はゆっくりと休むがいい」<br>……<br>賑やかな人の群れの中で「岩王帝君」はその足を止めた。<br>「俺の責務は…果たされたのだろうか？」<br>神はそう自分自身に問いかけた。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            },
-            {
-                "Title": "水産物",
-                "Content": "魔神戦争時、戦火がテイワットのあらゆるところに飛び火した。魔神たちの戦争に乗じて、無数の妖怪が自身の領地を拡張しようとしていた。<br>その中に、まだ七神になっていなかった「岩の魔神」を困らせていた魔物がいた。<br>これらの魔物は深海から来たもので、柔らかい皮と鱗、俊敏な手足を持ち、体の一部を切り落とされても生き延びることができる。さらにネバネバした液体を噴射することもできる…<br>以上の特性だけでも十分に気持ち悪いが、恐ろしいのはこれだけではない。<br>一番恐ろしいことは、ヤツらがとても小さく、しかも何処にでも存在することだ。<br>テーブルや椅子、ドアや窓、カーテンや服、さらに茶碗の中、書籍や筆立てからもヤツらの存在を発見できる。<br>手を伸ばすと、冷たくてネバネバとしたものに触れてしまう。そして、これらの魔物は手を登り、きらきらと光る痕跡を残す…<br>璃月の先民の願いに応え、モラクスはこの魔物の消滅を引き受けた。だが、人間社会に寄生する魔物を相手に、モラクスは過去のように戦場で無数の石槍を投げたり、大地もろとも砕け散らすようなマネはできない…<br>しかし、彼は後世に「契約の神」と呼ばれるモラクスだ。彼が約束した願いは必ず叶う。<br>責任感を感じた彼は、岩の檻を自由自在に操り、これらの魔物を無数の部屋から引きずり出した…<br>長い殲滅作戦が終わった時、モラクスは初めて「肩の荷が下りる」という言葉の意味を理解した。<br>面倒すぎた殲滅と水生魔物の異臭を放つ粘液は、彼の中に強い印象を残した。<br>人間の姿の化身である鍾離は、港都市に住んでいるが、うごめく水産物からは距離を置くようにしている。<br>だが、見た目から原材料が判断できない海鮮豆腐はまだ食べられるのだ。",
-                "Tips": [
-                    "好感度Lv.4後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "「ファデュイ」の「淑女」が彼の目の前に現れた。<br>事前に結んだ「契約」により、彼女は岩神モラクスの「神の心」を貰いに来たのだ。<br>旅人と二人の「ファトゥス」の目の前で、鍾離は自分と「氷の神」との契約を明らかにした。<br>彼曰く、これは最後の時に結んだ「全ての契約を終わらせる契約」だ。<br>しかし、今まで璃月港を守ってきた神の力までも失うのは、どう考えても、この取引における岩の神の代償は大きすぎた…<br>人間同士の契約においても「等価交換」が鉄則だ。<br>数千年に渡り、無数の「契約」を結んできた岩神が、今回のような重要な契約を結んだのは、きっと利があるからこその行動だろう。<br>岩の神は、自らの「神の心」を取引の天秤に掛けた。<br>氷の神は、一体どんなモノを天秤のもう片方に掛けて、均衡を保っているだろう。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            },
-            {
-                "Title": "神の心",
-                "Content": "「ファデュイ」の「淑女」が彼の目の前に現れた。<br>事前に結んだ「契約」により、彼女は岩神モラクスの「神の心」を貰いに来たのだ。<br>旅人と二人の「ファトゥス」の目の前で、鍾離は自分と「氷の神」との契約を明らかにした。<br>彼曰く、これは最後の時に結んだ「全ての契約を終わらせる契約」だ。<br>しかし、今まで璃月港を守ってきた神の力までも失うのは、どう考えても、この取引における岩の神の代償は大きすぎた…<br>人間同士の契約においても「等価交換」が鉄則だ。<br>数千年に渡り、無数の「契約」を結んできた岩神が、今回のような重要な契約を結んだのは、きっと利があるからこその行動だろう。<br>岩の神は、自らの「神の心」を取引の天秤に掛けた。<br>氷の神は、一体どんなモノを天秤のもう片方に掛けて、均衡を保っているだろう。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「迫る客星」をクリアする"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "新しい「契約」か？…分かった、休暇中だが、付き合ってもいいぞ。契約書はどの名にすればいい？名はたくさんあるのだが、今は…「鍾離」と名乗っている。お前はどうだ？旅人。お前はどの名で契約する？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 旅",
-                "Content": "旅はいつか終わりを迎える、慌てる必要はない。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 遊覧",
-                "Content": "次はどこに行くんだ？璃月の名所を巡りたいなら、いい案がいくつかあるぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 璃月",
-                "Content": "「流通」のために作られた船は港に止まる、だから璃月はあらゆる富が「沈着」する場所だ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 過去を懐かしむ",
-                "Content": "花を買い、酒を持ち、船の上から璃月の景色を堪能しようとしたが、共に過ごした旧友はもう居ない。<br>あの古き友との再会は、いつ叶うだろうか？",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "「琉璃袋」という植物は湿っぽい環境を好むため、雨上がりに摘むのがおすすめだ。見かけたら、適切な時に摘むといい。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "雪が止むまで場所を移動しよう。俺は問題ないが、お前が風邪を引くかもしれない。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "休暇に向いていない天気だ。芝居でも見に行くか。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "今日も好景気になることを願っている。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "元気になるもの？チ虎岩にあるいい店を知っているが…",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "もう雲殿の芝居に間に合わないが、夜の璃月はまだまだいいところがたくさんあるぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "市場が終わり、賑やかな港も眠りについた。お前も休むといい。",
-                "Tips": []
-            },
-            {
-                "Title": "鍾離自身について…",
-                "Content": "規則がなければ、円を成すことはできない。常人でも仙人でも、それぞれの役割を果たすことで、璃月の平和が保たれる。",
-                "Tips": [
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "黄金について…",
-                "Content": "黄金は璃月の富、璃月の心臓を動かす血だ。お前に黄金のように輝く心があるかどうか、見極めさせてもらうぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "契約について…",
-                "Content": "俺達には「契約」がある——だから契約内のことは、何でも相談していいぞ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "公平について…",
-                "Content": "「契約」外のことでも俺に相談していいぞ。この土地で長く生きてきたから、大体のことは知っている。とはいえ、お前にやってもらいたいこともある。そうしないと「公平」じゃないからな。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "困惑について…",
-                "Content": "「契約」は「友情」の深さを測ることができない。では、何を使えば俺たちの友情の重さを測ることができるのだろう？「友」よ、お前は答えを知っているか？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "「神の目」…それも一つの「契約」だ。あらゆる力を知るには代価が必要だ。千の権力には千の責任が伴う。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "「取引」の決まりは「契約」、その規準は「公平」。それは「契約」を作って、守る者が忘れてはならないことだ。公平が失われたら、契約は嘘の証拠となる。",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "「絶雲の間」に行く機会があったら、「清心」を一束取ってきてくれ。一束でいいんだ。旅費は…ああっ、忘れるところだった。「契約」の有効期間中の旅費はお前が持ってくれ。では、頼んだぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "魈について…",
-                "Content": "帰離原の少年仙人と言ったか？…あぁ、彼は今日に至ってもその責務を果たしている…この「連理鎮心散」を、俺の代わりに渡してきてくれないか。そうだ、パイモンが食わないように注意するんだ。この薬は…常人が耐えられるものではない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "ウェンティについて…",
-                "Content": "っ…。あの詩人が来ただろう、あの風流の分からない呑兵衛詩人が！お前…むっ、ヤツに変な飲み物を飲まされて、うっとりしているのか…少し待て、眠気覚ましの茶を淹れよう。6時間あればできるんだ、少し待ってくれ…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "凝光について…",
-                "Content": "多忙を極めていても、彼女は奮迅の心を持っている。あの頃、彼女が裸足で瑶光の浜から南埠頭まで歩きながら商いをしていた姿を思い出す。時間は人にとって残酷なものだな…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "胡桃について…",
-                "Content": "今の堂主？コホン、あの子は苦手だ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "タルタリヤについて · 落ち着き",
-                "Content": "あのスネージナヤの武人はまだ璃月にいるのか？ハハッ、構わない、彼がお前にちょっかいをかけてきたら、その時は俺を呼ぶといい。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "タルタリヤについて · お酒を飲む時",
-                "Content": "近頃、「公子」のファデュイでの評価がまた下がったらしい。しかし、悪評を一掃するためであれば、彼は積極的に動くだろう。ふむ…そう考えると、今度彼との宴席でまた面白い話が聞けそうだ。旅人、お前も一緒に来るか？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "甘雨について…",
-                "Content": "璃月の繁栄は「岩王帝君」のお告げのおかげだけではなく、「契約」に応えた無数の岩神の民のおかげだ。その中で、最も長く職務についたのが甘雨だ。彼女の過去に関しては…ハハッ、彼女の気を悪くしたくないからな、彼女本人に聞いてくれ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "刻晴について…",
-                "Content": "彼女は当代七星の中で最も神を敬わない人だが、俺は結構気に入っている。「自分が正しいと思うなら、声を大きく、動揺せずに行動する」——こういう人間が璃月に現れたから、俺は引退を考えたんだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "煙緋について…",
-                "Content": "彼女は俺と「契約」をしていないが、自らの方法で璃月の規律を守り、偏った思想を正している…いつの日か、彼女の父親が戻ってきて、彼女の成長を目にしたら、ほっとするだろう。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A New Star Approaches\""
-                ]
-            },
-            {
-                "Title": "バアルについて…",
-                "Content": "すべての意志は時によって磨かれる。彼女は信念のためならば、自らのすべてを捧げることさえ厭わない。だからこそ、ここまで歩んでこられたのかもしれない…機会があれば、俺も彼女がすべてを費やした「永遠」を見てみたいものだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ブエルについて…",
-                "Content": "知恵の神ブエル、スメール全体を統治しているだけでなく、世界樹を守る責務も担っている。卓越した英知がなければ、それらを司るのは難しいだろう。世界樹を救ったことについては、テイワットにおけるすべての生き物が彼女に礼を言うべきだ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
-                ]
-            },
-            {
-                "Title": "フリーナについて…",
-                "Content": "国を救う契約を「自己」と締結し、それを五百年に渡り厳守することで天理を欺いた…「正義」によってなされるすべてを、俺は尊重する。たとえ神性の部分がすでに消え去り、神座さえなくなったとしても、フォンテーヌすべての歴史において、フリーナは正義の神として認められるに値する存在だ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Masquerade of the Guilty\""
-                ]
-            },
-            {
-                "Title": "閑雲について…",
-                "Content": "「閑雲」についての逸話なら、何人もの商人から聞いたことがある。一見驕傲で無口に見えるが、ひとたび話せば、その真っ直ぐな性格と方正さから、友好を結びよき友として交流するに値する人物であることに気がつくのだそうだ。それを聞いて、俺も実に喜ばしく思った。ところで、彼女に対する評価のうちの一つ、「気前がよい」という言葉については…ふむ、俺もよく言われるのだが…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"A Thousand Moonlit Miles\""
-                ]
-            },
-            {
-                "Title": "鍾離を知る · 1",
-                "Content": "どうした？せっかくの休暇なのに休まずに俺のところに来るとは。俺の話が聞きたいのか？",
-                "Tips": []
-            },
-            {
-                "Title": "鍾離を知る · 2",
-                "Content": "「黒岩場」の起源を聞いたことがあるか？<br>昔、人々は天衡山の鉱脈を採掘しながら、中で工場施設を作っていて、そしてそれが東大陸最大の工場になった。中の道路は四方八方に通じている、大地の深部にある古い遺跡に通じるものもあったが、その全てを記憶している人は今はもういないだろう。",
+                "Title": "Character Story 2",
+                "Content": "When making a purchase, look to haggle.<br>This is a common understanding among the people of Liyue. No matter what high heavens the store owner praises their product to, no matter its ancient history or classical value, prices are always flexible. Half the stated cost is a good place to start.<br>But when Zhongli pays up (or rather, calls for someone else to pay up on his behalf), he never looks at the price tag. As long as it catches his eye, Zhongli will pay as much as the owner asks. Indeed, he will even buy it at a premium sometimes.<br>But for some reason, Zhongli always forgets to bring money.<br>For small purchases, he has friends to help him out, and large bills he somehow finds ways to have written off.<br>To those merchants who secretly pride themselves on their powers of flattery, Zhongli is a man of strange proclivities: in truth, he knows a great deal about the value of money and finance, and he also understands the suffering of the people. However, he seems to not understand that poverty is part of the human condition.<br>Or perhaps it might be said that he cannot imagine himself being poor.<br>How has such a person not died of hunger yet?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "鍾離を知る · 3",
-                "Content": "「海灯祭」の起源を聞いたことがあるか？<br>昔、璃月は戦をしていてな、戦地へと赴いた人たちが故郷に帰る方向と自分の初心を見失わないよう、人々が夜に提燈を飛ばしたんだ。今はもうそんなこと誰も覚えていないだろうがな。",
+                "Title": "Character Story 3",
+                "Content": "There is no way Zhongli can starve.<br>Such concerns as profit and loss are beneath his notice. The Seven Nations and the world itself are where his efforts are directed.<br>As for wealth... He is wealth itself.<br>He is Morax, the overlord Rex Lapis who rules Liyue, and the Geo Archon of the Seven Archons. The very money that circulates throughout Teyvat, Mora, is named after him.<br>When night falls and bustling Liyue begins to slumber, he will sometimes stand atop the towering mountains and gaze upon this city, which he made with his own hands.<br>To the people of Liyue, Rex Lapis has many divine titles.<br>When he laid down Liyue's laws by his divine might, he was the God of Contracts. When he minted the first Mora and made Liyue strong by dint of commerce, the merchants revered him as the God of Commerce.<br>He has lived through countless years and is the eldest of the Seven, and so historians call him the God of History.<br>Thousands of years ago, the forebears of the citizens of Liyue Harbor struck stones together to start fires and used piled stones to create stoves. These blessings derived from the Geo element led the Geo Archon to gain the title of God of the Stove.<br>People from other lands tend to call him Morax, though the people of Liyue prefer to use the term Rex Lapis.<br>But in the hearts of lovers of opera and children, Morax's on-stage aspect, the all-conquering defender of Liyue — the Warrior God — is the most fascinating.<br>The delicacies that Rex Lapis discovered while lost in the streets, the plaques inscribed with his handwriting, a famous opera that he once starred in, playing the part of a warrior... Many stories and tales of Liyue are, when studied closely, stories of people visited by their deity at some point — and the citizens of Liyue are most proud indeed of that history.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "鍾離を知る · 4",
-                "Content": "「契約の神」について聞いたことがあるか？<br>彼は記憶力がとてもいいんだ。宿敵の名前を、璃月船舶局が設立してから船が出港した全ての日を、彼が忘れたことは一度もない。それほどの記憶力があるからこそ、あらゆる「契約」を覚えられる。<br>しかし、記憶力がいいということはたまに不快になるきっかけにもなる。",
+                "Title": "Character Story 4",
+                "Content": "As the founder of Liyue Harbor, \"contracts\" are the most important thing to Morax.<br>From simple monetary exchange and agreements between merchants to the ancient laws that Morax himself laid down, there is no part of city life untouched by \"contracts.\"<br>To merchants, \"contracts\" are the most important standard to which they hold themselves: deadlines, invoices, shipping destinations... Only a refined and strict order can sustain vibrant commerce, which is itself the lifeblood of Liyue Harbor.<br>Thus the Qixing punish violators of such laws unceasingly, not only to uphold the divine rulings of Morax but also to allow Liyue to maintain its vitality.<br>Through the millennia, every generation of the Liyue Qixing commits to interpreting the law, including subtle amendments to plug loopholes found in the law. Any loopholes that remain undiscovered are seen by the merchants as \"permissible if unaddressed,\" and they make killings off such holes until they are discovered and patched up by the Liyue Qixing.<br>Amid this game of cat-and-mouse, the book that collates such amendments has reached a whopping 279 pages thick.<br>The person currently responsible for maintaining this book, the Tianquan Ningguang, is secretly (and humorously) referred to as the \"Tailor of Liyue,\" in honor of her speed in patching these laws up, and for her sharpness of eye.<br>But no matter how complicated or tangled mortal laws become, one of these stands above all others in the eyes of Rex Lapis.<br>\"The one who reneges on their words shall suffer the Wrath of the Rock.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "鍾離を知る · 5",
-                "Content": "長く生きすぎた人は記憶の中でのみ、昔の戦友や過去の景色を訪ねられる。<br>それでも、お前との出会いを後悔していない、「友」よ。たとえいつかお前と別れる日が来るとしても、お前は俺の記憶の中で輝き続ける。",
+                "Title": "Character Story 5",
+                "Content": "Rex Lapis, most ancient of The Seven, has lived far too long.<br>Rex Lapis still remembers that moment when the final archon took their divine seat, thus ending the Archon War and the era of warring gods. The Seven were a diverse lot and dispersed far and wide, but they all shouldered the burden of guiding humanity.<br>As time passed, many of The Seven's titles changed hands, and only two remain of the first Seven: Rex Lapis and the Anemo Archon.<br>The carefree Barbatos, the Anemo Archon, is the second eldest of The Seven.<br>When Barbatos first came to Liyue, Rex Lapis believed his fellow archon to have encountered some terrible crisis in pursuit of their duties, thus requiring his aid.<br>So when Barbatos descended in a gust of wind, the Geo Archon had already prepared himself to receive this neighboring deity and lend what help he may.<br>But as he looked, the Anemo Archon tossed a wine bottle at him.<br>\"Here's some wine from Mondstadt. Care for a taste?\"<br>To forsake one's duty to deliver a single bottle of wine — what a preposterous notion!<br>Yet the Anemo Archon kept coming to visit, to explore Liyue Harbor, all sorts of strange questions on his lips. The Anemo Archon's questions knew as little limits as the wine in his hands.<br>From then on, the first Seven would often gather in Liyue.<br>Rex Lapis still remembers how those wines tasted.<br>The world has changed much since then, and all that was once familiar has faded into memory.<br>The seven seats changed and again were changed, till five of the seven at the table were all departed.<br>Nor would the duty of guiding humanity be honored by the new archons.<br>Even the hardest rocks may be worn down after three thousand years.<br>Nor would the wind ever return again.<br>One drizzly day, the ancient ruler was strolling about Liyue Harbor, and overheard a merchant telling one of his workers,<br>\"You've finished your duties, go ahead and call it a day.\"<br>Long did he stand amidst the milling crowd.<br>\"Have I... already finished my duties?\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "鍾離の趣味…",
-                "Content": "時間がある時、城内を散歩すると気分が落ち着くな。うん…こんな気持ちはいつからだろうな…？",
+                "Title": "Character Story 5",
+                "Content": "Rex Lapis, most ancient of The Seven, has lived far too long.<br>Rex Lapis still remembers that moment when the final archon took their divine seat, thus ending the Archon War and the era of warring gods. The Seven were a diverse lot and dispersed far and wide, but they all shouldered the burden of guiding humanity.<br>As time passed, many of The Seven's titles changed hands, and only two of the first Seven remain in positions of rulership: Rex Lapis and the Anemo Archon.<br>The carefree Barbatos, the Anemo Archon, is the second eldest of The Seven.<br>When Barbatos first came to Liyue, Rex Lapis believed his fellow archon to have encountered some terrible crisis in pursuit of their duties, thus requiring his aid.<br>So when Barbatos descended in a gust of wind, the Geo Archon had already prepared himself to receive this neighboring deity and lend what help he may.<br>But as he looked, the Anemo Archon tossed a wine bottle at him.<br>\"Here's some wine from Mondstadt. Care for a taste?\"<br>To forsake one's duty to deliver a single bottle of wine — what a preposterous notion!<br>Yet the Anemo Archon kept coming to visit, to explore Liyue Harbor, all sorts of strange questions on his lips. The Anemo Archon's questions knew as little limits as the wine in his hands.<br>From then on, the first Seven would often gather in Liyue.<br>Rex Lapis still remembers how those wines tasted.<br>The world has changed much since then, and all that was once familiar has faded into memory.<br>The seven seats changed and again were changed, till five of the seven at the table were all departed.<br>Nor would the duty of guiding humanity be honored by the new archons.<br>Even the hardest rocks may be worn down after three thousand years.<br>Nor would the wind ever return again.<br>One drizzly day, the ancient ruler was strolling about Liyue Harbor, and overheard a merchant telling one of his workers,<br>\"You've finished your duties, go ahead and call it a day.\"<br>Long did he stand amidst the milling crowd.<br>\"Have I... already finished my duties?\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "That Which Rises From the Sea",
+                "Content": "During the Archon Wars, every corner of Teyvat was consumed in the fires of conflict. Not only did gods fight amongst themselves, but countless wicked things also sought to expand their domains.<br>One such type of creature caused no end of woe for the Geo Archon, long before he took that title along with his place among The Seven.<br>These foul creatures, straight from the murky depths of the ocean abyss, had a squishy exterior, and possessed agile tentacles that would live on even after being cut off, even secreting some thick and revolting fluid in the process.<br>This alone would have been enough to make them the most monstrous of all creatures, and still it was not the pinnacle of their monstrosity.<br>What made them so truly terrible was their small size, which gave them the ability to duck into unimaginably small nooks and crannies.<br>No space was too narrow for them, neither the wooden boards of tables and chairs, nor the seams of windows and doors and curtain folds, nor even books and brushes.<br>Many a poor soul had, on at least one occasion, unwittingly outstretched their hand, only to quickly retract it in horror with a blood-curdling scream at the sensation of something cold, clammy and damp, while one or more of these despicable creatures came crawling up their arm, leaving a shiny trail behind them...<br>At the behest of the people of Liyue, Morax agreed to wipe these creatures out. But these parasites upon civilization could not be destroyed like enemies on a battlefield, by simply summoning a storm of stone spears that would shatter the earth and churn the soil...<br>Still, he was the God of Contracts. His word had to be his bond.<br>So, he went through the town from house to house with prisons of stone, seizing these creatures one by one and locking them away for good...<br>This long campaign of pest extermination taught Morax the true meaning of \"a burden lifted.\"<br>The grueling campaign itself, and the terrible smell of those ocean creatures' secretions, left a lasting impression on the deity.<br>Today, even when he goes out incognito as the mortal man, Zhongli, Morax gives those living, squirming seafood products a wide berth.<br>...Well, except for dishes where said seafood products have been sliced and diced into oblivion, such as seafood tofu. He'll quite happily eat those.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Once the Rite of Parting, of which Zhongli was both director and star, was over, the Fatui Harbinger named Signora appeared before him.<br>By prior contract, she was here to claim the Geo Archon Morax's Gnosis.<br>Before the Traveler and the two Fatui Harbingers, Zhongli related the truth that he had established a contract with the Cryo Archon.<br>In his own words, this was his final \"Contract to End All Contracts.\"<br>Yet no matter how one looks at it, the loss of his divine ability to defend Liyue was too great a price to pay.<br>Even amongst mortals, the basis of a contract is \"equivalent exchange.\"<br>And for the God of Contracts, who must have established countless such agreements in his long years of existence, such an important contract must have come with its benefits.<br>Now, the Geo Archon has given away his Gnosis as his part of the deal.<br>What, then, must the Cryo Archon have wagered to balance the scales?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Gnosis",
+                "Content": "Once the Rite of Parting, of which Zhongli was both director and star, was over, the Fatui Harbinger named Signora appeared before him.<br>By prior contract, she was here to claim the Geo Archon Morax's Gnosis.<br>Before the Traveler and the two Fatui Harbingers, Zhongli related the truth that he had established a contract with the Cryo Archon.<br>In his own words, this was his final \"contract to end all contracts.\"<br>Yet no matter how one looks at it, the loss of his divine ability to defend Liyue was too great a price to pay.<br>Even amongst mortals, the basis of a contract is \"equivalent exchange.\"<br>And for the God of Contracts, who must have established countless such agreements in their long years of existence, such an important contract must have come with its benefits.<br>Now, the Geo Archon has given away his Gnosis as his part of the deal.<br>What, then, must the Cryo Archon have wagered to balance the scales?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "A new contract? Okay. I'm still on leave, but I can accompany you for a while. What name should I use on the contract? I have a great many names, though when on leave I tend to go by Zhongli. And you, Traveler? What name will you be signing on this contract?",
                 "Tips": []
             },
             {
-                "Title": "鍾離の悩み…",
-                "Content": "人々に「契約」を守らせ、ルールに従って行動してもらうのは、「公平」を守ってほしいからだ。しかし、そのことに気付かない人はどうしてもいる。",
+                "Title": "Chat: Journeys",
+                "Content": "Every journey has its final day. Don't rush.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Tours",
+                "Content": "Where do you want to go next? If you'd like to see Liyue's tourist spots, I have a few references.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Liyue",
+                "Content": "Boats are made for transferring commodities back and forth, and those that come across Liyue tend to stay a while, so it is where many things come to settle.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Reminiscing",
+                "Content": "Osmanthus wine tastes the same as I remember... But where are those who share the memory?",
+                "Tips": []
+            },
+            {
+                "Title": "After the Rain",
+                "Content": "Violetgrass is a plant that enjoys a moist environment and is best picked after it rains. If you should choose to pick any, be sure to store them appropriately.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "We should look for a place to take shelter. I'll be fine, but we don't want you catching a cold.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "This weather is no good for being on vacation. We should go and take in an opera.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "I hope today too shall be prosperous.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Want a quick meal to pick us back up? I know a good place in Chihu Rock.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "By this time of night, we will have already missed Ms. Yun's play, but Liyue is full of interesting places to explore, even at night.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "The market is closed and the port has settled. Go get some rest.",
+                "Tips": []
+            },
+            {
+                "Title": "About Zhongli",
+                "Content": "Nothing can be accomplished without rules or standards. No matter if it is mortals or adepti, everyone has their place. This rule is what keeps Liyue in peace.",
                 "Tips": [
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "遠い昔に友と共に飲んだ酒だ。気候が変わったせいか、過去の味はもう再現できそうにない。",
+                "Title": "About Us: Gold",
+                "Content": "Gold is Liyue's treasure. It is the blood that runs through her heart. As for whether your own heart shines like gold — we will have to wait and see.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "海産物は嫌いだ。見るだけで、ああいう…何というか、つるつると滑るような感覚と洗っても消えない生臭さを思い出す。原因は…<br>はぁ、話すと長くなる。記憶力が良すぎるからということにしてくれ。",
+                "Title": "About Us: Contracts",
+                "Content": "You and I have a contract, so feel free to discuss anything at all within the scope of said contract.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About Us: Fairness",
+                "Content": "We can discuss matters that fall outside of our contract, too. After all, I have been on this land for a time, and have come to know a thing or two. Of course, I do hope you can do some things for me as well. That would only be fair.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Us: Confusion",
+                "Content": "Contracts cannot be used to define friendship, nor measure sentiment. So just what can we use to measure the weight of our emotions? Do you know the answer, friend?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Visions... are also a type of contract. You should know that all power comes at a price. For every bit of power you gain, so too do you gain more responsibility.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Trade relies on both contracts and fairness. There is one thing you must never forget when making and abiding by a contract: if fairness is lost, then the contract shall become proof of one's deception.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "本格的な調理法で、素材にまでこだわっている。大したものだ。",
+                "Title": "Interesting Things",
+                "Content": "If you're heading to Jueyun Karst, please bring me back a bunch of Qingxin. Just one bunch is enough. Travel expenses...? Ah, I almost forgot. During the effective period of our contract, travel expenses are to be paid for by yourself. Sorry to bother you.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "料理とは、実に趣のあるもの。それはお前にとっても同じことだろう。",
+                "Title": "About Xiao",
+                "Content": "You speak of the young adeptus of Guili Plains... *sigh* Still fulfilling his duty to this very day. Please, give this Remedium Tertiorum to him on my behalf. Oh, yes... be sure not to let Paimon eat them. Nothing of this world can withstand the power of this medicine.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Venti",
+                "Content": "*sniff* Tsk... It reeks of wine. That bard has just been through here, hasn't he? That drunkard is a disgrace to the arts. Oh... Has he tricked you into getting drunk? You're slurring a little. Wait a moment, I'll brew a pot of sobering tea. It'll be ready in only six hours, so just wait a moment.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Ningguang",
+                "Content": "Despite the multitude of affairs that she deals with in a day, Ningguang always continues to press on. A rare gem indeed. I'm reminded of the time that she used to walk barefoot from Yaoguang Shoal to the south wharf, trying to sell her wares as she went. Time is cruel to humans.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Hu Tao",
+                "Content": "The current overseer of the funeral parlor? Ahem. I cannot deal with that child.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Tartaglia: Composed",
+                "Content": "That rascal from Snezhnaya has yet to depart from Liyue? Heh, no matter. Just let me know if he gives you any trouble. I shall deal with the matter swiftly.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Tartaglia: Drinks",
+                "Content": "It's said that Childe and his reputation have yet again stirred up waves among the inner ranks of the Fatui. Knowing his type, he will be sure to swiftly depose anyone who dares to challenge his actions. Hmm... Come to think of it, there will be a lot of interesting news to be heard the next time we gather for drinks. Care to join me when the time comes, Traveler?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Ganyu",
+                "Content": "Liyue's prosperity has not merely been built on Rex Lapis' oracles or wisdom. It is also thanks to the countless servants of the Geo Archon who have honored their end of the contract. Of them, Ganyu is the one who has served for the longest time. If you want to know about her past... You should ask her about it. I fear my wording would not be delicate enough to receive her approval.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Keqing",
+                "Content": "She is the most impious of the Qixing — but I actually find the conviction of such people quite endearing. The only reason I was able to consider taking a step back from such overarching management of Liyue was because there are people like her. People who speak up when they believe themselves to be right, and then go and do something decisive about it.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Yanfei",
+                "Content": "Despite never having signed a contract with me, she upholds order within many strata of Liyue society in her own way, dispelling misconceptions and correcting biases... Should her father one day return from his travels, I imagine that he would be even more delighted than I.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "About Baal",
+                "Content": "Time tempers all volition. Yet she would give up everyone for her beliefs. Perhaps it is for this very reason that she has come to where she stands today... Should the chance come by me, I too would like to learn of the Eternity for which she so earnestly endeavors.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Buer",
+                "Content": "As well as ruling over all of Sumeru, the God of Wisdom, Buer, has a duty to guard Irminsul. Only one who possesses great wisdom could hope to shoulder these responsibilities. All life in Teyvat owes her gratitude for saving Irminsul.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                ]
+            },
+            {
+                "Title": "About Furina",
+                "Content": "She made a contract with her own self to save the nation, strictly adhered to it for over five centuries without once wavering, and even fooled the Heavenly Principles in the end... I have great respect for approaches to justice that place exacting demands not only on others, but also on the self. Though her divinity has vanished and the throne of the Archon is no more, Furina will go down in Fontaine's history as a God of Justice worthy of recognition.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"Masquerade of the Guilty\""
+                ]
+            },
+            {
+                "Title": "About Xianyun",
+                "Content": "I hear many merchants of Liyue tell tales of a Ms. Xianyun. By most accounts, she appears proud and taciturn upon first glance, yet in conversation, people find her to be forthright and fair-minded, and they are pleased to make her acquaintance. I am glad to hear this. But... I have also heard a great many accounts lauding her readiness to part with large sums of Mora...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4",
+                    "Complete \"A Thousand Moonlit Miles\""
+                ]
+            },
+            {
+                "Title": "More About Zhongli: I",
+                "Content": "Why is it that once you finally get a break, rather than taking a rest, you instead come to me? Is it that you want to hear one of my stories?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "時間があれば、どこかの庭園でお前に物語を聞かせてやろう。",
+                "Title": "More About Zhongli: II",
+                "Content": "Have you heard of the origin of the Blackcliff Forge? In the past, they would mine the ore veins of Mt. Tianheng, and then replace the cavities with factory equipment. Tunnels run in all directions throughout the mountain — some even run to the ruins deep within the earth. I doubt there is a person today who could map out all the tunnels.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Zhongli: III",
+                "Content": "Have you heard of the origins of the Lantern Rite? In a war, long ago, the people of Liyue would release lanterns to remind their soldiers of the way home, and to never lose sight of themselves. Though in this day and age, I doubt there are any that remember.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Zhongli: IV",
+                "Content": "The God of Contracts. Have you heard of him? He has an impressive memory. He remembers the name of every person he comes across, and the date that every ship built in Liyue sets sail. After all, only in being able to do so can he memorize all of the contracts he holds. With that said, not every memory is a happy one...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "More About Zhongli: V",
+                "Content": "For those that live too long, the friends of days gone by and scenes from their adventures live on in their memories. As such, I have no regrets in meeting you, friend. Should the day ever come that we are not together, you will continue to shine like gold in my memories.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Zhongli's Hobbies",
+                "Content": "I enjoy partaking in walks through the city — when time permits. I find it very calming. Yes... Just when did this feeling begin...?",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう。これはお前が生まれた日に咲いた「琉璃百合」のドライフラワーだ。<br>昔の璃月の人々は、大地の美しい記憶と祈りのためにこの花が咲くと言っていた。きっと、お前の誕生もそうだと俺は信じている。",
+                "Title": "Zhongli's Troubles",
+                "Content": "To get people to abide by a contract and act in accordance with the guidelines set out within is simply to ask them to respect the concept of fairness. It is not a large request. How are there those who still do not understand such simplicity?",
+                "Tips": [
+                    "Complete \"A New Star Approaches\""
+                ]
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "There was once a drink I used to enjoy with friends — long ago... Is it because the climate has changed? A shame I will never be able to relish in its smooth flavor again.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "力が戻ってきたようだ。多くはないが、役に立つ。",
+                "Title": "Least Favorite Food",
+                "Content": "I don't like seafood. Just seeing it reminds me of that... slimy texture, and that scent that just won't wash off. As for why I hate it... *sigh* It's a long story, so let's just say my memory is a little too good.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "The finest ingredients cooked with true expertise. This is no small feat.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "The art of gastronomy is a fascinating one. That it appeals to you comes as no surprise.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Since you seem to have some time on your hands, why don't we find a quiet place and I'll share one of my stories with you.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy birthday. This is a dried Glaze Lily that came into bloom on the day of your birth. Long ago, the people of Liyue would say that this flower blooms bearing the weight of the beautiful memories and prayers of the land. I believe this to have applied on the day you were born as well.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "It seems my strength is returning. Not a lot, but enough.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "力が増した分、体への負担も増えた…大丈夫だ、俺の体は普通の人とは違う、心配いらない。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "My power is growing, and so with it grows the burden on my body... I'm okay. My structure is not the same as that of normal people. Please, do not worry yourself.",
                 "Tips": [
                     "Unlocks at ascension phase 2",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "なるほど、「神の目」を使って元素の力を操ることは常人にとって単なる偉業ではないんだな。ふん…あの時の彼らは、こんな覚悟を持って俺の傍にいたのか…",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "I see. Using a Vision harnesses elements. As far as the common folk are concerned, this is no small feat. So... back then... they were aware of this as they stood beside me...",
                 "Tips": [
                     "Unlocks at ascension phase 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "「神の心」を手放した後、こんな景色が見れると思っていなかった——「友」よ、感謝するぞ…そうだ、ここに新しい「契約」があるが、一緒に確認しないか？",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "After letting go of my Gnosis, I never expected to see a day like this again. Thank you, friend. Ah, yes, I have a new contract here. Care to take a look at it together?",
                 "Tips": [
                     "Unlocks at ascension phase 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "壁立千仞。",
+                "Title": "Elemental Skill: I",
+                "Content": "Rise!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "震天動地。",
+                "Title": "Elemental Skill: II",
+                "Content": "Quake!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "揺らぐことなし。",
+                "Title": "Elemental Skill: III",
+                "Content": "Crumble!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "岩山破蓄。",
+                "Title": "Elemental Skill: IV",
+                "Content": "Gather.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 5",
-                "Content": "堅如磐石。",
+                "Title": "Elemental Skill: V",
+                "Content": "Stabilize.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 6",
-                "Content": "難攻不落。",
+                "Title": "Elemental Skill: VI",
+                "Content": "Solidify.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "天理長駆。",
+                "Title": "Elemental Burst: I",
+                "Content": "Order guide you.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "天道、ここにあり。",
+                "Title": "Elemental Burst: II",
+                "Content": "This is order.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "天動万象。",
+                "Title": "Elemental Burst: III",
+                "Content": "I will have order!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "いにしえの宝物、実に貴重だ…",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "One man's stone is another man's gem...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "偶然の出会いには、おもむきがある。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Unsolicited... and all the more valuable for it.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "来た甲斐があった。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Certainly worth the extra mile.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "その実力、認めてやらなくもない。",
+                "Title": "Low HP: I",
+                "Content": "I see your power.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "ははっ、面白い。",
+                "Title": "Low HP: II",
+                "Content": "Ha, this is getting interesting.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "危機に陥った時の対応は得意ではない。",
+                "Title": "Low HP: III",
+                "Content": "Emergency countermeasures aren't my thing.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "迂闊に攻めるな。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Don't try to rush your enemy.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "下がれ、ここは俺に任せるんだ。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Take a rest. Leave it to me.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "ああ、少し疲れた…",
+                "Title": "Fallen: I",
+                "Content": "Ugh... I'm feeling a little... off...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "見苦しいところを見せたな。",
+                "Title": "Fallen: II",
+                "Content": "You shouldn't see me like this...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "磐石も…いつか土に還る…",
+                "Title": "Fallen: III",
+                "Content": "Even bedrock can be turned to dust...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "油断したか。",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Careless...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "恐るるに足らず。",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Nothing to fear.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "いいだろう。",
+                "Title": "Joining Party: I",
+                "Content": "Sure.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "気晴らしになるな。",
+                "Title": "Joining Party: II",
+                "Content": "A walk would be nice.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "何をすればいい…",
+                "Title": "Joining Party: III",
+                "Content": "What shall we do?",
                 "Tips": []
             }
         ]
@@ -534,8 +534,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "俗世の知見",
-                "Desc": "鍾離の衣装。「往生堂」の客卿、鍾離先生が近頃お気に入りとしている日常的な装い。",
+                "Name": "Hermit of Mortal Life",
+                "Desc": "Zhongli's outfit. This is the leisurewear of choice for Zhongli, the Wangsheng Funeral Parlor's consultant.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -543,9 +543,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108173,
             "JD": 108154,
-            "Name": "<b>とろ火で煮込んだ腌篤鮮</b>",
-            "Eff": "選択したキャラのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。",
-            "Desc": "鍾離のオリジナル料理。ハムは月海亭の基準を満たした部位を使用し、肉は清泉町でその日捕れたばら肉、タケノコは軽策荘で取れたもの。それらを弱火でじっくり煮込んだ…「こだわり」の美味。味の分かる人としか分かち合わない。",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Zhongli's specialty. The ham is a butt end selected according to Yuehai Pavilion's gourmet standards. The fresh meat is pork belly, freshly hunted in Springvale, while the bamboo shoots are the densest you'll find in Qingce Village. It is then heated, slowly, gently, and with the utmost care and technique... Such a \"particular\" taste may only be shared with those who know how to appreciate it.",
             "Recipe": {
                 "100061": 2,
                 "110005": 2,
@@ -553,8 +553,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>鍾離·天星</b>",
-            "Desc": "名刺の飾り紋。<br>天から岩星が落ち、命に影が差す。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Stars fall, light dims.",
             "Pic": "UI_NameCardPic_Zhongli_P"
         }
     }

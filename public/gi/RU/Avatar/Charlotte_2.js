@@ -4,445 +4,445 @@ var _AvatarFetterConfig_ = {
     "88": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "В Кур-де-Фонтейне всё время что-то происходит. Например, в порту Ромарин вдруг объявится множество чужеземных кораблей, какой-то торговец в Пуассоне примется приобретать рыбу большими партиями и в один месяц скупит тройную норму, а по всему городу разлетятся бесчисленные листовки, рекламирующее некое местечко с самой вкусной рыбой... Для обычных журналистов и простых людей все эти события никак не связаны между собой, похожи на время от времени вздымающиеся на поверхности моря волны и так же мало достойны внимания. Кто-то из репортёров, впрочем, гоняется за подобными «волнами» и кое-как описывает раз за разом их форму, направление и скорость, создавая скучные поверхностные истории. Но для Шарлотты волны - это лишь внешние признаки. Ей куда интереснее, что именно подняло эти волны - вот какие истории она ищет. Может, над морем бушевала буря? Может, что-то случилось в Талатской подводной долине? А может, донеслись толчки из Элтонской впадины? Подобные «новости с глубоким погружением» и ищет Шарлотта. Репортёр, по её мнению, должен быть ловким исследователем, а не неуклюжим секретарём действительности. Таковы «рабочие правила» Шарлотты. А вот то, что её не уносит течением и не засасывает в бездну при подобных глубоких погружениях - это уже заслуга Евфрасии и разбирающихся в деле друзей-сограждан!",
+                "Title": "Character Details",
+                "Content": "In the Court of Fontaine, a new \"story\" is born every minute.<br>For example, Romaritime Harbor might suddenly swell with new ships, crewed by sailors of obviously non-Fontainian origin. Some fishmonger in Poisson might suddenly buy three months' worth of fish in a single month, or countless flyers boasting of a certain place where especially delicious fish can be found might suddenly appear in the Court...<br>In the eyes of a mediocre reporter or ordinary city folk, these are \"independent\" tales, just like there will always be waves rippling across the sea's surface — such ordinary events are barely worth paying attention to at all.<br>Clumsier journalists might even chase these waves, and dispiritedly end up merely following the wave's patterns, constantly pumping out \"surface-level stories\" of little interest.<br>But in Charlotte's eyes, these waves are but the superficial representation of other forces. What is causing them to crest and break? That is the story she seeks.<br>Perhaps it is the wild winds wailing over the surface, or perhaps they are due to the Thalatta Submarine Canyon's complex seabed topography. Of course, you can't rule out the possibility of tremors from the Elton Trench either...<br>These stories are the \"deep dives\" Charlotte desires.<br>A reporter should be an agile \"seeker\" — not a mere gauche \"recorder.\"<br>This, then, is Charlotte's \"work doctrine.\"<br>As to how she avoids being swept up in her \"deep dives\"... well, that's up to Euphrasie and her fellow citizens!",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Окружающая действительность с детства пробуждала в Шарлотте любопытство. Яркие лепестки первой радужной розы, распустившейся весной во дворе. Дети, с радостью шлёпающие по лужам на усыпанных ветками улицах после бури, и со смехом наблюдающие за ними родные. Красота одинокой ракушки на берегу и наблюдающий из-под неё за миром крошечный краб. Нежный и глубокий цвет сливочного масла в пухленевых профитролях, съеденных вместе с семьёй в её день рождения... Для большинства людей цветок - это всего лишь цветок, ракушка - это всего лишь ракушка, а сладкий профитроль всего лишь сладкий профитроль, так уж устроен мир. Но для Шарлотты такие укрывшиеся от общего внимания детали всегда были ключом к пониманию мира. Отец Шарлотты, опытный журналист, занимающийся поведением диких животных в естественной среде, заметил интерес и талант дочери к «наблюдению». Поэтому на десятый день рождения он подарил ей сделанную на заказ фотокамеру идеально подходящего размера с удобным расположением кнопок. «Не всем людям нравится наблюдать за миром вокруг, примечая малейшие детали, Шарлотта, это твой особый дар», - сказал её отец, «певец дикой природы» господин Галанопуло. С тех пор репортёра-отца всегда сопровождала маленькая помощница. Команду из отца и дочери можно было встретить среди городских улиц и на природе, и две камеры наперебой отщёлкивали завораживающе прекрасные снимки. Добрая, но строгая госпожа Ганьепти частенько распекала их за эти «вылазки», но при виде улыбки Шарлотты она быстро переставала ворчать. А грязные головные уборы и одежда препоручались заботам умелого господина Галанопуло. Мир был для Шарлотты неисчерпаемой сокровищницей. Сделанные же ими фотографии - картами, указывающими путь к кладам.",
+                "Title": "Character Story 1",
+                "Content": "Charlotte was fascinated with the world around her from a young age.<br>The first Rainbow Rose that bloomed in the yard come spring, exceeding all others in vibrance. The children gladly padding about in puddles on the leaf-strewn streets after a storm and their hapless laughing families. The beauty of a solitary shell on the seashore, and the tiny crab surveying the world from underneath. The Blubber Profiterole she had with her family on her birthday, and the ever-so-slightly-too-deep color of the cream...<br>To most, a flower is a flower, a shell is a shell, and a Profiterole is still a Profiterole even if it is a bit too sweet — that's just how the world is.<br>But to Charlotte, these hidden \"details\" — only visible out of the corners of her eyes — are essential to understanding the world.<br>Charlotte's father, a seasoned reporter and professional nature photographer, noticed his daughter's interest in and knack for \"observation.\" Thus, on her tenth birthday, he gave her a custom-made Kamera, its dimensions and the positions of its buttons built specially for her.<br>\"Not all people are attentive enough to seek out and observe subtle differences, but this, Charlotte, is your unique talent.\"<br>Those were the words of her father, the \"Reporter of the Idylls,\" Galanopoulo.<br>From then on, there was a little junior reporter by the senior reporter's side. This father-daughter tag team could be found on streets wide and narrow, forests and rivers alike, raising two Kameras, one large and one small, taking countless still images of moving beauty.<br>Even though their \"interviews\" always caused the gentle yet strict Mrs. Gagnepetit to nag them incessantly, Charlotte's laughter never failed to be the quickest way to make her mother stop. And as for her soiled clothes and dirtied hat, those were left to the ever-capable Mr. Galanopoulo.<br>To her, the whole world is a giant treasure trove.<br>And those pictures, for their part, are her special treasure maps.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Господин Галанопуло всегда наставлял Шарлотту: «Если фотография достаточно красива, она непременно привлечёт внимание». С согласия Шарлотты он отправил их снимки в «Паровую птицу». Редакторы сразу были очарованы - особенно теми фотографиями, которые сделала Шарлотта, и, отдав должное постоянно совершенствующемуся мастерству господина Галанопуло, как и прежде, отвели для них почётное место в газете. Публикация снимков вызвала большой резонанс: критики наперебой рассыпались в комплиментах, а любители газет боролись за напечатанные экземпляры, чтобы пополнить свои коллекции вырезок яркими изображениями. Но когда критики и журналисты нанесли визит, чтобы узнать, как господин Галанопуло так продвинулся в своём понимании эстетики... Опытный репортёр вывел вперёд Шарлотту и сказал: «Мне такие снимки и в жизни не сделать, это всё моя дочь!» Опытные и эрудированные господа и дамы сначала замолкли, а потом принялись недоумевать, перешёптываться, со всех сторон посыпались вопросы. Шарлотта моргнула. Стоявшие перед ней ошарашенные взрослые напоминали крошечных насекомых, ищущих убежище перед бурей, растопырив усики и вопрошая: «Где же листья? Где найти листья?!» «Эй! Смотрите сюда!» - детский окрик заставил присутствующих подпрыгнуть и инстинктивно поднять взгляд. Их встретили объектив камеры и щелчок затвора. Момент был запечатлён на плёнке во всей красе: нахмуренные брови, изогнутые рты, раскрасневшиеся лица, спутавшиеся волосы, размахивающие руки - все эти детали прекрасно передавали картину душевного смятения насекомых перед бурей. Девочка похлопала по камере и широко улыбнулась: «Я назову этот снимок... \"О нет, так не пойдёт!\"».",
+                "Title": "Character Story 2",
+                "Content": "Galanopoulo always emphasized one thing to Charlotte:<br>\"A picture of sufficiently great beauty cannot be ignored.\"<br>With her consent, he sent the photos they'd taken to The Steambird. The editors were quickly taken with their photos — especially Charlotte's — and profusely praised Galanopoulo's ever-improving photography skills, reserving, just as before, prime placement for them in their publication.<br>Those pictures caused quite a stir in the Fontainian photography space when they were published, with critics stumbling over each other to flatter them, and newspaper hobbyists fighting to get copies to make their clipping collections yet more colorful and vivid.<br>But when both critics or fellow journalists came calling and asked how Galanopoulo advanced his aesthetic sensibilities by leaps and bounds...<br>The veteran reporter lightly pushed Charlotte forward, saying calmly: \"Ah, such pictures are beyond me. It's all my daughter's handiwork!\"<br>The experienced, learned ladies and gentlemen who had come knocking could not but fall silent first, before expressing surprise, and then beginning to whisper amongst themselves and even venturing a few questions.<br>Charlotte blinked. The bewildered adults before her seemed every bit like little insects searching for shelter in a storm, waving their antennae this way and that, crying \"Where are the leaves? Where are the leaves?\"<br>\"Hey, everyone, look this way!\"<br>The young child's cry caused them to collectively leap out of their worn skins, and everyone turned to look, only to be greeted by a custom-made Kamera and the click of a shutter.<br>In that moment, all of it was captured on film — the furrowed brows, quirked lips, red faces, tangled hair, and waving arms, perfectly encapsulating those panicked bugs in the storm.<br>The little reporter patted her Kamera and smiled toothily.<br>\"I'll call this one... 'No, No, That Won't Do!'\"",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "Когда Шарлотта прославилась своими потрясающими способностями в области фотографии, к ней часто стали наведываться авторы рукописей, редакторы журналов, коллекционеры и коллеги отца по журналистскому цеху. Среди них была и Евфрасия, главный редактор «Паровой птицы». Евфрасия была откровенна в своих намерениях - она надеялась, что Шарлотта станет специальным корреспондентом, то есть будет не только делать фотографии, но и писать к ним статьи и интервью. Обычно покладистый отец однако был категорически против. Ему не хотелось, чтобы дочь общалась со всеми этими лицемерными и движимыми тайными мотивами людьми. «Природа жестока, но она честна. Буря приносит разрушения не по злобе, и звери показывает клыки без задней мысли. А вот люди лгут - всегда лгут. Камера может запечатлеть их лица, но не их мысли». Он уважал право Шарлотты на выбор, но хотел для неё более простой и счастливой жизни подальше от человеческих пороков. Мир был для Шарлотты сокровищницей, а снимки - картами, указывающими путь к кладам. Но впервые она осознала, что с изнанки эта сокровищница полна неразгаданных «истин». Эти «истины» совсем не похожи на сокровища, скорее уж на старые вещи, в которых прячутся тёмные воспоминания. Они были спрятаны, забыты, замаскированы, заброшены - и только и ждали, когда кто-то их обнаружит и завершит связанные с ними истории. Шарлотта знала, что сможет их обнаружить, сможет найти «истины»! Это ведь практически то же самое, что откопать луковицы тюльпанов в саду, вытащить краба из-под ракушки или обнаружить спрятанную белкой шишку. А ещё это очень похоже на то, как птицы предвидят наводнения, пещерные крысы заранее чувствуют землетрясения, а рыбы - цунами. У неё был этот талант... а значит, и эта обязанность. Человек, способный открыть истину, несёт ответственность за то, чтобы предъявить эту истину миру. Единственный вопрос заключался в том, хватит ли у неё на это смелости. Родители ответили молчанием, они знали, что их дочь уже сделала свой выбор. Шарлотта была уже достаточно взрослой - птенцу пора было покинуть гнездо, чтобы расправить крылья. На следующее утро Евфрасия, придя на работу, обнаружила у дверей редакции «Паровой птицы» Шарлотту, вооружённую камерой и блокнотом. «Добро пожаловать в \"Паровую птицу\", Шарлотта! - протянула руку Евфрасия. - Уверена, следующая премия \"Ля Верите\" будет твоей».",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Премия «Ля Верите», учреждённая и финансируемая «Паровой птицей», - главный приз, который только может получить репортёр в Кур-де-Фонтейне. Её получают только лучшие из лучших: Ирай, принимавшая участие в расследованиях Палаты Жардинаж и описавшая их во всех подробностях; Оберо, проживший на морском побережье несколько десятков лет и посвятивший себя съёмке подводных обитателей; Дьёлевьё, перо которого за десятки лет репортёрской карьеры ни разу не дрогнуло под натиском угроз и критики. И конечно же, среди них уже давно по праву заняла своё место известная всем в издательских кругах талантливая журналистка Шарлотта. Благодаря своим невероятным способностям она уже несколько раз получила премию «Ля Верите». Комментаторы осыпали её похвалами, уверяя, что её репортажи «уникальны» и «вне всякой критики», отличаются «непревзойдённым литературным стилем» и «свежим углом зрения»... Критики же сочли её неоднократные победы результатом сговора «Паровой птицы» и комитета премии «Ля Верите». Как бы иначе столь юная журналистка, не следующая традициям, могла завоевать подобный успех? Конечно, редакция захотела погреться в лучах её славы. Но чтобы ни говорили клеветники и завистники, в таланте Шарлотты сомневаться не приходится. Когда близился очередной отбор премии «Ля Верите», все коллеги были уверены, что она снова выйдет победительницей. Она в одиночку проникала в преступные притоны, тайком наведывалась в незаконные цеха... При подготовке множества репортажей ей пришлось преодолеть немало препятствий и претерпеть всевозможные испытания - и всё ради того, чтобы открыть правду своим читателям. Преданность профессии, литературное мастерство или подход к делу - с какой точки зрения ни посмотри, Шарлотта была достойна благосклонности комитета. Всех, особенно букмекеров, волновало только, какой именно из своих репортажей она представит на рассмотрение жюри? Этот репортаж должен был стать её ступенькой к премии «Верите». В таком случае газеты, в которых репортаж был напечатан ранее, приобрели бы коллекционную - и материальную ценность. Но Шарлотта и в этом обманула всеобщие ожидания, заявив, что подаст на конкурс разоблачающую «истину» статью, которая никогда прежде не печаталась. Всем потенциальным читателям она предложила следить за заголовками завтрашней «Паровой птицы».",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "«Обман доверия: небеспристрастная \"Ля Верите\"» - под этим заголовком вышла «Паровая птица» в день вручения премии. В статье Шарлотта подробно рассказала о денежных сделках, в которые за последние десять лет были вовлечены члены комитета «Ля Верите», и о связанных с ними несправедливых решениях, а также предоставила исчерпывающий список пострадавших журналистов и репортажей. Её статья вызвала переполох во всём Кур-де-Фонтейне, к офису комитета премии устремились репортёры, среди которых была, разумеется, и сама Шарлотта. Под беспрерывное щёлканье затворов Шарлотта обрушила на ошарашенных членов комитета шквал вопросов из перечня в толстом блокноте. Покрасневшие представители комитета кое-как пытались заставить собственные губы им повиноваться, но в их ответах хватало умолчаний и упущений. В конце концов им пришлось униженно объявить, что подобные допросы запрещены регламентом, и сбежать прямо на глазах у журналистов. Вот только «репортаж» Шарлотты ещё не был закончен. Она продолжила публиковать в «Паровой птице» статьи о «Ля Верите», нацелив своё перо даже на сотрудников редакций, связанных с комитетом премии, и рассказав о том, как они рекомендовали доверенных журналистов, чтобы после получения премии те оказали им ответные услуги... Статьи Шарлотты накрыли фонтейнскую прессу, словно огромная волна, и в ответ на возмущение общественности Палата Жардинаж объявила официальное расследование дела о премии, приостановив её деятельность и начав проверку всех подозрительных лауреатов. Шарлотта же временно переехала в редакцию «Паровой птицы», откуда Евфрасия вежливо выпроваживала всех желающих с ней «пообщаться». В какой-то момент Палате Жардинаж пришлось даже выставить у входа в редакцию охрану. Шарлотта подняла огромный камень, под который никто не хотел заглядывать, и всем таившимся в его тени змеям и букашкам пришлось столкнуться с обжигающим солнечным светом «истины». Расследование Палаты Жардинаж завершилось спустя три месяца. Выносившие несправедливые решения судьи, жаждавшие незаслуженной славы участники и блюдущие собственную выгоду редакторы получили по заслугам. Комитет премии «Ля Верите» был полностью реорганизован и подвергнут многочисленным проверкам. Первое, что сделал новый комитет, - это вручил Шарлотте кубок дискредитировавшей себя премии «Ля Верите». Конечно, для неё это был всего лишь железный хлам. Настоящей честью для Шарлотты было то, что «истина», которую она раскрыла в своём репортаже (и последующих статьях), теперь была явлена на свет.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Господин Верите",
-                "Content": "Этот подарок отца до сих пор повсюду сопровождает Шарлотту. Хотя отцу и не хотелось, чтобы Шарлотта занималась опасной работой специального репортёра «Паровой птицы», но он с уважением отнёсся к её решению. Отец Шарлотты попросил искушённого в механике и настройке фотографической техники друга внести значительные изменения в эту маленькую камеру. Например, упростить замену плёнки, чтобы Шарлотта могла делать это одной рукой; сделать отделение для плёнки водонепроницаемым, защищённым от огня и взрывов, чтобы фотографии уцелели, даже если сама камера сильно пострадает... Хотя друг поначалу и отвечал на его просьбы с горькой усмешкой, что «это ведь всё необязательно», но по настоянию отца Шарлотты всё же внёс все эти изменения, включая установку на камеру мощного громкоговорителя, который при включении издаёт оглушительный сигнал тревоги, а также установку скрытой «системы самообороны», которая при нажатии на кнопку стремительно выбрасывает острый нож... А ещё «устройство задержки срабатывания затвора», «устройство для самосопряжения линз»... Вместе со всевозможными приспособлениями в эту камеру была встроена неотступная забота отца, сделав этот фотографический аппарат надёжным и не знающим себе равных - как раз под стать владелице. После всех модификаций Шарлотта дала камере имя - Верите. Что, конечно же, означает «истина».",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "Шарлотта на самом деле не знает, когда именно получила Глаз Бога. Перед этим она писала очередную статью о жестоком обращении с наёмными водолазами и решила взять интервью у некого Долландера, часто использующего их труд. Этот круглолицый господин, очевидно, не горел желанием делиться правдой - он увиливал от вопросов, как мог. Молчали и нанятые им водолазы. Их лёгкие и барабанные перепонки были изранены, незаконно долгий рабочий день довёл их до изнеможения, скафандры их были ветхими, а еда отвратительной - но перед лицом Долландера они не осмеливались открыть рот. Он довольно хихикал при виде того, что девушка не может ничего от них добиться. На следующий день Шарлотта раздобыла по знакомству водолазный костюм и приготовилась подобраться к водолазам за работой, чтобы заснять на камеру, как дурно Долландер с ними обращается. Они находились на территории огромного подводного разлома, где по законам Фонтейна категорически запрещено проводить водолазные работы. После этого Шарлотта долго не показывалась наружу. Её коллеги из «Паровой птицы» видели только, что в редакцию постоянно наведываются офицеры Палаты Жардинаж, а госпожа Евфрасия выглядела куда встревоженнее обычного и каждый день засиживалась на работе до поздней ночи. Кто-то из репортёров утверждал, будто видел у редакции человека в промокшей старой одежде, дрожащего от холода. Кто-то говорил, что в Талатской подводной долине, где трудились нанятые Долландером водолазы, произошло подводное землетрясение, и работники чудом уцелели. Кто-то рассказывал, что Долландер тайно назначил награду за некую камеру с важными для него снимками. Шарлотта так и не появлялась. Но журналисты не из тех, кто сидит сложа руки. Репортёры «Паровой птицы» втайне принялись действовать: одни задействовали свои связи, чтобы разузнать о бизнесе Долландера; другие начали потихоньку следить за теми водолазами; третьи взялись за обличающие Долландера статьи... Как только «Паровая птица» раскочегарилась на полную мощность, дела пошли быстро, и вскоре был готов подробный отчёт о незаконных практиках трудоустройства, который использовал Долландер. И всё же без фотографий, подтверждающих статью, она казалась какой-то... В этот момент главная дверь редакции распахнулась, и в неё вошла Шарлотта - в лохмотьях, без очков и босиком. Положив на стол Господина Верите, она усмехнулась: «У меня всё заснято!» Никто не стал задавать вопросов о том, что ей пришлось пережить. Вместо этого все снова взялись за работу, чтобы добавить в статью снимки. На следующий день в «Паровой птице» вышла статья под заголовком «Долландер - подводный скупердяй», в которой подробно рассказывалось о его незаконных практиках найма, вычетах из заработной платы, вредных для здоровья условиях труда и других гнусных проделках. Подпись под статьёй гласила «Репортёры \"Паровой птицы\"». В ночь перед выходом газеты в свет Шарлотта, как всегда, вычитывала гранки в типографии. Когда она дочитала статью, у её руки светился холодно-голубой Глаз Бога. Посмотрев на него, она пробормотала: «Думаю, эту маленькую деталь лучше исключить».",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Привет! Я Шарлотта, журналистка из «Паровой птицы». Приятно познакомиться. Может, у тебя найдётся время для эксклюзивного интервью? Моё журналистское чутьё подсказывает, что в тебе таится множество новостей, которые готовы вырваться наружу!",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Новости",
-                "Content": "Если не терять бдительности, то выяснится, что поблизости полно новостей, которые только и ждут своего часа.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Журналисты",
-                "Content": "В Кур-де-Фонтейне хватает журналистов, но не все они одинаково профессиональны. Если хочешь дать интервью, я - лучший выбор.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: «Паровая птица»",
-                "Content": "«Паровая птица» - прекрасное издание. Много выдающихся журналистов, а главный редактор всегда открыта для новых идей. Но самое главное - они вовремя платят авторам.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Ой-ой, главное - чтобы вода не попала на камеру!",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "Проклятье! Опять опоздала. Никак не могу сделать снимок удара молнии...",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Бр-р! Пальцы так замёрзли, что с трудом нажимают на кнопку спуска затвора.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Отличное освещение для фото! Ну-ка, прими позу! Не забудь про улыбку!",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро! Ты уже читал{F#а} газету? Нет?.. Ну ничего, я тебе прочитаю...",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Пора обедать! Идём со мной, я знаю одно славное местечко!",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Время для вечерней беседы. Хочешь поделиться какими-нибудь историями? Я с удовольствием их выслушаю. ...О, не волнуйся, я не напечатаю ни одной из них без твоего разрешения. Даю слово.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Спокойной ночи. Отдохни, а я схожу в редакцию, сделаю последнюю вычитку пары статей. До завтра!",
-                "Tips": []
-            },
-            {
-                "Title": "О Шарлотте: Профессия",
-                "Content": "Журналистов не все любят. Как говорится: «Ложь полна увиливаний, а правда - острых углов».",
-                "Tips": []
-            },
-            {
-                "Title": "О Шарлотте: Фотография",
-                "Content": "Я не могу сделать хорошую фотографию, если объект съёмки мне не интересен. Мне приходится заставлять себя нажимать на кнопку спуска затвора, если я не в восторге от того, что снимаю.",
+                "Title": "Character Story 3",
+                "Content": "After Charlotte's extraordinary photography skills had made her famous, she began receiving frequent visits from manuscript writers, magazine editors, news clipping collectors, and her father's reporter colleagues. Even Euphrasie, the Editor-in-Chief of The Steambird, was amongst them.<br>Euphrasie was straightforward about her intent. She hoped that Charlotte would agree to become a \"special correspondent\" — someone who would conduct interviews and write articles in addition to taking photographs.<br>...However, her father, despite his usual mild temperament, was strongly against it. He did not wish for his daughter to associate with those kinds of people, either full of ulterior motives or hypocrites.<br>\"Nature is fierce, but it is honest. Storms don't loose their fury without reason, nor do beasts bare their fangs without cause.\"<br>\"But people lie — they always do. A Kamera can only capture their faces, but the lens cannot target their hearts.\"<br>He would respect Charlotte's decision, of course, but he preferred that Charlotte live a simpler, happier life, without sinking into the morass of humanity.<br>To Charlotte, this world was a treasure trove, and pictures her treasure maps.<br>But for the first time, she came to realize that this trove still harbored undiscovered \"truths.\"<br>These truths were not themselves treasures, but were more akin to a procession of dark memories. Intentionally hidden, discarded, disguised, and then abandoned, with those having done so wishing that they would never be discovered, and that all events connected to them would simply end right there.<br>Charlotte knew that she could find them. She could dig up these truths, like digging tulip bulbs in a garden, like leading hermit crabs out of their shells, like finding pinecones hidden by squirrels.<br>...But she also felt like a bird glimpsing an onrushing flash flood, a cave rat foreseeing an earthquake, or a fish sensing a coming tsunami.<br>With great ability comes great responsibility.<br>One with the talent for uncovering \"truth\" was also responsible for bringing the \"truth\" to light.<br>The only question was, did she have the courage to do so?<br>Her parents responded with silence, for they knew that their daughter had already made her choice. Charlotte was old enough, and all birds are destined to spread their wings and leave the nest someday.<br>The next morning, Euphrasie went to work as usual, and there, waiting for her at the entrance to The Steambird, she saw Charlotte, ready with her Kamera and notepad.<br>\"Welcome to The Steambird, Charlotte.\"<br>Euphrasie extended a hand.<br>\"I believe the next La Verite Prize is yours to win.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О нас: Эксклюзивный материал",
-                "Content": "Итак, пришло время интервью. Готов{F#а} стать звездой? Просто следуй моим указаниям и постарайся хорошо выглядеть на фото! И ты, Паймон, - ты ведь обладаешь силой полёта! Можешь показать это как-то более захватывающе?",
+                "Title": "Character Story 4",
+                "Content": "The La Verite Prize, established and funded by The Steambird, is the most prestigious prize a Fontainian reporter can win.<br>Only the best of the best have ever won it: Hirailles and her tireless reporting on the investigative work of the Maison Gardiennage, the solitary Hobereau and his marine life photography honed over decades living by the sea, and of course, Dieuleveux, famed for his unbending, straight-talking nature, to the point where all threats and criticism simply bounced off his hide, never causing his quill to waver in the slightest.<br>And of course, the renowned genius reporter, Charlotte, has long since joined their storied number. In fact, her reporting stands out so far above the rest that she has won the prize several times in a row.<br>Critics have lavished her with praise, lauding her \"unequaled sense of composition,\" \"incomparably fresh angles,\" \"unquestionable impartiality,\" and \"unparalleled flair\"...<br>Detractors, on the other hand, believe that her successive triumphs are the result of collusion between The Steambird and the prize selection committee. How could such a young and unorthodox reporter be showered with glory, if not so the newspaper employing her could also bask in that glow? And why else would she be so close to the committee members, anyway?<br>Even so, her talents are beyond doubt. As another round of selection for the La Verite prize drew near, all her colleagues believed that she was guaranteed to emerge victorious once again.<br>They'd seen how she infiltrated the haunts of criminal rings alone and secretly visited illegal sweatshops... For report after report, Charlotte had braved unspeakable dangers and endured unimaginable hardships to bring the truth to readers... Whether it be in her professional dedication to the profession, her masterful manuscripts, or her attitude toward reporting, Charlotte was worthy of the committee's favor.<br>The question on everyone's minds, really — especially those of the sponsors — was \"Which one of her reports will she submit to the committee?\"<br>It would, after all, be her ticket to the La Verite Prize, and that would make it a collectors' item of... considerable value, surely.<br>But to everyone's astonishment, Charlotte unexpectedly declared that her submission would be a brand-new, never-before-published report, one that would reveal some heretofore unrivaled \"truth.\"<br>Dear readers, to find out, please subscribe to The Steambird and look out for tomorrow's headline!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "Character Story 5",
+                "Content": "\"Prestige Prize Proved Perniciously Partial — The Real La Verite.\"<br>This was the headline on the day the award was to be announced.<br>In it, Charlotte detailed the various monetary dealings that the long-serving members of the La Verite Award selection committee had engaged in over the previous decade, various inequities in their judgments, and provided an exhaustive list of reporters and reports who had been done dirty in the process.<br>Her report caused an uproar in the Court of Fontaine, with countless reporters surging to the committee offices — Charlotte, of course, among them.<br>Amidst a broadside of shutter clicks, Charlotte unleashed a barrage of meticulously-prepared questions from a thick notebook at the dumbstruck committee members, one after another. Red and shame-faced, the gentlemen flapped their clumsy lips as best they could, only to produce explications akin to porous cheese. In the end, they had to declare the questions out of order and in violation of normal procedure, before fleeing right before the gathered reporters' eyes.<br>Charlotte's \"report\" had barely begun, though.<br>She continued publishing articles concerning the La Verite Award in The Steambird, even directing her pen against certain figures in the newspaper itself who had been connected to the La Verite selection committee, laying out the manner in which they had recommended reporters with whom they shared beneficial arrangements for awards, and how those reporters had returned the favors...<br>Charlotte's articles swept through the Fontainian media world like a tidal wave, and in response to public outcry, the Maison Gardiennage declared an official inquiry into the Award, suspending its activities and investigating all suspicious awardees.<br>Charlotte, for her part, temporarily lived inside The Steambird's offices, with all prospective visitors \"wanting a word with her\" being turned away by Euphrasie with extreme prejudice. It reached the point where the Maison Gardiennage even dispatched a guard detail to the newspaper's office entrance.<br>With her own hand Charlotte had lifted a huge stone that none had wanted to peek under, and the creepy crawlies that had lurked in its cracks and crevices now had to face the searing sunlight of the \"truth.\"<br>The Maison Gardiennage's investigation concluded three months later. Judges who had given unjust judgment, contestants who had contended to win glory undeserved, and editors who sought to edify themselves all received their just deserts.<br>The La Verite Award selection committee was also wholly reorganized, now under various forms of new oversight. Once this was complete, the first thing they did was to give Charlotte the now utterly discredited award.<br>Of course, the trophy was but dead dross to her.<br>The real honor she had received was that the \"truth\" she had revealed in her report — and the ones that followed in its wake, of course — now shone in the sun.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "\"Monsieur Verite\"",
+                "Content": "A gift to Charlotte from her father that she carries with her to this day.<br>Though he still didn't wish for her to take on such complicated work, her father respected her decision to formally accept the job of being a special correspondent for The Steambird.<br>He commissioned a friend skilled with machinery and modifying Kameras, and made extensive modifications to that small Kamera.<br>For example: Making it easier to switch out the film canisters such that Charlotte could swap film with only one hand, or making the photographic compartment water, fire, impact, and explosion-proof, to the point that the Kamera's exterior casing could be utterly destroyed, yet the compartment containing the film would remain intact and unharmed...<br>Her father insisted on numerous modifications to which his friend initially opined, \"This isn't necessary, is it...?\" with a bitter smile. Nevertheless, in the end they agreed to make the modifications, including a high-powered loudspeaker that, when activated, unleashed an ear-splitting alarm, as well as a hidden self-defense system on the Kamera's side that ejected a concealed knife outward at high speed when the right button was pressed...<br>They also included \"a shutter delay device,\" a \"lens self-coupling setup,\" and more...<br>All the concerns and worries of her father were installed into the device along with all manner of contraptions, transforming it into an ever-reliable, unequaled super Kamera that reflected its owner perfectly.<br>And when the modifications were finished, Charlotte gave it a new name — \"Verite.\"<br>Meaning, of course, \"truth.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Charlotte does not, in fact, really know just when she obtained her Vision.<br>Previously, she had been penning a new piece about problems in how salvage divers were treated, and had gone to interview Dollander, who employed a great number of said divers. The chubby-faced man did not seem keen on speaking the truth, and indeed was only interested in answering any questions insofar as he might redirect them. The divers he employed, too, proved quite tight-lipped.<br>Despite the serious damage that had been done to their lungs and eardrums, the long work hours exhausting them utterly, the decrepit divesuits they used, and the inedible food, they held their silence in front of Dollander. Their smug boss smiled triumphantly at her lack of progress.<br>By the next day, Charlotte had procured a divesuit through personal connections and was ready to get close to the divers in secret as they worked, and use her Kamera to capture Dollander's ill-treatment of them firsthand. They were in a titanic undersea rift, a place where it was completely forbidden to work according to Fontainian diving regulations.<br>After that, Charlotte did not appear at work for a good long while. All the other Steambird reporters saw was a stream of Maison Gardiennage officers coming in and out of the office, with Euphrasie uncharacteristically ruffled, working late into the night every day.<br>Some reporters said that they saw someone dressed in outmoded clothes, drenched and shivering as they squatted at the office entrance.<br>Some said that an undersea earthquake had occurred in the Thalatta Submarine Canyon, where divers employed by some fellow named Dollander had been working, and that they had avoided injury by the skin of their teeth.<br>Some other reporters even said that this Dollander had secretly put out a bounty for a Kamera that was said to contain pictures important to him.<br>Still, Charlotte did not emerge.<br>But reporters are most certainly not a passive lot. The Steambird's reporters began to act quietly and surreptitiously. Some utilized their personal connections to look into Dollander's business, while others followed the divers, and others still wrote pieces implicating Dollander...<br>With The Steambird working at full steam, it was fearsomely quick indeed, and before long an extensive report on Dollander's illicit employment practices was complete.<br>However, without any photographic evidence to corroborate the article, the reporters felt it was...<br>Just then, the doors to the main entrance were suddenly flung wide open, and in strode Charlotte, clad in rags and sans spectacles and shoes. Placing Monsieur Verite on the table, she grinned.<br>\"I have the pictures right here!\"<br>No questions were asked about what she'd been through. Instead, all worked as one, focusing on slotting each image into the report.<br>The next day, The Steambird headline was this — \"Dollander: Undersea Scrooge,\" detailing his illegal employment practices, salary deductions, the harm done to the health of his employees, and other vile conduct. As for the article's author, it was listed as \"The Steambird Reporters.\"<br>The night before that edition was to be published, Charlotte was, as always, in the printing room doing some final proofreading work.<br>When she finished reading the final word and put the manuscript down, she suddenly noticed that an icy-blue Vision had appeared beside her hand.<br>Scrutinizing it, all she could manage was to mumble a few words:<br>\"I think we'll have to leave out this little detail...\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Hi there! I'm Charlotte, a journalist with The Steambird. It's a pleasure to meet you. If you've got time, would you be open to doing an exclusive interview? My journalistic instincts tell me that there's a treasure trove of news in you just bursting to get out!",
                 "Tips": []
             },
             {
-                "Title": "О нас: Лица с обложки",
-                "Content": "Хорошие новости, я уговорила Евфрасию сделать вас главной темой следующей «Паровой птицы». Ваше фото будет на обложке, а внутри целая статья, которую я сама написала... Что значит «не нужно»? Я потратила кучу времени, чтобы уговорить Евфрасию! Может, передумаешь? А я взамен угощу вас роскошным обедом!",
+                "Title": "Chat: News",
+                "Content": "If you keep your eyes peeled and your mind engaged, you'll find there's always a news story nearby just waiting to be discovered.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Journalists",
+                "Content": "There are lots of journalists in the Court of Fontaine, but not all of them hold themselves to a high professional standard. If you're ever looking to do an interview... I'm your best choice.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: The Steambird",
+                "Content": "The Steambird is an excellent publication. They have many outstanding journalists and the Editor-in-Chief is always open to new ideas. But most importantly, they pay their writers on time.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Uh-oh, I better find a way to keep my Kamera dry!",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Drat! Missed it again. I never quite manage to get a shot of the lightning strike...",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "Brrr! My fingers are frozen stiff. I can barely manage to press the shutter button.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "Perfect lighting for a photo! C'mon, strike a pose. Don't forget to smile!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning! Did you read the paper yet? No? ...No worries, I'll read it for you...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Lunch time! Come with me — I know a great place!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Time for an evening chat. Any stories you're willing to share? I'd love to hear them. ...Oh, don't worry, I won't print any of them without your permission. You have my word.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Good night. You go get some rest — I gotta head to The Steambird offices to do some final proofreading of some articles. See you tomorrow!",
+                "Tips": []
+            },
+            {
+                "Title": "About Charlotte: Career",
+                "Content": "People aren't always very fond of journalists. You know what they say — lies are soft and malleable, but the truth is sharp and inflexible.",
+                "Tips": []
+            },
+            {
+                "Title": "About Charlotte: Photography",
+                "Content": "I can't take a good photograph without an interesting subject. I really have to force myself to press the shutter button if I'm not excited by what I'm snapping.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Exclusive Feature",
+                "Content": "Alright, the time has come for your interview. Ready to be a star? Just follow my lead and try to look good for the Kamera! You too, Paimon — you have the power of flight! Could you try to make it look a little more exciting?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Headliners",
+                "Content": "Good news — I've convinced Euphrasie to make you the next headliners of The Steambird! You'll be right up there on the front cover, there'll be a whole feature about you that I wrote myself, and— Huh? What do you mean, \"no need\"? C'mon, I've been pushing Euphrasie for ages on this! Can't you reconsider? I'll make it up to you, I promise! I'll treat you to a huge meal, pleeease?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "Глаз Бога...",
-                "Content": "Честно говоря... Я бы предпочла Анемо Глаз Бога. Если бы я могла свободно летать, мне было бы намного легче добираться до мест проведения интервью! Впрочем, Крио не так уж плох. По крайней мере, мне не нужно беспокоиться о том, что моя камера перегреется.",
+                "Title": "About the Vision",
+                "Content": "To be honest... I'd prefer to have an Anemo Vision. Being able to fly around freely would make getting to interviews sooo much easier! A Cryo Vision's not too bad, though. At least I don't need to worry about my Kamera overheating.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Давай поделимся...",
-                "Content": "«Ваш надёжный источник невероятных истин!» - это мой девиз в работе. А? Да-да, «надёжный» и «невероятный» в одном предложении. Если бы я должна была выбирать, то, конечно, важнее надёжность! Но большинство читателей скорее заплатят деньги за сенсационные выдумки, чем за обыденные факты... Поэтому мы должны сосредоточиться на самых невероятных правдивых историях, чтобы заинтересовать публику.",
+                "Title": "Something to Share",
+                "Content": "\"Your credible source of the unbelievable truth!\" That's my journalistic motto. Hmm? ...Haha, yep, exactly — \"credible\" and \"incredible\" at the same time! What's that? ...Oh, if I had to choose, then obviously being credible is much more important! But most readers would sooner pay money for sensational stories than mundane facts... So we have to focus on the most incredible true stories to keep our readers engaged.",
                 "Tips": []
             },
             {
-                "Title": "Интересные вещи...",
-                "Content": "Позволь представить тебе единственного и неповторимого Господина Верите. Это не просто камера - он мой верный спутник и помощник. Видишь его шляпку и галстук-бабочку? Их мне сделала на заказ Тиори. Очень красиво, да? У меня есть для него несколько других нарядов, выполненных в разных стилях. На каждое интервью, по какому бы поводу оно ни проводилось, он приодевается, чтобы произвести впечатление!",
+                "Title": "Interesting Things",
+                "Content": "Allow me to introduce the one and only Monsieur Verite. He's not just any Kamera — he's my trusty companion and assistant. See his little hat and bow tie? I had those custom made by Chiori. Pretty neat, huh? I've got loads of other outfits for him too, all in different styles. He comes dressed to impress for every interview, whatever the occasion!",
                 "Tips": []
             },
             {
-                "Title": "О Навии...",
-                "Content": "Теперь, когда имя её отца очищено, а дело об исчезновениях девушек раскрыто, Навии, наверное, наконец-то стало легче дышать. Не знаю почему, но в последнее время она оказалась в эпицентре всех плохих новостей... К счастью для неё, я отыскиваю все статьи, в которых она упоминается, и подправляю их перед публикацией. А потом меня постоянно отчитывает Евфрасия за вмешательство... Но, знаешь, я думаю, что Навия заслуживает передышки, так что я рада ей помочь. Кроме того, она согласилась дать мне подробное эксклюзивное интервью, ради такого стоит потерпеть!",
+                "Title": "About Navia",
+                "Content": "Now that her father's name's been cleared, and the case of the serial disappearances of young women is resolved, I guess Navia must be able to finally breathe a little easier. I don't know why, but somehow, she's found herself at the epicenter of all sorts of bad news lately... Luckily for her, I've been snatching up all the articles that mention her and doing whatever damage control I can before they get published. Heh, and uh... then getting told off constantly by Euphrasie for interfering... But y'know, I think Navia deserves a break, so I'm happy to take one for the team. Also, she agreed to do an in-depth exclusive interview, which definitely sweetens the deal!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "О Лини",
-                "Content": "Какая неожиданность - Лини опять отказался от интервью со мной. Знаешь, в какой раз? Вообще-то я уже сбилась со счёта. Но ничего! Отказ от интервью только подтверждает мои подозрения, что он скрывает потрясающую историю! И я буду копать, пока не найду её, чтобы потрясти мир!",
+                "Title": "About Lyney",
+                "Content": "Surprise, surprise — Lyney refused an interview with me once again. Do you know how many times that is now? ...Uh, actually, I've lost count. But never mind! Evading me only further confirms my suspicion that he's hiding the news story of a lifetime! As long as I keep digging, I'll find it — and when I do, it will shake the world like no other news report in history!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Линетт...",
-                "Content": "Какой вопрос ей ни задай, Линетт просто спокойно опускает глаза, сохраняя отсутствующее выражение лица. Как будто она какая-то... кукла с заводным механизмом. Меня так и тянет написать статью под названием: «Механическая помощница фокусника»... но у меня есть подозрение, что даже это не вызовет у неё никакой реакции.",
+                "Title": "About Lynette",
+                "Content": "No matter what question you pose to her, Lynette just calmly lowers her eyes with an expressionless look on her face. It's like she's some sort of... clockwork doll. I'm really tempted to write an article titled something like: \"The Genius Magician's Puppet Assistant: Magic's Best-Kept Secret\"... but I have a sneaking suspicion that even that wouldn't get a reaction out of her.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Клоринде...",
-                "Content": "Клоринда - самый известный судебный дуэлянт в Фонтейне, а заодно и самый загадочный. У меня есть источник, который говорит, что она использует какой-то мистический ритуал, чтобы сохранить своё оружие... Может быть, в этом секрет её знаменитого послужного списка на дуэльном ринге без единого поражения? Ах, как бы мне хотелось задать ей этот вопрос... Но вряд ли мне представится такая возможность. Она публично заявила, что не даёт интервью.",
+                "Title": "About Clorinde",
+                "Content": "Clorinde is the most well-known Champion Duelist in Fontaine, but she's also the most mysterious. I have a source who tells me that she uses some sort of mystical ritual to keep her weapon as good as new... Could this be the secret behind her famously undefeated track record in the Duelists' Ring? Ah, I'd love to spring that question on her one day... but I don't think I'll get the chance. She's publicly stated that she doesn't accept interviews.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Ризли...",
-                "Content": "Итак... Ты ведь лично {M#встречался}{F#встречалась} с герцогом, да? Можешь поделиться какой-нибудь информацией о нём? Только не рассказывай про премиальные купоны, столовую, «Кто не работает, тот не ест»... Это всем известно. Меня же интересуют более личные моменты жизни главы крепости. Что значит «конфиденциально»? Мы же договаривались! А как же пир, который я для вас закатила? Ах вы, мошенники, в тюрьме вам самое место!",
+                "Title": "About Wriothesley",
+                "Content": "So... Did you get to meet the Duke in person? Yeah? Any nuggets of information that I should know about? Never mind the Credit Coupons, the Coupon Cafeteria, \"If a man will not work, he shall not eat\"... That's all just generic filler. I'm talking about personal anecdotes about the man of Meropide himself... What do you mean, \"confidentiality\"? Aw, not you, too! We had a deal! That does it — remember that gigantic feast I treated you to? I want my money back! Get your butts back to prison and do your time, you swindlers, you!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening\""
                 ]
             },
             {
-                "Title": "Об Эмилии",
-                "Content": "Эмилия делает лучшие духи во всём Кур-де-Фонтейне. На днях она показала мне удивительное средство, которое помогает от насекомых, излишнего потоотделения и запаха - всё в одном! Это просто спасение для таких людей, как я, которые всегда в дороге. Сегодня я капнула немного этого средства на запястье... Понюхай, это божественно!",
+                "Title": "About Emilie",
+                "Content": "Emilie makes the best perfume in the whole Court of Fontaine. She introduced me to this amazing one the other day that works as an insect repellent, anti-perspirant, and deodorant all in one! It's a total life-saver for someone like me who spends so much time zooming around all over the place. I actually sprayed some on my wrist today... Go on, take a whiff, it's heavenly!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Тиори...",
-                "Content": "Я немного покрутилась у Дома Тиори. Туда приходят не только богатые дамы Фонтейна и туристы из дальних стран, но и весьма суровые ребята. Здоровенные мускулистые типы со шрамами на лице, в масках, с мечами наготове... Но они всегда приходят с подарками и ведут себя кротко как овечки... В основном. Тех, кто не умеет себя сдерживать, буквально вышвыривают за дверь. Серьёзно! Я как-то засняла полёт одного высоченного громилы!",
+                "Title": "About Chiori",
+                "Content": "I did a little snooping around at Chioriya Boutique once. Aside from the wealthy housewives of Fontaine and the box-ticking tourists from overseas, some of the regular customers there look like really rough characters! Big muscly types with scars on their face, guys in masks and hats with their swords drawn... But they always come bearing gifts and acting like humble servants. Uh... Well, mostly. Anyone with a bad attitude is literally sent flying back out the door. Seriously! I snapped a photo of a guy being thrown out once, he was like four feet in the air!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Фремине...",
-                "Content": "Мы несколько раз встречались с Фремине, после того как познакомились. Он живо заинтересовался Господином Верите - моим фотографическим помощником - и даже внёс несколько усовершенствований в объектив. Но, признаться, у меня сердце замирало при виде того, как он за несколько секунд полностью разобрал Господина Верите... Поразительно, что и собрал его назад он так же быстро. Похоже, у Фремине богатый опыт - я была уверена, что он, должно быть, выходец из Исследовательского института Фонтейна, но он это отрицал.",
+                "Title": "About Freminet",
+                "Content": "I've met Freminet a few times since being introduced. He quickly took an interest in Monsieur Verite — that's my Kamera-slash-assistant — and even made a few improvements to my lenses. I gotta say, though, my heart was in my mouth watching him completely dismantle Monsieur Verite in a matter of seconds... Amazing he managed to reassemble it just as swiftly. He seems very experienced — I was convinced he must have graduated from the Fontaine Research Institute, but he denied it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "О Нёвиллете...",
-                "Content": "Чтобы взять интервью у юдекса, сначала нужно заранее представить все вопросы на рассмотрение во Дворец Мермония, который решает, какие вопросы утвердить, а какие запретить задавать... Так они хотят увериться, что интервью пройдёт без сучка без задоринки. Это такая морока. Один рассказ об этом меня выматывает.",
+                "Title": "About Neuvillette",
+                "Content": "If you want to interview the Iudex, you have to provide all the interview questions in advance and get them reviewed by the relevant department at the Palais Mermonia, who decide which questions to approve and which ones you're not allowed to ask... It's their way of making sure the interview goes off without a hitch. It's such a rigmarole. I'm losing the will to live just talking about it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Фурине...",
-                "Content": "Манеры госпожи Фурины просто пленительны. Она рождена, чтобы быть звездой. Евфрасия как-то назначила одного журналиста её сопровождающим, но вскоре он уволился... Как я слышала, Фурина настаивала, чтобы он показывал ей все сделанные фотографии и заставляла переделывать, если её что-то не устраивало. Якобы она была настолько придирчива, что бедному парню пришлось сделать 127 снимков Фурины в одной и той же позе, прежде чем она осталась довольна...",
+                "Title": "About Furina",
+                "Content": "Lady Furina has a very captivating presence. She was born to be a star. Euphrasie once assigned a journalist to shadow her, but he quit not long into the assignment... From what I've heard, the reason he left was that Furina insisted on seeing every photo he took of her right away, and she'd make him redo it if she wasn't happy with how it turned out. Apparently, she was so picky that the poor guy once had to take 127 shots of her in the same pose before she was content...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Шарлотте I",
-                "Content": "Я прекрасно понимаю, что пускаться вслед за правдой - дело рискованное. Но из скрытых истин получаются эксклюзивные новости. А я эксклюзив не упущу! Кхм... Я хотела сказать, что не упущу возможности исполнить свой журналистский долг и представить общественности лучшие эксклюзивные новости в своих мощных, увлекательных и правдивых репортажах!",
+                "Title": "More About Charlotte: I",
+                "Content": "I'm well aware that following the truth wherever it leads is risky business. But buried truths make exclusive news, so good luck trying to keep secrets from me when we need a good story... telling journalist like me in this world with a strong sense of journalistic integrity! Ahem! I make it my goal to provide the public with only the best exclusive news, through powerful, engaging, and honest reporting!",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Шарлотте II",
-                "Content": "Когда я начинала работать журналистом, я ничего не знала о том, как писать новости, и мне пришлось разбираться самой, читая чужие статьи. Кроме «Паровой птицы», есть и другие независимые издания, как правило, с более узкой специализацией. Например, «Наблюдатель», где публикуются сплетни о знаменитостях, «Еженедельник развлечение», который освещает спортивные состязания и развлекательные мероприятия, «Шеф-повар», посвящающий себя ресторанной критике, и «Поразительно!» - нечто вроде фабрики слухов и домыслов. Я многое вынесла для себя из чтения этих изданий. Или... Ну, по крайней мере, ознакомилась с разными стилями письма.",
+                "Title": "More About Charlotte: II",
+                "Content": "When I first started working as a journalist, I didn't know anything about how to write the news, so I had to figure it all out for myself by reading articles by other people. As well as The Steambird, I also looked at some other independent publications out there, which tend to be more specialized. For example, there's \"The Observer\" for celebrity gossip, \"Leisure Weekly,\" which focuses on competitive sport and other entertainment news, \"Top Chef\" for those who like to read... all the food critiques in one place, and \"Bedazzled!\" which is just sort of a glorified rumor and speculation mill. I learned a whole lot from reading all those papers. Or... Well, I at least learned how to master a bunch of different writing styles.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Шарлотте III",
-                "Content": "Однажды я полгода работала под прикрытием для разоблачительной статьи о торговце некачественной едой. Я переоделась бродягой, проникла на заднюю кухню, устроилась кухонной работницей и оставалась там до тех пор, пока не собрала достаточно веских доказательств. Затем я изложила всё это в статье и опубликовала её в газете. Отклик был бурным. Виновные, конечно, понесли наказание за свои преступления, но это не помешало им начать на меня охоту. Каждый день, приходя домой, я видела письма с угрозами, лежащие на моем прикроватном столике, а входную дверь редакции забрасывали грязью... «Паровая птица» быстро направила жалобу жандармам, а меня отправили в Мондштадт писать репортаж о «Священном призыве семерых». Только спустя какое-то время я смогла спокойно вернуться в Фонтейн. Такие вещи случаются постоянно. Я, честно говоря, не знаю, как с этим справляется Евфрасия...",
+                "Title": "More About Charlotte: III",
+                "Content": "I once spent six months working undercover for an exposé piece about a merchant who was selling shoddy food products. I disguised myself as a vagrant, infiltrated the back kitchen, took a job as a kitchen hand, and stuck around until I'd gathered enough solid evidence about their misdeeds. Then, I put it all in an article and had it published in the paper. The backlash was intense. They were punished for their crimes, sure, but that didn't stop them from launching a vicious campaign of vengeance against me almost immediately. I was coming home to threat letters sitting on my bedside table on a daily basis, and we'd also find mud slung on the front door to our office... The Steambird quickly filed a report to the Gardes, and I was sent to Mondstadt to report on Genius Invokation TCG. It took a while before I could safely return to Fontaine. These kind of things happen all the time. I honestly don't know Euphrasie deals with it...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Шарлотте IV",
-                "Content": "Я всегда была любопытной. Ещё в детстве, задолго до того, как я задумалась о журналистике, я была убеждена, что в каждом уголке таятся секреты и тайны... Для меня мир - это огромный кладезь спрятанных сокровищ - бесчисленных историй, которые только и ждут, чтобы их раскрыли. Каждый раз, когда я вижу потенциальную тайну, я делаю снимок на камеру и добавляю его в свою коллекцию. Эти фотографии - как моя личная карта сокровищ... Я постоянно возвращаюсь к ним, пытаясь найти новые способы расшифровать их и раскрыть истину.",
+                "Title": "More About Charlotte: IV",
+                "Content": "I've always been a very curious person. Even as a kid, long before I ever thought about going into journalism, I was always convinced that secrets and mysteries were lurking in every corner... To me, the world is a giant hoard of hidden treasure, with countless stories waiting to be uncovered. Every time I see something where I think a secret might be hiding, I snap a photo with my Kamera and add it to my collection. These photos are like my own personal treasure map... and I'm constantly going back to them, trying new ways to decipher them and expose the truth.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Шарлотте V",
-                "Content": "Меня не волнует, насколько значимы эти скрытые истины, что за ними кроется и какими будут последствия... Я просто хочу открыть их миру. Выражаясь языком искателей приключений, я думаю, что для меня... главное - это азарт погони, а не сокровища в конце. А ещё на этом пути мне встретилось много замечательных людей: мои друзья из Фонтейна, Евфрасия, которая считает меня прирождённой журналисткой, и такие люди, как ты, которые присоединяются ко мне в поисках правды. Без чужой помощи я бы, наверное, так и осталась девчонкой, которая носится по городу, беспорядочно снимая всё подряд... Знаешь, я нечасто оказываюсь в роли человека, у которого берут интервью, и это... было очень приятно.",
+                "Title": "More About Charlotte: V",
+                "Content": "I don't really care whether these hidden truths are significant, what they mean, or what the wider ramifications are... I just want to bring them into the light of day. To put it in adventurer terms, I guess for me... it's all about the thrill of the chase, and not the treasure at the end. I've also met a lot of people along the way: all my Fontaine friends, Euphrasie, who believes I was born to be a journalist, and people like you, who join me in the search for the truth. Without everyone's help, I'd probably still be that nosy kid who runs around furiously snapping photos like a lunatic... Anywho... It's not often that I get to be the interviewee, but... this has been a real pleasure.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Шарлотты",
-                "Content": "Я коллекционирую объективы. Все они обладают разными достоинствами - у одних невероятный диапазон фокусных расстояний, у других - широкий обзор. А ещё есть новинки, которые позволяют накладывать на изображение специальные эффекты. Вот, например, этот объектив: если сделать с его помощью портретное фото, то лицо будет казаться пухлым... Давай, я тебя сфотографирую! И тебя, Паймон!",
+                "Title": "Charlotte's Hobbies",
+                "Content": "I love collecting different Kamera lenses. They all have different strengths — some might have an incredible range of focal lengths, others might have a really wide field of view. Oh, and there's also more novelty ones that can apply special effects to the image. Take this one, for example — when you take a portrait photo with this, it turns their face all chubby... C'mon, I'll take one of you! And you, Paimon!",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Шарлотты",
-                "Content": "У меня сложилась не самая лучшая репутация в глазах некоторых людей - думаю, это связано с тем, что я иногда бываю немного... жёсткой на интервью. И теперь, когда я прихожу задавать вопросы, меня часто ждут с настороженностью... Эх. Но в свою защиту скажу, что на некоторых действительно приходится давить, иначе они не раскроются...",
+                "Title": "Charlotte's Troubles",
+                "Content": "I've ended up with a less-than-favorable reputation in some people's eyes — I think it's because I can sometimes be a little bit, um... intense in interviews. Now, whenever I show up to interview someone, they're always really wary of me... *sigh* But in my defense, with some people, you really have to put the pressure on or they won't open up...",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Сладкое - моя слабость. Сколько бы я ни съела за обедом, никогда не откажусь от десерта. Как говорит моя мама... В моём желудке всегда есть специальное местечко для сладкого!",
+                "Title": "Favorite Food",
+                "Content": "Hehe, sweet things are my weakness. However big the main meal, I can always manage a dessert or several. Or as my mother puts it... There's always a special place reserved in my stomach for dessert!",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Терпеть не могу острое. Как будто мой желудок оснащён сверхчувствительным детектором специй или чем-то в этом роде, потому что даже самый слабый намёк на чили приводит его в действие. Один маленький кусочек - и желудок начинает болеть... и так на весь день, ох...",
+                "Title": "Least Favorite Food",
+                "Content": "Spicy food doesn't agree with me at all. It's like my stomach is fitted with a super-sensitive spice detector or something, 'cause even the mildest hint of chili will set it off. One small bite and the stomachache begins... and it always lasts for like an entire day, ugh...",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "А ты отлично готовишь! Не хотите завести кулинарную колонку в нашей газете? Я уже придумала, как её вписать.",
+                "Title": "Receiving a Gift: I",
+                "Content": "You're a good chef! Any interest in starting a culinary column in our paper? I know just how we could slot you in.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Неплохо... Научишь меня это готовить?",
+                "Title": "Receiving a Gift: II",
+                "Content": "Hey, not bad... Would you mind teaching me to make this some time?",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Ух... Сочная новость... с душераздирающей концовкой...",
+                "Title": "Receiving a Gift: III",
+                "Content": "Whewee... This is uh, a juicy news story... with a gut-wrenching conclusion...",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "С днём рождения! Ты уже читал{F#а} сегодняшний номер «Паровой птицы»? Я опубликовала там поздравление с днем рождения для тебя, хе-хе... Подожди, у тебя нет газеты? Ничего страшного, я как раз купила по дороге из редакции. Смотри! Пришлось постараться, чтобы поздравление попало в номер!",
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Did you read today's Steambird yet? I put a birthday greeting in there for you, hehe... Wait, you still haven't bought a copy? No problem, I picked one up before leaving the office. Look — here it is! I fought pretty hard to get it on this page.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Какое странное и прекрасное чувство... Я должна это записать.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "What a strange and wonderful feeling... I've gotta write this down for my records.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Значит, эта штука действительно повышает силу? Я думала, что это всё слухи, а теперь вот убедилась на собственном опыте...",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "So this stuff really does boost people's strength, huh? I thought it was all rumors, but now here I am, experiencing it for myself...",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Ты уже делал{F#а} подобное для других? Для этого требовались такие же материалы или нет? А ещё мне интересно... О, прости, профессиональная привычка.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Have you done this for other people in the past, too? Were the materials you used different, and if so, how? Also, I'm wondering... Uh, sorry. Force of habit.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Вот это да! Мой мозг действует быстрее, а у моего тела больше энергии... Теперь от меня не ускользнёт ни одна новость! Но сначала давай сделаем фото на память об этом прекрасном моменте.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Holy smokes! My mind can think faster, my body has more energy... There's not a news story out there that can escape me now! But first things first — let's take a photo to commemorate this beautiful moment.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Скажи «сыр»!",
+                "Title": "Elemental Skill: I",
+                "Content": "Say cheese!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Улыбочку!",
+                "Title": "Elemental Skill: II",
+                "Content": "Smile!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Прими позу!",
+                "Title": "Elemental Skill: III",
+                "Content": "Hold that pose!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Настоящая бомба!",
+                "Title": "Elemental Burst: I",
+                "Content": "Truth bomb!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Экстренные новости!",
+                "Title": "Elemental Burst: II",
+                "Content": "Breaking news!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Эксклюзивная новость сражает наповал!",
+                "Title": "Elemental Burst: III",
+                "Content": "Hard-hitting exclusive!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "О! Выглядит неплохо.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Ooh! This looks alright.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Хотелось бы взять интервью у того, кто это здесь оставил.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "I wish I could interview whoever left this stuff here.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Сомневаюсь, что кто-то до сих пор это ищет...",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I doubt anyone's still looking for these...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Я продолжаю съёмку...",
+                "Title": "Low HP: I",
+                "Content": "I'm getting this all on Kamera...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Я не закончила с новостями!",
+                "Title": "Low HP: II",
+                "Content": "There's still news to report!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Камера ещё работает!",
+                "Title": "Low HP: III",
+                "Content": "My Kamera's still working!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Осторожно!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Careful!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Я не стану писать твой некролог!",
+                "Title": "Ally at Low HP: II",
+                "Content": "I'm not writing your obituary!",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Передай фотографии в «Паровую птицу»...",
+                "Title": "Fallen: I",
+                "Content": "Take these photos to The Steambird...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Хотя бы... я всё записала...",
+                "Title": "Fallen: II",
+                "Content": "At least I documented everything...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Заголовок... Ещё нужен заголовок...",
+                "Title": "Fallen: III",
+                "Content": "Headline... Still needs a headline...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Как грубо!",
+                "Title": "Light Hit Taken: I",
+                "Content": "How rude!",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Моя камера!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "My Kamera!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Начнём интервью!",
+                "Title": "Joining Party: I",
+                "Content": "Let's get this interview started!",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Есть новости?",
+                "Title": "Joining Party: II",
+                "Content": "What's the news?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Чем ближе к месту событий, тем достовернее новости!",
+                "Title": "Joining Party: III",
+                "Content": "Nearer to the action is closer to the truth!",
                 "Tips": []
             }
         ]
@@ -454,8 +454,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "«Мой объектив ничего не упустит»",
-                "Desc": "Наряд Шарлотты. «Если ваш репортаж недостаточно реалистичен, то это потому, что вы недостаточно близки к месту события». Шарлотта часто так говорит о журналистике. Иногда, правда, она добавляет: «Но, конечно, может быть, дело в том, что ваш объектив просто не очень хорош».",
+                "Name": "\"All Is Overt Through My Lens\"",
+                "Desc": "Charlotte's outfit. \"If your reporting isn't real enough, it's because you're not close enough.\" Charlotte often has this to say about journalism. Sometimes, however, she adds: \"But of course, maybe it's that the lens you're using just isn't that great.\"",
                 "Icon": "",
                 "Quality": 0
             }
@@ -463,9 +463,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108612,
             "JD": 108526,
-            "Name": "<b>Эксклюзив: Колонка деликатесов</b>",
-            "Eff": "Восстанавливает 130 ед. выносливости.",
-            "Desc": "Особое блюдо Шарлотты. Закуски, которые она постоянно держит в руках в неустанной погоне за сенсациями. Она смотрит по сторонам, и взволнованный ритм её шагов вдруг сбивается и заглушается хрустом жареных рыбных палочек... Новость ещё не успела превратиться в настоящую историю, а радость и удовлетворение в её сердце уже достигли апогея.",
+            "Name": "<b></b>",
+            "Eff": "Restores 130 Stamina.",
+            "Desc": "Charlotte's specialty. A snack that she stuffed in your hands while you accompany her on a relentless pursuit of exclusive scoops. You glance at her skipping beside you, and the excited rhythm of her steps slowly overlaps with the crackling of crispy fried fish fillets in your mouth... Though this latest news has yet to be turned into a finished story, the joy and contentment in your heart has already reached its peak.",
             "Recipe": {
                 "100084": 3,
                 "100080": 3,
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Эксклюзив</b>",
-            "Desc": "Именная карта.<br>«Во-первых, это эксклюзив, и он точно вызовет большой резонанс! Во-вторых, в газете сказали, что ситуация развивается слишком медленно, поэтому они переходят на пресс-релиз... В-третьих, человек, написавший пресс-релиз, завтра будет выступать в оперном театре \"Эпиклез\" в качестве обвиняемого, поэтому они решили всё-таки опубликовать мой материал!»",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"One, I've written an exclusive, and it's going to generate a lot of buzz for sure! Two, the newspaper said the situation is developing too slowly, so they're changing to a press release instead... Three, the person writing the press release will be in the Opera Epiclese as the defendant tomorrow, so they've decided to run my piece after all!\"",
             "Pic": "UI_NameCardPic_Charlotte_P"
         }
     }

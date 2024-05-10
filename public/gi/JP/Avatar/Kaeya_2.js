@@ -4,477 +4,477 @@ var _AvatarFetterConfig_ = {
     "15": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "ガイア · アルベリヒは、造酒名家「ラグヴィンド」家の養子である。<br>彼がディルック · ラグヴィンドを「義兄」と呼ばなくなってから、随分長い時間が経った。<br>今のガイアは、西風騎士団の騎兵隊隊長。頼れる行動派で、ジンから信頼されている人物である。<br>そして、このモンドで何かアクシデントが起こった時、その後始末をするのはいつもガイアなのである。",
+                "Title": "Character Details",
+                "Content": "Kaeya Alberich is an adopted son to the Ragnvindr Family, the renowned wine tycoon.<br>It has been a long time since he last called Diluc Ragnvindr \"brother.\"<br>Kaeya currently serves as the Cavalry Captain of the Knights of Favonius, and is trusted by Jean.<br>Kaeya is often the one wrapping things up in every incident that occurs in Mondstadt's vicinity.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "面白いことに、この騎兵隊隊長と最も遭遇できる場所は、騎士団本部ではなく、夜の酒場だ。<br>ガイアはよく一人でカウンター席に座り、モンドで有名な混成酒「午後の死」を飲みながら、酒好きなモンドの住民たちと会話を楽しむ。<br>彼は、モンドの酒飲みと年寄りの間で特に人気があり、「安心して孫娘を託せる男」という称号すらある。<br>会話を楽しみながら、ゆっくりと酒を嗜む。これほど親しみやすい男を、西風騎士団の騎兵隊隊長と結びつけることは難しい。<br>ガイアの酒の相手は、すでにほろ酔い状態の狩人もいれば、酒好きな盗賊もいる。しかし警戒心がどれほど強い者でも、ガイアの前ではつい本音を漏らしてしまう。<br>その後が悪夢となるか、それともなんともない冗談で済むか、それは相手がうっかり話してしまった内容次第である。<br>「誰もが秘密を持っているが、皆がそれを正しく扱う方法を理解しているわけではない」<br>少し憎たらしい微笑みを浮かべながら、ガイアはそう言った。",
+                "Title": "Character Story 1",
+                "Content": "It is a curious fact that your best chance of finding Kaeya is not by visiting the Knights' headquarters, but by frequenting the taverns at night.<br>Kaeya is often found sitting at the bar, gossiping with the city folk, and sipping the famed Mondstadt beverage, Death After Noon.<br>He is surprisingly popular among the elderly of Mondstadt, even earning himself the title of \"top candidate for grandson-in-law.\"<br>It's hard to imagine someone as mischievous, amiable, and wine-loving as Kaeya being the Cavalry Captain of the Knights of Favonius.<br>Hunters and bandits alike are often among Kaeya's drinking buddies. As wary of him as they may initially be, all are ultimately disarmed by his smooth talking, and end up telling him everything he wants to know.<br>Depending on what they then make privy to Kaeya, their night may turn into an uncontrollable nightmare or remain one of harmless banter.<br>\"Everyone's got a secret, but not everyone knows what to do with it.\"<br>Says Kaeya, with his usual arrogant smirk.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "「正義は絶対的な原則ではなく、武力と策略のバランスによってできた結果だ。だからその過程で…あまり自分を追い詰めなくてもいいかと」<br>大団長ファルカの前で、ガイアはそう口にしたことがある。<br>結果が期待通りであれば、結末がどんな形であろうと、ガイアは気にしない。<br>その考えが、彼の型にはまらないやり方と、自由気ままな態度を作り上げた。まるで、刺激の強い「午後の死」のようである。<br>しかし、このような自分勝手なやり方は、多くの批判を招くものだった。<br>ある日、盗賊の首領を正面から討つため、ガイアは上古遺跡の守衛をわざと発動させ、敵の退路を断つことに成功した。しかし、それは同時に、自身と仲間を危険に晒すことになった。<br>こういう時、彼を信頼している代理団長ジンでさえも、頭を横に振るのだ。<br>しかし、ガイアはそんな事を少しも気にしていない。むしろ、他人に選択を迫られる状況を、楽しんでいるようにすら見える。<br>仲間が共に戦う時に見せた一瞬の迷いも、決死の戦いを前にした敵が恐怖を隠そうとする姿も、彼の大好物である。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "長い歴史を持つ醸造業はモンドに富を運び、そしてその富は盗賊と魔物を引き寄せた。<br>影に潜むそれらの根源は複雑で、集まる理由も様々である。モンドに侵入してくる盗賊と魔物に抵抗するため、ガイアは剣だけでなく、その頭脳とユーモアセンスをも駆使して敵を倒す。<br>ある若い騎士が、数年かけて観察し得た結果は、彼自身も信じられない内容だった——<br>名酒「午後の死」の出荷時期が過ぎると、城内外の襲撃報告は大幅に減る…そしてそれは、次の「午後の死」が出荷されるとまた増え始めるのだ。<br>若い騎士は緊張した顔つきで、報告書を情報整理に長けた騎兵隊長ガイアに見せ、彼からアドバイスをもらおうとした。<br>目の前の不安そうな騎士を見ながら、ガイアは怪しく微笑みながら答える。「…いい考えだ、参考にさせてもらうぜ」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "普段のガイアはかなり饒舌な人だが、自身の過去に関することになると、口を固く閉ざしてしまう。<br>たとえそれが、大団長の命令であっても、彼は詳しく話そうとせず、当たり障りのない言葉で、自分の身の上を説明した。<br>「あれは十数年前、ある夏の日の午後。俺は父に連れられ、アカツキワイナリーの前を通りかかった」<br>「『ブドウジュースを買ってくる』そう言ったのを覚えている。しかし父は行ったきり、二度と帰ってこなかった」<br>「クリプス様が助けてくれなかったら、あの嵐の夜に、俺はもう死んでいたかもな」<br>理にかなった説明に聞こえるが、それは真実を隠すための嘘だ。<br>あの午後にあった本当の出来事を、ガイアは誰にも教えたことがない——<br>「これはお前のチャンスだ。お前は我々の最後の希望だ」<br>父親が彼の薄い肩を強く掴んでいる。その目は、彼を通り抜け遥か遠い先を見ていた。<br>地平線の果てに、親子の故郷カーンルイアがある。<br>ガイアは、あの憎しみと期待が混ざった眼差しを忘れることはない。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "数年前、モンドにいた一際目を引く二人の少年を、今でも多くの住民が覚えている。<br>一人は完璧な紳士、ディルック。在りし日の彼は、剣を執る優雅な剣士で、優しい笑顔と自信に溢れる姿が印象的だった。<br>もう一人は異国の風貌を持つ庶務長ガイア。あの時の彼はディルックの友人、協力者、そして「頭脳」であり、ディルックの戦いの後始末をしていた。<br>彼らは、まるで心が通じ合う双子のように、表と裏からモンドを守り、一度も失敗したことがなかった。<br>…あの暗い日までは。ディルックが護衛をしていた馬車隊が、森で魔物の襲撃を受けたのだ。<br>あれは、ガイアにとって初めてで唯一の失敗だった。<br>彼は急いで現場に向かったが、到着した時にはもう何もかもが終わっていた。<br>彼とディルックの「父親」は、正体不明の力を操って魔物を撃退したが、その力の反動により命を落とした。<br>ガイアもディルックも目の前の光景に呆然とし、騎士が持つべき冷静さを失っていた。<br>「クリプス様のような人でも、危険な力に手を出すとはな」<br>悪い考えが頭をよぎり、ガイアは微笑んだ——<br>「この世界は、本当…面白い」<br>共通の「父親」を失った夜、二人の少年は別々の道を歩き始めた。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "ある名簿",
-                "Content": "騎士団の公文書に書かれた名前のリストが、『アンゲロス探偵集』に挟まれてている。<br>リストにはモンド内や郊外の盗賊、傭兵と宝盗団の中高層人物の名前及び、その活動範囲や個人情報が記載されている。<br>そのうちの十数人の名前が丸で囲まれており、隣に「退屈すぎるとまずいから」と書かれていた。<br>このリストに対しガイアは「酔っ払って適当に書いたのだ」とコメントした。<br>ガイアが、わざとこのリストを見せてくれた気がしてならないと思うが、その証拠はどこにもないのだ。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "ガイア · アルベリヒが「神の目」を手に入れたあの夜、モンドの空から大雨が降っていた。<br>この日の午後、クリプス · ラグヴィンドが無理やり邪な力を使用し、結局「邪眼」のフラッシュバックに襲われた。父を苦しみから解放しようと、ディルック · ラグヴィンドは自らの手で父にとどめを刺した。<br>養子であるガイアは隣で見ていただけであった。養子の彼は親子の惨劇に溶け込めなかった。<br>あの夜、クリプスを弔うようにモンドの空から大雨が降っていた。<br>ガイアには人に知られていない一面がある——彼はカーンルイアがモンドに送り込んだスパイであった。この使命を果たすために、生みの父はガイアを異国に見捨てた。当時のガイアを引き取ったのはクリプスとモンドであった。<br>カーンルイアとモンドが戦争になったら、どっちにつく？自分を見捨てた生みの父と自分を引き取ってくれた養父、どっちを助ける？<br>長い間、ガイアはこの答えのない問題で苦しんでいた。本音を言わない彼にとって、忠誠と使命、真心と幸福は同時に手に入れない。<br>だがクリプスの死がこのバランスを崩した。苦しみから解放されたと同時にガイアは自分の利己的な気持ちを恥と思った。養子であった彼はクリプスを救うべきであったが、彼は間に合わなかった。義兄弟として彼はディルックと共に苦しみを分かち合うはずであったのに、彼はただ後ろに隠れて古い陰謀を考えていた。<br>罪悪感に追われて、ガイアはディルックの部屋のドアを叩いた。土砂降りの雨が嘘の匂いを洗い流し、ガイアの秘密は暴かれた。<br>ディルックが憤るのをガイアはもう予想した。兄弟二人が剣を抜き相手に向けた。嘘つきの報いだと、ガイアは心に思っていた。<br>だが戦いが始まると、ガイアは初めて身体中に迸る凄まじい元素力を感じた。今までディルックの影響で彼はずっと自分の実力を隠していた。全力を出して自分の兄と向き合ったのは今回で初めてであった。<br>冷たくて、脆い元素の力が剣先を経由しディルックの炎へと。赤と青の力がぶつかり、凄まじい嵐を形成した。そしてガイアの「神の目」はこの時に誕生した。<br>あの日から、ガイアと彼の義兄弟の間に少し変化が起こった。だが彼は一切口にしない、自分の「神の目」の由来を教えないように。<br>たとえそれが全力の一戦の記念、家族に本音を語った結果でも、ガイアはそれを自分への警告としか思っていない。そして嘘の重みを背負いながら生きていくと。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "西風騎士団、ガイア。お前に同行させてもらうぜ。騎士団のつまらないことよりも、お前の護衛の方がよっぽど面白そうだからな。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 暇",
-                "Content": "お前もサボることがあるんだな。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 騎士団",
-                "Content": "騎士団の仲間たちも今じゃ忙しくて手が回らないんだ。フフン。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · だらだら",
-                "Content": "随分と長居したな。そろそろ体を動かさないと、カビが生えちまうぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "この雨なら、氷の力ももっと強くなるはずだ。面白い。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日 · 逸話",
-                "Content": "フフ、せっかくの雪だ。怪談でもしてやろう。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日 · 寒さ",
-                "Content": "どうした？寒いのか？",
-                "Tips": []
-            },
-            {
-                "Title": "風の日…",
-                "Content": "本当に平和だな。しかし、いつまで続くことやら。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "今日という日を楽しめよ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "よっ、ちょっと酒場に行かないか？",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "お前、まさか暗いところが苦手なんじゃないよな？へぇ？どうやら…新しいネタが手に入ったようだ。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "これで帰るのか？じゃあ、またな。あまり俺を待たせるなよ。",
-                "Tips": []
-            },
-            {
-                "Title": "ガイア自身について…",
-                "Content": "最近アビス教団に余計なことをされてない？何か悩みがあるなら俺に言ってみろ。",
-                "Tips": []
-            },
-            {
-                "Title": "雇用関係について…",
-                "Content": "俺が必要な時はいつでも呼んでくれ。雇用関係がどうとかは気にするな。",
-                "Tips": []
-            },
-            {
-                "Title": "実力について…",
-                "Content": "ほう？俺たちの雇用関係なんか気にするな、何度だって俺を呼べ。ボス？フフン、俺の本当の実力にビビるなよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "「神の目」の原理が分からない？うん…そうだな、例を挙げよう。視線を導く器官が目なら、元素の力を導く器官が「神の目」だ、簡単だろ？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "酒は好きか？蒲公英酒は格別なんだ。何だと？まだ酒を飲める歳じゃない？ハハハ、じゃあ、モンドのアップルサイダーを飲んでみろ。美味い店を知っているんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "ドラゴンスパインのフクロウを見たことあるか？そいつと目が合うと、何もかも見通されているような気分になるんだ、けど相手のことは一切分からない……なかなかそそるやつだと思わないか？",
-                "Tips": []
-            },
-            {
-                "Title": "ジンについて…",
-                "Content": "ん？代理団長か？しっかり支えてやってくれよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リサについて…",
-                "Content": "リサか…何があっても期限までに本は返せよ。この前、そのことで彼女を怒らせちまってさ、今でも左腕の骨が痺れてるんだよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "アンバーについて…",
-                "Content": "偵察騎士は利口で正義感のあるいい騎士だ。彼女の前では絶対に悪いことするなよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディルックについて…",
-                "Content": "ディルック？子供の頃は可愛かったけどな。今じゃ自分の世界に閉じこもったままだ……要するにつまらないヤツってことさ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "クレーについて…",
-                "Content": "クレーはどうやらまだ代理団長を躱すコツを理解してないようだな。せっかく、教えてやったのに…ははっ、冗談だ、代理団長には言うなよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "アルベドについて…",
-                "Content": "アルベドか、優雅で落ち着いていて才能もある、俺はかなり気に入っているぜ。なんだ？お前も気に入ったのか？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディオナについて…",
-                "Content": "ディオナの作った酒を飲んだか？なんだ、まだ酒を飲める歳じゃないのか。はぁ、残念だ、この楽しみをお前と共有できないとは、実に残念だ。早く大人になりなよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ファルカについて…",
-                "Content": "今の西風騎士団に、大団長のようなやり方をできる人物がいなくて残念だ。はぁ、俺はああいう人こそ気に入っているのに。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "フィッシュルについて…",
-                "Content": "なに？フィッシュルが片目を隠す姿は「断罪の皇女」のイメージにそっくりだと？はははっ、それなら俺も王族の末裔だな、そうだろ？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ノエルについて…",
-                "Content": "この後輩の面倒を見るようにと、代理団長にお願いされた。だが、彼女は物分かりが良くて、あまり気を配る必要もない。なかなか、いい線いってると思うぜ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ロサリアについて…",
-                "Content": "ははっ、シスター · ロサリアの秘密を知りたいのか？そいつは教えられないな。だが、面倒事は面倒臭がるし、やる気が出ない時は出ないとはっきり言うヤツだ。この点に関しては誰かさんと比べて、自分に正直でいいヤツだと思うぜ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "スクロースについて…",
-                "Content": "スクロースのやつは内気で物静かに見えるが、彼女の実験室にはものすごいもんが隠されてるって聞いたぜ。ああ、刺激的で…明らかに普通じゃないもんがな。…ん？俺？俺が女性の部屋をこっそり見るようなやつだと思ってるのか？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "コレイについて…",
-                "Content": "コレイ？本当になつかしい名前だ。俺に聞くなんて分かってるじゃないか。過去に何があったか教えてやってもいいぜ。ありのままを伝えるために…いっそ——すべて最初から話そう！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ミカについて…",
-                "Content": "最初のころ、ミカが結構なあがり症なのを見て、ちょっとした冗談を言ってやったんだ。だが、そのせいでさらに緊張させちまって、ひきつった笑顔を浮かべてな…挙句の果てに、謝罪の手紙まで送ってきたんだ。ハハッ、この単純で素直な気質は、シュミット家の遺伝と言うべきか？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ガイアを知る · 1",
-                "Content": "騎兵隊長の肩書なんて大したもんじゃない。そう言えば、モンドの騎兵は全員、大団長に連れていかれたぞ。ハハハ。",
-                "Tips": []
-            },
-            {
-                "Title": "ガイアを知る · 2",
-                "Content": "西風騎士団には全部で10人の隊長がいるんだ。だけど、全員に隊長の実力があるわけじゃないんだ。",
+                "Title": "Character Story 2",
+                "Content": "\"Justice is not an absolute principle, but is the result of striking that fine balance between strength and strategy. As for the details of how it's done... Don't worry yourself too much about that.\"<br>Kaeya once said these words in front of Grand Master Varka.<br>As long as everything falls into place the way he expects in the end, Kaeya doesn't care all that much about how it's done.<br>This cavalier attitude is what defines his character.<br>Not that different from Death After Noon's wild and explosive taste, one might add.<br>However, his reckless approach to things is not uncontroversial.<br>Once, in order to force a bandit leader into facing him directly, Kaeya triggered the Ruin Guard at an ancient ruin to cut his opponent off, putting his own men at risk in the process.<br>It's times like these when even Jean, who puts a lot of trust in Kaeya, finds herself shaking her head in disapproval.<br>Not that this bothers Kaeya, of course. On the contrary, he actually enjoys putting people into the difficult position of making tough decisions.<br>He takes pleasure in seeing the hesitation in his comrades' eyes in the moment just before they dive into battle with him, just as he takes pleasure in the look of fear in his enemies' eyes as they face off against him.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ガイアを知る · 3",
-                "Content": "俺の目？俺の目なら問題ない。体の一部を覆い隠すのは普通だろ？服やズボンだって同じことじゃないか。",
+                "Title": "Character Story 3",
+                "Content": "The flourishing winery business in Mondstadt has been a great source of prosperity in the region over the years. This prosperity often entices greedy bandits and monsters to the area.<br>They are a motley bunch who hide in the shadows, and their backgrounds, motives, and allegiances are varied and complex.<br>Kaeya battles against this threat to Mondstadt not only with his sword, but also with his smarts and his wit.<br>A young knight once dedicated years of his life to studying threats in and around Mondstadt, and reached an astounding conclusion:<br>When Death After Noon is out of season due to lack of supply, the number of reported incidents inside and outside the city show a drastic decrease, and this remains the case until Death After Noon returns to the market...<br>The young knight showed his findings to Cavalry Captain Kaeya in hopes of getting some advice from him.<br>\"Interesting. I'll look into it.\" Kaeya answered, with a wry smirk on his face.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ガイアを知る · 4",
-                "Content": "カーンルイア？ほお～いろいろ知ってるな。カーンルイアの栄光はとっくに消えているよ。今残っているものは全員罪人だ。あいつらのことを気にする必要なんてないだろう。",
+                "Title": "Character Story 4",
+                "Content": "Generally speaking, Kaeya is an easy person to have a conversation with. The only topic that you will never hear him discuss is his past.<br>Even when the Grand Master demanded information on his background, Kaeya skirted around the issue and gave only vague answers devoid of details.<br>\"One afternoon near the end of summer a decade ago, my father and I passed by the Dawn Winery.\"<br>\"'I'll go get us some grape juice for the road,' he said, but he never came back.\"<br>\"If Master Crepus hadn't taken me in, I doubt I'd have made it through the storm that night.\"<br>This matter-of-fact description hides a carefully constructed lie.<br>Kaeya has never once spoken the truth about what happened that afternoon:<br>\"This is your chance. You are our last hope.\"<br>Kaeya's father squeezed his son's lean shoulders as he spoke, seemingly looking right through Kaeya to some place far beyond.<br>On the other side of the horizon sat their distant homeland of Khaenri'ah.<br>Kaeya would never forget the look of both hope and hatred in his father's eyes as he uttered those words.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "ガイアを知る · 5",
-                "Content": "俺たち、知り合ってからそんなに経つのか。お前との旅は、俺の人生の中で一番面白いことだろうな。これからも俺をガッカリさせないでくれよ。",
+                "Title": "Character Story 5",
+                "Content": "Many citizens still remember the two most eye-catching young gentlemen in all of Mondstadt a few years ago.<br>One of them was the dapper Diluc, an elegant swordsman who always had a warm smile and a confident posture.<br>The other was the eccentric Kaeya. He was Diluc's friend, supporter, and sounding board, ensuring he got through every challenge he faced smoothly.<br>They were almost like twins, knowing each other's thoughts and intentions without a word, protecting Mondstadt in both light and dark.<br>...Until that fateful day, now ingrained deep in Kaeya's memory, when the convoy that Diluc was escorting was attacked by a huge monster.<br>It was the first and only time that Kaeya failed in his duty.<br>By the time Kaeya finally reached Diluc, it was all over.<br>The power their father had used to successfully fend off the attack backfired, taking their father's life.<br>Both Kaeya and Diluc were shocked by what they had witnessed, losing the calm composure a knight should retain.<br>\"Even someone like Master Crepus would submit to such a dangerous and evil power...\"<br>Sinister thoughts flashed through Kaeya's mind, and he simply smirked:<br>\"This world is truly... fascinating.\"<br>All while their father lay dead in a pool of his own blood. It was on that night that the two sons' paths diverged.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "ガイアの趣味…",
-                "Content": "酒を味わうのも一種の芸術だ。モンドの酒は風の神の恵みなんだ。しっかり味わわなくちゃ、この幸せがもったいないだろ。",
+                "Title": "A List",
+                "Content": "Between the pages of \"The Adventures of Angelos,\" you find a list of names written on a sheet of official Knights of Favonius letterhead paper.<br>It meticulously records the details of bandits in the city and further afield, as well as mercenaries and mid-to-senior-level Treasure Hoarder members, listing for each entry a name, position, area of activity, and personal profile.<br>A dozen or so names are circled, with a note in the margin saying \"Otherwise, things would get too boring.\"<br>When questioned about it, Kaeya's response is \"I suppose I must have gotten drunk and started scribbling nonsense.\"<br>Your gut feeling is that Kaeya purposely let you see this list, but you have no way of proving it.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "It was raining heavily in Mondstadt on the night that Kaeya Alberich received his Vision.<br>Earlier that day, Crepus Ragnvindr had wielded the power of a Delusion — only to become its victim when it backfired. To set his father free from the unbearable agony, Diluc Ragnvindr took his life.<br>Kaeya was Diluc's brother by adoption and was always by his side, but on this occasion Kaeya did not partake in the final moments shared between father and son.<br>The torrential rain that set in on Mondstadt that night seemed to be a sign of the heavens' grief at the passing of Master Crepus.<br>There was a side to Kaeya that he kept hidden from the world: in truth, he was an agent of Khaenri'ah, placed in Mondstadt to serve their interests. His father had abandoned him in this strange and unknown land to fulfill this mission, and it was Master Crepus and the city of Mondstadt that had welcomed him with open arms when they found him.<br>If Khaenri'ah and Mondstadt went to war, which side should he support? To whom should he offer his assistance: his birth father, who had ruthlessly abandoned him? Or his adoptive father, who had loved him and raised him?<br>For the longest time, Kaeya had agonized over these impossible questions, caught between the opposing demands of loyalty and duty, faced with an impossible choice between truth and happiness.<br>But now, Crepus' death upset this delicate balance. He felt liberated, but also ashamed of how selfishly he was responding. As an adopted son, he should have saved Crepus, but he had arrived moments too late. As a brother, he should have shared in Diluc's grief, and yet as their father lay dying on the ground, he had hung back behind his brother, that ancient plot running through his mind.<br>Consumed by guilt, Kaeya knocked on Diluc's door. As the rain poured down, the shroud of secrecy was washed away and all lies were revealed. Kaeya had finally come clean.<br>He had anticipated Diluc's anger. The brothers drew their blades, this time pointing them at each other. Kaeya felt that this was his punishment for a lifetime of lies.<br>But as the two crossed blades, Kaeya was overcome by the sensation of great elemental power surging through him. For years, he had stayed out of the way in his brother's shadow. But now, for the first time ever, he was facing his brother as his true self.<br>Bitterly cold and brittle elemental energy burst forth from the tip of his sword to meet Diluc's searing flames head-on. The clash of crimson fire and azure ice created a sudden swirl of wind that stunned them both. This was the grim moment at which Kaeya's Vision appeared.<br>Since that day, Kaeya and Diluc have gone their separate ways. But he never discusses it, just as he never discusses the origin of his Vision.<br>Though it is a reminder of a hard-fought battle, and the prize that he earned in exchange for revealing the unadulterated truth, Kaeya sees it as a stern reminder that he must live the rest of his life under the heavy burden of lies.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Kaeya, Knight of Favonius. Please allow me to join you on your journey. Guarding you on your journey sounds far more entertaining than any of the usual Favonius stuff.",
                 "Tips": []
             },
             {
-                "Title": "ガイアの悩み…",
-                "Content": "孤独？まさか。今まさに俺の横で喋っているヤツがいるだろ。",
+                "Title": "Chat: Nothing to Do",
+                "Content": "I didn't know you were such a slacker.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "モンド特製のスパークリング白ワインに蒲公英酒を3割ほど混ぜるんだ。苦味が完全に中和されるぞ。この酒は「午後の死」って言うんだ。美味いぞ。",
+                "Title": "Chat: Knights of Favonius",
+                "Content": "Hehe, seems all the other knights already have their hands full.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "ブドウジュースをそのまま飲むヤツがいるとはな。ほんの少し日数をかければ美味い酒になるのに……本当にロマンが分からんヤツだ。",
+                "Title": "Chat: Laziness",
+                "Content": "Come on, let's get moving. We're not frozen in place, after all.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "ほう、実にいい味だ。お前にこんな特技があったとはな。",
+                "Title": "When It Rains",
+                "Content": "Cryo is always far more effective in the rain. This is going to get interesting...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "美酒も一緒なら、もっと美味くなるだろう。",
+                "Title": "When It Snows: Anecdote",
+                "Content": "How about a ghost story to go with the snow?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "心配するな、ゆっくりと食べたいだけだ。もちろん、最後まで食べるさ。",
+                "Title": "When It Snows: Cold",
+                "Content": "What's wrong? Can't handle the cold?",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "めでたい日だ。今日は心から楽しめるといいな。",
+                "Title": "When It's Windy",
+                "Content": "What a pleasant breeze. I wonder how long it'll last?",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "へぇ、お前、やるなぁ。",
+                "Title": "Good Morning",
+                "Content": "Seize the day.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Hey, fancy joining me at the tavern for a bit?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "You're not scared of the dark, are you? That's... interesting.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Leaving already? See you next time, then. Don't make me wait too long, though.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kaeya",
+                "Content": "Is the Abyss Order causing you trouble? If there's anything bothering you, you know you can talk to me.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Employment Relationship",
+                "Content": "If you ever need me, let me know. Let's not make this a transaction relationship.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Strength",
+                "Content": "Oh? Well, if you're concerned about keeping things professional, maybe you can find more use for me on the front lines. How 'bout it, boss? Haha, just don't feel intimidated by what I can do.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Still struggling with how Visions work? Let's see... How can I explain it... The apparatus that allows us to see is our eyes. A Vision is the apparatus by which we control the elements. Simple, is it not?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "Do you drink wine? Dandelion wine has a unique body to it. Oh, you're underage? You should try Mondstadt's apple cider vinegar. I know just the place.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Have you ever seen the owl of Dragonspine? If you look directly at it, it seems to see right through you, while letting go of none of its own secrets... Quite fascinating, don't you think?",
+                "Tips": []
+            },
+            {
+                "Title": "About Jean",
+                "Content": "What? The Acting Grand Master? You need to give her your full support.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "Oh Lisa. Hmm... You'd better not forget to return your books on time. I made that mistake once and boy was she angry. My arm is still numb from last time...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Amber",
+                "Content": "That Outrider is a clever and righteous knight. Be careful not to step out of line in front of her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "Diluc? He was cute as a young lad. But nowadays he just seems to be in a world of his own... Overall, not much fun to hang out with.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Klee",
+                "Content": "Klee. Seems she has failed to elude the Acting Grand Master's investigative skills, despite the pointers I gave her... Haha, I'm kidding, no need to go reporting me or anything.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Albedo",
+                "Content": "Albedo, eh? Calm, collected, and incredibly talented. He's the type everybody likes, some even more so than others. What, you into him as well?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diona",
+                "Content": "Have you tried one of Diona's drinks? Oh right, you're still underage. Haha, such a shame, it truly is — to not be able to revel with you in such bliss. Hehe, I guess all we can do is wait for you to be old enough.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Varka",
+                "Content": "Now that you mention him, it is a shame there is no one in the Knights of Favonius to inherit the Grand Master's approach to his work. *sigh* I must say I really do appreciate people like him.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Fischl",
+                "Content": "Hmm? You think Fischl having one eye covered is very fitting given her title of Prinzessin der Verurteilung. Hahaha, if that's the case, that must also make me a descendant of some kind of former royal lineage, no?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Noelle",
+                "Content": "I was entrusted by the Acting Grand Master to work in the background to support Noelle. But there hasn't been much for me to concern myself with — she has a good head on her shoulders. Quite the relief.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Rosaria",
+                "Content": "Ahaha, you want to know about the secrets of Sister Rosaria? That... I cannot tell you. Though my impression of her is not bad — certainly better than a certain someone whose name I won't bother to mention. She's honest with herself. She casts off that which she has no time for and she doesn't feign motivation for affairs that do not interest her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sucrose",
+                "Content": "Sucrose may not be much of an extrovert in public, but as they say — it's always the quiet ones... Apparently, her laboratory is home to quite the eclectic range of implements and her experiments are more than just intellectually stimulating... All hearsay, of course. You don't seriously think I would go snooping around a fair lady's private quarters, do you?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Collei",
+                "Content": "Oh, Collei? Oho, now there's a name I haven't heard in a while... You came to the right person! Let me tell you her whole story, starting right from the very beginning, with all the delicious details!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Mika",
+                "Content": "When I first met Mika, he seemed like the nervous type, so I decided to joke around with him a little. I didn't count on that making him even more nervous... His smile looked as if it were plastered onto his face, and in the end, he even wrote me a letter of apology. Tsk-tsk. Does taking everything so seriously run in the Schmidts' blood?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Kaeya: I",
+                "Content": "The title of Cavalry Captain is nothing to get excited about. Now that I think about it, the Grand Master took all the cavalry from Mondstadt so there's none left for me to captain...",
+                "Tips": []
+            },
+            {
+                "Title": "More About Kaeya: II",
+                "Content": "There are a total of ten captains within the Knights of Favonius. But truth be told, not all of them have what it takes to be leaders.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Kaeya: III",
+                "Content": "My eye? My eye is fine. There's nothing unusual about hiding one's body parts from view. It's the same reason I wear pants... or any other item of clothing, for that matter.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Kaeya: IV",
+                "Content": "Khaenri'ah, huh? You sure know a lot! The legacy of Khaenri'ah is long gone. The sinners are all that's left, and they're not worth mentioning.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Kaeya: V",
+                "Content": "I didn't realize we'd known each other for so long now. Time flies! You know, following you on your journey might just be the most fun I've had in my whole life. I hope it stays that way.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Kaeya's Hobbies",
+                "Content": "Wine tasting is an art form. Mondstadt's wine is a gift from the Anemo Archon. It's only right that one should learn how to appreciate it.",
+                "Tips": []
+            },
+            {
+                "Title": "Kaeya's Troubles",
+                "Content": "Lonely? Me? Not with someone here nagging me all the time, that's for sure.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "Sparkling wine is a specialty of Mondstadt. Mix it with three parts Dandelion Wine and the bitterness disappears completely. This concoction is known as \"Death After Noon.\" Delectable.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I can't believe that some people actually drink grape juice... If they had a little more patience, they would find it ferments into the most exquisite wine. Hmph. So unromantic.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Ho! This is quite exceptional... You are full of surprises.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "You should serve this with wine, it would really add the finishing touch.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Ew... *Ahem* I'm just a slow eater... I'll finish it, don't worry.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Today is a day worth celebrating, I hope this day can bring you true happiness.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Hmm. Not bad.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "長いことお前の世話になってるな、礼を言うぜ。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "You always seem to be around to give me a hand. Thanks.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "力がまた強くなった…何だその目は、俺より興奮してるように見えるのは気のせいか。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Hmm, seems I'm getting stronger. I say, how is it you seem happier than me about it?",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "ただの同行者だと思っていたが、まさか俺のためにここまでしてくれるとはな…俺もきちんと応えないといけないな。旅を続けるんだ、友よ、全身全霊でもって応えよう。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "We were just traveling partners. I never thought I'd have you to thank for getting me to this point. Seems I really should respond in kind. Let us carry on, partner. The road ahead is still long.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "おとなしくしやがれ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Cool it!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "凍れ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Freeze!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "こいつはどうだ？",
+                "Title": "Elemental Skill: III",
+                "Content": "Dodge this!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "風邪ひくなよ。",
+                "Title": "Elemental Burst: I",
+                "Content": "Don't get frostbite.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "すまん、すまん。",
+                "Title": "Elemental Burst: II",
+                "Content": "Oh, so sorry!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "…この瞬間、お前は永遠を手にする。",
+                "Title": "Elemental Burst: III",
+                "Content": "This moment will be frozen in time.",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "お前って本当にせっかちだな。",
+                "Title": "Sprint Start: I",
+                "Content": "What's the hurry?",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ終了 · 1",
-                "Content": "フン～",
+                "Title": "Sprint End: I",
+                "Content": "*pant* Haha.",
                 "Tips": []
             },
             {
-                "Title": "風の翼を広げる · 1",
-                "Content": "風だ。",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Catch the wind.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "なかなか運がいいじゃないか！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "How fortunate!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "ふん、興味深い。",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Fascinating.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "ははっ、実に愉快だ。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Haha, quite the find.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "本気出さないといけないようだな。",
+                "Title": "Low HP: I",
+                "Content": "Time to fight back, I s'pose.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "つまらなくなってきやがった…",
+                "Title": "Low HP: II",
+                "Content": "I'm getting tired of this game.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "面倒なヤツだ…",
+                "Title": "Low HP: III",
+                "Content": "You're getting on my nerves...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "俺が手を貸すぜ。借りは返せよ。",
+                "Title": "Ally at Low HP: I",
+                "Content": "I'll help out, but you owe me.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "おい、命を落としたらつまんないぞ。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Hey, don't die on me. That's no fun.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "お楽しみは…これから…",
+                "Title": "Fallen: I",
+                "Content": "I'm not done...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "フンッ、予想外だぜ…",
+                "Title": "Fallen: II",
+                "Content": "That was unexpected...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "ザマぁない。",
+                "Title": "Fallen: III",
+                "Content": "This doesn't look good...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "くそっ…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Urgh!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "ほどほどにしておけよ。",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Don't push your luck!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "楽しみだな。",
+                "Title": "Joining Party: I",
+                "Content": "Oh, I'm looking forward to this.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "面白いものを探しに行こう。",
+                "Title": "Joining Party: II",
+                "Content": "This will be interesting.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "用意はとっくに出来てるぜ。",
+                "Title": "Joining Party: III",
+                "Content": "Ready when you are.",
                 "Tips": []
             }
         ]
@@ -486,15 +486,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340013,
-                "Name": "帆影に戯る風",
-                "Desc": "ガイアが舞台上で「短刀の大盗賊」を演じる時の衣装。「目を引く」ことをコンセプトとした華やかな作り。しかし、着用にはそこまで手間がかからず、むしろ一番手入れに時間を要するのは装飾品と短刀のほうになっている。",
+                "Name": "Sailwind Shadow",
+                "Desc": "Kaeya's outfit from his role as the \"Dagger Bandit\" in the play. Though flamboyant and designed to be as eye-catching as possible, it isn't difficult to put on, though it does take some time to get all the accessories and daggers sorted.",
                 "Icon": "UI_AvatarIcon_KaeyaCostumeDancer",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "氷上の飛翼",
-                "Desc": "ガイアの衣装。薄い青の毛皮で襟を装飾したオシャレな服装。",
+                "Name": "Icy Featherflight",
+                "Desc": "Kaeya's outfit. Fashionable clothes festooned with a fur collar.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -502,17 +502,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108014,
             "JD": 108013,
-            "Name": "<b>フルーティーな串焼き</b>",
-            "Eff": "選択したキャラのHP上限の16%を回復し、さらにHPを1350回復する。",
-            "Desc": "ガイアのオリジナル料理。とても美味しそうな串焼き、しっかりとした濃厚な甘みを感じる。待って…本当にフルーツの香り？",
+            "Name": "<b></b>",
+            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
+            "Desc": "Kaeya's specialty. A chewy skewer with a rich sweet aftertaste. Wait... Is this really the smell of fruit?",
             "Recipe": {
                 "100011": 1,
                 "100064": 1
             }
         },
         "Namecard": {
-            "Name": "<b>ガイア·孔雀</b>",
-            "Desc": "名刺の飾り紋。<br>孔雀の綺麗な尾羽の模様は開いている瞳のようだ。だからガイアは片目を失ったではなく…",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>The pattern of peacock feathers resembles eyes that never shut. Can we really say that this Pavo Ocellus is missing an eye...?",
             "Pic": "UI_NameCardPic_Kaeya_P"
         }
     }

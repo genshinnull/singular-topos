@@ -4,442 +4,442 @@ var _AvatarFetterConfig_ = {
     "35": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "キョンシーなのだから、表情が固いことも許されるだろう。<br>キョンシーではあるが、七七はきちんと体を鍛えている。<br>記憶力は極めて悪い。それは、七七が人に対して冷たい理由の1つだった。<br>七七の外見は、ずっと亡くなった時のままであるため、実年齢は推測不可能である。<br>キョンシーを動かすには、勅令が必要だ。しかし、ある原因で七七は自分で自分に勅令を下しているのだ。",
+                "Title": "Character Details",
+                "Content": "Due to being a zombie, Qiqi lacks facial expression. She hopes that's okay.<br>She may look like a zombie, but she's surprisingly limber due to a strict calisthenics regimen.<br>Her memory is poor. She forgets easily, and that is partly why she can seem cold to others.<br>Her appearance is forever frozen at the point of her passing, so estimates of her age are unreliable.<br>Zombies require orders to act, but due to some reason or another, Qiqi is presently giving herself orders.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "通常、キョンシーの体は冷たく硬いため、飛び跳ねるようにして動く。<br>普通の人に近い状態を保つため、七七はいつも柔軟体操をしている。<br>「往生堂」の七十七代目堂主である胡桃は、これをよく思っていなかった。彼女は七七と会う度に、熱心に提案する。「私に葬られた方が楽だよ」<br>もちろん、七七は葬られたくはない。そのため、彼女はいつも人気のない夜に、体を鍛えているのだ。<br>不死身の七七は、記憶力が一般の人よりも悪い。<br>記憶力の強化練習を常にしていなければ、3日も経たないうちにすっかり忘れてしまう。<br>だが、これはいいことなのかも知れない。苦痛な思い出を持つ人にとって、忘却は解放でもある。<br>七七にとって、現在最も記憶する必要がある人は…殴りたくなるような顔で、毎日彼女の目の前に現れる。<br>そのため、七七は特に「記憶力が悪い」ことを気にしていないのだ。",
+                "Title": "Character Story 1",
+                "Content": "Usually, zombies are cold and stiff, which forces them to locomote by hopping about.<br>As such, Qiqi keeps up a calisthenics regimen to retain a human-like form.<br>The 77th-generation Director of the Wangsheng Funeral Parlor, Hu Tao, doesn't see the point of all this. Whenever she meets Qiqi, she will say: \"It would be easier if you just let me bury you.\"<br>Qiqi, of course, has no wish to be buried, and so conducts her exercises at night when no one's about.<br>Qiqi's memory falls far behind those of non-undead disposition.<br>If she does not continue to reinforce her impressions of someone, she will completely forget them in three days tops.<br>But who knows, this might be a good thing — for a person with painful memories, forgetting may, in fact, be a form of release.<br>The person Qiqi must remember most... not only does this person have a very punch-able face, but she also shows up every single day.<br>As such, Qiqi isn't too concerned about her poor memory.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "体は小さいが、七七は凄まじい戦闘力を持つキョンシーだ。小さな体は不利になる所か、むしろ高速で移動できる利点を持つ。<br>戦闘中の七七は、日常的に意識していた制御を止め、体をキョンシーの状態に戻す。すると、力も速度も普段より格段に上がるのだ。<br>「死んだ」<br>無表情に敵を仕留めた後、七七は筋肉を制御し、普段の状態に戻る。<br>一人で薬採りに行く時、「宝盗団」に狙われたこともある。<br>一人でいる小さな女の子は、どう見ても格好のターゲットだ。<br>しかし、ごく普通に見えるこの女の子が…相手全員をボコボコにするなんて、誰が予想できたのだろう？<br>だから忘れてはいけない。人は見かけによらないのだ。それは、キョンシーも同じである。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "通常、キョンシーが行動するには、自身を呼び起こした者の勅令が必要だ。しかし、厳密に言うと、七七は誰かに呼び起こされたわけではない。<br>そのため、彼女はこの世界では珍しい、自分で自分に勅令を下すキョンシーになったのだ。<br>「敵を倒す」などの簡単な任務なら、特に問題はない。<br>だが、「絶雲の間の険しい崖での薬採り」のような任務の場合、七七は時折、崖の途中で引っかかってしまう。しかし、彼女は登ることに失敗しても諦めない。<br>もちろん、勅令を解除する方法はある。しかも、とても簡単な方法だ——後ろから七七を抱きしめ、「大好きだよ」の類いの言葉を言ってやれば解除できる。<br>白朮はいつも感情を込めずにやるから、効果はいまいちだ。<br>もしいつか…このような言葉は、軽い気持ちで人に言ってはいけないことを知っていて、もじもじしながら、七七の勅令を解除してくれる人が現れたら…<br>七七はどんな反応をするのだろう。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "この古い物語は、とっくに人々に忘れられていた。<br>七七というごく普通の薬採りの娘が、誤って仙境に入り右足を怪我した。怪我を処置するため、彼女は慌てて洞窟に入った。<br>傷口に包帯を巻いていると、彼女はこの世界に存在しないものの声を聴いた。まさか、巨大な音がした後、自分が永遠に生死の境を彷徨う存在になるとは、彼女は思ってもいなかった。<br>仙と魔、正義と邪悪…どちらも、彼女はただ巻き込まれてしまっただけの犠牲者であるとわかっていた。<br>これは、天の意思かもしれない。瀕死の彼女はなんと「神の目」を手に入れ、仙魔大戦を終結させた。<br>彼女を不憫に思った仙人たちは、各々の仙力を七七の体内に注ぎ、彼女を復活させようとした。<br>しかし、甦った七七は体内の仙力を制御できず、暴走し始めた…<br>この騒動を治めるために、「理水畳山真君」は仕方なく、この不幸な娘を琥珀に封印した。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "数百年後、琥珀に封印されていた七七は、やっと人々に発見され、埋葬するため「往生堂」へ送られた。<br>険しい山道を行く途中、琥珀はあっちこっちにぶつけられた。加え、長い年月の中で、七七の封印は今にでも解かれそうな状態であった。<br>ある夜、七七は完全に覚醒し、こっそり琥珀を打ち破り逃げ出した。<br>生前の習慣の影響により、七七は山森に向かった。<br>途中で偶然出会った薬舗「不卜廬」の店主白朮が彼女を引き取った。<br>白朮は医術に優れているが、誰でも救う聖人ではない。<br>しかし、たとえ七七の記憶力が悪く、薬材の分別に間違いがあっても、彼は七七を引き取ると決めた。<br>七七に対する寛容は、彼が個人的に追い求めているものと何らかの関係性があるらしい。<br>七七の動きは遅いが、頭の回転は遅くない。七七はとっくに白朮の狙いに気づいていたが、あまり心に留めてはいなかった。<br>経験し過ぎたのか、それとも孤独な時間が長過ぎたのか…たとえ、この「善意」の裏に何らかの企みがあったとしても、七七は彼を感謝している。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "「不死身向けの旅に関する実用書」",
-                "Content": "七七はいつもノートのような物を持ち歩いていた。<br>七七は記憶力が悪い。それは、日常生活に支障をきたさないようにするための必需品だ、<br>中身は数百年前の字体で書かれており、字はとても綺麗だった。<br>最初のページには、柔軟体操の練習方法が書いてある。<br>次のページからは、様々な薬草についての詳細や「勅令」について書いていた。<br>七七は自分に勅令を下す必要があるため、勅令については特に詳しく書いている。<br>毎日やるべきこともきちんと書いてある。<br>最近は、「脳トレ」や「記憶力増強方法」に関する内容も追加された<br>こうして、このノートのような物は、旅の実用書のような本になった。<br>ただ、もしいつか、七七がこれを見ることすら忘れてしまったら…それこそおしまいだ。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "七七の「神の目」は、死ぬ直前に授かったものだ。<br>時を止めて、過去の日々に戻りたいと思った時。<br>死への恐怖、生存への渇望、そして家族への思い…この全てが「氷」の模様になった。<br>「もし過去に戻れたらいいな…」<br>涙が瀕死の娘の目からこぼれ落ち、突如現れた「神の目」に落ちた。<br>「三眼五顕仙人」たちは、彼女の「三眼」としての正当性を認めた——過ぎ去った日々への渇望も、守護の意志の一つだ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "七七、キョンシーだ。…ん？あと何だっけ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 独り言",
-                "Content": "ん、今…何を話そうとしたっけ…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 暑さが苦手",
-                "Content": "涼しい場所に行きたい。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 鍛錬",
-                "Content": "七二三四、七二三四…五六七七、五六七七…",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "また傘忘れた。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "雪だるま作りたい…付き合ってくれる？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "今日は出かけるべきじゃない。",
-                "Tips": []
-            },
-            {
-                "Title": "風の日…",
-                "Content": "涼しい、気持ちいい。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "手…手をつないで！ふ、吹き飛ばされる…！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "もう朝？今日は何を…ちょっとノートを確認する。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "…白先生の薬剤の仕分けを忘れた。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんばんは。今日は…何をしたっけ…",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "おやすみなさい。柔軟体操してくる。…盗み見禁止。",
-                "Tips": []
-            },
-            {
-                "Title": "七七自身について…",
-                "Content": "七七のこと…？ごめん、よく思い出せない…",
-                "Tips": []
-            },
-            {
-                "Title": "記憶力について…",
-                "Content": "思い出せないことがたくさんあるけど…別に悪くない。",
-                "Tips": []
-            },
-            {
-                "Title": "記憶力鍛錬について…",
-                "Content": "最近記憶力の鍛錬を頑張ったから、あなたを忘れる心配はない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "「神の目」は時間を止められないけど、大事な人を守る力をくれた。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "実は七七の体調は白先生よりもいいよ…",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "薬舗の周りにたまにヤマガラがいる、小さくて丸い。",
-                "Tips": []
-            },
-            {
-                "Title": "白朮について…",
-                "Content": "白先生の顔、思い出せない。でも問題はない…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "胡桃について…",
-                "Content": "高温、嘘の笑顔と…死、嫌い。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "魈について · 名前",
-                "Content": "むっ、骨董品みたいな名前…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "魈について · 記憶",
-                "Content": "会ったことあるの…？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "辛炎について…",
-                "Content": "…誰？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ヨォーヨについて…",
-                "Content": "かわいい…ヤマガラみたい。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "冥ちゃんについて…",
-                "Content": "夜…たまに一緒に体操する人がいる気がする…気のせい？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "七七を知る · 1",
-                "Content": "なにか？",
-                "Tips": []
-            },
-            {
-                "Title": "七七を知る · 2",
-                "Content": "柔軟体操すると、体を人間みたいな状態に保つことができる。でも気を抜くと、また元に戻る…",
+                "Title": "Character Story 2",
+                "Content": "Qiqi is very petite indeed, but is in fact a very powerful zombie. Her short stature is hardly any impediment, but is instead good for high-speed movement.<br>In combat, Qiqi will unleash the self-control that she usually maintains, allowing her body to return to an undead state, increasing her strength and speed.<br>\"You're dead.\"<br>Once she has stoically defeated her enemies, Qiqi will once again get her muscles under control, returning to her normal state.<br>She has been threatened in the past by Treasure Hoarders while picking herbs by herself.<br>Now, a little girl, all by herself, seems like an easy target, no?<br>Who would have thought that this girl could send a whole crew flying?<br>This is why we should always remember never to judge a person based on appearances. Or a zombie, for that matter.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "七七を知る · 3",
-                "Content": "七七を利用しようとする人もいれば、七七を怖がる人もいる。でもあなたは…違う。",
+                "Title": "Character Story 3",
+                "Content": "Zombies mostly require orders from the person who awakens them to move. But strictly speaking, Qiqi has never been awakened.<br>As such, she counts as a very rare case of a zombie that gives itself orders.<br>If these orders are simple ones like \"defeat the enemy,\" Qiqi has no problem fulfilling them.<br>But when faced with complex instructions such as \"go to Jueyun Karst, climb the sheer rock faces and pick herbs,\" Qiqi sometimes winds up stuck below the cliffs, unable to give up no matter how many times she tries and fails to scale the cliff.<br>The method to cancel her orders is very simple — hug Qiqi from behind, tell her something like \"I love you the most,\" and the orders will dissipate, just like that.<br>Unfortunately, there's just no element of sincerity when Baizhu does it, leading to greatly reduced results.<br>Perhaps someday, someone will come along who understands that such words cannot be spoken lightly, and who slowly but carefully releases the hold that Qiqi's orders have over her...<br>What will Qiqi's response be then?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "七七を知る · 4",
-                "Content": "初めて会った時から、あなたから暖かさを感じた。嫌いな熱とは違う、心が温かくなった。ありがとう…嬉しい。今のあなたしか知らないのが残念だ。もし忘れたら…ううん、あなたを覚えるように自分に「命令」するから。",
+                "Title": "Character Story 4",
+                "Content": "This ancient story has long been forgotten by mortals.<br>An ordinary herb-picking lass named Qiqi lost her way and trespassed the realm of the adepti. Injuring her right leg in a fall, she hurriedly hid in a cavern to rest.<br>Even occupied as she was in bandaging her wound, she could hear sounds that did not belong to the mortal plane. But she could have never expected that with a huge crash, she would forever be trapped between life and death.<br>Whether adepti or demons, just or wicked, all understood that she was an innocent mortal caught in the crossfire.<br>Or perhaps it was by the will of heaven that she received a Vision in her dying moments, and so ended this contention between adepti and demon.<br>The adepti could not bear to let her die, and each imparted to her a portion of their strength, meaning to breathe life back into her body.<br>Qiqi did indeed awaken and live again, but went into a berserk state, unable to control the adepti energy raging through her.<br>Seeking to end the disturbance, Mountain Shaper had no choice but to seal the hapless maiden in amber.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "七七を知る · 5",
-                "Content": "昔は生きることだけ考えてた、生きる理由も分からなかったけど…今はあなたと生きていきたいと思う。ず、ずっと…一緒にいてくれる？本当に？うん、あなたは七七が守るから！",
+                "Title": "Character Story 5",
+                "Content": "After hundreds of years, Qiqi was discovered by humans, still trapped in the amber, and was brought to Wangsheng Funeral Parlor for burial.<br>The mountain roads were treacherous, however, and the amber was bumped about. Coupled with the passing of many years, the seal on Qiqi was all but spent.<br>She awakened in the middle of the night, broke the amber in secret, and fled.<br>Following the herb-picking habits of her previous life, Qiqi headed right for the hills.<br>By chance, she met Baizhu, the boss of Bubu Pharmacy, on the way, and he took her in.<br>Now, Baizhu was a doctor of great skill, but he was hardly a man of high caliber or great courage.<br>Even so, he took her in, never mind that her memory was so poor that she could not even sort herbs out.<br>It does seem that his acceptance of Qiqi has something to do with his own personal pursuits.<br>Qiqi is stiff, but not slow, and has long realized this. However, she does not take it to heart.<br>Perhaps she has seen too much, or been alone for too long... But what remains true is that she treasures his concern, even if there is some other motive behind it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "七七の趣味…",
-                "Content": "ペットがほしい…ヤマガラみたいな。",
+                "Title": "A Home-and-Away Handbook of Practical Wisdom for the Undead",
+                "Content": "Qiqi carries something with her that looks like a notebook.<br>Qiqi's memory is very poor, so it is an object of irreplaceable importance if she is to smoothly go about her daily life.<br>The words within are written in a centuries-old style, and are very elegant indeed.<br>The first page is an instructional on calisthenics.<br>Moving past that, one finds the descriptions of various herbs and some \"orders.\"<br>Qiqi needs to give herself orders, so she has very precise instructions to ensure smooth transition.<br>She has also dutifully written down all the things she needs to do in a day.<br>Recently, she has also added a section on \"brain training\" and \"mnemonic methods.\"<br>At this point, it has become a true \"dummy's guide\" on just about anything.<br>But if the day ever comes when Qiqi also forgets to look at her notebook... there would truly be nothing for it then.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Qiqi's Vision was given to her in the last moment of her life.<br>She wanted to stop the clock from turning. She wanted to live happily again.<br>She feared death. She wanted to live. She missed her family... These feelings coalesced at last into \"ice.\"<br>\"If only I could freeze time... How wonderful would that be?\"<br>As she thought thus, tears fell from the moribund girl's eyes upon the Vision that had appeared before her.<br>The mighty and illuminated adepti all acknowledged this as a legitimate form of \"illumination\" — the yearning of humanity for bygone days is, after all, a desire to protect that past.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I am Qiqi. I am a zombie. And I... forgot what comes next.",
                 "Tips": []
             },
             {
-                "Title": "七七の悩み…",
-                "Content": "よく分からない。でも、温度が高いと体はきつい…",
+                "Title": "Chat: Talking to Herself",
+                "Content": "Hey, do you know what? Uhh... neither do I. I... already forgot.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "ココナッツミルクが好き。でも…味は分からない。",
+                "Title": "Chat: Afraid of Heat",
+                "Content": "Let's go somewhere cooler.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "ごめん、分からない…",
+                "Title": "Chat: Training",
+                "Content": "One, two, three, four. Two, two, three, four...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "冷たい、好き。味、わからないけど…",
+                "Title": "When It Rains",
+                "Content": "I forgot my umbrella again.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "えっと…",
+                "Title": "When It Snows",
+                "Content": "I want to build a snowman. Will you help?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "I should have stayed indoors today.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "ちょっと、熱い…",
+                "Title": "When It's Windy",
+                "Content": "The wind is... frigid. I like it.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう。はい、薬草の匂い袋。驚いてる？前に言われた時にメモしておいた。毎日見れば、これからも忘れないよ…",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Hold my hand please. This wind could blow me away.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning means it's time to check my diary. Because my diary reminds me what I'm supposed to do in the morning.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "ああ、強くなったの…？強くなるって何？",
+                "Title": "Good Afternoon",
+                "Content": "I just remembered something. I forgot to help Dr. Baizhu prepare medications.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening. How was your day? My day was... fine, I think. But I can't remember.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "It's time for you to sleep now. I will do my stretches. ...Do not watch me, please.",
+                "Tips": []
+            },
+            {
+                "Title": "About Qiqi",
+                "Content": "Did you ask me something? Sorry... I forgot.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Memory",
+                "Content": "I have a poor memory for most things. But as far as I know, that doesn't matter.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Memory Training",
+                "Content": "I started memory training exercises recently. So don't worry, I won't forget who you are.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "My Vision can't turn back time. But at least it gives me the power to protect the people that matter most.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "I may be a corpse, but I am in a much better physical condition than Dr. Baizhu.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Sometimes I see finches near the pharmacy. A nice little group of finches.",
+                "Tips": []
+            },
+            {
+                "Title": "About Baizhu",
+                "Content": "I can never remember Dr. Baizhu's face. But I don't mind.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Hu Tao",
+                "Content": "Warm. Fake smile. Death. I despise Hu Tao.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiao: Name",
+                "Content": "Sounds like a historical artifact to me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xiao: Memory",
+                "Content": "Remind me, have I met him before?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xinyan",
+                "Content": "...Who?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yaoyao",
+                "Content": "Cute. Like a nice little finch.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Dusky Ming",
+                "Content": "On some nights, I almost feel like someone is doing stretches together with me. But maybe I just have an overactive imagination.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: I",
+                "Content": "What's going on?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Qiqi: II",
+                "Content": "I perform stretches regularly to help me maintain the same range of movement as a normal human being. But as soon as I stop doing them, the rigor mortis starts to set in again.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: III",
+                "Content": "Some people want to take advantage of me. Others are terrified of me. But you... You are not like any of those people.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: IV",
+                "Content": "Since we first met, I have had a warm feeling inside. Not the kind of warmth that makes me feel rotten. The other kind of warm. The one that happens inside my heart. Thank you. I am happy. Sadly I only recognize the current you. If I forget you... No. I will order myself to remember you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Qiqi: V",
+                "Content": "In the past, my only thought was: I must stay alive. Even though I didn't know what to live for. But now, I think I know. I want to live with you. I want to ask, can we always stay together, for the rest of life, until death? Yes or no? Yes? Is that your real answer? Good, excellent. I promise to always protect you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Qiqi's Hobbies",
+                "Content": "I want to have a pet. For example, a nice little finch.",
+                "Tips": []
+            },
+            {
+                "Title": "Qiqi's Troubles",
+                "Content": "I don't know why, but high temperatures make me feel... disgusting.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "I like coconut milk... But, I don't know what it tastes like.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Sorry, I have no idea.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Cold. I like it. But, no flavor...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Huh...",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "It's burning my tongue...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Many happy returns. Here is a bag of herbal medicine for you. You must be very surprised that I remembered? Let me explain. Last time you told me, I wrote your birthday down on a piece of paper. If I look at something once a day, it eventually goes into my long-term memory, and it will stay there forever.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Now, I have more power. But... what does that mean? Please explain. Thank you.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "ああ、理解した。強くなったら、力をコントロールするのにより精力がいる。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Ah, I understand. When I get stronger, I need to put more effort into controlling my strength.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "昔は強さになんとも思わなかったけど、今は…もっと強くなりたい。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "In the past, I did not understand the idea of being stronger than I already was. Now that I understand it well, I wish I was just a little stronger still.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "あなたがいてくれたおかげだ、ありがとう…もうひとつ願いを叶えてくれる？これからは七七に守らせてほしいけど、いいかな？",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "All of this is because of you. Thank you very much. Can you make me a promise? From now on, please, let me protect you. Do you accept? Yes or no?",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "諸行無常。",
+                "Title": "Elemental Skill: I",
+                "Content": "Wheel of life.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "生生流転。",
+                "Title": "Elemental Skill: II",
+                "Content": "Life goes on.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "行け。",
+                "Title": "Elemental Skill: III",
+                "Content": "Go.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "戻れ。",
+                "Title": "Elemental Skill: IV",
+                "Content": "Rise.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "聞き給え、ここにて命ずる。",
+                "Title": "Elemental Burst: I",
+                "Content": "Orders given. Orders received.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "我が名は度厄真君なり。",
+                "Title": "Elemental Burst: II",
+                "Content": "Sacred name: Fortune Preserver.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "仙法開け、顕現せよ。",
+                "Title": "Elemental Burst: III",
+                "Content": "Opening box of Adepti tricks.",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "もっと早く？",
+                "Title": "Sprint Start: I",
+                "Content": "Faster? Okay, faster.",
                 "Tips": []
             },
             {
-                "Title": "風の翼を広げる · 1",
-                "Content": "ファ…",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Uh... Huh...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "きれい。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Ooh, pretty.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "宝箱…使える？",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Treasure chests... hmm... do we like treasure chests?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "中はなに？おぼえてない…",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wasn't there something in here a second ago...?",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "痛い。",
+                "Title": "Low HP: I",
+                "Content": "Ow.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "あーー",
+                "Title": "Low HP: II",
+                "Content": "Oh no...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "生きていかないと…",
+                "Title": "Low HP: III",
+                "Content": "I must live on...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "危ない。",
+                "Title": "Ally at Low HP: I",
+                "Content": "Danger.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "七七がやる。",
+                "Title": "Ally at Low HP: II",
+                "Content": "Stop. Let me do it.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "また…封印されるの…？",
+                "Title": "Fallen: I",
+                "Content": "Don't want... to be sealed... back up...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "寒い…",
+                "Title": "Fallen: II",
+                "Content": "Cold... So cold...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "嫌だ…",
+                "Title": "Fallen: III",
+                "Content": "No...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "感覚がない…",
+                "Title": "Light Hit Taken: I",
+                "Content": "I didn't feel that.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "そんな…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Wow.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "まずい…",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Oh...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "…来た。",
+                "Title": "Joining Party: I",
+                "Content": "I'm here.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "何の御用？",
+                "Title": "Joining Party: II",
+                "Content": "What's happening?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "メモ…持ってる。",
+                "Title": "Joining Party: III",
+                "Content": "I will... bring my notebook.",
                 "Tips": []
             }
         ]
@@ -451,8 +451,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "夏氷の夢",
-                "Desc": "七七の衣装。呪符がたくさん貼られているため、七七の安心感が倍増する薬採りの子供服。",
+                "Name": "Summerchill Dreams",
+                "Desc": "Qiqi's outfit. A herb gatherer's garment that brings her great peace of mind due to the attached talismans.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -460,9 +460,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108140,
             "JD": 108133,
-            "Name": "<b>アシタナシ</b>",
-            "Eff": "チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "七七のオリジナル料理。綺麗に並べられた食材はとても美味しそうに見える。白朮曰く、この料理は七七がかなり時間をかけた成果らしい…しかし七七は味覚がないから、食べるのにかなり勇気がいる。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Qiqi's specialty. The neat rows of ingredients seem at once exotic and delicious, and Baizhu says that Qiqi has spent a long time creating this dish. Still, once one considers that Qiqi has no sense of taste, just putting chopsticks to the food is going to take some courage.",
             "Recipe": {
                 "100061": 3,
                 "100084": 3,
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>七七·冷蔵</b>",
-            "Desc": "名刺の飾り紋。<br>冷蔵が必要なもの？白先生の薬剤、ココナッツミルク…あと胡桃。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>What should be kept in the fridge? Dr. Baizhu's herbs, coconut milk... and Hu Tao.",
             "Pic": "UI_NameCardPic_Qiqi_P"
         }
     }

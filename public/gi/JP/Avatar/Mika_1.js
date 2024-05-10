@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 西風槍術 · 鏑矢",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>クロスボウと槍の組み合わせによる最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Spear of Favonius - Arrow's Passage",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes using his crossbow and spear.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "43.263%",
                                     "46.785%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.502%",
                                     "44.88%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.503%",
                                     "58.94%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "27.615%+27.615%",
                                     "29.862%+29.862%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "70.874%",
                                     "76.643%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "112.746%",
                                     "121.923%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "スターフロストスワール",
-                        "Desc": "クロスボウを利用して敵を攻撃し、周囲チーム全員に霊風状態を付与する。霊風状態中のキャラクターがフィールド上にいる時、攻撃速度がアップする。<br>一回押しと長押しによって発生する効果が変わる。<br><br><color style='color:#FFD780;'>一回押し</color><br>敵を貫く流霜の矢を素早く放って、命中した敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、ロックした敵1体に氷星のビーコンを放って、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。氷星のビーコンは命中した後に上昇して爆発し、周囲にいる最大3体の他の敵に氷星のシャードを発射して、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>霜天の下、それは星芒なり。</i>",
+                        "Name": "Starfrost Swirl",
+                        "Desc": "Mika uses his crossbow to attack, granting all nearby characters in your party Soulwind. When characters in the Soulwind state are on the field, their ATK SPD will be increased.<br>Will take effect in different ways if Tapped or Held.<br><br><color style='color:#FFD780;'>Tap</color><br>Fires a Flowfrost Arrow that can pierce through opponents, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to enemies it comes into contact with.<br><br><color style='color:#FFD780;'>Hold</color><br>Goes into Aiming Mode, locking on to an opponent and firing a Rimestar Flare at them, dealing <color style='color:#99FFFF;'>Cryo DMG</color>. When the Rimestar Flare hits, it will rise before exploding, launching Rimestar Shards into a maximum of 3 other opponents, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>Stars burst 'neath the frosted skies.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Mika_01",
                         "ParamDesc": [
                             {
-                                "Desc": "流霜の矢のダメージ",
+                                "Desc": "Flowfrost Arrow DMG",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "氷星のビーコンのダメージ",
+                                "Desc": "Rimestar Flare DMG",
                                 "ParamLevelList": [
                                     "84.0%",
                                     "90.3%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "氷星のシャードのダメージ",
+                                "Desc": "Rimestar Shard DMG",
                                 "ParamLevelList": [
                                     "25.2%",
                                     "27.09%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "攻撃速度アップ",
+                                "Desc": "ATK SPD Bonus",
                                 "ParamLevelList": [
                                     "13.0%",
                                     "14.0%",
@@ -291,156 +291,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "霊風の継続時間",
+                                "Desc": "Soulwind Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "スカイフェザーソング",
-                        "Desc": "騎士団の祈祷で仲間を鼓舞し、勇往邁進の力を導き出して周囲のチーム全員のHPを回復して鷹の羽状態を付与する。回復量はミカのHP上限によって決まる。<br><br><color style='color:#FFD780;'>鷹の羽</color><br>鷹の羽状態にあるフィールド上キャラクターの通常攻撃が敵に命中すると、ミカは該当キャラクターのHPを回復する、回復量はミカのHP上限によって決まる。<br>この状態にあるキャラクターは、短期間に最大1回だけこの方法でHPを回復できる。<br><br><i>「窮地の中に希望を抱き、順調な時は警戒を怠らぬ…何故なら、その純白の羽根は、やがて彷徨う旅者を導くからだ。」</i>",
+                        "Name": "Skyfeather Song",
+                        "Desc": "Derives the ability to spur his teammates on from the recited prayers of the knightly order, regenerating HP for all nearby party members. This healing is based on Mika's Max HP and will grant them the Eagleplume state.<br><br><color style='color:#FFD780;'>Eagleplume</color><br>When the Normal Attacks of active characters affected by Eagleplume hit an opponent, Mika will help them regenerate HP based on his Max HP.<br>Characters affected by this state can only regenerate HP in this way once per short interval of time.<br><br><i>\"Carry hope when in dire straits, and keep vigil when all is well... For that pure white plume shall at last guide the lost wayfarers.\"</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Mika_01",
                         "ParamDesc": [
                             {
-                                "Desc": "発動時の回復量",
+                                "Desc": "Cast Healing",
                                 "ParamLevelList": [
-                                    "12.168%HP上限+1172.03552",
-                                    "13.081%HP上限+1289.25537",
-                                    "13.993%HP上限+1416.24353",
-                                    "15.21%HP上限+1553.0",
-                                    "16.123%HP上限+1699.52478",
-                                    "17.035%HP上限+1855.81787",
-                                    "18.252%HP上限+2021.87939",
-                                    "19.469%HP上限+2197.70923",
-                                    "20.686%HP上限+2383.30713",
-                                    "21.902%HP上限+2578.67358",
-                                    "23.119%HP上限+2783.80835",
-                                    "24.336%HP上限+2998.71143",
-                                    "25.857%HP上限+3223.38281",
-                                    "27.378%HP上限+3457.82251",
-                                    "28.899%HP上限+3702.03052"
+                                    "12.168% Max HP+1172.03552",
+                                    "13.081% Max HP+1289.25537",
+                                    "13.993% Max HP+1416.24353",
+                                    "15.21% Max HP+1553.0",
+                                    "16.123% Max HP+1699.52478",
+                                    "17.035% Max HP+1855.81787",
+                                    "18.252% Max HP+2021.87939",
+                                    "19.469% Max HP+2197.70923",
+                                    "20.686% Max HP+2383.30713",
+                                    "21.902% Max HP+2578.67358",
+                                    "23.119% Max HP+2783.80835",
+                                    "24.336% Max HP+2998.71143",
+                                    "25.857% Max HP+3223.38281",
+                                    "27.378% Max HP+3457.82251",
+                                    "28.899% Max HP+3702.03052"
                                 ]
                             },
                             {
-                                "Desc": "鷹の羽の回復量",
+                                "Desc": "Eagleplume Healing",
                                 "ParamLevelList": [
-                                    "2.432%HP上限+233.95428",
-                                    "2.614%HP上限+257.35297",
-                                    "2.797%HP上限+282.70154",
-                                    "3.04%HP上限+310.0",
-                                    "3.222%HP上限+339.24835",
-                                    "3.405%HP上限+370.44659",
-                                    "3.648%HP上限+403.59473",
-                                    "3.891%HP上限+438.69275",
-                                    "4.134%HP上限+475.74066",
-                                    "4.378%HP上限+514.73846",
-                                    "4.621%HP上限+555.68616",
-                                    "4.864%HP上限+598.58374",
-                                    "5.168%HP上限+643.43121",
-                                    "5.472%HP上限+690.22858",
-                                    "5.776%HP上限+738.97583"
+                                    "2.432% Max HP+233.95428",
+                                    "2.614% Max HP+257.35297",
+                                    "2.797% Max HP+282.70154",
+                                    "3.04% Max HP+310.0",
+                                    "3.222% Max HP+339.24835",
+                                    "3.405% Max HP+370.44659",
+                                    "3.648% Max HP+403.59473",
+                                    "3.891% Max HP+438.69275",
+                                    "4.134% Max HP+475.74066",
+                                    "4.378% Max HP+514.73846",
+                                    "4.621% Max HP+555.68616",
+                                    "4.864% Max HP+598.58374",
+                                    "5.168% Max HP+643.43121",
+                                    "5.472% Max HP+690.22858",
+                                    "5.776% Max HP+738.97583"
                                 ]
                             },
                             {
-                                "Desc": "鷹の羽の回復間隔",
+                                "Desc": "Eagleplume Healing Interval",
                                 "ParamLevelList": [
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒",
-                                    "2.5秒"
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s",
+                                    "2.5s"
                                 ]
                             },
                             {
-                                "Desc": "鷹の羽の継続時間",
+                                "Desc": "Eagleplume Duration",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "速射牽制",
-                        "Desc": "次の状況において、<color style='color:#FFD780;'>スターフロストスワール</color>の霊風状態に偵察効果を追加し、フィールド上キャラクターの物理ダメージ+10%。<br> · 流霜の矢が複数の敵に命中すると、2体目以降、敵1体につき1層ずつ偵察効果が追加される。<br> · 氷星のシャードが敵に命中した時、1層の偵察効果が生成される。各氷星のシャードにつき1回のみ発動可能。<br><br>霊風状態の偵察効果は最大3層まで重ね掛け可能。継続時間中、スターフロストスワールを再発動すると、既存の霊風状態とその偵察効果が先にクリアされる。",
+                        "Name": "Suppressive Barrage",
+                        "Desc": "Per the following circumstances, the Soulwind state caused by <color style='color:#FFD780;'>Starfrost Swirl</color> will grant characters the Detector effect, increasing their Physical DMG by 10% when they are on the field.<br> · If the Flowfrost Arrow hits more than one opponent, each additional opponent hit will generate 1 Detector stack.<br> · When a Rimestar Shard hits an opponent, it will generate 1 Detector stack. Each Rimestar Shard can trigger the effect 1 time.<br><br>The Soulwind state can have a maximum of 3 Detector stacks, and if Starfrost Swirl is cast again during this duration, the pre-existing Soulwind state and all its Detector stacks will be cleared.",
                         "Icon": "UI_Talent_S_Mika_05"
                     },
                     {
-                        "Name": "地形測量",
-                        "Desc": "<color style='color:#FFD780;'>スカイフェザーソング</color>の鷹の羽状態と、<color style='color:#FFD780;'>スターフロストスワール</color>の霊風状態が同時に付与されているフィールド上キャラクターが攻撃をして会心を発生させた時、霊風状態は固有天賦「速射牽制」の偵察効果を1層生成する。1回の霊風状態の継続時間中、この方法で生成できる偵察効果は1層まで。<br>また、霊風状態における偵察効果の重ね掛け層数の上限+1。<br>固有天賦「速射牽制」を解放する必要がある。",
+                        "Name": "Topographical Mapping",
+                        "Desc": "When an active character affected by both <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume and <color style='color:#FFD780;'>Starfrost Swirl</color>'s Soulwind at once scores a CRIT Hit with their attacks, Soulwind will grant them 1 stack of Detector from Suppressive Barrage. During a single instance of Soulwind, 1 Detector stack can be gained in this manner.<br>Additionally, the maximum number of stacks that can be gained through Soulwind alone is increased by 1.<br>Requires Suppressive Barrage to be unlocked first.",
                         "Icon": "UI_Talent_S_Mika_06"
                     },
                     {
-                        "Name": "デマケーション",
-                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>モンド地域の特産</color>の位置を表示する。",
+                        "Name": "Demarcation",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Mondstadt</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Local_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "逢遇の因縁",
-                        "Desc": "<color style='color:#FFD780;'>スターフロストスワール</color>による霊風状態は、<color style='color:#FFD780;'>スカイフェザーソング</color>の鷹の羽状態のHP回復間隔を短縮できるようになる。なお、短縮する割合は霊風状態による攻撃速度アップの割合と同一。",
+                        "Name": "Factor Confluence",
+                        "Desc": "The Soulwind state of <color style='color:#FFD780;'>Starfrost Swirl</color> can decrease the healing interval between instances caused by <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume state. This decrease percentage is equal to the ATK SPD increase provided by Soulwind.",
                         "Icon": "UI_Talent_S_Mika_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "同行の旅路",
-                        "Desc": "<color style='color:#FFD780;'>スターフロストスワール</color>の流霜の矢が最初に敵に命中した時、または氷星のビーコンが敵に命中した時、固有天賦「速射牽制」の偵察効果が1層生成される。<br>固有天賦「速射牽制」を解放する必要がある。",
+                        "Name": "Companion's Ingress",
+                        "Desc": "When <color style='color:#FFD780;'>Starfrost Swirl</color>'s Flowfrost Arrow first hits an opponent, or its Rimestar Flare hits an opponent, 1 Detector stack from Passive Talent \"Suppressive Barrage\" will be generated.<br>You must have unlocked the Passive Talent \"Suppressive Barrage\" first.",
                         "Icon": "UI_Talent_S_Mika_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "遊撃の心得",
-                        "Desc": "<color style='color:#FFD780;'>スカイフェザーソング</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Reconnaissance Experience",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Skyfeather Song</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mika_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "霜晴の祈念",
-                        "Desc": "ミカ自身による<color style='color:#FFD780;'>スカイフェザーソング</color>の鷹の羽状態がチームにいるキャラクターのHPを回復した時、ミカの元素エネルギーを3回復する。1回のスカイフェザーソングの鷹の羽状態で、元素エネルギーは最大5回まで回復できる。",
+                        "Name": "Sunfrost Encomium",
+                        "Desc": "When Mika's own <color style='color:#FFD780;'>Skyfeather Song</color>'s Eagleplume state heals party members, this will restore 3 Energy to Mika. This form of Energy restoration can occur 5 times during the Eagleplume state created by 1 use of Skyfeather Song.",
                         "Icon": "UI_Talent_S_Mika_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "道標の鳴鏑",
-                        "Desc": "<color style='color:#FFD780;'>スターフロストスワール</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Signal Arrow",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starfrost Swirl</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Mika_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "臨機の策応",
-                        "Desc": "<color style='color:#FFD780;'>スターフロストスワール</color>の霊風状態における偵察効果の重ね掛け層数の上限+1。固有天賦「速射牽制」を解放する必要がある。<br>また、霊風状態にあるフィールド上キャラクターは、物理ダメージの会心ダメージ+60%。",
+                        "Name": "Companion's Counsel",
+                        "Desc": "The maximum number of Detector stacks that <color style='color:#FFD780;'>Starfrost Swirl</color>'s Soulwind can gain is increased by 1. You need to have unlocked the Passive Talent \"Suppressive Barrage\" first.<br>Additionally, active characters affected by Soulwind will deal 60% more Physical CRIT DMG.",
                         "Icon": "UI_Talent_S_Mika_04"
                     }
                 ]

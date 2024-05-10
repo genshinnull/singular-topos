@@ -2363,14 +2363,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 清風散花の詞",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>清風を巻き起こして最大4段の連続攻撃を行い、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して直線方向に飛ぶ一陣の清風の輪を生み出し、経路上の敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から風元素の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。",
+                        "Name": "Normal Attack: Word of Wind and Flower",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Summons swirling winds to perform up to 4 attacks, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and launches a Breeze Bolt in a straight line that deals <color style='color:#80FFD7;'>Anemo DMG</color> to opponents along its path.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathers the power of Anemo and plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "40.302%",
                                     "43.325%",
@@ -2390,7 +2390,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "38.855%",
                                     "41.769%",
@@ -2410,7 +2410,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "48.878%",
                                     "52.543%",
@@ -2430,7 +2430,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "64.917%",
                                     "69.786%",
@@ -2450,7 +2450,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "123.12%",
                                     "132.354%",
@@ -2470,7 +2470,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -2490,7 +2490,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -2510,7 +2510,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -2532,14 +2532,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "朝翔の鶴雲",
-                        "Desc": "閑雲は鶴雲幻化状態に入り、落下ダメージを受けなくなり、天梯昇りを1回発動する。<br>この状態の閑雲の落下攻撃は閑雲衝撃波となり、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、鶴雲幻化状態を終了する。このダメージは、落下攻撃ダメージとして見なされる。<br>この状態で天梯昇りを発動するたび、次の閑雲衝撃波のダメージと範囲がアップする。<br><br><color style='color:#FFD780;'>天梯昇り</color><br>空中で発動可能。閑雲は前方に跳躍し、経路上の目標に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br>1回の鶴雲幻化状態で、天梯昇りは最大3回発動可能であり、かつ天梯昇りのダメージを与えられるのは敵1体につき1回のみ。<br>しばらく天梯昇りを発動しなかった場合、鶴雲幻化状態は解除される。<br><br>鶴雲幻化状態の間に閑雲衝撃波を発動しなかった場合、朝翔の鶴雲のクールタイム-3秒。<br><br><i>留雲借風真君の手を握る勇気はない。何せ、それは「仙人掌」なのだから。</i>",
+                        "Name": "White Clouds at Dawn",
+                        "Desc": "Xianyun enters the Cloud Transmogrification state, in which she will not take Fall DMG, and uses Skyladder once.<br>In this state, her Plunging Attack will be converted into Driftcloud Wave instead, which deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and ends the Cloud Transmogrification state. This DMG is considered Plunging Attack DMG.<br>Each use of Skyladder while in this state increases the DMG and AoE of the next Driftcloud Wave used.<br><br><color style='color:#FFD780;'>Skyladder</color><br>Can be used while in mid-air. Xianyun leaps forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color> to targets along her path.<br>During each Cloud Transmogrification state Xianyun enters, Skyladder may be used up to 3 times and only 1 instance of Skyladder DMG can be dealt to any one opponent.<br>If Skyladder is not used again in a short period, the Cloud Transmogrification state will be canceled.<br><br>If Xianyun does not use Driftcloud Wave while in this state, the next CD of White Clouds at Dawn will be decreased by 3s.<br><br><i>Do not shake Cloud Retainer's hand too tightly; cranes are quite adept at gripping.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Liuyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "24.8%",
                                     "26.66%",
@@ -2559,7 +2559,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "閑雲衝撃波のダメージ",
+                                "Desc": "Driftcloud Wave DMG",
                                 "ParamLevelList": [
                                     "116.0%/148.0%/337.6%",
                                     "124.7%/159.1%/362.92%",
@@ -2579,36 +2579,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "夕集の竹星",
-                        "Desc": "軽やかに仙風を呼び寄せて<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、周囲のチーム全員のHPを回復する。回復量は閑雲の攻撃力によって決まる。また、仕掛け「竹星」を召喚する。<br><br><color style='color:#FFD780;'>竹星</color><br> · フィールド上のキャラクターについていき、一定時間ごとに周囲のチーム全員のHPを回復する。回復量は閑雲の攻撃力によって決まる。<br> · 召喚時、補助仙力を8持つ。補助仙力がある時、周囲のフィールド上キャラクターのジャンプ力がアップする。<br> · フィールド上のキャラクターが落下攻撃を完了させると、竹星は補助仙力を1消費して、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br>フィールド上で竹星は同時に1体のみ存在可能。<br><br><i>これはからくり調理神器、雪上滑走追風神器、雑務清掃神器、流木運搬神器、花羽葉月神機に続く新たな発明であり、「星月造化」シリーズに属している。このシリーズは認めた人の子に贈るために作ったものであり、某半仙の分は用意していなかった。しかし残念ながら、竹星を見たとある女弟子は無表情でこう言った——「いらぬ。」<br>留雲は仕方なく、竹星を己の手元に置くことにした。</i>",
+                        "Name": "Stars Gather at Dusk",
+                        "Desc": "Brings forth a sacred breeze that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and heals all nearby characters based on Xianyun's ATK. It will also summon the \"Starwicker\" mechanism.<br><br><color style='color:#FFD780;'>Starwicker</color><br> · Continuously follows the active character and periodically heals all nearby party members based on Xianyun's ATK.<br> · Starts with 8 stacks of Adeptal Assistance. While Adeptal Assistance is active, nearby active characters in the party will have their jump height increased.<br> · When the active character completes a Plunging Attack, Starwicker will consume 1 stack of Adeptal Assistance and deal <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>Only 1 Starwicker can exist simultaneously.<br><br><i>This is the newest invention in the \"Lunastar Artifices\" series, of which previous creations include the Supreme Cuisine Machine, the Snowdrift Mechanism, the Supreme Housekeeping Machine, the Floating Toting Device, and the Bloom Pruner. This series was intended for young humans Cloud Retainer held in great esteem, and so was not designed with a certain half-adeptus in mind. However, when offered Starwicker, a certain female disciple of hers had these emotionless words to say: \"No thank you.\"<br>Cloud Retainer thus had no choice but to keep it herself.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Liuyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "108.0%",
                                     "116.1%",
@@ -2628,7 +2628,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "竹星のダメージ",
+                                "Desc": "Starwicker DMG",
                                 "ParamLevelList": [
                                     "39.2%",
                                     "42.14%",
@@ -2648,87 +2648,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "回復量",
+                                "Desc": "Healing",
                                 "ParamLevelList": [
-                                    "92.16%攻撃力+577.78162",
-                                    "99.072%攻撃力+635.56781",
-                                    "105.984%攻撃力+698.16949",
-                                    "115.2%攻撃力+765.58673",
-                                    "122.112%攻撃力+837.81952",
-                                    "129.024%攻撃力+914.86774",
-                                    "138.24%攻撃力+996.73151",
-                                    "147.456%攻撃力+1083.41077",
-                                    "156.672%攻撃力+1174.90564",
-                                    "165.888%攻撃力+1271.21594",
-                                    "175.104%攻撃力+1372.3418",
-                                    "184.32%攻撃力+1478.28308",
-                                    "195.84%攻撃力+1589.04004",
-                                    "207.36%攻撃力+1704.61243",
-                                    "218.88%攻撃力+1825.0"
+                                    "92.16% ATK+577.78162",
+                                    "99.072% ATK+635.56781",
+                                    "105.984% ATK+698.16949",
+                                    "115.2% ATK+765.58673",
+                                    "122.112% ATK+837.81952",
+                                    "129.024% ATK+914.86774",
+                                    "138.24% ATK+996.73151",
+                                    "147.456% ATK+1083.41077",
+                                    "156.672% ATK+1174.90564",
+                                    "165.888% ATK+1271.21594",
+                                    "175.104% ATK+1372.3418",
+                                    "184.32% ATK+1478.28308",
+                                    "195.84% ATK+1589.04004",
+                                    "207.36% ATK+1704.61243",
+                                    "218.88% ATK+1825.0"
                                 ]
                             },
                             {
-                                "Desc": "継続回復量",
+                                "Desc": "Continuous Healing",
                                 "ParamLevelList": [
-                                    "43.008%攻撃力+269.63141",
-                                    "46.234%攻撃力+296.59833",
-                                    "49.459%攻撃力+325.81244",
-                                    "53.76%攻撃力+357.2738",
-                                    "56.986%攻撃力+390.98242",
-                                    "60.211%攻撃力+426.93829",
-                                    "64.512%攻撃力+465.14139",
-                                    "68.813%攻撃力+505.59171",
-                                    "73.114%攻撃力+548.28931",
-                                    "77.414%攻撃力+593.23413",
-                                    "81.715%攻撃力+640.42615",
-                                    "86.016%攻撃力+689.86548",
-                                    "91.392%攻撃力+741.552",
-                                    "96.768%攻撃力+795.48578",
-                                    "102.144%攻撃力+851.66681"
+                                    "43.008% ATK+269.63141",
+                                    "46.234% ATK+296.59833",
+                                    "49.459% ATK+325.81244",
+                                    "53.76% ATK+357.2738",
+                                    "56.986% ATK+390.98242",
+                                    "60.211% ATK+426.93829",
+                                    "64.512% ATK+465.14139",
+                                    "68.813% ATK+505.59171",
+                                    "73.114% ATK+548.28931",
+                                    "77.414% ATK+593.23413",
+                                    "81.715% ATK+640.42615",
+                                    "86.016% ATK+689.86548",
+                                    "91.392% ATK+741.552",
+                                    "96.768% ATK+795.48578",
+                                    "102.144% ATK+851.66681"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒"
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -2752,56 +2752,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "白羽高くして祥風を追う",
-                        "Desc": "<color style='color:#FFD780;'>朝翔の鶴雲</color>の閑雲衝撃波が敵に命中するたび、周囲チーム全員に継続時間20秒、最大4層まで重ね掛け可能の「風翎」効果を1層与える。「風翎」効果を与えられたキャラクターは、落下攻撃の会心率が4%/6%/8%/10%アップする。<br>それぞれの敵に命中したことで発生する「風翎」の継続時間は独立して計算される。",
+                        "Name": "Galefeather Pursuit",
+                        "Desc": "Each opponent hit by Driftcloud Waves from <color style='color:#FFD780;'>White Clouds at Dawn</color> will grant all nearby party members 1 stack of Storm Pinion for 20s. Max 4 stacks. These will cause the characters' Plunging Attack CRIT Rate to increase by 4%/6%/8%/10% respectively.<br>Each Storm Pinion created by hitting an opponent has an independent duration.",
                         "Icon": "UI_Talent_S_Liuyun_05"
                     },
                     {
-                        "Name": "かの姿、洞府の仙人を彷彿す",
-                        "Desc": "<color style='color:#FFD780;'>夕集の竹星</color>の「竹星」の補助仙力が残っている時、周囲のフィールド上キャラクターの着地時の落下攻撃によるダメージが、閑雲の攻撃力の200%分アップする。この方法によって、近くのフィールド上キャラクターの着地時の落下攻撃は最大9000までダメージアップ可能。<br>1回の着地における落下攻撃ダメージでは、上記ダメージアップ効果は1体の敵にのみ適用される。各キャラクターごとに、0.4秒毎に1回のみ発動可能。",
+                        "Name": "Consider, the Adeptus in Her Realm",
+                        "Desc": "When the Starwicker created by <color style='color:#FFD780;'>Stars Gather at Dusk</color> has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 200% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 9,000.<br>Each Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.",
                         "Icon": "UI_Talent_S_Liuyun_06"
                     },
                     {
-                        "Name": "鶴の如く",
-                        "Desc": "チーム内の自身のキャラクター全員が滑翔する時、移動速度+15%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
+                        "Name": "Crane Form",
+                        "Desc": "Increases gliding SPD for your own party members by 15%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_S_Liuyun_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "因縁を晴らす借風",
-                        "Desc": "<color style='color:#FFD780;'>朝翔の鶴雲</color>の使用可能回数+1。",
+                        "Name": "Purifying Wind",
+                        "Desc": "<color style='color:#FFD780;'>White Clouds at Dawn</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Liuyun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "俗世を離れた鶴鳴",
-                        "Desc": "<color style='color:#FFD780;'>朝翔の鶴雲</color>の天梯昇りを発動後、閑雲の攻撃力+20%、継続時間15秒。<br>また、固有天賦「かの姿、洞府の仙人を彷彿す」の効果は以下のように強化される。<color style='color:#FFD780;'>夕集の竹星</color>の「竹星」の補助仙力が残っている時、周囲のフィールド上キャラクターの着地時の落下攻撃によるダメージが、閑雲の攻撃力の400%分アップする。この方法によって、近くのフィールド上キャラクターの着地時の落下攻撃は最大18000までダメージアップ可能。<br>1回の着地における落下攻撃ダメージでは、上記ダメージアップ効果は1体の敵にのみ適用される。各キャラクターごとに、0.4秒毎に1回のみ発動可能。<br>固有天賦「かの姿、洞府の仙人を彷彿す」を解放する必要がある。",
+                        "Name": "Aloof From the World",
+                        "Desc": "After using a Skyladder from <color style='color:#FFD780;'>White Clouds at Dawn</color>, Xianyun's ATK will be increased by 20% for 15s.<br>Additionally, the effects of the Passive Talent \"Consider, the Adeptus in Her Realm\" will be enhanced: When the Starwicker created by <color style='color:#FFD780;'>Stars Gather at Dusk</color> has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 400% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 18,000.<br>Each Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.<br>You must first unlock the Passive Talent \"Consider, the Adeptus in Her Realm.\"",
                         "Icon": "UI_Talent_S_Liuyun_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "造化に在りし星月",
-                        "Desc": "<color style='color:#FFD780;'>夕集の竹星</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Creations of Star and Moon",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stars Gather at Dusk</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liuyun_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "黍珠割烹の妙",
-                        "Desc": "1回の<color style='color:#FFD780;'>朝翔の鶴雲</color>での鶴雲幻化中、天梯昇りを1/2/3回発動すると、その幻化状態の間、閑雲衝撃波が敵に命中した時に周囲のチーム全員のHPを回復する。回復量はそれぞれ、閑雲の攻撃力の50%/80%/150%に相当。この効果は5秒毎に1回のみ発動可能。",
+                        "Name": "Mystery Millet Gourmet",
+                        "Desc": "After using Skyladder 1/2/3 times during one <color style='color:#FFD780;'>White Clouds at Dawn</color> Cloud Transmogrification state, when a Driftcloud Wave unleashed during that instance hits an opponent, it will heal all nearby party members for 50%/80%/150% of Xianyun's ATK. This effect can be triggered once every 5s.",
                         "Icon": "UI_Talent_S_Liuyun_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "彩雲を巡りし足取",
-                        "Desc": "<color style='color:#FFD780;'>朝翔の鶴雲</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Astride Rose-Colored Clouds",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>White Clouds at Dawn</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Liuyun_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "留雲を仙と覚る",
-                        "Desc": "1回の<color style='color:#FFD780;'>朝翔の鶴雲</color>での鶴雲幻化中、天梯昇りを1/2/3回発動すると、その幻化状態の間、閑雲衝撃波の会心ダメージが15%/35%/70%アップする。<br>閑雲が<color style='color:#FFD780;'>夕集の竹星</color>を発動した後の16秒間、朝翔の鶴雲がクールタイムに入らなくなる。この効果は閑雲が朝翔の鶴雲を8回発動すると解除される。",
+                        "Name": "They Call Her Cloud Retainer",
+                        "Desc": "After Xianyun uses 1/2/3 Skyladders within one Cloud Transmogrification caused by <color style='color:#FFD780;'>White Clouds at Dawn</color>, the CRIT DMG of a Driftcloud Wave created in this instance of Cloud Transmogrification will be increased by 15%/35%/70%.<br>Within 16s after Xianyun has used <color style='color:#FFD780;'>Stars Gather at Dusk</color>, White Clouds at Dawn will not enter CD. This effect will be canceled once she has used White Clouds at Dawn 8 times.",
                         "Icon": "UI_Talent_S_Liuyun_04"
                     }
                 ]

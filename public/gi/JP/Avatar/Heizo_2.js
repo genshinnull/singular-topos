@@ -4,437 +4,437 @@ var _AvatarFetterConfig_ = {
     "59": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "鹿野院平蔵、彼は卓越した才を持つ少年探偵である。<br>天領奉行に所属しながらも、公権力の「威厳」、「恭しさ」、「厳粛さ」とは相反する印象を与える。<br>新人の誰よりも愛想がよく、礼儀正しいように見えるが、実際は常識から外れた人物だ。<br>他の同僚と違って、毎日のように奉行所に顔を出すことはなく、日頃の見回りにもほとんど参加しない。<br>時に十数日ほど姿を消しては、事件現場にだけ顔を出すこともある。彼がいつも浮かべている笑みは、仕事を真面目にやっているのかと疑わしくなるほどだ。<br>しかし面白いことに、「公職が正道から逸れている」にも関わらず、各方面から黙認されているのだ。<br>平蔵の同僚は喜んで彼の仕事に協力し、またその上司も彼の自由気ままな行動にほとんど口を出さない。<br>その上司のさらに上の立場の人でさえ、「最近、平蔵の調子はどうだ？」と時々気にかけるほどだ。<br>彼のこの特殊ともいえる立場は、すべて類い稀なる事件の処理能力から来ている。<br>奉行所が珍事件や大きな事件に直面するたび、平蔵はいつも大事な役を任され、そして最後には解決するのだ。<br>奉行所の責任者も、彼が見せる捜査の経験に感嘆の声を漏らすほどである。しかし平蔵本人は、それに対して違う考えを持っていた。<br>「経験というのは、人が過去に犯した失敗に使う別名だ。僕の切り札はそんなもんじゃないよ。」<br>「僕の才能は、生まれ持ってのものなんだ。」",
+                "Title": "Character Details",
+                "Content": "Shikanoin Heizou is an extraordinary young detective.<br>Though working at the Tenryou Commission, he is at odds with the usual impression of a public servant, who is expected to be \"stern,\" \"solemn\"... and \"solemn\" again.<br>On the outside, he appears more well-behaved and polite than any other new hires, but on the inside, he is actually thumbing his nose at all the official mumbo jumbo.<br>Unlike his colleagues, he does not go to the Station to report for duty on a daily basis and rarely shows up for any routine patrols.<br>It can seem like ages since you last saw him, and you may finally chance upon him at some crime scene. Yet, judging by that ever-present grin, you can hardly tell if he is actually there working.<br>Funnily enough, all his \"unorthodox behaviors as a public servant\" are somewhat acquiesced to.<br>His colleagues are more than willing to work with him and his boss seldom criticizes him for being this unfettered.<br>Even his boss's boss inquires after him every now and then.<br>All this can be safely chalked up to his unrivaled prowess as a detective.<br>Whenever the Tenryou Commission is tackling an unusually complicated case, be it a major one or a mysterious one, everyone regards Heizou as their last hope to crack the code.<br>Even the head of the Police Station marvels at his extensive experience in solving cases, but Heizou himself has a different opinion about that.<br>\"Experience is another name for people's past mistakes, and that's not my trump card.\"<br>\"My trump card is something I was born with.\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "天領奉行に入るのは、そう簡単なことではない。能力試験に合格するだけでなく、厳しい身辺調査を通過する必要もあるのだ。<br>そのため、新人は貴重な財産など重要な情報の申告を求められることが多い。<br>審査を担当した大和田与力の記憶では、平蔵が入ってきた時の申告書には何も書かれていなかったという。<br>風薫る朝、大先輩の大和田はその真っ白な申告書と、向かいに座り好奇心から辺りを見回している平蔵を見ながら、意味深な言葉を発した。<br>「私はこれまで、思想の豊かな若者とたくさん出会ってきましたが、結局、誰一人として奉行所に入ることはできませんでした。」<br>その言葉を聞いた好奇心旺盛な少年は突如、辺りを見回していた視線を大和田に向け、背筋を正した。<br>「じゃあ僕みたいな若者はどうなの？」<br>少年に起きた変化が唐突すぎたからか、鷹のような眼差しで睨まれた大和田は息を呑む。<br>その瞬間、まるで自分が審査されているかのような不思議な錯覚に陥った。<br>大和田は緊張をほぐすように、冗談交じりにこう言った。<br>「天領奉行は貧しい人を拒まないが、申請書に何も書かれていない場合、より注意して審査することになる。」<br>だがそれに対し、予想をしていなかった沈黙が訪れる。相手は何も言わず、変わらずまっすぐ大和田を見つめていた。<br>大和田は気分が悪くなり、暑さのせいか額が少しむず痒くなると、手の甲で汗の滴を拭った。<br>しかし、額には何もない。それはただ拭うだけの動作となった。大和田は乾いた手の甲をぼんやりと見つめた。<br>すると、向かいにいる少年が突然笑い出す。大和田はそれを目にして、心にあった戸惑いが消え去る。<br>机の縁に体を預け、片手で顎をさすり、軽くうなずく平蔵。彼は笑みを浮かべながら、大和田を見てこう言った。<br>「僕が天才であること以外に、申告することはないよ。」",
+                "Title": "Character Story 1",
+                "Content": "Joining the Tenryou Commission is no easy task. Not only do you have to pass the ability test, but also a thorough background check.<br>Therefore, candidates are usually required to declare some essential information, such as any valuable property.<br>According to Yoriki Owada, who was in charge of the check at the time, when Heizou applied, he handed in nothing but a blank declaration form.<br>It was a bright and sunny morning. Sitting opposite Owada, Heizou was curiously exploring the place with his eyes. Owada, who had been around the block by then, spent a moment deciphering the blank form, then looked up and insinuated,<br>\"I've met many brilliant young people. However, it's a shame that none of them made it to the Station in the end.\"<br>Hearing this, all of a sudden, that seemingly hyperactive young man stopped looking around, sat up straight, and looked Owada in the eye.<br>\"Right. How about a young person like me?\"<br>His switching happened so fast that Yoriki Owada was suddenly stunned, feeling like prey in the sights of some hawk-eyed predator.<br>Out of nowhere, a strange sensation came over him, as if at that moment, he was the one being scrutinized.<br>He said jokingly then, as though it would steady his nerves,<br>\"The Tenryou Commission does not discriminate against the poor. But if you have literally nothing to declare, then we'll make sure we pay extra attention to your background.\"<br>It was followed by an unexpected silence. The one sitting opposite looked straight at him without saying a word, just as before.<br>Owada wasn't feeling his best, his forehead slightly twitching. Maybe it was too hot. He made to wipe off the sweat with the back of his hand.<br>However, there was no sweat on his forehead at all. Owada stared blankly at the dry back of his hand, not knowing if he should wipe again or put his hand down.<br>The young man burst out into laughter upon seeing this. His hearty laughter immediately relieved Owada from his overwhelmed state.<br>Heizou just leaned on the table with his chin in one hand, pointing to his head with the other. He smiled at Owada and said,<br>\"Other than my genius, I have nothing to declare.\"",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "天領奉行が平蔵の探偵人生の始まりではない。<br>それよりも前に、平蔵は「万端珊瑚平蔵探偵所」という自分の事務所を持っていた。<br>それは、現在稲妻城にある「万端珊瑚探偵所」の前身であり、平蔵と珊瑚が設立したものである。<br>二人の物語は、互いに信頼する出会いから始まった。だが、残念なことに二人は異なる道を歩むこととなる。<br>探偵事務所の看板であった平蔵の名声も、協力関係が決裂したことで、当然のように消えてしまった。<br>そのすべての理由は、概ね「理念の違い」という一言に集約できる。<br>珊瑚にとって探偵の使命は、何よりも真実を明らかにすることであった。おそらく、ほとんどの探偵がそう思っていることだろう。<br>しかし、平蔵の考えはそれだけに留まらない。真実の裏には、より大切なものが隠されている可能性がある。<br>長年、事件の捜査をしてきた経験上、探偵が依頼を受けるということは、何か良くないことが既に起こっているということ。<br>加害者にいくら罰を課そうとも、誰かが傷ついている事実に変わりはない。<br>どんなに腕のいい医者であろうと、怪我人を治療した後、平気な顔して「ほら、傷も完璧に治ったし、怪我をしていなかったみたいなものだろ？」と言えないのと同じである。<br>だが怪我人は、医師や診療所、手術の跡を見るたびに、自分が負った傷のことを思い出してしまう。<br>暴行はどうして起こったのか？そう医師は無力感を覚える。犯罪はどうして起こったのか？そう探偵は無力感を覚える。<br>「諸悪の根源を断つことができなければ、僕は悪の天敵となるまで。」<br>「『鹿野院平蔵』の名は、テイワット中に広まり、世界中の悪人を抑止する力になるだろう。」<br>「闇に身を委ねた者には、必ず罰が訪れ、安寧を得られないことを理解させる。」<br>それに気づいた彼は、探偵所を辞めて、天領奉行にやってきた。<br>これが、「探偵」を目指す彼の原点である。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "「カツ丼には必ずトンカツが乗っているように、名探偵には助手が付きもの、って小説で読んだんです。」<br>奉行所内で、新人の上杉が満面の笑みを浮かべながら平蔵に近づいてきた。<br>「そこで平蔵先輩、僕が助手になるっていうのはどうです？僕って、けっこう賢いんですよ。」<br>平蔵は、その陽気な新入りの様子を窺いながら微笑み、顎をさすって答えた。<br>「君はあまり賢くない、僕の直感がそう言ってるよ。」<br>「え？平蔵先輩の直感が間違ってるんじゃないですか？」<br>上杉の言葉には、まるで喜劇のオチのような不思議な力があった。その言葉を発した途端、何人もの同僚や大先輩たちが思わず吹き出す。<br>賢い上杉は、自分が間違ったことを言ったとすぐに理解し、慌ててこう言い繕った。<br>「つまり…僕らの仕事は、直感だけに頼っていてはいけませんって意味ですよ！」<br>すると、今度はみんなが大笑いし始める。上杉は何がおかしいのか分からなかったが、ふと「自分は喜劇役者に向いてるのかも」と思った。<br>平蔵が手を伸ばし、肩の上の埃と気まずさを払う。<br>「さっきのは冗談だよ。上杉はきっと優秀な同心になれる、僕の直感がそう言ってる。」<br>「だから時間があったら、自分の助手を探しなよ。」<br>平蔵はそう言うと、戸惑う上杉と大笑いしている同僚たちを残して、風のように去っていった。<br>……<br>「そんなんで、鹿野院同心の助手になれると思ったのか？」<br>「僕はただ、平蔵先輩に助手がいないから、手伝おうと思っただけですが…」<br>「助手ならいるに決まってるだろ。あいつは何度も言ってたじゃないか。」<br>「えっ！？いたんですか？」<br>「ああ、何度も『直感がこう言ってる…』って言ってただろ。」<br>「えっと、つまり平蔵先輩の助手は…直感？」<br>「そう、あいつは直感を頼りに事件を解決するとんでもないやつなんだよ。」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "仕事の成果を鑑みれば、平蔵は何度も昇進できるほどの実績を残している。<br>しかし、実際は天領奉行に入ってからずっと、平蔵の役職は同心のままで一度も変わっていない。<br>それどころか、平蔵の功績のおかげで、同僚や上司の数多くが昇進をしている。<br>平蔵の従姉妹である鹿野奈々はそれを聞いて、不満を抱いた。<br>「あなたも大概だけど、天領奉行のやり方ってばあんまりじゃない？」<br>「あなたよりもずっとひどいわ。ちょっと話をつけに行ってくる。」<br>平蔵は彼女の性格をよく知っていたため、面倒なことにならないようにと、珍しく事細かに理由を説明した——<br>「僕が上のお偉いさんよりも劣ってると思うかい？」<br>「奉行所の牢屋に行って聞いてみてよ。与力の名前を言える人が、牢屋に何人いると思う？」<br>平蔵は手の平を開き、それを鹿野奈々に向けると、「せいぜい、この数が精一杯だ」と言った。<br>鹿野奈々は彼が何を言っているのか理解できず、戸惑いながら「五人？」と聞いた。<br>「じゃあ、名探偵である僕の名前を言える人は何人いる？」<br>平蔵は再び手の平を開き前に出すと、今度は手の甲を見せた。「少なくともこの数はいる。」<br>「また五人？何が違うの？」<br>すると、平蔵は大笑いしながらこう言った。「毛の本数のことだよ！」<br>「与力の名を何名も言える犯人なんか、手の平のうぶ毛みたいに、一人もいないよ。」<br>「僕の名を言える犯人の数は、この毛の本数ほどいるんだ！」<br>「与力ほどの地位を得ても、僕の名声に勝てはしない。だから、役職に就いたところで何の役にも立たないのさ。」<br>「犯罪により近いところにいれば、もっと多くの悪党どもに『鹿野院平蔵』という名の恐怖を植え付けられる。それが僕の目指すものなんだ。」<br>「だから、心配しないで！今までも、これからも、自分の進みたい道から外れはしないよ！」",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "平蔵自身が言うように、天領奉行の牢屋で一番有名なのは、与力でも天領奉行の将領でもなく…小さな同心の「鹿野院平蔵」である。<br>ここでは雷電将軍の名でさえ、彼と比べればやや霞むという。<br>何しろ、大物から小物まで、雷電将軍に捕まった賊は誰一人としていないが、「鹿野院平蔵」はその大半と関係しているからだ。<br>事の発端はこのようなものであった——<br>ある日、自惚れた囚人たちが自分の犯罪手口がいかに巧妙であり、官兵たちをどう欺いたか自慢した。まるでそうすると、他の囚人たちから高い評価を得られるかのように。<br>しかし、なぜそんな巧妙な犯罪であったにも関わらず、尻尾が出てしまったのかを問われると、彼は歯を食いしばりながら自分を捕まえた「探偵」のせいにするほかなかった。<br>「俺は最善を尽くしたが、相手が悪かったみてぇだ。」<br>その「探偵」の名声は、徐々に牢屋内に広まっていった。<br>それからしばらくして、囚人たちが話していると、偶然にも自分を捕まえた「探偵」が「鹿野院平蔵」という同一人物であることが発覚する。そして、状況は一変した。<br>もし優れた頭脳を持つ犯罪者たちを何人も捕まえてきたのなら、その探偵は相当な凄腕だろう。<br>しかし、数々の狡猾な犯罪者は皆この探偵によって敗北を喫した。つまり、彼は「凄腕」という言葉だけでは物足りなくなる。<br>その瞬間、全員の頭にほぼ同じような人物像が浮かんだ——<br>それは人間に化けた狡猾な神で、陰湿で策士であり、あらゆる人間の心を簡単に見透かすことができる者。<br>服さえ変えれば、そいつは歴史上、もっとも完璧な犯罪者になれるかもしれない！<br>これ以上自分の罪を増やしたくなかった者は口をつぐむことを選び、悪意に満ちた者は口では不服を漏らしながらも、内心では怯えていたという。<br>「彼を敵に回さないほうがいい。もう悪口も言わないでおこう。」<br>囚人の中でもっとも闘争心に溢れ、攻撃的な者たちでさえ、その探偵と手合わせした経験から、彼を名前では呼ばず、代わりに「嵐」という名で呼ぶようになった。<br>看守を担当していた同心たちは、「一体、なんのことだ」と思い、「嵐」の意味を尋ねる。すると、囚人は小声でこう漏らした。<br>「あれは天災だ！犯罪者だけを襲う、天災なんだ！」",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "武道会優勝メダル",
-                "Content": "平蔵の考えでは、探偵は頭を使って相手の防御を崩すものである。<br>常に武力で悪人を裁くとなると、どうしても劣勢に陥る場合があるからだ。そのため、平蔵は日々の仕事の中で、できるだけそれを避けてきた。<br>そのような背景もあり、奉行所に入った当初の彼の評価は、貧弱な「頭脳派」というものであった。<br>しかし、奉行所内で行われた自由武道会で、彼は大勢の同僚に痛い目を遭わせることになる。<br>この自由武道会とは、階級や流派、武器に制限はなく、あらゆる手段で相手を幅五十歩の台から出すことで勝者となる。<br>「頭脳派」の平蔵は、神の目を使わないだけでなく、武器も持たず、素手で決勝戦に臨んで周囲を驚かせた。<br>決勝戦の観戦に来ていた将領 · 九条裟羅は、試合が始まってすぐにその勝敗を見抜いた。<br>「鹿野院同心の動きは機敏で、その拳はいかなる武器よりも勝る。近接戦闘で彼に対抗するのは困難だ。彼に勝てるのは、熟練した弓の使い手のみだろう。」<br>結果、鹿野院は相手の左肋骨に十七発も拳を打ち込み、勝者となった。なお、平蔵は刀で髪を少し切り落とされただけである。<br>しかし、平蔵の優勝が決まろうとしたその時、九条裟羅が自ら台に上がり、横の棚から弓と矢を手に取ると彼に勝負を挑んだ。<br>会場は騒然とした！大会に参加するのはどちらかというと下っ端の同心たちばかりで、まさか将領が自ら参加するとは誰も想像していなかったのだ。<br>平蔵は目を細め、九条裟羅を見つめた。元々この大会に参加したのは、腕試しをするのが目的で、知恵だけでは解決できない状況に備えて己の力量を見極めるためであった。<br>しかし、いざ将領から勝負を申し込まれると、少年特有の負けず嫌いな性格が災いし、彼はあっさりと戦いを引き受けてしまった。会場の空気は一瞬にして熱くなり、皆の顔も真っ赤になる。<br>「さすがです！平蔵先輩！」と観客席から上杉同心が興奮して叫んでいる。その横で大和田も静かに拳を握りしめていた。<br>しばらく準備した後、両者は台の上に立つ。ルールはこれまでと少し異なり、どちらも神の目は使わず、先に相手の体に触れたほうが勝ちというものとなった。つまり、幅五十歩の台の上で裟羅の矢と平蔵の拳、どちらが先に命中するかの勝負である。<br>熱く滾る空気の中、戦いの火蓋が切られた。しかし、強者同士の戦いは一本の矢が放たれるだけで終わってしまう。<br>裟羅が矢を放つと、五十歩先で平蔵が右手を胸の前で握りしめ、心臓から指二本分のところで、大蛇のように震える矢を受け止めた。<br>「なんという速度だ、僕の負けだよ。」と平蔵は笑いながら、掴んでいた矢を放り投げる。「かわしきれそうになかったから、手で矢に触れてしまった。」<br>「私が勝てたのは、このルールが私に味方したからだ。素手で私の矢を受け止められる者はそういない。これが実戦であれば、勝敗は分からなかっただろう。」<br>九条裟羅は鋭い目で彼を見据えたが、その目には感嘆の念が込められていた。<br>「鹿野院同心、お前の文武両道な姿には驚いた。少しばかり指導しすれば、必ずや大成するだろう。」<br>……<br>半月後、鳴神大社に天領奉行特製の武道会優勝メダルが、手紙を添えて届けられた——<br>「姉さん、これは僕が勝ち取った小さな成果だ。時間があったら、おやじのところに持っていってくれ。これでおやじの教えに、少しは応えられたかな。」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "平蔵は、自分の幼少期のことをほとんど語らない。それは、決して幸せなものではなかったからだ。<br>彼は稲妻の辺境の村で生まれた。父は武道家として少し名を馳せており、一応、名門の家柄である。<br>しかし、世の反抗期の子供たちと同じように、彼は家業を継ぐことから逃れたいと願いながら、仕方なく父から武術を学んでいた。<br>そんな状態が、とある祭りで裕福な商家出身の友人ができるまで続いた。<br>この友人は実に聡明で、よく「家の蔵にあったものだ」と言っては、いろいろな目新しい物を持ってきて平蔵と一緒に遊んだ。<br>スメールの本、フォンテーヌの不思議なおもちゃなど…これらは、単調になっていた平蔵の生活に大きな安らぎを与えてくれた。<br>大きくになるにつれて彼らの友情も深まっていったが、平蔵はあることに気づいた——<br>友人の服がいつも汚れており、髪もボサボサなのだ。とても金持ちの商人の息子とは思えなかった。<br>そこで、彼は友人と胸の内を打ち明け合うことにする。それはまるで大人同士の会話みたいであった。<br>意外にも、友人はすぐに平蔵に嘘をついていたことを認め、贈った物はすべて地元の商会から盗んだものだと告白した。<br>初めて出会った祭りの時も、平蔵から貴重品を盗むつもりだったそうだ。しかし、いつの間にか仲良くなっていたという。<br>まるでこれは面白いことかのように、彼は豆を流す如く大笑いしながら話した。<br>平蔵は怒りを露わにした。だが、自分が何に怒っているのか理解ができない。一番の友人に騙されたからだろうか？それとも、友人が犯罪者だったからだろうか？<br>平蔵は彼に向かって、「君とはもう仲良くできない！」と声を張り上げた。<br>激怒した彼は家に帰り、貰った物を一つ一つ探し出して、すべて投げ捨てる。そして、最後に残ったのがある緑の石であった。<br>これは、二人が小川で釣り上げた一対の「お宝」のうちの片方で、二人が一枚ずつ持っていた。これだけは窃盗品ではなく、二人の友情よりも純粋なものだったかもしれない。<br>平蔵はそれを見つめ、心を鬼にして窓に向かって投げた。しかし、それは窓の枠に当たって跳ね返り、寝台の下へと転がっていってしまう。<br>平蔵の苛立ちが収まることはなく、まるで腹に穴があいた蛙のように、床に横になって動かなくなった。<br>彼は落ち込んで天井を見ながら、いつかこの嫌な思い出を忘れようと自分に言い聞かせた。だが、この世にある嫌なことは、忘れようと思えば思うほど、心に根付くものである。<br>一年後、その友人と初めて出会った祭りの日に、平蔵はなぜか寝台の下から小石を取り出し、それを握りしめて祭りに行った。<br>自分でも何を期待していたのか分からない。しかし、運命はすでに答えを用意していた…思いもよらない形で。<br>平蔵は祭りで再び友人と会ったが、なんと彼は血を流して道端に倒れており、観客も悲鳴をあげていた。<br>平蔵が到着するその少し前、親友は悪漢に財布を取られそうになっていた。そして二人は口論となり、取り乱した相手が短刀で親友の心臓を突き刺したのだ。<br>平蔵が親友の怪我を確認するため駆け寄ると、その拍子に手に持っていた石が地面に転がり落ちる。その石を見た親友の目が、一瞬光ったように見えた。<br>「平蔵…僕に会いに来たのか？」<br>平蔵は親友の胸元に手を押し当てるも、指の合間から血が流れ続ける。一年前よりも激しい怒りが湧き上がり、親友に向かって平蔵は怒鳴っていた。<br>「この馬鹿ッ！もういい、喋らないでくれ！」<br>親友は首を振って、命がけで守っていた財布を必死に開けた。中にはモラなど入っておらず、もう一枚の緑の小石が入っていた。<br>彼は最後の力を振り絞り、平蔵に石を差し出すと、血に染まった口角を持ち上げ、一年前に別れた時よりも大きな笑みを見せた。<br>「ぼ…僕も平蔵に会いに来たんだ…」<br>……<br>その後、どうやって家に帰ったのか、平蔵は覚えていない。頭の中は完全に真っ白で、あるのは怒りと吐き気のみであった。<br>その瞬間から、彼はあるものに対して怒りと嫌悪感を抱くようになる。自分とそれは常に敵対する存在であると認識したのだ。<br>それのせいで友情に偽りが混じり、命を突如終わらせてしまった。それこそが罪悪である。<br>しかし、それは友人の偽称や窃盗とは異なるもので、ましてや盗人が犯した殺人の罪でもない。もっと抽象的な、より高い段階にある何かであった。<br>それは、この世に漂うあらゆる罪の集合体であり、空を覆う大きな黒い影のように、美しい世の中を冷たく見下ろし、そしてそれを死に至らしめようとするもの。<br>一ヶ月後の早朝、平蔵は別れの言葉を残して静かに家を出た。宿敵を見つけた平蔵は、これから戦いの旅に出ることにしたのだ。<br>今回、彼の旅に同行するのは友情の証であるあの石ではなく、決意に満ちた神の目に変わっていた。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "僕は鹿野院平蔵。天領奉行で最も多くの事件を迅速に解決する探偵さ…おや、君からはなんだか事件の匂いがぷんぷんするね。さっそくここにかけてもらって、詳しく伺おうかな。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 事件",
-                "Content": "おや…何だか事件の匂いがする。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 探偵",
-                "Content": "探偵は探偵らしく振る舞わなくっちゃ。色んな所を見て回って、証拠を集めないとね。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 予感",
-                "Content": "ワクワクする事件が間もなく起きる…そんな予感がするよ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "さっきの雨で手がかりが洗い流されないといいんだけど…",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "ん？どこかのずる賢い犯人がびっくりしてるのかな？",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "知ってるかい？昔、ドラゴンスパインで起きた真夜中の殺人事件を…",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "頑張って！これっぽっちの風じゃ、「嵐」にはなれないよ。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよう。なんだか元気なさそうだけど、悪い夢でも見た？えへへっ、そんな反応するだなんて知ってたら、あんな大事件教えなかったのに。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "お腹いっぱいになったんだったら、脳鍛練でもしようよ！継電石？あはは、あんなのは精神しか鍛えられないよ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "太陽の仕事が終わったら、次は星たちが犯人を見守る番だね。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "やった、寝る時間だ！今日はどんな夢が僕を待ってるかな？",
-                "Tips": []
-            },
-            {
-                "Title": "鹿野院平蔵自身について · 探偵",
-                "Content": "逃げようとする犯人を優れた頭脳で捕まえる、それが探偵の仕事だ。だから真の探偵は武力を行使する必要なんて全くないんだよ。",
-                "Tips": []
-            },
-            {
-                "Title": "鹿野院平蔵自身について · 重要な言葉",
-                "Content": "目にしたものを手がかりに、重要な言葉を頭に残すのは、推論に役立つ。ほら、この人…清潔な下穿きの裾に猫の毛がついていて、手首にはひっかき傷があるでしょ。動物と遊びたいけど、猫との接し方がよく分かってないみたいだ。あっ、あっちの人は、怪我した手をとても気にしていて、身分不相応な靴を履いている…んっ、ちょっと待って、もしかしたら新しい依頼が来るかも。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "依頼について…",
-                "Content": "君が受ける依頼は、枯れることのない井戸のように尽きないね。だからちょっとだけ、参加させてもらってもいいかな？戦闘やお使い、物探しみたいな仕事はしないけどね。興味があるのは謎解きや推理、それに重要な事件だけさ…えへへっ、もしそんな依頼が来たら、僕に教えてよね！",
-                "Tips": []
-            },
-            {
-                "Title": "必然的な結果について…",
-                "Content": "「偶然」っていい言葉だよね。まるで、運命によって定まったって感じ。でも残念ながら、探偵は偶然を信じない…君との出会いは、それに先立つ一つ一つの選択と行動が招いた、必然的な結果なんだ。つまり、僕たち自身がこうなるように導いたってこと。",
-                "Tips": []
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "神の目がなくても、僕は同僚に勝てる？はぁ…そんなのただの噂だし、訂正させてもらうよ。一つ、僕は奉行所の同心とはいえ、あくまでも本業は探偵、頭脳労働がほとんどだ。二つ、普段僕は同僚と喧嘩なんてしない。三つ、君を……さすがに誤魔化されてくれないか。はい、この話はもうやめっ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと · 達成感",
-                "Content": "手がかりを繋げて真犯人に迫り、自らの手で嵌め絵に最後の一欠片をはめ込む。そのとき得られる達成感は…くぅ、たまらないよ！",
-                "Tips": []
-            },
-            {
-                "Title": "シェアしたいこと · 同心",
-                "Content": "同心は、名声だけの職じゃない。犯行現場に最も近い立場であり、探偵事務所にいた頃よりも、はるかに大きい舞台なんだ。もちろん…見回りや逮捕の仕事はもっと得意な人に頼んだ方がいいよ。探偵の体力は限られているからね。",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "木材について研究したことはある？そう、道端のどこにでもあるような木のこと。もし犯人が木に触れて木くずが付いたり、葉っぱを踏んだりしたら、何か情報を残すかもしれないでしょ。木の分布地によって、重要な手がかりを得られることもある。つまり、木は探偵の親友みたいなものなんだよね。",
-                "Tips": []
-            },
-            {
-                "Title": "九条裟羅について…",
-                "Content": "九条裟羅か…間違いなく天領奉行で一番真面目なお方だよ！彼女には部下を気にかけて欲しいし、もっと寛容になっていただきたいな。欠勤したって叱らないで欲しい…だって、それは事件解決のためなんだからね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "荒瀧一斗について…",
-                "Content": "何回か、「牢屋にいる彼に焼きスミレウリを持って行ってくれ」って頼まれたんだけど、そこでたまたま彼の歌声を耳にしてさ。正直、歌詞は酷かったけど、歌は上手かった。牢屋の中でもあんな元気にいられる人って、なかなか見ないよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "久岐忍について…",
-                "Content": "荒瀧派の人たちは多様性に富んでいて、どんなスタイルも受け入れるんだ。本当にすごいよね、忍さんの優れたしつけのおかげだよ。どうして知ってるかって？あははっ、そんなこと、推理する必要もないくらい単純じゃない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "八重神子について…",
-                "Content": "そういえば、宮司様の八重堂からは、推理小説も出版されてるんだよね？いつか僕を推薦してくれないかな？今の時代、名探偵になるには実力も勿論だけど、宣伝にも遅れを取っちゃいけない。あっいやいや、別にそれ以上のことは考えてないよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "楓原万葉について · 共通点",
-                "Content": "万葉はとても頼もしいよ。彼からヒントをもらうと、まるで宝石箱をひっくり返したみたいに、床一面の手がかりが手に入るんだ。僕も彼みたいな自然に対する感知力があったらな…分かった！きっと彼にとっての「風」は、僕にとっての「勘」みたいなものなんだよ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "楓原万葉について · 招待",
-                "Content": "ホントに残念！目狩り令が廃止されたおかげで、堂々と彼を逮捕できなくなっちゃった！でも、これってつまり…これからは堂々と彼を天領奉行に招いて、一緒に事件についての議論ができるってことだよね！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ゴローについて…",
-                "Content": "その大将の命令のおかげで、僕の海祇島での旅は随分騒がしいものになったよ。どこに行っても兵士たちに監視されてさ…まったく、僕はただの観光客で、ちっぽけな探偵に過ぎないのにね。道端のダイコンを盗む気すらないって。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "珊瑚宮心海について…",
-                "Content": "珊瑚宮様とはお会いしたことがないんだ。彼女が出席するときは、民たちが幾重もの輪になって集まってくるらしいから、僕は遠慮しておくよ。ああ、うん、その人混みの内側には巫女たちもいるんだってね！僕たちみたいな若輩者がみんなに認めてもらうためには、もっと努力しなくちゃね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "神里綾華について…",
-                "Content": "神里家のお嬢様とは付き合いが浅い。名門の家に生まれなくて良かったよ。ああいう生活って、僕には向かないからね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "鹿野院平蔵を知る · 1",
-                "Content": "たとえ相手が沈黙していても、服装や動作、そして表情から情報は得られるんだよ。もし僕が喋るのを止めたら…君は僕から何を読み取れるかな？",
-                "Tips": []
-            },
-            {
-                "Title": "鹿野院平蔵を知る · 2",
-                "Content": "審理の最中に突然ひらめいた推理で、判決を阻止できたことがあるんだ。もしあの時の異議申し立てが無効だったら、僕が探偵になるきっかけは生まれず、代わりに——鹿野院平蔵、法廷の秩序妨害により拘禁に処する、なんてことになったかも。はははっ…",
+                "Title": "Character Story 2",
+                "Content": "The Tenryou Commission is in fact not where Heizou started his career as a detective.<br>Before all this happened, Heizou once owned an agency called \"Bantan Sango & Heizou Detective Agency.\"<br>It was what was to become Bantan Sango Detective Agency in Inazuma City now, which was actually co-founded by Heizou and Sango in the beginning.<br>The story of the two started with them striking an instant chord with each other, only to end with them regretfully parting ways.<br>After the breakdown of their partnership, Heizou's name, naturally, was taken down from the old business.<br>As for the reason behind it all, it can probably all be summed up as \"they had different visions.\"<br>Sango believes that a detective's entire mission is to uncover the truth, which is something of utmost significance. Most detectives also hold this belief dear to their hearts.<br>But Heizou reckons there's more to it. That there might be something that's even more vital than the truth.<br>Years of experience working as a detective have made him aware that when a new case comes to him, that means something unfortunate has already happened.<br>No matter how the criminals are punished for their evil conduct afterward, it cannot change the fact that someone has already been hurt.<br>Similarly, no matter how skilled a doctor is, they will never be able to treat a patient and pretend that nothing ever happened, telling them,<br>\"Look, all your wounds have healed, as if you were never wounded in the first place.\"<br>The truth is from then on, whenever the patient sees a doctor, sees an infirmary, or sees the scars left by the operation, they will be reminded every time of all the wounds that were once on their body, hurting them.<br>Doctors are helpless to prevent violent actions from being executed somewhere. Detectives cannot stop new cases from emerging. But Heizou hopes to break this status quo once and for all.<br>\"If I can't nip evil in the bud, then I shall be its natural enemy.\"<br>\"The name of Shikanoin Heizou will be renowned throughout the world and intimidate anyone with malicious intent all across Teyvat.\"<br>\"They will realize one thing. Once they submit to the darkness, I will hunt them down to the ends of the earth.\"<br>It was at that point that he made his decision to leave the agency and join the Tenryou Commission.<br>It was the starting point for him to become the \"detective\" he seeks to be.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "鹿野院平蔵を知る · 3",
-                "Content": "浮気調査にペット探し…探偵所の案件はいつもこんな感じで、刺激が足りなくてさ。だから仕方なく、こっそり天領奉行に移ったんだ。もう一つの原因は、珊瑚所長とは考えが合わなかったこと。こればかりはどうしようもないでしょ。",
+                "Title": "Character Story 3",
+                "Content": "\"I've read in the novels that every great detective has an assistant, just like every katsudon has a pork cutlet.\"<br>At the Police Station, the new recruit Uesugi approached Heizou with a big smile on his face.<br>\"So, Heizou, what do you think? Can I be your assistant? I'm very clever.\"<br>Heizou eyed this chirpy young man up with a grin, then rubbed his chin and replied,<br>\"My intuition tells me that you are not that clever.\"<br>\"Huh? May... maybe your intuition is wrong.\"<br>The sentence Uesugi just uttered seemed to have some magic to it as if it were a closing joke made at the end of a comedy. On hearing that, his nearby senior colleagues all laughed like a supportive audience.<br>The clever Uesugi immediately realized that he had said something inappropriate, so he tried to patch his statement up.<br>\"What I meant is... we can't just rely solely on intuition in our line of work!\"<br>Unexpectedly, everyone laughed even harder this time. Uesugi, not comprehending what had happened, thought to himself that maybe he should really consider being a comedian.<br>At that moment, Heizou brushed his shoulder as if to remove the awkwardness along with the dust.<br>\"I was just joking. Actually, my intuition tells me that you, Uesugi, are going to be an excellent Doushin.\"<br>\"And so, I suggest that you find your own assistant should you have the time.\"<br>No sooner had Heizou finished his sentence than he had run away like the wind, leaving a still-baffled Uesigi and his guffawing colleagues behind.<br>...<br>\"You've still got a long way to go before you can be Doushin Shikanoin's assistant.\"<br>\"I was just trying to help since I noticed that he has no assistant...\"<br>\"Of course he does. He mentioned his assistant many times.\"<br>\"What?! Has he?\"<br>\"Didn't you hear him say 'my intuition tells me' multiple times?\"<br>\"Huh?! Are you saying... that his assistant is... his intuition?!\"<br>\"Exactly! That guy can solve cases merely with his intuition. Isn't that wild?\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "鹿野院平蔵を知る · 4",
-                "Content": "天領奉行に入った当初は、未解決の事件で自分を鍛えていたんだけど、気が付いたらあの「書類の山」を全部処理しちゃってて…。そしたら今は、多くの事件を手助けするのに忙しすぎて、昔の書類を見る時間が無くなっちゃった…。残念だけど、まぁ、それもしょうがない。優秀な探偵のところには、自ずと事件が集まってくるものだからね。",
+                "Title": "Character Story 4",
+                "Content": "When it comes to performance, Heizou should've been promoted many a time, considering all his achievements.<br>However, in reality, Heizou has been a Doushin ever since he joined the Tenryou Commission.<br>On the other hand, many among his colleagues and superiors have risen through the ranks as a by-product of his achievements.<br>After Heizou's cousin, Kano Nana, heard about it, she came to Heizou and was determined to stand up for him.<br>\"You may be a brat, but this unfair treatment you've suffered is way worse.\"<br>\"I'm going to give those goons a piece of my mind!\"<br>Heizou knew his cousin very well, so to save her from any trouble, Heizou patiently explained the reasons behind this situation — a rare thing for him.<br>\"Cuz, don't consider me lesser than them.\"<br>\"Wanna take a guess at how many inmates at the Police Station Jail can name the Yoriki?\"<br>Heizou spread his fingers of one hand, palm facing her. \"This number at most.\"<br>Having no idea what he was getting at, Kano Nana replied hesitantly, \"Five?\"<br>\"What about the ones who can name this genius detective right in front of you?\"<br>Heizou spread his fingers of the other hand, this time palm facing himself, \"This many at least.\"<br>\"Five again? What's the difference?\"<br>Heizou laughed, \"Cuz, I'm talking about the number of hairs on my hands!\"<br>\"Just like we have no hair on our palms, none of the inmates can name all the Yoriki.\"<br>\"But the inmates who can name me are as many as the hairs on the back of my hand!\"<br>\"Now that my influence has far exceeded that of those Yoriki, what's in it for me to get promoted?\"<br>\"On the contrary, staying close to the front line means that more criminals will be intimidated by the name of Shikanoin Heizou — that's my ultimate goal.\"<br>\"So don't worry about me, cuz. I have never strayed, and I will never stray from my path!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "鹿野院平蔵を知る · 5",
-                "Content": "犯罪が起きてしまえば、探偵はすでに失敗しているも同然なんだ。だって、いくら真実を暴いて真犯人を突き止めても、起きてしまったことはもう巻き戻せないだろ。だからこそ僕は、もっと知名度を上げて、名前を思い出しただけで悪党どもが震えるような名探偵になりたい！つまり、犯罪の芽を摘み取るってこと。さて、こんなことまで教えてあげたんだから、もちろん手伝ってくれるんだよね。",
+                "Title": "Character Story 5",
+                "Content": "Just as Heizou claims, the most well-known name at the Police Station Jail is not that of any Yoriki, or even that of the General of the Tenryou Commission... But is instead the name of Doushin Shikanoin Heizou.<br>Here, at least, even the name of the Raiden Shogun herself might be lesser in stature compared to his.<br>After all, none of these criminals, great or small, have ever been personally nabbed by the Shogun, but a great many of them are surely here on Heizou's account.<br>This is how things panned out:<br>It started with some arrogant crooks boasting while temporarily out from behind bars of how elite their criminal skills were and how they had sent government officials off on wild goose chases, seeking to gain the admiration of their fellows.<br>But when asked why they were caught in spite of their great skills, they would often blame, through clenched teeth, the matter on \"that detective.\"<br>\"Not that I didn't try, mind you, but he's just too cunning!\"<br>Thus did the detective's name spread throughout the prison.<br>Even later on, the situation would again change when the criminals discovered that the detective who caught them was someone named \"Shikanoin Heizou.\"<br>It was one thing if a single detective could catch some skilled crooks. Perhaps he was just a good detective.<br>But if countless high-level criminals were seized by this one man, then surely he could not be an ordinary person.<br>In that moment, everyone present imagined something similar.<br>A trickster god in the guise of humanity, scheming and cunning beyond compare, seeing into the hearts of mortals with contemptuous ease.<br>Why, a change of sides would see such a fellow become the greatest criminal in history!<br>Those who were unwilling to take part in further affray spoke no more, while even the most hardened and wicked amongst them secretly thought:<br>\"It might be best not to take him on, or to speak more ill about him than we should.\"<br>Even the fiercest criminal lords no longer use his name even when they wish to boast, instead using the pseudonym \"Cyclone.\"<br>When the Doushin on guard duty heard this new title, they would ask what it meant.<br>And some petty criminals would reply, \"A calamity! A plague upon all us crooks!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "鹿野院平蔵の趣味…",
-                "Content": "天領奉行の法廷で審理を傍聴してみない？まもなく、嵌め絵が完成するかのように、真実が明るみになる…君のために最高の席を取ってあげるよ。僕とは関係ありませんってフリをすれば、何の問題もないさ。",
+                "Title": "Martial Arts Tournament Champion's Medal",
+                "Content": "The way Heizou sees it, detectives are to destroy their opponents' defenses using their intelligence.<br>Using force to subdue criminals is, inevitably, the inferior way of doing things, and so Heizou does his best to avoid this in his daily work.<br>As such, his reputation at the Police Station was, for the longest time, one of a brainy but dainty character.<br>Thus, everyone was all too sure that he would be in for a tough time at the internal martial arts contest held by the Station.<br>This would be a no-holds-barred contest: neither limitations on schools nor restrictions of weapons would hold any sway here. The only rule was that the one to knock their opponent from a fifty-pace ring would triumph.<br>To everyone's shock, however, the \"brainy\" Heizou would show up to this contest without using Vision, and he carried no weapon but his two bare fists, which in turn carried him to the final.<br>During that match, Kujou Sara, who had arrived upon hearing rumors of his prowess, assessed that the match was over even before it began.<br>\"Doushin Shikanoin moves lightly and his fists are the match of any weapon. It would be hard to match him in melee — and only a skilled bowman would triumph.\"<br>As she predicted, Heizou's opponent would concede defeat after taking seventeen punches to the left side, with only a streak of Heizou's hair sliced off to show for it.<br>But just as he was about to be crowned champion, Kujou Sara herself walked into the ring and picked up a training bow, requesting a match with Heizou.<br>There was a brief uproar. Most of the people participating in the tournament were rather junior Doushin, and no one had expected that General Kujou herself would attend.<br>Heizou narrowed his eyes. He had originally only come to test his skills, such that he might not be found wanting in the extreme situations where his wits alone would not be sufficient.<br>But at this moment, his blood was up and the spirit of competition had descended on him like it often does on youths, and so he gladly accepted. In a flash, the atmosphere heated up and everyone was flushed with excitement.<br>\"Great going, Heizou!\" Doushin Uesugi yelled from the stands, Yoriki Owada quietly pumping a fist from beside him.<br>After a moment's preparation, both parties entered the ring. The rules were slightly different this time: neither of them would use their Visions. This would only be a contest at fifty paces between Sara's arrow and Heizou's fists. Whoever touched the other first with their weapon would be declared the victor.<br>The atmosphere by now was practically bursting at the seams. The battle was about to begin. Yet few realized that in a battle between experts, each move was peril itself, and that the match would be ended in a single shot.<br>Sara let fly, and fifty paces away, Heizou was seen with his right hand clenched in front of his chest, tightly gripping an arrow that quivered but two finger-widths from his heart like a striking serpent.<br>\"It's my loss. What a frighteningly fast shot,\" Heizou said with a laugh, before throwing the arrow aside. \"There was no time to evade, General, so I was forced to touch your weapon.\"<br>\"I won by dint of the rules alone. I have met very few who could catch one of my arrows barehanded. I doubt the result would be so certain, were this a real battle.\"<br>Sara's eyes glimmered as she spoke such praise.<br>\"Doushin Shikanoin, you are skilled in both mind and hand. You will do great things, should you be more disciplined.\"<br>...<br>Half a month later, a champion's medal specially made by the Tenryou Commission arrived at the Grand Narukami Shrine, along with a handwritten note.<br>\"Here's a little something, cuz, for you to give to my old man when you've got the time. Y'know, just to let him know that I haven't completely made a mess of his teachings and all.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "Heizou mentions his childhood very little, for it was not a happy one.<br>He was born in a remote village where his ancestry was rather prominent and his father was a martial artist of some small repute.<br>But just like every other rebellious child in the world, he only wished to escape having to take up his father's work, even as he was forced to learn martial arts alongside him.<br>This state of affairs would persist until Heizou made a friend who claimed to be from a wealthy merchant family at a festival.<br>This friend was a bright and agile mind, and would often bring all manner of new gadgets for Heizou to play with, saying that they were from his family's storehouse.<br>Books from Sumeru, mysterious toys from Fontaine of all sorts... These toys injected significant vibrance into Heizou's otherwise monotonous life.<br>The friends grew closer as they grew older, but Heizou also began to notice a problem.<br>His friend's clothes were always filthy, hardly the sort of image a rich merchant's son should have.<br>He thus decided to have an honest talk with his friend. They would have a conversation like proper adults.<br>Unexpectedly, his friend immediately admitted to having deceived him, and even confessed that all the gifts he had given Heizou were stolen from the local merchant's guild.<br>He even went so far as to relate that he had originally met Heizou at the festival with the intention to steal some valuables from the latter, only for them to have become friends instead.<br>He laughed as he confessed these matters, as if this was some interesting tale.<br>Heizou was furious, though he knew not what he was angry at: was he angry at having been deceived by his best friend? Or was it because his best friend was a criminal?<br>Regardless, he reprimanded his friend harshly: \"We're not friends anymore!\"<br>Fuming, he returned home, sought out each and every item he had been given, and threw them all out, till nothing but a single green pebble remained.<br>This was one of a pair of \"treasures\" the two of them had fished out from a small stream, and each of them had taken one. This item alone was not tainted by theft, and was perhaps purer even than their friendship.<br>Gazing upon it, Heizou hardened his heart and threw it out the window... only for it to strike the window lattice and come flying back, rolling under his bed.<br>Now irate, and seeing how even the heavens were conspiring against him in this endeavor, Heizou, in a fit of growing pique, dumped himself on the ground like a frog with a punctured belly, refusing to move.<br>Looking at the ceiling despondently, he told himself that he would one day put these ill things out of his mind. Yet the world is such that the more we wish to forget things, the more they shall refuse to be forgotten.<br>A year later, when the festival where he and his friend first met rolled back around, Heizou happened to rediscover the pebble, and had it on him as he traveled to attend the festival.<br>He knew not what he was expecting, but fate already had an answer on hand... though it was not the one Heizou expected.<br>Heizou would meet his friend again that day, collapsed by the roadside in a pool of his own blood amidst the screams of the crowd.<br>Just a moment earlier, his friend had gotten into an altercation with a ruffian who had angled to steal his Mora purse, and who then in a panic had plunged a dagger into his heart.<br>Heizou dashed over to check on his old friend, the pebble in his hand falling by the wayside. Catching sight of it, his friend's dull eyes lit up just a little.<br>\"Come here to see me, did you... Heizou?\"<br>Heizou tried to keep pressure over his good friend's chest, but the blood kept seeping through his fingers, and he was again filled with fury, even more so than the year prior.<br>\"Just shut up! Shut up!\" He yelled at his friend.<br>His friend shook his head, and with great effort opened his purse. There was not a single Mora inside — nothing but the green pebble that had belonged to him.<br>Squeezing the last ounce of his strength out, he held the pebble out to Heizou with a smile broader than when they had parted.<br>\"I... I came to see you, too...\"<br>...<br>Heizou did not recall how he had returned home. His mind was blank, filled with nothing but rage and disgust.<br>But in that moment, his intuition told him that he felt rage and disgust at a certain thing, and that he and it had always been foes.<br>This thing had mixed deception into friendship, and it had caused life to be cut short before its time. \"Sin.\" That was its name.<br>But it was not his friend's sin of deception or theft, nor was it the murder that the thief committed. It was something more abstract, something of a higher order.<br>It was the culmination of all the sins in this world, hovering over all like a titanic shadow covering the skies, fixing its cold and unfeeling gaze on all that was good in this world, and seeking ways to snuff it out.<br>One morning, one month later, Heizou sneaked out of doors to travel afar, leaving a farewell note behind. He had found his enemy, and he would now embark on a journey to make war against it.<br>Accompanying him on this journey was a green stone, but it was not the pebble that symbolized friendship, but instead a Vision that stood for his resolve.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello...",
+                "Content": "The name's Shikanoin Heizou, sharpest and most successful detective of the Tenryou Commission... Ooh, my goodness, life's really put you through the wringer recently, hasn't it? I can tell. Here, why don't you take a seat, tell me the whole story.",
                 "Tips": []
             },
             {
-                "Title": "鹿野院平蔵の悩み…",
-                "Content": "最後の最後で武力を使って抵抗する人がいるんだよね。でもそれが通用するなんて思ったら大間違い。まったく、僕が期待していたのは完璧な証拠と推理の前に、大人しく罪を認める姿だったのにさ。探偵が手を出すなんて、負けたも同じだよ。",
+                "Title": "Chat: Criminal Cases",
+                "Content": "There's something in the air... something that tells me a new case is brewing.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "揚げ物でまずい料理なんてある？肉でも野菜でも、油で揚げたものなら何でも好物だよ！それに…あの香りは、お腹が空いている人にはたまらないものだよね。",
+                "Title": "Chat: Detective Work",
+                "Content": "Doing detective work means you gotta walk the walk. No... I mean literally — I need to search high and low for evidence.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "奉行所の夕飯はお品書きが代わり映えしないし、味もあんまりだから嫌いなんだよね。どうせなら、食べたい料理を口にできなくちゃ嬉しくないよ。僕は我慢できないから、こっそり抜け出してお店で腹ごしらえするんだ、可哀想でしょ。",
+                "Title": "Chat: Intuition",
+                "Content": "Huh, my intuition tells me that something very interesting is about to happen...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "わぁ…これは美味しい！きっと苦労したでしょ、ありがとう。",
+                "Title": "After the Rain",
+                "Content": "Let's just hope the rain hasn't washed all the clues away.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "料理って肉体労働？それとも頭脳労働？もしかして両方なのかな？さすが君だね、とても上手くできてるよ！",
+                "Title": "When Thunder Strikes...",
+                "Content": "Hmm... I wonder which criminal mastermind just protested their innocence in court... A liar by the sounds of it. Hehe.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "きっとどこかでミスってると思うんだよね…どれどれ…",
+                "Title": "When It Snows",
+                "Content": "Have you ever heard of the case of the vengeful spirit of Dragonspine? It all happened on a dark, snowy night long ago...",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "今日は君の誕生日なんだってね。君をからくりとプレゼントの詰まった密室に連れ込んで、自力で脱出してもらいたい…なんてね、確かに思ったけど、冗談だよ。君が喜ぶって確信するまで、そんなことしないから。ほら、着いてきて。日が暮れる前に、とても素敵な景色を見せてあげる！",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Heh, it's gonna take a little more wind than that to form a cyclone!",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "君は僕に強くなってほしいのかな…そんな気がする。",
+                "Title": "Good Morning",
+                "Content": "Morning. Oh my, you don't look so good. You didn't have a nightmare, did you? *sigh* I should've known not to expose you to such a shocking case so soon.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Alright. Now that lunch is over, whaddya say we play a game to keep our minds sharp? Relay Stones? Hehe... okay, I guess we can warm up with that.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Once the sun has clocked out for the day, it's up to the stars to keep criminals under their watchful gaze.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Great, it's time to hit the hay! I wonder what dreams await me tonight?",
+                "Tips": []
+            },
+            {
+                "Title": "About Shikanoin Heizou: Detective",
+                "Content": "A detective should be using their smarts to crush criminals' hopes of getting away with their crimes. So really, a true detective should never even have to touch their weapon.",
+                "Tips": []
+            },
+            {
+                "Title": "About Shikanoin Heizou: Keywords",
+                "Content": "I've made it a habit of mine to remember everything I observe in the form of keywords. They're a big help to me when I'm trying to make deductions. Take this person for example: we've got \"cat hair on clean trousers,\" and \"scratch on the wrist.\" Looks like they have a soft spot for animals, but they can't get cats to reciprocate... Meanwhile, that one seems very troubled about their \"injured hand,\" and they're wearing a pair of \"brand-new shoes that don't match their well-worn attire\"... Hold on, it looks like I might have a new case on my hands here!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Commissions",
+                "Content": "Seems to me like these commissions of yours are an endless gold mine of cases, and you'll never be able to finish them all. So maybe you could throw one my way every once in a while? Not the ones that involve fighting, running errands, or searching for lost items — as you know, not my style. I only take on big, important cases with lots of mysteries to solve... So, keep an eye out for me, yeah? Hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Destined Outcome",
+                "Content": "\"Coincidence\" is a nice word. It makes things sound like they were meant to be. Unfortunately, as a detective, I don't believe in coincidences. The two of us meeting each other is really the culmination of every choice and move we've made up to this point. So what I'm saying is... our destiny is something we choose.",
+                "Tips": []
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Oh? So there are rumors that I can overpower my Tenryou colleagues without even using my Vision? Hehe, well, let me set the record straight. One: Although I am technically a Doushin, I'm strictly a detective. My mind is my greatest tool, not my muscles. Two: It's not like my colleagues and I are getting into fights with each other all the time. And three... *sigh* Alright, seems like there's no fooling you. Just... never mind then, okay?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Sense of Achievement",
+                "Content": "As you piece together the trail of clues, it brings you closer and closer to the culprit... and then, that moment when you finally put the last piece of the puzzle into place... I always get such a sense of accomplishment. It's exhilarating!",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Doushin",
+                "Content": "Not only does being a Doushin come with a certain amount of prestige, it also puts me closer to the action on some of the toughest cases, so the position has definitely broadened my horizons compared to when I was at the detective agency. As for the other duties — patrolling, apprehending criminals, and so on — obviously, I leave that to the more... qualified individuals. There's a limit to how much a single detective can do, you know.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Question, Traveler, how much do you know about timber? That's right, I'm talking about wood from any ordinary tree you might find along the roadside. Whether a criminal bumps into the bark, disturbs a pile of sawdust, or treads on some leaves, the chances are, they're always gonna leave a trace somehow. Add to that some knowledge of which trees grow in what areas, and if you're lucky, you can infer some crucial details. So, you know: trees. They're a sleuth's best friend.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kujou Sara",
+                "Content": "Madam Kujou Sara? Yeah, that lady's gotta be the most serious person in the entire Tenryou Commission. It would be nice if she could cut us a little slack and give everyone some breathing room — and she's always on my case about my occasional unexplained absences, but what can I say... I just go wherever the evidence leads me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Arataki Itto",
+                "Content": "I've done a few favors before to deliver Roasted Lavender Melon to him in prison. This one time, I overheard him singing. The lyrics... were complete trash, but I gotta say — he has a pretty good set of pipes. And it's not every day you come across an inmate who's in the mood to sing their heart out.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kuki Shinobu",
+                "Content": "The Arataki Gang is a free and diverse organization that accepts anyone, regardless of their background. Pretty amazing if you ask me. They're lucky to have Shinobu to help keep them all in line. Hmm? How do I know all this? Haha, I mean... as deductions go, this one was pretty elementary.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yae Miko",
+                "Content": "Come to think of it, Lady Guuji's publishing house also publishes murder mysteries, right? So... when can you introduce me? In this day and age, becoming a famous detective requires more than just ability — you need publicity, too. Huh? C'mon, I'm being serious here!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaedehara Kazuha: Things in Common",
+                "Content": "Oh, Kazuha? Yeah, he's a solid guy. With his help, I felt like a locked treasure chest of clues had been bust wide open and emptied all over the ground for me to see. If only I had his sensitivity to the natural world... Oh, I get it now! The wind to him must be like my intuition to me!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kaedehara Kazuha: Invitation",
+                "Content": "Ohh... It's such a pity! Since the Vision Hunt Decree's been repealed, I no longer have any grounds to officially arrest him. But then again... I guess now, I can just openly invite him to come to the Tenryou Commission and discuss cases with me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Gorou",
+                "Content": "General Gorou's constant suspicion made my trip to Watatsumi Island much more eventful... Everywhere I went, there were soldiers keeping me under close surveillance. Honestly, I was a regular, boring tourist just like everybody else. So what if I happen to be a detective in my day job? I was clearly minding my own business there.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Sangonomiya Kokomi",
+                "Content": "I've actually never seen Madam Sangonomiya before. Whenever she appears, practically the whole village crowds around her... I'm not about to contend with that. Oh, and even if you made it through all the villagers, there'd still be a circle of shrine maidens around her! For one of us young people to gain that kind of recognition from everyone, it must have taken a lot of work.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kamisato Ayaka",
+                "Content": "I'm barely acquainted with the daughter of the Kamisato Clan. I'm glad that I'm not from some sort of prestigious family like that... it's definitely not the kind of life for me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Shikanoin Heizou: I",
+                "Content": "Even if someone chooses to remain absolutely silent, you can still learn a lot about them just by observing their clothes, posture, and facial expressions. Now, if this conversation ended here... what could you gather from my appearance alone?",
+                "Tips": []
+            },
+            {
+                "Title": "More About Shikanoin Heizou: II",
+                "Content": "Once, when I was sitting in on a criminal trial, I suddenly realized I'd cracked the case. So I interrupted the court just as they were about to declare the verdict. If my objection had turned out to be invalid, then that moment wouldn't have been the turning point that saw me become a detective. Instead, it would have been... \"Shikanoin Heizou, I hereby find you in contempt of court and order your immediate detention!\" Hahaha!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Shikanoin Heizou: III",
+                "Content": "Investigating extramarital affairs, tracking down runaway pets... Those are pretty much the only cases you'll find at a detective agency. I personally need cases of a higher caliber... so, obviously, my only option was to jump ship and join the Tenryou Commission. Another factor was that Sango and I didn't quite see eye to eye in a lot of areas... Just one of those things, I guess.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Shikanoin Heizou: IV",
+                "Content": "When I first joined the Tenryou Commission, I started honing my craft by reviewing some cold cases. Before I knew it, \"Mt. Coldcase\" had been completely leveled... It is a pity, these days I no longer have the time to go back and look through old files. I'm forever being brought in to help out on the toughest cases, and I barely have a moment to catch my breath in between jobs... Well, what can you do. Once you're a detective of this caliber, the cases come to you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Shikanoin Heizou: V",
+                "Content": "By the time a detective is facing a criminal, they have in some sense already failed. Whatever you might do to establish the truth and identify the culprit, you'll never be able to undo the damage caused by the crime. That's why I want my reputation to spread. I want to be a famous detective that makes would-be criminals quake in their boots and quit while they're ahead! In other words, I want to nip crime in the bud. Well, now that you've heard my spiel, why don't you lend me a hand?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Shikanoin Heizou's Hobbies",
+                "Content": "Would you like to sit in on a court trial at the Tenryou Commission some time? It's like watching the truth slowly emerge as a collage of facts is pieced together... I can save you a really good seat, but we'll have to pretend like we don't know each other... You know, just pretend.",
+                "Tips": []
+            },
+            {
+                "Title": "Shikanoin Heizou's Troubles",
+                "Content": "There are always those people who resort to violence at the very last second, as if that'll somehow solve their problems. It's a real bummer. Victory for me is to see the look on the defendant's face as they finally confess to their crime in the face of my ironclad evidence and watertight deductions... The moment a detective has to use brute force, they've already lost.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "Name me one item of food that doesn't taste better deep-fried. You can't, right? Whether it's meat or veggies, as long as it's been pulled out of the fryer, I'll love it! I don't think anyone with an empty stomach can resist the smell of fried food.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I cannot stand dinner at the Police Station. It's always the same regimented meals, and don't even get me started on the taste. When it comes to food, you can't enjoy it unless you get to pick exactly what you want, right? But nope, poor me has to make do with slipping out and grabbing a quick bite. *sigh*",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm, I love it! You really outdid yourself this time. Well done!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Would you say cooking is more of a physical or a cognitive task? Hmm, I believe it's both... No wonder you're such a good cook!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Hurk! Mmm... let me think. Where did you go wrong here...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "After I learned that today was your birthday, there was a brief moment when I really wanted to take you to a locked room chock-full of mechanisms and gifts, where you could only get out by solving all the puzzles... Hehe, it's actually really fun! You know, of course I wouldn't do anything like that unless I was sure you'd actually enjoy it. Here, come with me. There's this beautiful scenic spot I've gotta show you before the sun goes down.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "As I get stronger, my intuition gets sharper!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "武力は鍛えられたけど、頭脳もこれくらい伸びればいいのにな。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "It appears my combat abilities are advancing. Too bad it's not all cognitive.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "おっと、本当にみんなの言う「嵐」になっちゃいそうだよ。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "My, my! At this rate, the name \"Cyclone\" is really gonna stick, isn't it...",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "相棒、僕を信頼して、助けてくれてありがとう。ここまでこれたのは君のおかげだ。ハイタッチしよう、これからもたくさんの謎を解き明かしていこうね！",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Thanks for your trust and support, my dear partner. I couldn't have made it this far without your help. Hmm... I suppose we have time for a quick high five, but then let's get back out there and solve some more mysteries!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "喰らえ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Fracture!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "言い逃れはさせない！",
+                "Title": "Elemental Skill: II",
+                "Content": "The truth hurts!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "行くよ！",
+                "Title": "Elemental Skill: III",
+                "Content": "Bring it on!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "罪を認めろ！",
+                "Title": "Elemental Burst: I",
+                "Content": "Confess!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "嵐よ！",
+                "Title": "Elemental Burst: II",
+                "Content": "Cyclone!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "霧を晴らせ！",
+                "Title": "Elemental Burst: III",
+                "Content": "Can't fool me!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "お宝を逃さないでよ～",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Oh, it's all coming out now!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "ほら、僕の勘はよく当たるだろ？",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "See? Just follow my intuition.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "わっ、眩しい！",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Hmph, I'm liking the look of this!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "ちっ、言葉じゃ分からないのかい？",
+                "Title": "Low HP: I",
+                "Content": "Ugh, if that's how you want it...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "正気じゃないね。",
+                "Title": "Low HP: II",
+                "Content": "That was discombobulating...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "こんなの、探偵の出る幕じゃない。",
+                "Title": "Low HP: III",
+                "Content": "This is no job for a detective...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "ちょっと、気をつけてよ！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Whoa there, watch it!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "一大事だね、僕が代わろう。",
+                "Title": "Ally at Low HP: II",
+                "Content": "That's it, I'm taking this case over.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "こんなこと、真実とは認めない…",
+                "Title": "Fallen: I",
+                "Content": "The truth... will come out...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "くっ、探偵が被害者になっちゃうなんて…",
+                "Title": "Fallen: II",
+                "Content": "From detective... to victim...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "この僕が…間違えるとは…",
+                "Title": "Fallen: III",
+                "Content": "I've been... outsmarted...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "やめなよ。",
+                "Title": "Light Hit Taken: I",
+                "Content": "You don't want to do this.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "面倒だな！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Ugh, we got a situation!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "また事件が起きたって？",
+                "Title": "Joining Party: I",
+                "Content": "I'm on the case!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "壁に突き当たったのかい？相談に乗ってあげるよ。",
+                "Title": "Joining Party: II",
+                "Content": "Got a problem you can't solve? Clue me in.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "さあ行こう、相棒。",
+                "Title": "Joining Party: III",
+                "Content": "Let's move before the trail goes cold.",
                 "Tips": []
             }
         ]
@@ -446,8 +446,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "武弁爽風",
-                "Desc": "鹿野院平蔵の衣装。外套は脱ぎ、思うままに腰に巻いてある。天領奉行の探偵は、常に颯爽とした姿をしている。",
+                "Name": "Spirited Valor",
+                "Desc": "Shikanoin Heizou's outfit. Having taken his outer coat off and tucked it around his waist, the Tenryou Commission detective cuts quite the dashing figure.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -455,9 +455,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108390,
             "JD": 108383,
-            "Name": "<b>唯一の真相</b>",
-            "Eff": "チーム全員の攻撃力+114、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "鹿野院平蔵のオリジナル料理。トロトロの卵の上に黄金色をしたジューシーなトンカツが乗っており、たまらない香りを放っている…急いで完食すると、なぜか秘密を打ち明けたい気持ちになってしまう。これはまさか、平蔵の秘密兵器なのだろうか？",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' ATK by 114 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Shikanoin Heizou's specialty. On the tender, moist scrambled eggs lies a juicy katsu fried to golden perfection, its aroma most enticing indeed... Having been tempted to gobble the dish down, you are somehow seized by the urge to let out all that is hidden in your heart — this is not some sort of secret weapon of Heizou... is it?",
             "Recipe": {
                 "110001": 3,
                 "100061": 2,
@@ -465,8 +465,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>鹿野院平蔵·鞠</b>",
-            "Desc": "名刺の飾り紋。<br>色とりどりの糸が編み込まれた手毬。誰かが苦労して作ったのだろうか。平蔵は糸をほどくだけの簡単な遊びとしか思っていない。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>A Temari of entwining strings in various colors. It must have taken someone's great effort to make such an item, yet Heizou only sees it as a simple game to untangle each string.",
             "Pic": "UI_NameCardPic_Heizo_P"
         }
     }

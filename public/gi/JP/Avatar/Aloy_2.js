@@ -4,350 +4,350 @@ var _AvatarFetterConfig_ = {
     "62": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "異端者、機械狩人、探究者、申し子、救世主…元の世界では多くの身分を持っていたアーロイは、その「遺伝子」から、世界を救うことを宿命づけられていた。<br>しかし今、彼女は新しい世界に来て、かつてないほどの困難に直面し、狩りの旅に身を投じることに喜びを感じた。",
+                "Title": "Character Details",
+                "Content": "Outcast, hunter of machines, Seeker, Anointed, Savior... Aloy had many identities in her original world, and she was destined on account of her genetics to be the heroine who would heal it.<br>Now, she has arrived in a new world, full of never-before-seen challenges, and once again, she throws herself gladly into the hunt.",
                 "Tips": []
             },
             {
-                "Title": "ストーリー1",
-                "Content": "アーロイは生まれた時から異端者だ。部族から拒絶され、敬遠されていた。彼女は、部族に隣接する危険な山の中で、経験豊富な狩人であるロストの手によって育てられた。<br>ロストは彼女に猫のようなフォームと致命的な精度を持つ狩りの方法を教えた。しかし、彼は最も重要なこと、つまり彼女の出身を伝えることができなかったのだ。彼女の両親はいったい誰なのか？なぜ彼女は追い出されたのか？<br>残念ながら、その理由は彼女を追放した部族の族長にしか分からない。",
+                "Title": "Character Story 1",
+                "Content": "Aloy was born an outcast, deeply rejected and feared by her tribe. She was raised in the rugged mountains near their tribal dwellings by the experienced Hunter, Rost.<br>He taught her how to hunt: to have cat-like form and deadly accuracy. And yet, he could not pass the most important thing onto her — the truth of her birth. Who were her parents? Why had she been cast out?<br>Unfortunately, the reasons for this were known only to the very High Matriarchs of the tribe who had exiled her.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "ストーリー2",
-                "Content": "アーロイの両親を知るには、一つだけ方法があった。それは部族に年に一度開かれる狩猟大会「試練」で優勝することだ。優勝者は自由に報酬を要求することができる。<br>この日のために、物心ついた時から一生懸命練習してきたが、いざ本番になると、その儀式は悲劇に終わってしまう。<br>謎の刺客が参加者であるハンターたち襲撃した。そしてロストの犠牲によって、アーロイは脱出することができたのだ。<br>その後、アーロイは自分が真の標的であることを知る。何故ならアーロイは、謎めいた古代から訪れし女性と、そっくりな顔をしていたからだ。",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "ストーリー3",
-                "Content": "アーロイは理解していた。自分の出身を知るためには、その犯人を見つけなければならないということを。<br>探し求めた結果、彼女は想像をはるかに超えた荒々しく危険な世界に入り込み、奇妙で強力な部族、謎めいた古代遺跡、恐ろしい敵が彼女の前に現れた——それは人間か、それとも機械なのか。<br>最後に彼女の前に現れたのは、真の敵「ハデス」だった。それは悪意に満ちた人工知能で、世界からすべての生命を浄化しようとするものだった。<br>「ハデス」を倒す方法はただ一つ。それは彼女とあの古代の女性との繋がりを調べること。過去に存在していたアーロイ…それは、アーロイの母親だったのだろうか？",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "ストーリー4",
-                "Content": "「ハデス」の痕跡をたどり、アーロイは数々の古代遺跡を訪れ、ついに自分の起源を発見した。そして自分は人間の血肉から生まれたのではなく、クローンで作られたものだという衝撃的な事実を知った。<br>千年前に命を救った女性の遺伝子が、彼女のオリジナルだった。<br>このような秘密は、彼女に生来の力を与えるだけでなく、彼女の運命を導くものでもあった。これらの遺伝物質は、終末の日が再び来るのを防ぐための要なのだ。<br>この知識と、各部族からの盟友の助けを得たアーロイは「メリディアン」での壮大な決闘で、「ハデス」とその悪党や機械の手先を倒した。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "ストーリー5",
-                "Content": "「ハデス」を倒したアーロイは、「ハデス」が踏みにじった土地の浄化を目的として、そして古代の技術を追求する新たな旅に出た。<br>その長い旅の中で、アーロイは「古のもの」の秘密を求めてあらゆる「古の遺跡」を訪れた。<br>崩れかけた古代の研究所で、彼女は見たことのないものを発見する。それは、きらめくポータルだ。それに近づくと強力なエネルギーに包まれ、その中に鏡を覗き込むように自分の姿が見え、同時に二つの次元にいるような不思議な感覚に襲われた。<br>閃光とともに、アーロイが知っていた「世界」は完全に視界から消え、彼女は奇妙な美しき新世界にいることに気付いたのだ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "私はアーロイ。この世界のことはあまり詳しくないが、私の弓はきっとお前の力になる。必要な時は、いつでも呼んでくれ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 体を動かす",
-                "Content": "ほら、突っ立ってないで、体を動かすぞ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 助け",
-                "Content": "私たちの助けを必要としている人がいる、立ち止まるな。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "雨だ、これで汚れも落ちるか。",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "雨が止んだ、体を乾かさないと。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "雪が降ると、世界がしんと静まるな。",
-                "Tips": []
-            },
-            {
-                "Title": "風の日…",
-                "Content": "風が気持ちいいな、空気がおいしく感じる。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "風が強くなってきた。目を開けていられない。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよう。今日も世界は生き生きとしてる…気分がいいな。",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "もう昼か。まだやるべきことがたくさんある。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "そろそろ日が落ちる。星も見えてくるだろう。",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "もう夜か。星明かりの下を進む予定がないのなら、休んだらどうだ？",
-                "Tips": []
-            },
-            {
-                "Title": "アーロイ自身について…",
-                "Content": "私は小さい頃から異端児として育ってきた。ひどい日々を送っていたよ。でも、ここの人たちは、私がいたところの人たちより遥かに温かい。たとえ私みたいなよそ者に対してでもな。なんだか…心地いいものだな。",
-                "Tips": []
-            },
-            {
-                "Title": "行動について…",
-                "Content": "私を突き動かす理由は、死をもたらすことではなく、命を救うこと。だからこそ、私はお前と一緒にここにいるんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "誓いについて…",
-                "Content": "誓いなんて、形式ばったことは得意じゃないが…どうしてもと言うなら、交わしてもかまわない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "歩みについて…",
-                "Content": "何があろうと、お前と共に終わりまで辿り着く。私は決して迷わないし、くじけない。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "共有したいことか…弓の腕だろうな…人々を救うために訓練を重ねてきた。",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "私がいた世界のように、この世界にも古の秘密がたくさんあるようだ。もし時間が許せば、すべて解き明かしたいな。",
-                "Tips": []
-            },
-            {
-                "Title": "アーロイを知る · 1",
-                "Content": "自分のことを話すのは苦手だ。重要なのは目の前にある任務だけだろう？",
-                "Tips": []
-            },
-            {
-                "Title": "アーロイを知る · 2",
-                "Content": "私には親がいなかった。だから、ロストという人が私を育ててくれたんだ。いつも厳しかったけど、心が広く、優しい人だった。たくさんのことを彼から教わったよ。できることならまた会いたいな。",
+                "Title": "Character Story 2",
+                "Content": "There was only one way to discover the identity of Aloy's parents — victory at the Proving, the tribe's annual hunting contest, in which the victor would be free to ask for a reward.<br>She would train hard all her life for that event, but when the moment of trial came, the ritual would end in tragedy.<br>Mysterious assassins slew the participating Hunters, and it was only through Rost's sacrifice that Aloy was able to escape.<br>Later, Aloy would learn that she was the true target of the attack, for she had almost exactly the same face as an enigmatic, ancient woman.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "アーロイを知る · 3",
-                "Content": "ずっと母を探してきたが、結局見つからなかった。でも、遥か昔のメッセージを見つけたんだ。クローンである私の…元となった人が残したもの。私を知っていて、励ましてくれている気がしたな。",
+                "Title": "Character Story 3",
+                "Content": "Aloy knew that she had to find these killers to understand her origins.<br>Her pursuit brought her into a wild and dangerous world far beyond her imagination, bringing strange and powerful tribes, mysterious ancient ruins, and terrifying enemies — whether human or machine — before her.<br>In the end, the true enemy, HADES, appeared before her. It was an artificial intelligence filled with malice, bent on cleansing the world of all life.<br>There was only one way to defeat HADES: investigate her link with that ancient woman, that \"Aloy from the past\"... Or could she have been her mother?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "アーロイを知る · 4",
-                "Content": "子どもの頃、私には友達がいなかった。旅をしているうちに何人かそう呼べる人ができたけど、彼らと親しくなる前にその世界を離れてしまった。だから今、お前と一緒に過ごせて嬉しいよ。",
+                "Title": "Character Story 4",
+                "Content": "Hot on HADES' trail, Aloy traversed a great many ruins from the distant past, and ultimately discovered her origin: she was not born of human flesh and blood but was the result of cloning.<br>The genetics of the woman who had saved all life 1,000 years ago had been the basis for her creation.<br>This had not only granted her the abilities she had possessed since birth, but had also guided her destiny, for this genetic material was the key to preventing the second coming of the apocalypse.<br>Armed with this knowledge, and with the help of allies from many tribes, Aloy was finally able to defeat HADES and its human and machine minions in a decisive battle in the shining city of Meridian.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "アーロイを知る · 5",
-                "Content": "人を信頼するのは得意じゃないけど、お前なら、信じることができる。お前は私の大切な仲間だ…あまりこういうことは言わないんだけどな。",
+                "Title": "Character Story 5",
+                "Content": "After defeating HADES, Aloy embarked on a new journey, pursuing ancient technologies and cleansing the land that HADES had trampled underfoot.<br>In her long journey, she found every Old World Ruin that there was to be found in search of the Old Ones' lost secrets.<br>In one ancient, dilapidated laboratory, she found something she had never seen before — a gleaming portal. As she drew close, she was enveloped by powerful energies, and she saw her own image within the portal as one looking into a mirror, feeling as if she were in two places at once.<br>With a flash of light, the \"world\" that Aloy knew completely disappeared from her sight, and she now found herself in a strange, beautiful new world just waiting to be explored.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Aloy here. I don't know this world, but my arrows are sharp and my bow's ready. If your party needs help, I'll do what I can.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Moving Out",
+                "Content": "Come on. Enough standing around, let's keep moving.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Help",
+                "Content": "Let's get going. There are people who need our help.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Rain. One way to wash off the grime.",
+                "Tips": []
+            },
+            {
+                "Title": "After the Rain",
+                "Content": "Sky's running out of rain for now. Time to dry off.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "The world always seems quieter when it snows.",
+                "Tips": []
+            },
+            {
+                "Title": "When It's Windy",
+                "Content": "Wind's kicking up again. Feels good to breathe it in.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Wind is really whipping now. My face feels raw.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning. World's starting to stir again. Me too, I guess.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Day's half over, but we still have a lot to do.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Sunset. We'll be under the stars soon.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Night's here. Time to rest, unless we're going on by starlight.",
+                "Tips": []
+            },
+            {
+                "Title": "About Aloy",
+                "Content": "I grew up an outcast, and it wasn't much fun. Even though I'm a stranger here, people are friendlier than the tribe that was supposed to raise me. It's... nice.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Action",
+                "Content": "Everything I do is in the service of life, not death. That's why I'm here with you.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Oath",
+                "Content": "An oath seems like a formality. But if you want mine, you've got it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "アーロイの趣味…",
-                "Content": "これといった趣味は無いが…昔の記録に触れるのは好きだな。だから歴史…ということになるか？",
+                "Title": "About Us: Moving Forward",
+                "Content": "I'll do whatever it takes to finish this with you. I won't hesitate. I won't falter.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "If I have to share something, it'll be my bow... in the service of people who need the help.",
                 "Tips": []
             },
             {
-                "Title": "アーロイの悩み…",
-                "Content": "自分の世界以外に、もう一つ救うべき世界ができた。休んでる時間はないな。",
+                "Title": "Interesting Things",
+                "Content": "This land has a past full of secrets, just like my world. I'll uncover all of it, if I have enough time.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "別に好き嫌いはない。空腹で旅をするくらいなら、なんだって食べるさ。",
+                "Title": "More About Aloy: I",
+                "Content": "I'm not much for talking about myself. The mission is what's important.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "「オセラムのシチュー」を食べたことがあるが、道の舗装に使えるくらいネバネバだった…オエッ…",
+                "Title": "More About Aloy: II",
+                "Content": "I never had parents. But a man named Rost raised me. He was stern, but kind and generous. And he trained me well. I miss him.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Aloy: III",
+                "Content": "I spent my whole life looking for my mother and never found her, not really. But I found ancient messages from the woman I was... cloned from. It felt like she knew me. And how to inspire me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Aloy: IV",
+                "Content": "When I grew up, I didn't have any friends. Later in my travels, I made some. But I left that world before we could grow close. That's why I'm glad to have spent time with you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Aloy: V",
+                "Content": "Trust doesn't come easy for me, but I know I can trust you. You're a true friend, and I don't say that often.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Aloy's Hobbies",
+                "Content": "Not sure if I have a hobby, unless you count reading things from the past. So, history... I guess?",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日を気にしたことはないな。私がいたところでは、誕生日は自分のためではなく、母を祝うためのものだった。だけど、まあ…誕生日おめでとう。",
+                "Title": "Aloy's Troubles",
+                "Content": "One world needed saving. Now another. There's never time to rest.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "よし、いい感じに進歩してるな。だがここで止まるわけにはいかない。",
+                "Title": "Favorite Food",
+                "Content": "I'm not picky. Anything's better than traveling on an empty stomach.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Had an Oseram stew once that was so thick you could pave a road with it. Ugh.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Never put much stock in birthdays. Where I come from, it's a time to celebrate your mother, not yourself. Even so, I wish you a, uh... happy day.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "All right. Feels like we're making progress, but we can't stop now.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "前よりも成長し、強くなった。いいことだ。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Getting better. Getting stronger. Always a good thing.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "どんなに優れた狩人であろうとも、まだまだ成長の余地はある。決して休まず、学び続けることが大切だな。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "No matter how good a hunter you are, you can always get better. Never rest. Never stop learning.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "共に旅を始めたばかりの頃、私にとってお前は、知らない世界の見知らぬ人に過ぎなかった。でも、多くの経験を共にしてきた今なら言える——私の弓はこれからもずっと、お前と共にあると。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "When we started out, you were just another stranger in a world I didn't understand. But after everything we've been through, I can say this for certain: My bow is yours, now and always.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "爆発するよ。",
+                "Title": "Elemental Skill: I",
+                "Content": "This'll pack a punch!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "狩人の小道具さ。",
+                "Title": "Elemental Skill: II",
+                "Content": "Got something for you!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "見たことはあるかな？",
+                "Title": "Elemental Skill: III",
+                "Content": "Ever seen one of these?",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "拘束する！",
+                "Title": "Elemental Burst: I",
+                "Content": "You're stuck now!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "ちょっとしたテクニックさ。",
+                "Title": "Elemental Burst: II",
+                "Content": "This is a new one.",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "ここは私の狩場だ！",
+                "Title": "Elemental Burst: III",
+                "Content": "The hunt is on!",
                 "Tips": []
             },
             {
-                "Title": "風の翼を広げる · 1",
-                "Content": "ハ！悪くないな。",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Ha! This thing is fun!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "まあ、役には立つか。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "These things look like they could come in handy.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "これは食べられそうだし… これも使えるな…",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Let's see, that looks edible... and this looks useful.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "誰が置いていったんだ？",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Who put all these things here?",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "手強い相手だな…",
+                "Title": "Low HP: I",
+                "Content": "This one's a fighter...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "弱点はどこだ…",
+                "Title": "Low HP: II",
+                "Content": "Come on, gotta find that weak spot...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "さあ、どうするか…",
+                "Title": "Low HP: III",
+                "Content": "I'm out of my depth...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "気をつけろ！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Watch out!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "無理をするな！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Don't get reckless!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "っ…だめか…",
+                "Title": "Fallen: I",
+                "Content": "I failed...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "もうだめか…すまない…",
+                "Title": "Fallen: II",
+                "Content": "I'm down... I'm sorry...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "力が…もう終わりか…",
+                "Title": "Fallen: III",
+                "Content": "Can't get up... It's over...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "うぅ…",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ugh!",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 2",
-                "Content": "問題ない…",
+                "Title": "Light Hit Taken: II",
+                "Content": "I got this.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "うぐっ！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Argh!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "油断したみたいだ…",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Should've known this wouldn't be easy...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "どこへ行こうか？",
+                "Title": "Joining Party: I",
+                "Content": "Where to this time?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "アーロイだ、狩りなら任せろ。",
+                "Title": "Joining Party: II",
+                "Content": "I'm Aloy. Ready for the hunt.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "手を貸そうか？",
+                "Title": "Joining Party: III",
+                "Content": "Need help? I'm here.",
                 "Tips": []
             }
         ]
@@ -359,8 +359,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "機動狩人",
-                "Desc": "アーロイの衣装。森の中での狩猟生活に適した狩人の服装。",
+                "Name": "Machine Hunter",
+                "Desc": "Aloy's outfit. A hunter's garb suited to life in the wilds.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -368,17 +368,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108339,
             "JD": 108227,
-            "Name": "<b>満腹感ゼリー</b>",
-            "Eff": "選択したキャラのHP上限の16%を回復し、さらにHPを1350回復する。",
-            "Desc": "アーロイのオリジナル料理。切り口が完璧で、形がよく整い、涼やかな雰囲気をかもしだしている。最初、アーロイはあなたがこの特別な見た目のデザートを受け入れられるか心配していたが、一気に食べ尽くしたあなたを見て、彼女はほっとした…",
+            "Name": "<b></b>",
+            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
+            "Desc": "Aloy's specialty. The cross-section looks perfect, its shape is regular, and it gives off a cool air. At first, Aloy seemed a bit apprehensive as to whether you'd enjoy this rather unique dessert, but she was relieved when you wolfed it all down in one go...",
             "Recipe": {
                 "100016": 1,
                 "110006": 1
             }
         },
         "Namecard": {
-            "Name": "<b>アーロイ·ドーン</b>",
-            "Desc": "名刺の飾り紋。<br>「これをロストにも見せてあげたい。」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"Everything I do is in the service of life, not death.\"",
             "Pic": "UI_NameCardPic_Aloy_P"
         }
     }

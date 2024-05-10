@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " <color style='color:#99FFFFFF'>以下のプラットフォームでのみ有効です。</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>通常攻撃と重撃が命中時 <color style='color:#99FFFFFF'>50%</color> の確率で攻撃力の <color style='color:#99FFFFFF'>200%</color> の狭範囲ダメージを与える。10秒毎に1回のみ発動可能。旅人が降臨の剣を装備すると、さらに攻撃力+ <color style='color:#99FFFFFF'>66</color> 。"
+                    " "
                 ]
             }
         }

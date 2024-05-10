@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 狩人の射術",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、氷霜の寒気が矢先に付着する。寒気に満ちた矢は敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Kätzlein Style",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "33.54%",
                                     "36.27%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "45.58%",
                                     "49.29%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "43.0%",
                                     "46.5%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "53.75%",
                                     "58.125%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "狙い撃ち",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "フルチャージ狙い撃ち",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,123 +204,123 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "フリーズキャッツクロー",
-                        "Desc": "フリーズキャッツクローを放ち、敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与え、命中時にシールドを生成する。<br>シールドのダメージ吸収量はディオナのHP上限によって決まり、継続時間は命中したフリーズキャッツクローの数によって決まる。<br><br><color style='color:#FFD780;'>一回押し</color><br>素早くフリーズキャッツクローを2枚発射する。<br><br><color style='color:#FFD780;'>長押し</color><br>素早く後退し、フリーズキャッツクローを5枚発射する。<br>長押しで生成したシールドのダメージ吸収量+75%。<br><br>シールドは<color style='color:#99FFFF;'>氷元素ダメージ</color>に対して、250%の吸収効果がある。また、シールド生成時、キャラクターに短時間の<color style='color:#99FFFF;'>氷元素付着</color>を与える。<br><br><i>最初はいくらお酒に氷を入れても、酔っ払いには効かなかった。だがディオナが神の目を手に入れてから状況が変わった。こんなにも頭が張り裂けそうな氷ができたから。やったね！</i>",
+                        "Name": "Icy Paws",
+                        "Desc": "Fires an Icy Paw that deals <color style='color:#99FFFF;'>Cryo DMG</color> to opponents and forms a shield on hit.<br>The shield's DMG Absorption scales based on Diona's Max HP, and its duration scales off the number of Icy Paws that hit their target.<br><br><color style='color:#FFD780;'>Press</color><br>Rapidly fires off 2 Icy Paws.<br><br><color style='color:#FFD780;'>Hold</color><br>Dashes back quickly before firing 5 Icy Paws.<br>The shield created by a Hold attack will gain a 75% DMG Absorption Bonus.<br><br>The shield has a 250% <color style='color:#99FFFF;'>Cryo DMG</color> Absorption Bonus, and will cause your active character to become affected by <color style='color:#99FFFF;'>Cryo</color> at the point of formation for a short duration.<br><br><i>When she first started bartending, Diona found that no matter how much ice she put in her cocktails, it would never do a drunkard any harm. That all changed when she received her Vision — now she can form ice cold enough to cause severe brainfreeze. Five out of five stars!</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Diona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "キャッツクローダメージ",
+                                "Desc": "Icy Paw DMG",
                                 "ParamLevelList": [
-                                    "1つにつき41.92%",
-                                    "1つにつき45.064%",
-                                    "1つにつき48.208%",
-                                    "1つにつき52.4%",
-                                    "1つにつき55.544%",
-                                    "1つにつき58.688%",
-                                    "1つにつき62.88%",
-                                    "1つにつき67.072%",
-                                    "1つにつき71.264%",
-                                    "1つにつき75.456%",
-                                    "1つにつき79.648%",
-                                    "1つにつき83.84%",
-                                    "1つにつき89.08%",
-                                    "1つにつき94.32%",
-                                    "1つにつき99.56%"
+                                    "41.92% per Paw",
+                                    "45.064% per Paw",
+                                    "48.208% per Paw",
+                                    "52.4% per Paw",
+                                    "55.544% per Paw",
+                                    "58.688% per Paw",
+                                    "62.88% per Paw",
+                                    "67.072% per Paw",
+                                    "71.264% per Paw",
+                                    "75.456% per Paw",
+                                    "79.648% per Paw",
+                                    "83.84% per Paw",
+                                    "89.08% per Paw",
+                                    "94.32% per Paw",
+                                    "99.56% per Paw"
                                 ]
                             },
                             {
-                                "Desc": "シールド基礎吸収量",
+                                "Desc": "Base Shield DMG Absorption",
                                 "ParamLevelList": [
-                                    "7.2%HP上限+692.80658",
-                                    "7.74%HP上限+762.09686",
-                                    "8.28%HP上限+837.16132",
-                                    "9.0%HP上限+918.0",
-                                    "9.54%HP上限+1004.61285",
-                                    "10.08%HP上限+1097.0",
-                                    "10.8%HP上限+1195.16113",
-                                    "11.52%HP上限+1299.09656",
-                                    "12.24%HP上限+1408.80615",
-                                    "12.96%HP上限+1524.29004",
-                                    "13.68%HP上限+1645.54797",
-                                    "14.4%HP上限+1772.5802",
-                                    "15.3%HP上限+1905.3866",
-                                    "16.2%HP上限+2043.96716",
-                                    "17.1%HP上限+2188.32202"
+                                    "7.2% Max HP+692.80658",
+                                    "7.74% Max HP+762.09686",
+                                    "8.28% Max HP+837.16132",
+                                    "9.0% Max HP+918.0",
+                                    "9.54% Max HP+1004.61285",
+                                    "10.08% Max HP+1097.0",
+                                    "10.8% Max HP+1195.16113",
+                                    "11.52% Max HP+1299.09656",
+                                    "12.24% Max HP+1408.80615",
+                                    "12.96% Max HP+1524.29004",
+                                    "13.68% Max HP+1645.54797",
+                                    "14.4% Max HP+1772.5802",
+                                    "15.3% Max HP+1905.3866",
+                                    "16.2% Max HP+2043.96716",
+                                    "17.1% Max HP+2188.32202"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "キャッツクロー1つにつき1.8秒",
-                                    "キャッツクロー1つにつき1.9秒",
-                                    "キャッツクロー1つにつき2.0秒",
-                                    "キャッツクロー1つにつき2.1秒",
-                                    "キャッツクロー1つにつき2.2秒",
-                                    "キャッツクロー1つにつき2.3秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒",
-                                    "キャッツクロー1つにつき2.4秒"
+                                    "1.8s per Paw",
+                                    "1.9s per Paw",
+                                    "2.0s per Paw",
+                                    "2.1s per Paw",
+                                    "2.2s per Paw",
+                                    "2.3s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw",
+                                    "2.4s per Paw"
                                 ]
                             },
                             {
-                                "Desc": "一回押しクールタイム",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "長押しクールタイム",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "特製スピリッツ",
-                        "Desc": "特製の氷入りスピリッツを投げ出し、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与え、氷気の酒霧エリアを生成する。<br><br><color style='color:#FFD780;'>氷気の酒霧エリア</color><br> · エリアにいる敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を持続的に与える。<br> · エリアにいるキャラクターのHPを持続的に回復する。<br><br><i>ディオナ自身ですら恐怖を感じる非人道的なレシピ。先味は恐ろしいため、敵にあげることをおすすめする。後味は清冽だが、鼻と肌でしか楽しめない。</i>",
+                        "Name": "Signature Mix",
+                        "Desc": "Tosses out a special cold brew that deals <color style='color:#99FFFF;'>AoE Cryo DMG</color> and creates a Drunken Mist in an AoE.<br><br><color style='color:#FFD780;'>Drunken Mist</color><br> · Deals continuous <color style='color:#99FFFF;'>Cryo DMG</color> to opponents within the AoE.<br> · Continuously regenerates the HP of characters within the AoE.<br><br><i>A horrific mix that even Diona considers inhumane. The horrifying foretaste should be left for one's opponents. It has a crisp aftertaste, but unfortunately, one can only feel it on one's nose and skin.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Diona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "エリアの継続ダメージ",
+                                "Desc": "Continuous Field DMG",
                                 "ParamLevelList": [
                                     "52.64%",
                                     "56.588%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続回復量",
+                                "Desc": "HP Regeneration Over Time",
                                 "ParamLevelList": [
-                                    "5.336%HP上限+513.19006",
-                                    "5.736%HP上限+564.51617",
-                                    "6.136%HP上限+620.11951",
-                                    "6.67%HP上限+680.0",
-                                    "7.07%HP上限+744.15765",
-                                    "7.47%HP上限+812.59253",
-                                    "8.004%HP上限+885.30457",
-                                    "8.538%HP上限+962.29376",
-                                    "9.071%HP上限+1043.56018",
-                                    "9.605%HP上限+1129.10376",
-                                    "10.138%HP上限+1218.92444",
-                                    "10.672%HP上限+1313.02234",
-                                    "11.339%HP上限+1411.39746",
-                                    "12.006%HP上限+1514.0498",
-                                    "12.673%HP上限+1620.97925"
+                                    "5.336% Max HP+513.19006",
+                                    "5.736% Max HP+564.51617",
+                                    "6.136% Max HP+620.11951",
+                                    "6.67% Max HP+680.0",
+                                    "7.07% Max HP+744.15765",
+                                    "7.47% Max HP+812.59253",
+                                    "8.004% Max HP+885.30457",
+                                    "8.538% Max HP+962.29376",
+                                    "9.071% Max HP+1043.56018",
+                                    "9.605% Max HP+1129.10376",
+                                    "10.138% Max HP+1218.92444",
+                                    "10.672% Max HP+1313.02234",
+                                    "11.339% Max HP+1411.39746",
+                                    "12.006% Max HP+1514.0498",
+                                    "12.673% Max HP+1620.97925"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "キャッツテールの裏メニュー",
-                        "Desc": "<color style='color:#FFD780;'>フリーズキャッツクロー</color>のシールドが存在する時、キャラクターの移動速度+10%、スタミナ消費-10%。",
+                        "Name": "Cat's Tail Secret Menu",
+                        "Desc": "Characters shielded by <color style='color:#FFD780;'>Icy Paws</color> have their Movement SPD increased by 10% and their Stamina Consumption decreased by 10%.",
                         "Icon": "UI_Talent_S_Diona_05"
                     },
                     {
-                        "Name": "滑稽な酔態",
-                        "Desc": "<color style='color:#FFD780;'>特製スピリッツ</color>のエリアに入った敵の攻撃力が15秒間-10%。",
+                        "Name": "Drunkards' Farce",
+                        "Desc": "Opponents who enter the AoE of <color style='color:#FFD780;'>Signature Mix</color> have 10% decreased ATK for 15s.",
                         "Icon": "UI_Talent_S_Diona_06"
                     },
                     {
-                        "Name": "おまけのおつまみ",
-                        "Desc": "回復系料理を完璧調理した時、12%の確率で料理を2倍獲得する。",
+                        "Name": "Complimentary Bar Food",
+                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "特製の余韻",
-                        "Desc": "<color style='color:#FFD780;'>特製スピリッツ</color>の効果終了時、ディオナの元素エネルギーを15回復する。",
+                        "Name": "A Lingering Flavor",
+                        "Desc": "Regenerates 15 Energy for Diona after the effects of <color style='color:#FFD780;'>Signature Mix</color> end.",
                         "Icon": "UI_Talent_S_Diona_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "クールキャッツクロー",
-                        "Desc": "<color style='color:#FFD780;'>フリーズキャッツクロー</color>によるダメージ+15%、シールドのダメージ吸収量+15%。<br>命中時、近くに出場している他のキャラクターに<color style='color:#FFD780;'>フリーズキャッツクロー</color>50%分のダメージを吸収するシールドを付与する、継続時間5秒。",
+                        "Name": "Shaken, Not Purred",
+                        "Desc": "Increases <color style='color:#FFD780;'>Icy Paws</color>' DMG by 15%, and increases its shield's DMG Absorption by 15%.<br>Additionally, when paws hit their targets, creates a shield for other nearby characters on the field with 50% of the <color style='color:#FFD780;'>Icy Paws</color> shield's DMG Absorption for 5s.",
                         "Icon": "UI_Talent_S_Diona_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "お、おかわり？",
-                        "Desc": "<color style='color:#FFD780;'>特製スピリッツ</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "A—Another Round?",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Signature Mix</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diona_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "「酒造業キラー」",
-                        "Desc": "<color style='color:#FFD780;'>特製スピリッツ</color>のエリアにいる時、ディオナの狙い撃ちのチャージ時間-60%。",
+                        "Name": "Wine Industry Slayer",
+                        "Desc": "Within the radius of <color style='color:#FFD780;'>Signature Mix</color>, Diona's charge time for aimed shots is reduced by 60%",
                         "Icon": "UI_Talent_S_Diona_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "エクストラアイス",
-                        "Desc": "<color style='color:#FFD780;'>フリーズキャッツクロー</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Double Shot, on the Rocks",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Icy Paws</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Diona_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "キャッツテールが閉店の時",
-                        "Desc": "<color style='color:#FFD780;'>特製スピリッツ</color>のエリアにいるキャラクターは自身の現在HPによって下記の効果を獲得する。<br> · HPが50%以下の時、受ける治療効果+30%。<br> · HPが50%を超えている時、元素熟知+200。",
+                        "Name": "Cat's Tail Closing Time",
+                        "Desc": "Characters within <color style='color:#FFD780;'>Signature Mix</color>'s radius will gain the following effects based on their HP amounts:<br> · Increases Incoming Healing Bonus by 30% when HP falls below or is equal to 50%.<br> · Elemental Mastery increased by 200 when HP is above 50%.",
                         "Icon": "UI_Talent_S_Diona_04"
                     }
                 ]

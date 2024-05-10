@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "攻撃力+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。チームにいるキャラクターが、結晶反応による結晶の欠片を獲得した時、装備者は「契印」を1枚獲得し、元素スキルのダメージ+ <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22.5%</color> / <color style='color:#99FFFFFF'>27%</color> / <color style='color:#99FFFFFF'>31.5%</color> / <color style='color:#99FFFFFF'>36%</color> 。「契印」の継続時間は15秒、最大2枚まで。すべての「契印」は、装備者の元素スキルがダメージを与えた0.2秒後にクリアされる。"
+                    " "
                 ]
             }
         }

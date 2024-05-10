@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "원소 충전 효율이 100%를 초과할 경우, 공격력이 초과된 부분의 <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color> 만큼 증가하며, 해당 방식을 통해 최대 <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>110%</color> / <color style='color:#99FFFFFF'>120%</color>  증가할 수 있다. 원소폭발 발동 후 12초 동안 원소 충전 효율이 <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>50%</color>  증가한다"
+                    " "
                 ]
             }
         }

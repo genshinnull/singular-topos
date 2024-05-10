@@ -4,457 +4,457 @@ var _AvatarFetterConfig_ = {
     "24": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "北斗は「南十字」の頭領である。<br>「南十字」は、璃月港を本拠地に活動する武装船隊だ。<br>「武装船隊」とは文字通り、頼もしい火力を装備した船隊のこと。<br>余計なことは気にしなくていい。「南十字」のやる事なす事は全て七星の許しを得ている…大方はそうである。<br>北斗は船隊の船員全員にとって頼もしい頭領であり、彼らは北斗なら海の高波や嵐をも制圧できるとさえ信じている。<br>「だって北斗姉さんだぞ、嵐でもあの人の言うことを聞くだろ」",
+                "Title": "Character Details",
+                "Content": "Beidou is the leader of The Crux — an armed crew based in Liyue Harbor.<br>An armed crew means exactly what it sounds like: a crew of sailors armed to the teeth.<br>Without getting into too many details, everything The Crux does is approved by the Qixing... more or less.<br>Beidou is a trusted leader, so much so that her crew believes her capable of taming the storms and billows on the sea.<br>\"It's Beidou! Even the mightiest of storms must bow its head to her might!\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "北斗の声望は、璃月ではかなり高い。<br>「璃月七星」ほどではないが、商人の中で北斗や「南十字」の名を知らない人はいない。<br>そして、それほどの声望があれば、自ずと様々な噂も立つ。たとえば、北斗は山や海を割ることができるとか、剣で雷を召喚して、一撃で冥海巨獣を二つに裂いたとか。<br>酔っ払いの言葉だと信じていない人も多いが、北斗と共に海に出た人は皆口を揃えて、本当に冥海の巨獣が現れても、きっと北斗ならそれを真っ二つに裂いてくれるのだと言う。<br>北斗の航海能力は、商人たちの間で伝わる彼女の名望と同じくらい高いのだ。彼女が「龍王」と呼ばれるのも、無理のない話である。",
+                "Title": "Character Story 1",
+                "Content": "Beidou is something of a cultural icon in Liyue.<br>Though her fame does not quite reach the same lofty heights as that of the Liyue Qixing, one can be certain that every merchant in the city knows her name — and that of her crew, The Crux.<br>Naturally, there are rumors abound regarding someone of her status. People love to tell epic tales of her earth-shattering (or rather, sea-splitting) feats. Tales in which her abilities are exaggerated to almost superhuman levels.<br>One rumor is that she can channel Electro energy with her sword. It is said that she once used it to cut a formidable sea monster from the depths of the ocean abyss in half with just one hit.<br>Bystanders who overhear such tales generally dismiss them as drunken ramblings. But to anyone who has ever voyaged with Beidou themselves, these stories are no joke. In their view, if this world really were home to a giant sea monster from the ocean abyss... Beidou would certainly be capable of cutting it in half.<br>In summary, Beidou's abilities are every bit as impressive as her reputation in business circles. So if you hear her lauded as the Uncrowned Lord of the Ocean — suffice to say that there is no smoke without fire.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "利益を重んじ、人情を軽んじるのは商人にとって、本来おかしなことではない。<br>しかし、璃月の人間は「うちは違う」と口を揃える。<br>他所の商人たちがそれに対し、ただ人情を手段として使うだけだろうと笑えば、璃月の商人は「『南十字』の件はどう説明する？」と返す。<br>南十字船隊が有名になってから数年が経ち、その報酬が高いのは誰もが知っていることだ。その彼らは昔、嵐の中で数日間漂流する民間船と遭遇した。<br>浪の中で揺れる民間船を見た北斗は、龍骨が割れるリスクを承知の上で民間船を安全区域へと引っ張っていった。食糧が底をついた時も、北斗は民間船を見捨てることはしなかった。<br>そして数日かけて、ようやく「南十字」は民間船を近くの泊地へ送り届けたのだ。その船にいた者は皆、命の恩義を感じ、今では北斗の忠実なビジネスパートナーとなっている。<br>璃月の人は笑いながら言うだろう。<br>「命をかけて何かをやり遂げることは、『手段』なんて二文字で表現できるものじゃない。人情を取引の手段にするなんて言葉、北斗に言う度胸はあるの？」",
+                "Title": "Character Story 2",
+                "Content": "Business people tend to put profit before their humanity. This is just accepted as the way of the world. At most, it makes for some light verbal sparring at the dinner table.<br>But things are different in Liyue, where everyone is involved in business. They reject the notion entirely, claiming that Liyue Harbor is a special place where humanity is sacred.<br>Foreign merchants will retort that the only thing special about Liyue is that \"They've managed to commodify humanity, too!\" To this, Liyue locals respond, \"Then how do you explain The Crux?\"<br>With The Crux having made a name for itself over many years, its services are extremely expensive to charter. And yet, on one voyage when The Crux encountered a strong storm, Beidou noticed a small private boat nearby. Seeing the way it was tossed about by the waves, she ordered her crew to tow the boat to safety — despite the risk that her ship's keel might give way. What little food and water the fleet had left, Beidou shared with the rescued crew as she navigated her vessel onward through the raging storm.<br>Finally, after several days, The Crux delivered the rescued boat to a safe mooring spot. Grateful to Beidou for saving their lives, the crew of the rescued boat became her loyal trade partners thereafter.<br>After Liyue locals recount this story, they smile and insist, \"When you have someone risking their life like that, you can be sure that it takes far more than commodification to explain their actions! Would you really dare to look Beidou in the eyes and talk about the commodification of humanity?\"",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "噂によると、「南十字」の背後にいるのは「七星」の一人、「天権」凝光である。<br>このことについて、当事者二人は否定するだろう。しかし、その理由はそれぞれ違っている。<br>「七星」である凝光には、時に彼女の代わりに乱暴に事を収めてくれる人間が必要だ。何人も候補はいたが、彼女は北斗を選んだ——あくまでも、彼女は「北斗」という人間を選んだだけであり、「南十字」はおまけでついてきたようなものだ。<br>一方、北斗は声を荒げて凝光とは協力関係であり、「背後の勢力」なんて存在しないと説明するだろう。<br>確かに凝光の協力者の中で、北斗だけは他の者とは違う。<br>北斗は凝光を他の者のように敬っているわけではない、どちらかというと真っ向から対立してくるような相手だ。<br>だが、北斗の反感的な態度を心配する部下に対して、凝光は静かに笑っているだけである。<br>「彼女はこの璃月で最も支配しやすい人かもしれないわ…利害関係と大義さえ説明したら、彼女は納得するからね」",
+                "Title": "Character Story 3",
+                "Content": "Word has it that The Crux's boss behind the curtains is none other than the Qixing's Tianquan, Ningguang, herself.<br>Both of the people involved deny this outright, though they do so for different reasons.<br>As a member of the Qixing, Ningguang often needs someone else to do her dirty work for her. Of the many candidates available, she picked Beidou.<br>Ningguang would emphasize that she picked Beidou, not The Crux. Ningguang's collaboration with The Crux is, therefore, purely incidental.<br>Meanwhile, when Beidou hears the rumors about her dealings with Ningguang, she furiously insists that she collaborates with Ningguang on an equal footing: Beidou is her own boss and no one, not even Ningguang, is sitting in the background pulling the strings for her.<br>Beidou is certainly unique among Ningguang's collaborators.<br>She does not tread carefully or show reverence in the way that most of them do. In fact, one could even say Beidou is sometimes at odds with Ningguang.<br>Ningguang's advisers worry constantly that Beidou is too unpredictable and too much of a maverick. But Ningguang simply smiles and dismisses their concerns.<br>\"On the contrary, Beidou is the most reliable person in Liyue,\" she replies. \"Just tell her the truth, as well as what's in it for her, and she'll come around in her own time.\"",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "キャラクターストーリー4",
-                "Content": "長い旅から陸へ上がった「南十字」は、いつも通り、3日間続く宴会を開いていた。その年は例年と変わらない。唯一違うのは新たな料理人が一人、後の「万民堂」のシェフ香菱が増えたことだけだ。<br>船隊の経理が節約のために、市場で遭遇した香菱を騙してそのまま船に連れ込んだのだ。北斗に会った香菱は「むっ、ここの食材は魚介類ばかりで、『月菜』しかできないよ。アタシは対立した二つの菜系を越えた料理を作りたいの…」と悩みながらそう言った。<br>北斗は笑って足元の金貨を指しながら言った。「得意なものでいいぞ。前回は結構稼いだ。5万モラでどうだ？」<br>その言葉を聞いた香菱は、魚介料理の腕を証明するために、依頼を受けた。<br>結果、北斗は香菱の料理の腕を高く評価し、香菱はいつか璃月に名を轟かせるとまで予言した。<br>その気に入り様は、船員全員に香菱のことを「香菱姉さん」と呼ぶように指示したほどである。<br>一方、香菱も北斗のあっさりとした性格を気に入り、よく北斗と共に海へ出ては、新たな海鮮食材を探すようになった。台所に入ることがない北斗が海鮮を見分けることができ、更にその美味しい食べ方も知っていることに、香菱はとても驚いた。<br>——もちろん、香菱が素直に北斗の言うことを聞くかどうかはまた別の話だ。",
+                "Title": "Character Story 4",
+                "Content": "Once, after disembarking from a long voyage, The Crux held its customary three-day celebratory banquet. The autumn was like any other before it — except for the new chef in town. This was Xiangling, the head chef-to-be of the Wanmin Restaurant.<br>Looking to keep costs down, they lured Xiangling onboard after meeting her on the streets, by hook and by crook. When she saw Beidou, Xiangling was dismayed, and let Beidou know this in no uncertain terms: \"If you want to have Yue-style seafood, then I can't agree to help you. I'll have you know that I intend to transcend Liyue's two warring culinary styles with my cooking...\"<br>Beidou merely smiled and gestured to the chest of gold coins beside her: \"Just do what you're good at. We made quite a bit on our last run. How does a retainer of fifty thousand Mora sound?\"<br>Not one to shy away for a chance to prove the worth of her cooking, Xiangling took the job.<br>When the day was done, Beidou was indeed won over by Xiangling's skill. She declared in front of her crew that Xiangling would soon be a renowned chef throughout Liyue. She also insisted that they refer to her as \"Madam Xiangling.\"<br>Having only begun to make her name, Xiangling admired Beidou for her generosity with money and her direct personality. Thereafter, Xiangling would sail with Beidou often, looking for new and exotic seafood ingredients. She found herself surprised by Beidou's vast knowledge of seafood and their culinary preparation, given how far she usually was from any kitchen.<br>Of course, that didn't mean Xiangling would necessarily heed Beidou's advice on whether something was edible or not...but that is a story for another time.",
                 "Tips": [
-                    "好感度Lv.5後に解放"
+                    "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "キャラクターストーリー5",
-                "Content": "物は持ち主に似るということわざがある。<br>少し不適切な点はあるが、「南十字」船隊は確かに北斗と同じ気質を持っていた。<br>しかし船隊内には、北斗もあずかり知らぬところで伝わる秘密がある。<br>「南十字」の副官は新米船員たちの初めての帰航後に、彼らを飲みに誘う。そして、真に迫る話し方で昔のことを聞かせるのだ。<br>あれは「南十字」が未知なる海に足を踏み入れた時の話だ。大嵐に何度も巻き込まれ、船員を失い、船も限界を迎えようとしていた。<br>諦めかけたその時、北斗が甲板に立ち、舵を取りながら、璃月の漁師たちが網をたぐる時に口ずさむ歌を歌ったという。<br>「すると海上の風は静まり、水平線からは太陽の光が射し、浪も穏やかになったんだ…」<br>副官はいつもこの言葉で締めくくり、懐かしそうに目を細めるのだ。<br>…そして船隊のビジネス拡大と共に、副官が伝える物語もどんどん誇張されていき、新米船員たちの北斗に対する崇拝もますます強くなっていく。",
+                "Title": "Character Story 5",
+                "Content": "Some say an object takes after its master.<br>Though it may not be a suitable description, The Crux crew does indeed take after Beidou, exhibiting the same qualities.<br>However, there are still secrets among the crew, spreading in places unnoticed by Beidou.<br>Her First Mate always takes new sailors out after their first safe return for drinks and fills them in on the details of an old story:<br>In the past, the crew went on a journey to brave the unknown seas and found itself at death's door in a horrific storm.<br>At that time, Beidou stood on the deck behind the wheel, singing a Liyue fishermen's song in the storm.<br>\"...all the way until the waves died down and dawn broke on the far horizon...\"<br>The First Mate often ends the story with this final line and a look of longing on his face.<br>As business grew and the crew expanded, more and more outrageously incredible details were added to the story, making the rookies worship Beidou like a goddess.",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "埠頭の労働者たちの世間話",
-                "Content": "①三つの頭を持つ巨大な海蛇に、北斗は彼女の大剣を投げつけた。大剣は海蛇の三本の脊椎を見事に突き通した後、北斗の元に戻った。<br>②北斗は囲碁の対局で凝光を破ったことがある。しかも2回。重要なのは、凝光からいくら巻き取ったかではなく、凝光を負かした北斗の度胸である。<br>③北斗が最後に漁師の歌を歌ったのは、海獣「海山」と戦っている時であった。あれから彼女は一度も歌ったことがない。<br>④あぁ、聞き間違いではない。北斗は漁師の歌を歌える。だが、絶対に直接本人に聞いてはいけない。三つの頭を持つ海蛇の結末を思い出すんだ。",
+                "Title": "Pier Laborers' Gossip",
+                "Content": "1. Facing a three-headed hydra of unrivaled girth, Beidou hurled forth her greatsword. Spinning in the air, it sliced clean through all three of the hydra's vertebrae, before returning to her waiting hand.<br>2. Beidou has beaten Ningguang at chess. Twice. The important part is not so much that she did win Ningguang's money, but more that she dared to.<br>3. Since the day she slew the sea monster Haishan, Beidou has never sung a fishermen's shanty ever again.<br>4. Yes, Beidou knows shanties. But don't you dare ask her that to her face. I mean, you know how that hydra ended up, don't you...",
                 "Tips": [
-                    "好感度Lv.4後に解放"
+                    "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "神の目",
-                "Content": "璃月と稲妻には、このようなことわざがある。「鰭が冥海となり、尾が遠山を指す」。漁師が陸でこの言葉を覚え、次第に広がり、最後は誰もが知る漁師の歌となった。海上に霧が出る度に、漁師の船は白い霧の中に消えて行き、やがて遠くから歌が聞こえてくる。鰭が冥海となり、尾が遠山を指す…<br>この歌は北斗の子守歌でもある。岩王帝君が神剣を操り、海獣を斬殺したことを璃月人は美談として言い伝えている。幼い北斗は神話が好きで、眠っている時も、この大きな魚に会っている夢を見た。<br>今日の彼女は、いつもと違った気持ちでこの歌を歌い始めた。船員全員も口ずさみながら、帆を張り出港した。<br>海山は海の中に潜んでいる。魚のようで龍のような海山は、悪夢のような大きな体を持ち、その力はまるで神々の如く、たった一撃で数十メートルの波を起こせる。<br>海で稼ぐ人ならば、いずれ海山に遭遇する。北斗は9才からずっと、海山に会いたかった。いつか、この海獣の頭を斬り落とすと願っていた。<br>かつて、彼女は海山に何度も挑戦してきたが、全て失敗に終わった。だが今回は違う。北斗は最も優れた大剣を持ち、泳ぎが最も得意な水夫を連れて、海山に攻撃を仕掛けた。<br>想像を絶する激しい戦いであった。この戦いは四日間も続いた。船隊が装備した大砲、銛に弓とロープ、火力全開で攻撃を仕掛けた。北斗は四本の足を拘束された海山と何時間も戦い、夜になっても決着はつかなかった。<br>夜の海山は最も危険である。人々は海山の突撃を警戒するために、誰も眠らなかった。北斗は船首に立ち、風の音を感じた。<br>一撃、たった一撃。寒い夜風に吹かれても彼女は微動だにしなかった。<br>どのくらい経ったかは分からないが、食べ物と水を一口もしなかった北斗は太陽が昇る瞬間、海中からの波の音を見事に掴んだ。<br>この一撃は、雲を突き抜き、月を一刀両断する。山のごとく海のごとく、魚龍の頭蓋骨を断ち切った！<br>耳を聾する程の雷鳴と共に、紫色の電光が血を浴びた北斗の前に降りた。<br>竜殺しの北斗の「神の目」は天から授かり、雷電の如く人目を奪う紫色の光を放つ、龍血でさえ匹敵できない宝珠である。この神の珠は、山と海を征服した者にのみ所有が許されている。",
+                "Title": "Vision",
+                "Content": "Liyue and Inazuma share a common saying: \"Its fins formed the ocean deep, its tail the mountains high.\" The fishermen learned this phrase while ashore long ago, and sang it over and over, spreading the tune far and wide till it became the much-loved song people know today. Whenever the mists gather over the sea's surface, one can hear the distant song of the fishermen hidden in the white shroud: \"its fins formed the oceans deep, its tail the mountains high...\"<br>This was Beidou's childhood lullaby. The tale of Rex Lapis smiting the sea monsters had become legendary among the people of Liyue. As a child, Beidou loved tales like this, and in her dreams, she thought: One day, I want to see this big fish too.<br>This day, however, she sang this song with a different emotion in her heart. Her entire crew sang along as they sailed.<br>Haishan was in the waters with them — at once like a dragon and a fish, it was larger than any could have imagined in their worst nightmares, and mighty as a deity, raising waves dozens of meters high with ease.<br>All who ply their trade on the high seas are destined to meet Haishan eventually. Beidou had longed to do so since she was nine, dreaming of slicing its head off in a single blow.<br>Many times she had challenged the creature, and many times she had failed. But this day was different. This day she charged at Haishan with her best greatsword in hand, and crack sailors at her back.<br>The battle would rage fiercely for four days. With cannons and harpoons, arrows and ropes the fleet would assail Haishan, while Beidou battled the thusly tied-down creature for ten hours, well into the night.<br>Now, nighttime was when Haishan was in its element, and in their vigilance not a single member of the fleet dared sleep a wink. Beidou stood upon the prow, listening to the wind.<br>One strike. Just one strike. That was all she needed. And so she waited, unmoving, in the freezing wind.<br>Then, at the crack of dawn, having neither eaten nor drank throughout the night, Beidou heard a change in the sound of the waves.<br>With one almighty strike that sounded as if it could have sliced the moon in two or ripped a mountain from the face of the world, she chopped the leviathan's head clean off!<br>The sound of thunder filled the heavens, and a single bolt of purple lightning struck the ocean right in front of Beidou, even as she bathed in the blood of her nemesis.<br>Thus descended a Vision to the slayer of the sea monster, its violet glow as stunning as lightning, and its immaculate, jeweled form a treasure more precious than dragon blood. A suitably divine gift for the hero who subdued Haishan.",
                 "Tips": [
-                    "好感度Lv.6後に解放"
+                    "Unlocks at Friendship Lv. 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "初めまして…",
-                "Content": "アタシは北斗、アタシの「南十字」船隊は知っているか？あんたも冒険が好きなら、ついてきな。アタシが守ってやる。",
+                "Title": "Hello",
+                "Content": "I'm Beidou. You've heard of my ship, The Crux and its crew? If you too love adventure, then join me. I've got your back.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 手合わせ",
-                "Content": "手合わせなら、いつでも付き合おう。",
+                "Title": "Chat: Sparring",
+                "Content": "If you ever want to trade tactics, I'm always ready.",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 飲み放題",
-                "Content": "くはぁ——、仕事の後の酒は最高だ。",
+                "Title": "Chat: Drinking",
+                "Content": "Ah! A cold beer after a hard day's work... Nothing like it!",
                 "Tips": []
             },
             {
-                "Title": "世間話 · 陸",
-                "Content": "珍しく陸に長くいるせいか、少し慣れないな。",
+                "Title": "Chat: Land",
+                "Content": "It's hard to remain on dry land for so long. Can never seem to quite get my land legs back.",
                 "Tips": []
             },
             {
-                "Title": "雨の日…",
-                "Content": "無人島に閉じ込められた時、雨水は大事な水源になる。今は役に立たないけどな。",
+                "Title": "When It Rains",
+                "Content": "When stuck on a deserted island, rain is a precious source of drinking water. There's no need for it now though.",
                 "Tips": []
             },
             {
-                "Title": "雷の日…",
-                "Content": "おい、雷野郎。海の上でだって怖くないんだ、陸の上じゃなおさら怖くないぜ。",
+                "Title": "When Thunder Strikes",
+                "Content": "Hey, it's just a little lightning. No need to fear it on the open ocean, so there's even less need to fear it on dry land.",
                 "Tips": []
             },
             {
-                "Title": "風の日…",
-                "Content": "この天気は出港に向いているな。",
+                "Title": "When It's Windy",
+                "Content": "This weather would be great for setting sail.",
                 "Tips": []
             },
             {
-                "Title": "暴風の日…",
-                "Content": "風と砂ぼこりに気を付けな、目をこするな。",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Wind's picking up. If sand gets in your eyes, be sure not to rub them.",
                 "Tips": []
             },
             {
-                "Title": "おはよう…",
-                "Content": "おはよう。そろそろ出発しようと思うんだが、一緒にどうだ？",
+                "Title": "Good Morning",
+                "Content": "Yo, good morning. I'm about to head off, coming with me?",
                 "Tips": []
             },
             {
-                "Title": "こんにちは…",
-                "Content": "昼は香菱のところで食べるか。鍋で炒めたものは海の上で作った焼き魚やベーコンとは全然違うからな。",
+                "Title": "Good Afternoon",
+                "Content": "Let's get Xiangling to whip us up something for lunch. Believe me, a hot meal from her is far better than the salted fish we eat out at sea.",
                 "Tips": []
             },
             {
-                "Title": "こんばんは…",
-                "Content": "よし、酒を飲みに行くぞ！はははっ、普段は誰も酒を売ってくれない、だって？だったら一緒に——",
+                "Title": "Good Evening",
+                "Content": "Alright, I'm off for a drink. Hahaha, no one willing to sell you a proper drink, huh? Perhaps I can...",
                 "Tips": []
             },
             {
-                "Title": "おやすみ…",
-                "Content": "時間が過ぎていくのはあっという間だ。ははっ、行ってきな。",
+                "Title": "Good Night",
+                "Content": "Time moves quickly. Haha, go, may the wind be at your back.",
                 "Tips": []
             },
             {
-                "Title": "北斗自身について…",
-                "Content": "出航準備、みんな位置につけ、新たな冒険が始まるぞ！",
+                "Title": "About Beidou",
+                "Content": "We're setting sail! Men, to your posts! A new adventure is about to begin!",
                 "Tips": []
             },
             {
-                "Title": "呼び方について…",
-                "Content": "アタシが親分で、あんたは手下、いいか？…は？そんな呼び方はダサい？分かった、あんたの好きなように呼びな。",
+                "Title": "About Us: Titles",
+                "Content": "I'm the captain, so you can be my first mate! Deal? Ha? Such names are too outdated for you huh? We'll call each other whatever you wish then.",
                 "Tips": []
             },
             {
-                "Title": "人を見る目について…",
-                "Content": "人を見る目に自信がある。海と比べれば、人の心はよっぽど読みやすい。ははっ、だから、あんたのことは最初から目を付けてた。",
+                "Title": "About Us: Eye for People",
+                "Content": "I tend to be a good judge of character. When you've learned to read the open ocean, reading people is a cinch. Haha, and that's how I knew you're the good sort the second I laid eyes on ya!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "選択について…",
-                "Content": "あんたはアタシが選んだ船員、アタシが選んだ仲間だ。もっと胸を張りな。",
+                "Title": "About Us: Choices",
+                "Content": "I chose you as my crewmate, as my comrade on the sea. It gives me great pride to be able to say that.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "「神の目」を持たない人たちにとって、「神の目」を持ち、神に認められた人は象徴となる存在なんだろう。ならば、象徴は象徴らしく振る舞わなければならない、アタシはそうして自分を鍛えてきた。",
+                "Title": "About the Vision",
+                "Content": "To those that don't have a Vision, it must seem that those with Visions are like flagships from the Archons to follow. As such, I make sure to fly my flag with pride. That is my motivation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "シェアしたいこと…",
-                "Content": "困っているのか？どう進めばいいか分からない時は、まずは第一歩を踏み出せ。その後の道は自ずと開いていくものだ。",
+                "Title": "Something to Share",
+                "Content": "At a loss? When you don't know what to do, just take the first step. The rest will figure itself out naturally.",
                 "Tips": []
             },
             {
-                "Title": "興味のあること…",
-                "Content": "遠方の航海から帰ってくる時、岩の鳶を見かけるとそろそろ家に着くってことがわかる。海の景色は代り映えがないからな、それに比べれば猛禽類とはいえ、自由に飛ぶ姿はかわいく思えるよ。",
+                "Title": "Interesting Things",
+                "Content": "Every time I return from a long journey and I see the lapis gledes, I'm reminded that I'm almost home. The scenery out on the open ocean gets familiar real quick. Sure, they're birds of prey, but seeing them fly so freely is heart-warming.",
                 "Tips": []
             },
             {
-                "Title": "凝光について · 璃月七星",
-                "Content": "凝光ね、「璃月七星」という立場の中で彼女はよく頑張っている。けど、アタシが責任を負う対象はアタシの船と船員たちであって、「璃月七星」なんかじゃない。",
+                "Title": "About Ningguang: Liyue Qixing",
+                "Content": "Ningguang, eh? As far as Liyue Qixing is concerned, she seems to be doing a good job. But for me, my responsibility lies with my ship and my men, and not with Liyue Qixing.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "凝光について · 態度",
-                "Content": "凝光はいつだって素直じゃないけど、昔、アタシに対する不満をぶつけてきたことがあった。ははっ、彼女がアタシのことをどう思おうと、アタシがそれで揺らぐことはないけどな。",
+                "Title": "About Ningguang: Attitudes",
+                "Content": "Ningguang is never really one to speak frankly, but she has been very direct with her criticism of me in the past. Haha... But hey, whether she likes me or hates me is her choice, nothing I can do to sway her.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "香菱について · 料理の腕",
-                "Content": "香菱の料理は遠方へ航海する時のアタシたちの心の支えだ。力が出ない時、あの激辛料理を思い出すだけで元気が出る。",
+                "Title": "About Xiangling: Culinary Skills",
+                "Content": "When we're out on the open ocean, the one thing we do all miss is Xiangling's cooking. When spirits are low, just thinking of her fried jueyun chili, bursting with flavor... It gives everyone just that little extra kick.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "香菱について · 試食",
-                "Content": "香菱はたまに何ともいえない食材を使って何ともいえない料理を作るけど、まあ、挑戦しない限り人は進歩しないからな、試食はいつも喜んで手伝ってる。",
+                "Title": "About Xiangling: Food Tasting",
+                "Content": "Xiangling huh? She sometimes uses some... interesting ingredients in her dishes to bring about some, ah... intriguing flavors. Though... there's no way she can improve without having someone to taste-test — a role that I am more than happy to fill.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "鍾離について…",
-                "Content": "「往生堂」のあの先生か？たまにみんなから彼の噂を聞くけど、面白い人のようだな。うん、機会があったらあんたも彼と交流してみるといい。",
+                "Title": "About Zhongli",
+                "Content": "You mean the gentleman from Wangsheng Funeral Parlor? My men sometimes speak of the rumors surrounding him — he sounds interesting. Yes, if I get the chance I'd like to meet him someday.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "魈について…",
-                "Content": "ある年の海灯祭前夜、帰航する時に嵐に遭遇して、夜になってようやく璃月港に戻れたことがあった。その時、海灯はもうなくなっていたが、孤雲閣の方を見ると宙に浮く少年の姿をした仙人がいたんだ。きっと噂で聞いたように、人々の見えないところで誰かがこの璃月港を守っているんだろう。",
+                "Title": "About Xiao",
+                "Content": "One year on the eve of the Lantern Rite, we ran into a storm as we were returning to port. Try as we did, we only made it back to Liyue Harbor in the dead of night, long after the lanterns had all been released. As I looked towards Guyun Stone Forest, I saw an adeptus, floating in the air, in the form of what appeared to be a young boy. I guess it is like the legends say — there really must be those that watch over Liyue, even if they cannot be seen.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "甘雨について…",
-                "Content": "甘雨とは結構仲良くしてるよ！でもまあ、彼女は「璃月七星」の秘書だろ？「七星」がアタシのことを嫌ってるのは今に始まったことじゃないからな。アタシは別に構わないけど、あの子に迷惑をかけるのは嫌なんだ。うん、この話は他言無用にしてくれ。",
+                "Title": "About Ganyu",
+                "Content": "Privately, Ganyu and I get on like a house on fire! But as you know, she's the secretary to the Liyue Qixing... and I'm not exactly in their good books right now! Doesn't bother me, but I wouldn't want to put Ganyu in a difficult position. So just keep what I said between us, yeah?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "辛炎について…",
-                "Content": "面白い子だよ！船員たちも彼女の「ロック」を気に入ってる。…うん？アタシ？なんというか、辛炎とは共通の話題もあるが、音楽に関してはちょっとな…",
+                "Title": "About Xinyan",
+                "Content": "She's got a great personality, that one! The guys in the crew love that rock and roll of hers. Me? We have common ground, just... not when it comes to taste in music.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ヨォーヨについて…",
-                "Content": "ヨォーヨのやつはよく船上に遊びに来るよ。あのキラキラした目を見ると、みんな追い出せなくなるんだ。はあ、そのせいで出航の計画が乱れそうになったこともあったが。",
+                "Title": "About Yaoyao",
+                "Content": "Yaoyao always comes on board to play when we're in the harbor. Trouble is, when it's time for her to go she gives you the puppy eyes, and no one has the heart to send her away... Means we're always cutting it quite close by the time we manage to set sail.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "楓原万葉について…",
-                "Content": "万葉が天守閣の外で雷電将軍の一振りを受け止めたそうだな、やるじゃないか！戦争が終わった後、あいつはアタシらともうしばらく同行したいと言い、南十字船隊に戻った。もちろん、アタシは大歓迎さ。だが、いつの日かあいつが一人で旅に出ると言うのなら、その時はいい酒を用意して見送ってやる。はははっ！",
+                "Title": "About Kaedehara Kazuha",
+                "Content": "Kazuha? That scallywag actually blocked a strike from the Raiden Shogun outside Tenshukaku! Easier said than done... After the battle he came to the Crux Fleet — said he'd voyage with us a while longer. I was more than happy to oblige. If the day comes when he decides to set off again by himself on the next stage of his journey, I'll send him off with a drink, haha...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "北斗を知る · 1",
-                "Content": "アタシの「死兆星」号に上がる前に、まずは質問に答えな。海には危険が溢れている、何故——あんたはアタシの船に乗ろうと思った？",
+                "Title": "More About Beidou: I",
+                "Content": "Before you step foot on The Alcor, you need to answer one question. When the sea is full of perils — why is it that you still wish to come aboard my ship?",
                 "Tips": []
             },
             {
-                "Title": "北斗を知る · 2",
-                "Content": "アタシの話？はははっ、みんながアタシを信頼しているから、話を盛ったんだろう。まあ、海に出る時に魔物に遭遇するのが怖くないかと聞かれたら、それはもちろん怖くないと答えるさ。",
+                "Title": "More About Beidou: II",
+                "Content": "You want to know of my legendary tales? Hahaha, that's just my men exaggerating, adding in their own little details. Although, if you were to ask me if I'm afraid of what monsters lurk in the deep, I'd tell you I have no fear of them.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "北斗を知る · 3",
-                "Content": "民を助けた目的？はは、目的なんてないさ。誰だってどん底を味わう時がくる。アタシの助けは大したことではないし、乗り越えられるかどうかは彼ら次第だ。",
+                "Title": "More About Beidou: III",
+                "Content": "You wanna know why I help the common folk? Why not? Everyone has their low points in life. I don't really do anything, other than help steer those who are truly lost towards a brighter future.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "北斗を知る · 4",
-                "Content": "アタシのつらい経験か…小さい頃は貧乏で、人様の家の木の実を盗んではそれを食べるしかなかった。数年後、自分の船隊を持つようになったが、それでも傲慢な商人たちに仲間外れにされたな。まあ、こんな話は世間話で聞くだけで十分、あんたにはそんな経験させないよ。",
+                "Title": "More About Beidou: IV",
+                "Content": "I've been through some hard times. When I was a child we had little money, so nothing to eat, and lived for years by stealing fruit off of people's trees. Even after I got my own ship, I was cast out by pompous merchants. But me telling you such stories is merely for your amusement. I have no intention of making you live through it too.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "北斗を知る · 5",
-                "Content": "アタシについてくる仲間はたくさんいて、それぞれが船に乗る理由も全部覚えている。あんたは特別だ。あんたにはやらなければならないことがあるのを知っている、だから職務も肩書きも与えない。けど、あんたがどこにいても、「死兆星」号にはあんたの居場所があることを覚えておいてほしい。",
+                "Title": "More About Beidou: V",
+                "Content": "I have many brothers that sail with me. I have asked, and remember, why each and every one of them came on board. You, however, are special. I know you still have your own things to deal with, and as such, I won't try to rope you into coming onboard permanently. But remember, there is always a place for you onboard The Alcor.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "北斗の趣味…",
-                "Content": "趣味ね…そうだな、冒険と、操舵と、友人を作ることと、酒と、美食…ちっ、片手じゃ足りないな。",
+                "Title": "Beidou's Hobbies",
+                "Content": "My hobbies...? Eh, lemme think... Well, there's adventure, sailing, making friends, drinking, eating... more than I can count on one hand.",
                 "Tips": []
             },
             {
-                "Title": "北斗の悩み…",
-                "Content": "出来ることは悩む必要がない、出来ないこともいくら悩んでも意味がない。アタシはそうやって生きてきた。もしあんたに悩み事があったら、アタシに言ってみな。一緒に解決しようじゃないか。",
+                "Title": "Beidou's Troubles",
+                "Content": "If you can change something, change it. If you can't, don't waste time thinking about it. That's how I go about things. But really, if you get stuck, come find me. I'll help you deal with it.",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "味の濃い料理が好きだ！豚肉の唐辛子炒めとか、マーボー豆腐とか大好きだな。みんなで一緒にお腹いっぱい食べる時は気分も熱々になる。ははっ、お腹が空いてきたな。",
+                "Title": "Favorite Food",
+                "Content": "I like food with robust flavors. Spicy fried meat or spicy tofu are my favorites. Sitting down to a big hearty meal together, where everyone can fill their bellies — now that's when things get lively! Haha, alright, alright, all this talk is making me hungry!",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "冷製料理はあまり好きじゃないな。その冷たさでゆっくりと食欲が増進されている間に、焼き魚が何本できると思う？",
+                "Title": "Least Favorite Food",
+                "Content": "I'm not a fan of anything cold, it does nothing to fire up my appetite. I'd rather fry up a few fish.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "美味いな、気に入ったぜ！白米はあるか？二杯頼む！",
+                "Title": "Receiving a Gift: I",
+                "Content": "Tastes good, I like it! Mind giving me a bowl of rice with this?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "実に良い腕だ。気分も上がってきたぜ。",
+                "Title": "Receiving a Gift: II",
+                "Content": "Your cooking skills aren't bad at all, eating your food has me in a good mood.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "料理自体は悪くない、それで十分だろ。",
+                "Title": "Receiving a Gift: III",
+                "Content": "You know, at the end of the day, food is food, and that's fine by me.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "さあ、船に乗りな。時間を空けておけとみんなに言っておいた、食事も用意した。今日はあんたの誕生日、あんたが親分だ。ふふっ、さて、どこに行きたい？",
+                "Title": "Birthday",
+                "Content": "Come, board my ship. I've gathered the crew. The food and drink are all prepared. Today is your birthday, so you are the captain. Haha, so: where should we set sail?",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "気分爽快！また強くなった気がする。",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Great! I feel much stronger.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "この大きな収穫を酒で祝おうじゃないかッ！",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "We're making progress. Let's crack open a bottle to celebrate!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "よくやった、あんたみたいなデキるやつが味方なんて、この北斗の誇りだ！こっちも甘く見られないように努力しないとな！",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "A prime example! It is an honor to have you aboard. I need to keep up if I'm to keep the respect of my crew.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "こうしてやっと武芸の最高峰に辿り着いた。ありがとう…そうだ、もう少し手合わせに付き合ってくれないか？",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "After all this training, I feel like I'm finally at my best. Thank you... But please, I'd still like for you to keep me on my toes.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "どけ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Back off!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "はぁー！",
+                "Title": "Elemental Skill: II",
+                "Content": "Ha!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "全部返してやる！",
+                "Title": "Elemental Skill: III",
+                "Content": "Back at ya!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "くらえ！",
+                "Title": "Elemental Skill: IV",
+                "Content": "Take this!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 5",
-                "Content": "ハーッ！",
+                "Title": "Elemental Skill: V",
+                "Content": "Hurrrh!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "これが「海山」を滅ぼした力だ！",
+                "Title": "Elemental Burst: I",
+                "Content": "Power that ended Haishan!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "よく見ておけ！",
+                "Title": "Elemental Burst: II",
+                "Content": "Eyes on me!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "炭になるがいい！",
+                "Title": "Elemental Burst: III",
+                "Content": "To ashes!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "ほう、嬉しいじゃないか。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Huh, where've you been hiding?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "悪くない収穫だ！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Nice, I'm starting to lose count!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "宝を見つけたら、次は酒だ！",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "The Mora the merrier. First round's on me!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "まだまだ！",
+                "Title": "Low HP: I",
+                "Content": "It's not over!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "フン、逆に元気が出たわ！",
+                "Title": "Low HP: II",
+                "Content": "Hah, I've still got some kick.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "絶対に屈しないッ！",
+                "Title": "Low HP: III",
+                "Content": "I never yield.",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "アタシの後ろへ！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Get behind me!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "下がれ！強がるな！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Get back! Don't be a hero.",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "最悪だ。",
+                "Title": "Fallen: I",
+                "Content": "This isn't good...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "みんな…先に…逃げろ…",
+                "Title": "Fallen: II",
+                "Content": "Men... Fall... back...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "全員…帰航…",
+                "Title": "Fallen: III",
+                "Content": "Crew... Set sail for home...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "かすり傷だ。",
+                "Title": "Light Hit Taken: I",
+                "Content": "Just a scratch.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "勝ち負けはまだ分からないよ。",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "You haven't won yet.",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "やるじゃないか。",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Not bad.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "よし！出発しようか！",
+                "Title": "Joining Party: I",
+                "Content": "Alright, let's go!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "アタシと一緒に来い。",
+                "Title": "Joining Party: II",
+                "Content": "Come with me.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "あんたを信じるよ。",
+                "Title": "Joining Party: III",
+                "Content": "I trust you.",
                 "Tips": []
             }
         ]
@@ -466,8 +466,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "怒涛の荒波",
-                "Desc": "北斗の衣装。波を踏むような勢いのある軽やかな服装。",
+                "Name": "Rolling Waves",
+                "Desc": "Beidou's outfit. Lightweight clothing saturated with a brave seafarer's spirit.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -475,17 +475,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108138,
             "JD": 108100,
-            "Name": "<b>豚肉の唐辛子炒め</b>",
-            "Eff": "選択したキャラを復活させ、HP上限の10%を回復し、さらにHPを150回復する。",
-            "Desc": "北斗のオリジナル料理。香菱に教わった料理をさらに改良を加えたものらしい。一気に全部食べると、北斗の称賛を得られるかもしれない。",
+            "Name": "<b></b>",
+            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
+            "Desc": "Beidou's specialty. They say that Beidou once learned some tricks from Xiangling, making some refinements and adding more flavor to this dish. If you can clean it out in one go, perhaps you might impress her.",
             "Recipe": {
                 "100061": 1,
                 "100027": 1
             }
         },
         "Namecard": {
-            "Name": "<b>北斗·拔錨</b>",
-            "Desc": "名刺の飾り紋。<br> 「海に進出すると方向を見失うことがある。その時は空を見上げ、北斗星と北極星を確認せよ。」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"Weighing anchor out to sea, one is wont to waver. But look to the skies, and the stars shall light the way.\"",
             "Pic": "UI_NameCardPic_Beidou_P"
         }
     }

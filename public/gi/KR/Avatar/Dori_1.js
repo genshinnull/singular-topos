@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 오묘한 검무 · 개조",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 3번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Marvelous Sword-Dance (Modified)",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "90.214%",
                                     "97.557%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "41.074%+43.12%",
                                     "44.417%+46.63%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "128.398%",
                                     "138.849%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Spinning DMG",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -122,47 +122,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "영혼을 달래는 램프 · 번뇌 해결포",
-                        "Desc": "영혼을 달래는 램프를 꺼내 적에게 번뇌 제거포를 발사하고 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>번뇌 제거포 명중 시 주변의 적을 자동 추적하는 A/S 포탄이 2개 생성되어 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br><i>적절한 대가만 지급하면, 그 어떤 번뇌라도 도리가 해결해 줄 것이다</i>",
+                        "Name": "Spirit-Warding Lamp: Troubleshooter Cannon",
+                        "Desc": "Directs a Spirit-Warding Lamp to fire off a Troubleshooter Shot at opponents, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br>After the Troubleshooter Shot hits, it will create 2 After-Sales Service Rounds that will automatically track nearby opponents and deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><i>It is said that Dori can fix any problem for you... for the right price.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Dori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "번뇌 제거포 피해",
+                                "Desc": "Troubleshooter Shot DMG",
                                 "ParamLevelList": [
                                     "147.28%",
                                     "158.326%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "A/S 포탄 피해",
+                                "Desc": "After-Sales Service Round DMG",
                                 "ParamLevelList": [
                                     "31.56%",
                                     "33.927%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초",
-                                    "9.0초"
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "지극정성을 다하는 카자르자레궁",
-                        "Desc": "램프의 정령을 소환하여 손님에게 형형색색의 서비스를 제공한다.<br><br><color style='color:#FFD780;'>램프의 정령</color><br>주변의 캐릭터와 연결된다. 램프의 정령과 연결된 캐릭터는 아래의 효과를 획득한다:<br> · 지속해서 HP를 회복하고 회복량은 도리 HP 최대치의 영향을 받는다.<br> · 지속적으로 원소 에너지를 획득한다.<br> · <color style='color:#FFACFF;'>번개 원소 부착</color> 상태가 된다.<br><br>또한 캐릭터와 램프의 정령 사이에 있는 연결선에 적이 닿을 시 0.4초마다 적에게 1회의 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br>램프의 정령은 동시에 1개만 존재할 수 있다.<br><br><i>「음? 이 램프를 골랐다고? 이야… 훌륭한 취향을 가지고 있네! 하지만 이 램프에는 값을 매길 수 없어. 아무리 많은 모라를 준다고 해도, 손님 역시 옆에 있는 그 마스코트를 절대 팔지 않을 거잖아?」</i>",
+                        "Name": "Alcazarzaray's Exactitude",
+                        "Desc": "Summons forth the Jinni within the lamp to give the client various kinds of aid.<br><br><color style='color:#FFD780;'>Jinni</color><br>Connects to a nearby character. The connected character will:<br> ·  Continuously restore HP based on Dori's Max HP.<br> ·  Continuously regenerate Energy.<br> ·  Be affected by <color style='color:#FFACFF;'>Electro</color>.<br>When the connector between the Jinni and the character touches opponents, it will deal one instance of <color style='color:#FFACFF;'>Electro DMG</color> to them every 0.4s.<br><br>Only one Jinni can exist at one time.<br><br><i>\"Hmm? You'll pick this lamp, will you? Oh my, you've got good taste! Unfortunately, there's no price on this treasure — comparable, I'd say, to how you will not sell that mascot by your side for any price in the world.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Dori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "연결선 피해",
+                                "Desc": "Connector DMG",
                                 "ParamLevelList": [
                                     "15.882%",
                                     "17.074%",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 치유량",
+                                "Desc": "Continuous Healing",
                                 "ParamLevelList": [
-                                    "HP 최대치의 6.67%+641.97955",
-                                    "HP 최대치의 7.17%+706.18646",
-                                    "HP 최대치의 7.671%+775.7439",
-                                    "HP 최대치의 8.338%+850.65192",
-                                    "HP 최대치의 8.838%+930.91052",
-                                    "HP 최대치의 9.338%+1016.51971",
-                                    "HP 최대치의 10.0%+1107.47949",
-                                    "HP 최대치의 10.672%+1203.78979",
-                                    "HP 최대치의 11.339%+1305.45068",
-                                    "HP 최대치의 12.006%+1412.46216",
-                                    "HP 최대치의 12.673%+1524.82422",
-                                    "HP 최대치의 13.34%+1642.53687",
-                                    "HP 최대치의 14.174%+1765.6",
-                                    "HP 최대치의 15.008%+1894.01379",
-                                    "HP 최대치의 15.841%+2027.77808"
+                                    "6.67% Max HP+641.97955",
+                                    "7.17% Max HP+706.18646",
+                                    "7.671% Max HP+775.7439",
+                                    "8.338% Max HP+850.65192",
+                                    "8.838% Max HP+930.91052",
+                                    "9.338% Max HP+1016.51971",
+                                    "10.0% Max HP+1107.47949",
+                                    "10.672% Max HP+1203.78979",
+                                    "11.339% Max HP+1305.45068",
+                                    "12.006% Max HP+1412.46216",
+                                    "12.673% Max HP+1524.82422",
+                                    "13.34% Max HP+1642.53687",
+                                    "14.174% Max HP+1765.6",
+                                    "15.008% Max HP+1894.01379",
+                                    "15.841% Max HP+2027.77808"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지 회복",
+                                "Desc": "Energy Regeneration",
                                 "ParamLevelList": [
                                     "1.6",
                                     "1.7",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "황금을 찾는 눈",
-                        "Desc": "<color style='color:#FFD780;'>램프의 정령</color>과 연결된 캐릭터가 감전, 초전도, 과부하, 활성, 촉진, 만개, 번개 원소 확산 혹은 번개 원소 결정 반응을 발동하면 <color style='color:#FFD780;'>영혼을 달래는 램프 · 번뇌 해결포</color>의 재사용 대기시간이 1초 줄어든다.<br>해당 효과는 3초마다 최대 1회 발동한다",
+                        "Name": "An Eye for Gold",
+                        "Desc": "After a character connected to the <color style='color:#FFD780;'>Jinni</color> triggers an Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl or Crystallize reaction, the CD of <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> is decreased by 1s.<br>This effect can be triggered once every 3s.",
                         "Icon": "UI_Talent_S_Dori_05"
                     },
                     {
-                        "Name": "배가 되는 이익",
-                        "Desc": "<color style='color:#FFD780;'>영혼을 달래는 램프 · 번뇌 해결포</color>의 번뇌 제거포 또는 A/S 포탄이 적에게 명중 시, 도리의 원소 충전 효율에 기반하여 100%마다 도리의 원소 에너지가 5pt 회복된다.<br>영혼을 달래는 램프 · 번뇌 해결포를 발동할 때마다 해당 방식으로 원소 에너지를 1회만 회복할 수 있으며, 최대 15pt의 원소 에너지를 회복한다",
+                        "Name": "Compound Interest",
+                        "Desc": "When the Troubleshooter Shots or After-Sales Service Rounds from <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> hit opponents, Dori will restore 5 Elemental Energy for every 100% Energy Recharge possessed.<br>Per Spirit-Warding Lamp: Troubleshooter Cannon, only one instance of Energy restoration can be triggered and a maximum of 15 Energy can be restored this way.",
                         "Icon": "UI_Talent_S_Dori_06"
                     },
                     {
-                        "Name": "뜻밖의 주문",
-                        "Desc": "캐릭터와 무기 육성 소재 합성 시 25%의 확률로 일부 합성 재료를 반환한다",
+                        "Name": "Unexpected Order",
+                        "Desc": "Has a 25% chance to recover some of the materials used when crafting Character and Weapon Materials.",
                         "Icon": "UI_Talent_S_Dori_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "추가 투자",
-                        "Desc": "<color style='color:#FFD780;'>번뇌 제거포</color> 명중 후 생성되는 A/S 포탄이 1개 증가한다",
+                        "Name": "Additional Investment",
+                        "Desc": "The number of After-Sales Service Rounds created by <color style='color:#FFD780;'>Troubleshooter Shots</color> is increased by 1.",
                         "Icon": "UI_Talent_S_Dori_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "프랜차이즈 경영",
-                        "Desc": "전투 중 <color style='color:#FFD780;'>램프의 정령</color>이 연결된 캐릭터를 치유 시, 해당 캐릭터의 위치에서 지니포를 발사해 도리 공격력의 50%에 해당하는 피해를 준다",
+                        "Name": "Special Franchise",
+                        "Desc": "When you are in combat and the <color style='color:#FFD780;'>Jinni</color> heals the character it is connected to, it will fire a Jinni Toop from that character's position that deals 50% of Dori's ATK DMG.",
                         "Icon": "UI_Talent_S_Dori_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "셀 수 없는 기묘함",
-                        "Desc": "<color style='color:#FFD780;'>지극정성을 다하는 카자르자레궁</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Wonders Never Cease",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Alcazarzaray's Exactitude</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Dori_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "적자 보충",
-                        "Desc": "<color style='color:#FFD780;'>램프의 정령</color>과 연결된 캐릭터의 현재 HP와 원소 에너지에 따라 아래의 효과를 획득한다:<br> · HP 50% 미만 시, 받는 치유 보너스+50%<br> · 원소 에너지 50% 미만 시, 원소 충전 효율+30%",
+                        "Name": "Discretionary Supplement",
+                        "Desc": "The character connected to the <color style='color:#FFD780;'>Jinni</color> will obtain the following buffs based on their current HP and Energy:<br> · When their HP is lower than 50%, they gain 50% Incoming Healing Bonus.<br> · When their Energy is less than 50%, they gain 30% Energy Recharge.",
                         "Icon": "UI_Talent_S_Dori_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "뛰어난 가성비",
-                        "Desc": "<color style='color:#FFD780;'>영혼을 달래는 램프 · 번뇌 해결포</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Value for Mora",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Dori_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "오늘은 플렉스",
-                        "Desc": "도리가 <color style='color:#FFD780;'>영혼을 달래는 램프 · 번뇌 해결포</color> 발동 후 3초 동안 아래의 효과를 획득한다:<br> · <color style='color:#FFACFF;'>번개 원소 부여</color><br> · 일반 공격이 적에게 명중 시, 근처에 있는 파티 내 모든 캐릭터의 HP가 도리 HP 최대치의 4%만큼 회복된다. 해당 방식을 통해 0.1초마다 HP를 최대 1회 회복한다",
+                        "Name": "Sprinkling Weight",
+                        "Desc": "Dori gains the following effects for 3s after using <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color>:<br> · <color style='color:#FFACFF;'>Electro Infusion</color>.<br> · When Normal Attacks hit opponents, all nearby party members will heal HP equivalent to 4% of Dori's Max HP. This type of healing can occur once every 0.1s.",
                         "Icon": "UI_Talent_S_Dori_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "10秒ごとに、下記の効果が発動する。装備したキャラクターの元素熟知の <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>48%</color> を基準に該当キャラクターの攻撃力がアップし、アップする攻撃力の30%を基準に周囲にいるチーム内の他キャラクターの攻撃力がアップする、継続時間12秒。複数の同じ武器によるこの効果は重ねることができる。キャラクターが待機中でも発動できる。"
+                    " "
                 ]
             }
         }

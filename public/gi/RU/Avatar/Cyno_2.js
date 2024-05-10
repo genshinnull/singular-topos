@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "71": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Глава всех матр Академии, генерал махаматра Сайно - это «грозное имя» в Академии известно всем и каждому. В его обязанности входит арест нарушителей правил Академии, прекращение запрещённых исследований и поддержание дисциплины... Но учёные говорят, что на самом деле генерал махаматра крушит науку, запрещает исследования и даже «отрезает путь к знаниям». По их словам, каждый учёный Академии, стремящийся к знаниям, рискует получить «предупреждение» от Сайно... Со временем, едва завидев Сайно, учёные стали, не сговариваясь, замолкать и отходить в сторону, чтобы не привлекать к себе лишнего внимания. Но генерал махаматра на них не в обиде. Если его «грозное имя» в самом деле внушает учёным страх, это только помогает ему поддерживать порядок в Академии. К тому же, если выразиться словами друга Сайно, который служит стражем Лесного дозора, «Большинство учёных Академии не вышли на тот уровень исследований, чтобы вызвать интерес у генерала махаматры».",
+                "Title": "Character Details",
+                "Content": "As the leader of all matra, General Mahamatra Cyno is well known to everyone in the Akademiya.<br>His duties are to arrest those who violate the Akademiya's rules and regulations, terminate illegal studies, and uphold discipline of the Akademiya. Nevertheless, researchers feel that this General Mahamatra does nothing but undermine academic progress and prohibit scientific research. Some even claim that he is \"cutting off the path to knowledge\" and can be seen as a dire threat to any researcher eager to seek knowledge...<br>Over time, researchers have come to shrink away from Cyno in silence whenever they so much as see him, wanting to have nothing to do with him.<br>But the General Mahamatra is hardly bothered by such things.<br>If this exaggerated public image can really deter some researchers, that will in no way be an inconvenience for his work.<br>Plus, in the words of that Forest Watcher friend of his,<br>\"The research conducted by most researchers is nowhere significant enough to result in a talk with a matra.\"",
                 "Tips": []
             },
             {
-                "Title": "История персонажа 1",
-                "Content": "Мудрость может подарить человеку крылья, а может превратить его в заносчивого гордеца. История Академии знает немало примеров, когда «мудрость» толкала учёных на преступления. Например, один учёный из Амурты пытался найти пределы, до которых может раздуться тело призрака. При помощи запрещённого катализатора он вырастил гигантского призрака, который взорвался во время эксперимента, сравняв лабораторию с землёй. Учёный из Спантамада хотел выяснить, способны ли стражи руин вспахивать землю, но доработанный им страж руин вышел из-под управления, испортил пахотные земли и тяжело ранил нескольких человек. Многие учёные фальсифицируют результаты исследований, используют научные данные в личных целях... Матры под руководством Сайно преследуют учёных, чьи исследования идут вразрез с правилами Академии и представляют опасность для окружающих, и привлекают их к ответственности. Оказавшись в руках матр, эти учёные используют всевозможные уловки, чтобы оправдать себя. Рассказывают, что Академия сократила финансирование их исследований, что руководство Академии нарочно стравливает даршаны между собой, выделяя одни и пренебрегая другими, что их исследования были украдены... Некоторые даже говорят, что матры просто завидуют их таланту, поэтому и пытаются помешать закончить исследования. На все эти отговорки Сайно неизменно отвечает молчанием и под конвоем отправляет многословных преступников на суд. Учёные, нарушившие правила Академии, находят для себя тысячу разных оправданий, но всех их ждёт одна участь.",
+                "Title": "Character Story 1",
+                "Content": "Wisdom can bring enlightenment to scholars, but can also lead to utter arrogance.<br>In the history of the Akademiya, many researchers have used their \"wisdom\" to commit crimes.<br>For example, in order to test the limit of the Specters' body inflation, one Amurta researcher adopted an illegal catalyst and created a mega-sized Specter, which later exploded during the experiment and leveled the entire research center. Then, there was a researcher from Spantamad who had aimed to test a Ruin Guard's ability to cultivate fields, but lost control of the modified machine, resulting in the ruin of many farmlands and grave injuries for several farmers. There have also been numerous criminal cases concerning academic fraud and the abuse of intelligence for personal gain...<br>Such researchers, who do not abide by the law and pose dangers to others, will all be pursued and judged by the matra led by Cyno.<br>When they stand before the matra, these researchers will almost always spare no effort to justify themselves. Their reasons have included but are not limited to suddenly cut funds, the Akademiya's favoritism towards other researchers, the results of their work being stolen... Some may even accuse the matra of stopping them from completing their research out of jealousy of their talents.<br>Cyno's response to such sophistry is always to stay silent and press forward in subduing all those garrulous criminals and sending them to trial.<br>Those who violate the rules can always come up with a million excuses. However, only one ending awaits them.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История персонажа 2",
-                "Content": "Имя генерала махаматры Сайно известно и далеко за пределами Академии. Страж Лесного дозора леса Авидья говорит, что однажды видел, как генерал махаматра глубокой ночью бесшумно пробирался через лесную чащу. Один из жителей посёлка на окраине чащи Апам хорошо помнит, как беловолосый юноша однажды попросил у него воды, потом забросил за спину свой рюкзак и в одиночестве отправился вглубь чащи. Искатели приключений, что стоят на привале в оазисе Собека, утверждают, будто генерал махаматра спрашивал у них дорогу в край, кишащий монстрами. Даже наёмники и Похитители сокровищ из Моря красных песков, не признающие над собой никакого закона, не смеют досаждать генералу махаматре. Банда наёмников, погребённая в песках за то, что укрывала у себя нарушителя правил Академии, стала хорошим уроком всем остальным. Но преступники, попавшие в руки Сайно, испытывают перед ним трепет по другой причине. Часто нарушители закона, отправившись в бега, попадают в опасные места, из которых так просто не выбраться. Но Сайно никогда не бросает их пожинать плоды своего безрассудства, он приходит на помощь и вызволяет их из опасности, чтобы доставить в Академию на суд. Один преступник, которого Сайно конвоировал на суд через всё Море красных песков, спросил у него, зачем он идёт на такой риск. Сайно ответил:<br>«Только суд решит, виновен ты или нет, а моя обязанность - доставить тебя на суд».<br>Этот выпускник даршана Вахумана, освободившись из заключения, выпустил книгу «Великий злодей», в которой рассказал о своих приключениях с Сайно в Море красных песков. Книга до сих пор пользуется в Академии большим спросом, а бывшего заключённого даже пригласили в Вахуману прочесть лекцию о поднятой в романе проблеме «справедливости». Но Сайно говорит, что в книге слишком много преувеличений: на самом деле они не встречали никаких монстров, созданных потомками царя Дешрета, не блуждали по живому лабиринту, скрытому под песками, и уж точно не прятались от песчаной бури в одной из складок на теле гигантского червя. Правда, при этом Сайно похвалил бывшего учёного, что о своём преступлении он рассказал читателю вполне правдиво, и выразил надежду, что преступник исправился.",
+                "Title": "Character Story 2",
+                "Content": "The name of the General Mahamatra has traveled well beyond the Akademiya's walls.<br>According to a Forest Watcher in the Avidya Forest, he once caught a glimpse of this General Mahamatra quietly traveling through the woods in the middle of the night. A person living on the outskirts of Apam Woods can still clearly remember how a white-haired teenager asked them for a bowl of water, before venturing deep into the forest alone with just a traveling pack on his back. Adventurers resting in Sobek Oasis claim to have given directions to Cyno, though the area he was heading to had been packed with monsters. Even the proudest mercenaries and Treasure Hoarders in the Great Red Sand dare not make things difficult for the General Mahamatra, having learned this lesson well from the example of a mercenary group that was annihilated in the desert for sheltering wanted researchers.<br>However, for those criminals who have fallen into the hands of Cyno, their reverence for the General Mahamatra usually comes from another aspect of his character.<br>When escaping from the Akademiya, criminals tend to flee in an extreme panic, and can sometimes stray into perilous places. Yet, instead of letting them suffer the consequences, Cyno will come to their rescue without hesitation, just so that he can bring them back to the Akademiya to face their proper punishment.<br>Once, a criminal who had crossed the Great Red Sand with Cyno asked him about the point of doing all this. Cyno replied,<br>\"Only the law can judge you, and my role here is to bring you to face the scales.\"<br>After being released from prison, the researcher, who had been a Vahumana graduate, turned their adventures returning to the Akademiya into a novel titled \"The Goon,\" which remains a bestseller in the Akademiya. The researcher was even invited by Vahumana to give a lecture, during which they went into great detail about the portrayal of \"justice\" in the book.<br>If you ask Cyno, however, he would say that certain parts of the book were heavily exaggerated. In truth, they did not encounter any monsters created by the descendants of King Deshret, nor did they stray into a living labyrinth at the bottom of the desert or survive a sandstorm in the folds of a humongous Wenut.<br>Nevertheless, Cyno did appreciate the candidness with which the author described their own crimes, and would like to remind them to not commit such crimes ever again.",
                 "Tips": [
-                    "Уровень дружбы 3"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "История персонажа 3",
-                "Content": "При малейшем упоминании о кабинете, в котором заседают матры, сердце любого учёного Академии сжимается от страха. Но даже известия о всевозможных «злодеяниях» матр не внушают учёным такого ужаса, как взрывы сухого смеха, что раздаются из кабинета вскоре после того, как туда заходит Сайно... Учёные уверены, что матры смеются от злорадства, когда Сайно рассказывает им о приговоре, вынесенном очередному несчастному. И только сами матры знают, что причина этого смеха - своеобразное чувство юмора генерала махаматры.<br>«Я расследовал одно дело, фигурант которого никак не мог доработать своё исследование, чтобы пройти проверку. Он чувствовал на себе огромное давление со стороны коллег и, сдавая работу на очередную проверку, подкупил рецензента. В итоге его работа была принята, но в ней оказалось так много противоречий, что очень скоро его уличили в фальсификации научных данных. Когда я пришёл его арестовать, этот учёный всё спрашивал: в чём же моя ошибка?..»<br>Сделав паузу, Сайно продолжал:<br>«Я сказал ему: ошибка - в твоей научной работе».<br>Увидев, что матры смотрят на него в недоумении, Сайно решил, что они не поняли шутки, и стал терпеливо объяснять:<br>«Юмор тут вот в чём: учёный считал, будто его ошибка в том, что он протолкнул свою работу с помощью подкупа. А я сказал, что ему вообще не стоило браться за исследования, в этом вся ошибка. Видите, он имел в виду одно, а я другое, поэтому и получилось так смешно...»<br>Когда он закончил объяснять, матры молча переглянулись и выдавили из себя несколько натужных смешков. Этот неестественный смех странным образом придал суровому кабинету матр что-то человеческое. Но чтобы больше не попадать в такую неловкую ситуацию, матры договорились смеяться сразу после того, как Сайно расскажет свой анекдот, тогда ему не придётся объяснять, в чём там юмор. А матры, которые пытаются подражать Сайно и рассказывать несмешные анекдоты, подвергаются жёстким санкциям со стороны коллег - скажем, конфискации талонов в столовую. В отряде матр одного Сайно вполне достаточно.",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История персонажа 4",
-                "Content": "Сайно любит повторять, что матры не враги тех, кто стремится к знаниям. Учёный Сайрус, наставник Сайно, говорил ему, что, если не ограничивать «мудрость» рамками правил, однажды она обернётся бедствием. Бесконтрольная «мудрость» подобна приманке, что дрейфует в океане невежества, увлекая безрассудных искателей знаний прямо в пучину. Бесконтрольная «мудрость» делает учёных заносчивыми и высокомерными, лишает их страха и благоговения, внушает им презрение перед самой жизнью. В результате они пытаются вмешаться в законы жизни и смерти и приносят в мир непоправимые беды. Мудрецы Академии разрабатывают новые и новые правила, чтобы учёные не сбились с пути, клюнув на такую «приманку». И матры, которые охотятся за нарушителями и судят их по законам Академии, на самом деле оберегают искателей знаний. Но учёные отнюдь не считают матр своими защитниками - наоборот, для них матры - разрушители, которые насильственным путём отрезают им путь к знаниям. «Примитивные человекообразные плесенники», «Господа Нельзя», «Ходячие шредеры»... Это всё прозвища, которыми называют матр в Академии. Но самое известное прозвище придумал один учёный из Хараватата: «Вьючные яки Академии»! Впервые услышав его, матры пришли в ярость от того, как низко ценят учёные их работу. Но Сайно сказал, что ему такое прозвище по душе.<br>«Матры в самом деле похожи на вьючных яков, что тащат на своих спинах правила и предписания Академии. Осуществляя контроль над дисциплиной и исполнением правил, каждый из нас всегда должен помнить о той ноше, что мы на себя взвалили».<br>Помолчав, генерал махаматра добавил:<br>«И ещё нас роднит с вьючными яками то, что мы не должны тратить время на споры и препирательства, а должны, гм, молча идти и выполнять свою работу».",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История персонажа 5",
-                "Content": "Когда Академия была только учреждена, учёные часто давали волю фантазиям и воображению и по собственному усмотрению пользовались всеми ресурсами, какие были в их власти. Они меняли земной рельеф, регулировали климат, воспроизводили реликвии древности... Скоро земных знаний стало недостаточно, чтобы утолить их любопытство, и некоторые учёные принялись разгадывать тайны звёздного неба, а другие - и вовсе вмешиваться в законы жизни и смерти. Но все подобные знания должны были оставаться под завесой тайны. Чтобы уберечь учёных от гибели в погоне за знаниями, мудрецы установили «Шесть смертных грехов». Первый грех: вмешиваться в эволюцию человека. Второй грех: вмешиваться в законы жизни и смерти. Третий грех: исследовать космос. Четвёртый грех: исследовать происхождение языка. Пятый грех: почитать Архонтов, не делая подношений. Шестой грех: давать волю языку и не ведать страха. Опираясь на запреты Шести смертных грехов, мудрецы пересмотрели старые законы и вывели свод правил и предписаний Академии. Матры стали следить за соблюдением правил, а учёные оказались вынуждены проводить свои исследования в соответствии со всеми предписаниями. Так каждый человек в Академии исполнял свои обязанности, подчиняясь установленному порядку. Ясность знаний привела к процветанию, и все учёные делали большие успехи в своих исследованиях. Времена меняются - возможно, Шесть грехов, оглашённые некогда мудрецами, теперь забыты, и дерзкие выскочки от науки снова подняли головы... Но генерал махаматра Сайно знает, что его обязанности нисколько не изменились. Ни на секунду не забывая про Шесть смертных грехов, он предаёт всех нарушителей закона справедливому суду. И мудрецы поступают также.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            },
-            {
-                "Title": "Чехол с картами Сайно для игры в «Священный призыв семерых»",
-                "Content": "Любимая вещица Сайно - чехол с колодой карт для игры в «Священный призыв семерых». Снаружи этот чехол обтянут несколькими слоями первоклассной кожи, каждый шов на чехле тщательно обработан. Если затянуть шнурок, чехол станет совершенно герметичен, и даже капля воды не сможет просочиться внутрь. Изнутри чехол обит шёлком, благодаря чему уголки карт никогда не мнутся. Если верить хозяину лавки, это превосходный шёлк из Ли Юэ, сотканный из лучших шелковиц. К чехлу прилагался прочный кожаный ремешок, чтобы с удобством носить колоду на любой части тела. На сам чехол нанесено тиснение с эмблемой «Священного призыва семерых» и именем владельца. В этом чехле Сайно носит свою самую сильную колоду. Он верит, что эта колода - талисман, который делает его непобедимым. Теперь хорошо бы найти пару игроков, которые захотят сыграть с ним в «Священный призыв семерых». Может, у того лесного стража найдётся немного времени?..",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "Глаз Бога",
-                "Content": "В Академии ходят самые разные версии о том, как именно Сайно получил свой Глаз Бога. Одни говорят, что однажды ему был дан приказ арестовать учёного, который исследовал способы подделки Глаза Бога. Тот учёный купил Глаз Бога для работы, и после ареста он достался Сайно. Другие говорят, что на самом деле Сайно - один из потомков царя Дешрета, он всё детство провёл в храме посреди Моря красных песков, а его наставником был безымянный жрец Германубиса. Этот жрец воспитал в Сайно волю и научил его боевым искусствам, а когда увидел, что Сайно готов, вручил ему Глаз Бога, повелев одному перейти через Море красных песков и добраться до Академии, ибо такова воля Германубиса. Если верить разным конспирологическим теориям, Глаз Бога Сайно как-то связан с запрещёнными технологиями, которые подспудно практикуются в Академии. Как иначе этот мальчишка из пустынного народа смог занять такой пост в Академии? Никто ещё не осмелился спросить у Сайно, как действительно обстояло дело, а сам генерал махаматра не тратит время на опровержение этих смехотворных домыслов. На самом деле всё случилось очень просто. Был канун того дня, когда он должен был заступить на пост генерала махаматры. Как обычно, выполнив свои обязанности, матра Сайно пошёл в библиотеку и сел читать литературу, посвящённую правилам и предписаниям Академии. Он ясно помнит, что в книге, которую он тогда читал, говорилось об установленных мудрецами Шести смертных грехах, которые считаются истоками всех преступлений. Запреты на эти грехи стали основой нынешних правил и предписаний Академии. Но когда он дошёл до главы, повествующей о Шестом грехе: «Давать волю языку и не ведать страха», то понял, что смысл написанного от него ускользает, закрыл глаза и задумался. А когда снова открыл глаза, на странице перед ним лежал Глаз Бога. Рассматривая его, Сайно погрузился в размышления: сначала он подумал, что в правилах Академии нет статьи, которая запрещала бы получать Глаз Бога. Потом он изучил несколько научных дел, связанных с Глазом Бога, и убедился, что это не ловушка, которую подстроили ему враги. Наконец Сайно рассудил, что Глаз Бога поможет ему лучше справляться с новыми обязанностями в должности генерала махаматры... Всё тщательно обдумав, он решил принять этот дар. Когда он принял решение, за окном уже брезжили первые лучи рассвета, Сайно взял Глаз Бога, недочитанную книгу и отправился на церемонию инаугурации. Если всё пойдёт по плану, через полчаса он станет новым генералом махаматрой Академии. Скоро ему доверят священную власть вершить правосудие, а Глаз Бога проследит за надлежащим исполнением этой власти.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет: Прошлое",
-                "Content": "Я Сайно, в прошлом - генерал махаматра. А теперь я караю зло, полагаясь только на свои силы. Если твоё сердце тоже радеет за закон и справедливость, я всегда готов протянуть руку помощи.",
-                "Tips": []
-            },
-            {
-                "Title": "Привет: Настоящее",
-                "Content": "Я Сайно, генерал махаматра Академии. Мой долг - поддерживать правила и наказывать преступления. Я буду защищать тебя в путешествии.",
-                "Tips": [
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
-                ]
-            },
-            {
-                "Title": "Поболтаем: Весы",
-                "Content": "Рано или поздно добро и зло лягут на разные чаши весов. Посмотрим тогда, что перевесит.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Карточное везение",
-                "Content": "Везение может принести тебе одну случайную победу, но рано или поздно оно иссякнет.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Сомнения",
-                "Content": "Иногда мне тоже хочется разрядить обстановку, но я плохо разбираюсь, какие шутки смешные, а какие нет.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Снова капает...",
-                "Tips": []
-            },
-            {
-                "Title": "Когда гремит гром...",
-                "Content": "В некоторых легендах гром и молния олицетворяют суд Архонтов над людьми.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Мне очень нравится смотреть на мир, занесённый снегом. Спокойная, но не безжизненная тишина.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда светит солнце...",
-                "Content": "Рано или поздно солнечные лучи осветят каждый тёмный уголок.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Какой ветер... Осторожно.",
-                "Tips": []
-            },
-            {
-                "Title": "В пустыне...",
-                "Content": "Знакомый вид...",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Собирайся, нам пора в путь.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Давай я приготовлю обед? Но предупреждаю: может получиться невкусно.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Помнишь, о чём я тебе говорил? Вечер всегда полон опасностей, в это время нельзя терять бдительности.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Спокойной ночи. В окрестностях заметили преступников, я пойду разберусь с ними.",
-                "Tips": []
-            },
-            {
-                "Title": "О Сайно: Несмешные анекдоты",
-                "Content": "Один путник умирал от жажды в пустыне и молился, чтобы ему повстречался Гидро слайм. Но он не знал, что в это самое время голодный Гидро слайм молился о встрече с одиноким путником... А? Неужели тебе совсем не смешно?",
-                "Tips": []
-            },
-            {
-                "Title": "О Сайно: Прогулки",
-                "Content": "Иногда я выхожу погулять по ночной пустыне. Холодный сухой ветер хорошо прочищает голову.",
+                "Title": "Character Story 3",
+                "Content": "In the Akademiya, the mere mention of the matra's office can make any researcher's heart seize up.<br>Apart from the renowned \"evil deeds\" of the matra, what disturbs them even more is how creepy, dry laughter can be heard from the office whenever Cyno walks in...<br>Researchers firmly believe that this must be the matra's way of expressing smug satisfaction at the sight of Cyno passing judgment on some hapless researcher.<br>But only the matra know that the laughter is a response to Cyno's unique sense of humor.<br>\"I once worked on a case where the researcher involved was under great pressure because his paper had been rejected multiple times at the review stage. He eventually rammed it through by successfully bribing the members of his review committee. However, the data in that paper was so wrong that it didn't even take long to be exposed as academic fraud. When I went to arrest this researcher, he asked me 'what have I done wrong?'...\"<br>After a pause, Cyno continued,<br>\"I answered, 'Your paper.'\"<br>Seeing the matra all sit there in silence, Cyno seemed to be worried that they did not get the joke, so he went on to explain it with a serious expression,<br>\"You see, the interesting part of this story lies in how, when he asked me what he had done wrong, he expected me to say that his fault lay with his bribing of the committee due to academic pressure, yet I told him that his error was in not reaching the correct conclusions in his paper. The clever part about this joke is that I changed the subject that was being discussed...\"<br>After he finished explaining, the matra all exchanged looks before letting out a few dry, strangled laughs in concert...<br>The awkward laughter lent a strange sense of human warmth then to the often somber and solemn matra office.<br>However, to prevent such an awkward situation from ever happening again, the matra gradually came to a consensus that after Cyno finishes telling a joke, everyone in the room must force out a laugh or two in response so that he will not start explaining it.<br>On the other hand, any matra who attempts to imitate Cyno's style will be harshly punished by the others through extreme means such as confiscating their canteen meal tickets.<br>After all, one Cyno is enough for the whole division.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О нас: Поединок",
-                "Content": "Хочешь сыграть в «Священный призыв семерых»? Давай покажу свою новую колоду.",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Cyno has always believed that the matra are not the enemies of those who seek knowledge.<br>Cyrus, a scholar who tutored Cyno before, once told him that without the Akademiya's laws, \"wisdom\" will soon turn into \"calamity.\"<br>These floating scraps of out-of-control \"wisdom\" are like bait on a sea of ignorance, luring innocent knowledge seekers into the abyss.<br>They will make researchers far too arrogant and reckless, to the point where they may even attempt to tamper with life and death due to their lack of respect for human life. Eventually, they shall cause irreparable damage to the world.<br>The sages keep introducing new rules and regulations precisely to ensure that the knowledge seekers of the Akademiya will not be misled and go astray because of such bait.<br>The matra who hunt down those who violate the law and judge them according to those same laws are in fact the \"guardians\" of all those who seek knowledge in the Akademiya.<br>However, in the eyes of researchers, they are but a bunch of \"demolishers\" who constantly, violently cut off their paths to knowledge.<br>\"Dumb humanoid Fungi,\" \"Mr. You-Can't-Do-This,\" \"Paper Shredders\"... These are all nicknames they have come up with for the matra.<br>Among them, the most notorious one is \"the Akademiya's Sumpter Beasts,\" a name coined by a Haravatat researcher.<br>When they first heard of this nickname, most of the matra were rather enraged, reckoning that the researchers thought too little of their hard work.<br>On the contrary, Cyno noted that he actually fancied it quite a bit.<br>\"We matra are indeed Sumpter Beasts who walk the Akademiya's halls, carrying the rules and regulations on our backs.\"<br>\"When exercising our rights, each of us must always keep that weight in mind.\"<br>After pondering the matter for a while, this General Mahamatra added,<br>\"Plus, we could stand to be more like Sumpter Beasts in avoiding pointless arguments and focusing on, ahem, getting to our desired destination.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "О нас: Настоящее",
-                "Content": "Прошлого не изменить, будущего не угадать. Остаётся дорожить настоящим.",
+                "Title": "Character Story 5",
+                "Content": "When the Akademiya was first established, its researchers wielded their boundless imagination and innovation to the fullest with the abundant resources available at their beck and call.<br>They had reshaped terrain, controlled the weather, recreated ancient relics... But when the knowledge of the earth could no longer satisfy their insatiable curiosity, some researchers turned their focus to the starry skies, whereas some others attempted to tamper with life and death.<br>However, these kinds of knowledge were not things they should or could have touched upon.<br>To prevent researchers from being devastated by their own knowledge, the sages laid out six cardinal sins.<br>They held that all the crimes in this world derive from these six sins.<br>The first is to interfere with human evolution;<br>The second is to tamper with life and death;<br>The third is to delve beyond the universe;<br>The fourth is to investigate the origin of words;<br>The fifth is to revere gods without acts of devotion;<br>The sixth is to attempt the forbidden and fear none.<br>Since then, the sages have been introducing new rules and regulations according to these six deadly sins while amending and revising old ones. The matra enforce the laws, and the researchers perform their roles accordingly as well.<br>In this way, everything in the Akademiya functions in a desirable manner, and the Akademiya and its researchers have been marching forward with thriving clarity of wisdom ever since.<br>As time has passed, the six ancient sins seem to have been forgotten by most, and ambitious people have been on the move since...<br>However, for Cyno, the current General Mahamatra, what he ought to do has not changed.<br>He will, according to the six ancient deadly sins, justly judge all the lawbreakers.<br>Even sages shall not be exempt.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Глаз Бога...",
-                "Content": "Какая разница, что именно помогает мне бороться со злом: потусторонние силы или Глаз Бога. Пусть даже Архонт благоволит мне, это не даёт мне права изменять своим принципам. Я просто исполняю свой долг, делаю то, что обязан делать.",
+                "Title": "Cyno's Genius Invokation TCG Deck Box",
+                "Content": "This deck box, which contains Cyno's Genius Invokation TCG deck, is his favorite physical possession.<br>The exterior of this deck box is wrapped with multiple layers of high-quality leather, and every seam has been carefully handled. As long as the rope fixed on the leather remains tightly tied, the entire deck box will be completely sealed, and not even a drop of water can get through. The interior is padded with silk, which can minimize the bending of card corners. According to the shop owner, the silk used was all imported from Liyue and made from top-quality Silk Flowers. This deck box even comes with a tough leather strap, so the buyer can easily affix the box to any part of their body. The surface of the deck box is even engraved with the Genius Invokation TCG emblem and the name of one who purchased it.<br>Cyno has put his strongest deck in this box. He believes that as long as he gets to duel with this deck, he will be nothing short of invincible.<br>Of course, the next thing to do is to find a couple players who are willing to play against him.<br>Hmm... Would that Forest Watcher be available at the moment?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Давай поделимся: Жажда знаний",
-                "Content": "Разгул страстей приводит к беде - кажется, всем известна эта простая истина. Но жажду знаний люди возвели на пьедестал и не хотят замечать её оборотной стороны... А по-моему, жажда знаний тоже своего рода страсть, и её нужно держать в узде.",
+                "Title": "Vision",
+                "Content": "When it comes to how Cyno got his Vision, many versions of the story can be found circulating in the Akademiya.<br>Some say that he was once instructed to arrest a researcher who had been studying methods of making counterfeit Visions. The researcher had previously bought a masterless Vision for research, which then became Cyno's Vision. Some believe that Cyno is actually a descendant of King Deshret. They say that he grew up in a temple located in the Great Red Sand and was raised by a nameless Hermanubis priest who cultivated Cyno's will and strength before, when he was ready, bestowing upon him a Vision and requiring him to cross the desert all by himself to arrive at the Akademiya and enact Hermanubis' will. Of course, according to some conspiracy theories, Cyno's Vision is closely connected with certain forbidden technologies hidden within the Akademiya. Otherwise, how could this member of the desert ilk earn a spot in the Akademiya?<br>No one dares to check any of the stories' authenticity with Cyno in person, and Cyno himself cannot be bothered to waste energy on these ridiculous rumors.<br>The truth is that the way he obtained his Vision was rather simple.<br>It was the day before he was about to become the new General Mahamatra. As per usual, after finishing his work as a matra, Cyno went to the library to read books relating to the Akademiya's rules and regulations. He can still well remember that the book he was reading that day mainly talked about the six cardinal sins that the sages had decided on, which they held to be the origins of all crimes and thus served as the foundation for all the modern rules and regulations of the Akademiya. While he was reading the chapter on \"to attempt the forbidden and fear none,\" he failed to fathom some chunks of the content depicted in the book, so he closed his eyes and ruminated. The moment he opened his eyes, the first thing he saw was a Vision, laid nicely on the page.<br>Cyno looked at the Vision and fell into contemplation. He first confirmed that there was no existing rule that prohibited someone from being granted a Vision. Then he went over several academic cases with Visions involved and ensured that this Vision was not some malicious trap. He went on to ponder the challenges he might encounter after becoming the General Mahamatra and how this Vision might help in these future trials... After carefully weighing up the pros and cons, Cyno finally accepted this gift from the gods earnestly.<br>By then, the morning light was already shining through the windows. Cyno left the library with the Vision and his as-yet-unfinished read in hand before heading over to the location where he was to be inaugurated as the General Mahamatra.<br>If all went well, in half an hour, he would become the Akademiya's new General Mahamatra.<br>He was about to be entrusted with the sacred power to judge those who had erred, and this Vision would ensure that this sacred privilege could be exercised as intended.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello: The Past",
+                "Content": "I'm Cyno, the former General Mahamatra. Now I use my abilities to punish evil as I see fit. If you share my devotion to rules and justice, then I can lend you my strength.",
                 "Tips": []
             },
             {
-                "Title": "Давай поделимся: Благоговение",
-                "Content": "Когда я выполняю свой долг, любое моё решение может изменить судьбы людей. Вот почему я всегда должен сохранять благоговение к своему положению матры - с таким же благоговением я отношусь к знаниям и силе.",
+                "Title": "Hello: The Present",
+                "Content": "I'm Cyno, General Mahamatra of the Akademiya. It's my duty to uphold the rules, and punish wrongdoing. I will protect you on your journey.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Интересные вещи...",
-                "Content": "Меня восхищают кустарники, растущие в пустыне. Пустыня - символ смерти, все цивилизации рано или поздно будут погребены в песках. Но даже на этой безлюдной земле можно увидеть, как жизнь несмотря ни на что празднует победу. Иногда я бываю просто потрясён стойкостью этих растений.",
+                "Title": "Chat: Weighing the Heart",
+                "Content": "Good deeds and bad... In the end, all will be placed upon the scales.",
                 "Tips": []
             },
             {
-                "Title": "О Тигнари: Знания",
-                "Content": "Тигнари отличается от остальных знакомых мне учёных. Он тоже беззаветно предан знаниям, но никогда не переходит границы. Некоторые учёные мнят себя богами в своих лабораториях, но только не Тигнари - он с уважением относится к каждой жизни. Слышал, он отказался занять пост наставника в Академии, и я очень поддерживаю его в этом решении.",
+                "Title": "Chat: Luck of the Draw",
+                "Content": "Luck can swing the results of a single game, but it's bound to run out sooner or later.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Doubt",
+                "Content": "I do try to lighten the mood sometimes, but... I'm not the best judge of other people's sense of humor.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Hm, it's raining again...",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "In some legends, thunderbolts are a form of judgment from the gods above.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "I love seeing everything covered in a fresh blanket of snow. There's a perfect stillness to it that's not lifeless, but calm and peaceful.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "The sunshine will eventually illuminate every hidden corner.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Careful, the wind is picking up.",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "A familiar sight...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Get ready. It's time to go.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Want me to prepare lunch today? It's fine with me, but I should warn you, I can't promise it'll be any good.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Remember what I told you? There's always danger lurking in the night, so whatever you do, keep your guard up.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Goodnight. Now, there's some criminal activity nearby that I'll go deal with.",
+                "Tips": []
+            },
+            {
+                "Title": "About Cyno: Unfunny Jokes",
+                "Content": "Hmm... a joke? Ah, I've got just the one. Ahem... There once was a traveler, stranded in the desert and dying of thirst, who in desperation prayed for a Hydro Slime to come their way. But the traveler didn't realize that at that very moment, a starving Hydro Slime was praying to meet a lone, stranded traveler... What, not funny? Tsk, I think it's hysterical.",
+                "Tips": []
+            },
+            {
+                "Title": "About Cyno: Desert Strolls",
+                "Content": "Sometimes I'll take a stroll through the desert at night... The cold, dry air out there helps me clear my mind.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Тигнари: Анекдоты",
-                "Content": "Тигнари просил меня не рассказывать за столом анекдоты, говорил, что они у меня несмешные. Я не стал его слушать, рассказал три своих самых любимых анекдота и ещё подробно объяснил, в чём там соль... А потом оказалось, что у меня вся еда остыла.",
+                "Title": "About Us: TCG Duel",
+                "Content": "Up for a game of Genius Invokation TCG? I'll show you the new deck I built.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: The Present",
+                "Content": "The past cannot be changed, and the future cannot be foretold. As a result, I make sure to always cherish the here and now.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "You may say that I have received much divine favor, with the spirit that dwells within me, and the god that took heed of my ambition. But I have no intention of letting this affect my code of justice. I will simply continue to do whatever is required to fulfill my duty.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Коллеи...",
-                "Content": "Я запечатал в её теле останки павших Архонтов, но пока накладывал печать, ей было очень больно. Должно быть, такая боль даже страшнее смерти. Она смогла её выдержать, и одно это достойно восхищения.",
+                "Title": "Something to Share: Lust for Knowledge",
+                "Content": "I think most people understand that an excess of desire will lead to disaster, but people seldom admit that when it comes to the pursuit of knowledge, they're only willing to put it in a positive light. In my opinion, chasing after knowledge is still a form of desire, and must also be reined in.",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Solemn Respect",
+                "Content": "Any decision I make during a mission can have a profound effect on the fates of others. This is why I must always maintain a solemn respect for my position as a matra, the same way I respect knowledge and power.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Об аль-Хайтаме...",
-                "Content": "Я не люблю слишком умных людей, они уверены, что им подвластно всё на свете, и поэтому частенько ходят по краю. Но на аль-Хайтама можно положиться - он действительно хорошо контролирует происходящее и умеет предотвращать опасности.",
+                "Title": "Interesting Things",
+                "Content": "I'm fond of the shrubs that grow in the desert. The desert is a symbol of repose and solitude, and all civilizations will eventually be buried by a sandstorm. But despite these desolate conditions, there are still signs of growth. Sometimes, I really find myself impressed by their tenacity.",
+                "Tips": []
+            },
+            {
+                "Title": "About Tighnari: Knowledge",
+                "Content": "Tighnari is different from other scholars I've met. He has the same wholehearted dedication to knowledge, but he will never cross the most important boundaries. Some scholars see themselves as gods within their own laboratories, but not Tighnari — he has always shown the same respect for every form of life. I've heard that he even declined a position in the Akademiya, and I support his decision.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Tighnari: Jokes",
+                "Content": "Tighnari once told me not to tell jokes at the dinner table, insisting that my jokes weren't funny at all. I did not share his opinion, so I told three of my best jokes in a row, and explained the premise of each in great detail. By the time I was done talking, my food was cold.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Collei",
+                "Content": "I once helped Collei seal away the god's remains in her body, but the process was an unthinkably painful one. To many, enduring that kind of pain would be a prospect more terrifying than death, so it was very admirable that she was able to persevere through it all.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Alhaitham",
+                "Content": "I don't really like people who are too smart. They think they can control everything, and constantly venture to the fringes of danger. But Alhaitham is one of the more reliable ones. In most cases, he is actually in control of things and has the ability to avert potential disaster.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"King Deshret and the Three Magi\""
                 ]
             },
             {
-                "Title": "О Кавехе...",
-                "Content": "Тигнари и Коллеи не говорили этого прямо, но я всё понял по взглядам, которыми они обменивались. Истории Кавеха им слушать гораздо интереснее, чем мои анекдоты. Что я думаю по этому поводу? Мне кажется смешным уже то, что истории Кавеха вызывают у них улыбки.",
+                "Title": "About Kaveh",
+                "Content": "Tighnari and Collei never said it to my face, but they found Kaveh's personal anecdotes far more entertaining than the jokes I had prepared... I could see it on their faces. Hmm? What did I think about that? Well, I thought it was funny that they could laugh at such a situation.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Нахиде...",
-                "Content": "Оценивать божество - это, пожалуй, несколько превышает мои полномочия... Но когда я с ней работал, я лично видел её мудрость, храбрость и решимость. В отличие от мудрецов, которые постоянно безосновательно её критиковали, я могу дать более квалифицированную оценку: она выдающееся божество и заслуживает всеобщего уважения.",
+                "Title": "About Nahida",
+                "Content": "Commenting on a god might be overstepping my position a little... But when I was working with her, I personally witnessed her wisdom, courage, and determination. Compared with those sages who constantly undermined and criticized her without a shred of evidence, I think I can provide a more reliable assessment: She is an exceptional deity who is worthy of everyone's respect.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Нилу...",
-                "Content": "Я чувствую её энтузиазм и страсть к танцам - это неотделимая её часть. Надеюсь, она всегда будет иметь возможность приносить людям радость своим любимым искусством.",
+                "Title": "About Nilou",
+                "Content": "I can sense her enthusiasm and passion for dancing — it has become an integral part of her being. I hope that she will always be able to use the art she loves to bring happiness to other people.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "О Фарузан...",
-                "Content": "Я внимательно просмотрел материалы дела об исчезновении Фарузан. Поначалу я думал, что она занималась какими-то опасными исследованиями... Но после встречи с ней решительно отбросил эту мысль. С ней бывает непросто, но она похожа на разговорчивую тётушку, которая изведёт тебя своей заботой, но никогда не выйдет за рамки дозволенного.",
+                "Title": "About Faruzan",
+                "Content": "I've carefully browsed through the case files regarding Faruzan's disappearance. At the time, I thought maybe she had been conducting some kind of dangerous research, but once I met her in person, I completely abandoned that idea. Though it might be a little hard for me to get along with her, she mostly reminds me of a kindly and chatty parent. She is considerate of others, and would never do anything imprudent.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "О Лизе...",
-                "Content": "Мы с Лизой учились у одного наставника, поэтому я знаю, что с ней произошло. И как генерал махаматра я видел много трагедий, случившихся из-за чрезмерной тяги к знаниям, поэтому понимаю её выбор.",
+                "Title": "About Lisa",
+                "Content": "Of course I know about Lisa, we once both studied under the same sage. As General Mahamatra, I've seen many tragedies befall those seeking knowledge too assiduously, so it's easy for me to understand her decision.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Сайно I",
-                "Content": "Хочешь узнать меня получше? Гм, думаю, многие люди видят во мне досадную неприятность, с которой приходится считаться. Но не беспокойся, если ты не делаешь ничего опасного, тебе я никаких неприятностей не доставлю.",
+                "Title": "More About Cyno: I",
+                "Content": "Huh? You want to know more about me? Hm, I suppose many people see me as a thorn in their side... But don't worry, as long as you don't do anything dangerous, you won't have any trouble with me.",
                 "Tips": []
             },
             {
-                "Title": "Узнать больше о Сайно II",
-                "Content": "Моё тело - сосуд, способный вмещать нечеловеческие силы. Отчасти дело в моих природных особенностях, но ещё и в сделке, которую я добровольно заключил в прошлом. Я не считаю эту тему запретной. Я - матра, который взвешивает на весах людские преступления. Значит, и сам я должен быть готов положить на весы собственную душу, чтобы её судили тем же судом.",
+                "Title": "More About Cyno: II",
+                "Content": "With my body as a vessel, I can harness the power of the spirit that dwells within me. This is possible in part due to my natural constitution, but also due to a deal I willingly made in the past. There's no reason to shy away from the topic. If I am to weigh the souls of others in this world as a matra, then I must also place my own soul on the scales to be judged in the same manner.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше о Сайно III",
-                "Content": "Я не люблю задаваться вопросом: «Почему человек пошёл на это преступление?» Для меня куда важнее вопрос: «Что именно он сделал?» Существует бесчисленное множество причин, по которым люди совершают те или иные поступки, некоторые причины вызывают сочувствие, иногда даже кажется, что преступника можно понять, а люди обошлись с ним слишком сурово. Побеждённый всегда вызывает сочувствие, но судья должен отбросить все сантименты. Мы можем сопереживать обвиняемым, но преступление не должно оставаться безнаказанным.",
+                "Title": "More About Cyno: III",
+                "Content": "Rather than thinking about the \"why\" of things, I prefer to focus on \"what\" has been done. There are countless reasons why people do things in this world, and upon hearing some of those reasons, you can't help but start to feel that the wrongdoer had a point, or that the public is being too harsh on them. The disadvantaged side will always garner people's sympathy, but the judge must abandon all such feelings. We may empathize with the pain and motivations of the accused, but a crime, once committed, cannot be left unpunished.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше о Сайно IV",
-                "Content": "В мрачном море невежества время от времени мерцает слабый свет, манящий к себе тех, кто не знает истины. Многие люди плывут на свет в уверенности, что это маяк, указывающий им путь, но забывают про великие опасности, что притаились в чёрных водах. Уводить от света тех, кто слишком долго пребывал во тьме, само по себе жестоко, но я буду исполнять свой долг до тех пор, пока мы не одолеем всех врагов под водой.",
+                "Title": "More About Cyno: IV",
+                "Content": "In the gloomy sea of ignorance, a faint glimmer of light will occasionally appear, luring those who do not understand the truth toward it. People will often see that glimmer as a beacon to guide their way, but in doing so overlook the great dangers still lurking in the pitch-black waters. Steering those who have long resided in darkness away from the light is a cruel thing in itself, but I must continue to do so until we can finally defeat the enemies that lay hidden beneath the water's surface.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше о Сайно V",
-                "Content": "Я уже рассказал о себе всё, что стоит знать. Что ещё ты хочешь услышать? Ха, ты {F#такая любопытная}{M#такой любопытный}. Ладно, тогда давай ты будешь задавать вопросы. Обычно вопросы задаю я, теперь же допрашивать будут меня... Интересные ощущения.",
+                "Title": "More About Cyno: V",
+                "Content": "I've already told you everything that I think is worth sharing. What else could you possibly want to hear from me? Heh, your curiosity is remarkable... Alright, let's hear your questions. For someone who is used to interrogating others, the feeling of being questioned is... interesting.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Сайно...",
-                "Content": "В свободное время я люблю поиграть в «Священный призыв семерых». У этой игры строгие правила, но она предоставляет огромный простор для творчества. Для меня это уже не просто игра, а вид искусства.",
+                "Title": "Cyno's Hobbies",
+                "Content": "In my free time, I like to play Genius Invokation TCG with other people. Being able to express so much creativity and variation within a working rule set makes it more than just a game — it's an art form.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Сайно...",
-                "Content": "Я недавно читал один лёгкий роман из Инадзумы, там всё действие крутится вокруг «Священного призыва семерых». Оказавшись в безвыходной ситуации, главный герой вдруг достал из колоды карту, которой вообще не существовало. Я очень удивился и до сих пор не могу понять: выполнив несколько действий с колодой, игрок сотворил необъяснимое чудо. Вопрос: можно ли это считать нарушением правил? Или его действия укладываются в правила игры?",
+                "Title": "Cyno's Troubles",
+                "Content": "Just recently, I saw a light novel from Inazuma based on Genius Invokation TCG. When the main character found themselves in a rough spot, they somehow drew a card that wasn't even supposed to exist. This shook me to the core, and presented me with a great conundrum: Through directly manipulating the deck, they were able to pull off a miracle that nobody could have expected. The question is... should it be seen as breaking the rules, or is this, too, ultimately within the rules of the game?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Если смешать мясо, рис и сухофрукты, потом залить их йогуртом и запечь, получится настоящее душистое ассорти. Снимаешь хрустящую корочку, и от риса поднимается ароматный пар... Приготовление не займёт много времени, это одно из моих любимых блюд.",
+                "Title": "Favorite Food",
+                "Content": "Rice, meat, and dried nuts, mixed with some yogurt and roasted together... what a wonderful mix of flavors. You can feel the aroma seeping out with the steam as you cut into the crispy outside. It doesn't even take very long to make, definitely my favorite dish.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Провиант, который берёшь с собой в пустыню, обычно довольно сухой и безвкусный. Но постепенно и к такой еде привыкаешь. Если нужно обязательно вспомнить какую-то нелюбимую еду, пожалуй, я назову блюда, приготовленные из насекомых...",
+                "Title": "Least Favorite Food",
+                "Content": "The rations I take with me when traveling through the desert are usually completely tasteless. Once you've eaten enough of those, you'll be grateful for just about anything with some flavor. If I had to pick something, though... I wouldn't say I relish eating bugs or anything bug-related...",
                 "Tips": []
             },
             {
-                "Title": "Подарок I",
-                "Content": "Очень вкусно, ты здорово {F#потрудилась}{M#потрудился}.",
+                "Title": "Receiving a Gift: I",
+                "Content": "Tastes great. You have my gratitude.",
                 "Tips": []
             },
             {
-                "Title": "Подарок II",
-                "Content": "Спасибо, возьму.",
+                "Title": "Receiving a Gift: II",
+                "Content": "I accept. Thank you.",
                 "Tips": []
             },
             {
-                "Title": "Подарок III",
-                "Content": "Это мне? Ты ничего не напутал{F#а}?",
+                "Title": "Receiving a Gift: III",
+                "Content": "Agh... This is for me? ...Are you sure?",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Гм... С днём рождения. Праздники не моя стихия, но я подумал, что это всё-таки твой день рождения, нужно подготовиться. Во-первых, возьми эту колоду - я работал над ней несколько дней, думаю, она подойдёт тебе по стилю. Ещё я немного расчистил своё расписание на ближайшие дни - может, хочешь куда-нибудь отправиться? Я могу составить тебе компанию. День рождения длится всего один день, но на настоящий отдых дня может и не хватить. Так что я выделил целых три дня, можем придумать какой-нибудь маршрут.",
+                "Title": "Birthday",
+                "Content": "Ahem... I'd like to wish you a happy birthday. Though I don't have much experience with celebrations, once I realized your birthday was coming, I decided to make some preparations. First, I have this deck for you that I worked on for a few days, I think it'll really suit your style. Also, I adjusted my schedule to open up some time, so is there anywhere you'd like to go? I'd be happy to accompany you. A birthday only lasts a day, but you should take the chance to really enjoy it. Just make sure we can be back within three days.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Чувствую новую силу. Значит, я расту.",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "I can feel new power surging within me, a testament to my growth.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Клянусь стоять на страже закона и наказывать зло.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "I vow to uphold the rules and punish evil.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Неплохие ощущения. Спасибо!",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Nice boost. Thanks a ton.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Моя сила достигла своего предела, но остаётся ещё много задач, которые невозможно решить, полагаясь на одну только боевую мощь. Часто случается, что чувства спорят с законом, но в следующих своих путешествиях я постараюсь найти между ними баланс.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "My strength has reached its peak, but there are still many things I can never accomplish relying on my fighting power alone. There will still be many times when emotions and rules do not agree, but I think I'll find the key to striking the right balance in the journeys to come.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Сдавайся!",
+                "Title": "Elemental Skill: I",
+                "Content": "Surrender!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Сопротивление бесполезно!",
+                "Title": "Elemental Skill: II",
+                "Content": "Futile.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Тебе не сбежать!",
+                "Title": "Elemental Skill: III",
+                "Content": "Nowhere to run!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык IV",
-                "Content": "Приговор уже вынесен.",
+                "Title": "Elemental Skill: IV",
+                "Content": "You stand condemned.",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык V",
-                "Content": "Виновен!",
+                "Title": "Elemental Skill: V",
+                "Content": "Guilty!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык VI",
-                "Content": "Ты загладишь свою вину!",
+                "Title": "Elemental Skill: VI",
+                "Content": "Your penance is due!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Да свершится правосудие!",
+                "Title": "Elemental Burst: I",
+                "Content": "Through me, justice is served!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Приговор приведён в исполнение.",
+                "Title": "Elemental Burst: II",
+                "Content": "Judgment is upon you.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "На тебе лежит тяжёлая вина.",
+                "Title": "Elemental Burst: III",
+                "Content": "Your sins weigh upon your soul.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Заслуженная награда.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "A well-deserved find.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Наша настойчивость вознаграждена.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Our perseverance has paid off.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Богатства - фундамент, на котором зиждется цивилизация.",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wealth is the foundation on which civilization is built.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Сильнее... чем я ожидал.",
+                "Title": "Low HP: I",
+                "Content": "Stronger than I anticipated...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Я почти привык.",
+                "Title": "Low HP: II",
+                "Content": "I'm used to it.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Ух... Давай ещё!",
+                "Title": "Low HP: III",
+                "Content": "Ugh... come at me again!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Отдохни, не нужно геройствовать!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Fall back. Don't try to act tough.",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Я тебя подменю.",
+                "Title": "Ally at Low HP: II",
+                "Content": "I'll take it from here.",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Вот и мой черёд...",
+                "Title": "Fallen: I",
+                "Content": "Has my... time come...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Смерть... Даёт начало новой жизни...",
+                "Title": "Fallen: II",
+                "Content": "In death... a new cycle begins...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Мой суд... повержен...",
+                "Title": "Fallen: III",
+                "Content": "My judgment... has failed...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Бессмысленные потуги.",
+                "Title": "Light Hit Taken: I",
+                "Content": "Pointless.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "А ты сильнее, чем я думал...",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "A tough crowd.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "Недурно.",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Well played.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Я покажу всё, на что способен.",
+                "Title": "Joining Party: I",
+                "Content": "Ready to do my utmost.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Действуем.",
+                "Title": "Joining Party: II",
+                "Content": "Our mission begins.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Кто наша следующая цель?",
+                "Title": "Joining Party: III",
+                "Content": "Who's our next target?",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Неподкупность",
-                "Desc": "Наряд Сайно. Костюм, олицетворяющий строгость и справедливость генерала махаматры. Головной убор выполнен с учётом особых пожеланий Сайно, чем объясняется сложность его изготовления и необходимость в регулярном уходе.",
+                "Name": "Heart of the Scales",
+                "Desc": "Cyno's outfit. This garb displays the General Mahamatra's dignity and the just principles he sticks by. It was a rather complicated piece to commission due to Cyno's request for the custom-made head ornaments and requires regular maintenance.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108467,
             "JD": 108420,
-            "Name": "<b>Душа поединка</b>",
-            "Eff": "Восстанавливает 34% от макс. HP выбранному персонажу, затем каждые 5 сек. восстанавливает 980 HP в течение 30 сек.",
-            "Desc": "Фирменное блюдо Сайно. Золотистые зёрна риса сложены в виде удивительного холма. Когда вы зачерпываете немного и кладёте ароматное мясо в рот, у вас возникает непреодолимое желание достать свою колоду «Священного призыва семерых» и скорее сразиться!",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Cyno's specialty. The golden grains of rice have been piled up like a most remarkable hill. As you scoop out a chunk and place the fragrant meat into your mouth, an impulse you cannot name rises within your chest — a desire to whip out your Genius Invokation deck and duel!",
             "Recipe": {
                 "100092": 4,
                 "100064": 2,
@@ -512,8 +512,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>Спокойствие</b>",
-            "Desc": "Именная карта.<br>Когда Сайно погружается в спокойное молчание, он, должно быть, обдумывает какое-то серьёзное решение... Или же просто думает о чём-то забавном.",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Whenever Cyno falls into a profound silence, he must be considering some weighty judgment... Or perhaps he is simply considering something amusing.",
             "Pic": "UI_NameCardPic_Cyno_P"
         }
     }

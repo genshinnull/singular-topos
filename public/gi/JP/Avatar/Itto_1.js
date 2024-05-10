@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 喧嘩屋伝説",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br>2段目と4段目の攻撃が敵に命中すると、それぞれ1層分と2層分の「乱神の怪力」効果を獲得する。<br>所有できる乱神の怪力は最大5層までとなり、獲得するたびに既存の乱神の怪力の継続時間を更新する。<br><br>元素スキル「魔殺絶技 · 岩牛発破！」を発動またはダッシュした後の一定時間、通常攻撃の連撃段数がリセットされない。<br><br><color style='color:#FFD780;'>重撃</color><br>長押しで重撃を発動する時、乱神の怪力を所有していると、スタミナを消費しない「荒瀧逆袈裟」斬撃を発動できる。荒瀧逆袈裟を発動するたびに乱神の怪力が1層消費される。最後の1層を消費すると、強力なとどめの一撃を繰り出す。<br>乱神の怪力を所有していない時、スタミナを消費し、力強い左一文字斬りを繰り出す。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Fight Club Legend",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br>When the 2nd and 4th strikes hit opponents, Itto will gain 1 and 2 stacks of Superlative Superstrength, respectively.<br>Max 5 stacks. Triggering this effect will refresh the current duration of any existing stacks.<br><br>Additionally, Itto's Normal Attack combo does not immediately reset after sprinting or using his Elemental Skill, \"Masatsu Zetsugi: Akaushi Burst!\"<br><br><color style='color:#FFD780;'>Charged Attack</color><br>When holding to perform a Charged Attack, Itto unleashes a series of Arataki Kesagiri slashes without consuming Stamina. Instead, each Arataki Kesagiri slash consumes 1 stack of Superlative Superstrength. When the final stack is consumed, Itto delivers a powerful final slash.<br>If no stacks of Superlative Superstrength are available, Itto will perform a single Saichimonji Slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 7.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "79.232%",
                                     "85.681%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "76.368%",
                                     "82.584%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "91.642%",
                                     "99.101%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "117.225%",
                                     "126.766%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "荒瀧逆袈裟連斬ダメージ",
+                                "Desc": "Arataki Kesagiri Combo Slash DMG",
                                 "ParamLevelList": [
                                     "91.16%",
                                     "98.58%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "荒瀧逆袈裟とどめダメージ",
+                                "Desc": "Arataki Kesagiri Final Slash DMG",
                                 "ParamLevelList": [
                                     "190.92%",
                                     "206.46%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "乱神の怪力継続時間",
+                                "Desc": "Superlative Superstrength Duration",
                                 "ParamLevelList": [
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒",
-                                    "60.0秒"
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s",
+                                    "60.0s"
                                 ]
                             },
                             {
-                                "Desc": "左一文字斬りダメージ",
+                                "Desc": "Saichimonji Slash DMG",
                                 "ParamLevelList": [
                                     "90.472%",
                                     "97.836%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "左一文字斬りスタミナ消費",
+                                "Desc": "Saichimonji Slash Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -244,14 +244,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "魔殺絶技 · 岩牛発破！",
-                        "Desc": "荒瀧派の隠れた構成員である岩べこ「丑雄」を素早く投げつけ、命中した敵に<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。「丑雄」が敵に命中すると、荒瀧一斗に「乱神の怪力」効果を1層与える。<br><br>「丑雄」はフィールドに残って戦闘のサポートを行う。<br> · 持続的に周囲の敵を挑発し、攻撃を引き付ける。<br> · 耐久度は荒瀧一斗のHP上限によって決まる。<br> · ダメージを受けると、荒瀧一斗自身に「乱神の怪力」効果を1層付与する。この方法での獲得は2秒毎に1回のみ可能。<br> · 耐久度が尽きる、または継続時間が終了すると撤退し、荒瀧一斗自身に「乱神の怪力」を1層付与する。<br><br><color style='color:#FFD780;'>長押し</color><br>投擲方向を調整できる。<br><br>「丑雄」は<color style='color:#FFE699;'>岩元素創造物</color>とみなされる。荒瀧一斗自身が召喚した「丑雄」は、同時に1体しか存在できない。<br><br><i>スキル名は小説『鬼武道』（著 · 順吉）を参考にしたものだが、「鬼殺絶技」をそのまま流用するのは著作権上に問題があったようだ。一斗は「鬼」だというのに。</i>",
+                        "Name": "Masatsu Zetsugi: Akaushi Burst!",
+                        "Desc": "Hurls Ushi, the young akaushi bull and auxiliary member of the Arataki Gang, dealing <color style='color:#FFE699;'>Geo DMG</color> to opponents on hit. When Ushi hits opponents, Arataki Itto gains 1 stack of Superlative Superstrength.<br><br>Ushi will remain on the field and provide support in the following ways:<br> ·  Taunts surrounding opponents and draws their attacks.<br> ·  Inherits HP based on a percentage of Arataki Itto's Max HP.<br> ·  When Ushi takes DMG, Arataki Itto gains 1 stack of Superlative Superstrength. Only 1 stack can be gained in this way every 2s.<br> ·  Ushi will flee when its HP reaches 0 or its duration ends. It will grant Arataki Itto 1 stack of Superlative Superstrength when it leaves.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjust throwing angle.<br><br>Ushi is considered a <color style='color:#FFE699;'>Geo construct</color>. Arataki Itto can only deploy 1 Ushi on the field at any one time.<br><br><i>The name of this technique is derived from Onibudou (a light novel series written by Junkichi). However, calling it \"Onisatsu Zetsugi\" probably constitutes copyright infringement — not to mention how Itto himself is an oni and all...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Itto_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "307.2%",
                                     "330.24%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP継承",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "100.0%",
                                     "100.0%",
@@ -291,76 +291,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒",
-                                    "6.0秒"
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "最凶鬼王 · 一斗轟臨！！",
-                        "Desc": "荒瀧派 · 一斗の威名を轟かせる時が来た！発動後、荒瀧一斗は一定時間「憤怒の鬼王」と化し、鬼王金砕棒で戦うようになる。<br>鬼王金砕棒は下記の特徴を持つ。<br> · 通常攻撃、重撃、落下攻撃ダメージは、元素付与によって他の元素に変化しない<color style='color:#FFE699;'>岩元素ダメージ</color>へと変わる。<br> · 荒瀧一斗の通常攻撃の攻撃速度がアップし、そして防御力を基準に攻撃力がアップする。<br> · 1段目、3段目の攻撃が敵に命中すると、荒瀧一斗自身に「乱神の怪力」を1層付与する。<br> · 荒瀧一斗の全元素耐性と物理耐性-20%。<br><br>「憤怒の鬼王」状態は、荒瀧一斗が退場する時に解除される。<br><br><i>一斗の奥義中の奥義（自称）。強くなるために何かを模倣するのは意味がない。何故なら、この世でもっとも強く、最凶の鬼王とは「荒瀧一斗」のことなのだから。それゆえ、一斗は一斗自身の真似をしていればいい。</i><br><i>なお、翔太はかっこいいと思っている。</i>",
+                        "Name": "Royal Descent: Behold, Itto the Evil!",
+                        "Desc": "Time to show 'em the might of the Arataki Gang! For a time, Itto lets out his inner Raging Oni King, wielding his Oni King's Kanabou in battle.<br>This state has the following special properties:<br> ·  Converts Itto's Normal, Charged, and Plunging Attacks to <color style='color:#FFE699;'>Geo DMG</color>. This cannot be overridden.<br> ·  Increases Itto's Normal Attack SPD. Also increases his ATK based on his DEF.<br> ·  On hit, the 1st and 3rd strikes of his attack combo will each grant Arataki Itto 1 stack of Superlative Superstrength.<br> ·  Decreases Itto's Elemental and Physical RES by 20%.<br><br>The Raging Oni King state will be cleared when Itto leaves the field.<br><br><i>This is the pinnacle technique of the ultimate fighting style (according to Itto). It would be pointless for Arataki Itto to reference any other fighting styles to improve his own, for he, and no other, is the strongest, most terrible oni in the land.</i><br><i>Shouta thinks it looks really cool.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Itto_01",
                         "ParamDesc": [
                             {
-                                "Desc": "攻撃力アップ",
+                                "Desc": "ATK Bonus",
                                 "ParamLevelList": [
-                                    "57.6%防御力",
-                                    "61.92%防御力",
-                                    "66.24%防御力",
-                                    "72.0%防御力",
-                                    "76.32%防御力",
-                                    "80.64%防御力",
-                                    "86.4%防御力",
-                                    "92.16%防御力",
-                                    "97.92%防御力",
-                                    "103.68%防御力",
-                                    "109.44%防御力",
-                                    "115.2%防御力",
-                                    "122.4%防御力",
-                                    "129.6%防御力",
-                                    "136.8%防御力"
+                                    "57.6% DEF",
+                                    "61.92% DEF",
+                                    "66.24% DEF",
+                                    "72.0% DEF",
+                                    "76.32% DEF",
+                                    "80.64% DEF",
+                                    "86.4% DEF",
+                                    "92.16% DEF",
+                                    "97.92% DEF",
+                                    "103.68% DEF",
+                                    "109.44% DEF",
+                                    "115.2% DEF",
+                                    "122.4% DEF",
+                                    "129.6% DEF",
+                                    "136.8% DEF"
                                 ]
                             },
                             {
-                                "Desc": "攻撃速度アップ",
+                                "Desc": "ATK SPD Bonus",
                                 "ParamLevelList": [
                                     "10.0%",
                                     "10.0%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒",
-                                    "11.0秒"
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s",
+                                    "11.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒",
-                                    "18.0秒"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "荒瀧第一",
-                        "Desc": "荒瀧一斗が連続で「荒瀧逆袈裟」を発動した時、下記効果を獲得する。<br> · 斬撃を繰り出すたびに、その後の斬撃の攻撃速度+10%。この方法でアップできる攻撃速度は30%まで。<br> · 中断耐性がアップ。<br><br>これらの効果は連続斬撃が終了した時にクリアされる。",
+                        "Name": "Arataki Ichiban",
+                        "Desc": "When Arataki Itto uses consecutive Arataki Kesagiri, he obtains the following effects:<br> ·  Each slash increases the ATK SPD of the next slash by 10%. Max ATK SPD increase is 30%.<br> ·  Increases his resistance to interruption.<br><br>These effects will be cleared once he stops performing consecutive slashes.",
                         "Icon": "UI_Talent_S_Itto_05"
                     },
                     {
-                        "Name": "赤鬼の血",
-                        "Desc": "「荒瀧逆袈裟」のダメージが荒瀧一斗の防御力35%分アップする。",
+                        "Name": "Bloodline of the Crimson Oni",
+                        "Desc": "Arataki Kesagiri DMG is increased by 35% of Arataki Itto's DEF.",
                         "Icon": "UI_Talent_S_Itto_06"
                     },
                     {
-                        "Name": "乾裂枝砕き",
-                        "Desc": "チーム内の自身のキャラクターが木を攻撃し木材を獲得する時、25%の確率で木材を追加で獲得できる。",
+                        "Name": "Woodchuck Chucked",
+                        "Desc": "When a party member uses attacks to obtain wood from a tree, they have a 25% chance to get an additional log of wood.",
                         "Icon": "UI_Talent_S_Itto_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "知らぬなら、聞かせてやろう",
-                        "Desc": "<color style='color:#FFD780;'>最凶鬼王 · 一斗轟臨！！</color>発動後、荒瀧一斗は「乱神の怪力」効果を2層獲得する。発動1秒後、1.5秒の間、荒瀧一斗は0.5秒毎に「乱神の怪力」効果をさらに1層獲得する。",
+                        "Name": "Stay a While and Listen Up",
+                        "Desc": "After using <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color>, Arataki Itto gains 2 stacks of Superlative Superstrength. After 1s, Itto will gain 1 stack of Superlative Superstrength every 0.5s for 1.5s.",
                         "Icon": "UI_Talent_S_Itto_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "衆よ集いて、山岳倒し",
-                        "Desc": "<color style='color:#FFD780;'>最凶鬼王 · 一斗轟臨！！</color>を発動した後、チーム内に<color style='color:#FFE699;'>岩元素</color>タイプキャラクターが1人いる毎に、クールタイム-1.5秒、荒瀧一斗の元素エネルギーを6ポイント回復する。<br>この方法で短縮できるクールタイムは4.5秒までとなり、回復できる元素エネルギーは18ポイントまでとなる。",
+                        "Name": "Gather 'Round, It's a Brawl!",
+                        "Desc": "After using <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color>, each party member whose Element is <color style='color:#FFE699;'>Geo</color> will decrease that skill's CD by 1.5s and restore 6 Energy to Arataki Itto.<br>CD can be decreased by up to 4.5s in this manner. Max 18 Energy can be restored in this manner.",
                         "Icon": "UI_Talent_S_Itto_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "牛王跨げば、水陸自在",
-                        "Desc": "<color style='color:#FFD780;'>魔殺絶技 · 岩牛発破！</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Horns Lowered, Coming Through",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Masatsu Zetsugi: Akaushi Burst!</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Itto_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "奉行牢獄、御食事処",
-                        "Desc": "<color style='color:#FFD780;'>最凶鬼王 · 一斗轟臨！！</color>による「憤怒の鬼王」状態が終了すると、周囲のチーム全員の防御力+20%、攻撃力+20%、継続時間10秒。",
+                        "Name": "Jailhouse Bread and Butter",
+                        "Desc": "When the Raging Oni King state caused by <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color> ends, all nearby party members gain 20% DEF and 20% ATK for 10s.",
                         "Icon": "UI_Talent_S_Itto_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "花坂十年、轟く我が名",
-                        "Desc": "<color style='color:#FFD780;'>最凶鬼王 · 一斗轟臨！！</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "10 Years of Hanamizaka Fame",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Itto_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "傾奇の張本、荒瀧一斗",
-                        "Desc": "荒瀧一斗の重撃の会心ダメージ+70%。また、「荒瀧逆袈裟」を発動する時、50%の確率で「乱神の怪力」が消費されなくなる。",
+                        "Name": "Arataki Itto, Present!",
+                        "Desc": "Arataki Itto's Charged Attacks deal +70% Crit DMG. Additionally, when he uses Arataki Kesagiri, he has a 50% chance to not consume stacks of Superlative Superstrength.",
                         "Icon": "UI_Talent_S_Itto_04"
                     }
                 ]

@@ -4,455 +4,455 @@ var _AvatarFetterConfig_ = {
     "77": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "岩王帝君との契約のもと、璃月を数千年に渡り守ってきた仙人たち。<br>彼らは璃月に危機が訪れるたび必ず姿を現し、そして世が平穏な時代であれば、時折その姿を見せていた。<br>それは無法者を戒めるために、また時に囚われた者を救うために。もし「仙縁」のある璃月人と出会えば、その者を弟子にして仙人たちは秘術を伝授した。<br>仙人たちの中でも、歌塵浪市真君は俗人と多くの縁を結んでいると言えるだろう。<br>彼女には多くの弟子がいる。その中でもっとも幼いのがヨォーヨだ。<br>ヨォーヨは生まれつきの聡明さで、勉学にも積極的な態度を見せている。幼さゆえに、まだ学んだ知識を完全に理解することはできず、時々思わず聞いた人が口角を上げてしまいそうな間違いもするが、時間を置けば、間違いなく広い知識を持った才女になれるだろう。<br>優しくて思いやりのある、誠実で懐が広い性格のおかげで真君に気に入られているだけでなく、師姐や他の年長者からも大層可愛がられている。<br>縁のない一般人では足を踏み入れることができない絶雲の間——そこにある仙人たちの洞府をヨォーヨはいつも行き来する。幼くして仙人にこうも愛されるとは、実に羨ましいことだ。",
+                "Title": "Character Details",
+                "Content": "The adepti faithfully adhere to the contract that they have with Rex Lapis, and have thus defended Liyue for millennia.<br>When danger arises in Liyue, the adepti are sure to come forth, and they do show up from time to time when the land is at peace.<br>Sometimes, they do so to punish those who harbor evil in their hearts, and sometimes they intervene to save the imprisoned. And if they happen to meet someone with a destiny intertwined with that of the adepti way, they will take them as disciples and teach them their arts.<br>Amongst the adepti, Streetward Rambler is among those who interact more with mortals.<br>She has a great many disciples, the youngest of whom is named Yaoyao.<br>Yaoyao is both talented and inquisitive, and while she is still very young, thus limiting her ability to fully take in what she has been taught and causing no small amount of innocuous mistakes in the process, she will in time become a most knowledgeable girl.<br>She also possesses a gentle and caring nature, and she treats people with earnestness and generosity. Not only does her master favor her, but her senior disciple and other elders in her life, too, very much dote on her.<br>Most will never have the fortune to enter the adepti abodes in Jueyun Karst, but Yaoyao comes and goes between them both freely and often. Indeed, the love she receives from the adepti at her young age is quite an enviable matter.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "ピンばあやはいつも、可愛らしく笑顔を絶やさないヨォーヨを連れている。璃月港の人々からすれば、二人はまるで仲の良い祖母と孫娘のようだ。<br>しかし、この老人と子供の二人組に、まったく血縁関係はない。ヨォーヨはピンばあや——つまり、歌塵浪市真君の弟子なのである。<br>ヨォーヨが弟子になったばかりの頃、彼女はまだ字もよく読めていなかった。真君は日常における人との接し方や読書、礼儀から教え始めた。<br>ヨォーヨが成長するにつれ真君は仙人の儀式、修身の方法、そして自身の槍術を少しずつ日々の修練に加えた。<br>内容があまりにも多いため、ヨォーヨが覚えきれずに理解できないのはよくあることだった。しかし、真君は特に焦っていない。ヨォーヨがその教えを聞き入れたと、しかと分かっているからである。<br>重たい槍をヨォーヨは上手く持てないが、毎日怠ることなく練習している。<br>暗記の難しい詩書も、彼女は毎日熱心に読んでいる。寝言で「衣食足りて礼節を知る」と漏らすほどだ。<br>本来、真君は厳しい師であろうとしたが、気苦労のかからないヨォーヨを見て、その基準を少し緩めた。<br>さらに真君の心を温めたのが、ヨォーヨが彼女のことを本当の「ばあや」として扱っているように見えた点だ。<br>成人の半分の身長にも届かない子が、進んで彼女の食事を管理し、季節の変わり目にはその体調を心配している。頭痛や発熱など、仙人にとってそうないことだというのをすっかり忘れているかのように。<br>その甲斐甲斐しさを目にして、彼女は本当に孫ができたかのように感じている。それを意識してからは、余計に厳しい言葉を言えなくなった。<br>あの子を心の底から放っておけないと思うとは、師と弟子の縁を結んだ当初は思ってもいなかったことである。もっとあの子を傍にいさせよう——教えたいことは、まだまだ沢山あるのだから。",
+                "Title": "Character Story 1",
+                "Content": "As the people of Liyue Harbor see it, Madame Ping is often found with Yaoyao by her side, the two seeming the very image of a loving grandmother and granddaughter.<br>In truth, however, there is no blood relation between them, and Yaoyao is Madame Ping's — or should we say Streetward Rambler's — disciple.<br>When Yaoyao first became the adeptus' disciple, she was still too young to have learned to read and write, and so her master began by teaching her the etiquette of tomes of poetry on a daily basis.<br>As she grew, Streetward Rambler would gradually add the rites of the adepti, their methods of self-cultivation, and her own spear arts into Yaoyao's curriculum.<br>The voluminous nature of such teachings makes committing them to memory a challenge for Yaoyao, but her master does not overly fret about such things, for it is apparent to her that Yaoyao has indeed listened to those lessons.<br>While her spear's shaft is heavy and ill-aligned to a child's easy wielding, Yaoyao practices every day nonetheless.<br>And while books of poetry might be hard to memorize, she reads them daily nonetheless, to the point where she can expound on the relationship between full stomachs and righteousness in her sleep.<br>Having initially resolved to be a sterner taskmistress, Streetward Rambler was relieved to see Yaoyao's earnest attitude, and thus relaxed her requirements a little.<br>That Yaoyao genuinely treated her as her grandmother warmed the cockles of her heart greatly as well.<br>Indeed, despite being half the height of an adult, Yaoyao tended to Streetward Rambler's meals and fretted over her health when the hotter parts of the year give way to the cold, as if forgetting that headaches and fevers were not common problems for the adepti.<br>Indeed, Streetward Rambler came to feel as if she really had been blessed with a granddaughter, and from then on, she never said a strict word to the child ever again.<br>While she had not begun this relationship with any intention apart from taking a disciple, she now finds herself and Yaoyao inseparable. Which is alright, she supposes. Let the little one stay by her side for some time yet — she still has much to teach, after all.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "あれはヨォーヨが生まれる前の話だ。山の暮らしに憧れたヨォーヨの両親は璃月港を離れ、軽策荘の近くに静かな場所を見つけ、そこに家を建てて隠居生活を始めた。<br>新居は山を背にした、水辺に面した一戸建てだ。裏庭には小さな田んぼがあり、果物と野菜を栽培している。<br>家からもっとも近い村落は軽策荘のため、日々の生活費に困ったときは山を越え、自家栽培の果物や野菜をそこで売っていた。<br>ヨォーヨはそんな家庭の生まれである。<br>片言の言葉を覚え始めたときには、すでに彼女は動物や昆虫たちと一緒に過ごすのに慣れていた。彼女が歩くことを覚えたのは、裏庭の大根畑でのことだったそうだ。<br>ヨォーヨの心にある純粋で優しい色は、まさにその穏やかな田園生活から来るものだろう。<br>その後、彼女は仙人に気に入られ、弟子として迎えられた。<br>最初、両親は娘を仙人に預け、璃月港に定住させることに抵抗があった。山の生活に慣れている純粋な娘が、璃月港の色鮮やかな生活に惑わされるのを心配したからだ。<br>しかし、歌塵浪市真君の訓戒が両親の考えを改めさせた。<br>「一生を山に隠れて過ごせば、確かに俗世に汚されることもないじゃろう。じゃが、生涯に渡る孤独がヨォーヨの望む未来とは限らない。あの子に、広大な世で鍛錬する機会を与えてやろう。」<br>これを聞いて思い直した両親は、娘を手放して仙人に預けた。事実、歌塵浪市真君の弟子になるのはいいことであった。<br>璃月港には師匠や心優しい友達が多くいるため、ヨォーヨの性格も明るくなっている。新年や佳節が訪れれば、彼女は師匠に休暇を告げて帰省をした。<br>我が子に良き師を選ぶとしたら、この仙人よりも理想的な人物はいないのではないだろうか？",
+                "Title": "Character Story 2",
+                "Content": "This story begins well before Yaoyao was even born. Her parents, preferring life out in the mountain wilds, chose to move away from Liyue Harbor and search for a quiet place near Qingce Village to live, building their own abode and living life in relative seclusion.<br>There they lived in solitude by the mountains and waters, and their backyard had a small field in which they grew melons, fruits, and vegetables.<br>The closest settlement to them was Qingce Village, and when they lacked for any daily necessities, they would bring the fruits of their field to the village and trade for what they required.<br>This was the home to which Yaoyao was born.<br>Thus did she gain the birds, beasts, and fish for companions while she was still a babbling babe, and thus did she take her first tottering steps in the radish field behind her house.<br>Her gentle, pure soul was first cultivated in this quiet and cozy garden.<br>Later, she would catch the eye of an adeptus and be taken in as her disciple.<br>At first, her parents were not entirely willing to let their daughter live long-term in Liyue Harbor with said adeptus, for they feared that their innocent daughter, having long been used to life in the mountains, would find herself led astray by the bright lights of the big city.<br>But Streetward Rambler's counsel ultimately brought them round:<br>\"Perhaps solitude in the mountains shall indeed keep one from mortal stain, but such lonesomeness may not be what Yaoyao desires for her future. Let her have the chance to see the myriad faces of the world for herself.\"<br>Only then did her parents give her into the care of the adeptus, and time has only demonstrated the wisdom of that choice.<br>In Liyue Harbor, Yaoyao would become a much more outgoing person with the help of her master and a host of good friends. But when the festive season comes along, she does take leave of her master to see her parents at home.<br>Indeed, if one desired a good teacher for one's child, could there be a more ideal pick than an adeptus?",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "ピンばあやのもとに旧友がたまに訪れると、そのたびにヨォーヨは師匠と客人に付き合い街の中を回る。<br>遠路はるばるやって来た客人であれば商店と料亭だけでなく、和裕茶館へと講談や璃月劇を鑑賞しに行くこともある。<br>そして、この広い璃月港であれば、暇をつぶしに和裕茶館へ行くのはヨォーヨたちだけではない。外国人の中には異国の文化に興味を持つ人もいる。<br>ある時、ヨォーヨたちが和裕茶館で劇を鑑賞していると、初めて璃月を訪れた三人の外国人が隣の席に腰を下ろした。劇中で語られる仙人の話を聞いた三人は、お茶とお菓子を口に運びながら璃月の仙人の話をし始める。<br>師匠と客人の会話に入れないヨォーヨは暇を持て余しており、お菓子を食べながら周りの人の雑談に耳を傾けた。<br>稲妻から来た女性は、璃月の仙人は稲妻の鳴神大社の宮司と同じで、神事を担当したり璃月の書店を管理したりしなければならないと思い込んでいるらしい。<br>フォンテーヌから来た商人は、仙人は全員、国家機関の職位を持っていると頑なに思っているようだ。彼がかつて七星の秘書である甘雨とやり取りをしたからか、それとも彼の国で似たような制度があるからかは定かではない。<br>モンドから来た冒険者は、仙人の伝説にとても憧れを抱いている。なぜなら、彼は吟遊詩人の歌でしか神の話を聞いたことがなく、神やその眷属に会ったことがないからだ。<br>彼は思わず、仙人と話したことはあるかと茶博士に尋ねた。しかし、その答えはがっかりするものであった。<br>「これはただの物語。我々のような一般人は絶雲の間に毎日いるわけではない。仙人に会える機会なんてめったにないことだ。」<br>それを聞いたヨォーヨは思わず声を出して反論した。「そんなことないよ。仙人はみんなのすぐ傍にいるんだから。さっき削月おじちゃんも講談が面白いって言ってたよ。」<br>すると、なぜかピンばあやの隣にいる客人が急に黙り込んだ。ピンばあやは微笑みながら茶博士に声をかけると話をそらした。<br>ヨォーヨには理解できなかった。どうしてみんな、仙人を遠い存在だと思っているんだろう？仙人はみんなの傍で生活しているのに、ただ簡単に姿を見せないだけで。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "誰もが仙人に受け入れられ、その弟子になれるわけではない。「仙縁」を持つ者だけが仙人たちに気に入られるのだ。<br>ヨォーヨは師匠にこう尋ねたことがある。「なんでヨォーヨには仙縁があるって言うの？仙縁って何？」<br>「ばあやと心が通じ合ってるから、出会えたんじゃよ。」<br>師匠の答えはまるで本に書いてある道理のようである。そこには様々な因果関係が短い言葉の中に込められているため、ヨォーヨはその意味をちゃんと理解できなかった。<br>初めて師匠と出会ったとき、ヨォーヨはただいつも通り山で遊んでいたことを覚えている。<br>当時、彼女はまだ両親と一緒に住んでいた。遊びに出ると、彼女はいつも石や雲に自分の気持ちを伝えていた。ヨォーヨにとって花や動物、山や川は大切な遊び仲間なのだ。<br>あの日、石と雲が初めて彼女の言葉に答えた。ヨォーヨはとても嬉しくて、一日中ずっとおしゃべりしていた。<br>仙人が法術を解き、幻の石と雲が消えて、歌塵浪市真君がヨォーヨの前に真の姿を見せるまで彼女は驚きもしなかった。<br>仙人の道とは、世を救い、人々を守ること。璃月の仙人たちは人間だけでなく、世の万物を大切にしている。万物の生長には理があり、その理に従えば豊かに生長して、互いに侵害することもない。<br>ヨォーヨが遊び仲間を大切にする気持ちには、仙人たちが万物を大切にする気持ちと似ているところがあった。そのため、歌塵浪市真君は彼女を気に入ったのだ。<br>惜しいのは、まだ小さなヨォーヨが頬杖をつきながら半日考えても、師匠の先ほどの言葉に含まれた複雑な真意を理解できなかった点だ。ヨォーヨは、この問題を一旦置いておくことしかできなかった。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "師匠と共に璃月港での生活を始めてから、ヨォーヨは日々の予定をいっぱいにしている。朝は日課の読書をし、午後は槍の鍛錬。その後の時間は遊びに集中するというものだ。<br>遊びを軽く見てはいけない。ヨォーヨのような年頃の子供にとって、遊びは勉強と同じくらい大事だと師匠は言う。<br>そして、彼女は遊びを通じて様々な人と知り合ってきた。「南十字」船隊の船長や、「不卜廬」の医師と薬採りがそうだ。それによって、分からないことがあったときに教えを乞える相手も多くなった。<br>また、彼女は港をあちこち探索するのが好きであった。山ばあやのおもちゃ屋、師姐の万民堂、璃月港船舶局。行けるところであれば、彼女はあらゆるところに行ってみたいと思っている。<br>そのため、本を読むだけでは見ることのできないものを数多く目にしてきた。船隊が出航するときに帆を上げる壮観な姿や、玉京台にある璃月全土の地図など…こうして、彼女は世界の広さを知った。<br>遊びの合間に、彼女はたまに師匠に付いて絶雲の仙人たちのもとを訪ねる。仙人たちから璃月の昔話を聞いてみると、実際の出来事が本の中の物語よりも息を呑み、胸躍るものであると知った。<br>日々新しい知識を勉強して、日々身の回りの出来事に変化が生じる。毎日は単なる繰り返しではない。<br>これが璃月港のもっとも魅力的なところだと彼女は考えている。<br>璃月港での生活は大河のように勢いよく、絶えず前へと流れている。<br>それと比べて、かつて両親と一緒に過ごしていた時間は、まるで穏やかで静かな小川のようだ。小川は素敵なもので、そのゆったりとした流れは彼女に温かい思い出を数多くもたらしてくれた。<br>そして、大河も魅力にあふれている。彼女はその止まることない勢いで、師匠や両親に自慢できる大人へと育っていく。<br>そんな展望を胸に、彼女はひそかに未来を夢見て、成長することを楽しみにしている。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "「月桂」",
-                "Content": "歌塵浪市真君の知り合いは璃月の至るところにいる。弟子であるヨォーヨはまだ一人前になっていないため、会ったら面倒を見てくれと、彼女は各方面に既に頼んでいた。<br>本来であれば、皆に弟子を紹介したついでにヨォーヨの指導を頼み、もっと多くのことを学んで、考えてもらうことを期待していた。<br>だが、素直で心優しいヨォーヨがあまりにも可愛かったため、留雲借風真君はその話を聞くとそれを深く心に留めた。<br>そして、ヨォーヨも師匠も知らないうちに、留雲借風真君は精巧な仕掛けのウサギを作ったのだ。<br>「ほれ、ヨォーヨ。この小さいのをお前にやろう。危ない目に遭ったら、そやつを呼ぶとよい。」<br>ヨォーヨはその可愛い仕掛けのウサギを大変気に入り、「月桂」という名前を付けると、どこに行こうにも持ち歩くようになった。<br>「月桂」を贈った後、留雲借風真君はヨォーヨの師匠を訪ねて得意げにこう言った。<br>「先に伝えておくが、あの仕掛けのウサギにはもう一つ機能が備わっておる。ヨォーヨが見つからないとき、『月桂』と呼べばあの子の居場所が分かるのだ。」<br>「だが、この機能を無闇に多用してはならん。いつか子供が大きくなれば、自分だけの秘密も持つようになる。いつもどこにいるか探られていると知ったら、不愉快に思われるかもしれん。度が過ぎないよう、妾を見習うとよい。申鶴のことを過度に束縛したことなどないからな…」<br>「はいはい。分かっておるよ、留雲。」<br>「分かればよろしい。とにかく、裏でヨォーヨをいじめる者がいれば、月桂は必ず警告を発する。その時、そやつらは身の安全を祈るしかないだろう。」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "「どうして神の目を授かったのか？」<br>神の目を手に入れたばかりの頃、ヨォーヨはしばらくそれを考えていた。<br>日頃の行いが良いから、神様がご褒美をくれたのか？師匠を尊敬し学問を重んじているから、神様がヨォーヨを良い子だと思ってくれたのか？<br>そういえば、香菱師姐も留雲おばちゃんの弟子の申鶴ねぇねも神の目を持っている。神様が仙人を認めていて、ヨォーヨたちはその仙人の弟子だから、神様も自然とヨォーヨたちを認めてくれたの？<br>どれだけ考えても、根拠のある答えは出てこなかった。<br>ヨォーヨは璃月港の裏にある丘に座り、自分の後をついてきた犬を抱えると「はぁ」とため息をついた。<br>両親のもとを離れてから、彼女には分からないことが山ほどできた。これが初めてというわけではない。今までは分からないことは仕方ないと割り切り、大きくなったら分かるようになるかもしれないと思っていた。<br>しかし、認められた証である神の目を手にした以上、その期待を裏切ることはできない。<br>ヨォーヨは師匠の自慢の弟子だ。この先、師匠を見習って世を救い、人々を守らなければならない。それは師匠や師姐、友達の面倒を見るだけでなく、博愛の心を持ってすべての人を助けるということ。もっと頑張らないと——うん、明日は槍の鍛錬の時間を普段より長くして、法帖をもう一枚書こう。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "初めまして、ヨォーヨと申します。かたじけなくも歌塵浪市真君の門下生として、教えを学んでおります。外にいる時、もし何かご不便があれば…ぜひヨォーヨに声をかけてください！よろしくお願いします。あ、そうだ、大根の揚げ団子を持ってるの…食べてみて！あっ、でも、食べ過ぎはだめだからね。油っこいものをたくさん食べたら、体への負担が増えちゃうから。ちょうどきれいに洗ったダイコンとお酢も持ってきてるから、もし足りなかったら、冷やし酢和え大根を作ってあげますからね～",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 道理",
-                "Content": "「明日の次は復た明日。『明日』はなんて多いんでしょう。」…とにかく、早く行こう～",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 好奇心",
-                "Content": "あそこで何か起きたみたい。一目見るだけなら、大丈夫だよね！",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 仙人探し",
-                "Content": "変なの…どうしていつも「真理を尋ねるために仙人を探してる」って人がいるの？仙人はどこにでもいるじゃない？",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "聞いて、カエルの鳴き声！雨音の伴奏をしてるみたいだよね？ケロケロケロ～",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "う、うわっ！ヨ、ヨォーヨが耳を塞いでいてあげるから、怖かったら手を握ってね。",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "雪だ——！ふわふわのコートを着てから、ぶあつい帽子をかぶって、襟巻きも巻くんですよ。ほらほらっ、手袋も忘れちゃダメ。用意ができたら雪だるまを作りにいこう。",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "いい天気だね、璃月港の埠頭をお散歩しよう～",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "風に吹き飛ばされないように、気をつけるんですよ。",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "ほら、もう起きる時間ですよ。朝食はもうできてるから、急いで…え、ええ？二度寝したいの？…しょうがないなぁ、だったらあと五分だけだからね！五分後にまた呼びにくるから。はぁ、こんなことなら、早く寝なさいって注意すればよかったな…",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "ちゃーんと覚えておくんだよ——お昼を食べた後は、すぐ横になってお昼寝したり、出かけて冒険したりしちゃダメなの。消化に良くないから。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "え～？もう夜なのにまた出かけるの？うぅ…いつ帰ってくるの？もう遅いから、くれぐれも気を付けるんですよ～",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "おやすみ前のお話…前回は…んーと、どこまで話したっけ…璃月は昔から…三眼五顕仙人に守られていて、その…中には…すぅ…",
-                "Tips": []
-            },
-            {
-                "Title": "ヨォーヨ自身について · 璃月港の埠頭",
-                "Content": "知ってる？璃月港の埠頭はいつも人の声で溢れていて、とっても賑やかなの！葉っぱが地面に落ちる音さえ聞こえちゃうほど静かなうちとは全然違うんだ！だから、ヨォーヨは暇があったら埠頭に行くの。新しく来た船、新しく見聞きすること…それに新しいおもちゃ！",
-                "Tips": []
-            },
-            {
-                "Title": "ヨォーヨ自身について · 衣食足りて",
-                "Content": "「衣食足りて礼節を知る」ってことわざがあってね。つまり、外にいる時は、ちゃんとご飯を食べてあったかい服を着るべきっていう…え？そんな意味じゃない？それじゃあ一体どういう意味なの？",
+                "Title": "Character Story 3",
+                "Content": "Madame Ping's old acquaintances will sometimes drop by to visit her, and during such times, Yaoyao will accompany her master and her master's guests in roaming the city.<br>Having come from afar, these guests will often not only visit the stores and food stands, but also attend storytelling sessions or Liyue opera performances at Heyu Tea House.<br>Of course, being the large city that it is, Liyue Harbor has no lack of people who enjoy spending some downtime at the teahouse, including many outlanders who appreciate the cultures of other nations.<br>Once, three outlanders, first-time visitors to Liyue Harbor, sat at the table beside that of Yaoyao and company. Having heard an opera about the adepti of Liyue, they began to discuss that very topic over tea and snacks.<br>Unable to get a word in lengthwise in the conversation between her master and her guest, Yaoyao succumbed to boredom, listening in on the nearby chat while eating some treats.<br>The lady from Inazuma seemed to think that Liyue's adepti were not much different from the Guuji of the Grand Narukami Shrine, having charge over matters divine and literary alike.<br>The visitor from Fontaine was of an obdurate view that the adepti were in the employ of the state apparatus. Had he met Ganyu, the Qixing's secretary before? Or did that nation simply have a similar arrangement?<br>The adventurer from Mondstadt was for his part very taken with the legends of the adepti, for he had only heard the bards sing songs of the gods, but had never himself met one or any of their familiars.<br>Unable to resist, he asked the tea master if they had ever spoken to an adeptus, only to be disappointed by the reply:<br>\"It is but a story, for we mortals do not daily dwell in Jueyun Karst, and few are the opportunities to meet the adepti.\"<br>Yaoyao, finding this statement to be incorrect, could not help but rebut thusly: \"That's not true. The adepti are among us. I mean, Uncle Moon Carver just said that the story was very interesting.\"<br>For some reason she could not fathom, Madame Ping's guest stopped speaking altogether, and Madame Ping laughed, saying a few words to the tea master to change the topic.<br>Yaoyao, however, did not understand: Why did people find the adepti very distant from their daily lives? The adepti were amongst them — they just didn't readily reveal themselves, that's all.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "槍の練習について…",
-                "Content": "ヨォーヨ、サボってるわけじゃないよ。槍はすっごく長くて重いから、練習するのが本当に大変なの…幸い、師匠もヨォーヨにはあんまり高みを求めてこないんだ、へへ。",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Not all people can be accepted and taken as disciples by the adepti — only those whose destinies are entwined with these blessed beings may become privy to their arts and ways.<br>Yaoyao once asked her master: \"Why do you say that our destinies are entwined? What does that mean?\"<br>\"It means that you and I have things in common that led to our meeting.\"<br>This answer, of course, was akin to some overarching axiom in a book, crushing much meaning into very few words, and has by no means been easy for Yaoyao to wrap her head around.<br>Yaoyao remembers that she had been playing in the mountains as usual when she first met her master.<br>At that time, she was still living with her parents, and when she went out to play, she would speak to the stones and the clouds about her feelings. In her eyes, the flowers, birds, fish, insects, and the mountains, rocks, and rivers were all her precious playmates.<br>That day, however, the stones and the clouds replied when she spoke, and thus overjoyed, she chatted with them throughout the entire day.<br>Then the adeptus recalled her mystical arts, and the illusory stones and clouds dissipated, revealing Streetward Rambler to Yaoyao in her true form — and yet, Yaoyao was not startled.<br>It is the adepti way to protect the world and the people who live in it, and the adepti of Liyue do not merely defend humanity, but cherish also the things of nature. All such things are bound within their own natural cycles, and so long as one acts in concert with these cycles, all things will grow in their time and will not encroach upon one another.<br>Yaoyao's treasuring of her playmates bore similarity indeed to the adepti and their care for all things, and it was this that drew Streetward Rambler's interest.<br>Shame, then, that Yaoyao could not for the life of her comprehend the complexities of her master's reply, and thus did she lay the question aside for the time being.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "気掛かりについて…",
-                "Content": "最近はちゃんと時間通りに食べてる？寒くなってきたけど、服はちゃんと着込んでる？冒険してる時、何か危険な目に遭ったりしてない？ケガはないよね？はぁ、やっぱりヨォーヨを一緒に連れていってよ。「草行露宿」の旅だから、やっぱりあなたが心配なの。",
+                "Title": "Character Story 5",
+                "Content": "After following her master to live in Liyue Harbor, Yaoyao has packed her daily schedule to the very gills. Her mornings are for readings and lessons, afternoons are for spear training, and afterward, it is time for single-minded play!<br>Play, her master said, is not to be underestimated, and for a child like Yaoyao, learning and play are both right and proper things to do.<br>It has been during play time that she has encountered all manner of people, among them the captain of the Crux Fleet, the doctor at Bubu Pharmacy, and his little herb-gathering assistant. As such, she has been steadily gaining a larger pool of people to ask about anything she may encounter that she might not immediately understand.<br>She also loves to explore the harbor area: Granny Shan's toy stall, the establishment — that is to say, Wanmin Restaurant — run by her senior disciple's family, the dockyards... If it may be explored, she would love to explore it.<br>As such, she has seen many things that books cannot tell of, such as the sails of embarking ships rippling in the wind, or the full map of Liyue that may be found in Yujing Terrace — each one of these helps her perceive the vastness of the world around her.<br>Sometimes, her idea of play will take her alongside her master to visit the Jueyun adepti. There she has heard many an ancient tale, and there she has learned that the truth of the past is far more perilous than any tomes may tell.<br>Each day, she learns a little something more, and each day, things change all around her — nothing remains quite the same as it once was in life.<br>This is her favorite thing about Liyue Harbor.<br>Life here is like a long river, constantly moving forward at a great pace.<br>By contrast, the days she spent with her parents are like a peaceful, quiet stream. The stream is wonderful, of course, and its gentle tread and slow rhythm has given her a great many warm memories.<br>The great river is also good. She will take up its unceasing drive and work hard to become an adult who both her master and parents can be proud of.<br>And so wishing, she grows expectant, wishing to grow up.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "ヨォーヨの師匠は三眼五顕仙人だよ！師匠から、神の目は神に認められたことの証だって聞いたの。ヨォーヨは特別なことなんかしてないのにね？神さまと話して、考えを聞きたいな！",
+                "Title": "Yuegui",
+                "Content": "Streetward Rambler has acquaintances all across Liyue, and even early on, she had paid many of them a visit, saying that her newest disciple's training was not quite complete yet, and asking them to take care of the young girl should they encounter her.<br>Her original intention was simply to introduce her student and ask that they help teach Yaoyao further, that her eventual learning might increase.<br>Yaoyao's clever and caring manner, however, proved more lovable than Streetward Rambler had expected, and Cloud Retainer would take the request to heart.<br>Before either master or pupil had realized it, Cloud Retainer had already completed the creation of a wondrous machine rabbit.<br>\"Well then, Yaoyao, one purposes to give this to you. Should you encounter any danger, call upon it, and it shall answer.\"<br>Yaoyao was very taken with this cute rabbit, naming it Yuegui and taking it everywhere with her.<br>Having given this gift, Cloud Retainer would seek out the little girl's master to say, and not without pride, that:<br>\"One should inform you first that this device has another function. Should you ever be unable to find Yaoyao, you need only call out, 'Yuegui!', and her location shall be made known to you.\"<br>\"Nonetheless, one counsels you not to overuse this feature, for when the child grows older, she will desire her own privacy, and may yet take umbrage to your constant calling upon her. Now, take one's loose relationship with one's pupil Shenhe for example...\"<br>\"Oh, not to worry. I understand, Cloud Retainer.\"<br>\"And it is good that you do. In any case, Yuegui shall alert us if anyone should try to do her ill without our knowledge — any such churls shall soon need all the luck they can get.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "シェアしたいこと…",
-                "Content": "オセル？海の中にいるすごーく大きな雲来タコさんのこと？あっ！別に食べたいわけじゃないよ。ただ…もし食べるなら、絶対に焼いてから食べてねってことを…言いたかっただけ…！あっ、必ずしも焼く必要はないけど、その…や、焼いたほうが美味しいかなと思って…",
+                "Title": "Vision",
+                "Content": "\"Why did I receive a Vision?\"<br>This question troubled Yaoyao quite a bit in the days that directly followed her receiving one.<br>Did the gods want to reward her for the good deeds she had done? Or was this because she had been a good and respectful pupil?<br>Speaking of which, her senior Xiangling and Aunty Cloud Retainer's student Shenhe both had Visions as well. So, was this because the gods recognized the adepti, and so they would, as a matter of course, also extend this acknowledgment to an adeptus' students?<br>But on further consideration, none of these guesses really made much sense.<br>It was with a sigh that Yaoyao found herself sitting on the slopes behind Liyue Harbor, hugging a dog that had followed her up the incline.<br>This was hardly the first thing she had found incomprehensible since leaving her parents' side, and she had, by and large, decided that her doubts were unavoidable, and could wait till she got older, for surely they might clear up by then!<br>But since she now had a Vision, an item that represented divine acknowledgment, she could not betray such hopes.<br>As a disciple of her master, she would follow her example and protect the people. This meant that she would not only have to care for her master and senior disciple, but also extend care to her family and friends, and extend universal love to all people. Ah, she still had such a long way to go. Nothing for it, then — she'd hang on for a bit longer during spear practice tomorrow, and write one extra page into her calligraphy copybook too.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Hello, I'm Yaoyao, a lowly disciple of the adeptus, Streetward Rambler. It's a pleasure to make your acquaintance! If you encounter any difficulties outdoors... then lemme help you! Oh, by the way, I brought some Fried Radish Balls with me, help yourself! Don't eat too many, though — too much oily stuff is hard work for your body. If you're still hungry, I also brought a freshly washed radish and some vinegar, so I could make you a shredded radish salad if you want~",
                 "Tips": []
             },
             {
-                "Title": "興味のあること…",
-                "Content": "ヤマガラさんが好きだよ。七七のところに遊びにいくとき、よく道で見かけるんだ。ヨォーヨはヤマガラさんたちと挨拶をするの！ツィッ、ツィッ、ツィッ♪——わ、当たり！賢いんだね！あなたの言う通り、今のはおはようって意味だよ。",
+                "Title": "Chat: Proverbs",
+                "Content": "\"Don't put off until tomorrow what you can do today!\" C'mon, let's get a move on!",
                 "Tips": []
             },
             {
-                "Title": "香菱について…",
-                "Content": "師姐は最近…何か変な食材を探してたりしてなかったよね？この前、あの大きな雲来タコさんを生で食べたいって言ってたから、ヨォーヨ本気で心配しちゃった。もしお腹を壊したらどうするの？師姐は白先生の苦い薬を飲むのも嫌なのにね。だから師匠に頼んで、師姐を説き伏せてもらったの。また他の危ない食材に目をつけないといいけど…はぁ…",
+                "Title": "Chat: Join In the Fun",
+                "Content": "Ooh, what's happening over there? Can we take a sneaky peek, huh? Can we?",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Adepti-Seeking",
+                "Content": "Why do so many people make such a big deal out of \"seeking the adepti\"? There's adepti everywhere! Isn't there?",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Hey, can you hear the frogs croaking? Hehe, silly frogs! They're singing along to the sound of the rain! Ribbit, ribbit, ribbit~",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "Wh—Whaa! I—I'll cover your ears for you, a—and if you're scared, you can hold my hand.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "It's snowing, yay! Uh! First things first: You have to wrap up warm. Put your big fluffy coat on... uh-huh, and your woolly hat and scarf, yep— Ah-ah-ah! Don't forget your gloves. ...Good! Alright, let's go build a snowman!",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "The weather's so nice. Let's go have a walk around the harbor!",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Ooh, it's getting windy. Be careful not to get blown away.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Time to get up! Your breakfast is ready, so you'd better hurry... Uh, huh? You still wanna snooze a while? ...Well, okay — but five minutes and that's all, okay? Five minutes, and I'll be back to wake you up again. *sigh* I knew I should have sent you to bed earlier...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Now, don't forget: You don't wanna nap right away after a big lunch, but you also mustn't go racing off on an adventure. You gotta wait for your food to go down, or you'll get a tummy-ache.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Huh? You're going out again tonight? Hmm, what time do you plan on getting back? *sigh* Well, it's dark out, so be really careful...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Time for your bedtime story... Now, where did we get to last t—time... Ah, yes: \"Ever since ancient times... the mighty and illuminated adepti have protected Liyue against evil. Among them, mmngh mmph...\"",
+                "Tips": []
+            },
+            {
+                "Title": "About Yaoyao: The Liyue Docks",
+                "Content": "You know the docks in Liyue Harbor? There's always loads of people talking, shouting, laughing, it's great! Totally different from back home. It's so quiet there, you can hear the leaves falling on the grass. That's why I go to the docks whenever I'm free — you know, to see the new ships, new sights... and new toys!",
+                "Tips": []
+            },
+            {
+                "Title": "About Yaoyao: Eat Up, Wrap Up",
+                "Content": "They say \"Give them clothes to wear, and they shall show you decency; fill their stomachs with grains, and they shall fill their minds with righteousness\"... And that's why you have to eat a decent meal and dress right for the weather when you're out in the wild. ...Huh? Is that not what that saying means? Oh, okay, so... what DOES it mean?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "七七について · 友達",
-                "Content": "七七は一番の友達だよ！たまにヨォーヨのことを忘れちゃうけど、わざとじゃないって分かってるから。メモを見るように言えば、すぐに思い出してくれるから。",
+                "Title": "About Us: Polearm Training",
+                "Content": "It's not that I'm lazy, it's just the spear's too long for me, and it's so heavy that training with it is really hard work... Luckily, Master doesn't push me too hard.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Worries",
+                "Content": "Have you been eating three meals a day? Also, do you have enough warm clothing? This cold spell's only going to get colder, you know. And anyway, are you sure it's not dangerous, adventuring all the time? Any new injuries I should know about? ...Ugh, you know what — forget that, just bring me along from now on. I can't have peace of mind knowing that you're out there braving the elements all day long...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "My Master's a Mighty and Illuminated Adeptus! She once told me that getting a Vision is a sign that the gods are pleased with you, but I don't think I've done anything special... I really wish I could talk to that god and see what she thinks about it!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "七七について · 一生",
-                "Content": "実は、白先生にこっそり聞いたことがあるの。七七を治せる方法はないのって…うん…平気だよ、たとえ一生七七に一々言わなきゃいけなくても、ヨォーヨは大丈夫なの。",
+                "Title": "Something to Share",
+                "Content": "\"Osial\"? Oh, you mean that jumbo-sized octopus from the Sea of Clouds? Uh... not because I wanna eat it or anything, but... if you guys wanted to, you should definitely cook it through on the grill first... Oh, wait! I mean, you don't HAVE to grill it, but... I just think it would taste better that way...",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "I love finches! Whenever I go to play with Qiqi, I look out for them on my way there. And when I find them, I say hi! ♪ *whistle*~ ♪ ...Yep! \"Good morning!\" That's exactly what it means, well done!",
+                "Tips": []
+            },
+            {
+                "Title": "About Xiangling",
+                "Content": "Xiangling hasn't been, um... looking for strange ingredients lately, has she? She gave me a real fright last time. She said she was about to try some raw octopus from the Sea of Clouds. One of these days, she'll give herself an upset stomach — then what's she gonna do? 'Cause she definitely doesn't like taking Dr. Baizhu's medicine... Anyway, I got Master to try and talk some sense into her, too. Who knows what dangerous thing she'll be trying to eat next... *sigh*",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "白朮について…",
-                "Content": "白先生の処方薬はとってもよく効くんだ。確かにちょっと苦いけど、これがいわゆる「良薬口に苦し」ってことだよね！ヨォーヨは分かってるから！あっ、もしかして苦いのが苦手？心配しないで、蜜に漬けた甘～いナツメを持ってるから、薬を飲んだ後に一つ食べれば大丈夫だよ。",
+                "Title": "About Qiqi: Friends",
+                "Content": "Qiqi's my best friend! She forgets who I am sometimes, but I know she doesn't mean it... I just have to remind her to check her notebook, and she remembers me right away.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "甘雨について…",
-                "Content": "甘雨ねぇねはいつも仕事がとても多いの。この前なんか、疲れすぎて、芝生に突っ伏して寝てしまったって聞いたよ。はぁ…本当に心配…！そうだ…「抜き打ち検査」をしない？ねぇねがちゃんと自分の世話をしてるかどうか確認しにいこう！あっ…ちょっと待っててね、甘雨ねぇねが好きそうな花や草を少し用意してくるから…",
+                "Title": "About Qiqi: Forever",
+                "Content": "I once asked Dr. Baizhu in private if there's any way to cure her, and, um... But it doesn't matter. I'll probably have to keep reminding her who I am for my whole life, but that's okay.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "刻晴について…",
-                "Content": "刻晴ねぇねは気配りが行き届いてて、几帳面な人なの。祝日や正月には、いつも師匠のところに挨拶しにくるよ。これがいわゆる「師を尊び教義を重んずる」ってことでしょう？それとも、「教養があって礼儀にかなった人」って言ったほうがいいのかな？…とにかく、ヨォーヨも刻晴ねぇねを見習うの！",
+                "Title": "About Baizhu",
+                "Content": "Dr. Baizhu's prescriptions are pretty effective. They're bitter, that's for sure, but they always say that about medicine: \"the bitter the better\"! So I get it. Huh? Too bitter for you? Don't worry, I've got some Candied Dates here. One of these after you finish your medicine will take the taste away.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "雲菫について…",
-                "Content": "雲菫ねぇね？槍を振り回すのがとても上手なんだよ。それに、璃月劇も大人気で、時々師匠に連れられて観にいくの。雲菫ねぇねの舞台ってだけで、いっつも満席なの…うーん、でも…雲菫ねぇねが歌ってるあれは一体どういう意味なんだろう…",
+                "Title": "About Ganyu",
+                "Content": "Ganyu always has a lot of work to do. I heard that one time, she was so tired she accidentally fell asleep on the grass. *sigh* I do worry about her, you know! Hmm, maybe... we could go do a \"surprise inspection\"! You know, check in and make sure she's taking care of herself. Oh! Uh... Wait a minute, I'll go get some of her favorite plants for her to eat...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "北斗について…",
-                "Content": "北斗ねぇねの船はとっても立派だよ～！甘雨ねぇねとの、船には行かないって約束がなかったら、きっと小さな寝床を作る場所まで考えてたな。",
+                "Title": "About Keqing",
+                "Content": "Keqing's a very thoughtful person, and she always does a good job of everything. She also makes sure to pay Master a visit at every festival... She's what you call a \"bastion of piety.\" Or wait, maybe it's \"paragon of propriety\"? ...Well, anyway, I think I can learn a lot from her!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "申鶴について…",
-                "Content": "申鶴ねぇねは長い間俗世から離れてて、やっと璃月港に戻ったんだ。きっと慣れてないことも多いはずなの。ヨォーヨも甘雨ねぇねと一緒に申鶴ねぇねのお世話をしたいけど…どう言えばすんなり受け入れてくれるかな？",
+                "Title": "About Yun Jin",
+                "Content": "Now, Yun Jin's really good at spear dancing, and her Liyue opera performances are very popular. Master even takes me to go see them sometimes. You won't find an empty seat when she's on stage... but, um... does anyone understand what she's singing about?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Beidou",
+                "Content": "Beidou's ship is amazing! If I hadn't promised Ganyu that I wouldn't go on board anymore, I know exactly where I'd set up my own little bed, hee-hee.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Shenhe",
+                "Content": "Shenhe's been away from the human world for years and years, so it's no wonder that she's still adjusting to life in Liyue Harbor. I'd love to help Ganyu take care of her... But how do I ask her in a way that won't make her feel uncomfortable?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "煙緋について…",
-                "Content": "煙緋ねぇねはとっても厚い法典を持ってるの。たとえ休暇中で、師匠のところに来てる時でも、絶対持ち歩くんだよ。本当にすごいよね～！あんな重いものをずっと持っていられて、しかもあんなに難しいものを読めるんだもん…",
+                "Title": "About Yanfei",
+                "Content": "Yanfei takes that huge legal codex everywhere, even when she comes to pay Master a visit on her days off. She's incredible! I don't know how she carries that heavy thing around all the time, and I can't imagine how much hard work it must be to read it...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "閑雲について…",
-                "Content": "前に師匠に会いに行ったとき、師匠がとっても気品のあるおねえちゃんと話をしてたの。そのおねえちゃんがね、自分のことを「閑雲」だって言ってヨォーヨをからかおうとしたんだけど、ヨォーヨは一目でその人が留雲おばちゃんだって気づいたよ！だって、師匠がすっごく嬉しそうにしてたし、すっごく仲がよさそうだったもん！そんなの昔からのお友達以外、ありえないでしょう？",
+                "Title": "About Xianyun",
+                "Content": "When I went to look for Master the other day, I found her chatting with a very elegant-looking lady. She said her name was \"Xianyun,\" but her hijinks didn't fool me! I could tell it was Aunty Cloud Retainer right away! I mean, Master looked like she was really happy to see her, so how could it be a stranger? Evidently, she was an old friend!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "ヨォーヨを知る · 1",
-                "Content": "ヨォーヨの生まれ？両親は山奥に隠れ住んでて…うーん…そうだね、ヨォーヨは軽策荘の人って言うべきかな。",
+                "Title": "More About Yaoyao: I",
+                "Content": "You wanna know where I'm from? Well, my parents are hermits who live up in the mountains... Uh, I guess you could say that I'm from Qingce Village?",
                 "Tips": []
             },
             {
-                "Title": "ヨォーヨを知る · 2",
-                "Content": "うちは貴重な薬草の栽培で生計を立ててるよ。おとうもおかあも、忙しい時は家事を忘れちゃってたり、時にはご飯まで忘れてたりってことがよくあるの…はぁ、それはダメでしょう！って感じだよね。ちゃんとあの人たちの世話をしないとね。",
+                "Title": "More About Yaoyao: II",
+                "Content": "My family makes a living by growing precious medicinal herbs. My parents often get so busy that they forget about the housework, and sometimes they even forget to eat! Tsk, isn't that awful? Good thing they've got me to look after them.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "ヨォーヨを知る · 3",
-                "Content": "小さい頃から山で育ったから、草花とか木とか、動物さんたちはみんなヨォーヨのお友達だよ！あっ、そうだ！ヤマガラさんと話してみたくない？ヨォーヨ案内してあげられるよ、それに伝言もできるんだ。とっても面白いんだから。まずはお土産に、お米をちょっと用意しに行こっか！",
+                "Title": "More About Yaoyao: III",
+                "Content": "I grew up in the mountains, so the flowers, trees, plants, and animals are all my friends! Oh — would you like to chat with the finches? I can take you to them, and I can also help translate for you. Come on, it'll be fun~! But first, let's get some grains as a gift for them.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ヨォーヨを知る · 4",
-                "Content": "璃月はどこにでも仙人がいるの。ヨォーヨは何人もの仙人に会ったことがあるよ！留雲おばちゃんとか、理水おじちゃんとか…一番好きなのは留雲おばちゃん！面白い仙人のものをいっぱいくれるんだよ。それに、その使い方も丁寧に教えてくれるの。本当に色々と勉強させてもらったな！",
+                "Title": "More About Yaoyao: IV",
+                "Content": "There are adepti everywhere in Liyue. I've met loads of them! Aunty Cloud Retainer, Uncle Mountain Shaper... But Aunty Cloud Retainer's my favorite! She's given me all kinds of adepti gadgets, and taught me all about how to use them. I've learned so much from her!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "ヨォーヨを知る · 5",
-                "Content": "師匠と出会った後、ヨォーヨには仙縁があるって言われて、だから弟子入りさせてもらったんだ。実は、仙縁の意味は今でも分からないの。でも、師匠から物語を聞いたり、師姐と一緒にサボったりして、みんなのそばにいられて賑やかだし、…それに、璃月港のみんなの役にも立てるし、ヨォーヨは大満足！",
+                "Title": "More About Yaoyao: V",
+                "Content": "After I met Master, she said that the path of my fate had intersected with the adepti way, and took me on as her disciple. To be honest with you, I didn't even understand what she meant by that. But it's been so much fun, getting to hang out with everybody, listening to Master tell stories, and sneakily slacking off with Xiangling... And we also get to help the people of Liyue Harbor out a lot. I really love it!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "ヨォーヨの趣味…",
-                "Content": "…「良宵は短く、勝事は巡り逢い難し」って言葉があるでしょう！だから、何か面白いことがあるなら、見に行かなくっちゃ…もしかしたら、ヨォーヨが役に立てるようなことに出会えるかもしれない。そうでしょう？",
+                "Title": "Yaoyao's Hobbies",
+                "Content": "It is said that joy hides just beyond the horizon, and bliss is as fleeting as the setting sun! So, whenever I notice anything fun going on, I always gotta go check it out... and you never know, maybe I'll find something I can help with.",
                 "Tips": []
             },
             {
-                "Title": "ヨォーヨの悩み…",
-                "Content": "は、はぁ…槍の練習って本当につまらない…月桂とちょっとだけ遊ぼうっと。一休みしたら、すぐ練習を再開するから…",
+                "Title": "Yaoyao's Troubles",
+                "Content": "Oof, spear training is really kinda boring... Maybe I'll go play with Yuegui for a little bit, then come back and do some more training after I've had a break...",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "軽策農家料理、お食べくだ菜に水煮魚…こういう璃月本場の味って美味しい上に、賑やかな感じがするんだよね。ん？あなたも好きなの？よかった、それじゃ今度うちに食べにきてくださいな！ヨォーヨが腕を振るうよ！心配しないで、師姐の手伝いをしたことがあるから、料理においても「名師に就いている」って言えるよね！",
+                "Title": "Favorite Food",
+                "Content": "Qingce Stir Fry, Come and Get It, boiled fish... Lots of Liyue dishes are not only delicious, they also turn mealtimes into a big event. Hmm? You like them too? That's great! You'll have to come over for dinner sometime, I'll cook for you! Don't worry, I've helped Xiangling in the kitchen before, so it's safe to say that I come from good stock where food is concerned!",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "申鶴ねぇねが清心を食べすぎて、数日体が弱っちゃったことがあるの！ヨォーヨは体を大切にしてるから、清心は生では食べないよ。え？なんでそんなことを知ってるかって？留雲おばちゃんが教えてくれたんだよ！",
+                "Title": "Least Favorite Food",
+                "Content": "One time, Shenhe ate too many Qingxin in one go and she was sick for days! And that's why I've got to take care of myself and not eat raw Qingxin. Hmm? How did I know about that? Aunty Cloud Retainer told me!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "とっても美味しいよ！あなたの腕は師姐のと比べても、なんて言うか…「後ろ髪を引かれる」ね？いや、そうじゃなくて…「甲乙つけがたい」だった！てへへ、あまりにも興奮しちゃって、ヨォーヨ「言葉を選ばなかった」んだ。",
+                "Title": "Receiving a Gift: I",
+                "Content": "This is amazing! It tastes just like Xiangling's cooking. It's like they say: The apple didn't fall far from the tree, mmm... Wait, no, two peas in a pod! You two are like two peas in a pod. Hehe, I'm always mincing up my words when I get too excited.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "美味しい！今度お料理するときは、ヨォーヨにも声をかけてね。手伝うから～",
+                "Title": "Receiving a Gift: II",
+                "Content": "Sooo tasty! Next time you cook, lemme come too! I can help~",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "えっ…、あなたは普段、こんなものを食べてるの？なんだったら、ヨォーヨが料理を作ってあげようか？外で冒険するには、ちゃんと食べないといけないのに。もし疲れて、体を壊しちゃったらどうするの…",
+                "Title": "Receiving a Gift: III",
+                "Content": "...Uh, do you always eat this kind of stuff? Maybe you should let me cook for you instead! If you're not eating well and you're still going out adventuring every day, one of these days you're gonna wear yourself out...",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "今日はあなたの誕生日だね。風習に従って、こういう日には長寿麺を食べなくっちゃ。ヨォーヨ、師姐から教わったんだ。ほら、麺がまるまる一本、ぜんぜん途切れてないでしょう？それに、丸い丸い卵も入れておいたんだ、えへへ。早くきて！熱いうちに食べましょうっ。これからの一年、あなたが健康で、円満な日々を送れますように。",
+                "Title": "Birthday",
+                "Content": "This is the day of your birth, and as is tradition, this calls for a bowl of longevity noodles. I got Xiangling to teach me how to make it, and I managed to put all the noodles in the water without breaking a single one! I also put a big plump egg in there, hee-hee! Come on, let's go, you've got to eat it before it goes cold. Wishing you a happy, healthy birthday and a long and prosperous life.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "あれ？槍が軽くなった？短くなってくれるともっといいんだけどな…",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Eh? Did my spear just get lighter? ...It'd be great if it could get a little shorter, too...",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "わぁ、今のヨォーヨなら師姐の槍も持てるようになってるかも！この朗報、今すぐ師匠に伝えたいな～",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Wow! I might even be able to lift Xiangling's spear now! Yay~ Oh, I really wanna tell Master the good news!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "みんなよく「勤倹を以て身を立てる」って言うけど、それってこんな感じでしょう？え？「勤」って…勤勉ってだけの意味じゃないの？",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Hehe, people always say \"perseverance is a virtue,\" and I guess I know what they mean now! ...Hmm? \"Patience is a virtue\"? But... isn't patience the enemy of progress?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "人から気にかけてもらうのってこういう感じだったんだ。うん…ヨォーヨがこんな風に成長できて、変われたのは、全部あなたのおかげだよ！「投桃報李」って言葉があるの。安心して、今度はヨォーヨがあなたの安全を守ってあげる！",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Huh. So that's what it feels like to be fussed over... Well, any growing or changing I've done is all thanks to you! And you know what they say — \"treat other people the way you want them to treat you.\" So it's my turn to keep you safe and sound now!!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "月桂、出番だよ。",
+                "Title": "Elemental Skill: I",
+                "Content": "Yuegui, you're up!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "動かないでねっ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Stay put!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "怖くない、怖くない。",
+                "Title": "Elemental Skill: III",
+                "Content": "Don't be scared~",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "せーのっ…！",
+                "Title": "Elemental Burst: I",
+                "Content": "Ready... Go!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "いたいの飛んでけ～",
+                "Title": "Elemental Burst: II",
+                "Content": "Pain, pain, go away!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "行くよ、月桂！",
+                "Title": "Elemental Burst: III",
+                "Content": "Go get 'em, Yuegui!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "落とさないように、ちゃんと持ってるんだよ！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Pack everything up nice and carefully. Don't drop anything!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "ほら、全部まとめたよ。受け取って～",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Here you go~ I've packed it all into a bag for you.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "わぁ！これだけあれば数日は困らないね。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Wooow! These'll last us for days!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "ダメダメだ…",
+                "Title": "Low HP: I",
+                "Content": "Uh-oh...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "乗り切らなくっちゃ…",
+                "Title": "Low HP: II",
+                "Content": "Gotta keep going...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "大丈夫、ヨォーヨならいける…",
+                "Title": "Low HP: III",
+                "Content": "It's okay, I'm fine...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "ヨォーヨが守ってあげる！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Come to Yaoyao!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "命優先っ、無理しちゃいけません！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Life is a gift, don't throw it away!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "みんなを守れなくなっちゃった…",
+                "Title": "Fallen: I",
+                "Content": "I can't look after you anymore...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "師匠に…恥かかせちゃうな…",
+                "Title": "Fallen: II",
+                "Content": "Sorry, Master...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "槍が重い…頭も…",
+                "Title": "Fallen: III",
+                "Content": "Spear getting heavy...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "いたた～",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ouch!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "い、痛いよ…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "That hurt real bad...",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "ヨォーヨ、ちゃんとみんなのお世話をするよ～",
+                "Title": "Joining Party: I",
+                "Content": "I'll take good care of everyone!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "案内するから、ヨォーヨについてきてくださいな！",
+                "Title": "Joining Party: II",
+                "Content": "I'll lead the way. Follow me!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "ヨォーヨがいるから、心配しなくていいよ～",
+                "Title": "Joining Party: III",
+                "Content": "Don't fear, Yaoyao's here!",
                 "Tips": []
             }
         ]
@@ -464,8 +464,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "栗色の花蕊を持つ木犀",
-                "Desc": "ヨォーヨの衣装。両親がヨォーヨのために繕った小さな上着。師匠からもらった鈴と一緒に、軽策荘と璃月港を行き来するヨォーヨを見守っている。",
+                "Name": "Cherubic Osmanthus",
+                "Desc": "Yaoyao's outfit. A lovely, short jacket Yaoyao's parents made for her. As the little girl travels safely between Qingce Village and Liyue Harbor, this jacket, along with the adeptal bells her master gave her, always keeps her company.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -473,9 +473,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108487,
             "JD": 108130,
-            "Name": "<b>軽策家庭料理</b>",
-            "Eff": "チーム全員の攻撃力+274、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "ヨォーヨのオリジナル料理。高級飲食店のような華やかな盛り付けはなく、見た目も地味だが、一口食べれば、温かくて親しみやすい味がいつまでも記憶に残る。ごちそうさまをした後も、すぐにまた食べたくなってしまう風味だ。もしかしたら、その所以となっている「隠し味」は、ヨォーヨの「気遣い」なのかもしれない。",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' ATK by 274 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Yaoyao's specialty. It looks rather mundane as it is not displayed with the same luxurious aesthetic as dishes prepared by a fancy restaurant. However, as soon as you take a bite, the flavor immediately offers you a fragrant and intimate experience, certain to leave an ever-lasting impression. After a single taste, what's on your tongue will be on your heart for good. As for the reason, maybe the secret ingredient to this recipe is simply \"caring.\"",
             "Recipe": {
                 "100011": 3,
                 "100026": 2,
@@ -484,8 +484,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>ヨォーヨ·月桂</b>",
-            "Desc": "名刺の飾り紋。<br>「どれが月桂か、当ててみて？そう、みんな月桂なんだよ！」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"Can you guess which one here is Yuegui? That's right, all of them are!\"",
             "Pic": "UI_NameCardPic_Yaoyao_P"
         }
     }

@@ -4,447 +4,447 @@ var _AvatarFetterConfig_ = {
     "61": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "もし稲妻人に「一番信頼できる配達会社はどこか」と聞けば、みんな「狛荷屋」の名前を挙げるだろう。<br>そして、その業者の印象に残っているサービスについてさらに質問を続けたとしたら、みんな笑顔で口を揃えて、ある特別な配達員のことを話してくれるはずだ——<br>彼女は元気で可愛い女の子で、後ろには二本の尻尾が踊っている。荷物を受け取って彼女に感謝の言葉を述べれば、大事なものを受け取ったのは彼女のほうだったかと錯覚するほどの、幸せに満ちた表情でお辞儀を返してくれる。<br>もう少しだけ時間をかけて「評価欄」に五つ星の高評価をつけてあげれば…あるいは彼女にお菓子をあげれば、この妖怪の少女が感激のあまり目をキラキラさせ、嬉しさに尻尾をユラユラさせるところが見られるかもしれない。<br>おっと！しかし…同時にみんなはこう忠告するだろう——この「猫又」を見た目で判断し、甘く見ないほうが良いと。もし他の顧客の荷物に良からぬ考えを持っていたら、もしくは調子に乗って彼女の尻尾を触ろうとしたものなら…相応の代価を払うことになる。<br>そんな話を聞いてしまった人は、きっと好奇心に駆られて「狛荷屋」まで足を運ばずにいられない——<br>「こんにちは…店長、配達をお願いしたいんですが、例の猫ま…」<br>話し終えるまでもなく、店長は慣れた素振りで店の奥に向かって叫ぶ。「綺良々！ご指名だ！」<br>すると一人の少女がニコニコ微笑みながら表に出てくる。そして彼女は髪の毛を直し、服を整え、笑顔のまま話しかけてくる——<br>「いらっしゃいませ、こんにちは！狛荷屋をお選びいただきありがとうございます！」",
+                "Title": "Character Details",
+                "Content": "If you ask anyone in Inazuma which delivery company is the most reliable, the name \"Komaniya Express\" will surely be mentioned.<br>If you were to continue the line of inquiry and ask just what about their service left the deepest impression, you would see a smile creep onto their lips as they tell you of a certain special courier...<br>That adorable, vivacious young youkai with two twin twirling tails. After you thank her for delivering your package, she will bow deeply while wearing an expression of unadulterated bliss, as though she was the one receiving the gift.<br>If you're willing to spend the time to leave a 5-star rating on the feedback board or give her a few snacks, you may even see stars of joy shoot from this youkai's eyes as her tails swish back and forth.<br>Ah! But the same people who tell you this will also warn you that this nekomata isn't some weak little thing you can pick on. If you have designs on packages that don't belong to you or get carried away and try to touch her tails... Well, then you'll have to face the consequences.<br>After hearing all this, it's hard to resist going to Komaniya Express...<br>\"Excuse me, I have a package to deliver, and I was hoping the neko—\"<br>Without waiting for you to finish, the owner turns around and shouts \"Kirara! Another one for you!\" as though it were an everyday occurrence.<br>At that moment, a beaming girl will bound towards you, quickly fix her hair and adjust her clothes, and say with a smile—<br>\"Welcome, and thank you for choosing Komaniya Express!\"",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "綺良々は物心ついた頃から、稲妻の野外を流浪していた。<br>当時の彼女はまだ名前すらない子猫で、尻尾も一本しかなく、毎朝目が覚めると音が鳴るほどにお腹を空かせていた。伸びと欠伸をしてから、不平を漏らすかのように一声「ニャー」と鳴くと、不注意なヤマガラや、岸辺に集まる好奇心旺盛な魚たちを狩りに行っていた。<br>野外でたまに冒険者と出くわすと、彼女はいつも遠くに伏せて、彼らがカバンから沢山の不思議な道具を取り出すところを、羨ましそうに眺めていた。「カチャ」、温かな火がついて…「ガシャン」、奇妙な鉄の鍋が置かれる。「コトコト」、じきに美味しそうな匂いが漂ってくる…<br>綺良々はまるで不思議な魔法を見ているかのように、目をまん丸にしてその全てを眺めていた。人間社会への憧れが小さな蝶のように彼女の心に飛び込んで来たのは、恐らくその時だろう。<br>ある冬の夜、冷たい風が吹き荒れて、まだ子猫だった綺良々は寒さのあまり自分の尻尾の存在すら感じ取れなくなっていた。<br>「小さな木のほらでもいいから、早く暖かいところに避難しないと…」頭の中でそう考える。そして彼女が再び顔を上げたとき、少し先に暖かな明かりが一つ踊っているのを見つけた…<br>綺良々が人間のすみかに入るのはこれが初めてだった。周りの全てに興味津々だったが、同時に少し怖くもあった。部屋の主人は、まだ小さな猫が一匹部屋の中に入って来たことには気づいていないようだ。しかし綺良々は部屋の主に目もくれず、玄関にあった四角い箱を見つけて中に潜り込むと、そのまま眠りについた。<br>「ここで一晩だけ眠らせて、一晩だけだから…」そう思いながら、彼女の意識は夢の中へと落ちていった…<br>けれども、次に彼女が目を覚ましたとき、近くには暖かな囲炉裏と、香ばしい猫まんま、それから編み物をするおばあちゃんがいた。おばあちゃんは彼女に何か話しかけた——どうやら、綺良々に食事を勧めたみたいだ。綺良々は尻尾を低くして、警戒しながらも心惹かれるままに、猫まんまに一口かぶりついた…<br>それは彼女がこれまでに食べた中で一番美味しいものだった。自分はまだ夢の中にいるのではないかと思ってしまうほどに。<br>こうして、彼女はこの温かい家の中で何度も冬を越し、優しいおばあちゃんから幾つもの物語を聞くことになった…<br>綺良々は時々、この家にやってきた最初の夜のことを思い出しては、毎回首をかしげて自分に問いかける。<br>「おかしいなぁ…あの夜わたし、眠る前に何を考えていたんだっけ…」",
+                "Title": "Character Story 1",
+                "Content": "Kirara's earliest memories are of wandering the wilds of Inazuma.<br>Back then, she was a nameless kitten with but one tail, and woke every morning with an empty, growling stomach. After a stretch, a yawn, and a single \"meow\" as though to bellyache about her circumstances, she would begin to hunt for breakfast. The menu often included finches that had let down their guard, or overly curious young fish too near the shore.<br>Whenever she encountered adventurers out in the wilderness, she would lie down at a safe distance and watch intently as they fished out all kinds of marvelous instruments from their packs. Fwoosh! Suddenly there was a fire roaring. Bong! A strange cauldron was set over the fire. And then, with a bubbling sound, an intoxicating scent would occasionally waft over on the breeze...<br>Observing this process with wide eyes, to her it was as if she had witnessed magic. Thus a yearning for human society began to flutter about in her chest, as though a butterfly had flown into her heart.<br>During a frigid winter night with the biting winds howling, Kirara, still a small kitten, was frozen to the point of being unable to feel her tail.<br>\"Gotta find a warm place to hide. Even a hollow in a tree will do...\" She thought to herself. But when she was able to look up, she saw a cluster of warm lights flickering not too far away...<br>This was the first time Kirara entered a human home, and while she was curious about everything around her, she was also frightened. The owner of the house seemed not to notice the kitten that had found its way into her home, but Kirara paid little notice. She found a small square box near the entryway into which she snugly fit, and into it did she sit, falling asleep almost immediately.<br>\"I'll just rest the night, just one night...\" were her last thoughts before dreams took her...<br>Yet when she awoke, she found a warm fire crackled away next to her, and beside it was a fragrant bowl of nekomanma. Directly across from her was an old lady in the middle of knitting a woolen sweater. The old lady seemed to be trying to say something, as though encouraging her to eat. With her tail down and guard raised, she cautiously took a bite of that aromatic nekomanma in front of her that she was so curious about...<br>It was the most delicious thing she had ever eaten, to the point she began to doubt whether or not she was still dreaming!<br>And so, she stayed in that cozy little home for one winter after another, and heard story after story from that kind old woman...<br>On occasion, when Kirara thinks back to that first night, she'll cock her head and ask herself:<br>\"Strange... what was I thinking about before I fell asleep again...?\"",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "綺良々は人間の街が好きだ。活気のある市場や、密集する建物…初めて見るものが、そこら中にある。<br>「猫又」になったばかりの頃、彼女は妖力を使って人の姿に変化し、稲妻城の中に入って隅々を散策した。将軍様の天守閣の屋上ですら、彼女は見逃さなかった。そんなわけで、「天領奉行」は彼女が最もよく知る場所の一つだ。<br>「他人の家の屋根に登ってはいけない」とか、「鑑賞池の中の魚を食べてはいけない」といったルールは「天領奉行」から習い、「どうすれば人間社会の中で良い妖怪でいられるか」については、あの「鳴神大社」の「妖狐様」に教えてもらった。綺良々に「超すごい大妖怪」と称される八重神子は、この元気で面白い少女のことを気に入っていて、自分の経験を惜しみなく伝授した。綺良々が稲妻の街と道にとても詳しいことを知って、「狛荷屋」で仕事を探してみるよう助言したのも神子だ。<br>「人間社会に溶け込むためには、普通の人のように仕事を持つのが、最も肝心じゃ」——妖狐様はそう彼女に話した。<br>「ああ、そうじゃ」彼女はこう付け足した。「宛先が『鳴神大社八重宮司様』のものがあれば、優先するんじゃぞ。これは先ほどの話よりもさらに重要なことじゃ」",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "時々、良からぬ考えを持つ盗賊がパンパンに詰められた荷物に目をつけてくる。盗賊たちはいつも交通の要所で待ち伏せをして、そこを通る配達員を観察するのだ。<br>もし相手が手強そうだったり、複数人で行動していたりすれば、盗賊たちは諦め、一日お腹を空かせたままで我慢する。<br>綺良々のような弱そうで、その上単独行動をしている配達員を見かければ、モラの当てができたと、盗賊たちは内心さぞ大喜びすることだろう。<br>そして綺良々がその道を通る時に、盗賊たちは突如として陰から現れ、怪しげな雰囲気で彼女を取り囲んで道を塞ぐ。<br>「あれ？皆さん、何かご用ですか？」綺良々は事態を把握できないまま、歩みを止める。<br>よく見ると、尻尾が二本ついてるのは些か変わっているが、貧弱な体つきで、人相も善良そうで、見るからに強請りやすそうな少女だ。しかも彼女の背負った荷物はパンパンに詰まっているではないか——今日は、最高の強盗日和だ！<br>「ええと…皆さんも配達を依頼したいのであれば、どうぞ稲妻城の…」<br>彼女が話し終えるのを待たずに、盗賊たちが刀を抜く。比較的礼儀正しい者は、命を大切にして、荷物を残していくよう彼女に警告する。急いでいる者は一斉に襲い掛かって、無理矢理奪おうとする。<br>しかしいずれにしても、結果は同じだ。<br>翌朝、天領奉行の軒先には大きな箱が何個か置かれていることだろう。荷物を封するように貼ってある紙の「荷物の種類」欄に、たった二文字——「悪者」と添えて。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "稲妻城で暮らすようになったばかりの頃、綺良々はよく道端に伏せるように座って、行き交う人々を観察していた。<br>「わあ、人間の女の子って、みんなあんな風にお洒落するんだ…」人間社会に溶け込みたいと願う彼女は、自分の装いが周りと似たようなものであるかどうかをすごく気にしていた。<br>春、女の子たちはよく道端に咲く小さな花を摘んでは耳元や生え際にさしていた。その後は、特殊なアクセサリーが流行って…さらにまた時が経つと、今度はみんな、とあるブレスレットを追い求めた…<br>最初の頃、綺良々は何一つ逃さず、すべてを見様見真似で取り入れた。彼女自身は特に問題があるとは思っておらず、たまに一部のアクセサリーが昇り降りに邪魔で不便だと感じる程度だった。自分が野外で子猫をしていたときとは全く違っていたのだ。<br>しかしそんなある日、フォンテーヌにいる「千織」という名の古い知り合いに配達をした時、こっぴどく叱られたのだ…<br>あの時、綺良々は礼儀正しくドアをノックしてから部屋の中に入ったが、千織は彼女のことを、まるでペンキ缶に落ちた猫を見るかのような目で見つめた…<br>フォンテーヌで有名なアパレルショップを開いているこの稲妻のデザイナーは、綺良々の古くからの知り合いで、ストレートにものを言う人だった——<br>「バケモノかと思っちゃったわ。来る途中で、フライムと喧嘩でもした？全身に一体何をつけてるのよ？こんなに目立つ花…どうやって頭にくっつけたの？唯一靴のセンスだけは悪くないけど…」<br>「あの…千織お姉さんは知ってるはずだけど、そ、それはわたしの足だにゃ…」綺良々が歯切れ悪く答えた。<br>千織は呆れたように顔を手で覆うと、すぐさまハサミと生地を持って綺良々を試着室に引きずり込んだ。<br>「勘違いしないでよね！そんな格好のまま、うちから出て行くところを誰かに見られたりしたら恥ずかしいでしょ！」<br>生地を切ったり縫ったりする音がしばらく響き…そうして今、綺良々が身に纏っている衣装ができ上がったのだ。<br>それからというもの、綺良々は配達時の仕事が一つ増えた。顧客に、自分の服がどこで仕立てられたものかを答えるという仕事が。そして千織のアパレルショップも、より広く名前を知られるようになったのだった。<br>「ふん、だから言ったじゃない。私のセンスは間違いないって」綺良々が再びフォンテーヌに配達に行った時、千織は随分機嫌が良さそうだった。<br>「衣装の注文以外に、何か用？」千織がそう問いかけた。<br>「あるにはあるけど…その…」<br>「いいから言ってみなさいよ。お世辞は勘弁してよね」<br>「お客さんたちが、千織お姉さんのお店で…猫の肉球仕様の靴を作れないかって聞いてくるの」",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "綺良々にとって、荷物の一つ一つは宝物のようなものだ。彼女を色んなところへ連れていき、色んな景色を見せてくれるのだから。<br>仕事の合間に、綺良々は倉庫の「滞留荷物」置き場に来て、様々な理由で受取人に届けられなかった荷物たちを確認することがある。<br>「住所間違い」、「受取人の引越し」、「名前間違い」…<br>届けられなかった荷物は一つ一つが魚の骨みたいに、綺良々の心に突き刺さった。そして綺良々は黙々とそれらの荷物の情報を記録し、仕事と休みの時間を使って、道行く先々で受取人の情報を聞いて回った。<br>結果、「狛荷屋」の評判は日に日に上がって行った。みんな、ここのサービスは素晴らしい、真面目で責任感が強くて、届けられない荷物なんてないと褒めるようになった。<br>評判を聞いた「狛荷屋」の店長は、大急ぎで綺良々に「金等級配達員」の称号を与えた。<br>「実は、スカスカの滞留荷物置き場を見た時、盗っ人に入られたのかと思ったよ…」店長は正直にそう話した。<br>綺良々にとっては、荷物を受取人に手渡す瞬間こそが、一番幸せな時間だ。一日の配達を終えると、綺良々は高いところに登って街の景色を眺めながら、街中から聞こえる笑い声に耳を傾けるのが好きだ。<br>そういう時、彼女はいつも自分がまだ子猫だった頃、おばあちゃんの膝の上で物語を聞いていた時間を思い出す。おかしくて変化に満ちた物語と、怪奇千万の妖怪たちが、そよ風のように記憶を辿って、綺良々の心を吹き抜けた。<br>昔のように、彼女はゆっくり目を閉じる。そうして物語と夢の混じり合うままに、安心して明日の到来を待ち望むのだ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "謎の荷物",
-                "Content": "「狛荷屋」に依頼したことがある顧客の自宅に、時折謎の荷物が届けられることがある。大半は小さく精巧なもので、綺麗な装飾が施されている。<br>みんな玄関先でその荷物を丁寧に持ち上げると、何のメッセージも残されていない荷物を見つめて頭を掻きながら、「何も買い物してないはずだけど…」と首をかしげるのだ。そんな彼らは恐らく、少し前にあの尻尾が二本生えた配達員にお菓子を渡したことを忘れている。<br>荷物の中身はふつう、綺麗な小物だ。例えば、サウマラタ蓮のドライフラワーや、星螺でできた小さなアクセサリー…そして、もしその家に子どもがいれば、不思議な模様を持つ聖金虫が入っているかもしれない。<br>これらはすべて、綺良々が配達の途中で集めたものだ。どれも彼女にとっては珍しくて面白い宝物で、お返しのプレゼントに最適だと思ったものだ。残念ながら「狛荷屋」には、従業員と顧客の利益関係を明確に禁止する規則がある。だから綺良々は自分で小さな箱をたくさん作って、可愛らしい装飾を付けて、こっそりみんなの玄関先に置いておくのだ。<br>「謎の荷物」を一番多く受け取っているのは、稲妻郊外にあるあの家だ——<br>口では野外に戻って大妖怪になんかなりたくない、などと言っている綺良々だが、時間が空くとすぐにあの古い家に帰って、ついでに「プレゼント」を玄関先に置いている。もしそのとき、ちょうどおばあちゃんが庭で日向ぼっこをしていたら、綺良々は嬉しそうに元の姿に戻って、「ニャーニャー」鳴きながらおばあちゃんの膝の上に飛び乗って、身体を丸めて甘えるのだ。<br>「あら、綺良々が戻ってきたの？」おばあちゃんは笑顔でそう話しかけた。彼女はまだ、この子猫が既に立派な配達員になっていることを知らず、ただ最近は外で「遊ぶ」時間が長くなっただけだと思っている。<br>「本当に大きくなったわね、あのとき箱の中で見つけた時は、これぐらいしかなかったのよ…」おばあちゃんは優しく彼女の頭を撫でながら、ついでにキラキラした真珠を一粒、綺良々の肉球に置いた。<br>「ほら、これが物語に出てきた珊瑚真珠よ。誰かがね、玄関に置いてくれたの。それにお菓子もね」おばあちゃんは独り言を続けた。「最近目が覚めると、家の中が綺麗に片づけられていて、時々朝ごはんまで用意されているのよ。本当におかしな話よね…」<br>「まさかどこかの子猫ちゃんが妖怪に化けて、この老いぼれの面倒を見に来てくれたわけじゃないわよねぇ？」<br>話がここまで進むと、綺良々は毎回、無実のフリで伸びをして、知らんぷりを決め込んで気持ちよさそうな寝息を立てる。<br>おばあちゃんも喋り終わると淡く微笑む。そうしていつも、二人だけの穏やかな日向ぼっこの時間を過ごすのだ。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "ある真冬の夜のこと。綺良々は炭火の近くでウトウトしかけていたが、どうしても寝付けなかった。<br>木炭はとうに燃え尽き、灰だけが無気力に最後の呼吸をくすぶらせている。冷たい風が窓とドアの隙間から入り込んできて、綺良々は思わず自分の尻尾を抱えて身を縮めた。最近何だかずっと尻尾が痒くて、じっとしていてくれず、いくら毛づくろいしても落ち着くことはなかった。<br>「おかしい。おばあちゃんが出かけたのは朝だったのに、いくらなんでも遅すぎる…」彼女はか細い声で鳴いた。<br>最後の余燼もついに寿命を迎え、温もりが一切消えた。綺良々は伸びをすると、不安げに外の雪を眺めて、窓から飛び出した。<br>足元の雪は冷たくて、肉球が凍えて痛かった。綺良々は屋根の上まで登って、街のほうへと目を向ける。しかし月もない夜のことだ。辺りは真っ暗で、ひとつの光も見えなかった。<br>「あっちにはすっごく高い木があったはず…」<br>綺良々の尻尾は彼女よりも焦っているようで、木登りの途中も言うことを聞かず、何度も危うく落ちそうになってしまった。<br>この木は高すぎて、頂上まで、中々たどり着けるものではない。しかし綺良々は途中、自分がどこまで登ったかなんて考えなかった。おかしなことに、代わりに彼女の頭の中には、妖怪と人間についての物語がふと思い浮かんだ。まるで、綺良々は木登りをしているのではなく、過去の日々を追いかけているようだった。一歩でも遅れれば、全てを失ってしまうかのような…<br>「早く、もっと早く…」<br>やがて、彼女は木の頂上へと辿り着いた。周りにある全てのものは彼女の足元にあった。遠くに見える蛍火のような輝かしい光の粒が綺良々の目に飛び込んできた——それは、夜の街の光だった。<br>その瞬間、綺良々の心の奥にある何かに火がついた。まるで、幻だった物語がすべて現実となって、沢山の細い光の筋に姿を変え、遠くの街の賑わいの星の川へ流れ込むかのようだった。その物語たちは綺良々にとってすごく遠い存在だったけれど、今はもう、手を伸ばせば届く距離にあるようだ。かつてないほどに、あの光の中にいたいと強く思った。<br>「ああ！見えたにゃ！」<br>見えない力に助けられて、あの光の中にいるはずの、探し求めているあの人を、何故だか一目で見つけられた。<br>彼女が無事に地面へ降りると、雲は散り、月が出て、地面にはくっきりと二本の尻尾の影が落ちていた…<br>「本当に一晩泊まっていかなくていいんですか？雪はまだ止んだばかりですよ。帰りづらいでしょうに」家主がそう勧めた。<br>「いえいえ、うちにはまだ小さな猫が私を待っているんですよ、ふふふ…」玄関に立つ老婦は、笑いながらそう答える。<br>「だったら、わたしが送ってあげるにゃ！」ドアの外から突然少女の声が聴こえた。<br>二人同時に外へ目を向けると、そこに立っていたのは一人の少女だった。彼女は背後に二本の尻尾を踊らせて、腰には輝かしい神の目を下げていた。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "初めまして、わたしは綺良々。稲妻「狛荷屋」の配達員だよ。安心してよね、わたしに届けられない荷物なんて存在しないんだから！…えっ？しっぽ？ああ——わたし、妖怪なんだ！「猫又」って呼ばれる妖怪だよ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 荷物",
-                "Content": "うぅ…荷物の中身は一体何なんだろう？気になる…うーダメダメ、お客様のものを見ちゃいけないんだから…",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 注文書",
-                "Content": "注文書を確認させて…よし、行こっ！目的地はまだまだ先だよ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 仕事",
-                "Content": "わぁ！すっごくいい景色。へへっ、この仕事を選んで正解だったなぁ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "うぅ…！毛がびしょぬれになっちゃった。きみも雨宿りするための箱、いる？",
-                "Tips": []
-            },
-            {
-                "Title": "雷の日…",
-                "Content": "にゃあっ！ふぅ…び、びっくりしすぎて人の言葉が出て来なくなっちゃったにゃ…！",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "寒っ、しっぽが凍りそう…やっぱ、部屋の中で火にあたってたほうが気持ちいいなぁ。火鉢から距離を取っておけば、毛も焦げないよね？",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "いい陽射しだね。こんな陽射しの上、木でもあったら…ふわぁ、考えただけで眠くなっちゃう…",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "うわっ！小包が風に飛ばされちゃうにゃ！",
-                "Tips": []
-            },
-            {
-                "Title": "砂漠にいる時…",
-                "Content": "砂粒が肉球のあいだに挟まっちゃった…うーん、不思議な感触…",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよ！まだすやすや寝てるみたいだったから、先に朝ごはん食べたよ。あっ、リスとかヤマガラじゃないから安心して。まあ、あれはあれでなかなか美味しいけど…",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "ふわぁあ——もうちょっと寝てたいよぉ…しっぽ…しっぽがもう上げらんない…",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんばんは、もう出る準備はばっちしだよ！…え？もう寝る時間なの？わたしにとっては、今が一番冴えてる時間なんだけどなぁ。道を急ぐのにぴったりなんだ、視界もいいし、通行人も少ないし。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "おやすみ、いい夢見てね！でも…あなたには言うことをきかないしっぽがないんだから、毎日ぐっすりいい夢を見れてるはずだよね？",
-                "Tips": []
-            },
-            {
-                "Title": "綺良々自身について · 肉球",
-                "Content": "靴？ああっ…それはわたしの足だよ。妖力で人間の足にもできるけど、やっぱり歩く時は肉球と爪があったほうが安心だからね！あっ…触っちゃだめだからね！絶対だめ！くすぐったいもん！",
-                "Tips": []
-            },
-            {
-                "Title": "綺良々自身について · 名前",
-                "Content": "わたしの名前はね、おばあちゃんが付けてくれたんだ。しっぽが二又になる前、おばあちゃんはよくわたしの顎をくすぐったり、頭を撫でたり、目がキラキラして綺麗だって褒めてくれたんだよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "旅について…",
-                "Content": "きみは色んなところを旅してて、わたしはあちこちに荷物を届けて回ってる——何だかよく似てると思わない？どっちも一つの場所から、もう一つの場所に行くんだもん。でも、わたしは会社のモラを使って、きみは自分のモラを…えっ？ち、違う！自慢してるわけじゃないよ！",
-                "Tips": []
-            },
-            {
-                "Title": "出会いについて…",
-                "Content": "配達の仕事のおかげで、色んな人と知り合えたんだ。「狛荷屋」の常連客になってくれた人もいれば、友達になってくれた人もいる。本当に素敵なことだよね。一つひとつの荷物にはそれぞれの終着点があるけど、一人ひとりの物語はその先もまだまだ続いていくんだ。人間と妖怪が絆を築くっていうのも、そんなに難しいことじゃないみたい。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "初めて妖力を使って人間になった時の気持ち、今でも覚えてるよ。あのときわたしは、すっごくワクワクしてた——「やっと自分の目で人間の世界を見に行けるんだ」って気持ちで頭がいっぱいで…！気付いたら、これがわたしの腰のあたりについてたんだ。ん…まさか、この神様もわたしと一緒で、色んなところに行きたかったのかな？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと · 狩り",
-                "Content": "人間の作る武器も確かに悪くないけど、やっぱりたまには自分の実力を発揮したくなるよ。ヤマガラを見かけたら、その背後に忍び寄り…身を伏せたままタイミングを見計らって…「バッ！」と飛びかかりたくなるものでしょ？狩りがもたらしてくれるこの達成感は、荷物を一つ届け終わった時の達成感よりも大きいんだよ！",
-                "Tips": []
-            },
-            {
-                "Title": "シェアしたいこと · 箱",
-                "Content": "ちっちゃい頃、わたしはこの箱の中に入るのが一番好きだったんだって——おばあちゃんから聞いたの。面白い話だけど、あの頃は、「狛荷屋」のこの箱が大きくて暖かいなって思ってただけ。まさかそれが、狛荷屋で働いて、こうして数えきれないほどの箱に囲まれることになるなんてね。えへへっ、運命って本当に不思議。でも…最近はちょっと狭いなって感じるんだ…あっ！いや違う！太ったりなんかしてないよ！「とら」みたいにはならないんだから！",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること · ツリーハウス",
-                "Content": "教えてあげる！スメールには木の上に建てられた家がいっぱいあるんだよ！はぁ～、あんなところで毎日ひなたぼっこが出来たら、きっと気持ちいいんだろうな…わざわざ下まで降りて食べ物を探す必要もないんだよ！え？知ってたの？そっかぁ…それじゃ、あの家がどうやって作られたかは知ってる？前に配達があった時、爪で登ったら疲れ切っちゃったよ。木があんなに高くっちゃ…あのスメール人には爪もなかったのに、一体どうやって建材とか家具を運んだんだろう？うぅ、謎すぎる…",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること · 大きな家",
-                "Content": "この仕事のおかげで、大きな家をいーっぱい見たんだ！おばあちゃんちよりも、もっとおっきいんだよ！どこもかしこも何とかパレスとか、何とか殿とか…お部屋が数え切れないくらい多いんだ。あんなに大きな家に住んで、スース―しないのかな？わたしなら…朝にご飯を食べる場所と、昼に日向ぼっこできる場所、それから夜には小箱があれば大満足だけどな。うぅーん！「大きな箱」の中で寝るのが好きな人もいるのかなぁ？",
-                "Tips": []
-            },
-            {
-                "Title": "八重神子について…",
-                "Content": "神子様は稲妻に名を馳せる大妖怪なんだ。わたしみたいに新しく生まれた妖怪が、神子様に敬意を払うのは当然のことだよ。でも、妖狐様があんなに優しいとは思わなかったなぁ。妖狐様自らわたしに会いに来てくれた上、役に立つ知識をいっぱい教えてくれたんだよ。例えば、人間社会での礼儀とか、人と付き合う方法とか、油揚げの揚げ方とか…えっ？最後のそれは知らなくてもいいって？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "雷電将軍について…",
-                "Content": "天守閣に届けられる荷物はどれも包装がすっごく綺麗で、何重にも包まれてるんだよ。さすがは将軍様宛って言うべきか…でも、中身は一体何なんだろう？時々いい匂いがするんだよね…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "鹿野院平蔵について…",
-                "Content": "あの探偵なら、ずっと前に付き合いがあったよ。わたしが「猫又」だって知ったあの人が、家出した猫たちの行方を尋ねに来たことがあるんだ。最初は喜んで受けたんだけど、みんなに聞いてみたら「ただ外に散歩しに行きたかっただけなのにゃ」とか、「帰ったらすごく退屈なのにゃ」って言うもんだから、ちょっと可哀想になっちゃって。だから、そんな子見たことないって嘘をついたんだ。でも、あの探偵はわたしが嘘をついたの、見抜いてたみたい…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "九条裟羅について…",
-                "Content": "ずっとあの天狗様と話してみたいなぁって思ってるんだ。でも天狗様は天領奉行の大将だし、いつも威厳に満ち溢れてるでしょ。だから、未だに身を伏せて遠くから眺めることしかできてないの。わ、わたし、あの人の翼が気になるだけなんだよ。普段は不便じゃないのかなぁ？それに、落ちてくる羽はどうするの？はぁ～…もしそれを箱の中に敷き詰めたら、きっとすごく寝心地がいいんだろうなぁ？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "荒瀧一斗について…",
-                "Content": "鬼なのに、人間とあんなに仲がいいなんて…その上、自分の組織まで持ってるなんて！うーん…ほんとにすごいよね。わたしも彼に指導を仰ぎに行ったほうがいいかなあ？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "リネについて…",
-                "Content": "フォンテーヌで、ある魔術師さんに会ったことがあるよ。色んなものを消したり出したりできるの！彼が使ってるのもきっと妖力だよね？ね、きっとそうだよねっ？それってつまり…彼も妖怪ってこと？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "千織について…",
-                "Content": "千織お姉さんは私にとっても優しいんだよ。前はよく外で布の作り方や色合いを研究してるのを見かけたなぁ。でも、わたしが布を引っ掻いてそれを破いちゃうかもしれないっていっつも心配してた。すっごく綺麗な布だから、引っ掻いたりなんかしないに決まってるのにね。今、千織お姉さんはフォンテーヌで店を開いてるんだけど、時々荷物の運送を頼んでくるの。へへっ、今着てるこの服は、千織お姉さんが仕立て直してくれたやつなんだよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "綺良々を知る · 1",
-                "Content": "子猫の頃ね、おばあちゃんがい～っぱい物語を語ってくれたんだ。稲妻の妖怪や町のお祭りの話とか、他の国の美味しい食べ物の話とか…おばあちゃんの膝の上で聞いてるうちに、いつの間にか眠っちゃうんだよねぇ。未だにどれが本当に聞いた話で、どれが夢だったのか分からないよ…",
-                "Tips": []
-            },
-            {
-                "Title": "綺良々を知る · 2",
-                "Content": "この仕事は大好きだし、わたしに向いてるの。それに、働かないと人間社会にはいられなくなっちゃうって妖狐様が言ってたんだ。そんなの困るよ！だから、一つひとつの荷物を真面目に配達するんだ。わ、わたし、あの人里離れた山に戻って、大妖怪なんかしたくないもん！",
+                "Title": "Character Story 2",
+                "Content": "Kirara enjoys human cities, with their fireworks, marketplaces and scattered eaves. There is always something she's never seen before, waiting to be discovered.<br>When she first became a nekomata, she used her youkai powers to enter Inazuma City in a human form. She eagerly explored every nook and cranny in the city, and not even the roof of the Almighty Shogun's Tenshukaku was immune from her curiosity. This is the reason that the Tenryou Commission is one of the addresses she is most familiar with.<br>Though the Tenryou Commission taught her rules like \"don't climb on other people's roofs\" and \"don't eat the ornamental koi\", then she learned \"how to be a good youkai in human society\" from none other than the Lady Kitsune of the Grand Narukami Shrine. Kirara has caught the eye of \"the greatest and coolest youkai,\" as she calls her, and Yae Miko, for her part, has been willing to impart all her experience upon her lively and interesting junior. Upon learning that Kirara felt the streets and alleys of Inazuma City were priceless treasures, Miko recommended that she seek employment at Komaniya Express.<br>\"If you want to blend into human society, then you must work like an ordinary human. This is most important.\" Thus spoke the Lady Kitsune.<br>\"Ah, yes,\" the illustrious priestess appended, \"Packages addressed to Guuji Yae at the Grand Narukami Shrine must be given the utmost priority. This is even more paramount than what I just said before!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "綺良々を知る · 3",
-                "Content": "配達中、わたしのことをいいカモだって甘く見て、荷物を奪おうとする盗賊にたくさん出会ってきたよ。でも、みぃんなわたしに追い払われて逃げてった！全力なんか使ってないけどね。だって…もし他人様に怪我を負わせて、会社がその責任を負うことになっちゃったりしたら…わたし、クビになっちゃうよ！",
+                "Title": "Character Story 3",
+                "Content": "Sometimes, bandits with less than honorable intentions will covet those bulging parcels. Hiding beside the paths that the deliveries must take, they carefully eye the passing couriers.<br>If the delivery person looks tough, or is in a group, the bandits won't risk it. After all, it's just another day with an empty stomach at most.<br>But when they chance upon a courier like Kirara, appearing delicate and traveling alone, their hearts leap with joy and anticipation. They can nearly taste the Mora that has fallen neatly into their laps.<br>When Kirara passes, the bandits emerge from concealment and surround her, maliciously blocking her way forward.<br>\"Huh? Do you need something?\" Kirara stops uncertainly.<br>Upon closer inspection, this young lady has two tails. Strange, to be sure, but she looks frail and her face is kind — the perfect prey, through and through. Even better, the pack she carries is bursting with thick packages. Truly, this is a good day for a robbery!<br>\"Uhm... If you have packages you'd like to deliver, please visit our Inazuma City offi—\"<br>Most bandits don't even let her finish before brandishing their blades. The more polite sort will attempt to persuade her to put down her delivery pack willingly for her own safety. The desperate will simply swarm her, hands outstretched to plunder.<br>But whatever their methods, the result is always the same—<br>The next morning, several large boxes will have appeared on the doorstep of the Tenryou Commission. Under the \"Type of Goods Delivered\" section of the delivery slip sealing the packages, a single word will be written: \"Meanies.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "綺良々を知る · 4",
-                "Content": "新しい街に行くたびに、高いところに登って、そこの景色を見下ろすのが好きなんだ。時には街に風が立って、花びらが晶蝶のようにちらちらと舞う。時には日が沈んで、都会は灯りに満ちる。高いところから眺めたらね、そんな様子もまるで真昼の活気にあふれる木漏れ日の影みたいなんだよ。 急ぐ配達がなかったら、一日中でもゆっくり寝そべっていられるなぁ。 はぁ…いつか実家のおばあちゃんを連れていって、あの光景を見てもらいたいなぁ。",
+                "Title": "Character Story 4",
+                "Content": "When she first moved to Inazuma City, Kirara would often lie by the roadside, observing the pedestrians passing by.<br>\"Oh! So this is how human girls dress...\" Her wish to join human society made her very conscious of her own outfit, and whether or not it was similar to those around her.<br>In the springtime, girls would often pluck a flower to place behind their ear or in their hair... Soon after, a special accessory became quite popular... Then everyone began flocking to some particular style of bracelet...<br>Kirara accepted every style without question, imitating every trend as she saw it. She never thought there was anything wrong with what she was doing, just that all those accessories would occasionally restrict her movement and make it hard to climb up and down. It was so different from being a kitten out in the countryside!<br>This persisted one day, when she was delivering a package to an old customer named Chiori, and she received a serious dressing down...<br>At the time, Kirara had politely knocked on the door before gently pushing her way inside. But she couldn't have known that Chiori would glare at Kirara as though she were a cat that had fallen into a bucket of paints...<br>This Inazuman fashion designer who had opened a famous design label in Fontaine was already quite familiar with Kirara, and so she spoke directly—<br>\"Utter insanity! What did you do on the way here? Fight Specters? What kind of garbage have you covered yourself in? How did that garish flower get stuck in your hair? It's assaulting my eyeballs. Really, the only thing on your entire body with a speck of taste is those shoes...\"<br>\"Um, Chiori, y—you know th—those are just m—my feet...\" Kirara managed to stammer nervously.<br>Chiori buried her face in her hands, and immediately picked up her scissors and some cloth before pulling Kirara into a changing room.<br>\"Now don't you misunderstand! It's just that I'd be embarrassed to let anyone see you walking out of my shop looking like THAT!\"<br>The dressing down became a dressing up, and after the sound of snapping scissors and swift needlework faded to silence, Kirara had the outfit she now wears today.<br>From then on, she had a new task when delivering packages: answering client's questions about just where she got that delightful outfit. Thus did the reputation of Chiori's shop spread far and wide.<br>\"Hmph. I told you my judgment was immaculate.\" On this delivery run to Fontaine, Kirara found her friend in seemingly much better spirits.<br>\"Other than the clothing orders, is there anything else?\" Inquired Chiori.<br>\"Yes, there is, it's just that...\"<br>\"Come on, out with it, stop beating around the bush!\"<br>\"The customers are asking... if you, that is, your shop... Can you release a shoe design that looks like a cat's paw pads?\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "綺良々を知る · 5",
-                "Content": "生活は楽しむことが大事だよ！わたしだったら…長い旅の最後の数日、それか仕事を終えた晩には、一番賑やかな飲食店に行って美味しい料理を食べに行くんだ。それから、一番心地いい屋根に丸まって風にあたりながら、すやすやと眠りに落ちる…世の中には、ゆっくり味わうべきな楽しいことがとっても沢山あるから、楽しまないと損だよ！そう考えたら、わたしがいつも魚の身をきれいさっぱり食べちゃうのも、納得でしょ？",
+                "Title": "Character Story 5",
+                "Content": "To Kirara, every delivery is a priceless treasure. Each package takes her to different places, and allows her to see all kinds of scenery.<br>After work, Kirara would go to the \"Undelivered Packages\" section of the warehouse, and see all the myriad reasons that packages couldn't be delivered to their recipients.<br>\"Filled in wrong address,\" \"recipient moved,\" \"wrong name\"...<br>Each stranded package was like a fish bone lodged in her throat, choking her slowly. Thus, she began to quietly record the details of each package, and used her routes during work and spare time to discover the whereabouts of each recipient.<br>This resulted in the reputation of Komaniya Express increasing by the day, as customers rushed to praise the reliability and quality of their service: No package was undeliverable.<br>When the owner of Komaniya Express heard of this, they spent all night designing a new title to issue to Kirara: Gold Level Courier.<br>\"Actually, when I saw that the 'Undelivered Packages' section was empty, I thought we'd been robbed...\" confided the owner.<br>For Kirara, her greatest happiness is the moment she delivers a package into the hands of the recipient. After a long day making deliveries, she likes to climb to a high place, taking in the sights of the city while listening to the sounds of mirth drifting upward from the markets.<br>This is when she recalls her days as a kitten, listening to stories on the lap of that old lady. The twists and turns and sudden reveals, the fantastic beasts and monsters, all gently follow Kirara's memories like the cool evening breeze, blowing gently into her heart.<br>And just like the old days, she gently closes her eyes as the stories intermingle with her dreams, welcoming the arrival of tomorrow with contentment.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "綺良々の趣味…",
-                "Content": "色んなところに行って荷物を配達するのが好きなんだ。届け先が行ったことのない場所だと、ワクワクして眠れなくて、すぐにでも出発したいって思っちゃう。ちっちゃい頃は林とか低木ばっかりに囲まれてたから、そういう景色はもう見飽きちゃった。でも、外には見たことないものが数え切れないほどあるの。どんなところも新鮮さに満ちてるんだ！",
+                "Title": "Mystery Packages",
+                "Content": "Some clients of Komaniya Express may be surprised to discover a mysterious package at their door. Most of these packages are small and exquisite, and beautifully decorated.<br>Cupping the parcel in their hands and shaking their heads, they might think it strange, as they haven't bought anything recently, nor is there any writing on the package. But they may have already forgotten that in the not-too-distant past, they gave some snacks to that courier with two tails.<br>Each package usually contains a lovely little gift, such as a dried flower of the Nilotpala Lotus, a Starconch ornament, or if the household has young children, a Scarab with peculiar patterns on its shell!<br>These are all items that Kirara has collected while out on her deliveries. To her, each is a novel and fascinating treasure, and perfect as thank-you gifts. Unfortunately, the rules of Komaniya Express forbid any transactions between employees and clients. Thus, Kirara must make each small box herself, adding cute decorations, and quietly placing them on the recipients' doorsteps.<br>However, the beneficiary of by far the most \"mystery packages\" is a small home in the Inazuman countryside...<br>Though Kirara is quick to say she never wants to go back being some \"great youkai\" roaming the mountains and valleys, whenever she has time, she will always run back to that old house from that frigid winter's night. Leaving a present at the door, if she happens to find the old woman sunning herself in the yard, she'll immediately return to being a cat. \"Meow, meow,\" she'll call, jumping up onto the woman's knees, curling up into a ball and pouting for attention.<br>\"Ah! Back, are we, Kirara?\" The old woman smiles and laughs. She doesn't know that this little cat is already a renowned courier. All she knows is that she often goes out to \"play\" for ever longer periods.<br>\"You really are growing up so fast. I remember when I found you in the box, you were such a tiny little thing...\" Scratching Kirara's head, the old woman fishes out a round, shimmering pearl and places it on her paw pads.<br>\"See? This is that Sango Pearl from the story. Now, I don't know who it's from, but there it was on the doorstep, along with some snacks, too.\" The old woman also quietly observes to herself: \"When I wake up, the house is so clean and orderly, and breakfast is already prepared. How very odd...\"<br>\"Why, you haven't grown into a youkai who takes care of me in my old age, have you, little cat?\"<br>Whenever Kirara hears this, she stretches innocently, letting out a contented yawn as she pretends to have no idea what the old woman is saying.<br>After speaking, the old woman falls silent and just smiles warmly. The two of them then continue to enjoy a leisurely afternoon bathed in sunshine.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "One night in the depths of midwinter, Kirara was lying down by the coals, taking a nap. But try as she might, she simply couldn't sleep well.<br>The charcoal had long burned out, and even the smoldering embers had gasped their final breath as the chill wind rattled in through cracks in window frames and seeped under the doors. Kirara involuntarily curled up tightly, hugging her tail close. Lately, her tail was always itchy and restless, and no matter how much she licked it, it was never enough to calm it.<br>\"Strange, Granny left this morning, she's been gone way too long...\" she quietly mewed to herself.<br>The final lingering ember became darkened ash, and even the residual warmth it had provided was snuffed out. Kirara stretched out and looked out uneasily at the snowflakes falling outside the house, and then quietly leaped out the window.<br>The snowflakes under her feet were chilly, and her paw pads soon ached from the cold. Climbing onto the roof, she gazed out towards the city. But the moon was totally obscured this night, and the surroundings were pitch black without even a speck of light.<br>\"I remember there was a really, really tall tree nearby...\"<br>Kirara's tail seemed even more anxious than she was. As she climbed, it repeatedly refused to obey her mental commands and nearly caused her to fall.<br>The tree stretched ever upward, so tall it seemed without end. Kirara did not think about just how high she had climbed. Instead, stories of youkai and humans raced across her mind. It seemed as if she wasn't climbing a tree but pursuing days gone by, and if she was but a step too slow, all might slip away forever...<br>\"Faster, just a bit faster...\"<br>Finally, she reached the crown of the tree, and all the world lay spread beneath her. In the distance, a dazzling light suddenly lit the blackness before her eyes like a firefly — the light from the city at night.<br>In that moment, it was as if something dormant in Kirara's heart was ignited, and all the fantastical stories of the past had finally become reality, a thousand rays of shimmering light streaming into that galaxy of fireworks. The stories that had once seemed so far away were now so close she could almost reach out and touch them, and she now yearned as never before to bask in that glow.<br>\"Ah! I see her!\"<br>Somehow, an unseen power helped Kirara pick out the one person she desired to see amongst the dazzling stream of lights.<br>When she safely alighted back on the ground, the clouds parted and the moonlight cast her shadow upon the snow, a shadow that now boasted two tails...<br>\"Are you sure you don't want to stay the night? The snow has only just stopped, and getting back won't be easy,\" urged the landlord.<br>\"No, no, I couldn't! I have a little cat at home, waiting for my return, haha...\" laughed the old woman as she stood before the entryway.<br>\"If that's the case, I'll take you back!\" A young female voice suddenly rang out from outside.<br>The landlord and old woman peered outside, and there they saw a youthful lady with two restless tails, and a shining Vision dangling from her waist.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "I'm Kirara, a courier for Inazuma's Komaniya Express. Rest assured, there's no destination I can't deliver to! Huh? My tails? Oh, I have 'em because I'm a youkai — a nekomata, to be specific.",
                 "Tips": []
             },
             {
-                "Title": "綺良々の悩み…",
-                "Content": "人間の生活は豊かで多様だけど、決まりごとが多すぎるよ。「屋根の上で寝ちゃだめ」とか、「鑑賞池の魚は獲っちゃだめ」とか、「爪を勝手に研いじゃだめ」とか…でも、元の姿に戻れば、そんなことで注意してくる人はいないよ…まあ、デメリットもあるけど。「猫又」の身分が目立っちゃうんだよね。飲食店に入って美味しいものを食べに行くにも不便だし…",
+                "Title": "Chat: Packages",
+                "Content": "I wonder what's inside this package... No no no, no peeking at my customer's stuff...",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "猫だった頃は、おばあちゃんの作ってくれたご飯が一番好きだったなぁ。大盛りを一気に食べられるんだ！今なら…うん、やっぱり「刺身の盛り合わせ」かな！柔らかくて美味しい魚肉がそのまま目の前に出てくるんだもん。自分で骨やうろこを取る必要もないんだよ！でも、わたしが魚の頭をかじる時、店主はいつも不思議そうにわたしを見つめるの…",
+                "Title": "Chat: Orders",
+                "Content": "Let me see... Okay, let's get going. The next location on my list is really far away.",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "前に一度、海辺で魚を獲ってたとき、後ろに気をやってなくて…カニにしっぽを挟まれちゃった。ほんっとに痛かったよ！切れるかと思った。カニって肉も少ないし、殻も硬いし、爪を使っても開けられないし。いったいどこが美味しいの？そうそう、わたし、熱いのも苦手なんだけどね、「カニのバター添え」なんて料理があるって聞いた時は本当に信じられなかったよ…！あの熱くて硬そうな料理を、一体どうやって食べるわけ？",
+                "Title": "Chat: Work",
+                "Content": "Whoa, the scenery here is wonderful. Hehe, I've landed the perfect job.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "わぁ…初めて食べる味！めちゃくちゃ美味しいよ！き、きみ、まさか料理を司る大妖怪だったりしないよね？",
+                "Title": "When It Rains",
+                "Content": "Agh...! Now my fur's all wet. Do you want a box to hide in too?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "ん～美味しい！まだあるの？旅の途中で食べたいから、ちょっと持って行ってもいいかな！",
+                "Title": "When Thunder Strikes",
+                "Content": "Meeoww! Phew... I almost forgot how to speak like a human...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "外で彷徨ってた日々を思い出すよ…",
+                "Title": "When It Snows",
+                "Content": "It's so cold, my tails are turning into ice pops... I should've stayed inside near the fireplace. My fur won't get singed as long as I don't get too close to it, right?",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "お誕生日おめでとう！人間だろうと妖怪だろうと、この世に生まれたことはめでたいことなんだよ！もしよかったら、後でわたしがちっちゃい頃に住んでた場所を見に行かない？賑やかで面白い場所ってわけじゃないけど、あそこに行くといつも心が落ち着くんだ。一番お気に入りの箱もあげるよ。寝心地が最高だから！",
+                "Title": "When the Sun Is Out",
+                "Content": "The sunlight feels really cozy. Napping in a tree would be nice... Ohh, just the thought of it is making me sleepy.",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "おお～っ！妖力が強くなったみたい！",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Oh no! The smaller parcels are gonna get blown away!",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "Sand's getting wedged into my paw pads... Feels kinda weird...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning! I saw that you hadn't woken up yet, so I went out and got you some food. Oh, don't worry, there aren't any squirrels or finches in it. Even though they're delicious too...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "*yawn* Let me sleep a little longer... I can't even lift my tails right now...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening, I'm all ready to head out. Huh? What do you mean it's time for bed? Nighttime's when I'm the most alive! I can travel faster and see better, and there are fewer people on the road, too.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Good night, sweet dreams! That said, without two tails to bother you at night, I'm sure you have sweet dreams all the time.",
+                "Tips": []
+            },
+            {
+                "Title": "About Kirara: Paw Pads",
+                "Content": "My boots? Oh, they're my paws, actually. I can use my youkai powers to turn them into human feet, but I feel way more at ease walking with my claws and paw pads. Um, don't touch them, please! They're ticklish!",
+                "Tips": []
+            },
+            {
+                "Title": "About Kirara: Name",
+                "Content": "Granny named me Kirara. Back when I still had only one tail, Granny would give me head pats and chin scratches and tell me how bright and pretty my eyes were.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Journey",
+                "Content": "You travel far and wide, and I deliver packages all across the world. That makes us similar, don't you think? But although we both travel from one place to the next, my travel expenses are covered, while you have to pay for everything out of pocket... Huh? N—No! I didn't mean to brag!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Encounters",
+                "Content": "I've met all sorts of people through delivery work. Some have become regulars of Komaniya Express, while others have become my friends... and I feel so lucky for that. Each delivery ends with the package reaching its destination, but our bonds with each other live on. If you ask me, friendships between youkai and humans aren't all that difficult to form.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "I still remember the first time I tried shape-shifting into human form using my youkai powers, thrilled at the thought of finally being able to experience the human world for myself. And before I knew it, my Vision had appeared at my waist. Hmm... Did this god have a profound desire to travel to all sorts of places, too?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share: Hunting",
+                "Content": "Weapons forged by humans aren't bad at all, but I'd rather rely on my feline instincts sometimes. I mean, when there's a little finch right before your eyes, don't you just want to creep up from behind, crouch really low on the ground, wait for the right moment... then pounce right on it? Not even successful package deliveries can compare with the satisfaction I get from hunting down prey!",
+                "Tips": []
+            },
+            {
+                "Title": "Something to Share: Box",
+                "Content": "Granny told me that this was my favorite box to sleep in when I was little. Hehe, it's kinda funny — back then, all I knew about Komaniya Express was that their boxes were big and comfy, and if you'd told me that one day, I'd make a living out of giving all their boxes away to other people, I'd have never believed you. Hehe, although it is definitely more of a squeeze trying to fit inside their boxes these days... What? What do you mean, all the stuff in there already...? Ugh, no, I mean their empty boxes! I'd never open a customer's parcel!",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things: Tree Houses",
+                "Content": "Did you know that some houses in Sumeru are built atop trees? Oh, it'd be so nice to bathe in sunlight all day without having to climb down for food. Huh? You already knew? Okay then... do you also happen to know how they're built? I have claws and all, and even so, I felt really exhausted climbing up one of those tall trees to deliver a package. How were the building materials and furniture delivered up there when the people of Sumeru didn't even have claws to begin with... I don't get it...",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things: Big Houses",
+                "Content": "I got to see lots of big houses while delivering packages, ones that were even bigger than Granny's house! Palace this, temple that... And there were countless smaller rooms in each of them. Wouldn't living in such a huge place make you feel a little empty inside, though? Having a place to eat in the morning, a place to sunbathe at noon, and a little box to rest in at night is more than enough for me. Huh. Does that mean big houses are just larger boxes for humans?",
+                "Tips": []
+            },
+            {
+                "Title": "About Yae Miko",
+                "Content": "Lady Miko is a widely renowned kitsune youkai in Inazuma, so it's natural for young youkai like myself to approach her with reverence. But contrary to my expectations, she was surprisingly amiable. She even came to visit me in person and taught me lots of useful stuff about how to survive in human society! Things like proper human etiquette, ways to approach people, and different fried tofu recipes... Huh? That last one was just for her?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About the Raiden Shogun",
+                "Content": "Parcels sent to Tenshukaku are all packaged intricately with multiple layers of wrapping. Maybe that's what they call a package fit for the Almighty Shogun. Some of them smell really good... I wonder what's inside.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Shikanoin Heizou",
+                "Content": "I crossed paths with that detective a long while back. Once he learned that I was a nekomata, he started asking me to investigate the whereabouts of missing cats. I was happy to help at first, but then I'd hear the cats say things like \"I just want to see the outside world!\" or \"I get so bored when I'm at home,\" I felt bad for them. So I lied, telling him that I hadn't seen any cat at all. But it seemed like he could see right through me...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Kujou Sara",
+                "Content": "I've always wanted to have a chat with the Lady Tengu. Maybe it's because she's the general of the Tenryou Commission, but I find her quite intimidating, so I've only ever watched her from afar. I—I'm just curious about her wings, you know? Are they ever an inconvenience? How does she deal with shedding feathers? Mm... Speaking of the feathers, I think lining my box with them would be super comfy.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Arataki Itto",
+                "Content": "He's an oni, but he gets along with humans perfectly — he even has his own gang! Oh, I'm so jealous. Maybe I should go ask him for some advice.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lyney",
+                "Content": "So I met this magician in Fontaine who could make anything disappear, then make it reappear out of thin air! He must've used some kind of youkai power to make that happen, right? Hmm... Is he a youkai too, then?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Chiori",
+                "Content": "She's really nice to me. I often ran into her in the past when she was out researching ways to make fabrics and develop color palettes. She was always worried that I'd leave claw marks all over her beautiful textiles, but come on, why would I do that to her? She's running a store in Fontaine now and sometimes asks me to deliver stuff to her. Hehe, she even helped me tailor the clothes I'm wearing now.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Kirara: I",
+                "Content": "Granny told me many stories when I was a little kitten. About the youkai of Inazuma, the festivals held in the city, the delicacies of other nations... I would curl up on her lap and listen until I fell asleep. Even now, I still can't tell which parts of the stories were real, and which were a part of my dreams...",
+                "Tips": []
+            },
+            {
+                "Title": "More About Kirara: II",
+                "Content": "Being a courier is the perfect job for me. The Lady Kitsune told me that those who don't work can't fit into human society, and I'm not having any of that! That's why I've decided to take every delivery seriously. I—I'm not going back to the boonies, even if it means I get to be a Great Youkai or whatever!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Kirara: III",
+                "Content": "Maybe it's because I look like an easy target, but I often run into bandits when I'm on the road — but I always manage to chase them off! I don't go all out, though, because if the company was held liable for the injuries I caused... Well, I'd get canned!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Kirara: IV",
+                "Content": "Whenever I set foot in a new city, I always climb somewhere high up and gaze down at the scenery. Sometimes a breeze will pick up and the petals will float like Crystalflies from one end of the street to the other. And when the sun begins to set, I'll find a nice spot to watch the city lights come on. From high up above, they look like flickering specks of sunlight dancing beneath the forest shade at noon. I could stay up there all day if I wasn't in a hurry to deliver my packages... *sigh* I wish I could take Granny with me and show her all these things.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Kirara: V",
+                "Content": "It's really important to enjoy your life! In the last few days of a long-distance trip, or on a night when all my work’s done, I'll always have a hearty meal at the busiest restaurant, then look for the most comfortable rooftop and feel the breeze on my face until I fall sound asleep... There are so many little joys in the world that deserve to be savored, and it'd be such a great loss if I didn't relish every one of them. Which is why I always pick the bones clean when I'm eating fish!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Kirara's Hobbies",
+                "Content": "I like delivering packages across the world. Whenever I see an address I've never been to before, I get so excited that I can't sleep. I mean, I just wish that I could be there right this instant. I grew up surrounded by forests and shrubs, and it gets boring pretty quickly. But things are different out here. There are so many things I've never seen before, and it feels like there's something new waiting for me around every corner!",
+                "Tips": []
+            },
+            {
+                "Title": "Kirara's Troubles",
+                "Content": "The life of a human may be full of surprises, but there are so many rules too. Humans can't sleep on a roof, catch fish from a pond, or find a nice place to scratch and sharpen their claws... But as soon as I revert to my original form, no one bats an eye over any of these things. The trouble is that my nekomata form attracts a lot of attention, so I can't just walk into a restaurant and order food the way a human would...",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "When I was still a cat, I loved everything Granny made for me — I could gobble up an entire bowl in one go! As for now... Sashimi Platters are my go-to staple! With tender and fresh fish directly served on a plate, I don't even have to go through the hassle of removing the bones and scales! But the restaurant staff always gives me this strange look whenever I start working my way through the fish heads...",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Once, I was catching fish by the ocean when a crab caught me off guard and pinched my tails from behind. It hurt so bad, I thought they were gonna get snipped off! Ugh, why do people like eating crab anyway? They have so little meat, and their shells are so unbelievably thick — I can't even open them with my claws. Oh, and I can't stand anything hot either. I could hardly believe it when I learned there's a dish called \"Butter Crab.\" How do humans manage to eat something so hard AND hot?",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Whoa, this is amazing! I've never tasted anything like this before! You... you wouldn't happen to be the great youkai of cooking or something, would you?",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Mm-hm, delicious! Is there more? I wanna take some with me on the road!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Um, this... reminds me of life in the wilderness...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Happy birthday! It doesn't matter if you're a human or a youkai, coming into this world is always worth celebrating! If you want, I can take you to the place I grew up in. It's not bustling with people, and it's not all that interesting, but it always makes me feel relaxed. Oh, and I'll let you sleep inside my favorite box, too! Having a nap inside it always feels great!",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Ooh! I can feel my youkai powers growing!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "あれ？しっぽもちょっと伸びたかな？",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Huh? Are my tails getting longer too?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "体がさらに軽くなった！一気に荷物を十個くらい届けられそうだよ！",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "My body feels lighter! I feel like I could deliver ten different packages in one go!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "わぁ、今のわたしの妖力なら、もしかしたらあの妖狐様だって…はははっ…やっぱやめとこ、何かを比べたりなんてしたくないし。お客様の荷物を一つひとつ守ることができたら、わたしは満足だもんね。もちろん…いつもそばにいてくれるきみのこともねっ。そうだ、ねえねえ、しっぽを触ってみない？本当に何だか伸びた気がするんだよ！",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Whoa... With this much power, I think even that kitsune youkai might need to watch out... Hehe, just kidding! It's not a competition, after all. I'm just happy as long as I get to keep every customer's package safe. And you too, for always staying by my side. Oh, by the way, wanna try touching my tails? I'm pretty sure they've gotten longer!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "よいしょっ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Phew!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "引っ掻くぞ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Scratch that!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "ちょっと失礼～！",
+                "Title": "Elemental Skill: III",
+                "Content": "Coming through~",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "お荷物です～",
+                "Title": "Elemental Burst: I",
+                "Content": "Express delivery~!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "高評価、よろしくお願いしますっ！",
+                "Title": "Elemental Burst: II",
+                "Content": "Service with a smile!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "どうぞお受け取りください！にゃ～ん♩",
+                "Title": "Elemental Burst: III",
+                "Content": "Sign here please~ Meow!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "わぁ～見たことないものがいっぱい！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Wow! I've never seen half the stuff in here before!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "誰かが落とした荷物なの？",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Did someone drop their package?",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "この箱の中、入れるかな？",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Maybe I could curl up inside this box...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "荷物を守らなきゃ…",
+                "Title": "Low HP: I",
+                "Content": "Gotta watch the packages...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "他に道があるはず…",
+                "Title": "Low HP: II",
+                "Content": "Gotta find another route...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "にゃ…",
+                "Title": "Low HP: III",
+                "Content": "Meow...",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "早く箱に隠れて！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Come hide in my box!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "わたしが手伝ったげる！",
+                "Title": "Ally at Low HP: II",
+                "Content": "I'll lend you a hand!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "荷物…届けられなくなっちゃった…",
+                "Title": "Fallen: I",
+                "Content": "Customers... are still waiting...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "箱の中に…帰りたい…",
+                "Title": "Fallen: II",
+                "Content": "I'll be... in my box...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "クビに…なっちゃう…",
+                "Title": "Fallen: III",
+                "Content": "I'm gonna get fired...",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "いたっ！",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ow!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "しっぽが！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "My tails!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "荷物のほうが大事！",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Hey! Watch the packages!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "お荷物の配送ですか？",
+                "Title": "Joining Party: I",
+                "Content": "Anything you need delivered?",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "「狛荷屋」をお選びいただき、ありがとうございます！",
+                "Title": "Joining Party: II",
+                "Content": "Thank you for choosing Komaniya Express!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "経費旅行？わたし、行きますっ！",
+                "Title": "Joining Party: III",
+                "Content": "All-expenses-paid travel? Count me in!",
                 "Tips": []
             }
         ]
@@ -456,8 +456,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "百花戯れ",
-                "Desc": "綺良々の衣装。「美しい花を心地よく纏う」——この信念に基づいて、有名デザイナーの千織さんが綺良々のために仕立ててくれた。",
+                "Name": "Whirling Bloom",
+                "Desc": "Kirara's outfit. The famous designer Chiori followed the principle of \"comfortably wearing a beautiful flower upon one's body\" when creating this outfit for Kirara.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -465,9 +465,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108511,
             "JD": 108320,
-            "Name": "<b>元気お弁当</b>",
-            "Eff": "選択したキャラのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。",
-            "Desc": "綺良々のオリジナル料理。少女たちが好むお弁当の特徴を参考にして、綺良々が色々と頑張って作った人間の美食。栄養バランスを考え抜いた具材選び、そして可愛らしい猫のデザインをあしらっている。まるで、気持ちをたっぷり詰め込んだ配達物のよう…毎日受け取っても飽きないこと間違いなし！",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Kirara's specialty. A human-friendly bento box Kirara put in a great deal of effort to prepare. By observing the preferences of human girls, she came up with this combination of well-balanced side dishes and adorable cat-shaped rice balls. It's just like a carefully wrapped package... You could receive one every day and never get tired of it!",
             "Recipe": {
                 "100084": 4,
                 "100061": 2,
@@ -476,8 +476,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>綺良々·猫箱</b>",
-            "Desc": "名刺の飾り紋。<br>「受取人の満足した笑顔こそが、綺良々にとっての一番の報酬。」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"To Kirara, the smiles on her customers' faces are the best rewards possible.\"",
             "Pic": "UI_NameCardPic_Kirara_P"
         }
     }

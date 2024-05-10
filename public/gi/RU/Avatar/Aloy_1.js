@@ -41,14 +41,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Скоростная стрельба",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх выстрелов из лука.<br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается холодом. Полностью заряженная холодом стрела наносит <color style='color:#99FFFF;'>Крио урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
+                        "Name": "Normal Attack: Rapid Fire",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "21.12%+23.76%",
                                     "22.56%+25.38%",
@@ -68,7 +68,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "43.12%",
                                     "46.06%",
@@ -88,7 +88,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "52.8%",
                                     "56.4%",
@@ -108,7 +108,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "65.648%",
                                     "70.124%",
@@ -128,7 +128,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -148,7 +148,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Заряженный выстрел",
+                                "Desc": "Fully-Charged Aimed Shot",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -168,7 +168,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -188,7 +188,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -210,14 +210,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ледяная пустошь",
-                        "Desc": "Элой бросает в цель Морозильную бомбу, которая взрывается при столкновении и наносит <color style='color:#99FFFF;'>Крио урон</color>. После взрыва Морозильная бомба делится на множество Ледяных бомбочек, которые взрываются при контакте с противником или после небольшой задержки и наносят <color style='color:#99FFFF;'>Крио урон</color>.<br>Когда Морозильная бомба или Ледяная бомбочка поражают противника, его сила атаки понижается и Элой получает один уровень Спирали.<br>Элой может получить до 1 уровня Спирали каждые 0,1 сек.<br><br><color style='color:#FFD780;'>Спирали</color><br> ·  Каждый уровень Спирали повышает урон обычной атаки Элой.<br> ·  Когда Элой набирает 4 уровня Спирали, все уровни Спирали сбрасываются, а она входит в состояние Стремительного льда, которое повышает урон её обычной атаки и конвертирует его в <color style='color:#99FFFF;'>Крио урон</color>.<br><br>Находясь в состоянии Стремительного льда, Элой не может накапливать уровни Спирали.<br>Эффекты Спирали сбросятся через 30 сек. после того, как Элой покинет бой.<br><br><i>Разве это холодно? Значит, вы никогда не были в Зарубке.</i>",
+                        "Name": "Frozen Wilds",
+                        "Desc": "Aloy throws a Freeze Bomb in the targeted direction that explodes on impact, dealing <color style='color:#99FFFF;'>Cryo DMG</color>. After it explodes, the Freeze Bomb will split up into many Chillwater Bomblets that explode on contact with opponents or after a short delay, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When a Freeze Bomb or Chillwater Bomblet hits an opponent, the opponent's ATK is decreased and Aloy receives 1 Coil stack.<br>Aloy can gain up to 1 Coil stack every 0.1s.<br><br><color style='color:#FFD780;'>Coil</color><br> · Each stack increases Aloy's Normal Attack DMG.<br> · When Aloy has 4 Coil stacks, all stacks of Coil are cleared. She then enters the Rushing Ice state, which further increases the DMG dealt by her Normal Attacks and converts her Normal Attack DMG to <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br>While in the Rushing Ice state, Aloy cannot obtain new Coil stacks.<br>Coil effects will be cleared 30s after Aloy leaves combat.<br><br><i>You think that's cold? Guess you've never been to The Cut.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Aloy_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон Морозильной бомбы",
+                                "Desc": "Freeze Bomb DMG",
                                 "ParamLevelList": [
                                     "177.6%",
                                     "190.92%",
@@ -237,7 +237,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Ледяной бомбочки",
+                                "Desc": "Chillwater Bomblet DMG",
                                 "ParamLevelList": [
                                     "40.0%",
                                     "43.0%",
@@ -257,7 +257,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Понижение силы атаки",
+                                "Desc": "ATK Decrease",
                                 "ParamLevelList": [
                                     "12.0%",
                                     "12.0%",
@@ -277,27 +277,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность понижения силы атаки",
+                                "Desc": "ATK Decrease Duration",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Бонус обычной атаки от Спирали",
+                                "Desc": "Coil Normal Attack DMG Bonus",
                                 "ParamLevelList": [
                                     "5.845%/11.69%/17.535%",
                                     "6.195%/12.39%/18.585%",
@@ -317,7 +317,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Бонус обычной атаки от Стремительного льда",
+                                "Desc": "Rushing Ice Normal Attack DMG Bonus",
                                 "ParamLevelList": [
                                     "29.225%",
                                     "30.975%",
@@ -337,56 +337,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность Стремительного льда",
+                                "Desc": "Rushing Ice Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек.",
-                                    "20.0 сек."
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Пророчества рассвета",
-                        "Desc": "Элой бросает в цель Топливный элемент, наполненный элементом Крио, затем детонирует его стрелой, нанося <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><i>Означал ли «Новый рассвет» надежду или вымирание - больше не имеет значения. Элой уже спасла свой мир, а у этого мира есть свои герои.</i>",
+                        "Name": "Prophecies of Dawn",
+                        "Desc": "Aloy throws a Power Cell filled with Cryo in the targeted direction, then detonates it with an arrow, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>Whether \"Zero Dawn\" referred to hope or extinction no longer matters. Aloy has already saved her world, and the fate of this one is still being forged by its own heroes.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Aloy_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "359.2%",
                                     "386.14%",
@@ -406,27 +406,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -450,56 +450,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Боевой перехват",
-                        "Desc": "Когда Элой получает эффект Спирали навыка <color style='color:#FFD780;'>Ледяная пустошь</color>, её сила атаки повышается на 16%, а сила атаки других окружающих членов отряда повышается на 8%. Этот эффект длится 10 сек.",
+                        "Name": "Combat Override",
+                        "Desc": "When Aloy receives the Coil effect from <color style='color:#FFD780;'>Frozen Wilds</color>, her ATK is increased by 16%, while nearby party members' ATK is increased by 8%. This effect lasts 10s.",
                         "Icon": "UI_Talent_S_Aloy_05"
                     },
                     {
-                        "Name": "Сильная атака",
-                        "Desc": "Когда Элой находится в состоянии Стремительного льда навыка <color style='color:#FFD780;'>Ледяная пустошь</color>, её <color style='color:#99FFFF;'>бонус Крио урона</color> увеличивается на 3,5% каждую секунду. Подобным способом можно получить до 35% <color style='color:#99FFFF;'>бонуса Крио урона</color>.",
+                        "Name": "Strong Strike",
+                        "Desc": "When Aloy is in the Rushing Ice state conferred by <color style='color:#FFD780;'>Frozen Wilds</color>, her <color style='color:#99FFFF;'>Cryo DMG Bonus</color> increases by 3.5% every 1s. A maximum <color style='color:#99FFFF;'>Cryo DMG Bonus</color> increase of 35% can be gained in this way.",
                         "Icon": "UI_Talent_S_Aloy_06"
                     },
                     {
-                        "Name": "Охотник пустоши",
-                        "Desc": "Когда Элой в отряде, мелкие животные, у которых можно добыть мясо птицы, сырое мясо и цельномороженое мясо, больше вас не пугаются.",
+                        "Name": "Easy Does It",
+                        "Desc": "When Aloy is in the party, animals who produce Fowl, Raw Meat, or Chilled Meat will not be startled when party members approach them.",
                         "Icon": "UI_Talent_S_Aloy_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Чужеземная звезда",
-                        "Desc": "Момент осветить звёздное небо этого человека ещё не настал.",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 2,
-                        "Name": "Чужеземная звезда",
-                        "Desc": "Момент осветить звёздное небо этого человека ещё не настал.",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 3,
-                        "Name": "Чужеземная звезда",
-                        "Desc": "Момент осветить звёздное небо этого человека ещё не настал.",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 4,
-                        "Name": "Чужеземная звезда",
-                        "Desc": "Момент осветить звёздное небо этого человека ещё не настал.",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 5,
-                        "Name": "Чужеземная звезда",
-                        "Desc": "Момент осветить звёздное небо этого человека ещё не настал.",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 6,
-                        "Name": "Чужеземная звезда",
-                        "Desc": "Момент осветить звёздное небо этого человека ещё не настал.",
+                        "Name": "Star of Another World",
+                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     }
                 ]

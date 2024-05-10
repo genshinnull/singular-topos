@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "重撃ダメージ+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 。チーム内に装備者と同じ元素タイプのキャラクター（装備者自身を含む）が1名いる毎に、「トリック」効果を1層獲得する。異なる元素タイプのキャラクターが1名いる毎に、「パフォーマンス」効果を1層獲得する。1/2/3層以上の「トリック」効果がある時、攻撃力がそれぞれ+ <color style='color:#99FFFFFF'>16%/32%/48%</color> / <color style='color:#99FFFFFF'>20%/40%/60%</color> / <color style='color:#99FFFFFF'>24%/48%/72%</color> / <color style='color:#99FFFFFF'>28%/56%/84%</color> / <color style='color:#99FFFFFF'>32%/64%/96%</color> 。1/2/3層以上の「パフォーマンス」効果がある時、移動速度がそれぞれ+ <color style='color:#99FFFFFF'>4%/7%/10%</color> / <color style='color:#99FFFFFF'>6%/9%/12%</color> / <color style='color:#99FFFFFF'>8%/11%/14%</color> / <color style='color:#99FFFFFF'>10%/13%/16%</color> / <color style='color:#99FFFFFF'>12%/15%/18%</color> 。"
+                    " "
                 ]
             }
         }

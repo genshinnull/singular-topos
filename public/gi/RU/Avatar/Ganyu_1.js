@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Небесная стрела",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается ледяной аурой. Эффект зависит от длительности заряда стрелы:<br> ·  Уровень заряда 1: Выпускает ледяную стрелу, наносящую <color style='color:#99FFFF;'>Крио урон</color>;<br> ·  Уровень заряда 2: Выпускает стрелу-снежинку, наносящую <color style='color:#99FFFF;'>Крио урон</color>. При попадании стрела-снежинка расцветает и наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
+                        "Name": "Normal Attack: Liutian Archery",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, an icy aura will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an icy arrow that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · Charge Level 2: Fires off a Frostflake Arrow that deals <color style='color:#99FFFF;'>Cryo DMG</color>. The Frostflake Arrow blooms after hitting its target, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "31.734%",
                                     "34.317%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "35.604%",
                                     "38.502%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "45.494%",
                                     "49.197%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "45.494%",
                                     "49.197%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "48.246%",
                                     "52.173%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 6",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "57.62%",
                                     "62.31%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Прицельный выстрел",
+                                "Desc": "Aimed Shot",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Ур. заряда 1",
+                                "Desc": "Aimed Shot Charge Level 1",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон стрелы-снежинки",
+                                "Desc": "Frostflake Arrow DMG",
                                 "ParamLevelList": [
                                     "128.0%",
                                     "137.6%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон цветения стрелы",
+                                "Desc": "Frostflake Arrow Bloom DMG",
                                 "ParamLevelList": [
                                     "217.6%",
                                     "233.92%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -242,7 +242,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -264,14 +264,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "След цилиня",
-                        "Desc": "Гань Юй отпрыгивает назад, оставив перед собой Ледяной лотос, который наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><color style='color:#FFD780;'>Ледяной лотос:</color><br> ·  Привлекает атаки врагов на себя;<br> ·  Макс. HP Ледяного лотоса зависит от макс. HP Гань Юй;<br> ·  Если Ледяной лотос уничтожен, либо его время заканчивается, он распускается, нанося <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><i>«Говоришь, видел{F#а} меня? Должно быть, ты {M#ошибся}{F#ошиблась}. В тот вечер я задержалась на работе».</i>",
+                        "Name": "Trail of the Qilin",
+                        "Desc": "Leaving a single Ice Lotus behind, Ganyu dashes backward, shunning all impurity and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Ice Lotus</color><br> · Continuously taunts surrounding opponents, attracting them to attack it.<br> · Endurance scales based on Ganyu's Max HP.<br> · Blooms profusely when destroyed or once its duration ends, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"You saw me, you say? You must be mistaken. I was working overtime then.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Ganyu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP лотоса",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -311,56 +311,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Небесный дождь",
-                        "Desc": "Собирает из воздуха иней для того, чтобы призвать Священную Крио жемчужину, изгоняющую зло.<br>Пока навык активен, Священная Крио жемчужина непрерывно обрушивает на врагов в области осколки льда, нанося <color style='color:#99FFFF;'>Крио урон</color>.<br><br><i>Гань Юй может создать для вас сладкий дождь, но для демонов и еретиков он превращается в горький морозящий снег.</i>",
+                        "Name": "Celestial Shower",
+                        "Desc": "Coalesces atmospheric frost and snow to summon a Sacred Cryo Pearl that exorcises evil.<br>During its ability duration, the Sacred Cryo Pearl will continuously rain down shards of ice, striking opponents within an AoE and dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>Ganyu can bring down sweet rains as a matter of course. But against demons and heretics, they become bitter, freezing snow.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ganyu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон ледяных осколков",
+                                "Desc": "Ice Shard DMG",
                                 "ParamLevelList": [
                                     "70.272%",
                                     "75.542%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Неразделённое сердце",
-                        "Desc": "В течение 5 сек. после выстрела стрелы-снежинки увеличивает шанс крит. попадания стрел-снежинок и вызванного ими цветения на 20%.",
+                        "Name": "Undivided Heart",
+                        "Desc": "After firing a Frostflake Arrow, the CRIT Rate of subsequent Frostflake Arrows and their resulting bloom effects is increased by 20% for 5s.",
                         "Icon": "UI_Talent_S_Ganyu_05"
                     },
                     {
-                        "Name": "Гармония Земли и Небес",
-                        "Desc": "Активные члены отряда, находящиеся в области навыка <color style='color:#FFD780;'>Небесный дождь</color>, получают 20% <color style='color:#99FFFF;'>бонус Крио урона</color>.",
+                        "Name": "Harmony Between Heaven and Earth",
+                        "Desc": "<color style='color:#FFD780;'>Celestial Shower</color> grants a 20% <color style='color:#99FFFF;'>Cryo DMG Bonus</color> to active party members in the AoE.",
                         "Icon": "UI_Talent_S_Ganyu_06"
                     },
                     {
-                        "Name": "Отложено на охоту",
-                        "Desc": "При ковке стрелкового оружия возвращает 15% затраченной руды.",
+                        "Name": "Preserved for the Hunt",
+                        "Desc": "Refunds 15% of the ore used when crafting Bow-type weapons.",
                         "Icon": "UI_Talent_Forge_Bow"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Жажда росы",
-                        "Desc": "Попадание стрелой-снежинкой с уровнем заряда 2 или её цветением понижает <color style='color:#99FFFF;'>Крио сопротивление</color> противников на 15% в течение 6 сек.;<br>Также попадание восстанавливает 2 ед. энергии Гань Юй. Каждое попадание заряженной атакой с уровнем заряда 2 может восстановить энергию только один раз, вне зависимости от того, было ли это попадание стрелой-снежинкой или её цветением.",
+                        "Name": "Dew-Drinker",
+                        "Desc": "Charge Level 2 Frostflake Arrows or Frostflake Arrow Blooms decrease opponents' <color style='color:#99FFFF;'>Cryo RES</color> by 15% for 6s upon hit.<br>A hit also regenerates 2 Energy for Ganyu. This effect can only occur once per Charge Level 2 Frostflake Arrow, regardless if Frostflake Arrow itself or its Bloom hits the target.",
                         "Icon": "UI_Talent_S_Ganyu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Благополучие",
-                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>След цилиня</color> на 1.",
+                        "Name": "The Auspicious",
+                        "Desc": "<color style='color:#FFD780;'>Trail of the Qilin</color> gains 1 additional charge.",
                         "Icon": "UI_Talent_S_Ganyu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Облачные странствия",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Небесный дождь</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Cloud-Strider",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Celestial Shower</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ganyu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Поход на Запад",
-                        "Desc": "Увеличивает урон, получаемый врагами, находящимися в области навыка <color style='color:#FFD780;'>Небесный дождь</color>. Этот эффект усиливается со временем.<br>Увеличение урона начинается с 5% и увеличивается на 5% каждые 3 сек., до макс. 25%.<br>Эффект продолжается ещё 3 сек. после того, как враг покидает зону действия навыка.",
+                        "Name": "Westward Sojourn",
+                        "Desc": "Opponents standing within the AoE of <color style='color:#FFD780;'>Celestial Shower</color> take increased DMG. This effect strengthens over time.<br>Increased DMG taken begins at 5% and increases by 5% every 3s, up to a maximum of 25%.<br>The effect lingers for 3s after the opponent leaves the AoE.",
                         "Icon": "UI_Talent_S_Ganyu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Милосердие",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>След цилиня</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The Merciful",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Trail of the Qilin</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ganyu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Сострадание",
-                        "Desc": "Следующая стрела-снежинка в течение 30 сек. после активации навыка <color style='color:#FFD780;'>След цилиня</color> не нуждается в зарядке.",
+                        "Name": "The Clement",
+                        "Desc": "Using <color style='color:#FFD780;'>Trail of the Qilin</color> causes the next Frostflake Arrow shot within 30s to not require charging.",
                         "Icon": "UI_Talent_S_Ganyu_04"
                     }
                 ]

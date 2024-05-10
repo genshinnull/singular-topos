@@ -55,8 +55,8 @@ var __AvatarInfoConfig = [
         },
         "NA": [
             "Sethos",
-            "Clorinde",
-            "Sigewinne"
+            "Sigewinne",
+            "Clorinde"
         ],
         "NW": [
             15513,
@@ -66,16 +66,17 @@ var __AvatarInfoConfig = [
         "NR": [],
         "VS": [
             "1",
-            "2"
+            "2",
+            "3"
         ],
-        "Note": "4.7v2"
+        "Note": "4.7v3"
     },
     {
         "_name": "Clorinde",
         "_id": 98,
         "Name": "Clorinde",
         "Desc": "An undefeated Champion Duelist. Sword in hand, she defends justice in the Court of Fontaine.",
-        "Title": "???",
+        "Title": "Candlebearer, Shadowhunter",
         "Constellation": "Rapperia",
         "Nation": "Fontaine",
         "Belong": "Trial Court",
@@ -114,7 +115,7 @@ var __AvatarInfoConfig = [
             "Custom": 0.192,
             "Norm": 26191
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 98,
         "_CV": {
             "_CH": "???",
@@ -128,7 +129,7 @@ var __AvatarInfoConfig = [
         "_id": 97,
         "Name": "Sethos",
         "Desc": "",
-        "Title": "???",
+        "Title": "Wisdom's Measure",
         "Constellation": "Basileos Delta",
         "Nation": "Sumeru",
         "Belong": "???",
@@ -167,7 +168,7 @@ var __AvatarInfoConfig = [
             "Custom": 96.0,
             "Norm": 19020
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 97,
         "_CV": {
             "_CH": "???",
@@ -181,7 +182,7 @@ var __AvatarInfoConfig = [
         "_id": 95,
         "Name": "Sigewinne",
         "Desc": "",
-        "Title": "???",
+        "Title": "Wondrous Dragonheir",
         "Constellation": "Nereides",
         "Nation": "Fontaine",
         "Belong": "???",
@@ -220,7 +221,7 @@ var __AvatarInfoConfig = [
             "Custom": 0.288,
             "Norm": 21424
         },
-        "Version": "4.7v2",
+        "Version": "4.7v3",
         "Fetter": 95,
         "_CV": {
             "_CH": "???",
@@ -4866,8 +4867,8 @@ var _changelog = {
 var _WeaponConfig = [
     {
         "_id": "15513",
-        "Name": "Pouring Heartstrings",
-        "Desc": "",
+        "Name": "Silvershower Heartstrings",
+        "Desc": "Legendary bow of the fairies. Whether on the stage or the battlefield, it can easily touch the hearts of the listener.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4895,7 +4896,7 @@ var _WeaponConfig = [
         "Extra": [],
         "Story": 195513,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "15512",
@@ -5196,8 +5197,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15426",
-        "Name": "Cloudweaver",
-        "Desc": "",
+        "Name": "Cloudforged",
+        "Desc": "A prototype for a standard-issue weapon the Yuheng commissioned from Blackcliff Forge after having analyzed the ancient mechanisms that protected the adeptal abode upon Tianheng.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5220,12 +5221,12 @@ var _WeaponConfig = [
             112100,
             112034
         ],
-        "EquipAffixName": "Crag-Chiseled Cubes",
+        "EquipAffixName": "Crag-Chiseled Forge",
         "EquipAffixID": 115426,
         "Extra": [],
         "Story": 195426,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "15425",
@@ -9421,7 +9422,7 @@ var _WeaponConfig = [
     {
         "_id": "11515",
         "Name": "Absolution",
-        "Desc": "",
+        "Desc": "A rapier once wielded by a deceiver who had forsaken everything. In the past, it was primarily used as a tool when he had to disguise his identity.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9449,7 +9450,7 @@ var _WeaponConfig = [
         "Extra": [],
         "Story": 191515,
         "StoryCount": 1,
-        "V": "2"
+        "V": "3"
     },
     {
         "_id": "11514",
@@ -12970,7 +12971,7 @@ var index_weapon = {
     "ARCDANGE": 0,
     "15513": 0,
     "白雨心弦": 0,
-    "POURINGHEARTSTRINGS": 0,
+    "SILVERSHOWERHEARTSTRINGS": 0,
     "PLEDGE": 1,
     "15512": 1,
     "最初的大魔术": 1,
@@ -13010,7 +13011,7 @@ var index_weapon = {
     "ULTIMATUM": 10,
     "15426": 10,
     "筑云": 10,
-    "CLOUDWEAVER": 10,
+    "CLOUDFORGED": 10,
     "VORPAL": 154,
     "15425": 11,
     "静谧之曲": 11,

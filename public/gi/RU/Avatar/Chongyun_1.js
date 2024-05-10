@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Искоренение зла",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
+                        "Name": "Normal Attack: Demonbane",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "70.0%",
                                     "75.702%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "63.124%",
                                     "68.262%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "80.324%",
                                     "86.862%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "101.222%",
                                     "109.461%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон вращающейся атаки",
+                                "Desc": "Charged Attack Cyclic DMG",
                                 "ParamLevelList": [
                                     "56.285%",
                                     "60.867%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон последней заряженной атаки",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "101.781%",
                                     "110.065%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек",
-                                    "40.0 ед/сек"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "Макс. длительность",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек.",
-                                    "5.0 сек."
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Духовное лезвие: Холод Чунхуа",
-                        "Desc": "Чун Юнь совершает удар мечом по земле, вызывая перед собой в круглой области взрыв холода, который наносит <color style='color:#99FFFF;'>Крио урон</color>.<br>Спустя некоторое время холодный воздух, образованный взрывом, собирается в область Холода Чунхуа. Оружие находящихся в этой области персонажей, экипированных одноручным мечом, двуручным мечом или древковым оружием, наделяется <color style='color:#99FFFF;'>инфузией Крио</color>.<br><br><i>Кристальный звон, вокруг всё замерло. Реки не текут, застыли облака. Открыты врата алтаря, изгнано зло.</i>",
+                        "Name": "Spirit Blade: Chonghua's Layered Frost",
+                        "Desc": "Chongyun strikes the ground with his greatsword, causing a Cryo explosion in a circular AoE in front of him that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br>After a short delay, the cold air created by the Cryo explosion will coalesce into a Chonghua Frost Field, within which all Sword, Claymore and Polearm-wielding characters' weapons will be infused with <color style='color:#99FFFF;'>Cryo</color>.<br><br><i>\"A crystal-clear ring, and all is silent. The rivers move not, and the clouds are heavy with frost. The altar gates open, and evil is banished.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Chongyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "172.04%",
                                     "184.943%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность инфузии",
+                                "Desc": "Infusion Duration",
                                 "ParamLevelList": [
-                                    "2.0 сек.",
-                                    "2.1 сек.",
-                                    "2.2 сек.",
-                                    "2.3 сек.",
-                                    "2.4 сек.",
-                                    "2.5 сек.",
-                                    "2.6 сек.",
-                                    "2.7 сек.",
-                                    "2.8 сек.",
-                                    "2.9 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек.",
-                                    "3.0 сек."
+                                    "2.0s",
+                                    "2.1s",
+                                    "2.2s",
+                                    "2.3s",
+                                    "2.4s",
+                                    "2.5s",
+                                    "2.6s",
+                                    "2.7s",
+                                    "2.8s",
+                                    "2.9s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s",
+                                    "3.0s"
                                 ]
                             },
                             {
-                                "Desc": "Длительность сферы",
+                                "Desc": "Field Duration",
                                 "ParamLevelList": [
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек.",
-                                    "10.0 сек."
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Духовное лезвие: Падение с небес",
-                        "Desc": "С помощью особых жестов Чун Юнь призывает в воздух три гигантских Духовных лезвия, которые после некоторого времени падают на землю один за другим и взрываются.<br>После взрыва Духовное лезвие наносит <color style='color:#99FFFF;'>Крио урон по площади</color> и подбрасывает врагов.<br><br><i>«Как лёд обжигает холодом руки, так и мои призрачные мечи сотрясают небо и землю. Услышьте мои призывы и помогите мне!»</i>",
+                        "Name": "Spirit Blade: Cloud-Parting Star",
+                        "Desc": "Performing the secret hand seals, Chongyun summons 3 giant spirit blades in mid-air that fall to the earth one by one after a short delay, exploding as they hit the ground.<br>When the spirit blades explode, they will deal <color style='color:#99FFFF;'>AoE Cryo DMG</color> and launch opponents.<br><br><i>\"As ice doth give the biting frost birth, My transcendent blade shakes heaven and earth. Heed my summons and come hence!\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chongyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "142.4%",
                                     "153.08%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Ровное дыхание",
-                        "Desc": "Увеличивает скорость обычной атаки одноручным, двуручным и древковым оружием в области навыка <color style='color:#FFD780;'>Духовное лезвие: Холод Чунхуа</color> на 8%.",
+                        "Name": "Steady Breathing",
+                        "Desc": "Sword, Claymore, or Polearm-wielding characters within the field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> have their Normal ATK SPD increased by 8%.",
                         "Icon": "UI_Talent_S_Chongyun_05"
                     },
                     {
-                        "Name": "Лезвие ледяного хищника",
-                        "Desc": "После исчезновения области <color style='color:#FFD780;'>Холода Чунхуа</color> призывает Духовное лезвие, которое наносит 100% урона навыка Духовное лезвие: Холод Чунхуа в качестве <color style='color:#99FFFF;'>Крио урона по площади</color>. Понижает <color style='color:#99FFFF;'>Крио сопротивление</color> врагов, получивших урон от Духовного лезвия, на 10% в течение 8 сек.",
+                        "Name": "Rimechaser Blade",
+                        "Desc": "When the field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> disappears, another spirit blade will be summoned to strike nearby opponents, dealing 100% of Chonghua's Layered Frost's Skill DMG as <color style='color:#99FFFF;'>AoE Cryo DMG</color>. Opponents hit by this blade will have their <color style='color:#99FFFF;'>Cryo RES</color> decreased by 10% for 8s.",
                         "Icon": "UI_Talent_S_Chongyun_06"
                     },
                     {
-                        "Name": "Великий добытчик",
-                        "Desc": "Уменьшает длительность экспедиций в Ли Юэ на 25%.",
+                        "Name": "Gallant Journey",
+                        "Desc": "When dispatched on an expedition in Liyue, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Вольные льды",
-                        "Desc": "Последний удар обычной атаки Чун Юня выпускает 3 ледяных клинка. Каждый клинок наносит <color style='color:#99FFFF;'>Крио урон</color>, равный 50% от силы атаки Чун Юня.",
+                        "Name": "Ice Unleashed",
+                        "Desc": "The last attack of Chongyun's Normal Attack combo releases 3 ice blades. Each blade deals 50% of Chongyun's ATK as <color style='color:#99FFFF;'>Cryo DMG</color> to all opponents in its path.",
                         "Icon": "UI_Talent_S_Chongyun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Циркуляция воздуха",
-                        "Desc": "Уменьшает время отката элементальных навыков и взрывов стихии, активированных в области навыка <color style='color:#FFD780;'>Духовное лезвие: Холод Чунхуа</color>, на 15%.",
+                        "Name": "Atmospheric Revolution",
+                        "Desc": "Elemental Skills and Elemental Bursts cast within the Frost Field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> have their CD time decreased by 15%.",
                         "Icon": "UI_Talent_S_Chongyun_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Облачный раскат",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Духовное лезвие: Падение с небес</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Cloudburst",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Blade: Cloud-Parting Star</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chongyun_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Замёрзшие небеса",
-                        "Desc": "При попадании по врагу с эффектом <color style='color:#99FFFF;'>Крио</color> Чун Юнь восстанавливает 1 ед. энергии.<br>Может возникнуть раз в 2 сек.",
+                        "Name": "Frozen Skies",
+                        "Desc": "Chongyun regenerates 1 Energy every time he hits an opponent affected by <color style='color:#99FFFF;'>Cryo</color>.<br>This effect can only occur once every 2s.",
                         "Icon": "UI_Talent_S_Chongyun_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Истинный порядок вещей",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Духовное лезвие: Холод Чунхуа</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "The True Path",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Chongyun_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Молитва четырём духам",
-                        "Desc": "На 15% увеличивает урон навыка <color style='color:#FFD780;'>Духовное лезвие: Падение с небес</color> по врагам, у которых меньше процентов HP, чем у Чун Юня;<br>Также активация этого навыка призывает одно дополнительное Духовное лезвие.",
+                        "Name": "Rally of Four Blades",
+                        "Desc": "<color style='color:#FFD780;'>Spirit Blade: Cloud-Parting Star</color> deals 15% more DMG to opponents with a lower percentage of their Max HP remaining than Chongyun.<br>This skill will also summon 1 additional spirit blade.",
                         "Icon": "UI_Talent_S_Chongyun_04"
                     }
                 ]

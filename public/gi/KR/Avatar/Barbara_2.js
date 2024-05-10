@@ -4,447 +4,447 @@ var _AvatarFetterConfig_ = {
     "14": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "바바라는 페보니우스 성당의 부제이자 몬드성의 빛나는 아이돌이다.<br>몬드성엔 「바바라만 보면 기분이 좋아진다」라는 소문이 있을 정도다.<br>사실, 기분뿐만 아니라 상처도 함께 치유할 수 있다.<br>사람들은 바바라가 물 원소의 「신의 눈」을 이용해 기묘한 마법을 사용하는 걸 알고 있다.<br>하지만 바바라의 마음속에서 가장 신비한 마법은 오직 「성실한 노력」뿐이다",
+                "Title": "Character Details",
+                "Content": "Barbara is the Deaconess of the Church of Favonius, as well as the shining idol of Mondstadt.<br>\"The sight of Barbara makes all my problems disappear.\" This is quite a common saying among the citizens of Mondstadt.<br>In fact, Barbara can do much more than just put people in a better mood: Her healing powers extend to flesh wounds and other physical ailments.<br>Barbara is known to have access to miraculous healing powers through her Hydro Vision.<br>However, Barbara herself knows that hard work is the most miraculous magic of all.",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "몬드성의 모두가 바바라를 좋아한다.<br>사실 맨 처음에는 바바라의 노래가 몬드 주민들에게 아주 생소한 것이었고 심지어 낯설기까지 했다.<br>몬드에서 유행하던 노래는 대부분 음유시인이 부르는 민요였기 때문이다.<br>하지만 몬드에는 「자유」의 정신이 있어서 사람을 즐겁게 만드는 새로운 것은 「전통」과 융합하여 함께 발전시킬 수 있었다.<br>사람들은 그녀의 노랫소리를 받아들였고 점차 그 활력에 감화되어 그녀의 노래를 흥얼거리기 시작했다.<br>「엘버트 씨, 그만 좀 부르세요! 음이 다 틀리잖아요!」",
+                "Title": "Character Story 1",
+                "Content": "Every citizen of Mondstadt adores Barbara.<br>However, this has not always been the case. At first, Barbara's songs sounded strange to the citizens of Mondstadt, and many struggled to see the appeal.<br>This was because for the longest time, the folk songs of bards were the only popular songs known in Mondstadt.<br>Fortunately, Mondstadt stayed true to its reputation as the City of Freedom, and the people ultimately embraced the new while continuing to cherish the old.<br>People accepted Barbara's songs, and over time her positive energy rubbed off on them. Soon, they could be heard humming her tunes all around Mondstadt.<br>\"Albert, would you stop please! You're completely out of tune!\"",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "바바라는 이러한 성과를 보며 마음이 복잡해졌다.<br>아이돌의 의무는 바로 모두가 자신을 좋아하게 하는 것이다. 그렇다면 바바라는 아주 잘하고 있다.<br>그녀의 선택은 틀리지 않았다.<br>——하지만 아이돌은 모두의 지친 마음을 위로해야 하는데 그녀는 어땠는가?<br>그녀는 앞이 보이지 않는 글로리에게 노래를 불러주며 그녀의 연인이 무사히 돌아오길 위로해줬다. 그리고 병마와 싸우는 안나에게 노래를 불러주며 하루빨리 쾌차하길 기도했다.<br>하지만 노래가 끝나자 얼굴의 미소도 빠른 속도로 사라졌다.<br>바바라는 막막함에 빠져들었다",
-                "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리3",
-                "Content": "바바라는 어릴 때부터 아주 밝은 아이였다. 살짝 굼뜨고 하는 일이 자주 실패하긴 했지만 그녀는 늘 정신을 가다듬고 다시 한번 도전했다.<br>바바라와 완전히 상반되는 「그 사람」은 바바라의 언니로, 사람들이 말하는 「가문의 자랑」이었다.<br>마치 사전 속의 「우수」라는 단어를 증명하듯 성장한 언니는 넘을 수 없는 장벽과도 같았다.<br>처음에 바바라가 노력했던 이유는 별로 대단한 게 아니었다. 그저 언니를 한 번만 이기고 싶어하는 마음 뿐이었다.<br>하지만 검술이든 공부든 언니를 이기지 못했다.<br>늘 태양처럼 밝은 바바라도 실망을 금치 못했다.<br>「노력이야말로 가장 신비한 마법인데, 노력해도 되지 않을 땐 어떻게 해야 하는 걸까…?」",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "바바라는 포기하지 않았다.<br>그녀의 근성은 그녀의 아버지인 「여명의 추기경」 시무스마저 놀라게 했다.<br>바바라는 자신에게 「실의에 빠질 시간」을 단 30초만 줬다.<br>30초 뒤에는 어떻게든 정신을 가다듬었다.<br>「전투에 소질이 없다면 후방 지원은 내가 책임지겠어!」<br>아버지의 인도 아래 바바라는 치유사가 됐다.<br>부상병과 환자들의 고통 속에서 바바라의 선량함은 빛을 발했다.<br>그렇게 「타인의 인정을 받고 싶어」라는 갈망은 저도 모르게 「다른 사람을 돕고 싶어」라는 간단한 신념으로 바뀌게 됐다",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "바바라가 가장 많이 듣는 말은 바로 「고맙습니다」이다.<br>막막함을 느낄 때 누가 그녀의 손을 움켜쥔다.<br>「당신 때문에 많이 좋아졌어요」<br>사람들의 얼굴에 다시 핀 웃음꽃은 바바라에게 있어 가장 큰 선물이다.<br>그래서 바바라는 밤에 퉁퉁 부어있는 다리를 주무르거나 목을 보호하려 차를 들이킬 때마다 그녀에게 선의를 보낸 이들을 생각한다.<br>「나도 모두의 격려에 힘입어 나아가는 거야!」<br>게다가 웃음이 건강해졌다는 반증일 수 있다. 어쩌면 노래가 진짜로 사람들을 치유하고 있는 걸지도 모른다.<br>바바라는 언니를 뛰어넘어 몬드에서 가장 인기있는 사람이 되겠다는 자그마한 승부욕을 완전히 포기하지 않았다. 그저 그녀의 마음속 깊이 숨겨져 있을 뿐이다.<br>「만약 더 우수해진다면 언니의 짐을 어느 정도 분담할 수 있겠지」<br>그녀는 이렇게 생각한다.<br>「으으… 바바라, 달려!」",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "앨리스의 아이돌 잡지",
-                "Content": "「아…이돌?」<br>바바라는 이 생소한 단어를 처음 들었을 때 궁금함이 얼굴에 가득했었다.<br>「사람들이 숭배해야 하는 건 세상의 일곱 신 아닌가?」<br>「아니랍니다」 마녀회의 원로 중 한 명이자 수많은 사람을 겪어본 앨리스가 유혹하듯이 말했다. 「이걸 보면 알 수 있을 거예요」<br>그렇게 어느 세계에서 가져온 건지 모를 「아이돌 잡지」를 통해 바바라는 이런 직업도 있다는 것과 하는 일은 모두를 기쁘게 하는 거라는 걸 알게 됐다.<br>그리고 뛰어난 아이돌은 환호를 받을 수 있을 뿐만 아니라 노래와 춤으로 사람들의 마음을 치유할 수 있다는 것도 알게 됐다.<br>바바라는 신곡을 계속해서 열심히 연습했다. 그녀는 결국 사람들의 웃음 안에서 자신만의 즐거움을 찾게 됐다.<br>그러던 어느 날, 앨리스가 근심 가득한 얼굴로 바바라에게 「티바트 아이돌 그룹」 계획이 무산됐다는 걸 밝혔을 땐 이미 바바라의 공연이 몬드에서 어느 정도 유명해진 상태였다.<br>「음… 저 혼자만 남았다면, 그 아이돌의 의미는… 제가 챙길게요!」<br>바바라는 조그만 야심을 품은 채 오늘도 몰래 신곡을 연습한다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "바바라가 「신의 눈」을 얻었을 당시 어떤 위대한 일을 하고 있었던 건 아니었다.<br>당시 그녀는 성당에 들어간 지 얼마 되지 않았고 고열이 나는 어린아이를 돌보고 있었다.<br>바바라가 어떻게 달래든 아이는 울음을 그치지 않았다.<br>어떤 사람은 아이가 이미 약을 먹었지만 가족을 보고 싶은 마음을 풀어줄 순 없다고 말했고,<br>또 어떤 사람은 노래를 불러주면 아이가 좋아질 거라고 말했다.<br>그때까지 바바라는 노래를 불러본 적이 한 번도 없었지만, 그녀는 이런 상황에서도 위축되지 않았다.<br>노래를 불러본 적이 한 번도 없더라도 도움이 필요한 아이를 방치할 순 없었기 때문이다.<br>바바라는 고열이 나는 아이를 안고 자기가 유일하게 기억하는 자장가를 불렀다.<br>처음엔 부르는 것도 서투르고 가사를 잊어버리기도 해서 멜로디만 가볍게 흥얼거릴 수 있었다.<br>아이가 좀 얌전해지자 그녀는 계속해서 이 노래를 불렀다. 몇 번이나 불렀는지도 모를 만큼 많이 불러 목이 잠겼다. 아이가 잠에 들고 나서야 피곤에 지친 바바라는 벽에 기대 잠에 들 수 있었다.<br>다음날 아침 잠에서 깨어난 그녀는 아이의 열이 내린 것을 발견했다. 그녀의 노래 덕분에 아이가 나았거나 아니면 언제 그녀의 손 옆에 나타난 건지 모를 「신의 눈」 때문에 나은 것일 수도 있었다.<br>하지만 바바라는 여기에 주목하지 않았다. 아이의 웃는 얼굴을 보며 그녀는 행복을 느꼈다.<br>「노랫소리로 모든 사람들을 치료하고 말 거예요」——바바라의 신의 눈은 이런 단순하고도 따뜻한 꿈에서 탄생했다",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "바바라, 깜짝 등장~ 치료는 제게 맡기세요. 실망시켜 드리지 않을 거예요!",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 졸음",
-                "Content": "이렇게 계속 서 있으면 졸릴 텐데…",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 격려",
-                "Content": "모두 애쓰고 있을 거예요. 그럼 우리도 게으름 피우면 안 되잖아요",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 잠을 쫓는 비결",
-                "Content": "기운이 없나요? 제가 만든 매운맛 음료수를 마셔보세요. 기운이 날 거예요!",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "이렇게 젖어도 괜찮을까요? 감기 걸릴 텐데…",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "우와!",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "눈꽃이야! 아이, 차가워~",
-                "Tips": []
-            },
-            {
-                "Title": "햇살이 좋을 때…",
-                "Content": "이렇게 날씨 좋은 날에는, 음~ 경쾌한 노래가 어울려요!",
-                "Tips": []
-            },
-            {
-                "Title": "강풍이 불 때…",
-                "Content": "걱정 마세요. 전 안 날아가니까요!",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "오늘도 힘내는 거예요",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "네? 제 노래 듣고 싶다구요…? 미안해요. 아… 아직 공연 시간이 아니에요",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "디어헌터 레스토랑의 매운 농어를 먹고 싶어요…. 하지만 요새 배가, 윽…",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "수고했어요! 푹 쉬세요",
-                "Tips": []
-            },
-            {
-                "Title": "바바라 자신에 대해…",
-                "Content": "「날 이끄는 바람이시여, 힘에 부칠 때 계속 앞으로 나아갈 힘을 주소서, 미혹에 빠졌을 때 선악을 구별할 지혜를 주소서, 불의에 마주쳤을 때 싸울 용기를 주소서…」…어머, 미안해요. 기도에 집중하느라 온 줄 모르고 있었어요. 무슨 일인가요?",
-                "Tips": []
-            },
-            {
-                "Title": "우리에 대해 · 소원",
-                "Content": "제 소원은 주변 사람들에게 웃음을 주는 거예요! 당신을 도울 수 있어서 아주 기뻐요~",
-                "Tips": []
-            },
-            {
-                "Title": "우리에 대해 · 꿈",
-                "Content": "나와 함께해줘서 고마워요. 제 꿈에 한발 다가간 것만 같아요. 앞으로도 잘 부탁해요~",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "사람들은 모두 자신만의 소원을 지니고 있어요. 모두의 소원을 모아 그들을 행복하게 해주는 것. 이게 바로 신이 내게 내린 사명 아닐까요?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "하고 싶은 이야기…",
-                "Content": "몬드성 바깥의 푸른 초원은 아무리 봐도 질리지 않아요. 근데 듣기론 세상엔 파란 숲도 있다고 했어요! 바로 바다 건너편에 있는 이나즈마성 쪽 말이에요. 네! 전 조금 더 모아야겠네요…. 네? 뭘 모으냐고요? 헤헤, 비밀이에요~",
-                "Tips": []
-            },
-            {
-                "Title": "흥미있는 일…",
-                "Content": "해바라기가 태양을 바라보고 있는 모습을 보고 있으면 눈이 부셔요. 사실, 엄마가 해바라기 무늬 드레스를 선물해줬어요…. 전 언제쯤이면 그걸 입고 공연할 수 있을까요?",
-                "Tips": []
-            },
-            {
-                "Title": "진에 대해…",
-                "Content": "단장 대행님… 기사단의 리더, 모든 사람이 그녀를 좋아하죠. 네? 저요? 저도… 당연히 그녀를 존경해요!",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "리사에 대해…",
-                "Content": "전 늘 리사 언니의 보살핌을 받아왔어요. 만약 리사 언니도 아이돌이 된다면 전 분명히 목이 쉴 때까지 열심히 응원할 거예요…. 흠, 이러면 다른 사람들이 놀라겠죠?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "엠버에 대해…",
-                "Content": "엠버가 성 밖으로 엄청나게 빨리 뛰어가는 걸 자주 본 적 있어요. 정찰 기사는 정말 고생하는 것 같아요",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "다이루크에 대해…",
-                "Content": "다이루크 님? 지난번에 「천사의 몫」에서 공연할 때 계속 인상을 찌푸리고 있었어요…. 제가 부르는 노래를 싫어하는 걸까요?",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "벤티에 대해…",
-                "Content": "벤티의 목소리는 엄청 아름다워요! 그래도 벤티가 부르는 노래랑 제가 잘하는 부분이랑 큰 차이점이 있어요. 사실 몰래 따라 한 적 있었는데… 그 멜로디는 진짜 너무 복잡해요",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "베넷에 대해…",
-                "Content": "베넷은 항상 상처투성으로 성당에 오지만… 조금도 신경쓰지 않는듯 시원시원하게 웃기만 해요. 음… 그래도 자신을 아껴야 하는데",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "바르카에 대해…",
-                "Content": "아버지는 바르카 대단장님과 함께 먼 길을 떠나셨는데 도중에 어떤 일이 생길지… 아니에요. 대단장님은 「북풍의 기사」니까 괜찮을 거예요. 저도 기도할 거니까요",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "로자리아에 대해…",
-                "Content": "로자리아 수녀님은 다가가기 어렵고 기도에도 참여하지 않지만… 음, 그녀가 바람의 신을 믿고 있다는 건 확신해요. 하지만 그녀와 말할 용기가 나지 않네요",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "노엘에 대해…",
-                "Content": "노엘은 정말 귀여워요! 그녀는 온화하면서 친절해서 같이 있으면 정말 편안해져요…. 아, 맞다. 그녀가 만든 간식도 엄청 맛있어요. 향기로우면서 달콤한데 몸에 좋기까지 하죠, 헤헤",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "바바라에 대해 알기 · 첫 번째",
-                "Content": "기사분들이 검을 휘두르면서 싸우는 모습은 진짜 멋져요! 당신도 그렇게 생각하죠? 저도 검을 사용해 봤는데… 휴… 검술은 제 적성에 맞지 않는 것 같아요",
-                "Tips": []
-            },
-            {
-                "Title": "바바라에 대해 알기 · 두 번째",
-                "Content": "전 모두를 치유하고 싶다는 마음 덕분에 성당의 부제가 됐어요. 모두를 도울 수 있으면 좋겠어요",
+                "Title": "Character Story 2",
+                "Content": "Barbara's feelings on her own success are mixed.<br>To the extent that an idol's duty is to make everyone adore her, she has done a fantastic job.<br>There is no doubting that she has made the right choice.<br>However, an idol is also expected to spread joy and relieve people's spiritual fatigue... Has she really accomplished that?<br>She sang for blind Glory, encouraging her to believe that her lover would one day return. She sang, too, for sick Anna, promising her that her illness would one day be cured.<br>Yet, the smiles on their faces never last long after the songs end.<br>This has led Barbara to become somewhat disillusioned and doubtful.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "바바라에 대해 알기 · 세 번째",
-                "Content": "아이돌, 음… 앨리스 씨한테 들은 건데… 「뛰어난 아이돌은 사람의 영혼을 치유할 수 있대요」…. 음, 네, 암튼 그렇다구요!",
+                "Title": "Character Story 3",
+                "Content": "Barbara has always been a bright and optimistic girl since she was young. Though at times she can be a bit clumsy and mess things up, she always bounces right back and has another go.<br>Barbara is the complete opposite of her sister, who is seen by all as the pride of her family.<br>Unlike Barbara, her sister has always been the very definition of success in all aspects.<br>Initially, all Barbara had ever wanted was to surpass her sister in at least one thing, even if only once.<br>However, be it swordplay, her grades, or anything else, she was never able to compare.<br>Even for someone as optimistic as her, she found herself to be upset and down.<br>\"Hard work is the most miraculous magic. But when even that doesn't work... what then?\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "바바라에 대해 알기 · 네 번째",
-                "Content": "전 매일매일 열심히 노력하고 있어요. 만약 이 노력이 몬드성 모든 분들의 신뢰에 부합할 수만 있다면…",
+                "Title": "Character Story 4",
+                "Content": "Barbara has never once considered giving up.<br>Her determination and resilience even surprised her father, Seamus Pegg, the Cardinal of Daybreak.<br>Barbara only allows herself to be depressed for 30 seconds.<br>After that, she forces herself to brighten up, no matter what.<br>\"I'm not so good in combat, so I'll be sure to support those who are.\"<br>Under her father's counsel, Barbara became a healer.<br>She is as radiant as the sick and injured are pained.<br>Her desire to be recognized gradually transformed into a simple desire to help others.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "바바라에 대해 알기 · 다섯 번째",
-                "Content": "전 공연을 할 때마다… 제가 몬드성의 모든 이들을 치유할 수 있을까라는 생각을 하곤 해요. 하지만 당신을 보고 있으면 저도 언젠간… 네? 최소한 당신을 치유했다…고요? 이럴 땐 제가 지금까지 많은 사람을 치유했다고 해야 하는 것 아닌가요?! 하지만 그 대답도 나름 괜찮네요…",
+                "Title": "Character Story 5",
+                "Content": "\"Thank you\" are the two words that Barbara hears most often.<br>When she feels lost, she will suddenly find that there is someone wanting to hold her hand.<br>\"Thanks for being here with me. I feel so much better.\"<br>To Barbara, the greatest reward is seeing the smiles on people's faces.<br>Therefore, whenever she is massaging her swollen calves or drinking tea to care for her sore throat, Barbara recalls all those who have been kind to her.<br>\"It's the encouragement I receive from others that keeps me going.\"<br>Just maybe, the smiles she receives are proof that her songs really can heal people.<br>Her ambition to surpass her sister and become the most popular person in all of Mondstadt hasn't been abandoned by Barbara, it is simply buried deep inside her heart.<br>\"If only I excelled more, perhaps I could be of help to Jean.\"<br>This is what she believes.<br>\"Okay... Go Barbara, go!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "바바라의 취미…",
-                "Content": "사람들의 미소 가득한 얼굴이 절 지지해 주고 있어요",
+                "Title": "Alice's Idol Magazine",
+                "Content": "\"...Idol?\"<br>The first time that Barbara heard this strange word, she was visibly confused.<br>\"But... aren't The Seven the ones that people are supposed to worship?\"<br>\"Yes, but not exclusively...\" replied Alice, an elder of the Hexenzirkel, as she groomed the young girl for stardom. \"Read this, it contains everything you will need to know.\"<br>\"Idol Magazine\" was the name of the assigned reading material. Barbara had no idea what world this magazine had come from, but by reading it she found out that there was indeed such thing as an \"idol,\" and that it mainly involved working hard at getting everyone to like you.<br>She also discovered that an outstanding idol is capable of not just bringing joy to themselves, but also bringing spiritual healing to others through the power of song and dance.<br>Barbara set about learning one new song after another, dancing to the beat as she went. Finally, she found happiness, and she found it in the smiling faces of others.<br>Some time later, when Alice anxiously relayed to Barbara that plans for \"Teyvat Idols!\" were falling through, Barbara was starting to make a name for herself through her performances in Mondstadt.<br>\"Hmm... Well, if I'm the only one left... I guess you can leave it to me to define what it really means to be an idol!\"<br>Driven by this ever so slightly selfish ambition to spread joy and healing to others, Barbara is slyly swotting up on new tunes behind the scenes to this very day.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "The story of how Barbara obtained her Vision is hardly the typical tale of high-stakes heroism.<br>She had just joined the church and was looking after a little boy with a high and persisting fever.<br>Nothing Barbara could think of would console the boy and bring an end to his relentless tears.<br>Someone remarked that while the boy had already taken his medicine, there was no way to cure the pain of missing one's family.<br>Another suggested that Barbara sing a song for the boy to raise his spirits.<br>Barbara had never sung a song in her life up until this point, but how could she shy away from it in a moment like this?<br>\"Never having sung before is no reason to abandon a child in their time of need,\" Barbara thought to herself.<br>And so, Barbara took the boy in her arms and sang him a song: a lullaby, the only song she knew.<br>It was an unceremonious beginning to her singing career. After quickly realizing that she barely knew any of the words, she had to resort to humming the tune instead.<br>Nevertheless, her voice began to soothe the child, and so she kept singing. She sang the same song, over and over again, until her throat was dry and her voice was hoarse. Finally, the boy fell asleep. Exhausted, Barbara lay down by the wall and fell straight asleep herself.<br>Early the next morning, Barbara awoke to discover that the boy's fever had come down. Perhaps it was because she had sung for him, or perhaps it had something to do with the Vision which had mysteriously appeared next to her hand at some point during the night.<br>Barbara was not preoccupied with the Vision, however. It was the sight of the boy smiling once again that filled her heart with joy.<br>Barbara received her Vision for the simple but beautiful wish that took hold in her heart that night: A dream of healing the sick through the power of song.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Tada! *giggles* Barbara is here~ Leave the healing to me, I will not disappoint you!",
                 "Tips": []
             },
             {
-                "Title": "바바라의 고민…",
-                "Content": "친구들이 계속 다치고 있어요…. 제가 고통을 분담할 수 없지만 그래도 최대한 열심히 치료해줄 거예요! 그럼 분명히 모두가 건강해질 수 있을 거니까요",
+                "Title": "Chat: Sleepiness",
+                "Content": "*yawn* All this standing around is making me so sleepy...",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "매콤한 어포 좋아하시나요? 두 개 있는데… 자, 하나 줄게요",
+                "Title": "Chat: Encouragement",
+                "Content": "Everyone is working super hard, we should be too!",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "전 쓴 음식은 별로 안 좋아해요. 특히… 여주는…",
+                "Title": "Chat: Keeping One Refreshed",
+                "Content": "Are you tired? Try my new spicy energy drink, I'm sure it'll wake you up!",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "제 입에 이렇게 잘 맞는 요리는 흔치 않은데. 오늘은 행운의 날인가 봐요!",
+                "Title": "When It Rains",
+                "Content": "Don't stay out in the rain for too long, you'll catch a cold!",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "특별히 요리해 주셔서 감사해요. 이번엔 제가 여행자님께 치유받았어요",
+                "Title": "When Thunder Strikes",
+                "Content": "Whoa!",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "아니, 별로예요…",
+                "Title": "When It Snows",
+                "Content": "Ooh, snowflakes! Look at them dance!",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "여기! 제가 주는 선물이에요. 친필 그림 사인~ 헤헤, 다음 신곡은 당신께 가장 먼저 들려드릴게요! 생일 축하해요♪",
+                "Title": "When the Sun Is Out",
+                "Content": "This weather is so amazing! I could burst into song.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "바바라의 춤… 치유력 UP! UP!",
+                "Title": "When the Wind Is Blowing",
+                "Content": "Don't worry! I will not... be blown away!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning~ Let's do our best today.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Oh? You want to hear me sing...? Sorry, the show is... It hasn't started yet.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "I really want to eat some spicy squid at Good Hunter... but my stomach, er... Never mind...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "We had a great day today! Get some rest.",
+                "Tips": []
+            },
+            {
+                "Title": "About Barbara",
+                "Content": "\"To the wind that guides me: When I'm exhausted, bless me with the strength to keep going forward. When I'm uncertain, bless me with the wisdom to distinguish good from evil. When I suffer from injustice, bless me with the courage to fight back...\" ...Oops, my apologies, I was just doing my prayers. *giggles* You need something?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Hopes",
+                "Content": "My dream is to bring a smile to the faces of all the people in my life! As long as I can help you on your journey, I'm happy~",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Dreams",
+                "Content": "Thank you for being with me for all this time, I can feel that I'm getting closer to my dream. Hope we can keep this up in the future~!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Everyone has their own desires. To bring together and fulfill those desires and make everyone happy — that is the purpose my Archon has bestowed upon me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "I could never get bored of the breathtakingly beautiful nature that surrounds Mondstadt. I've heard that there are blue trees that exist by the sea shore near Inazuma City. I just need to save up a little more, and... What's that? You want to know what I'm saving up for? *chuckles* That's my little secret.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "Sunflowers always face the sun. They're so bright. In fact, my mother sent me a sunflower-style dress... I wonder when I'll finally get to wear it on stage?",
+                "Tips": []
+            },
+            {
+                "Title": "About Jean",
+                "Content": "Acting Grand Master... Leader of the Knights of Favonius... Everyone seems to like her a lot. Oh? Me? I... Of course I have nothing but admiration for her!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Lisa",
+                "Content": "I always take good care of Lisa. If she ever wants to become a star, she'll have my unconditional support, I'll cheer at the top of my lungs until my voice goes hoarse... Hmm, that might scare off her other fans though...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Amber",
+                "Content": "I've seen Amber rushing out of Mondstadt on a mission countless times. Being an Outrider doesn't look easy.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diluc",
+                "Content": "Oh, Master Diluc? Last time, when I was performing at Angel's Share, he kept frowning... Maybe he doesn't like my singing?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Venti",
+                "Content": "Venti's voice is amazing! But all the songs he sings and the ones I'm good at are very different. I tried to learn them but... the melodies are just so complicated.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Bennett",
+                "Content": "Bennett always comes to the cathedral covered in scrapes and bruises... Though it clearly never bothers him a bit, given the big grin he always has on his face. He really should take better care of himself.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Varka",
+                "Content": "My father left on the expedition with Grand Master Varka... I hope they are okay. Oh, what am I worried about? The Grand Master is none other than the Knight of Boreas, of course they will be fine! Still, I will be sure to pray for their safe return.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Rosaria",
+                "Content": "Sister Rosaria is hard to get to know, especially given she never joins in on prayers, but... Oh, I'm sure she believes in the Anemo Archon! Although, I still don't really have the courage to try to talk to her...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Noelle",
+                "Content": "Noelle is just the cutest! She's so kind and patient, you just feel totally relaxed when you're around her. ...Oh yeah, and she makes the tastiest snacks! Best part is, they're also healthy. Hehehe!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Barbara: I",
+                "Content": "Knights look so cool when they swing their sword in combat! Don't you think so? I tried using a sword before but... *sigh* Uh, let's just say I have zero talent with a sword.",
+                "Tips": []
+            },
+            {
+                "Title": "More About Barbara: II",
+                "Content": "I want to heal everyone. This simple thought was all the motivation I needed to become a Deaconess. As long as I'm able to help everyone, I'll be content.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Barbara: III",
+                "Content": "Being an idol, I learned from Alice that \"A true idol should always try to heal the soul of the people...\" Yes, I completely agree.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Barbara: IV",
+                "Content": "I'm doing my best everyday... I hope my efforts earn the trust of the people of Mondstadt.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Barbara: V",
+                "Content": "Every time I get on stage I always start to doubt myself — can I really heal every person in Mondstadt? But I look at you now, and I feel that as long as we keep marching forward, maybe one day I might just— Huh? I've already healed you? Well, one's not enough! I've already healed a lot of people? I suppose...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Barbara's Hobbies",
+                "Content": "The smiles on the faces of the people I've helped keeps me going.",
+                "Tips": []
+            },
+            {
+                "Title": "Barbara's Troubles",
+                "Content": "My companions keep getting injured, but I'm unable to share the burden of their pain. The only thing I can do is my absolute very best to heal their wounds! I'll make sure that everyone is healthy.",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "Do you like spicy dried fish? I have two in my bag. Here, have one!",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I don't like anything bitter, especially... ugh, bitter gourd.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "It's a rare pleasure to eat food that suits my tastes so well. Today is a blessed day! Hehehe.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "Thank you for cooking these for me. This time around, you are the one healing me!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Oh, uh, oh dear...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Here you go! This is the gift I got for your birthday, along with my exclusive autograph! Hehe, when my next song comes out, I'll make sure you're the first one to hear it! Happy birthday!",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "A dance from Barbara, to bring you more healing!",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "지지해줘서 고마워요~ 안 돼, 너무 흥분한 것 같아… 심장이 터질 듯이 빨리 뛰고 있네요",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Aw, thank you so much for your support! Oh no, I'm too excited, my heart just can't stop racing!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "계속 강해지는 비결을 알려줘요~ 에? 당신만 믿으면 된다구요? 그건 안 돼요. 저도 함께 노력해야 해요!",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Please, tell me how I can be stronger! Just leave it up to you? No, no, that won't do! I want to help too!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "당신과 함께 여행하면서 무대는 경계가 없다는 걸 느끼게 됐어요. 고마워요! 좋아! 같이 주문을 외워볼까요? 셋, 둘, 하나! 바바라, 달려!",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Traveling with you, I have discovered that the world is my stage! Thank you so much! *giggles* Ok! Let's shout it out one more time! Three, two, one — Go Barbara, go!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "내가 모두를 지킬 거야!",
+                "Title": "Elemental Skill: I",
+                "Content": "I'll protect us!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "기운 차리세요!",
+                "Title": "Elemental Skill: II",
+                "Content": "Let's dance!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "공연, 시작!",
+                "Title": "Elemental Skill: III",
+                "Content": "Let the show begin!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "♪랄라라라라라라~",
+                "Title": "Elemental Burst: I",
+                "Content": "♪La la-la-la-la~",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "준비됐나요~",
+                "Title": "Elemental Burst: II",
+                "Content": "Ready, steady, go!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "모두들 힘내세요!",
+                "Title": "Elemental Burst: III",
+                "Content": "Come on, we can do it!",
                 "Tips": []
             },
             {
-                "Title": "대시 시작 · 첫 번째",
-                "Content": "바바라, 달려!",
+                "Title": "Sprint Start: I",
+                "Content": "Go Barbara, go!",
                 "Tips": []
             },
             {
-                "Title": "대시 종료 · 첫 번째",
-                "Content": "후… 후… 괜찮아!",
+                "Title": "Sprint End: I",
+                "Content": "*pant*... I'm fine!",
                 "Tips": []
             },
             {
-                "Title": "대시 종료 · 두 번째",
-                "Content": "침착해, 따라갈 수 있어!",
+                "Title": "Sprint End: II",
+                "Content": "*pant* Keep going...",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "노래로도 이런 즐거움을 주고 싶어요",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "This is the kind of surprise I could sing about.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "반짝반짝해요!",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Oh, look at it sparkle!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "음음♪ 운이 정말 좋은 날이네요~",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Hmm hmm hmm♪ Things are going so smoothly today~",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "전 상관없어요!",
+                "Title": "Low HP: I",
+                "Content": "Don't worry about me!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "모두를 위해, 전…",
+                "Title": "Low HP: II",
+                "Content": "I can't stop now, they need me!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "더 버틸 수 있어요…",
+                "Title": "Low HP: III",
+                "Content": "Gotta keep trying!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "당신이… 다치는 건 원치 않아요",
+                "Title": "Ally at Low HP: I",
+                "Content": "I don't want to see you hurt...",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "제가 치료하게 해주세요. 부탁이에요!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Please, let me tend to your wounds!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "좀 기운이 없어…",
+                "Title": "Fallen: I",
+                "Content": "I feel... a little weak...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "사람들 목소리가 들리지 않아…",
+                "Title": "Fallen: II",
+                "Content": "Why has everyone stopped singing?",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "언니…",
+                "Title": "Fallen: III",
+                "Content": "Sister...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "아야…",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ouchie!",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "싫어…",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Oh no!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "믿고 제게 맡기세요",
+                "Title": "Joining Party: I",
+                "Content": "I'll take care of it.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "바바라도 열심히 할게요!",
+                "Title": "Joining Party: II",
+                "Content": "Wish me luck!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "같이 힘내요!",
+                "Title": "Joining Party: III",
+                "Content": "We can do this!",
                 "Tips": []
             }
         ]
@@ -456,15 +456,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340000,
-                "Name": "빛나는 협주",
-                "Desc": "바바라의 해변 코스튬. 상큼한 여름 분위기를 물씬 풍기는 예쁜 스커트로 시원한 바다 내음이 나는 듯하다",
+                "Name": "Summertime Sparkle",
+                "Desc": "Barbara's beach attire. This pretty skirt brims with summer vitality and carries with it a cool ocean breeze.",
                 "Icon": "UI_AvatarIcon_BarbaraCostumeSummertime",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "순수한 기대",
-                "Desc": "바바라의 코스튬. 바바라의 스타일이 잘 살아있는 페보니우스 성당의 부제 제복이다",
+                "Name": "Innocent Longing",
+                "Desc": "Barbara's outfit. A Deaconess's uniform from the Church of Favonius with a unique Barbara streak running through it.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -472,9 +472,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108040,
             "JD": 108039,
-            "Name": "<b>매운맛 스튜</b>",
-            "Eff": "파티 내 모든 캐릭터의 대시 시 소모하는 스태미나가 25% 감소한다. 지속 시간: 1500초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "바바라의 특제 요리. 별 모양으로 자른 당근이 아주 귀엽다. 근데… 왜 혀가 마비될 정도로 매운 거야!",
+            "Name": "<b></b>",
+            "Eff": "Decreases all party members' sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Barbara's specialty. Carrots cut into cute little stars make this dish... Wait, AHH, where did this spiciness come from!?",
             "Recipe": {
                 "100061": 2,
                 "110002": 2,
@@ -482,8 +482,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>바바라·흐름</b>",
-            "Desc": "명함 스킨.<br>어떤 게 흐를까? 치유의 샘물과 바바라의 노래, 그리고 멜로디",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>When Barbara sings, her melodic voice flows like the tender healing of a clear spring.",
             "Pic": "UI_NameCardPic_Barbara_P"
         }
     }

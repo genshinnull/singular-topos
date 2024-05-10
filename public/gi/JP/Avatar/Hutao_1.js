@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 往生秘伝槍法",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大6段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Secret Spear of Wangsheng",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "46.886%",
                                     "50.083%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "48.254%",
                                     "51.544%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "61.05%",
                                     "65.212%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "65.641%",
                                     "70.117%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "33.274%+35.2%",
                                     "35.542%+37.6%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6段ダメージ",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "85.958%",
                                     "91.819%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack",
                                 "ParamLevelList": [
                                     "135.96%",
                                     "145.23%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "65.419%",
                                     "69.88%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "130.811%/163.39%",
                                     "139.73%/174.53%",
@@ -224,54 +224,54 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "蝶導来世",
-                        "Desc": "燃え続ける炎のみが、この世の不浄を払うことができる。<br>一定のHPを消費して、周囲の敵をノックバックし、冥蝶の舞状態に入る。<br><br><color style='color:#FFD780;'>冥蝶の舞</color><br> · 胡桃のHP上限を基準に攻撃力がアップする。この効果でアップできる攻撃力の最大値は、胡桃の基礎攻撃力の400%まで。<br> · 攻撃ダメージは<color style='color:#FF9999;'>炎元素ダメージ</color>となり、元素付与によって他の元素に変化することはない。<br> · 重撃は敵に血梅香効果を与える。<br> · 胡桃の中断耐性がアップする。<br><br><color style='color:#FFD780;'>血梅香</color><br>血梅香状態の敵は、4秒毎に1度、<color style='color:#FF9999;'>炎元素ダメージ</color>を受ける。このダメージは元素スキルダメージと見なされる。<br>同一ターゲットに付与される血梅香効果は同時に最大1つまで。また、血梅香効果の継続時間は効果を付与した胡桃のみが更新可能。<br><br><color style='color:#FFD780;'>冥蝶の舞</color>は継続時間終了時、または胡桃の退場や戦闘不能時に解除される。<br><br><i>胡桃が学んだ秘伝の槍法、その教えの一句目は「槍よ切り開け黄泉の道、蝶よ引き寄せ来世の橋。」</i>",
+                        "Name": "Guide to Afterlife",
+                        "Desc": "Only an unwavering flame can cleanse the impurities of this world.<br>Hu Tao consumes a set portion of her HP to knock the surrounding enemies back and enter the Paramita Papilio state.<br><br><color style='color:#FFD780;'>Paramita Papilio</color><br> · Increases Hu Tao's ATK based on her Max HP at the time of entering this state. ATK Bonus gained this way cannot exceed 400% of Hu Tao's Base ATK.<br> · Converts attack DMG to <color style='color:#FF9999;'>Pyro DMG</color>, which cannot be overridden by any other elemental infusion.<br> · Charged Attacks apply the Blood Blossom effect to the enemies hit.<br> · Increases Hu Tao's resistance to interruption.<br><br><color style='color:#FFD780;'>Blood Blossom</color><br>Enemies affected by Blood Blossom will take <color style='color:#FF9999;'>Pyro DMG</color> every 4s. This DMG is considered Elemental Skill DMG.<br>Each enemy can be affected by only one Blood Blossom effect at a time, and its duration may only be refreshed by Hu Tao herself.<br><br><color style='color:#FFD780;'>Paramita Papilio</color> ends when its duration is over, or Hu Tao has left the battlefield or fallen.<br><br><i>Hu Tao's Secret Spear technique is based on several rules, the first of which is: \"The spear opens the path to the afterlife, and the butterflies bridge this world and the next.\"</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Hutao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキル消費",
+                                "Desc": "Activation Cost",
                                 "ParamLevelList": [
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP",
-                                    "30.0%現在HP"
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP",
+                                    "30.0% Current HP"
                                 ]
                             },
                             {
-                                "Desc": "攻撃力アップ",
+                                "Desc": "ATK Increase",
                                 "ParamLevelList": [
-                                    "3.841%HP上限",
-                                    "4.071%HP上限",
-                                    "4.301%HP上限",
-                                    "4.6%HP上限",
-                                    "4.83%HP上限",
-                                    "5.06%HP上限",
-                                    "5.359%HP上限",
-                                    "5.658%HP上限",
-                                    "5.957%HP上限",
-                                    "6.256%HP上限",
-                                    "6.555%HP上限",
-                                    "6.854%HP上限",
-                                    "7.153%HP上限",
-                                    "7.452%HP上限",
-                                    "7.751%HP上限"
+                                    "3.841% Max HP",
+                                    "4.071% Max HP",
+                                    "4.301% Max HP",
+                                    "4.6% Max HP",
+                                    "4.83% Max HP",
+                                    "5.06% Max HP",
+                                    "5.359% Max HP",
+                                    "5.658% Max HP",
+                                    "5.957% Max HP",
+                                    "6.256% Max HP",
+                                    "6.555% Max HP",
+                                    "6.854% Max HP",
+                                    "7.153% Max HP",
+                                    "7.452% Max HP",
+                                    "7.751% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "血梅香ダメージ",
+                                "Desc": "Blood Blossom DMG",
                                 "ParamLevelList": [
                                     "64.0%",
                                     "68.8%",
@@ -291,76 +291,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "血梅香継続時間",
+                                "Desc": "Blood Blossom Duration",
                                 "ParamLevelList": [
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒",
-                                    "8.0秒"
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒"
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒",
-                                    "16.0秒"
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s",
+                                    "16.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "安神秘法",
-                        "Desc": "灼熱の魂を振り回し、広範囲に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br>敵に命中した時、胡桃のHP上限を基準に自身のHPが回復する。この効果は命中した敵1体毎に発動し、最大で5体まで効果が発動する。<br>胡桃のHPが50%以下の時、より高いダメージと回復効果を持つ。<br><br><i>既にこの世を去った者がまだ元気そうにしていると、往生堂は焦燥や不安に駆られる。火葬は胡桃の心を一番落ち着かせることができる手段である。そのため、彼女は焦燥すればするほど、火力が上昇する。</i>",
+                        "Name": "Spirit Soother",
+                        "Desc": "Commands a blazing spirit to attack, dealing <color style='color:#FF9999;'>Pyro DMG</color> in a large AoE.<br>Upon striking the enemy, regenerates a percentage of Hu Tao's Max HP. This effect can be triggered up to 5 times, based on the number of enemies hit.<br>If Hu Tao's HP is below or equal to 50% when the enemy is hit, both the DMG and HP Regeneration are increased.<br><br><i>Supernatural activity by those who have already left this world is a source of great anxiety for the Wangsheng Funeral Parlor. In such cases, cremation always lets Hu Tao find peace of mind. The more anxious she feels, the stronger the flame.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Hutao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "303.272%",
                                     "321.432%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低HP時スキルダメージ",
+                                "Desc": "Low HP Skill DMG",
                                 "ParamLevelList": [
                                     "379.09%",
                                     "401.79%",
@@ -400,67 +400,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "スキル回復量",
+                                "Desc": "Skill HP Regeneration",
                                 "ParamLevelList": [
-                                    "6.262%HP上限",
-                                    "6.638%HP上限",
-                                    "7.012%HP上限",
-                                    "7.5%HP上限",
-                                    "7.875%HP上限",
-                                    "8.25%HP上限",
-                                    "8.737%HP上限",
-                                    "9.225%HP上限",
-                                    "9.713%HP上限",
-                                    "10.2%HP上限",
-                                    "10.688%HP上限",
-                                    "11.175%HP上限",
-                                    "11.663%HP上限",
-                                    "12.15%HP上限",
-                                    "12.638%HP上限"
+                                    "6.262% Max HP",
+                                    "6.638% Max HP",
+                                    "7.012% Max HP",
+                                    "7.5% Max HP",
+                                    "7.875% Max HP",
+                                    "8.25% Max HP",
+                                    "8.737% Max HP",
+                                    "9.225% Max HP",
+                                    "9.713% Max HP",
+                                    "10.2% Max HP",
+                                    "10.688% Max HP",
+                                    "11.175% Max HP",
+                                    "11.663% Max HP",
+                                    "12.15% Max HP",
+                                    "12.638% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "低HP時スキル回復量",
+                                "Desc": "Low HP Skill Regeneration",
                                 "ParamLevelList": [
-                                    "8.35%HP上限",
-                                    "8.85%HP上限",
-                                    "9.35%HP上限",
-                                    "10.0%HP上限",
-                                    "10.5%HP上限",
-                                    "11.0%HP上限",
-                                    "11.65%HP上限",
-                                    "12.3%HP上限",
-                                    "12.95%HP上限",
-                                    "13.6%HP上限",
-                                    "14.25%HP上限",
-                                    "14.9%HP上限",
-                                    "15.55%HP上限",
-                                    "16.2%HP上限",
-                                    "16.85%HP上限"
+                                    "8.35% Max HP",
+                                    "8.85% Max HP",
+                                    "9.35% Max HP",
+                                    "10.0% Max HP",
+                                    "10.5% Max HP",
+                                    "11.0% Max HP",
+                                    "11.65% Max HP",
+                                    "12.3% Max HP",
+                                    "12.95% Max HP",
+                                    "13.6% Max HP",
+                                    "14.25% Max HP",
+                                    "14.9% Max HP",
+                                    "15.55% Max HP",
+                                    "16.2% Max HP",
+                                    "16.85% Max HP"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "蝶隠の時",
-                        "Desc": "<color style='color:#FFD780;'>蝶導来世</color>による<color style='color:#FFD780;'>冥蝶の舞</color>状態終了後、チーム全員（胡桃自身を除く）の会心率+12%、継続時間8秒。",
+                        "Name": "Flutter By",
+                        "Desc": "When a <color style='color:#FFD780;'>Paramita Papilio</color> state activated by <color style='color:#FFD780;'>Guide to Afterlife</color> ends, all allies in the party (excluding Hu Tao herself) will have their CRIT Rate increased by 12% for 8s.",
                         "Icon": "UI_Talent_S_Hutao_05"
                     },
                     {
-                        "Name": "血のかまど",
-                        "Desc": "胡桃のHPが50%以下の時、<color style='color:#FF9999;'>炎元素ダメージ</color>+33%。",
+                        "Name": "Sanguine Rouge",
+                        "Desc": "When Hu Tao's HP is equal to or less than 50%, her <color style='color:#FF9999;'>Pyro DMG Bonus</color> is increased by 33%.",
                         "Icon": "UI_Talent_S_Hutao_06"
                     },
                     {
-                        "Name": "多々益善",
-                        "Desc": "料理を完璧調理した時、18%の確率で「微妙な」品質の同一料理を獲得する。",
+                        "Name": "The More the Merrier",
+                        "Desc": "When Hu Tao cooks a dish perfectly, she has a 18% chance to receive an additional \"Suspicious\" dish of the same type.",
                         "Icon": "UI_Talent_Cook_ExtraFailedItem"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "朱色の花束",
-                        "Desc": "<color style='color:#FFD780;'>蝶導来世</color>による<color style='color:#FFD780;'>冥蝶の舞</color>状態の時、胡桃の重撃はスタミナを消費しない。",
+                        "Name": "Crimson Bouquet",
+                        "Desc": "While in a <color style='color:#FFD780;'>Paramita Papilio</color> state activated by <color style='color:#FFD780;'>Guide to Afterlife</color>, Hu Tao's Charged Attacks do not consume Stamina.",
                         "Icon": "UI_Talent_S_Hutao_03"
                     },
                     {
                         "Level": 2,
-                        "Name": "晴れのち雨",
-                        "Desc": "<color style='color:#FFD780;'>血梅香</color>のダメージ量が胡桃のHP上限の10%分アップする。<br>また、<color style='color:#FFD780;'>安神秘法</color>は命中した敵に<color style='color:#FFD780;'>血梅香</color>効果を与える。",
+                        "Name": "Ominous Rainfall",
+                        "Desc": "Increases the <color style='color:#FFD780;'>Blood Blossom</color> DMG by an amount equal to 10% of Hu Tao's Max HP at the time the effect is applied.<br>Additionally, <color style='color:#FFD780;'>Spirit Soother</color> will also apply the <color style='color:#FFD780;'>Blood Blossom</color> effect.",
                         "Icon": "UI_Talent_S_Hutao_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "血色の儀",
-                        "Desc": "<color style='color:#FFD780;'>蝶導来世</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Lingering Carmine",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guide to Afterlife</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Hutao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "花室の添い寝",
-                        "Desc": "胡桃自ら与えた<color style='color:#FFD780;'>血梅香</color>状態の敵が倒されると、周囲のチーム全員（胡桃自身を除く）の会心率+12%、継続時間15秒。",
+                        "Name": "Garden of Eternal Rest",
+                        "Desc": "Upon defeating an enemy affected by a <color style='color:#FFD780;'>Blood Blossom</color> that Hu Tao applied herself, all nearby allies in the party (excluding Hu Tao herself) will have their CRIT Rate increased by 12% for 15s.",
                         "Icon": "UI_Talent_S_Hutao_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "漂う花の香り",
-                        "Desc": "<color style='color:#FFD780;'>安神秘法</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Floral Incense",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Soother</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Hutao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "冥蝶の抱擁",
-                        "Desc": "胡桃のHPが25%以下、または戦闘不能に至るダメージを受けた時に発動：<br>このダメージで胡桃が戦闘不能になることはない。また、次の10秒間、胡桃の全元素耐性及び物理耐性+200%、会心率+100%、中断耐性大幅アップ。<br>この効果は胡桃のHPが1の時に自動で発動される。<br>60秒毎に1回のみ発動可能。",
+                        "Name": "Butterfly's Embrace",
+                        "Desc": "Triggers when Hu Tao's HP drops below 25%, or when she suffers a lethal strike:<br>Hu Tao will not fall as a result of the DMG sustained. Additionally, for the next 10s, her All Elemental and Physical RES is increased by 200%, her CRIT Rate is increased by 100%, and her resistance to interruption is greatly increased.<br>This effect triggers automatically when Hu Tao has 1 HP left.<br>Can only occur once every 60s.",
                         "Icon": "UI_Talent_S_Hutao_04"
                     }
                 ]

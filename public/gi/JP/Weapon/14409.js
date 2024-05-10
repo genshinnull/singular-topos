@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "通常攻撃と重撃が命中する時、50%の確率で昭心法珠を一つ発射し、敵に攻撃力の <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>270%</color> / <color style='color:#99FFFFFF'>300%</color> / <color style='color:#99FFFFFF'>330%</color> / <color style='color:#99FFFFFF'>360%</color> のダメージを与える。敵同士に最大4回跳ね返る。この効果は <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>8</color> 秒毎に1回のみ発動可能。"
+                    " "
                 ]
             }
         }

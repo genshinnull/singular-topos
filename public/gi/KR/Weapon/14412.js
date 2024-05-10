@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "일반 공격과 강공격이 적에게 명중 시 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> 의 확률로 적의 위쪽에 영원의 얼음 결정을 생성한 후 떨궈서 공격력 <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>95%</color> / <color style='color:#99FFFFFF'>110%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>140%</color> 의 범위 피해를 준다. 적이 만약 얼음 원소의 영향을 받으면 공격력 <color style='color:#99FFFFFF'>200%</color> / <color style='color:#99FFFFFF'>240%</color> / <color style='color:#99FFFFFF'>280%</color> / <color style='color:#99FFFFFF'>320%</color> / <color style='color:#99FFFFFF'>360%</color> 의 피해를 준다. 해당 효과는 10초마다 1회 발동한다"
+                    " "
                 ]
             }
         }

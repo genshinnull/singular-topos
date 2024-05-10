@@ -3,12 +3,12 @@
 var _tut_2 = [
     {
         "_id": 13332,
-        "N": "공명 말미잘",
-        "S": "튜토리얼",
+        "N": "Resonant Anemone",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RhythmAnemone01",
-                "D": "이 기묘한 해저 생물은 소라 문어가 연주한 곡과 공명할 수 있습니다. 지속적으로 곡의 영향을 받으면 @공명 상태#에 진입합니다.<br>「악장」의 힘으로 소라 문어의 운동 상태를 바꾸면 주변의 공명 말미잘에게 영향을 줄 수 있습니다"
+                "D": "This marvelous marine creature can resonate with the tune played by the Washer Octopus. It will enter a @resonant state# when continuously affected by music.<br>Use the power of the \"symphony\" to change the movement state of the Washer Octopus such that it can affect a nearby Resonating Anemone."
             }
         ],
         "Y": 2,
@@ -16,16 +16,16 @@ var _tut_2 = [
     },
     {
         "_id": 13327,
-        "N": "빛나고 말하는 고양이?",
-        "S": "튜토리얼",
+        "N": "A Shining, Talking Cat?",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusCat01",
-                "D": "「우스」와 함께 깊은 물속에 있는 지난날의 나라를 탐험해보세요!"
+                "D": "Follow \"Osse\" and explore the ancient realm that lies beneath the deep waters!"
             },
             {
                 "I": "UI_DITutorial_RemusCat02",
-                "D": "「우스」와 함께하는 모험의 여정에서는 언제든 우스와의 @대화#를 통해 더 많은 정보를 얻을 수 있습니다.<br>시간 날 때 @쓰다듬는# 것도 잊지 마세요!"
+                "D": "While adventuring with \"Osse,\" you can @talk# to him at any time to get additional information.<br>Don't forget to @pet# him from time to time, alright?"
             }
         ],
         "Y": 2,
@@ -33,12 +33,12 @@ var _tut_2 = [
     },
     {
         "_id": 7012,
-        "N": "밤바람 호른",
-        "S": "간편 아이템",
+        "N": "Nightwind Horn",
+        "S": "Gadgets",
         "T": [
             {
                 "I": "UI_Tutorial_FrenchHorn_01",
-                "D": "연주 시 음표 버튼을 홀드하면 「밤바람 호른」으로 장음을 연주할 수 있습니다"
+                "D": "During your performance, you can hold the note button to cause the Nightwind Horn to play a long note."
             }
         ],
         "Y": 2,
@@ -46,20 +46,20 @@ var _tut_2 = [
     },
     {
         "_id": 13280,
-        "N": "황금 잉어 도약",
-        "S": "튜토리얼",
+        "N": "Golden Carp's Leap",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_CarpJumpBall_G_01",
-                "D": "침옥 협곡 야외에서는 가끔 흩어져있는 선력을 흡수해 공중을 부유하는 기묘한 물방울을 만날 수 있습니다. 부금이 부여한 선력을 이용하면 잠깐 동안 황금 잉어로 변신해 자유롭게 물방울 속으로 들어갈 수 있습니다"
+                "D": "You may glimpse wondrous pearls of water scattered in the wilds of Chenyu Vale that have absorbed errant adeptal energy and now float. Use the adeptal energy granted by Fujin to briefly transform into a Golden Carp Fish and enter them."
             },
             {
                 "I": "UI_CarpJumpBall_G_02",
-                "D": "물방울 속에 머무는 동안 자유롭게 이동 방향을 선택할 수 있고, 점프 버튼을 홀드해 수직으로 움직일 수도 있습니다"
+                "D": "Once you're inside the pearls of water, you can go anywhere you please, and you can hold the jump button to leave vertically."
             },
             {
                 "I": "UI_CarpJumpBall_G_03",
-                "D": "이런 방식으로 전설 속의 황금 잉어처럼 자유자재로 산과 숲을 드나들어 보세요"
+                "D": "This way, you can cross over the mountains and forests with ease — just like the Golden Carp Fish in legends of yore!"
             }
         ],
         "Y": 2,
@@ -67,16 +67,16 @@ var _tut_2 = [
     },
     {
         "_id": 13279,
-        "N": "「뾰로통 선상」",
-        "S": "튜토리얼",
+        "N": "Wrathful Simulacrum",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_ShootingStatue_G_01",
-                "D": "특이한 모양의 석상. 부금이 부여한 선력을 사용하면, 황금 잉어로 변신해 드나들 수 있는 물방울을 발사합니다"
+                "D": "Use the adeptal energy granted by Fujin on such peculiar stone statues to launch orbs of water in the shape of Golden Carp in the direction of your choice."
             },
             {
                 "I": "UI_ShootingStatue_G_02",
-                "D": "석상이지만 어째서인지 뾰로통해 보입니다. 이것의 원형은 과연 무엇일까요…<br>비록 잔뜩 화난 모습이지만, 당신이 어떠한 선택을 내려도 이 석상은 화를 내지 않습니다"
+                "D": "It may be a stone carving, but for some reason, it looks rather annoyed. Curious...<br>No need to fret. These huffy-looking stone carvings won't truly get mad at you regardless of your choices."
             }
         ],
         "Y": 2,
@@ -84,16 +84,16 @@ var _tut_2 = [
     },
     {
         "_id": 13278,
-        "N": "「느긋느긋 선상」",
-        "S": "튜토리얼",
+        "N": "Carefree Simulacrum",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_ClicheStatue_G_01",
-                "D": "특이한 모양의 석상. 부금이 부여한 선력으로 이 무거워 보이는 석상을 쉽게 움직일 수 있습니다.<br>석상이지만 어째서인지 느긋해 보입니다. 이것의 원형은 과연 무엇일까요…"
+                "D": "A peculiar stone carving. Use the adeptal energy granted by Fujin to move these heavy-looking stone carvings with ease.<br>It may be a stone carving, but for some reason, it looks all too carefree. Curious, just what was it modeled after...?"
             },
             {
                 "I": "UI_ClicheStatue_G_02",
-                "D": "석상의 느긋한 대화를 듣고, 석상을 다시 정확한 자리에 배치하세요. 어떤 석상은 「원래 위치」로 돌아가기 싫어하니 주의해야 합니다"
+                "D": "Listen to their languid words and put them back in the correct places. But remember, not all the stone carvings will return to their original positions willingly."
             }
         ],
         "Y": 2,
@@ -101,12 +101,12 @@ var _tut_2 = [
     },
     {
         "_id": 13277,
-        "N": "「하늘하늘 선상」",
-        "S": "튜토리얼",
+        "N": "Flighty Simulacrum",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RunBirdRun_G_01",
-                "D": "특이한 모양의 석상. 이 석상에 다가가면 몸이 가벼워집니다. 조금만 뛰어도 평소에 닿지 않는 높은 곳까지 닿을 수 있습니다.<br>석상이지만 어째서인지 가벼운 느낌이 듭니다. 이것의 원형은 과연 무엇일까요…"
+                "D": "When you approach one of these peculiar stone carvings, you'll become light as a feather — Even a small hop can send you soaring to previously unattainable heights.<br>It may be a stone carving, but for some reason, it gives off a certain ineffable lightness. Curious, just what was it modeled after...?"
             }
         ],
         "Y": 2,
@@ -114,20 +114,20 @@ var _tut_2 = [
     },
     {
         "_id": 13276,
-        "N": "흐르는 연꽃의 풍경",
-        "S": "튜토리얼",
+        "N": "Scenes of Flowing Lotuses",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_LotusLight_G_01",
-                "D": "선력으로 강 사이에 흩어진 「흐르는 연꽃잔」을 밝힐 수 있습니다.<br>「흐르는 연꽃잔」의 상서로운 빛은 주위에 있는 연꽃등을 @잠시 동안# 밝힐 수 있습니다"
+                "D": "Use adeptal energy to light the Lotus Lamps strewn about the rivers.<br>Use the Lotus Lamps' auspicious light to @briefly# light nearby lotus lanterns."
             },
             {
                 "I": "UI_LotusLight_G_02",
-                "D": "선력을 이용해 「흐르는 연꽃잔」을 거둬들여, 일정 범위 내의 연꽃등을 밝히거나 다시 적절한 위치에 배치할 수 있습니다"
+                "D": "Adeptal energy can be used to pack up a Lotus Lantern such that it can light all Lotus Lanterns in an area around you, or to place it at a suitable location."
             },
             {
                 "I": "UI_LotusLight_G_03",
-                "D": "만약 한 구역 내에 있는 모든 연꽃등을 동시에 밝히면 기묘한 일이 발생할지도 모릅니다…"
+                "D": "If you can light all the lotus lanterns in a single area at once, something marvelous might happen..."
             }
         ],
         "Y": 2,
@@ -135,16 +135,16 @@ var _tut_2 = [
     },
     {
         "_id": 13275,
-        "N": "향기로운 옥솥",
-        "S": "튜토리얼",
+        "N": "Jade Incense Cauldron",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Incense_G_01",
-                "D": "선력으로 야외에 흩어져 있는 「옥솥」과 공명할 수 있습니다.<br>「옥솥」에 담긴 선력의 힘을 빌리면 @잠깐 동안# 선맥 경로에 있는 향로에 불을 붙일 수 있습니다"
+                "D": "Use adeptal energy to resonate with the Jade Cauldrons scattered throughout the mountains.<br>Use the adeptal energy contained within the Jade Cauldrons to @briefly light the censers on the path of the sacred veins#."
             },
             {
                 "I": "UI_Incense_G_02",
-                "D": "동시에 모든 향로에 불을 붙이면 기묘한 일이 발생할지도 모릅니다…"
+                "D": "If you can light all the censers at once, something marvelous might happen..."
             }
         ],
         "Y": 2,
@@ -152,16 +152,16 @@ var _tut_2 = [
     },
     {
         "_id": 13274,
-        "N": "「수천 년의 역사가 우리를 지켜보고 있다!」",
-        "S": "튜토리얼",
+        "N": "\"Millennia of History Have Their Eyes on Us!\"",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Building_G_01",
-                "D": "부금이 부여한 선력으로 이미 무너진 고대 유적들을 어느 정도 복구할 수 있습니다"
+                "D": "Use the adeptal energy granted by Fujin to restore the collapsed ancient ruins to some extent."
             },
             {
                 "I": "UI_Building_G_02",
-                "D": "자세히 유적의 모양을 관찰한 뒤, 각기 다른 물건을 정확한 방향으로 알맞은 위치에 배치하세요"
+                "D": "After taking a close look at the ruins, put each object back in the correct position and orientation."
             }
         ],
         "Y": 2,
@@ -169,16 +169,16 @@ var _tut_2 = [
     },
     {
         "_id": 13273,
-        "N": "성한 기운",
-        "S": "튜토리얼",
+        "N": "Miasma",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_YunqiBattle_G_01",
-                "D": "침옥 협곡의 산과 강 사이에는 예로부터 「성한 기운」이라고 불리는 이상 현상이 존재합니다. 일반인이 실수로 이 가스를 들이마시면 며칠 동안 두통과 답답함에 시달립니다"
+                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
             },
             {
                 "I": "UI_YunqiBattle_G_02",
-                "D": "성한 기운은 인간에게 치명적으로 위험하진 않지만, 오랫동안 그곳을 배회하는 야수와 마물은 성한 기운의 영향을 받아 평소보다 훨씬 난폭해졌습니다. 강한 마물일수록 더 큰 영향을 받습니다.<br>@마물의 우두머리#를 처치하면 해당 구역의 @성한 기운의 근원#을 찾아내 선력으로 정화시킬 수 있습니다"
+                "D": "Miasma may not be fatal to humans, but long-term exposure to it does affect wild animals and monsters, making them more violent than usual. The more powerful the monster, the more severe the effects.<br>Try defeating the @leader of the monsters#, before following the trail to the @source of the miasma# in the area and purifying it with adeptal energy."
             }
         ],
         "Y": 2,
@@ -187,15 +187,15 @@ var _tut_2 = [
     {
         "_id": 13272,
         "N": "",
-        "S": "튜토리얼",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_ImmortalHairpin_G_03",
-                "D": "적절한 위치로 이동시켰다면 「금옥 비녀」에서 뿜어져 나온 선인의 샘물이 잉어 석상에 있는 영력 구슬에 닿아 영력 구슬이 다시 활성화됩니다"
+                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
             },
             {
                 "I": "UI_YunqiBattle_G_01",
-                "D": "침옥 협곡의 산과 강 사이에는 예로부터 「성한 기운」이라고 불리는 이상 현상이 존재합니다. 일반인이 실수로 이 가스를 들이마시면 며칠 동안 두통과 답답함에 시달립니다"
+                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
             }
         ],
         "Y": 2,
@@ -203,20 +203,20 @@ var _tut_2 = [
     },
     {
         "_id": 13271,
-        "N": "금옥 폭포",
-        "S": "튜토리얼",
+        "N": "Jade Cascade",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_ImmortalHairpin_G_01",
-                "D": "부금이 부여한 선력으로 그녀가 남긴 「금옥 비녀」를 자유롭게 이동시킬 수 있습니다"
+                "D": "Use the adeptal energy granted by Fujin to freely move the Jade Hairpin she left behind."
             },
             {
                 "I": "UI_ImmortalHairpin_G_02",
-                "D": "「금옥 비녀」를 이동시켜 적당한 위치에 끼워 넣으세요"
+                "D": "Move the Jade Hairpin to insert it into the right place."
             },
             {
                 "I": "UI_ImmortalHairpin_G_03",
-                "D": "적절한 위치로 이동시켰다면 「금옥 비녀」에서 뿜어져 나온 선인의 샘물이 잉어 석상에 있는 영력 구슬에 닿아 영력 구슬이 다시 활성화됩니다"
+                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
             }
         ],
         "Y": 2,
@@ -224,20 +224,20 @@ var _tut_2 = [
     },
     {
         "_id": 13256,
-        "N": "궁극자의 탑의 광결합",
-        "S": "튜토리얼",
+        "N": "The Tower of Ipsissimus's Optical Couplers",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_GearLauncher_01",
-                "D": "탑에는 고도 특화 맞춤형 움직이는 장치와 엘리파스 빛줄기 생성기가 있습니다. 일부 층의 돔에는 @빛줄기를 발사할 수 있는 움직이는 휠 세트#가 존재하며, 대응하는 움직이는 장치 밸브로 @돌릴 수 있습니다#"
+                "D": "This tower contains highly specialized active machines and Eliphas Beam Emitters. The roofs of some floors will contain @beam-emitting assemblies# that you can @turn# using the corresponding mechanical valves."
             },
             {
                 "I": "UI_FontaineTutorial_GearLauncher_02",
-                "D": "이와 반대인 장치는 특별 맞춤형 빛줄기 접수기이며, 이름 그대로 @빛줄기를 접수해야 활성화됩니다#"
+                "D": "The matching item to this is a specially designed beam receptor. As the name suggests, it will only be activated after it @absorbs a beam#."
             },
             {
                 "I": "UI_FontaineTutorial_GearLauncher_03",
-                "D": "맞춤 빛줄기 생성기가 적재된 휠 세트는 장치를 통해 @수평 높이#를 조정할 수 있습니다"
+                "D": "The wheeled assembly carrying the custom beam emitter can use mechanical means to adjust its @horizontal position#."
             }
         ],
         "Y": 2,
@@ -245,12 +245,12 @@ var _tut_2 = [
     },
     {
         "_id": 13249,
-        "N": "거대한 조개!",
-        "S": "튜토리얼",
+        "N": "A Huge Shell!",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_BigShell_01",
-                "D": "@두드리면# 스트레스 반응으로 인해 열립니다. 안에 뭔가 대단한 물건이 들어 있을지도 모릅니다!"
+                "D": "After being @struck#, it may open in a stress reaction. Perhaps there's something amazing inside!"
             }
         ],
         "Y": 2,
@@ -258,12 +258,12 @@ var _tut_2 = [
     },
     {
         "_id": 13248,
-        "N": "에너지 흐름·두 번째",
-        "S": "튜토리얼",
+        "N": "Energy Flow (II)",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_RotateCanal_01",
-                "D": "에너지 흐름 통행에 필요한 「수로」의 코너에는 가끔 에너지 흐름 배치 장치가 있습니다. 장치의 형태를 통해 에너지 흐름의 통행 방향을 판단할 수 있습니다.<br>이런 배치 장치 근처에는 보통 방향을 제어할 수 있는 장치가 있습니다…"
+                "D": "On the \"channels\" required for energy to flow, sometimes corners will have dispatch devices that can adjust energy flow direction. Based on their shape, you may be able to determine the direction energy will flow.<br>And there are often mechanisms to change the direction of these dispatch devices nearby..."
             }
         ],
         "Y": 2,
@@ -271,12 +271,12 @@ var _tut_2 = [
     },
     {
         "_id": 13246,
-        "N": "에너지 흐름·첫 번째",
-        "S": "튜토리얼",
+        "N": "Energy Flow (I)",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SXFYReservoir_01",
-                "D": "이 유적에는 사전에 설치된 「수로」를 따라 졸졸 흐르는 기이한 물빛 에너지 흐름이 존재합니다.<br>또한 레일 위에는 이 에너지 흐름을 모을 수 있는 장치가 있는데, 이런 신비한 장치는 @승강기#를 통해 에너지 흐름을 더 높거나 더 낮은 층에 있는 「수로」로 이어줄 수 있습니다. 이 에너지 흐름을 유적 @중앙에 있는 대형 장치#로 이끄는 것이 최종 목표인 듯합니다"
+                "D": "Within these ruins, there are strange, water-colored energy flows, that seem to follow established \"channels\" as they flow along.<br>Additionally, there are devices on the tracks that can gather these energy flows. These strange devices can even use @lifts# to transfer these flows to high or lower-level \"channels.\" The final goal seems to be to guide this energy into the @large machine in the middle# of the ruins."
             }
         ],
         "Y": 2,
@@ -284,16 +284,16 @@ var _tut_2 = [
     },
     {
         "_id": 13244,
-        "N": "움직이는 장치·수직 승강 기둥과 엘리파스 빛줄기",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Vertical Lifting Columns and Eliphas Beams",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_ColumnRay_01",
-                "D": "승강 기둥에는 종종 빛줄기 접수 렌즈와 이와 연동된 @빛줄기 방사 렌즈#가 있습니다. 빛줄기가 접수 렌즈로 들어가면, @볼록 튀어나온# 방사 렌즈에서 발사됩니다"
+                "D": "Sometimes, there will be a beam receptor mirror and an associated @beam projector mirror# on a lifting column. When a beam shines on the receptor mirror, it will be emitted from the @convex# projector mirror."
             },
             {
                 "I": "UI_FontaineTutorial_ColumnRay_02",
-                "D": "승강 기둥에는 종종 공 모양의 빛줄기 중계기가 있습니다. 빛줄기를 수신한 빛줄기 중계기는 연동된 빛줄기 생성기를 통해 빛줄기를 발사합니다. 접수 수정으로 빛줄기 생성기의 방향을 제어할 수 있습니다"
+                "D": "Sometimes, lifting columns will have spherical beam relays. When they receive a beam, they will transfer it to the associated beam generator, which will project a beam outward. Receiver nodes can control the direction of the beam generator."
             }
         ],
         "Y": 2,
@@ -301,12 +301,12 @@ var _tut_2 = [
     },
     {
         "_id": 13243,
-        "N": "움직이는 장치·레일 세트와 엘리파스 빛줄기",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Track Assemblages and Eliphas Beams",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SliderRefractor_01",
-                "D": "레일 위에는 종종 공 모양의 빛줄기 @중계기#가 있는데, 조절 밸브 등의 장치로 이 중계기를 @움직일 수 있습니다#.<br>공 모양의 빛줄기 중계기는 빛을 접수하면 일정 방향을 향해 빛을 발사합니다"
+                "D": "There will sometimes be spherical beam @relays# on the tracks, and their @movement# can be @controlled# by regulating valves.<br>When they receive a beam, the beam relays will fire off another beam in a certain direction."
             }
         ],
         "Y": 2,
@@ -314,16 +314,16 @@ var _tut_2 = [
     },
     {
         "_id": 13242,
-        "N": "움직이는 장치·승강 기둥",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Lifting Column",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Column_01",
-                "D": "받침대에 있는 @「접수 수정」#을 이용해 @위아래#로 움직일 수 있는 기둥. 비록 원래 설계 의도에서 벗어난 방법이지만 이색 풍선 문어의 에너지로 접수 수정을 제어하면 받침대를 기준으로 기둥을 위아래로 움직일 수 있습니다.<br>일반적으로 받침대에 접수 수정이 @1개# 있는 승강 기둥은 상승한 다음 @시간에 따라 천천히 하강합니다#. 접수 수정이 @2개# 있으면 각각 @상승#과 @하강#을 모두 제어할 수 있습니다"
+                "D": "A movable column that can be @raised and lowered# through the crystal @receiver node# on the base. Though it is not the original design or intended use, the energy of the Xenochromatic Ball Octopus can control the receiver nodes, allowing it to be raised and lowered depending on its base.<br>Normally, when the base has @one# receiver node, after the column is raised it will @slowly fall again over time#, but with @two# receiver nodes, @raising# and @lowering# the column can be controlled separately."
             },
             {
                 "I": "UI_FontaineTutorial_Column_02",
-                "D": "승강 기둥은 가끔 지면이나 벽 반대편으로 뻗어나갈 수 있습니다"
+                "D": "Sometimes, the lifting column can extend to the other side of the ground or the wall."
             }
         ],
         "Y": 2,
@@ -331,12 +331,12 @@ var _tut_2 = [
     },
     {
         "_id": 13241,
-        "N": "움직이는 장치·엘리파스 빛줄기",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Eliphas Beam",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyWheel_03",
-                "D": "이 장치는 폰타인 자연철학이 미숙하던 시절 광학을 연구하기 위해 실험적으로 개발한 것으로 이 장치의 기본 요소는 @「빛줄기 생성기」#와 @「빛줄기 접수기」#입니다.<br>빛줄기 생성기는 가끔 조절 밸브와 비슷한 받침대 「빛줄기 접수기」에 설치되어 있는데, 이색 풍선 문어의 능력으로 제어해 회전시킬 수 있습니다"
+                "D": "This device was the result of early forays into optical science by the Institute of Natural Philosophy while they were still a budding academic organization. Its basic components include @\"beam generators\"# and @\"beam receivers.\"#<br>The beam generator must sometimes be installed on a \"beam receiver\" base similar to a regulating valve, and can be controlled and rotated through the use of energy from a Xenochromatic Ball Octopus."
             }
         ],
         "Y": 2,
@@ -344,16 +344,16 @@ var _tut_2 = [
     },
     {
         "_id": 13240,
-        "N": "움직이는 장치·레일 세트",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Track Assemblage",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Slider_01",
-                "D": "세트로 구성된 장치. 일반적인 구성 요소는 다음과 같습니다:<br>레일, 수정, 수정 받침대, 수정 운동 제어 장치(조절 밸브, 탄성 밸브 등), 일부 레일에는 배치 스위치도 있습니다.<br>@조절 밸브#와 같은 장치를 이용해 모든 수정을 @수정 받침대 위에 멈추게 하는 것#이 「도전」 목표입니다"
+                "D": "A set of mechanisms. Normally, the constituent components include:<br>Tracks, crystal chunks, crystal pedestals, and a device to operate the crystal chunks (such as regulating valves and feather valves), and sometimes the tracks will also have dispatch switches.<br>Using the @regulating valves# to place all the crystal chunks @on the crystal pedestals# is the goal of the challenge."
             },
             {
                 "I": "UI_FontaineTutorial_SliderStopper_01",
-                "D": "@배치 스위치#를 작동하면 @레일을 막을 수 있으며# 움직이는 사물은 레일을 통과할 수 없게 됩니다. 배치 스위치를 활용하면 연동해서 움직이는 수정들의 위치를 조정해 모든 수정을 수정 받침대 위에 멈추게 할 수 있습니다"
+                "D": "When the @dispatch switch# is activated, it will @block the tracks#, and ensure nothing on the tracks can pass through. Using the dispatch switch, you can coordinate the locations of multiple crystal chunks, and ensure they come to a stop on the crystal pedestals."
             }
         ],
         "Y": 2,
@@ -361,12 +361,12 @@ var _tut_2 = [
     },
     {
         "_id": 13239,
-        "N": "움직이는 장치·탄성 밸브",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Feather Valve",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyWheel_02",
-                "D": "@1개의 「접수 수정」#으로 장치 밸브가 양방향으로 회전하게 만들 수 있습니다. 비록 원래 설계 의도에서 벗어난 방법이지만 이색 풍선 문어의 에너지는 접수 수정을 밀어 탄성 밸브를 한 방향으로 움직이게 할 수 있습니다. 물 흐름이 멈추면 탄성 밸브는 @원위치로 자동 복귀합니다#. 해당 밸브와 연동된 장치도 따라 움직입니다.<br>가끔은 밸브의 잃어버린 접수 수정을 찾아야 할 수도 있습니다"
+                "D": "Use @one crystal \"receiver node\"# to create a bidirectional valve. Though it is not the original design or intended use, the energy of the Xenochromatic Ball Octopus can push the receiver nodes, pushing the feather valve to operate in one direction. After the current stops, the feather valve will @automatically revolve back to its original position#. Associated or connected mechanisms will operate along with the valve.<br>Sometimes the missing receiver nodes need to be found."
             }
         ],
         "Y": 2,
@@ -374,12 +374,12 @@ var _tut_2 = [
     },
     {
         "_id": 13238,
-        "N": "움직이는 장치·조절 밸브",
-        "S": "튜토리얼",
+        "N": "Operable Mechanism: Regulating Valve",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyWheel_01",
-                "D": "@2개의 「접수 수정」#으로 장치 밸브가 @양방향으로 회전하게# 만들 수 있습니다. 비록 원래 설계 의도에서 벗어난 방법이지만 이색 풍선 문어의 에너지는 접수 수정을 밀어 조절 밸브를 시계 방향 또는 반시계 방향으로 돌게 하여 연동된 장치를 움직일 수 있습니다.<br>가끔은 밸브의 잃어버린 접수 수정을 찾아야 할 수도 있습니다"
+                "D": "Use @two crystal \"receiver nodes\"# to create a @bidirectional# valve. Though it is not the original design or intended use, the energy of the Xenochromatic Ball Octopus can push the receiver nodes, adjusting the valve direction clockwise or counterclockwise, and operating it and associated mechanisms in this way.<br>Sometimes the missing receiver nodes need to be found."
             }
         ],
         "Y": 2,
@@ -387,16 +387,16 @@ var _tut_2 = [
     },
     {
         "_id": 13237,
-        "N": "위험한 자동 함포",
-        "S": "튜토리얼",
+        "N": "Dangerous Autocannons",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Shipcannon_01",
-                "D": "침몰선 근처에 등장하는 병기. 캐릭터가 사정거리 안에 있으면 @지속적으로 캐릭터를 목표로 삼고 공격합니다#"
+                "D": "A weapon that mostly appears near sunken ships. When a character appears within its line of sight and attack range, it will @lock on and attack#."
             },
             {
                 "I": "UI_FontaineTutorial_Shipcannon_02",
-                "D": "일반적으로 에너지 흐름을 따라가면 자동 함포의 잃어버린 @「접수 수정」#을 찾을 수 있습니다. 접수 수정을 함포 받침대에 @끼워 넣고#, 그것을 향해 @이색 풍선 문어의 에너지를 지속적으로 발동하면# 함포의 @제어권#을 획득합니다. 제어권을 획득하면 함포가 더 이상 캐릭터를 공격하지 않으며 수동으로 조작할 수 있습니다"
+                "D": "In most circumstances, you can follow the energy flow to find the missing crystal @\"receiver nodes\"# for the autocannons. After @inserting# the nodes into the ship's cannons, and by continually @releasing Xenochromatic Ball Octopus energy# at them, the ship's autocannon @control permissions# can be overridden. It will then cease attacking characters and can be manually controlled."
             }
         ],
         "Y": 2,
@@ -404,12 +404,12 @@ var _tut_2 = [
     },
     {
         "_id": 13236,
-        "N": "위치 에너지 공",
-        "S": "튜토리얼",
+        "N": "Potential Energy Orbs",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Golf_01",
-                "D": "이색 풍선 문어의 에너지를 받아들여 힘으로 전환해 @축적합니다#. 에너지가 끊기면 캐릭터가 바라보는 방향을 향해 그동안 모은 힘을 발사합니다.<br>위치 에너지 공 도전은 일반적으로 캐릭터를 감지할 수 있는 @금빛 표식#과 공존하며, 캐릭터가 금빛 표식 옆에 있을 때만 위치 에너지 공의 @목표 고리#가 생성됩니다"
+                "D": "Can receive energy from Xenochromatic Ball Octopuses and convert it into @stored# energy that can then be fired in the direction a character is facing when the energy flow is interrupted.<br>The Potential Energy Orb challenges usually exist alongside @golden signs# that can detect the presence of characters. Only when a character stands next to the golden sign will the @targeting reticle# for the Potential Energy Orb appear."
             }
         ],
         "Y": 2,
@@ -417,16 +417,16 @@ var _tut_2 = [
     },
     {
         "_id": 13234,
-        "N": "수정 부유꽃과 수정 부유 발판",
-        "S": "튜토리얼",
+        "N": "Floating Crystal Flowers and Floating Crystal Platforms",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Rotateflower_01",
-                "D": "독특한 성질을 지닌 광물과 식물의 결합체. 이색 풍선 문어의 에너지 영향을 받으면 @일정 시간 동안 회전합니다#. 수정 부유꽃이 회전하기 시작하면 수정 부유 발판이 나타납니다"
+                "D": "A peculiar combination of mineral and plant. When affected by the energy of the Xenochromatic Ball Octopus, it will begin @spinning for a period of time#. After Floating Crystal Flowers start spinning, Floating Crystal Platforms will appear."
             },
             {
                 "I": "UI_FontaineTutorial_Timefloor_01",
-                "D": "수정 부유 발판은 수정 부유꽃이 회전하면 나타났다가 투명해지고, 수정 부유꽃이 회전을 멈추면 사라집니다"
+                "D": "The Floating Crystal Platforms will appear as the Floating Crystal Flowers rotate, then become invisible, and finally disappear as the flowers cease spinning."
             }
         ],
         "Y": 2,
@@ -434,12 +434,12 @@ var _tut_2 = [
     },
     {
         "_id": 13233,
-        "N": "거대 모자 해파리",
-        "S": "튜토리얼",
+        "N": "Humongous Hat Jellyfish",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Jellyfish_01",
-                "D": "탄력이 넘치고 캐릭터를 흡수해 하늘까지 발사할 수 있는 신비한 폰타인 생물. 모자 해파리의 최종 진화 형태라고 합니다.<br>이색 풍선 문어의 에너지는 종종 이것을 다른 장소로 @밀어낼 수 있습니다#"
+                "D": "An extremely elastic Fontainian creature that can suck in and launch characters into the air. It is said to be the final evolutionary form of Hat Jellyfish.<br>The energy of the Xenochromatic Ball Octopus can sometimes be used to @move# them to other locations."
             }
         ],
         "Y": 2,
@@ -447,20 +447,20 @@ var _tut_2 = [
     },
     {
         "_id": 13232,
-        "N": "맑은 이슬 거품",
-        "S": "튜토리얼",
+        "N": "Dew Bubbles",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_FDBubble_01",
-                "D": "맑은 이슬 거품은 @공격을 받으면# 터지고 @물결을 방출합니다#. 이색 풍선 문어의 에너지로 거품을 @밀어내면# 위치를 변경할 수 있으며, 밀어낼 때 생성되는 고리로 터질 때의 물결 범위를 예측할 수 있습니다. 두 개의 소형 맑은 이슬 거품이 서로 접촉하면 더 큰 거품으로 @합쳐져# 터질 때 방출하는 물결의 영향 범위도 @더욱 커집니다#"
+                "D": "Dew Bubbles will burst when they are @attacked#, @releasing ripples#. They can be @moved# by the abilities of the Xenochromatic Ball Octopus, so this method may be used to change their position. When the Dew Bubbles are being moved, the circle that appears may be used to preview the area of effect of their ripples when they burst. When 2 small Dew Bubbles touch, they will @merge into# a large Dew Bubble, and when that bursts, it will release ripples with an @even larger# area of effect."
             },
             {
                 "I": "UI_FontaineTutorial_CreateBubble_01",
-                "D": "가끔 폰타인에서 볼 수 있는 「맑은 이슬 가지」는 맑은 이슬 거품을 생성합니다. 하지만 다른 사물과 마찬가지로 오염된 점막 안에 있으면 활력을 잃습니다"
+                "D": "Dew Branches that can sometimes be seen around can produce Dew Bubbles. But like many other things, when a contaminated bacterial mat surrounds them, they will cease their activity."
             },
             {
                 "I": "UI_FontaineTutorial_FDBubble_02",
-                "D": "이 물결은 조화의 파이프 도전을 완료하는 데 꼭 필요한 동시에 물 원소 비석 등 물 원소에 민감한 장치나 오브젝트와도 상호 작용할 수 있습니다"
+                "D": "These ripples are necessary to complete Harmonious Reed Pipe challenges, and can also interact with Hydro Elemental Monuments and other mechanisms and objects sensitive to the Hydro Element."
             }
         ],
         "Y": 2,
@@ -468,12 +468,12 @@ var _tut_2 = [
     },
     {
         "_id": 13231,
-        "N": "조화의 파이프",
-        "S": "튜토리얼",
+        "N": "Harmonious Reed Pipe",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Pipe_01",
-                "D": "조화의 파이프는 @맑은 이슬 거품#이 터질 때 방출되는 물결로 활성화할 수 있습니다. 위에 나타나는 @룬의 수량#은 도전 중 같은 세트에 속한 조화의 파이프 @활성화 시 지켜야 할 순서#를 뜻합니다. @룬의 수량이 같은# 조화의 파이프가 다수 존재할 경우, 해당 조화의 파이프들은 @동시에 활성화#시켜야 합니다"
+                "D": "The Harmonious Reed Pipe requires the ripples released by bursting @Dew Bubbles# to be activated. The @number of runes# displayed on top shows which @order is required to activate# the same group of Harmonious Reed Pipes for the challenge. When there are multiple Pipes with the @same number of runes#, then these Pipes must be @activated at the same time#."
             }
         ],
         "Y": 2,
@@ -481,12 +481,12 @@ var _tut_2 = [
     },
     {
         "_id": 13230,
-        "N": "이색 풍선 문어의 능력",
-        "S": "튜토리얼",
+        "N": "The Abilities of the Xenochromatic Ball Octopus",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Octopusability_01",
-                "D": "…기이한 물빛 에너지를 분사합니다. @홀드 시# 조준 및 지속 발동이 가능합니다"
+                "D": "...which is to spout out a strange water-colored energy. @Hold# to aim and release continuously."
             }
         ],
         "Y": 2,
@@ -494,12 +494,12 @@ var _tut_2 = [
     },
     {
         "_id": 13229,
-        "N": "이색 풍선 문어의 능력 생성기?",
-        "S": "튜토리얼",
+        "N": "A Machine With Xenochromatic Ball Octopus Abilities?",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SpraySeed_01",
-                "D": "가끔 지상에서 발견되는 독특한 생태 연구 장치. 기이한 바다의 원천이 안에 있는 원류바다 이종의 에너지를 인식했기 때문인지, 이 장치와 @상호작용#하면 육지에서도 해당 장치의 @주변 일정 범위 내에서# 이색 풍선 문어의 능력을 사용할 수 있습니다"
+                "D": "Sometimes you may see these strange ecological research devices on land. Perhaps because Transoceanic Sourcewater has identified the power of Fontemer Aberrants, after @interacting# with them, you can use the power of the Xenochromatic Ball Octopus @within a certain range# even when on land."
             }
         ],
         "Y": 2,
@@ -507,20 +507,20 @@ var _tut_2 = [
     },
     {
         "_id": 13228,
-        "N": "오염된 점막",
-        "S": "튜토리얼",
+        "N": "Contaminated Bacterial Mats",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Dirt01",
-                "D": "폰타인 야외에는 가끔 생명력이 과도하게 왕성하거나 또 다른 원인으로 인해 생긴——오염된 점막이 존재합니다. 점막의 오염 덩어리와 오염 코어는 이색 풍선 문어 등 @이색 원류바다 이종#의 능력으로 @제거#할 수 있습니다"
+                "D": "In the wilds of Fontaine, you may occasionally encounter these overly-lively — perhaps due to outside influences — contaminated bacterial mats. The contamination clots and contamination cores within can be @cleansed# by the abilities of the Xenochromatic Ball Octopus and other @Xenochromatic Fontemer Aberrants#."
             },
             {
                 "I": "UI_FontaineTutorial_Dirt02",
-                "D": "진화로 인해 오염 덩어리는 가끔 서로 @연결됩니다#. 연결된 덩어리를 재빨리 제거하지 않으면 기존에 제거했던 덩어리가 @다시 생성됩니다#.<br>오염 코어는 종종 @뚫을 수 없는 껍데기#로 공격을 막습니다. 일반적으로 주변에 있는 오염 덩어리를 먼저 제거해야 껍데기를 제거할 수 있습니다"
+                "D": "Due to evolution, sometimes contamination clots will @link# together with each other. If these connected contamination clots are not all cleansed, previously removed clots will @regenerate#.<br>Some contamination cores will be protected by an @impenetrable shell#, and the surrounding clots must all be cleansed before the shell is removed and the core can be attacked."
             },
             {
                 "I": "UI_FontaineTutorial_Dirt03",
-                "D": "일부 오염 코어는 진화를 통해 공격 능력까지 얻었습니다. 공격을 받으면 자신을 보호하거나 스스로 사냥을 통해 영양분을 획득합니다…"
+                "D": "Some contamination cores have even evolved the ability to attack, and will defend themselves. Others may actively hunt, seeking more nutrients..."
             }
         ],
         "Y": 2,
@@ -528,12 +528,12 @@ var _tut_2 = [
     },
     {
         "_id": 13226,
-        "N": "수선화 십자검",
-        "S": "튜토리얼",
+        "N": "Sword of Narzissenkreuz",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Sword",
-                "D": "수선화 십자와의 인연은 끝났지만 「성검」에는 아직도 힘이 남아 있습니다.<br>잠든 땅의 이야기에 나오는 마력으로 가득 찬 @작은 분수대#에서 세례를 받으면 「수선화 십자검」의 @프뉴마·우시아# 성질이 @변합니다#"
+                "D": "Your destiny with Narzissenkreuz has come to a conclusion, but power still remains within the Holy Blade.<br>Immersing the Sword of Narzissenkreuz in the @font# brimming with magical power within the story of Annapausis can @change# the sword's alignment @between pneuma and ousia#."
             }
         ],
         "Y": 2,
@@ -541,12 +541,12 @@ var _tut_2 = [
     },
     {
         "_id": 13183,
-        "N": "물이 너무 많아…",
-        "S": "튜토리얼",
+        "N": "You Don't Need That Much Water...",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_BubbleFruit_01",
-                "D": "많은 물 원소가 응집되어 만들어진 물수정 과일입니다.<br>내부 압력으로 인해 종종 물방울을 내뿜고, 일정량의 수분을 잃으면 주변으로 물결파를 내뿜어 다가오는 대상을 공격합니다.<br>원소 반응으로 물을 완전히 제거하면 안에 있는 내용물을 획득할 수 있을지도 모릅니다…"
+                "D": "A Jadewater Fruit condensed from an excessive amount of Hydro.<br>Due to its internal pressure, it will sometimes spew bubbles, and when it loses a certain amount of water, it will start spewing bubbles in all directions to attack nearby entities.<br>You may have to use Elemental Reactions to cause the Fruit to completely lose all its water if you want to obtain what it contains..."
             }
         ],
         "Y": 2,
@@ -554,12 +554,12 @@ var _tut_2 = [
     },
     {
         "_id": 13182,
-        "N": "이상한 뱀장어?",
-        "S": "튜토리얼",
+        "N": "Strange Eel?",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_InvisibleEel_01",
-                "D": "기이한 수중 생물. 해저에서 빠르게 이동합니다.<br>이색 칼날 가오리, 이색 중갑 게, 이색 탱탱 물범, 이색 해파리의 능력을 이용하면 해당 생물의 고속 이동을 잠시 멈출 수 있습니다"
+                "D": "A strange underwater lifeform that moves quickly across the seabed.<br>Use the abilities of the Xenochromatic Hunter's Ray, the Xenochromatic Armored Crab, the Xenochromatic Blubberbeast, or the Xenochromatic Jellyfish to temporarily stop these creatures from moving so quickly."
             }
         ],
         "Y": 2,
@@ -567,12 +567,12 @@ var _tut_2 = [
     },
     {
         "_id": 13181,
-        "N": "단압 장치",
-        "S": "튜토리얼",
+        "N": "Forging Press",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Hammer_01",
-                "D": "단압 공정 가동 시 단압 장치는 소재를 활성화 상태로 만듭니다. 소재가 황적색 빛을 발할 때 단압 망치로 단압을 진행하세요"
+                "D": "When the pressing process is activated, the press will cause the stock to enter an activated state. You need to activate the press when the stock gives off an orange-red light."
             }
         ],
         "Y": 2,
@@ -580,12 +580,12 @@ var _tut_2 = [
     },
     {
         "_id": 13180,
-        "N": "에너지 도둑",
-        "S": "튜토리얼",
+        "N": "Flying Energy Thief",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_CatchDevice_01",
-                "D": "지오드 갱도에 설치된 안전 보장 시설 중 하나로, 에너지 저장 장치를 지닌 개체를 적극적으로 추적해 소규모 폭발로 해당 에너지 저장 장치를 무효화합니다.<br>에너지 저장 장치가 없는 개체에는 아무런 위협이 되지 않으며, 그저 아름다운 공에 불과합니다"
+                "D": "This is said to be one of the security measures set up inside the Geode Mine Shaft. It will actively pursue entities carrying storage devices and will use small-yield explosions to disable those storage devices.<br>To anything that is not holding on to a storage device, however, they pose no threat at all and appear to be no more than pretty little balls."
             }
         ],
         "Y": 2,
@@ -593,16 +593,16 @@ var _tut_2 = [
     },
     {
         "_id": 13179,
-        "N": "각 방향의 연결 통로를 제어하는 구동 장치 밸브",
-        "S": "튜토리얼",
+        "N": "Multidirectional Connection Control Drive Valve",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_RotationDevice_01",
-                "D": "조작법이 굉장히 복잡한 기계 장치. 버려진 생산 구역의 통로를 열고 닫을 수 있습니다.<br>가동 후 화살표를 지닌 「코어 톱니바퀴 구동기」와 「톱니바퀴 구동기」가 움직입니다. @화살표들이 서로 마주할 때 조작해서 작동을 멈추면# 「코어 톱니바퀴 구동기」가 가리키는 연결 통로가 열립니다"
+                "D": "A mechanical device which is exceedingly complex to operate, it can open and close the paths that lead from the abandoned production zone in various directions.<br>When activated, the arrowhead-equipped Core Gear Drivetrain and Gear Drivetrain will turn. @Operate the device when the arrows are pointing in opposing directions to cause the device to stop spinning#, upon which the path indicated by the Core Gear Drivetrain's arrow will open."
             },
             {
                 "I": "UI_FontaineTutorial_RotationDevice_02",
-                "D": "조작법이 굉장히 복잡한 기계 장치. 버려진 생산 구역의 통로를 열고 닫을 수 있습니다.<br>가동 후 화살표를 지닌 「코어 톱니바퀴 구동기」와 「톱니바퀴 구동기」가 움직입니다. @화살표들이 서로 마주할 때 조작해서 작동을 멈추면# 「코어 톱니바퀴 구동기」가 가리키는 연결 통로가 열립니다"
+                "D": "A mechanical device which is exceedingly complex to operate, it can open and close the paths that lead from the abandoned production zone in various directions.<br>When activated, the arrowhead-equipped Core Gear Drivetrain and Gear Drivetrain will turn. @Operate the device when the arrows are pointing in opposing directions to cause the device to stop spinning#, upon which the path indicated by the Core Gear Drivetrain's arrow will open."
             }
         ],
         "Y": 2,
@@ -610,12 +610,12 @@ var _tut_2 = [
     },
     {
         "_id": 13178,
-        "N": "프로토타입 집광 렌즈",
-        "S": "튜토리얼",
+        "N": "Experimental Focusing Mirror",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_FocusMirror_01",
-                "D": "실험성 광학 결정체 부품을 장착한 집광 렌즈. 이미지가 가장 선명할 때 수동으로 보정하면 집광을 완료할 수 있습니다"
+                "D": "A convergence prism with experimental crystal light path components installed. If you initiate manual calibration at the point where the image is clearest, you can successfully complete the light convergence."
             }
         ],
         "Y": 2,
@@ -623,12 +623,12 @@ var _tut_2 = [
     },
     {
         "_id": 13177,
-        "N": "변이된 「중력이상 물」",
-        "S": "튜토리얼",
+        "N": "Transformed \"Allogravity-Condensed Water Body\"",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_PollutedWater_01",
-                "D": "냉각 부품에서 뿜어져 나온 에너지 흐름의 영향을 받아 변이가 일어난 위험한 물입니다.<br>이런 물 안에 오래 머물면 「혼잡한 에너지 흐름」이 계속해서 누적되며, 최대치로 누적되면 파티 내 모든 캐릭터가 익사합니다"
+                "D": "A dangerous liquid that has been modified somehow by the energy flowing from the condensation components.<br>If you remain within such a liquid for too long, you will accumulate Turbulent Energy Flow. If you hit the accumulation limit, all your characters will drown."
             }
         ],
         "Y": 2,
@@ -636,12 +636,12 @@ var _tut_2 = [
     },
     {
         "_id": 13176,
-        "N": "붉은 악당과 꼬마 악당",
-        "S": "튜토리얼",
+        "N": "Red Meanies and Mini Meanies",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_UnderwaterBac_01",
-                "D": "수중에서 습관적으로 통로를 점령해 버리는 위험한 생물. 다가오는 모든 것을 무차별 공격합니다. 범위 내의 모든 붉은 악당과 꼬마 악당을 짧은 시간 내에 처치하지 않으면, 이 악당들은 계속해서 다시 생겨납니다"
+                "D": "A dangerous creature that is accustomed to dominating underwater paths, and which will attack any entity that approaches it without discrimination. Defeat all Red Meanies and Mini Meanies in the elimination zone within a short time, or the Meanies Ringleader will keep regenerating."
             }
         ],
         "Y": 2,
@@ -649,12 +649,12 @@ var _tut_2 = [
     },
     {
         "_id": 13175,
-        "N": "이색 해파리의 능력",
-        "S": "튜토리얼",
+        "N": "Xenochromatic Jellyfish's Ability",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_JellyAbility_01",
-                "D": "…폭발 능력이 있는 모자 폭탄을 던집니다.<br>버튼을 @길게 누르면# 조준을 시작해 더 강력하고 영향 범위가 넓은 콰르릉 모자 폭탄을 배치할 수 있으며, 배치 후 @다시 버튼을 누르면# 콰르릉 모자 폭탄이 폭발합니다"
+                "D": "...is to throw hat-shaped bombs that explode at your command.<br>@Hold# to aim and place the Bing-Bang Hat Bomb, which has a stronger explosion and a wider AoE. @Press again# after placing to detonate it."
             }
         ],
         "Y": 2,
@@ -662,12 +662,12 @@ var _tut_2 = [
     },
     {
         "_id": 13174,
-        "N": "안정 장치",
-        "S": "튜토리얼",
+        "N": "Stabilizer",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Stabilizer_01",
-                "D": "안정되어 보이지만 실제로는 불안정한 장치. @고리가 파란 불이 들어온 검사 구역 범위 안에 있을 때# 장치를 공격해야 안정성을 회복합니다"
+                "D": "A device that seems stable, but in fact is not. You must hit the device @when the circle is within the blue-lit check zone# to stabilize it."
             }
         ],
         "Y": 2,
@@ -675,12 +675,12 @@ var _tut_2 = [
     },
     {
         "_id": 13173,
-        "N": "고정식 및 이동식 에너지 저장 장치",
-        "S": "튜토리얼",
+        "N": "Fixed Storage Device and Energy Transfer Device",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Battery_01",
-                "D": "에너지 저장 장치는 연구 단말기나 전이 단말기 같은 각종 장치에 에너지를 공급할 수 있습니다.<br>이동식 에너지 저장 장치를 줍고 운행을 멈춘 장치 옆에 배치하면 해당 장치가 기능을 회복합니다"
+                "D": "Storage devices can provide energy to Transfer and Research Terminals.<br>Pick up a portable storage device and put it next to a terminal that has stopped functioning to return it to normal operation."
             }
         ],
         "Y": 2,
@@ -688,12 +688,12 @@ var _tut_2 = [
     },
     {
         "_id": 13172,
-        "N": "전이 단말기",
-        "S": "튜토리얼",
+        "N": "Energy Transfer Terminal",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyCamera_01",
-                "D": "연구 단말기와 유사한 장치. 전이 포트 시야를 연결해 다양한 에너지 저장 장치의 에너지를 수집하거나 옮길 수 있습니다.<br>다른 전이 포트가 시야 내에 존재할 경우, @목표 포트를 조준해 선택하는 방식으로# 전이 포트 시야를 전환할 수 있고, 이미 수집한 에너지도 함께 옮길 수 있습니다.<br>에너지 전이 외에도 전이 포트는 시야 내의 그림 암호 편지를 문자로 전환할 수 있습니다"
+                "D": "A device that resembles a Research Terminal. You can access the Transfer Terminal's viewfinder to collect and transfer energy from different storage devices.<br>If there is another Transfer Terminal within your viewfinder, you can switch to that other Transfer Terminal's view by @aiming your crosshairs at said terminal and pressing it#. All collected energy will be transferred to said new terminal.<br>Other than transferring energy, a Transfer Terminal can also convert cipher letters within its view into text."
             }
         ],
         "Y": 2,
@@ -701,12 +701,12 @@ var _tut_2 = [
     },
     {
         "_id": 13211,
-        "N": "격투기장 도전",
-        "S": "튜토리얼",
+        "N": "Pankration Ring Challenge",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_MQBoxingGadget_01",
-                "D": "격투 과녁은 순서대로 튀어나오며 격투 과녁의 지시등이 파란색이 될 때 @격투 과녁이 올라온 순서에 따라# 공격해야 합니다. 순서에 맞춰 4라운드를 모두 성공하면 최종 도전에 성공하게 되고, 잘못된 목표를 일정 횟수 공격하면 실패합니다.<br>직접 도전을 중단하거나 도전 구역을 떠나도 도전에 실패합니다"
+                "D": "The targets will come up in order. When the targeting light turns blue, you must attack the targets @in the order in which they came up#. Successfully following this order 4 times will complete the challenge. Conversely, attacking in the wrong order a certain number of times will cause you to fail.<br>Manually interrupting the challenge or leaving the challenge area will also cause you to fail."
             }
         ],
         "Y": 2,
@@ -714,24 +714,24 @@ var _tut_2 = [
     },
     {
         "_id": 13210,
-        "N": "기계를 조작해 부속품 단조",
-        "S": "튜토리얼",
+        "N": "Press Operation and Widget Processing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_01",
-                "D": "부속품을 단조하려면 먼저 가공되지 않은 부속품을 기계에 투입한 다음, 기계와 상호 작용해 도전을 진행해야 합니다"
+                "D": "For the modeling process, you must place the unprocessed parts into the machine, and then interact with the machine to start the challenge."
             },
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_02",
-                "D": "부속품 회전 부분이 걸려 멈추면 회전 부분을 공격해 다시 기계를 작동시켜야 합니다"
+                "D": "When some parts get stuck while rotating, you will need to attack the rotating part to restore the machine's function."
             },
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_03",
-                "D": "부속품 발판이 빛날 때 점프해 단조를 1회 완료하세요"
+                "D": "When the part's base glows, jump to complete the modeling process once."
             },
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_04",
-                "D": "콘텐츠를 완료하고 가공에 성공한 부속품을 회수하세요"
+                "D": "When you finish, you must retrieve the successfully processed part(s)."
             }
         ],
         "Y": 2,
@@ -739,12 +739,12 @@ var _tut_2 = [
     },
     {
         "_id": 13171,
-        "N": "수중의 프뉴무시아 에너지…",
-        "S": "튜토리얼",
+        "N": "Underwater Pneumousia Energies...",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_AbsorbArkhe_01",
-                "D": "폰타인에서 온 캐릭터 대부분은 「아르케의 힘」을 가지고 있습니다. 그들은 수중에서 프뉴무시아 에너지 덩어리에 의존하지 않고도 공격을 통해 @자신과 상응하는 성질#의 힘을 발동할 수 있습니다"
+                "D": "Most characters from Fontaine have an Arkhe, and thus can use their attacks to trigger energies @corresponding to their Arkhe attribute# underwater without the use of Pnuemousia Blocks."
             }
         ],
         "Y": 2,
@@ -752,12 +752,12 @@ var _tut_2 = [
     },
     {
         "_id": 13169,
-        "N": "원류바다 해초의 강인한 생명력…",
-        "S": "튜토리얼",
+        "N": "The Resilience and Vitality of Fontemer Seagrass...",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Seaweed_01",
-                "D": "일부 원류바다 해초의 약점에는 특수한 빛이 납니다. 이 약점을 원류바다 물의 칼날로 @짧은 시간 안에 모두 자르지# 못하면 재생됩니다"
+                "D": "Some weak sections of the Fontemer Seagrass will shine with a special light. These must @all be completely cut# using Fontemer Water Blades, or they will regrow."
             }
         ],
         "Y": 2,
@@ -765,12 +765,12 @@ var _tut_2 = [
     },
     {
         "_id": 13168,
-        "N": "소생의 물 덩어리",
-        "S": "튜토리얼",
+        "N": "Recovery Orb",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_UnderSeaFishSpeedUp_01",
-                "D": "수중에서는 가끔 에너지를 발산하는 덩어리를 만날 수 있습니다. 접촉하면 캐릭터는 그 안에 있는 에너지를 흡수해 수중 스태미나 및 HP를 회복할 수 있습니다"
+                "D": "You will sometimes see these energy-emitting blocks underwater. Touching them will cause your character to absorb the energy within them, restoring Aquatic Stamina and HP."
             }
         ],
         "Y": 2,
@@ -778,12 +778,12 @@ var _tut_2 = [
     },
     {
         "_id": 13158,
-        "N": "프뉴마와 우시아의 상호 소멸",
-        "S": "튜토리얼",
+        "N": "Pneuma, Ousia, and Their Mutual Annihilation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Annihilate",
-                "D": "프뉴마와 우시아는 폰타인의 생물과 토양, 대기, 그리고 수맥이 가진 성질입니다. 만약 서로 다른 두 성질의 에너지가 만나면 상호 소멸되며 더욱 강한 에너지가 발생합니다. 폰타인에 존재하는 많은 태엽 장치는 해당 에너지로 작동합니다. 하지만 이 에너지 공급은 안정적이지 않아서, 우시아나 프뉴마 에너지의 특징이 드러나곤 합니다. 반대 성질로 공격하면 에너지의 과중부하를 일으켜 에너지를 잃게 할 수 있습니다"
+                "D": "These are the properties found in the life-forms, earth, air, and watery veins of Fontaine. The collision between energies of different properties causes annihilation and the production of greater energies — it is this principle that powers many clockwork meka. Of course, the power supply of these meka is unstable, resulting in Pneuma or Ousia-aligned energy states. Attacks with the opposite alignment can be used to overload and disable their power supplies."
             }
         ],
         "Y": 2,
@@ -791,16 +791,16 @@ var _tut_2 = [
     },
     {
         "_id": 13157,
-        "N": "「생명의 계약」과 HP 회복",
-        "S": "튜토리얼",
+        "N": "Bond of Life and Recovering HP",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Avatar_HPDebts_Add",
-                "D": "「생명의 계약」은 캐릭터가 받는 치유 효과를 흡수하여 캐릭터가 HP를 회복할 수 없게 만듭니다.<br>생명의 계약 수치만큼의 치유 회복량을 흡수하면 생명의 계약은 사라집니다"
+                "D": "Bond of Life will absorb healing effects that a character receives. This will prevent them from recovering HP.<br>After this character is healed for an amount equal to the Bond of Life, the Bond can then be cleared."
             },
             {
                 "I": "UI_Avatar_HPDebts_Add",
-                "D": "생명의 계약이 중복으로 부여된 경우, 생명의 계약이 사라지기 위해 필요한 회복량도 중첩됩니다.<br>생명의 계약은 지속 시간이 매우 깁니다. 치유를 받거나 일곱신상을 방문하는 등의 방식으로 생명의 계약을 사라지게 할 수 있습니다"
+                "D": "When a character is granted another Bond of Life, the healing required to clear the Bond of Life will also stack. Normally, this effect can stack up to 200% of the character's max HP.<br>The Bond of Life has a very long duration if not actively canceled or removed by a Statue of The Seven."
             }
         ],
         "Y": 2,
@@ -808,12 +808,12 @@ var _tut_2 = [
     },
     {
         "_id": 13154,
-        "N": "총알 따개비",
-        "S": "튜토리얼",
+        "N": "Bullet Barnacles",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HermitCrabAbility_02",
-                "D": "사악한 수생 생물은 접근하는 캐릭터를 향해 흉악한 포탄을 발사합니다!<br>중갑 보호막을 홀드하면 공격을 흡수하고 에너지 탄을 발사할 수 있습니다. 이 특성을 활용해 되갚아주세요!"
+                "D": "A dangerous underwater life form that can fire energy bolts at nearby characters!<br>Holding down the Armored Shield can allow it to absorb attacks and release them as energy bolts, giving your attackers a taste of their own medicine!"
             }
         ],
         "Y": 2,
@@ -821,12 +821,12 @@ var _tut_2 = [
     },
     {
         "_id": 13147,
-        "N": "이색 중갑 게의 능력",
-        "S": "튜토리얼",
+        "N": "Xenochromatic Armored Crab's Ability",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HermitCrabAbility_01",
-                "D": "…공격을 막을 수 있는 중갑 보호막을 생성하고, 균열이 있는 바위를 부술 수 있는 충격파를 방출합니다.<br>@홀드 중에는# 보호막이 계속 지속되며, 스킬 버튼에서 @손을 떼면# 조준한 방향으로 충격파를 방출합니다. 해당 기간에 공격을 받으면 더욱 강력한 에너지 탄을 발사합니다"
+                "D": "...Creates a heavily armored shield capable of releasing shockwaves that can shatter stones.<br>@Holding it down# will continuously expand the shield, and when you @release# the skill, this will release a shockwave in the direction you are aiming. If you are attacked during this time, it will unleash an even stronger energy bolt."
             }
         ],
         "Y": 2,
@@ -834,12 +834,12 @@ var _tut_2 = [
     },
     {
         "_id": 13146,
-        "N": "이색 탱탱 물범의 능력",
-        "S": "튜토리얼",
+        "N": "Xenochromatic Blubberbeast's Ability",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SealAbility_01",
-                "D": "…탐지 효과를 지닌 탱탱 음파를 방출합니다. @홀드 시# 조준 상태로 계속해서 음파를 방출할 수 있습니다"
+                "D": "...A pulsing sonar wave that has detection-based capabilities. @Holding it down# will allow you to aim while continuously releasing sound waves."
             }
         ],
         "Y": 2,
@@ -847,16 +847,16 @@ var _tut_2 = [
     },
     {
         "_id": 13145,
-        "N": "이색 칼날 가오리의 능력",
-        "S": "튜토리얼",
+        "N": "Xenochromatic Hunter's Ray's Ability",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_MantarayAbility_01",
-                "D": "…예리하고 긴 원류바다 물의 칼날을 발동합니다. @홀드 시#, 조준해 발동할 수 있습니다"
+                "D": "...Released Fontemer Water Blades that are long and sharp. @Hold# to aim and release."
             },
             {
                 "I": "UI_FontaineTutorial_MantarayAbility_02",
-                "D": "해당 능력을 사용하면 원류바다 해초의 약점을 절단해 제거할 수 있습니다"
+                "D": "Use this ability to cut the weak sections of the Fontemer Seagrass and destroy them."
             }
         ],
         "Y": 2,
@@ -864,16 +864,16 @@ var _tut_2 = [
     },
     {
         "_id": 13144,
-        "N": "기이한 바다의 원천과 이색 생물의 힘",
-        "S": "튜토리얼",
+        "N": "Abilities of the Transoceanic Sourcewater and Xenochromatic Creatures",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_AbsorbAbility_01",
-                "D": "가끔 근처에 떠오르는 독특한 물 덩어리는 「기이한 바다의 원천」으로 당신의 의지에 따라 힘을 발동해 공격할 수 있습니다"
+                "D": "Sometimes, these strange clusters of \"Transoceanic Sourcewater\" will appear beside you, allowing you to unleash power using your will and deliver attacks."
             },
             {
                 "I": "UI_FontaineTutorial_AbsorbAbility_02",
-                "D": "일부 특별한 「이색」 원류바다 이종을 공격하면, 잠시 동안 @그들의 힘을 사용#할 수 있습니다…"
+                "D": "When attacking special Xenochromatic Fontemer Aberrants, @their powers can be absorbed for a certain period#..."
             }
         ],
         "Y": 2,
@@ -881,16 +881,16 @@ var _tut_2 = [
     },
     {
         "_id": 13143,
-        "N": "신기한 부표공…",
-        "S": "튜토리얼",
+        "N": "Fantastical Floating Ball...",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_FloatingBall_01",
-                "D": "무게 균형을 통해 깊이에 따른 수압을 측정할 수 있는 신비한 공 모양 장치는 @고압 물살#과 같은 요소에 영향을 받아 움직입니다.<br>신비하게도 고리 장치는 해당 공 모양 장치와 닿으면 활성화됩니다"
+                "D": "A mysterious sphere-shaped device that seems to be capable of detecting water pressure at certain depths based on variables of weight. It will activate when affected by @high-pressure water currents# or other similar factors.<br>The ringed device will activate upon contact with the sphere due to mysterious reasons."
             },
             {
                 "I": "UI_FontaineTutorial_FloatingBall_02",
-                "D": "무게 균형을 통해 깊이에 따른 수압을 측정할 수 있는 신비한 공 모양 장치는 @고압 물살#과 같은 요소에 영향을 받아 움직입니다.<br>신비하게도 고리 장치는 해당 공 모양 장치와 닿으면 활성화됩니다"
+                "D": "A mysterious sphere-shaped device that seems to be capable of detecting water pressure at certain depths based on variables of weight. It will activate when affected by @high-pressure water currents# or other similar factors.<br>The ringed device will activate upon contact with the sphere due to mysterious reasons."
             }
         ],
         "Y": 2,
@@ -898,12 +898,12 @@ var _tut_2 = [
     },
     {
         "_id": 13142,
-        "N": "고압 배수구",
-        "S": "튜토리얼",
+        "N": "High-Pressure Water Vent",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_UnderseaSpout_01",
-                "D": "이름대로 고압의 수중 암류를 내뿜어 캐릭터나 일부 물체를 밀어냅니다.<br>@중갑 게의 중갑 보호막을 장착하면# 암류가 내뿜는 힘에 저항할 수 있습니다"
+                "D": "As the name suggests, it's a high-pressure water vent that can spray out underwater currents and move characters or certain objects.<br>@When you have the Armored Crab Shield from an Armored Crab#, you can resist the current's propulsion."
             }
         ],
         "Y": 2,
@@ -911,12 +911,12 @@ var _tut_2 = [
     },
     {
         "_id": 13141,
-        "N": "물방울 포탑. 하지만 이번에는 사악하지 않다!",
-        "S": "튜토리얼",
+        "N": "Bubble Formation, but It's Not Evil This Time!",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_TearsCannon_02",
-                "D": "왜 우리를 공격하지 않고, 보물의 봉인 해제를 도와주는 건지 알 수 없는 물방울 포탑.<br>물살과 장애물을 제어해 물방울을 근처의 고리 장치로 유도해 보세요!"
+                "D": "A Bubble Formation that for some strange reason doesn't attack you, but helps you unseal treasures.<br>Control the currents and barriers to guide the Mist Bubble to the ringed device at the end!"
             }
         ],
         "Y": 2,
@@ -924,12 +924,12 @@ var _tut_2 = [
     },
     {
         "_id": 13140,
-        "N": "「나르키소스」의 사악한 물방울 포탑!",
-        "S": "튜토리얼",
+        "N": "Narcissus's Evil Bubble Formations!",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_TearsCannon_01",
-                "D": "사정거리 안에 들어온 용사를 타깃으로 삼고 물방울을 발사하는 나쁜 방어장치!<br>물의 벽과 지형 등을 이용해 장치에 접근한 후, 장치를 작동시키는 물 씨앗을 꺼내야 합니다!"
+                "D": "A defensive device that can lock on and fire Mist Bubbles at those brave enough to enter its targeting range!<br>Use condensed water planks or the terrain to approach and extract the Hydrogranum that allows it to operate!"
             }
         ],
         "Y": 2,
@@ -937,12 +937,12 @@ var _tut_2 = [
     },
     {
         "_id": 13139,
-        "N": "음파 공명 포인트",
-        "S": "튜토리얼",
+        "N": "Sonar Resonance Points",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SealMark_01",
-                "D": "탱탱 물범의 음파 능력 또는 메아리 소라의 특성을 이용하면 음파에 반응하는 지점을 발견할 수 있습니다. 이런 발견은 종종 예상치 못한 보물을 가져다주기도 합니다…"
+                "D": "Using the Blubberbeast's sonar capabilities or the Echoing Conches' unique properties, you can discover some locations that resonate with their effects. Sometimes, these discoveries might reveal some unexpected treasures..."
             }
         ],
         "Y": 2,
@@ -950,12 +950,12 @@ var _tut_2 = [
     },
     {
         "_id": 13138,
-        "N": "메아리 소라",
-        "S": "튜토리얼",
+        "N": "Echoing Conch",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SealHorn_01",
-                "D": "고대 폰타인 문명이 다양한 목적을 기반으로 키운 듯한 특수 생물 장치.<br>활성화 후 눈으로 볼 수 있는 음파를 방출해 주변의 @보이지 않는 물건#을 찾아낼 수 있습니다…"
+                "D": "This seems to be a special biological device made by some ancient civilization in Fontaine, created for various types of training.<br>When activated, it generates visible sound waves that can detect @invisible objects# nearby..."
             }
         ],
         "Y": 2,
@@ -963,12 +963,12 @@ var _tut_2 = [
     },
     {
         "_id": 13137,
-        "N": "습도 감지 결정",
-        "S": "튜토리얼",
+        "N": "Water Volume Detection Crystals",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HydroDetector_01",
-                "D": "이 신기한 결정체는 원래 주변의 습도를 감지하기 위해 설계된 것 같지만, 결과적으론 자신이 가진 습도만 감지해 반응할 수 있습니다.<br>결정체에 @물 원소를 지속적으로 부여#하면 예상치 못한 좋은 일이 생길지도 모릅니다"
+                "D": "This mystical crystal construct seems to have originally been designed to test the dampness of its surroundings, but it seems that it can only detect its own dampness and react accordingly.<br>In situations where it is @continually affected by Hydro#, maybe something nice and unexpected might occur?"
             }
         ],
         "Y": 2,
@@ -976,16 +976,16 @@ var _tut_2 = [
     },
     {
         "_id": 13136,
-        "N": "신기한 물 씨앗",
-        "S": "튜토리얼",
+        "N": "Miraculous Hydrograna",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HydroSeed_01",
-                "D": "물 원소가 풍부한 폰타인에는 「물 씨앗」이라 불리는 신비한 물질이 있습니다. 물 씨앗 3개를 수집하면 물 씨앗이 모여 주변에 지속적으로 @물 원소#를 부여하는 「물의 핵」이 생성됩니다"
+                "D": "Naturally, a Hydro-abundant nation like Fontaine will have such mysterious phenomena as \"Hydrograna.\" After you collect three Hydrograna, they will combine into a Hydro Core that will continuously apply @Hydro# to the surrounding environment."
             },
             {
                 "I": "UI_FontaineTutorial_HydroSeed_02",
-                "D": "캐릭터가 계속 @물 원소# 부착 상태일 경우, 물 씨앗 3개를 모으지 못해도 물 씨앗은 물의 핵으로 성장할 수 있습니다"
+                "D": "Even if you have not yet collected three of them, characters can cause Hydrograna to grow into a Hydro Core if continuously affected by @Hydro#."
             }
         ],
         "Y": 2,
@@ -993,12 +993,12 @@ var _tut_2 = [
     },
     {
         "_id": 13135,
-        "N": "엘리나스 내부의 「프리즘 결정」·II",
-        "S": "튜토리얼",
+        "N": "The Prisms Within Elynas: II",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_ElynasCell_02",
-                "D": "일부 프리즘 결정은 습득한 다음, 등장했던 일정 범위 내에서 재배치할 수 있습니다"
+                "D": "Certain prisms can be picked up and redeployed at certain locations nearby."
             }
         ],
         "Y": 2,
@@ -1006,16 +1006,16 @@ var _tut_2 = [
     },
     {
         "_id": 13134,
-        "N": "엘리나스 내부의 「프리즘 결정」·I",
-        "S": "튜토리얼",
+        "N": "The Prisms Within Elynas: I",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_ElynasCell_01",
-                "D": "엘리나스 내부에서 종종 이런 신비한 붉은색 결정이 발견되곤 합니다. 외부의 자극을 받으면 @상응하는 방향#으로 에너지를 방출하고, 석재 구조로 감싸진 붉은색 결정과 공명을 일으켜 그것을 제거합니다"
+                "D": "You can sometimes find these mysterious red crystals within Elynas' body. When stimulated with outside force, they will project energy in the @corresponding direction#, which can then resonate with and eliminate such stone-covered red crystals."
             },
             {
                 "I": "UI_FontaineTutorial_ElynasCell_01_02",
-                "D": "또한 프리즘 결정은 비활성화 상태로 존재하기도 하는데, @다른 프리즘 결정#이 방출한 힘에 자극을 받으면 활성화 상태가 됩니다"
+                "D": "Moreover, some crystal prisms will exist in an inactive state, and will only be activated after receiving power unleashed by @other crystal prisms#."
             }
         ],
         "Y": 2,
@@ -1023,12 +1023,12 @@ var _tut_2 = [
     },
     {
         "_id": 13133,
-        "N": "수계의 균열",
-        "S": "튜토리얼",
+        "N": "Beastly Rift",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HoundSummonField_01",
-                "D": "누군가 남긴 기이한 마법진은 이세계에서 온 마물을 생성해 마법진을 억제하는 결정체를 파괴하려고 합니다.<br>도전에서 결정체가 파괴되지 않도록 지키며 마물을 처치하세요"
+                "D": "This appears to be some kind of fantastical arcane formation left by someone. It will summon monsters from another world that will try to break the crystals restraining the formation.<br>During the challenge, you must defeat all attacking monsters while ensuring the crystals stay intact."
             }
         ],
         "Y": 2,
@@ -1036,12 +1036,12 @@ var _tut_2 = [
     },
     {
         "_id": 13132,
-        "N": "프뉴무시아 보관함",
-        "S": "튜토리얼",
+        "N": "Pneumousia Storage Box",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OPBox_01",
-                "D": "열 수 있는 방법이 전혀 없는 아주 안전한 보관함이지만 외부를 관찰해 에너지가 프뉴마인지 우시아인지 알아낸 후, @대립 속성#으로 공격해 과중부하를 일으키면 해금할 수 있습니다…"
+                "D": "A super-safe storage box that absolutely cannot be opened in any way! That is, unless someone manages to figure out if the energy it's emitting is Ousia or Pneuma, and uses an attack charged with the @opposite alignment# to strike, overload, and unlock it..."
             }
         ],
         "Y": 2,
@@ -1049,16 +1049,16 @@ var _tut_2 = [
     },
     {
         "_id": 13131,
-        "N": "프뉴무시아 에너지 덩어리",
-        "S": "튜토리얼",
+        "N": "Pneumousia Block",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_BallOP_01",
-                "D": "자연이나 인간이 생성한 에너지 덩어리로 프뉴마 에너지 덩어리와 우시아 에너지 덩어리, 총 2종이 존재합니다. 에너지 덩어리를 수집한 후 @일반 공격, 강공격 혹은 낙하 공격#이 명중하면 에너지가 방출됩니다. 폰타인 지역에서 모험 시 유용하게 사용될 수 있습니다"
+                "D": "Energy blocks can be naturally occurring or artificially created, and are separated into Pneuma Blocks and Ousia Blocks. After collecting an energy block, your next @Normal, Charged, or Plunging Attack# will, upon hit, release the energy stored within them. This will come in handy when adventuring in a place like Fontaine."
             },
             {
                 "I": "UI_FontaineTutorial_BallOP_02",
-                "D": "에너지 덩어리의 효과를 빌려, 캐릭터는 @수중#에서도 우시아나 프뉴마의 힘을 발동할 수 있습니다.<br>폰타인에서 온 캐릭터 대부분은 「아르케의 힘」을 가지고 있습니다. 그들은 수중에서 프뉴무시아 에너지 덩어리에 의존하지 않고도 @자신과 상응하는 성질#의 힘을 발동할 수 있습니다"
+                "D": "With the aid of these energy blocks, characters can unleash Pneuma or Ousia energies even while @underwater#.<br>Most characters from Fontaine have an Arkhe, and thus can use their attacks to trigger energies @corresponding to their Arkhe attribute# underwater without the use of Pneumousia Blocks."
             }
         ],
         "Y": 2,
@@ -1066,12 +1066,12 @@ var _tut_2 = [
     },
     {
         "_id": 13130,
-        "N": "프뉴무시아 증폭기",
-        "S": "튜토리얼",
+        "N": "Enhanced Pneumousia Amplifier",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OPAmplifier_01",
-                "D": "폰타인의 특수한 에너지 체제에서 탄생한 태엽 장치는 모험가나 도적을 골치 아프게 하는 적에게 강한 버프 효과를 제공합니다. 물론, 이 역시 태엽 장치의 일종이기 때문에 프뉴무시아 소멸 작용을 이용해 과중부하 상태로 만들어 중지시킬 수 있습니다"
+                "D": "A mysterious clockwork meka device created by the special energy system produced by Fontaine. This device will grant powerful buffs to the troublesome opponents faced by adventurers or bandits. Of course, as this is a clockwork meka, you can use the pneuma-ousia annihilation reaction to overload its systems and shut it down."
             }
         ],
         "Y": 2,
@@ -1079,12 +1079,12 @@ var _tut_2 = [
     },
     {
         "_id": 13129,
-        "N": "프뉴무시아 중계기",
-        "S": "튜토리얼",
+        "N": "Pneumousia Relay",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OPLamp_01",
-                "D": "폰타인의 특수한 에너지 체제에서 탄생한 신기한 태엽 장치는 3가지 에너지 특징(우시아 상태, 균형 상태, 프뉴마 상태)을 보유하고 있으며 상반되는 성질의 공격을 받으면 상태가 전환됩니다.<br>일반적으로 @균형 상태#를 올바른 상태로 볼 수 있지만, 세상 만물이 으레 그렇듯 「올바른 상태」가 「흔한 상태」인 경우는 드뭅니다"
+                "D": "A mysterious clockwork meka device created by the special energy system produced by Fontaine. It possesses three energy states: Ousia, Balanced, and Pneuma, and these states can be altered when attacked by their opposite.<br>Among the three, the @Balanced# state should be the proper state objects exist in, but as with many things in the world, what is \"proper\" is rarely what is \"common.\""
             }
         ],
         "Y": 2,
@@ -1092,12 +1092,12 @@ var _tut_2 = [
     },
     {
         "_id": 13128,
-        "N": "폰타인의 해류…",
-        "S": "튜토리얼",
+        "N": "Fontaine's Currents...",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OceanCurrent_01",
-                "D": "강력하고 빠른 물살에 뛰어들어 물의 흐름을 타고 종점에 도착해 보세요.<br>해류를 타는 도중엔 방향을 크게 전환하기 어렵지만 어느 정도 움직일 수 있습니다"
+                "D": "Enter these strong and fast water currents and go with the flow to arrive at your destination.<br>Although you cannot change the general direction you're moving in, you can still move around to a certain extent in these currents."
             }
         ],
         "Y": 2,
@@ -1105,16 +1105,16 @@ var _tut_2 = [
     },
     {
         "_id": 13125,
-        "N": "폰타인의 축복",
-        "S": "튜토리얼",
+        "N": "Fontaine's Blessing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Diving_01",
-                "D": "신상에서 흘러나오는 신비한 힘이 당신에게 「기이한 바다의 원천」의 축복을 부여했습니다.<br>이제 폰타인 지역의 물속을 자유롭게 드나들 수 있습니다"
+                "D": "A mysterious power that flows out from a statue to imbue you with the blessing of the Transoceanic Sourcewater.<br>Your progress will remain unhindered so long as you are moving through the lakes of Fontaine."
             },
             {
                 "I": "UI_FontaineTutorial_Diving_02",
-                "D": "「기이한 바다의 원천」의 가호 아래, 물속에서 행동할 때는 일반 스태미나 대신 @「수중 스태미나」#가 소모됩니다. 따라서 물속에서 수중 스태미나가 모두 고갈된다고 해도, 물에 빠져 전투 불능 상태가 되지 않습니다"
+                "D": "Under the protection of the Transoceanic Sourcewater, what you expend while moving underwater is not Stamina but @\"Aquatic Stamina.\"# As such, when your Aquatic Stamina is expended, you will not drown."
             }
         ],
         "Y": 2,
@@ -1122,16 +1122,16 @@ var _tut_2 = [
     },
     {
         "_id": 13127,
-        "N": "신기한 「앙투안·로제 비행선」!",
-        "S": "튜토리얼",
+        "N": "The Miraculous Antoine Roger Aircraft!",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Airship_01",
-                "D": "프뉴무시아 소멸 에너지로 움직이는 실험 비행선은 가동 후 설정된 코스에 따라 운행합니다.<br>앙투안·로제는 비행 중에 어떠한 사고도 없을 거라고 장담했지만… 실제론 그렇지 않을 수도 있습니다. 비행 도중 발생하는 돌발 상황을 해결하고 순조롭게 목적지에 도착하세요!"
+                "D": "This is an experimental Aircraft that is propelled by energy generated from pneuma-ousia annihilation reactions. It will proceed along its set route upon being activated.<br>Though Antoine Roger claims that nothing will happen during your journey... the truth of the matter might not be as he so claims. Resolve any issues you might encounter along your voyage and ensure that you arrive at the destination smoothly!"
             },
             {
                 "I": "UI_FontaineTutorial_Airship_02",
-                "D": "비행선이 시작점에 없으면 비행선을 소환하여 절대적으로 안전하고 스릴 넘치는 공중 여행을 시작할 수 있습니다"
+                "D": "If the Aircraft isn't on the platform at its original position, you can use recall to begin a thrilling and absolutely safe aerial voyage."
             }
         ],
         "Y": 2,
@@ -1139,12 +1139,12 @@ var _tut_2 = [
     },
     {
         "_id": 13094,
-        "N": "불결한 비콘",
-        "S": "지식 탐구",
+        "N": "Defiled Beacon",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_AbyssExcitation",
-                "D": "오염의 영향을 받아 누적된 심연의 힘의 침입으로 생성된 오염의 실체가 주변 생물들을 계속해서 공격하고 있습니다.<br>@소루쉬#는 @크바레나의 힘을 사용해# 오염을 정화할 수 있습니다…"
+                "D": "A manifestation created by the Abyssal energies that have constantly accumulated in this place due to the effect of the defilement. This entity will constantly attack nearby life.<br>@Sorush# can @use the power of Khvarena# to purify it..."
             }
         ],
         "Y": 2,
@@ -1152,12 +1152,12 @@ var _tut_2 = [
     },
     {
         "_id": 13093,
-        "N": "신비한 에너지 수신 장치…",
-        "S": "지식 탐구",
+        "N": "Mysterious Energy Receiver...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_EnergyReceiverSpecial",
-                "D": "정체를 알 수 없는 이 장치는 대형 기관으로 에너지를 옮길 때 사용하는 것 같아 보입니다…<br>에너지가 회로를 통과해 이런 장치에 연결되면 관련 기관이 움직이기 시작합니다…"
+                "D": "These strange devices seem to be able to channel energy into large machines...<br>When the energy is linked up to these devices via circuits, the machines linked to them will also be activated..."
             }
         ],
         "Y": 2,
@@ -1165,12 +1165,12 @@ var _tut_2 = [
     },
     {
         "_id": 13092,
-        "N": "기이한 감로 봉인…",
-        "S": "지식 탐구",
+        "N": "Mysterious Amrita Seal...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CmmonThornsDoor",
-                "D": "이런 기이한 봉인은 감로의 힘에 의해 만들어진 것 같습니다. 소루쉬가 @쌍각 화관#을 획득한 후, 그 힘을 이용하면 봉인을 잠시 해제할 수 있습니다.<br>@소루쉬의 상호 작용 스킬을 홀드해# 소루쉬를 멈추게 하면 쉽게 통과할 수 있습니다…"
+                "D": "These strange seals seem to have been created through the Amrita's power, and after Sorush gains the @Twin-Horned Chaplet#, she can use its power to temporarily dispel them.<br>@Hold Sorush's Interact skill# to cause her to stop in place, which should make it easier to progress..."
             }
         ],
         "Y": 2,
@@ -1178,12 +1178,12 @@ var _tut_2 = [
     },
     {
         "_id": 13091,
-        "N": "「오염된 영역」의 수수께끼의 부유석…",
-        "S": "지식 탐구",
+        "N": "Mysterious Floating Stones Within the Defiled Chambers...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_StealthPlatform_01",
-                "D": "「오염된 영역」을 떠다니는 수수께끼의 부유석은 페리인 @소루쉬만 볼 수 있습니다#. @소루쉬의 「상호 작용」 스킬을 홀드해# 소루쉬를 멈추게 하면, 소루쉬는 숨어있던 @부유석을 나타나게# 할 수 있습니다…"
+                "D": "The mysterious floating stones within the Defiled Chambers can only @be seen by a Pari like Sorush#. @Hold her Interact skill# to cause her to stop. She can cause these @floating stones to appear#..."
             }
         ],
         "Y": 2,
@@ -1191,16 +1191,16 @@ var _tut_2 = [
     },
     {
         "_id": 13076,
-        "N": "「니로다 열매」",
-        "S": "지식 탐구",
+        "N": "Nirodha Fruit",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaFruit_01",
-                "D": "감로를 먹고 자란 특수한 식물이 맺은 「니로다 열매」의 즙에는 신비한 감로의 힘이 담겨 있습니다.<br>@소루쉬의 「상호 작용」 스킬을 짧게 터치#하면, 소루쉬는 @「니로다 열매」를 채집하고 투척하는 능력#을 획득하여 오염에 대항할 수 있습니다"
+                "D": "The Nirodha Fruits are borne by special plants that have been nourished by the Amrita, and their juices contain that same mysterious power.<br>@Press Sorush's Interact skill# to cause her to harvest Nirodha Fruits and @gain the ability to throw them#, using their power to stand against the impurities."
             },
             {
                 "I": "UI_SumeruTutorial_RebornLakeAmber_01",
-                "D": "「니로다 열매」는 감로수를 함유하고 있기 때문에 열매의 즙은 감로가 응결되어 생성된 특수한 수정석을 녹일 수 있습니다…"
+                "D": "As they contain Amrita, the Nirodha Fruits' juices can also melt through special crystals created from solidified Amrita..."
             }
         ],
         "Y": 2,
@@ -1208,20 +1208,20 @@ var _tut_2 = [
     },
     {
         "_id": 13075,
-        "N": "늪의 보랏빛 안개…",
-        "S": "지식 탐구",
+        "N": "The Purple Mist in the Swamp...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SwampFogMass_01",
-                "D": "긴 시간 동안 오염에 침식되어 있던 아시파트라바나 늪에는 위험한 보랏빛 안개가 짙게 깔려 있습니다"
+                "D": "Asipattravana Swamp is the perennial target of corruptive forces, and is blanketed by a dangerous purple mist."
             },
             {
                 "I": "UI_SumeruTutorial_ThornsAura_01",
-                "D": "@소루쉬#의 힘을 사용하면 @가시나무 곁가지에 흐르는 크바레나의 힘을 깨울# 수 있습니다.<br>곁가지 속 힘을 이용해 보랏빛 안개를 걷어내면 그 안에 숨어 있던 오염의 실체가 드러납니다…"
+                "D": "@Sorush# can use her power to awaken the power of Khvarena that flows within the @thorny branches#.<br>After using this power to disperse the purple mist, the manifestation of defilement within will make itself known..."
             },
             {
                 "I": "UI_SumeruTutorial_Sludge_01",
-                "D": "늪 아래 숨어 있던 오염의 실체는 보랏빛 안개의 원천으로, 그것들을 제거해야만 안개를 걷어낼 수 있습니다.<br>일반적인 방법으로는 제거할 수 없으니 @「니로다 열매」의 힘#을 사용해 정화하세요"
+                "D": "The defiled entities that lie concealed within the bog are the source of the purple mist. Only by destroying them can the mist be parted.<br>Normal attacks do not work against them, and only the @power of the Nirodha Fruits# can completely purify them."
             }
         ],
         "Y": 2,
@@ -1229,12 +1229,12 @@ var _tut_2 = [
     },
     {
         "_id": 13074,
-        "N": "「우담바라 꽃」",
-        "S": "지식 탐구",
+        "N": "Udumbara",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SmallStoneFlower_01",
-                "D": "신기한 「우담바라 꽃」은 소루쉬가 룬석에 숨겨진 힘을 깨워야만 자랄 수 있습니다. @소루쉬의 「상호 작용」 스킬을 홀드#하면 「우담바라 꽃」이 @개화 상태#를 유지할 수 있습니다.<br>전설에 따르면 먼 옛날 페리들은 피어난 「우담바라 꽃」의 꽃술을 채집해 죽은 신에게 공양했다고 합니다…"
+                "D": "The Udumbara are mysterious flowers that will only grow when Sorush has awakened the power stored within Runestones. @Hold Sorush's Interact skill# to cause the Umdumbara to @stay in bloom.#<br>It is said that in ancient times, the Pari would harvest the pistils formed by the blooming Udumbara to use as offerings unto a dead god..."
             }
         ],
         "Y": 2,
@@ -1242,16 +1242,16 @@ var _tut_2 = [
     },
     {
         "_id": 13073,
-        "N": "「맑은 빛의 깃털」",
-        "S": "지식 탐구",
+        "N": "Plumes of Purifying Light",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassEnergyFeather_01",
-                "D": "「맑은 빛의 깃털」은 힘을 소진한 크바레나의 권속이 남긴 파편으로 @소루쉬# 같은 페리만 @회수#할 수 있습니다.<br>일부 「맑은 빛의 깃털」은 소루쉬가 다가가면 도망갑니다. 소루쉬가 빠르게 깃털을 쫓도록 해야만 회수할 수 있습니다"
+                "D": "Plumes of Purifying Light are the fragments left behind by entities of Khvarena who have used up all their strength. Only Pari such as @Sorush# can @retrieve# them.<br>Some Plumes will flee when Sorush approaches. She must successfully give chase to retrieve such Plumes."
             },
             {
                 "I": "UI_SumeruTutorial_GrassEnergyFeather_02",
-                "D": "일부 「맑은 빛의 깃털」은 소루쉬가 다가가면 수많은 조각으로 분열합니다. 모든 조각을 수집해야만 완전한 「맑은 빛의 깃털」을 회수할 수 있습니다"
+                "D": "Some other Plumes will split into many leaves when Sorush draws close. Collect all of these leaves to retrieve the complete Plume."
             }
         ],
         "Y": 2,
@@ -1259,24 +1259,24 @@ var _tut_2 = [
     },
     {
         "_id": 13072,
-        "N": "소루쉬, 페리의 「용자」",
-        "S": "지식 탐구",
+        "N": "Sorush, Bloomguard of the Pari",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Slusha_01",
-                "D": "페리는 매우 신비로운 생물입니다. 소루쉬는 페리 일족의 「용자」로서 캐릭터를 대신해 비행하고 이동할 수 있습니다.<br>캐릭터는 소루쉬가 비행하는 동안 원래 위치에 머물며 소루쉬가 돌아올 때까지 제자리에서 기다립니다"
+                "D": "Pari are very mysterious creatures. And as the \"Bloomguard\" of her race, Sorush can replace your characters to fly and move.<br>When Sorush is in flight, your character will stay in place to await her return."
             },
             {
                 "I": "UI_SumeruTutorial_Slusha_02",
-                "D": "소루쉬는 비행하는 동안 상승하거나 하강할 수 있으며 「가속」 스킬을 통해 비행 속도를 높일 수 있습니다.<br>소루쉬는 모두를 보살펴야 하는 「용자」이기 때문에 비행하는 동안 캐릭터에게서 너무 멀리 떨어질 수 없습니다"
+                "D": "While in flight, Sorush can ascend or descend, and can use the Accelerate skill to increase her flight speed.<br>Sorush cannot be too far from your character, though. A Bloomguard should never abandon others, after all."
             },
             {
                 "I": "UI_SumeruTutorial_Slusha_03",
-                "D": "소루쉬는 @신비한 하루살이#가 맴도는 특수한 에너지 오브젝트를 깨울 수 있습니다.<br>@「상호 작용」 스킬을 짧게 터치#하면 소루쉬는 자신의 힘을 사용해 크바레나의 힘을 인도할 수 있습니다.<br>@「상호 작용」 스킬을 홀드#하면 소루쉬는 그 자리에 멈춰 서서 크바레나의 힘을 깨웁니다. 이때 캐릭터는 자유롭게 행동할 수 있습니다"
+                "D": "Sorush can call upon the special energies within items around which @mysterious mayflies dance#.<br>@Press Sorush's Interact skill# to allow her to use her power to guide the might of Khvarena.<br>@Hold her Interact skill# to cause her to stop and continuously channel Khvarena's might. During this time, you can control your character freely."
             },
             {
                 "I": "UI_SumeruTutorial_Slusha_04",
-                "D": "소루쉬는 페리로서 보통 사람은 볼 수 없는 것을 볼 수 있습니다…"
+                "D": "As a Pari, Sorush can also perceive some things beyond normal human sight..."
             }
         ],
         "Y": 2,
@@ -1284,12 +1284,12 @@ var _tut_2 = [
     },
     {
         "_id": 13080,
-        "N": "「크바레나의 노래」",
-        "S": "지식 탐구",
+        "N": "The Great Songs of Khvarena",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrandFarr",
-                "D": "「크바레나의 노래」는 최초의 페리가 대지의 오물을 제거하기 위해 꽃바다에 모인 크바레나를 융합해 만든 강력한 물체입니다.<br>크바레나의 힘이 그 주변에 배리어를 생성했기 때문에 @「쌍각 화관」#을 가진 페리만이 만질 수 있습니다. 화관을 가진 @소루쉬#는 @힘을 사용#해 크바레나의 노래를 수집할 수 있습니다"
+                "D": "The Great Songs of Khvarena are the physical manifestation of Khvarena's might, collected and fused by the first Pari within the flowery sea used to cleanse the land of impurity.<br>The power of Khvarena creates a barrier in its area. Only a Pari with the @Twin-Horned Chaplet# can touch them. @Sorush#, with the Chaplet, may @use her power# to collect them."
             }
         ],
         "Y": 2,
@@ -1297,16 +1297,16 @@ var _tut_2 = [
     },
     {
         "_id": 13079,
-        "N": "「영혼이 깃든 나무」",
-        "S": "지식 탐구",
+        "N": "Fravashi Tree",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PariTomb_01",
-                "D": "힘을 소진한 페리가 최후의 힘을 모아 창조한 신비한 식물로 옛 기억을 간직한 잔재 영혼이 그 안에 깃들어 있습니다"
+                "D": "A mysterious plant created by a Pari who has used the last of their strength. A lingering Pari with memories of ancient days is contained within."
             },
             {
                 "I": "UI_SumeruTutorial_PariTomb_02",
-                "D": "@소루쉬#는 크바레나의 힘으로 @「영혼이 깃든 나무」 속 잔재 영혼#을 깨울 수 있습니다. 잔재 영혼의 집념을 없애면 흩어진 페리들이 꽃바다에서 다시 만날 수 있을지도 모릅니다….<br>「영혼이 깃든 나무」가 맺은 「맑은 빛의 깃털」을 「감로 연못」에 공양해 크바레나의 기억을 꽃바다에 돌려주세요!"
+                "D": "@Sorush# can use her power to @awaken the Residual Pari inside the Fravashi Trees#. If the languishing obsessions of these spirits are extinguished, perhaps these Pari, thus scattered abroad, may yet meet again in the sea of flowers...<br>Offer the Plumes of Purifying Light you obtain from Fravashi Trees to the Amrita Pool and return all the memories of Khvarena back to the flowery sea!"
             }
         ],
         "Y": 2,
@@ -1314,20 +1314,20 @@ var _tut_2 = [
     },
     {
         "_id": 13087,
-        "N": "신비한 에너지 제어 시스템…",
-        "S": "지식 탐구",
+        "N": "A Mysterious Energy Control System...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_EnergyGenerator",
-                "D": "켄리아인이 남긴 오래된 지하 유적은 신비한 에너지 제어 시스템에 의해 작동합니다.<br>이런 유적은 에너지 중계 장치로부터 에너지를 공급받습니다. 그중 일부는 「잿빛 수정」의 영향을 받아 작동을 멈췄습니다…"
+                "D": "These ancient underground ruins left by the Khaenri'ahns rely on a mysterious energy control system to operate.<br>A series of many energy relays provide energy to it, and some parts have ceased operation due to the effect of the Gray Crystals..."
             },
             {
                 "I": "UI_SumeruTutorial_EnergyTransformer",
-                "D": "@「방향 전환 장치」#를 회전시켜 @에너지 회로#의 @전도 방향#을 바꾸세요. 에너지 회로에 고정되지 않은 일부 「방향 전환 장치」는 회로를 따라 이동할 수 있습니다"
+                "D": "@Rotate the Mixer# to @change# the @flow direction# of the energy on the circuit. Some Mixers that are not bolted down to the energy circuit can also move along it."
             },
             {
                 "I": "UI_SumeruTutorial_EnergyRecevier",
-                "D": "에너지가 회로를 통과해 제어 장치에 연결되면 그에 상응하는 장치를 가동하고 사용할 수 있습니다"
+                "D": "When energy is routed to the control device, you can activate and use the corresponding facilities."
             }
         ],
         "Y": 2,
@@ -1335,12 +1335,12 @@ var _tut_2 = [
     },
     {
         "_id": 13086,
-        "N": "부유하는 빛의 길",
-        "S": "지식 탐구",
+        "N": "Lightcall Path",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaOpticalBridge",
-                "D": "부유하는 길은 과거 페리들이 함께 싸우는 용사를 위해 만든 것입니다. @소루쉬#는 @자신의 힘을 사용해# 비활성화된 「부유하는 빛」을 펼쳐 동료를 위한 길을 만들어 줄 수 있습니다"
+                "D": "These floating paths were once built by the Pari for the brave souls who fought alongside them. @Sorush# can @use her power to deploy# Floating Orbs that have been closed to pave the way for her companions."
             }
         ],
         "Y": 2,
@@ -1348,12 +1348,12 @@ var _tut_2 = [
     },
     {
         "_id": 13085,
-        "N": "신비한 비밀 문자 장치",
-        "S": "지식 탐구",
+        "N": "Rune Mechanism",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CipherSwitch",
-                "D": "장치를 움직여 장치에 표시된 비밀 문자를 바꾸세요. 비밀 문자를 올바르게 조합하면 장치가 해금됩니다"
+                "D": "Rotate the device to change the cipher displayed on it. When the cipher is correctly displayed, the device will be unlocked."
             }
         ],
         "Y": 2,
@@ -1361,20 +1361,20 @@ var _tut_2 = [
     },
     {
         "_id": 13084,
-        "N": "코리 북",
-        "S": "지식 탐구",
+        "N": "Kory Drum",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_ElementalKorybantes_01",
-                "D": "과거 회의론단의 조상이 제작한 북을 특정 방식으로 두드리면 그 안에 있는 원소의 힘이 울리는 듯합니다….<br>코리 북은 3가지 방식으로 두드릴 수 있습니다. @일반 공격#을 사용하면 약한 울림을, @낙하 공격#을 사용하면 강한 울림을, @정지#하면 빈 울림을 낼 수 있습니다"
+                "D": "These drums were created by the Order of Skeptics' ancestors. Hit them according to a specific method to cause the elemental power within to resound...<br>There are three ways of hitting these drums. @Normal Attacks# will create a light sound, while @Plunging Attacks# will create a heavy one. @Stay still# to create a pause."
             },
             {
                 "I": "UI_SumeruTutorial_ElementalKorybantes_01",
-                "D": "보통 코리 북 근처에는 악보가 있습니다. 악보에는 잎사귀 모양의 음표가 있으며, 음표는 @빈 잎사귀, 불완전한 잎사귀, 완전한 잎사귀# 총 3종류가 있습니다. 각각 @빈 박자, 약한 박자, 강한 박자#에 대응합니다.<br>왼쪽에서 오른쪽으로 위에서 아래 순서대로 악보를 읽어보세요"
+                "D": "There are often drum scores near Kory Drums. The scores are comprised of various leaves that are split into three categories: @empty, half, and full#, which correspond to @pause, light, and heavy# beats.<br>Read the scores from left to right and top to bottom."
             },
             {
                 "I": "UI_SumeruTutorial_ElementalKorybantes_01",
-                "D": "연주에서 코리 북이 한 번 빛나는 것을 한 박자로 간주합니다. 악보에 맞춰 알맞은 타이밍에 북 소리를 내면 연주를 완료할 수 있습니다!"
+                "D": "After your performance begins, each glimmer of a Kory Drum represents one beat. Follow the score and the beat to create the corresponding drumbeat and complete your performance!"
             }
         ],
         "Y": 2,
@@ -1382,12 +1382,12 @@ var _tut_2 = [
     },
     {
         "_id": 13083,
-        "N": "크바레나 배리어",
-        "S": "지식 탐구",
+        "N": "Khvarena Barrier",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassEnergyShield_01",
-                "D": "크바레나 에너지로 형성된 신비한 빛의 오브가 곳곳에 흩어져 있습니다.<br>소루쉬가 그 안에 있는 크바레나의 힘을 깨우면 크바레나 배리어를 펼쳐 일정 공격을 막아줍니다.<br>@소루쉬의 「상호 작용」 스킬을 홀드#하면 지속적으로 크바레나의 힘을 깨워 배리어를 유지할 수 있습니다"
+                "D": "Mysterious orbs of light that contain coalesced Khvarena can be found scattered across this land.<br>When Sorush awakens the power within these orbs, they will expand a barrier that can deflect incoming attacks to some extent.<br>@Hold Sorush's Interact skill# to continuously summon a barrier of Khvarena and maintain it."
             }
         ],
         "Y": 2,
@@ -1395,16 +1395,16 @@ var _tut_2 = [
     },
     {
         "_id": 13082,
-        "N": "「빛나는 불의 제단」",
-        "S": "지식 탐구",
+        "N": "Bright Flame Altar",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_FireSubmitter_01",
-                "D": "본래 회의론단 의식에 사용하는 불의 제단으로 어떤 이유에서인지 이곳에 나타났습니다…"
+                "D": "An altar once used for the Skeptics' rituals. You wonder how it ended up here..."
             },
             {
                 "I": "UI_SumeruTutorial_FireSubmitter_02",
-                "D": "불씨를 획득한 후 불의 제단에 옮길 수 있습니다.<br>그러나 희망의 불씨는 바람 앞의 등불과 같기 때문에 불씨가 꺼지기 전에 다음 불의 제단에 도착해야 합니다…"
+                "D": "Obtain a seed of fire that can be carried between altars.<br>But the seed of flame is like a candle in the wind, so find your way to the other altar before it goes out..."
             }
         ],
         "Y": 2,
@@ -1412,20 +1412,20 @@ var _tut_2 = [
     },
     {
         "_id": 13081,
-        "N": "유적 대포",
-        "S": "지식 탐구",
+        "N": "Ruin Cannon",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_LaserCannon",
-                "D": "유적 시험장에 있는 중형 대포는 본래 장치의 성능을 테스트하는 데 사용됐으며 가동할 경우 상상을 초월하는 위력을 보여줍니다…"
+                "D": "A heavy cannon found in the proving grounds of the ruins. It was originally used to test some mechanical functionalities, and when activated, it possesses unimaginable power..."
             },
             {
                 "I": "UI_SumeruTutorial_GiantCore_01",
-                "D": "유적 대포로 거상의 노심을 조준해 공격하면 노심을 효과적으로 공격할 수 있습니다"
+                "D": "Aim the Ruin Cannon and attack the Golem's core to deal effective damage to it."
             },
             {
                 "I": "UI_SumeruTutorial_GiantCore_02",
-                "D": "거상이 에너지 보호막을 발동할 때, 빠르게 에너지 보호막의 @세 모서리#를 @파괴#하면 보호막을 무력화할 수 있습니다"
+                "D": "When the Golem releases its energy shield, quickly @destroy# the three @points# at each corner of the shield to render it ineffective."
             }
         ],
         "Y": 2,
@@ -1433,12 +1433,12 @@ var _tut_2 = [
     },
     {
         "_id": 13077,
-        "N": "「영혼의 종」",
-        "S": "지식 탐구",
+        "N": "Soul Bell",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_AboriginalTrials",
-                "D": "「영혼의 종」은 과거 회의론단과 페리가 함께 만든 보물로 인간 용자를 뽑기 위한 시련 장치입니다.<br>제작 당시 크바레나의 힘을 사용했기 때문에 과거의 기억을 새길 수 있었습니다…"
+                "D": "The Soul Bell is an ancient artifact of the Order of Skeptics, which they made together with the Pari for use in the trials meant to choose human heroes.<br>It used Khvarena in its manufacture, and thus can be engraved with past memories..."
             }
         ],
         "Y": 2,
@@ -1446,12 +1446,12 @@ var _tut_2 = [
     },
     {
         "_id": 13071,
-        "N": "빛을 속박한 넝쿨",
-        "S": "지식 탐구",
+        "N": "Burgeoning Spirit",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassGodBranch_01",
-                "D": "자라난 나무 넝쿨들이 흩어진 크바레나 에너지를 속박하고 있습니다. @소루쉬#의 @힘을 사용#하면 이 에너지를 추출해 넝쿨에 주입할 수 있습니다….<br>@「잿빛 수정」#의 영향을 받은 일부 나무 넝쿨은 추가로 크바레나의 힘을 빌려야 속박을 해제할 수 있습니다"
+                "D": "These tree vines have ensnared the scattered Khvarena. @Sorush# can @use her power# to extract this energy and channel it into the vines.<br>Some tree vines have been affected by @Gray Crystals#, and require additional Khvarena energy for their snare to be loosened."
             }
         ],
         "Y": 2,
@@ -1459,12 +1459,12 @@ var _tut_2 = [
     },
     {
         "_id": 13070,
-        "N": "특수한 클로버 인장…",
-        "S": "지식 탐구",
+        "N": "Special Four-Leaf Sigil",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaMovingHook_01",
-                "D": "소루쉬는 감로의 힘에 영향을 받은 특수한 클로버 인장을 원하는 곳으로 이동시킬 수 있습니다. @소루쉬의 「상호 작용」 스킬#을 짧게 터치하면 @획득# 및 @원하는 곳에 배치#가 가능합니다"
+                "D": "These special Four-Leaf Sigils can be affected by the power of Amrita and be moved by Sorush. @Press Sorush's Interact skill# to @pick them up# and @place them where they are needed.#"
             }
         ],
         "Y": 2,
@@ -1472,12 +1472,12 @@ var _tut_2 = [
     },
     {
         "_id": 13069,
-        "N": "「반짝이는 운향꽃」",
-        "S": "지식 탐구",
+        "N": "Ruebright Bloom",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaHook_01",
-                "D": "@소루쉬#의 @힘#을 사용하면 공중에 떠 있는 뿌리 없는 꽃이 꽃받침 형태로 펼쳐지고 꽃봉오리에 숨겨진 클로버 인장이 드러납니다"
+                "D": "These rootless flowers hover in midair. @Sorush# can @use her power# to cause them to transform into floral platforms and reveal the Four-Leaf Sigil within the bud."
             }
         ],
         "Y": 2,
@@ -1485,12 +1485,12 @@ var _tut_2 = [
     },
     {
         "_id": 13068,
-        "N": "「감로 하루살이」",
-        "S": "지식 탐구",
+        "N": "Amrita Mayflies",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PariFlowerFly_01",
-                "D": "피어난 「순야타 꽃」은 밤중에 꽃바다의 「감로 하루살이」를 유인합니다. @캐릭터로 「감로 하루살이」를 제어#하고 @소루쉬의 힘#으로 수집한 다음 「순야타 꽃」에 넣으면 꽃의 생기를 되찾을 수 있습니다"
+                "D": "Sunyata Flowers that have bloomed will attract Amrita Mayflies at night. Use the @character to control them#. Then, @Sorush# can @use her own powers# to collect them and direct them into the Sunyata Flowers to revitalize the flowers."
             }
         ],
         "Y": 2,
@@ -1498,16 +1498,16 @@ var _tut_2 = [
     },
     {
         "_id": 13067,
-        "N": "「순야타 꽃」",
-        "S": "지식 탐구",
+        "N": "Sunyata Flowers",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PariFlower_01",
-                "D": "「순야타 꽃」은 페리가 꽃바다에서 재배한 꽃으로 암흑의 힘에 의해 침식되면 꽃봉오리 상태로 돌아갑니다.<br>@소루쉬#로 침식된 「순야타 꽃」을 만지면 꽃을 정화시켜 다시 피어나게 할 수 있습니다"
+                "D": "Sunyata Flowers grow in the sea of flowers and are tended by the Pari. When they are corrupted by the power of darkness, the Sunyata Flowers will turn back into buds.<br>Use @Sorush to touch Sunyata Flowers# to purify the corroded flowers and allow them to bloom again."
             },
             {
                 "I": "UI_SumeruTutorial_PariFlower_02",
-                "D": "일부 색이 다른 「순야타 꽃」은 제한 시간 안에 정화하거나 정해진 순서대로 정화해야 피어날 수 있습니다…"
+                "D": "Some Sunyata Flowers with different colors have to be fully purified within a time limit or in a specific order to bloom..."
             }
         ],
         "Y": 2,
@@ -1515,16 +1515,16 @@ var _tut_2 = [
     },
     {
         "_id": 13066,
-        "N": "「잿빛 수정」 속의 마물…",
-        "S": "지식 탐구",
+        "N": "Monster From the Gray Crystals...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CrystalMonster_01",
-                "D": "이상한 형태의 「잿빛 수정」에는 정화되지 않은 「수계 사냥개」가 봉인되어 있습니다"
+                "D": "Some strangely-shaped Gray Crystals may also contain unpurified Rifthounds."
             },
             {
                 "I": "UI_SumeruTutorial_CrystalMonster_02",
-                "D": "결정이 크바레나의 영향을 받아 소멸하면 과거의 마물들이 깨어날지도 모릅니다…"
+                "D": "When the Crystals dissipate due to the effects of Khvarena, these monsters from a bygone era may reawaken..."
             }
         ],
         "Y": 2,
@@ -1532,12 +1532,12 @@ var _tut_2 = [
     },
     {
         "_id": 13065,
-        "N": "「크바레나 코어」",
-        "S": "지식 탐구",
+        "N": "Farrwick",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PortableFarr_01",
-                "D": "대지에 흩어진 크바레나의 권속인 「크바레나 코어」는 크바레나의 힘을 담고 있습니다. @획득#한 크바레나 코어는 @캐릭터와 함께# 이동하며 주변에 있는 「잿빛 수정」에 영향을 줍니다.<br>언제든지 「크바레나 코어」를 원하는 곳에 @배치#해 크바레나의 힘을 발동할 수 있습니다"
+                "D": "As a form of Khvarena scattered upon the earth, Farrwicks contain that same power and will stick to @your characters# once @picked up# and affect nearby Gray Crystals.<br>You can also @put# a Farrwick down where you need it to unleash its power."
             }
         ],
         "Y": 2,
@@ -1545,16 +1545,16 @@ var _tut_2 = [
     },
     {
         "_id": 13064,
-        "N": "「잿빛 수정」",
-        "S": "지식 탐구",
+        "N": "Gray Crystals",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_FloatFarr_01",
-                "D": "오염의 잔재로 형성된 결정인 「잿빛 수정」은 @크바레나#의 힘으로 제거할 수 있습니다. 하지만 @크바레나#의 힘이 사라지면 「잿빛 수정」도 다시 응결합니다…"
+                "D": "Gray Crystals are crystals left behind by the remnants of corruption. Use the power of @Khvarena# to @clear them out#. But once said power retreats, the Gray Crystals will reemerge..."
             },
             {
                 "I": "UI_SumeruTutorial_FloatFarr_02",
-                "D": "오염의 잔재로 형성된 결정인 「잿빛 수정」은 @크바레나#의 힘으로 제거할 수 있습니다. 하지만 @크바레나#의 힘이 사라지면 「잿빛 수정」도 다시 응결합니다…"
+                "D": "Gray Crystals are crystals left behind by the remnants of corruption. Use the power of @Khvarena# to @clear them out#. But once said power retreats, the Gray Crystals will reemerge..."
             }
         ],
         "Y": 2,
@@ -1562,12 +1562,12 @@ var _tut_2 = [
     },
     {
         "_id": 13036,
-        "N": "룬 문자 장치와 레일",
-        "S": "지식 탐구",
+        "N": "Rune Mechanisms and Slide Rails",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_160d",
-                "D": "일부 룬 문자 장치는 레일을 따라 이동해, 위치를 조정할 수 있습니다"
+                "D": "Some Rune Mechanisms can move along paths and change positions."
             }
         ],
         "Y": 2,
@@ -1575,12 +1575,12 @@ var _tut_2 = [
     },
     {
         "_id": 13039,
-        "N": "요술병 지니·릴루페르·세 번째",
-        "S": "지식 탐구",
+        "N": "Jinni in the Magic Bottle — Liloupar, III",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_WeatherElf_05",
-                "D": "지니의 감실에서 「지니의 가지」와의 상호작용을 통해, 릴루페르에게 모래폭풍 소환 혹은 진압 명령을 내릴 수 있습니다"
+                "D": "In the Jinn Shrines, you can also interact with Jinn Branches to command Liloupar to suppress or summon sandstorms."
             }
         ],
         "Y": 2,
@@ -1588,20 +1588,20 @@ var _tut_2 = [
     },
     {
         "_id": 13038,
-        "N": "요술병 지니·릴루페르·두 번째",
-        "S": "지식 탐구",
+        "N": "Jinni in the Magic Bottle — Liloupar, II",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_WeatherElf_02",
-                "D": "일부 힘을 회복한 릴루페르는 이제 제한적인 「지니의 힘」을 지배하여, 주인님을 위해 모험의 장애물을 정리할 수 있습니다"
+                "D": "Liloupar has regained a portion of her energy and can use limited amounts of her Jinni's Might to clear certain obstacles that block her master's way."
             },
             {
                 "I": "UI_Tutorial_WeatherElf_03",
-                "D": "지니의 힘을 소모하여 소형 대기 소용돌이와 대형 대기 소용돌이를 제거할 수 있습니다. 하지만 모래 벌레의 습격을 받으면 릴루페르는 지니의 힘을 잃어버립니다"
+                "D": "By using her Jinni's Might, Liloupar can remove small and large Atmospheric Vortexes. However, Liloupar will lose Jinni's Might when she encounters Wenut attacks."
             },
             {
                 "I": "UI_Tutorial_WeatherElf_04",
-                "D": "하드라마베스 사막의 폐허에는 지니의 감실이 존재하기도 합니다. 접근한 후 「지니의 가지」와 상호작용하면, 릴루페르에게 지니의 힘을 보충해 줄 수 있습니다"
+                "D": "Various ancient ruins within the Desert of Hadramaveth have Jinn Shrines in them. Draw near to the Jinn Branches within them to restore Jinni's Might for Liloupar."
             }
         ],
         "Y": 2,
@@ -1609,12 +1609,12 @@ var _tut_2 = [
     },
     {
         "_id": 13037,
-        "N": "요술병 지니·릴루페르·첫 번째",
-        "S": "지식 탐구",
+        "N": "Jinni in the Magic Bottle — Liloupar, I",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_WeatherElf_01",
-                "D": "릴루페르는 모래폭풍을 예측하거나, 모래폭풍 속에서 가시도를 증가시킬 수 있습니다"
+                "D": "Liloupar can increase visibility within a sandstorm and can predict the coming of such weather."
             }
         ],
         "Y": 2,
@@ -1622,12 +1622,12 @@ var _tut_2 = [
     },
     {
         "_id": 13034,
-        "N": "「장기말」과 「활성화 부품」",
-        "S": "지식 탐구",
+        "N": "Chess Pieces and Activation Devices",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_165",
-                "D": "「장기판」이 모래의 국토라면, 위에 놓인 「장기말」은 대응하는 좌표를 상징한다고 할 수 있습니다. 장기말과 장기말이 필요로 하는 활성 장치를 찾아 장기판에 배치해야 합니다"
+                "D": "If the chessboard is the realm of golden sand, then the chess pieces atop it may refer to corresponding landmarks. Search for pieces and devices with which to activate them in order to place them on the board."
             }
         ],
         "Y": 2,
@@ -1635,12 +1635,12 @@ var _tut_2 = [
     },
     {
         "_id": 13033,
-        "N": "지니 감실",
-        "S": "지식 탐구",
+        "N": "Jinn Shrine",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_164",
-                "D": "옛 전설에 따르면 이 땅의 사람들은 고대의 신비한 존재, 빛나는 가지를 중심으로 작은 감실을 만들었습니다. 지금은 「지니」만이 그것의 용도를 알고 있습니다"
+                "D": "Those who lived in this land in times of distant legend would set up small shrines to ancient, mysterious existences around these glowing branches. Perhaps only the Jinn still understand the purpose of such sites."
             }
         ],
         "Y": 2,
@@ -1648,12 +1648,12 @@ var _tut_2 = [
     },
     {
         "_id": 13032,
-        "N": "대기 소용돌이·대형",
-        "S": "지식 탐구",
+        "N": "Large Atmospheric Vortex",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_163b",
-                "D": "하드라마베스 사막에 있는 국지적인 대기 현상은 통행을 방해합니다. 소형 대기 소용돌이보다 영향 범위가 넓습니다. 전설에 따르면 고대 지니는 이러한 대기 소용돌이를 잠재울 수 있는 능력이 있다고 합니다…"
+                "D": "Such local anomalous atmospheric conditions in the Desert of Hadramaveth will obstruct your progress. These particular ones have larger areas of effect. It is said that the ancient Jinn have the power to quell such weather..."
             }
         ],
         "Y": 2,
@@ -1661,12 +1661,12 @@ var _tut_2 = [
     },
     {
         "_id": 13031,
-        "N": "대기 소용돌이·소형",
-        "S": "지식 탐구",
+        "N": "Small Atmospheric Vortex",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_163a",
-                "D": "하드라마베스 사막에 있는 국지적인 대기 현상은 통행을 방해합니다. 전설에 따르면 고대 지니는 이러한 대기 소용돌이를 잠재울 수 있는 능력이 있다고 합니다…"
+                "D": "Such local anomalous atmospheric conditions in the Desert of Hadramaveth will obstruct your progress. It is said that the ancient Jinn have the power to quell such weather..."
             }
         ],
         "Y": 2,
@@ -1675,11 +1675,11 @@ var _tut_2 = [
     {
         "_id": 13030,
         "N": "",
-        "S": "지식 탐구",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_161",
-                "D": "고대 유적에서는 가끔 이런 삼각 창문을 발견할 수 있습니다. 스위치를 작동하면 창이 열리고 룬 문자 장치 에너지가 통과할 수 있습니다"
+                "D": "These triangular panes can sometimes be found within ancient ruins. You can pull the switch to open such panes and allow Rune Mechanism energy to pass through."
             }
         ],
         "Y": 2,
@@ -1687,12 +1687,12 @@ var _tut_2 = [
     },
     {
         "_id": 13029,
-        "N": "변하지 않는 과거…",
-        "S": "지식 탐구",
+        "N": "The Unchanging Past...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_162",
-                "D": "오아시스 여왕의 기억은 오아시스의 모든 것과 함께 변하지 않는 과거 속에 응고되어 굳게 닫힌 꽃봉오리가 됐습니다. 그 안에는 미세한 인도의 힘이 남아 있을지도 모릅니다…<br>오아시스에게 선택받은 자가 꽃봉오리를 만지면, 꽃봉오리는 그를 특정한 장소로 안내합니다. 그곳에서는 과거의 기억이 되살아나고, 기억 속 현실의 모습을 바꿀 수 있습니다. 이렇게 꽃의 신의 인도를 통해 3개의 왕좌에서 잃어버린 명문을 찾을 수 있습니다"
+                "D": "The memories of the Queen of All Oases have followed those oases into the unchanging past, turning into tightly shut flower buds. There may yet be some small, guiding power within them...<br>When touched by someone who has been chosen by the oases, these buds will guide them to a certain spot. There, one may summon the memories of the past and, through them, change the situation in the present. Gain the guidance of the Goddess of Flowers via this means to find the lost inscriptions that once marked the three thrones."
             }
         ],
         "Y": 2,
@@ -1700,16 +1700,16 @@ var _tut_2 = [
     },
     {
         "_id": 13027,
-        "N": "대형 룬 문자 장치",
-        "S": "지식 탐구",
+        "N": "Large Rune Mechanisms",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_160b",
-                "D": "고대 유적에 있는 「룬 문자 장치」보다 큰 신비한 장치. 해금 후, 모래더미를 제거할 수 있는 에너지를 생성할 수 있습니다. 공격이 명중하면, 에너지 발사 방향을 변경할 수 있습니다"
+                "D": "Mysterious devices found within the ancient ruins that are larger than the Rune Mechanisms. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
             },
             {
                 "I": "UI_Tutorial_160e",
-                "D": "고대 유적에 있는 「룬 문자 장치」보다 큰 신비한 장치. 해금 후, 모래더미를 제거할 수 있는 에너지를 생성할 수 있습니다. 공격이 명중하면, 에너지 발사 방향을 변경할 수 있습니다"
+                "D": "Mysterious devices found within the ancient ruins that are larger than the Rune Mechanisms. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
             }
         ],
         "Y": 2,
@@ -1717,16 +1717,16 @@ var _tut_2 = [
     },
     {
         "_id": 13026,
-        "N": "룬 문자 장치와 모래더미",
-        "S": "지식 탐구",
+        "N": "Rune Mechanisms and Sand Piles",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_160a",
-                "D": "고대 유적에 있는 신비한 장치. 해금 후, 모래더미를 제거할 수 있는 에너지를 생성할 수 있습니다. 공격이 명중하면, 에너지 발사 방향을 변경할 수 있습니다"
+                "D": "Mysterious devices found within the ancient ruins. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
             },
             {
                 "I": "UI_Tutorial_160c",
-                "D": "고대 유적에 있는 신비한 장치. 해금 후, 모래더미를 제거할 수 있는 에너지를 생성할 수 있습니다. 공격이 명중하면, 에너지 발사 방향을 변경할 수 있습니다"
+                "D": "Mysterious devices found within the ancient ruins. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
             }
         ],
         "Y": 2,
@@ -1734,12 +1734,12 @@ var _tut_2 = [
     },
     {
         "_id": 13025,
-        "N": "하드라마베스 사막의 모래폭풍 현상…",
-        "S": "지식 탐구",
+        "N": "Sandstorm in the Desert of Hadramaveth...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_155",
-                "D": "하드라마베스 사막은 간헐적으로 기상 재해가 발생합니다. 모래폭풍이 불 때는 가시도가 대폭 감소하며 모래폭풍의 중심에 가까울수록 폭풍은 거세집니다"
+                "D": "The Desert of Hadramaveth is plagued by calamitous weather on occasion. When sandstorms are ongoing, your visibility will drop precipitously. The closer you are to the heart of the sandstorm, the more intense it will be."
             }
         ],
         "Y": 2,
@@ -1747,12 +1747,12 @@ var _tut_2 = [
     },
     {
         "_id": 13024,
-        "N": "풍화된 바위",
-        "S": "지식 탐구",
+        "N": "Weathered Rocks",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_159",
-                "D": "상대적으로 부서지기 쉬운 돌. 모래 벌레의 습격을 받으면 쉽게 부서집니다"
+                "D": "Slightly more fragile rocks. They will be broken when Wenut attack them."
             }
         ],
         "Y": 2,
@@ -1760,12 +1760,12 @@ var _tut_2 = [
     },
     {
         "_id": 13023,
-        "N": "모래 벌레의 습격…",
-        "S": "지식 탐구",
+        "N": "Wenut Attack...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_158",
-                "D": "모래 아래 숨은 최상위 포식자. 모래 벌레의 활동 범위 내에서 행동할 때는 각별히 조심해야 합니다…"
+                "D": "An apex predator hidden beneath the golden sands. Stay especially sharp while moving within the territory of a Wenut..."
             }
         ],
         "Y": 2,
@@ -1773,16 +1773,16 @@ var _tut_2 = [
     },
     {
         "_id": 13022,
-        "N": "구현 장치와 바람의 악령",
-        "S": "지식 탐구",
+        "N": "Manifestation Mechanism and Signal Spirit",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_157a",
-                "D": "상호작용 후 제한 시간 내에 바람의 악령을 근처 빛기둥으로 표시되어 있는 구현 장치 근처로 옮겨야 합니다. 여러 차례 반복하여 마지막 구현 장치에 도착하면, 뜻밖의 보물을 얻을 수 있을지도 모릅니다"
+                "D": "These Manifestation Mechanisms require you to bring a nearby Signal Spirit near to them within a time limit after they are activated, and they will be marked by a pillar of light at this time. There might be some unexpected reward upon reaching the final Manifestation Mechanism."
             },
             {
                 "I": "UI_Tutorial_157b",
-                "D": "상호작용 후 제한 시간 내에 바람의 악령을 근처 빛기둥으로 표시되어 있는 구현 장치 근처로 옮겨야 합니다. 여러 차례 반복하여 마지막 구현 장치에 도착하면, 뜻밖의 보물을 얻을 수 있을지도 모릅니다"
+                "D": "These Manifestation Mechanisms require you to bring a nearby Signal Spirit near to them within a time limit after they are activated, and they will be marked by a pillar of light at this time. There might be some unexpected reward upon reaching the final Manifestation Mechanism."
             }
         ],
         "Y": 2,
@@ -1790,12 +1790,12 @@ var _tut_2 = [
     },
     {
         "_id": 13021,
-        "N": "이중 네버라이트 부품과 이중 에버라이트 부품",
-        "S": "지식 탐구",
+        "N": "Dual-Phase Neverlight Cells and Dual-Phase Everlight Cells",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_156",
-                "D": "이중 네버라이트 부품은 태고의 빛줄기를 수용하는 장치입니다. 기존 네버라이트 부품과 다르게 에버라이트 부품이 발사하는 태고의 빛줄기 두 줄기를 연결해야 가동합니다.<br>이와 비슷하게 두 줄기 태고의 빛줄기를 발사하는 이중 에버라이트 부품도 있습니다"
+                "D": "Dual-Phase Neverlight Cells are receivers for Primal Beams. Compared to normal Neverlight Cells, these require two Primal Beams fired from two Everlight Cells to activate.<br>There exist similar Dual-Phase Everlight Cells that can fire two Primal Beams simultaneously."
             }
         ],
         "Y": 2,
@@ -1803,12 +1803,12 @@ var _tut_2 = [
     },
     {
         "_id": 13020,
-        "N": "풍화된 비석",
-        "S": "지식 탐구",
+        "N": "Weathered Obelisk",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_154",
-                "D": "사막에는 대조를 이루는 신비한 고대 문자 대조 배열이 존재합니다. 대조되는 다른 배열을 찾은 후, 공격을 통해 문자 내용을 조정해 양쪽의 문자 배열을 동일하게 만들어야 합니다…"
+                "D": "The desert contains a mysterious matching sequence of ancient characters. You must find the corresponding location and use attacks to change the displayed characters to make the two groups of characters the exact same."
             }
         ],
         "Y": 2,
@@ -1816,12 +1816,12 @@ var _tut_2 = [
     },
     {
         "_id": 13019,
-        "N": "통로 전환 밸브",
-        "S": "지식 탐구",
+        "N": "Pipe Diverter Valve",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_153",
-                "D": "통로 전환 밸브와 상호작용하면 통로의 연결 방식이 전환되어 내용물의 흐름을 바꿀 수 있습니다"
+                "D": "Interacting with the pipes' steering valves will change the way in which the pipes are connected, thus adjusting the flow of the objects within them."
             }
         ],
         "Y": 2,
@@ -1829,16 +1829,16 @@ var _tut_2 = [
     },
     {
         "_id": 13018,
-        "N": "저수지",
-        "S": "지식 탐구",
+        "N": "Cascade Pools",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_JamshidSandPool_01",
-                "D": "하드라마베스 사막의 폐허에 남은 장치. 과거에 물살을 인도하는 장치였던 듯합니다. 저수지 분출구를 공격해서 개방하거나 닫을 수 있습니다. 개방 시 모래가 흘러 내립니다"
+                "D": "The ancient ruins of the Desert of Hadramaveth contain such mechanisms that were once used to guide the flow of water. Hit the spouts with attacks to switch between closed and open states. When the spouts are open, sand and grit will flow through them."
             },
             {
                 "I": "UI_JamshidSandPool_02",
-                "D": "모래가 저수지를 가득 채우면 예상치 못한 보상을 받을 수 있을지도 모릅니다"
+                "D": "Once sand and grit fills the cascade pools, some unexpected reward may be yours."
             }
         ],
         "Y": 2,
@@ -1846,12 +1846,12 @@ var _tut_2 = [
     },
     {
         "_id": 12040,
-        "N": "권능 승급",
-        "S": "지식 탐구",
+        "N": "Increase Clearance Level",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DeshretGuideManual_Tutorial_Pic_5",
-                "D": "적왕의 유적에 있는 어떤 장치들은 적색 사막 석판의 권능 등급을 올릴 수 있습니다. 적색 사막의 석판이 높은 등급에 도달하면 더 많은 유적 장치를 조작하여 기존에는 도달할 수 없었던 구역으로 이동할 수 있게 됩니다"
+                "D": "Some of the devices in King Deshret's ruins will allow you to increase the clearance level of the Scarlet Sand Slate. The higher the clearance the slate possesses, the more devices it can control, which will allow you to enter areas you were not able to before."
             }
         ],
         "Y": 2,
@@ -1859,16 +1859,16 @@ var _tut_2 = [
     },
     {
         "_id": 12039,
-        "N": "적색 사막의 석판",
-        "S": "지식 탐구",
+        "N": "Scarlet Sand Slate",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DeshretGuideManual_Tutorial_Pic_4",
-                "D": "활성화된 적색 사막의 석판은 특수한 「권능」을 지니고 있습니다. 권능을 사용하면 적왕의 유적에 있는 장치들을 조종할 수 있습니다"
+                "D": "The activated Scarlet Sand Slate possesses special \"clearance\" that will allow you to control various devices within the ruins King Deshret left behind."
             },
             {
                 "I": "UI_DeshretGuideManual_Tutorial_Pic_6",
-                "D": "적색 사막의 석판은 모험의 진행됨에 따라 유적의 중요한 지점으로 여행자를 안내합니다. 석판의 안내를 따라 이동하면서 특수한 「권능」을 사용하여 장치를 해금하면 아무도 닿지 못했던 곳에 도달할 수 있을지도 모릅니다"
+                "D": "As you adventure further in, the Scarlet Sand Slate will progressively display key locations throughout the ruins. Follow the slate's guidance and use special clearance to unlock these devices — and you may yet reach places that none before you ever have."
             }
         ],
         "Y": 2,
@@ -1876,12 +1876,12 @@ var _tut_2 = [
     },
     {
         "_id": 1185,
-        "N": "수다의 흐름",
-        "S": "지식 탐구",
+        "N": "Suda's Flow",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_VineCore",
-                "D": "넝쿨로 만들어진 봉인은 공격을 통해 파괴할 수 있습니다"
+                "D": "Seals made from vines can be attacked and destroyed."
             }
         ],
         "Y": 2,
@@ -1889,12 +1889,12 @@ var _tut_2 = [
     },
     {
         "_id": 1184,
-        "N": "유적 거상 조종!",
-        "S": "지식 탐구",
+        "N": "Pilot the Ruin Golem!",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_TitanCannon02",
-                "D": "유적 거상을 조종하는 것보다 흥분되는 일은 없습니다!<br>조준하고 버튼을 눌러 발사해 보세요!"
+                "D": "There is nothing more exciting than piloting a Ruin Golem!<br>Steady yourself, then pull the trigger and fire away!"
             }
         ],
         "Y": 2,
@@ -1902,12 +1902,12 @@ var _tut_2 = [
     },
     {
         "_id": 1183,
-        "N": "레이저 회피!",
-        "S": "지식 탐구",
+        "N": "Dodge the Beams!",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_TitanCannon",
-                "D": "오래된 유적 거상이 최근 다시 활동하여 레이저를 사용해 주변의 살아있는 생물을 무차별로 공격합니다.<br>엄청난 위력의 레이저는 @흔들리는 바위도 산산조각# 낼 수 있습니다"
+                "D": "The ancient Ruin Golem has become active as of late, indiscriminately using its beam weaponry to attack nearby life.<br>The immensely powerful beams can @destroy loose rocks#."
             }
         ],
         "Y": 2,
@@ -1915,12 +1915,12 @@ var _tut_2 = [
     },
     {
         "_id": 1182,
-        "N": "「성현의 프리즘」",
-        "S": "지식 탐구",
+        "N": "Prism of Khaj-Nisut",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_RBCrystals",
-                "D": "성현의 프리즘은 적왕의 유적 안에 있는 제어 장치로 신비한 빛을 발산합니다. 성현의 프리즘에 다가가면 같은 빛을 발산하는 근처의 오브젝트를 조종해 신비한 빛의 색깔을 변경할 수 있습니다"
+                "D": "The Prism of Khaj-Nisut is a control device within King Deshret's ruins that gives off an enigmatic light. If you get close to a Prism of Khaj-Nisut, you can control all nearby objects that give off the same light as it. You can also change the color of the Prism's mysterious glow."
             }
         ],
         "Y": 2,
@@ -1928,12 +1928,12 @@ var _tut_2 = [
     },
     {
         "_id": 1181,
-        "N": "「태고의 모래시계」",
-        "S": "지식 탐구",
+        "N": "Primal Sandglass",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_HourGlass",
-                "D": "알 수 없는 이유로 만들어져 지금까지 전해 내려오는 거대한 모래시계. 건드리면 뒤집히고 초읽기를 시작합니다. 시간이 종료되기 전에 범위 내의 모든 태고의 모래시계를 뒤집어놓으면 의외의 수확이 있을지도 모릅니다…"
+                "D": "A giant hourglass. No one knows why it was built and then left here. When touched, it will flip and start to mark time. Rotate all the nearby Primal Sandglasses before this giant hourglass' sands run out, and you may gain some unexpected boon..."
             }
         ],
         "Y": 2,
@@ -1941,12 +1941,12 @@ var _tut_2 = [
     },
     {
         "_id": 1180,
-        "N": "흩어진 모래더미",
-        "S": "지식 탐구",
+        "N": "Loose Sand Piles",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SandPile",
-                "D": "@바람의 힘#으로 쉽게 날려버릴 수 있는 작은 모래 더미 아래 좋은 물건이 숨겨져 있을지도 모릅니다…"
+                "D": "Who knows what lies beneath these small piles of sand that are easily scattered by the @power of Anemo#..."
             }
         ],
         "Y": 2,
@@ -1954,16 +1954,16 @@ var _tut_2 = [
     },
     {
         "_id": 1179,
-        "N": "「태고의 오벨리스크」",
-        "S": "지식 탐구",
+        "N": "Primal Obelisk",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DeshretObelisk_01",
-                "D": "태고의 오벨리스크는 적왕 문명의 상징 중 하나지만 세월이 지남에 따라 오벨리스크에 있던 「신성한 봉인석」이 사방으로 흩어졌습니다. 태고의 오벨리스크에 다가가 조사하면 오벨리스크 내 잔류 에너지를 통해 흩어진 신성한 봉인석의 위치를 확인할 수 있습니다"
+                "D": "The Primal Obelisk was one of the hallmarks of the civilization that King Deshret built, but over time, the Sacred Seals upon the Obelisk have become lost to the four winds. Draw near and observe Obelisks to locate the direction in which the lost Seals have been scattered using the Obelisks' remnant power."
             },
             {
                 "I": "UI_SumeruTutorial_DeshretObelisk_02",
-                "D": "흩어진 신성한 봉인석을 찾아서 태고의 오벨리스크 근처로 가져오면 오벨리스크를 다시 작동시키고 아주 오래전 사라진 비밀을 발견할 수 있을지도 모릅니다…"
+                "D": "Find the lost Sacred Seals and return them near the Primal Obelisks. Perhaps this will allow the Obelisks to operate normally just as they once did, and you may discover now long-lost secrets..."
             }
         ],
         "Y": 2,
@@ -1971,16 +1971,16 @@ var _tut_2 = [
     },
     {
         "_id": 1178,
-        "N": "「태고의 불씨」",
-        "S": "지식 탐구",
+        "N": "Primal Embers",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_EnergySpark_01",
-                "D": "태고의 불씨라 불리는 에너지 덩어리는 적왕의 유적에 널리 분포되어 있습니다. 태고의 불씨가 담긴 「태고의 촛대」에 가까이 다가가면 태고의 불씨를 발동할 수 있습니다.<br>@태고의 불씨를 따라가면 거대한 「태고의 횃불」을 활성화할 수 있습니다#. 태고의 횃불에 불을 붙이면 적왕의 유적에도 변화가 일어납니다…"
+                "D": "These energy aggregations known as Primal Embers are commonly scattered throughout King Deshret's ruins. Go near to Primal Sconces that contain these Primal Embers to unleash them.<br>@Follow the Primal Embers to activate the giant Primal Torch#. Once the Primal Torch is lit, King Deshret's ruins will also change..."
             },
             {
                 "I": "UI_SumeruTutorial_EnergySpark_02",
-                "D": "태고의 불씨는 매우 약하기 때문에 가끔 이동 노선에서 아직 밝히지 않은 태고의 촛대를 발견할 수 있으며 이는 태고의 횃불로 향하는 중계 장치의 역할을 수행할 수 있습니다.<br>태고의 불씨는 거대한 회전개비가 만든 강력한 바람에 날아갈 수 있습니다. 태고의 불씨를 계속 이동하게 하려면 회전개비를 중단시킬 방법을 찾아야 합니다…"
+                "D": "Primal Embers are very fragile, so you will sometimes find Primal Sconces along their travel path that can serve as transit points en route to the Primal Torch.<br>Primal Embers can also be blown away by the strong winds generated by the giant fan blades. If you wish to help the Embers continue their journey, then you must find some way to stop these fans from operating..."
             }
         ],
         "Y": 2,
@@ -1988,12 +1988,12 @@ var _tut_2 = [
     },
     {
         "_id": 1177,
-        "N": "발밑 조심…",
-        "S": "지식 탐구",
+        "N": "Look Out Below!",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PhantomFloor",
-                "D": "적왕의 유적에서 모험 시 종종 특수한 무늬가 있는 플랫폼을 발견할 수 있습니다. 이런 플랫폼은 허상 초석이라 불리며 밟으면 일정 시간 후 사라집니다. 망설이지 말고 빠르게 통과해 보세요"
+                "D": "While exploring within King Deshret's ruins, you may encounter platforms with unique etchings on them. These platforms are named Illusory Keystones, and when stepped on, they will disappear. Do not hesitate when you step over them — press on!"
             }
         ],
         "Y": 2,
@@ -2001,20 +2001,20 @@ var _tut_2 = [
     },
     {
         "_id": 1176,
-        "N": "신기한 「재구축 초석」…",
-        "S": "지식 탐구",
+        "N": "The Mysterious Replicator Keystones",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CWArchitects_01",
-                "D": "「태고의 광추」는 적왕의 유적 내의 신비한 에너지 덩어리로 가까이 다가가면 주변에서 맴돌며 따라옵니다"
+                "D": "Forged Primal Lights are mysterious energy aggregates found in King Deshret's ruins. Get close to them to pick them up and take them with you."
             },
             {
                 "I": "UI_SumeruTutorial_CWArchitects_02",
-                "D": "「재구축 초석」은 특수한 플랫폼으로 태고의 광추를 지닌 채 재구축 초석에 가까이 다가가면 @유적 장치를 생성#해 모험에 도움을 받을 수 있습니다. 해당 방식으로 생성한 장치는 특수한 권능이 필요하지 않습니다"
+                "D": "Replicator Keystones are a special type of platform. If you get close to them while carrying Forged Primal Light, you can create @ruin devices# to aid you on your adventures. Devices made this way do not require any special clearance."
             },
             {
                 "I": "UI_SumeruTutorial_CWArchitects_03",
-                "D": "재구축 초석이 생성할 수 있는 유적 장치는 에버라이트 부품, 네버라이트 부품, 은닉 부품, 발견 부품, 태고의 촛대와 태고의 모래시계가 있습니다. 태고의 광추와 재구축 초석을 이용해 유적의 깊은 곳으로 진입해 보세요…"
+                "D": "Replicator Keystones can be used to create the following ruin devices: Everlight Cells, Neverlight Cells, Obscuring Cells, Verity Cells, Primal Sconces, and Primal Sandglasses. Use Forged Primal Light and Replicator Keystones to get further into the ruins..."
             }
         ],
         "Y": 2,
@@ -2022,12 +2022,12 @@ var _tut_2 = [
     },
     {
         "_id": 1175,
-        "N": "「발견 부품」",
-        "S": "지식 탐구",
+        "N": "Verity Cells",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_NoiseBrances",
-                "D": "적왕의 유적에는 신비한 힘에 의해 본래 모습이 가려진 다양한 사물이 존재합니다. 이 경우에는 발견 부품의 힘을 사용해야 합니다.<br>특수한 권능을 지닌 채 발견 부품을 사용하면 주변의 투명한 사물이 일정 시간 동안 모습을 드러냅니다"
+                "D": "King Deshret's ruins have a great number of objects that have had their original appearances obscured by a mysterious power. You must use the Verity Cell in such cases to help you.<br>When you use the Verity Cell while having special clearance, you can cause invisible objects to reappear."
             }
         ],
         "Y": 2,
@@ -2035,12 +2035,12 @@ var _tut_2 = [
     },
     {
         "_id": 1174,
-        "N": "「은닉 부품」",
-        "S": "지식 탐구",
+        "N": "Obscuring Cells",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_NoiseGenerator",
-                "D": "적왕의 유적에 있는 신비한 장치. 특수한 권능을 지닌 채 가까이 다가가면 근처의 벽을 투명한 환영으로 바꿔 태고의 빛줄기를 통과시킬 수 있습니다"
+                "D": "A mysterious device within King Deshret's ruins. If you approach it while bearing special clearance, you can cause walls near to it to become transparent illusions, which should help Primal Beams pass through."
             }
         ],
         "Y": 2,
@@ -2048,12 +2048,12 @@ var _tut_2 = [
     },
     {
         "_id": 1173,
-        "N": "거대한 회전개비…",
-        "S": "지식 탐구",
+        "N": "Large Fan Blades",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DeshretBlower_01",
-                "D": "강력한 바람을 발생시키는 거대한 회전개비는 전진을 막고 태고의 불씨를 날려 보냅니다. 회전개비가 멈출 때까지 인내심을 가지고 기다리거나 회전개비를 멈출 수 있는 장치를 찾아보세요…"
+                "D": "These huge fan blades will blow out strong winds that can obstruct progress or blow Primal Embers away. If you wish to pass through them, you will need to wait for moments when the fan blades stop moving, or look for a device that can cause them to stop altogether..."
             }
         ],
         "Y": 2,
@@ -2061,16 +2061,16 @@ var _tut_2 = [
     },
     {
         "_id": 1172,
-        "N": "태고의 빛줄기 전도?",
-        "S": "지식 탐구",
+        "N": "Conducting Primal Beams?",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_LaserGenerator_01",
-                "D": "「에버라이트 부품」이라 불리는 적왕의 유적 장치는 태고의 빛줄기를 발사합니다.<br>특수한 권능을 지닌 채 가까이 다가가면 에버라이트 부품의 위치나 방향을 조정할 수 있습니다"
+                "D": "The devices known as Everlight Cells within King Deshret's ruins can fire Primal Beams.<br>Those who approach while possessing special clearance can change the position and facing of the Everlight Cells."
             },
             {
                 "I": "UI_SumeruTutorial_LaserGenerator_02",
-                "D": "「네버라이트 부품」은 태고의 빛줄기를 수용하는 장치입니다. 에버라이트 부품이 발사한 태고의 빛줄기가 네버라이트 부품에 연결되면 특수한 상황이 발생할 수도 있습니다… 가끔 태고의 빛줄기가 유적 내 벽에 가로막히면 빛줄기가 벽을 통과하도록 @다른 장치를 조종#해야 할 수도 있습니다…"
+                "D": "Neverlight Cells are receivers for Primal Beams. When the beams from the Everlight Cells link with these Neverlight Cells, something special might just happen... Sometimes, these beams can be blocked by walls inside the ruins. You may have to @operate some other devices# to allow that light to pass through the wall..."
             }
         ],
         "Y": 2,
@@ -2078,12 +2078,12 @@ var _tut_2 = [
     },
     {
         "_id": 1171,
-        "N": "길을 가로막는 장벽…",
-        "S": "지식 탐구",
+        "N": "Roadblocks...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_BarrierGenerator_01",
-                "D": "외부인을 가로막는 에너지 장벽. 특수한 권능을 지니고 있으면 순조롭게 통과할 수 있습니다…"
+                "D": "The energy barrier that bars outsiders from entering can be passed easily if you have some kind of special clearance."
             }
         ],
         "Y": 2,
@@ -2091,16 +2091,16 @@ var _tut_2 = [
     },
     {
         "_id": 1170,
-        "N": "신비한 제어 장치…",
-        "S": "지식 탐구",
+        "N": "The Mysterious Control Unit...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DeshretConsole_01",
-                "D": "적왕의 유적에는 @「비밀 의식대」#라 불리는 장치가 존재합니다. 이 장치를 사용하면 유적 안의 각종 장치를 조종할 수 있습니다"
+                "D": "These structures known as @Plinths of the Secret Rites# may be found within King Deshret's ruins. Use them to control certain mechanisms within the ruins."
             },
             {
                 "I": "UI_SumeruTutorial_DeshretConsole_02",
-                "D": "그러나 비밀 의식대를 사용하려면 @특수한 권능#이 필요한 듯합니다"
+                "D": "However, you must have @special clearance# in order to use these Plinths."
             }
         ],
         "Y": 2,
@@ -2108,12 +2108,12 @@ var _tut_2 = [
     },
     {
         "_id": 1169,
-        "N": "이상한 에너지 추출 장치…",
-        "S": "지식 탐구",
+        "N": "A Strange Energy Extraction Device...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_FatuiMaranaWell_01",
-                "D": "도금 여단 야영지에 세워진 에너지 추출 장치, 사람들에게 들켜선 안되는 목적으로 사용되는 것 같습니다.<br>주변의 방에서 제어 열쇠를 찾아 정지시켜야 합니다.<br>하지만 아주 작은 움직임에도 장치 정지에 영향을 줄 수 있으니, 장치가 완전히 멈출 때까지 주변의 장애물들을 잘 확인해야 합니다"
+                "D": "The energy extractor device within the Eremite camp seems to serve some unspeakable purpose.<br>You must look for a control key somewhere in the surrounding rooms to shut it down.<br>However, even the smallest movement might interrupt the termination sequence, so make sure to keep the area free of obstruction till the machine shuts down."
             }
         ],
         "Y": 2,
@@ -2121,12 +2121,12 @@ var _tut_2 = [
     },
     {
         "_id": 1168,
-        "N": "「쿠사바」, 힘을 모아라!",
-        "S": "지식 탐구",
+        "N": "Powers of Kusava, Converge!",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_04",
-                "D": "드디어 아란나가, 아란나킨, 아란가루와 함께 모험을 시작합니다.<br>적절한 장소에서 쿠사바를 사용하면 아란나라 세 명의 힘을 각각 끌어낼 수 있습니다. 쿠사바의 능력을 @전환#하여 어떤 아란나라의 도움을 받을지 선택할 수 있습니다.<br>아란나라와 함께 마우티이마 깊은 곳으로 가보세요"
+                "D": "You finally get to go on an adventure with Aranaga, Aranakin, and Aragaru.<br>Use the Kusava at the appropriate places to call upon the powers of the 3 Aranara. By @switching# the abilities of the Kusava, you can choose the Aranara whose help you need.<br>Delve deeper into Mawtiyima alongside your Aranara friends!"
             }
         ],
         "Y": 2,
@@ -2134,16 +2134,16 @@ var _tut_2 = [
     },
     {
         "_id": 1167,
-        "N": "활력과 건조…",
-        "S": "지식 탐구",
+        "N": "Activation and scorching...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_StarShroom_01",
-                "D": "수메르에는 외부의 원소 자극을 받으면 상태가 바뀌는 특이한 생물이 있습니다. 이런 생물을 「삼상 생물」이라고 부릅니다"
+                "D": "In Sumeru, special creatures exist that can transform due to stimuli from external elemental energy. These are referred to as \"Tri-Lakshana Creatures.\""
             },
             {
                 "I": "UI_SumeruTutorial_StarShroom_02",
-                "D": "이러한 생물은 @번개 원소 또는 불 원소#와 접촉할 경우 「활력」 또는 「건조」 상태가 됩니다.<br>해당 상태의 특성을 알맞게 이용하여 모험해 보세요"
+                "D": "When they come into contact with @Electro or Pyro#, they will enter either an Activated or a Scorched state.<br>Use these objects and the unique abilities of their various forms to aid in your adventure."
             }
         ],
         "Y": 2,
@@ -2151,12 +2151,12 @@ var _tut_2 = [
     },
     {
         "_id": 1166,
-        "N": "야외의 모밭…",
-        "S": "지식 탐구",
+        "N": "Nurseries in the wilds...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_GardenTutorial_01",
-                "D": "수메르의 숲엔 주인이 없는 듯한 모밭이 있습니다. 모밭 위의 반짝거리는 영혼을 따라 중단이나 반복 없이 모든 「밭」을 지나면 좋은 일이 생길지도 모릅니다.<br>모밭을 밟는 건 별로 좋은 일이 아니지만, 여행자의 발걸음은 토양에 활력을 불어넣을 수 있는 듯합니다"
+                "D": "Some of these seemingly masterless nurseries may be found within the forests of Sumeru. Follow the glowing spirits that float over these nurseries and traverse each \"field\" without interruption or repetition, and perhaps something good will happen.<br>In truth, it isn't good to step on fields, but your footsteps seem to be able to awaken the life of this plot of land."
             }
         ],
         "Y": 2,
@@ -2164,12 +2164,12 @@ var _tut_2 = [
     },
     {
         "_id": 1165,
-        "N": "「쿠사바」와 아란나가…",
-        "S": "지식 탐구",
+        "N": "Kusava and Aranaga",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_03",
-                "D": "아란나가와 함께 일부 지역에서 모험 시 「쿠사바」로 그의 힘을 끌어내 특수한 플랫폼을 들어 올릴 수 있습니다"
+                "D": "When you travel with Aranaga, you can use the Kusava to call upon his power and lift certain special platforms up."
             }
         ],
         "Y": 2,
@@ -2177,12 +2177,12 @@ var _tut_2 = [
     },
     {
         "_id": 1164,
-        "N": "「쿠사바」와 아란가루…",
-        "S": "지식 탐구",
+        "N": "Kusava and Aragaru",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_02",
-                "D": "아란가루와 함께 일부 지역에서 모험 시 「쿠사바」로 그의 힘을 끌어내 식물에 침식된 바위를 부술 수 있습니다"
+                "D": "When you travel with Aragaru, you can use the Kusava to call upon his power and destroy some stones that have become eroded by plants."
             }
         ],
         "Y": 2,
@@ -2190,12 +2190,12 @@ var _tut_2 = [
     },
     {
         "_id": 1163,
-        "N": "「쿠사바」와 아란나킨…",
-        "S": "지식 탐구",
+        "N": "Kusava and Aranakin",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_01",
-                "D": "아란나킨과 함께 일부 지역에서 모험 시 「쿠사바」로 그의 힘을 끌어내 파괴된 원소 비석을 복구할 수 있습니다"
+                "D": "When you travel with Aranakin, you can use the Kusava to call upon his power and repair certain broken elemental monuments."
             }
         ],
         "Y": 2,
@@ -2203,12 +2203,12 @@ var _tut_2 = [
     },
     {
         "_id": 1162,
-        "N": "돌기둥의 봉인…",
-        "S": "지식 탐구",
+        "N": "Seal on the Stone Pillar",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassSealStone_01",
-                "D": "이 독특한 돌기둥은 유적 장치를 봉인하는 열쇠 역할을 하는 듯합니다.<br>@불 원소#를 이용해 돌기둥에 깃든 힘을 제거하면 장치의 봉인을 풀 수 있습니다…<br>보통 마물의 봉인은 풀지 않는 게 상책이긴 하지만…?"
+                "D": "This unique sort of stone pillar seems to be key to sealing certain ruin machines.<br>Use @Pyro# to neutralize the energy within them, which will then release the machines from their seal...<br>But you aren't usually supposed to be unsealing such monsters... are you?"
             }
         ],
         "Y": 2,
@@ -2216,12 +2216,12 @@ var _tut_2 = [
     },
     {
         "_id": 1161,
-        "N": "삼승 씨앗…",
-        "S": "지식 탐구",
+        "N": "Tri-Yana Seeds",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Visualizationplant_01",
-                "D": "「삼상 생물」에 일반, 건조, 활력 상태가 있듯이 숨겨진 사물을 발견해내는 「삼승 씨앗」에도 이에 해당하는 상태가 존재합니다. 건조 상태일 때는 멈추고, 일반 상태일 땐 일정 궤도에 따라 움직입니다. 번개 원소로 활력 상태가 된 경우, 더 큰 「진실의 파동」을 방출합니다…"
+                "D": "Just as the Tri-Lakshana Creatures have a Normal, Scorched, and Activated form, these Tri-Yana Seeds, which can reveal hidden objects, have similar states. When Scorched, they will stop moving, and when normal, they will move along a fixed path. When activated using Electro, they will release an even larger Truesense Pulse..."
             }
         ],
         "Y": 2,
@@ -2229,12 +2229,12 @@ var _tut_2 = [
     },
     {
         "_id": 1160,
-        "N": "보이는 것과 보이지 않는 것…",
-        "S": "지식 탐구",
+        "N": "The seen and unseen...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Invisible_01",
-                "D": "「삼상 생물」이 번개 원소를 통해 활력 상태가 되면, 「진실의 파동」을 방출해 숨겨진 사물을 표시해 줍니다…"
+                "D": "When Tri-Lakshana Creatures are activated using Electro, they will unleash a Truesense Pulse that may be able to display the location of certain hidden things."
             }
         ],
         "Y": 2,
@@ -2242,16 +2242,16 @@ var _tut_2 = [
     },
     {
         "_id": 1159,
-        "N": "탄력이 넘치는 버섯…",
-        "S": "지식 탐구",
+        "N": "Bouncy Mushrooms...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_JumpMushroom_01",
-                "D": "「통통 버섯」은 「삼상 생물」의 일종으로, 일반적으로 그 위에서 점프하면 더 높은 곳까지 튀어 오를 수 있으며, 번개 원소로 활력 상태로 만들 경우, 그 탄력이 더욱 강해집니다"
+                "D": "This species of Bouncy Mushroom is a type of Tri-Lakshana Creature. Under normal circumstances, you can jump on it to be bounced up to higher heights. Its elasticity will be further increased after you have activated it using Electro."
             },
             {
                 "I": "UI_SumeruTutorial_JumpMushroom_02",
-                "D": "「통통 버섯」은 「삼상 생물」의 일종으로, 일반적으로 그 위에서 점프하면 더 높은 곳까지 튀어 오를 수 있으며, 번개 원소로 활력 상태로 만들 경우, 그 탄력이 더욱 강해집니다"
+                "D": "This species of Bouncy Mushroom is a type of Tri-Lakshana Creature. Under normal circumstances, you can jump on it to be bounced up to higher heights. Its elasticity will be further increased after you have activated it using Electro."
             }
         ],
         "Y": 2,
@@ -2259,12 +2259,12 @@ var _tut_2 = [
     },
     {
         "_id": 1158,
-        "N": "꽃잎 주머니와 클로버 인장…",
-        "S": "지식 탐구",
+        "N": "Clusterleaves of Cultivation and Four-Leaf Sigils...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrapplingHookFlower_01",
-                "D": "수메르에서는 간혹 @풀 원소와 접촉#하면 클로버 인장을 흩뿌리는 「꽃잎 주머니」를 볼 수 있습니다.<br>꽃잎 주머니의 특성을 이용하면 더 쉽고 편하게 모험할 수 있습니다"
+                "D": "You will sometimes come across Clusterleaves of Cultivation in Sumeru, which will scatter Four-Leaf Sigils around when they @come into contact with Dendro#.<br>Use these objects to make your adventures in Sumeru easier!"
             }
         ],
         "Y": 2,
@@ -2272,12 +2272,12 @@ var _tut_2 = [
     },
     {
         "_id": 1157,
-        "N": "「클로버 인장」",
-        "S": "지식 탐구",
+        "N": "Four-Leaf Sigil",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrapplingHook_01",
-                "D": "수메르에서는 종종 네 개의 꽃잎을 가진 인장이 발견됩니다.<br>원소를 제어할 수 있는 사람이 그 인장을 향해 있으면 인장의 힘을 이용해 빠른 속도로 이동할 수 있습니다.<br>가끔은 클로버 인장을 흩뿌리는 「꽃잎 주머니」를 만날 수 있는데, 이 꽃잎 주머니의 특성을 이용하면 더 쉽고 편하게 모험할 수 있습니다"
+                "D": "This crest, which looks like a four-petaled flower, will sometimes appear in Sumeru.<br>When those who can manipulate the elements are facing one such crest, they can use it to travel swiftly.<br>Sometimes, you will find Clusterleaves of Cultivation that can scatter these Four-Leaf Sigils around. Use their ability to make your adventures easier!"
             }
         ],
         "Y": 2,
@@ -2285,16 +2285,16 @@ var _tut_2 = [
     },
     {
         "_id": 1156,
-        "N": "유적 거상 속의 에너지 덩어리…",
-        "S": "지식 탐구",
+        "N": "Energy Block inside the Ruin Golem...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Titan_01",
-                "D": "쟈자리의 말에 따르면 이 「에너지 덩어리」들은 유적 거상의 보조 동력원인 듯합니다. 이 에너지 덩어리들을 에너지 중계 장치에 넣으면 해당하는 부품이 에너지를 회복합니다"
+                "D": "According to Jazari, these Energy Blocks seem to be an auxiliary power source for the Ruin Golem. Slot these into the power relays to reactivate the corresponding components."
             },
             {
                 "I": "UI_SumeruTutorial_Titan_02",
-                "D": "이미 배치된 에너지 덩어리를 꺼내서 다른 위치에 배치할 수도 있습니다. 해당 방법을 통해 위로 올라가는 통로를 개척해 보세요"
+                "D": "Energy Blocks that have been inserted can be removed and placed in a different spot. Use this method to open a path that constantly leads upwards."
             }
         ],
         "Y": 2,
@@ -2302,12 +2302,12 @@ var _tut_2 = [
     },
     {
         "_id": 1155,
-        "N": "죽음의 땅을 발견할 수 있는 렌즈…",
-        "S": "지식 탐구",
+        "N": "Lens capable of detecting The Withering",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Observatory_01",
-                "D": "이 특별한 「씨앗 거울」은 아직 완성되지 않은 죽음의 땅을 발견할 수 있습니다. 해당 방식을 통해 사전에 죽음의 땅의 확장과 생성을 저지해 보세요.<br>씨앗 거울은 번개 원소를 통해 활력 상태로 만들 수 있는 것 같습니다…"
+                "D": "This special sort of Seed Mirror can be used to spot Withering Zones that have yet to take shape. You can use this method to stop the creation and expansion of the Withering ahead of time.<br>These objects can also be activated using Electro..."
             }
         ],
         "Y": 2,
@@ -2315,16 +2315,16 @@ var _tut_2 = [
     },
     {
         "_id": 1154,
-        "N": "죽음의 땅의 위험…",
-        "S": "지식 탐구",
+        "N": "Dangers within the Withering Zone...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_ManaraDanger_01",
-                "D": "죽음의 땅에는 「쇠락」 이외에도 많은 위험이 도사리고 있습니다. 죽음의 땅에 침식된 마물과 이곳에서 성장한 「부패의 가지」의 공격을 받으면 @쇠락이 더 빨리 누적됩니다#…"
+                "D": "There are other perils within the Withering Zones apart from Decay. Monsters that have been corroded by this environment and Fetid Boughs that grow in the area will attack characters within, @causing Decay to accumulate#..."
             },
             {
                 "I": "UI_SumeruTutorial_ManaraDanger_02",
-                "D": "「죽음의 땅의 혹」은 위험을 감지할 때 간혹 「쇠락의 사도」를 보내 공격하기도 합니다. 이들은 죽음의 땅의 지배를 받는 마물로, 죽음의 땅으로부터 보호막을 제공 받습니다. 이때 @풀 원소 또는 풀 씨앗의 힘을 사용하면# 마물의 보호막을 효과적으로 파괴할 수 있습니다…"
+                "D": "In addition, the Tumor of the Withering will exhort Disciples of Decay to come forth and attack. These are monsters who have utterly fallen under the influence of the Withering, and have the protection of the Withering against DMG. @Use Dendro or Dendrograna# to effectively destroy the shields guarding these monsters..."
             }
         ],
         "Y": 2,
@@ -2332,28 +2332,28 @@ var _tut_2 = [
     },
     {
         "_id": 1153,
-        "N": "끔찍한 죽음의 땅…",
-        "S": "지식 탐구",
+        "N": "Dreadful Withering...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Manara_01",
-                "D": "「죽음의 땅」이란 어떤 고정된 장소가 아닌 정체불명의 불길한 힘에 의해 침식되어 변형된 구역을 의미합니다. 이곳에서는 「쇠락」이 계속해서 누적되는데 죽음의 땅마다 누적 속도가 다릅니다"
+                "D": "The Withering is not a fixed location. Instead, it refers to areas that have been corroded by some sort of mysterious and ominous power. In these areas, characters will accumulate Decay. The speed of this accumulation will differ depending on the Withering Zone you're in."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_02",
-                "D": "쇠락의 누적 정도에 따라 파티 내 모든 캐릭터의 @모든 원소 내성, 물리 내성, HP 최대치가 감소#합니다. 많이 누적될수록 감소량이 증가합니다"
+                "D": "Depending on how much Decay you have accumulated, all your party members will have their @All Elemental RES, Physical RES, and Max HP decreased#. These stats will decrease more in accordance with the amount of Decay accrued."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_03",
-                "D": "쇠락이 최대치까지 누적된 후에도 계속 죽음의 땅에 있을 경우, 파티 내 모든 캐릭터가 @전투 불능# 상태가 됩니다"
+                "D": "If you remain within Withering Zones after you fully accumulate Decay, all your party members will @fall#."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_04",
-                "D": "죽음의 땅을 제거하려면 @「풀 씨앗」의 힘#이 있어야 합니다. 풀 씨앗이 있어야만 죽음의 땅의 에너지를 퍼뜨리는 「죽음의 땅의 마디」를 파괴할 수 있습니다. @모든 「죽음의 땅의 마디」를 파괴하면 코어인 「죽음의 땅의 혹」을 없앨 수 있습니다#.<br>대다수의 죽음의 땅은 풀 씨앗의 힘을 빌려 제거할 수 있습니다. 하지만…"
+                "D": "You @must use the power of the Dendrograna# to clear the Withering away. Only via this method can you destroy the Withering Branches that spread this corrosive power. @Only when all the Withering Branches within a Withering Zone are destroyed can the Tumor of the Withering at the beating heart of the area be destroyed#.<br>Most Withering Zones can be destroyed in this way, but..."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_05",
-                "D": "죽음의 땅에는 종종 「생명의 촛불」, 「생명의 불빛」 등의 누적된 쇠락 수치를 낮춰주는 사물이 있습니다.<br>모든 준비가 끝난 뒤 다시 죽음의 땅에 입장하세요"
+                "D": "Within the Withering Zones, Candles of Life and Flames of Life may appear and help to decrease the accumulation of Decay.<br>Prepare for the worst before entering the Withering Zones."
             }
         ],
         "Y": 2,
@@ -2361,16 +2361,16 @@ var _tut_2 = [
     },
     {
         "_id": 1152,
-        "N": "풀 씨앗…",
-        "S": "지식 탐구",
+        "N": "Dendrogranum...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DendroSeed_01",
-                "D": "「상서로운 가지」와 함께 나타나는 기이한 정령은 풀 원소의 가호를 상징하는 「풀 씨앗」입니다"
+                "D": "These strange spirits that accompany the appearance of Auspicious Branches are Dendrograna that symbolize the protection of Dendro."
             },
             {
                 "I": "UI_SumeruTutorial_DendroSeed_02",
-                "D": "강공격이나 조준 사격이 명중하면 풀 씨앗이 함께 공격합니다. 모험 도중 풀 씨앗의 힘을 사용해 활성화하거나 파괴해야 하는 오브젝트가 등장할 수 있습니다…"
+                "D": "When Charged Attacks and Aimed Shots hit, Dendrograna will attack alongside them. There are also some objects that will appear throughout your adventures that can only be activated or destroyed using the power of Dendrograna..."
             }
         ],
         "Y": 2,
@@ -2378,20 +2378,20 @@ var _tut_2 = [
     },
     {
         "_id": 1151,
-        "N": "기이한 아치…",
-        "S": "지식 탐구",
+        "N": "Strange Arch...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Dreamdoor_01",
-                "D": "이런 기이한 아치는 「환몽의 문」이라 불립니다. 환몽의 문 도전을 완료하면 좋은 일이 생길지도 모릅니다.<br>환몽의 문 앞에서 「낡은 하프」로 아란나가 가르쳐준 멜로디를 연주해 문을 깨운 후, 안으로 들어가면 도전이 시작됩니다"
+                "D": "These strange arches are known as Phantasmal Gates. Complete the challenges within, and perhaps something good will happen.<br>Play Arana's song on the Vintage Lyre in front of a Phantasmal Gate to awaken it. After this, enter the arch to undertake the challenges."
             },
             {
                 "I": "UI_SumeruTutorial_Dreamdoor_02",
-                "D": "제한 시간 내에 모든 환몽의 씨앗을 모으고 환몽의 문이 있는 곳으로 돌아와야 합니다. 도전 중 적의 공격을 받으면 제한 시간이 줄어듭니다…"
+                "D": "During a challenge, you must collect all the Phantasmal Seeds and return to the Phantasmal Gate within the time limit. If you are hit by attacks from opponents during this time, the time allotted to you for the challenge will decrease..."
             },
             {
                 "I": "UI_SumeruTutorial_Dreamdoor_03",
-                "D": "환몽의 문에 입장하면 이런 기이한 꽃이 나타날 때가 있는데, 꽃 근처의 결계 안에 있으면 적이 당신의 존재를 망각하여 전투에서 벗어날 수 있습니다. 또한, @번개 원소#로 환몽의 꽃을 활력 상태로 만들면 남은 환몽의 씨앗의 위치가 표시되는 대신 결계의 힘을 잃게 됩니다"
+                "D": "After you have entered the Phantasmal Gate, certain special Dream Flowers will appear. Standing within the barrier that these flowers project will cause opponents to forget your existence and allow you to exit combat. Additionally, activating these Dream Flowers with @Electro# will allow them to mark the location of the remaining Phantasmal Seeds for you, but this will also undo the effect of the barrier."
             }
         ],
         "Y": 2,
@@ -2399,12 +2399,12 @@ var _tut_2 = [
     },
     {
         "_id": 1150,
-        "N": "위대한 꿈의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of the Great Dream",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruDreamPiece_01",
-                "D": "아란나의 멜로디. 꿈속으로 드나들 수 있는 능력이 있습니다. 가장 쉽게 아란나라의 인정을 받을 수 있는 멜로디 중 하나이기도 합니다…"
+                "D": "Arana's song. It has the power to enter and exit dreamscapes. This is also one of the tunes that can quickly get Aranara to recognize you..."
             }
         ],
         "Y": 2,
@@ -2412,12 +2412,12 @@ var _tut_2 = [
     },
     {
         "_id": 1149,
-        "N": "원천의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of the Source Water",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_VarunaDevice_01",
-                "D": "아란판두가 알려준 멜로디. 「바루나 신기」를 제어하는 능력이 있습니다.<br>바루나 신기 근처에서 「낡은 하프」로 이 멜로디를 연주한 후, 상호작용하면 수천삼림의 날씨를 바꿀 수 있습니다"
+                "D": "Arapandu taught you this song. It has the power to control the Varuna Contraption.<br>Play this song on the Vintage Lyre when next to the Varuna Contraption, and you will be able to interact with it and change the weather in the Apam Woods."
             }
         ],
         "Y": 2,
@@ -2425,12 +2425,12 @@ var _tut_2 = [
     },
     {
         "_id": 1148,
-        "N": "새싹의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of the Sprout",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruStrongSeed_01",
-                "D": "아란마하가 남긴 멜로디. 「새싹이 돋은 나뭇가지」에게 연주를 들려주면 「건강한 풀 씨앗」을 자라나게 해 「발라야」를 활성화할 수 있습니다.<br>이런 가지 근처에서 「낡은 하프」로 이 멜로디를 연주하면 건강한 풀 씨앗을 얻을 수 있습니다"
+                "D": "The song Aramaha left behind. If you play it to Sprouting Branches, you can summon Healthy Dendrograna that can then be used to revive Valaya.<br>Play this song on the Vintage Lyre when next to these branches to obtain Healthy Dendrograna from within."
             }
         ],
         "Y": 2,
@@ -2438,12 +2438,12 @@ var _tut_2 = [
     },
     {
         "_id": 1147,
-        "N": "동물이 거니는 길의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of the Beastly Trail",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruDeleteFlower_01",
-                "D": "아란야마가 남긴 멜로디. 「유폐꽃」에게 들려주면 특정 장애물을 제거할 수 있습니다.<br>이런 특별한 꽃 근처에서 「낡은 하프」로 이 멜로디를 연주하면 장애물을 제거할 수 있습니다"
+                "D": "The song that Arayama left behind. If you play it to Claustroflora, you can cause certain obstacles to disappear.<br>Play this song on the Vintage Lyre when next to these special flowers to clear the obstacles that correspond to them."
             }
         ],
         "Y": 2,
@@ -2451,12 +2451,12 @@ var _tut_2 = [
     },
     {
         "_id": 1146,
-        "N": "비밀 통로의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of the Gloomy Path",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruPortal_01",
-                "D": "아란지가 남긴 멜로디. 「숲속 비밀 통로」를 깨워 새로운 통로를 개방하는 힘이 있습니다.<br>나무 구멍처럼 생긴 물체 근처에서 「낡은 하프」로 이 멜로디를 연주해 특수 포털을 오픈하세요"
+                "D": "The song that Araji left behind. It can awaken the Gloomy Path in the woods and open new paths.<br>Play this song on the Vintage Lyre when next to these tree-hollow-like objects to unlock special portals."
             }
         ],
         "Y": 2,
@@ -2464,12 +2464,12 @@ var _tut_2 = [
     },
     {
         "_id": 1145,
-        "N": "바마다의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of Vamadha",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruVineBall_01",
-                "D": "아란리캔이 알려준 멜로디. 「바마다」를 돌려 통로를 열 수 있는 힘이 있습니다.<br>이상한 구체 근처에서 「낡은 하프」로 이 멜로디를 연주하면 바마다를 활성화시킬 수 있습니다. 활성화된 바마다를 공격하면 바마다가 회전합니다"
+                "D": "Ararycan taught you this song. It has the power to turn Vamadha such that paths will be opened.<br>Play this song on the Vintage Lyre when next to these strange spheres to activate the Vamadha. After this, attack the activated Vamadha to cause it to rotate."
             }
         ],
         "Y": 2,
@@ -2477,12 +2477,12 @@ var _tut_2 = [
     },
     {
         "_id": 1144,
-        "N": "소생의 멜로디",
-        "S": "지식 탐구",
+        "N": "Rhythm of Revival",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruShattered_01",
-                "D": "아란나킨의 멜로디. 초목의 힘을 빌려 일부 부서진 원소 비석을 복구할 수 있습니다.<br>부서진 비석 근처에서 「낡은 하프」로 이 멜로디를 연주해 비석을 복구하세요"
+                "D": "Aranakin's song. It can be used to borrow the power of plants to repair some broken Elemental Monuments.<br>Play this song on the Vintage Lyre when next to these broken monuments to restore their functions."
             }
         ],
         "Y": 2,
@@ -2490,12 +2490,12 @@ var _tut_2 = [
     },
     {
         "_id": 1143,
-        "N": "바나라나의 신비한 「우편함」…",
-        "S": "지식 탐구",
+        "N": "Mysterious Mailbox in Vanarana...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_AranaraMailBox",
-                "D": "바나라나에는 신비한 우편함이 존재하는데, 우편함에 기이한 풍경화가 나타나기도 합니다.<br>페이몬과 함께 탐사했던 경험에 따르면 그림이 가리키는 지점에 보물이 숨겨져 있을지도 모릅니다…"
+                "D": "Vanarana plays host to a mysterious mailbox that will sometimes show strange scenes.<br>According to your experiences traveling with Paimon, treasure might be found in locations that specifically show up in images you find..."
             }
         ],
         "Y": 2,
@@ -2503,12 +2503,12 @@ var _tut_2 = [
     },
     {
         "_id": 1142,
-        "N": "순광 방사",
-        "S": "지식 탐구",
+        "N": "Blooming Light",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_LightBurst",
-                "D": "일정 레벨에 도달한 「유명석 촉매」를 발동하면 「진흙 분출구」와 주변의 검은 진흙을 파괴할 수 있습니다. 단, 더 강한 강도를 지닌 2단계 진흙 분출구는 더욱 강력한 「유명석 촉매」가 필요합니다"
+                "D": "When the Lumenstone Adjuvant reaches a certain level, you can actively use its power to destroy Oozing Concretions and the dark mud nearby. Some Level 2 Oozing Concretions are significantly tougher and will need a stronger Lumenstone Adjuvant to destroy."
             }
         ],
         "Y": 2,
@@ -2516,16 +2516,16 @@ var _tut_2 = [
     },
     {
         "_id": 1141,
-        "N": "「진흙 분출구」",
-        "S": "지식 탐구",
+        "N": "Oozing Concretions",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_AbyssCore",
-                "D": "「검은 진흙」 중에서 종종 보이는 기괴한 검은 덩어리는 주변의 검은 진흙을 유지합니다"
+                "D": "A strange tumorous growth that often appears amidst the dark mud and seems to sustain it."
             },
             {
                 "I": "UI_TheChasmTutorial_AbyssCore02",
-                "D": "강도가 다른 「진흙 분출구」가 존재하며, 일정 정도의 힘을 가진 「유명석 촉매」만이 순광 방사를 통해 상응하는 진흙 분출구를 파괴할 수 있습니다"
+                "D": "Oozing Concretions have different levels of emission strength. Only Lumenstone Adjuvants of sufficient power can use Blooming Light to destroy Concretions of the appropriate level."
             }
         ],
         "Y": 2,
@@ -2533,12 +2533,12 @@ var _tut_2 = [
     },
     {
         "_id": 1140,
-        "N": "특이한 암석",
-        "S": "지식 탐구",
+        "N": "Unique Rocks",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_GeoBarrier",
-                "D": "근처에 생김새가 특이한 바위기둥과 관련이 있는 기석. 바위기둥의 「공진」을 받을 수 있는 것 같습니다. 단기간 안에 받을 수 있는 「공진」 횟수와 바위에 있는 인장 수량에 무언가 관련이 있을 지도 모릅니다…"
+                "D": "A mysterious, uniquely-shaped rock related to the special rock pillars nearby. It seems to be able to receive a certain resonance from those pillars. Perhaps the number of symbols on that rock have something to do with the number of resonances it receives in a short period of time..."
             }
         ],
         "Y": 2,
@@ -2546,12 +2546,12 @@ var _tut_2 = [
     },
     {
         "_id": 1139,
-        "N": "특이한 암벽 기둥",
-        "S": "지식 탐구",
+        "N": "Unique Rock Pillars",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_Chalcedony",
-                "D": "전해지는 말로는 고대 시대에 전투를 하면서 남겨진 흔적이라고 합니다. 폭발과 둔기의 충격을 받은 후 똑같은 모양의 바위기둥과 @바위 원소로 만들어진 창조물#에 「공진」을 일으킬 수 있는 것 같습니다"
+                "D": "Legend has it that these are scars left over from an ancient battle. When hit by explosions or blunt force trauma, they can cause a \"resonant quake\" with other similar rock pillars and @certain Geo Constructs#."
             }
         ],
         "Y": 2,
@@ -2559,16 +2559,16 @@ var _tut_2 = [
     },
     {
         "_id": 1138,
-        "N": "「새장 모양의 『바위 원소』 폴리머」?",
-        "S": "지식 탐구",
+        "N": "Cage-Shaped Geo Formations?",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_GeoSeedLauncher",
-                "D": "층암거연을 봉인한 「반건」의 주변에서 자연스럽게 생긴 석출물. 「바위의 씨앗」 에너지를 얻은 후 외력의 자극을 받으면 결정탄을 발사합니다"
+                "D": "These are natural precipitates that occur around the Bedrock Keys used to seal The Chasm. When outside forces powered by a Geogranum hit them, they will fire crystal projectiles."
             },
             {
                 "I": "UI_TheChasmTutorial_GeoSeedLauncher02",
-                "D": "발사한 방향은 공격받은 방향과 연관이 있는듯합니다. 「반건」에 어떤 효과를 낼 수 있을지도…?"
+                "D": "The firing direction depends on the direction from which they took a hit. Perhaps they might be able to affect the Bedrock Keys in some way...?"
             }
         ],
         "Y": 2,
@@ -2576,16 +2576,16 @@ var _tut_2 = [
     },
     {
         "_id": 1137,
-        "N": "기괴한 「검은 진흙」…",
-        "S": "지식 탐구",
+        "N": "The Ominous Dark Mud",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_AbyssCarpet",
-                "D": "신비한 「검은 진흙」 속에 있으면 캐릭터의 HP가 지속적으로 감소하며 행동도 어느 정도 영향을 받습니다. 「유명석 촉매」에 저장된 에너지도 이런 상황에서는 조금씩 빠져나갑니다"
+                "D": "When within this mysterious dark mud, characters will continuously lose HP and their mobility will be affected. Your Lumenstone Adjuvant's energy will also slowly drain under such circumstances."
             },
             {
                 "I": "UI_TheChasmTutorial_AbyssCarpet02",
-                "D": "알 수 없는 이유로 인해, 마물이 「검은 진흙」 속에 있을 경우 더욱 난폭해집니다…"
+                "D": "Due to some unknown reason, some monsters will also grow stronger when within this dark mud."
             }
         ],
         "Y": 2,
@@ -2593,12 +2593,12 @@ var _tut_2 = [
     },
     {
         "_id": 1135,
-        "N": "건문",
-        "S": "지식 탐구",
+        "N": "Key Sigil",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_Orb",
-                "D": "「건문」이라 불리는 도안은 연하궁에서 기원된 것으로, 총 다섯 가지가 있습니다. 열쇠 하나에 자물쇠 하나가 세트인 것처럼, 건문 또한 상응하는 각 도안의 봉인을 해제할 수 있습니다. 최대한 많이 수집해 효율적으로 사용해 보세요"
+                "D": "The images known as Key Sigils originate from Enkanomiya, and there are a total of five of them. Just as one key fits one lock, each one of them can release the seal with a matching image. Collect them and use them well!"
             }
         ],
         "Y": 2,
@@ -2606,12 +2606,12 @@ var _tut_2 = [
     },
     {
         "_id": 1134,
-        "N": "명어(冥魚)",
-        "S": "지식 탐구",
+        "N": "Ghostfish",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_AirForce",
-                "D": "명어(冥魚)떼 내부에 있으면 고기들한테 둘러싸여 지속적으로 활강할 수 있습니다. 다만 물고기 떼에서 떨어져 나오면 양력을 잃게 되니 자신의 위치에 유의하세요"
+                "D": "The schools of Ghostfish will surround you when you are within them, allowing you to continuously glide. But watch your positioning — if you find yourself outside the group, the added lift will be lost."
             }
         ],
         "Y": 2,
@@ -2619,20 +2619,20 @@ var _tut_2 = [
     },
     {
         "_id": 1133,
-        "N": "일월윤회",
-        "S": "지식 탐구",
+        "N": "Of Sun and Moon",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_Switcher_01",
-                "D": "연하궁의 「고삐」가 있으면 장치를 가동해 「상야」와 「백야」를 전환할 권한이 생깁니다. 연하궁 각 곳에 분포돼 있는 이러한 장치들은 전부 다이니치 미코시로 연결하여 「밤낮」을 바꿀 수 있습니다.<br>연하궁의 환경과 장치는 「상야」 또는 「백야」에서 다른 모습을 보입니다. 주야를 전환하는 능력으로 비밀을 파헤쳐 보세요"
+                "D": "If you possess the Golden Bridle of Enkanomiya, you will have the authority to activate mechanisms that switch between Evernight and Whitenight. Such mechanisms, which can be found throughout Enkanomiya, are connected to the Dainichi Mikoshi and can be used to modify the day-night cycle.<br>Enkanomiya appears different in the Evernight and Whitenight states. Use this ability to switch between day and night well in order to uncover the land's secrets."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_Switcher_02",
-                "D": "「백야」의 영원의 빛 장막은 「상야」에서 해제되고 그 반대에서도 마찬가지입니다"
+                "D": "Shield-Lights of Tokoyo present during Whitenight are dispelled during Evernight and vice versa."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_Switcher_03",
-                "D": "연하궁에 발생하는 공기 왜곡 현상은 통칭 「양염의 환영」이라고 합니다. 「밤낮」의 변화에 따라 이러한 환상이 사라지거나 나타납니다"
+                "D": "There are certain distortions in the air visible in Enkanomiya, which are known as Sunfire Phantasms. Switching between day and night can cause these illusions to disperse or show themselves."
             }
         ],
         "Y": 2,
@@ -2640,16 +2640,16 @@ var _tut_2 = [
     },
     {
         "_id": 1132,
-        "N": "일야대",
-        "S": "지식 탐구",
+        "N": "Daises of Day and Night",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_AbyssalOperator_01",
-                "D": "「백주의 대」와 「심야의 대」는 상응하는 「낮」 또는 「밤」에 자신을 복원하며, 접근하면 조작할 수 있습니다. 단 「상야」, 「백야」 전환 후 상태가 리셋됩니다"
+                "D": "Daises of Day and Daises of Night will be filled up during their respective \"day\" and \"night\" times. Get close to them to operate them. However, their states will reset when you switch between Evernight and Whitenight."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_AbyssalOperator_02",
-                "D": "「백주의 대」와 「심야의 대」는 상응하는 「낮」 또는 「밤」에 자신을 복원하며, 접근하면 조작할 수 있습니다. 단 「상야」, 「백야」 전환 후 상태가 리셋됩니다"
+                "D": "Daises of Day and Daises of Night will be filled up during their respective \"day\" and \"night\" times. Get close to them to operate them. However, their states will reset when you switch between Evernight and Whitenight."
             }
         ],
         "Y": 2,
@@ -2657,12 +2657,12 @@ var _tut_2 = [
     },
     {
         "_id": 1131,
-        "N": "삼각 장치…",
-        "S": "지식 탐구",
+        "N": "Triangular Mechanisms...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_Vibrator",
-                "D": "일정 거리 내에서 공격으로 장치를 활성화할 수 있습니다. 일정 시간 후 해당 장치는 리셋됩니다. 장치는 알아서 복구되니, 훼손된 장치를 발견하면 「상야」 상태에서 다시 확인해 보세요"
+                "D": "Within a certain distance, attacks can be used to activate mechanisms. These mechanisms will reset after a while. If you find that a mechanism is currently damaged, try switching to Evernight — they will fix themselves right up."
             }
         ],
         "Y": 2,
@@ -2670,16 +2670,16 @@ var _tut_2 = [
     },
     {
         "_id": 1130,
-        "N": "정화의 예배처",
-        "S": "지식 탐구",
+        "N": "Places of Essence Worship",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_EnergyOperator_01",
-                "D": "예배처는 일정(日精)과 월화(月華) 두 가지로 나뉘며, 각각 「백야」와 「상야」의 에너지를 저장해 참배하는 사람에게 부여합니다. 이 에너지로 「밤낮」이 반대인 상태에서 장치를 활성화할 수 있습니다"
+                "D": "The places of worship are divided into Suncores and Mooncruxes. They each contain the power of Whitenight and Evernight, and are capable of bestowing such powers upon those who come to pay obeisances. Use these energies to activate mechanisms while in the opposite \"day-night\" state."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_EnergyOperator_02",
-                "D": "예배처는 일정(日精)과 월화(月華) 두 가지로 나뉘며, 각각 「백야」와 「상야」의 에너지를 저장해 참배하는 사람에게 부여합니다. 이 에너지로 「밤낮」이 반대인 상태에서 장치를 활성화할 수 있습니다"
+                "D": "The places of worship are divided into Suncores and Mooncruxes. They each contain the power of Whitenight and Evernight, and are capable of bestowing such powers upon those who come to pay obeisances. Use these energies to activate mechanisms while in the opposite \"day-night\" state."
             }
         ],
         "Y": 2,
@@ -2687,16 +2687,16 @@ var _tut_2 = [
     },
     {
         "_id": 1129,
-        "N": "츠루미의 「서목」…",
-        "S": "지식 탐구",
+        "N": "Tsurumi Island's \"Perches\"...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Tree01",
-                "D": "츠루미 현지인의 말에 따르면, 이 나무는 뇌조가 쉬어간 나무이기에 「공양」이 필요하다고 합니다. 서목(栖木)을 만지면 나무가 품은 힘이 세 개의 깃털 모양으로 변해 날아갑니다. 흩어진 힘을 찾으면 「공양」을 마칠 수 있습니다"
+                "D": "According to the native people of Tsurumi Island, the Thunderbird once perched upon these trees, and thus it is necessary to make offerings to them. Touch the Perch, and the power within it will transform into 3 feathers and fly away. Gather the scattered power to complete the offering process."
             },
             {
                 "I": "UI_TsurumiTutorial_Tree",
-                "D": "츠루미 현지인의 말에 따르면, 이 나무는 뇌조가 쉬어간 나무이기에 「공양」이 필요하다고 합니다. 서목(栖木)을 만지면 나무가 품은 힘이 세 개의 깃털 모양으로 변해 날아갑니다. 흩어진 힘을 찾으면 「공양」을 마칠 수 있습니다"
+                "D": "According to the native people of Tsurumi Island, the Thunderbird once perched upon these trees, and thus it is necessary to make offerings to them. Touch the Perch, and the power within it will transform into 3 feathers and fly away. Gather the scattered power to complete the offering process."
             }
         ],
         "Y": 2,
@@ -2704,12 +2704,12 @@ var _tut_2 = [
     },
     {
         "_id": 1128,
-        "N": "신비한 조각상",
-        "S": "지식 탐구",
+        "N": "Mysterious Carvings",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Bird",
-                "D": "츠루미에는 가끔 독특한 모양의 조형물이 있습니다. 빛나는 조형물 근처에서 @「깃털」#을 사용하면 신기한 일이 일어날지도 모릅니다"
+                "D": "You can see unique statues of this kind on Tsurumi Island. Something special may happen if you @use your \"feather\"# near a statue that has been lit up."
             }
         ],
         "Y": 2,
@@ -2717,12 +2717,12 @@ var _tut_2 = [
     },
     {
         "_id": 1127,
-        "N": "츠루미의 「뇌석」",
-        "S": "지식 탐구",
+        "N": "Tsurumi Island's Stormstones...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Torch",
-                "D": "츠루미 문명이 세운 의식용 돌무더기로 보이며, @번개 원소#로 밝힐 수 있습니다.<br>불을 밝히면 주변의 사람은 안개 속에서 길을 잃지 않을 것입니다"
+                "D": "These appear to be ritual stone piles set up by the Tsurumi Island civilization. You can activate them using @Electro#.<br>After being activated, they can prevent nearby people from getting lost in the thick fog."
             }
         ],
         "Y": 2,
@@ -2730,12 +2730,12 @@ var _tut_2 = [
     },
     {
         "_id": 1126,
-        "N": "「이시네 문자」",
-        "S": "지식 탐구",
+        "N": "Ishine Script",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Stone",
-                "D": "츠루미에는 룬 문자가 새겨진 돌이 있습니다. 「환영」에 의하면 이 문자는 「이시네 문자」라고 합니다. @올바른 순서#로 돌을 만지면, 신기한 현상이 일어날지도 모릅니다. 순서의 단서는 돌 주변에 숨겨져 있습니다"
+                "D": "Rocks that have been marked with symbols in this manner can be found on Tsurumi Island. According to the illusions, this is known as the Ishine Script. Touch these stones in the @correct order#, and special things may occur. Clues as to the exact order to follow can usually be found near these rocks."
             }
         ],
         "Y": 2,
@@ -2743,16 +2743,16 @@ var _tut_2 = [
     },
     {
         "_id": 1125,
-        "N": "「위상의 문」",
-        "S": "지식 탐구",
+        "N": "Phase Gate",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_TeleportHighway",
-                "D": "세계에는 「위상의 문」이라고 불리는 유적 장치가 있습니다 두 개의 위상의 문이 @서로 마주하면# 중간에 에너지 경로가 생기고, 원소의 힘을 조종할 수 있는 사람은 이를 통해서 각지로 빠르게 이동할 수 있습니다"
+                "D": "In this world, there exists a kind of ruin device known as the Phase Gate. When two phase gates are @in phase#, it seems that an energy route is established between them. Those capable of manipulating the elements can use this to travel far and wide."
             },
             {
                 "I": "UI_InazumaTutorial_TeleportHighway_02",
-                "D": "@원소 시야#를 이용해 맞은편에 있는 문의 방향을 확인할 수 있습니다"
+                "D": "Use @Elemental Sight# to check the way the opposite door is facing."
             }
         ],
         "Y": 2,
@@ -2760,20 +2760,20 @@ var _tut_2 = [
     },
     {
         "_id": 1122,
-        "N": "세이라이의 「제압석」",
-        "S": "지식 탐구",
+        "N": "The Warding Stones of Seirai",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_SRIwakura_01",
-                "D": "제압석을 다시 발동시켜 다시 뇌폭을 잠재우려면, 먼저 제압석에 해당하는 3개의 고헤이를 찾아서 접촉해야 합니다. 모든 고헤이의 위치와 주술 종이 표면의 개수를 잘 기억해야 합니다"
+                "D": "If you wish to restore the Warding Stones' functionality and suppress the storm once more, you must find and touch the three sets of paper charms hung on poles that correspond to each Warding Stone. You must recall the positions of each set of paper charms, and the number of paper charms on each pole."
             },
             {
                 "I": "UI_InazumaTutorial_SRIwakura_02",
-                "D": "제압석은 주술 종이가 붙어있고, 상하부로 구성되어 있으며, 각각 회전할 수 있습니다"
+                "D": "There are also paper charms hanging off the Warding Stone itself, and the Stones are split into upper and lower sections that may be rotated independently."
             },
             {
                 "I": "UI_InazumaTutorial_SRIwakura_03",
-                "D": "제압석을 회전시켜, 제압석 위 고헤이의 방향으로 주술 종이의 표면 수를 고헤이의 주술 종이의 표면 수와 맞춥니다. 제압석과 그에 대응하는 모든 고헤이의 주술 종이 표면 수가 일대일로 대응할 때, 이 제압석의 봉인은 더욱 견고해집니다"
+                "D": "Rotate the Warding Stones such that the number of paper charms on the sections of the Stone that correspond to the three poles match the number of charms placed there. Once you rotate the Warding Stone sections such that this correspondence is perfect, the seal upon it shall be reinstated."
             }
         ],
         "Y": 2,
@@ -2781,16 +2781,16 @@ var _tut_2 = [
     },
     {
         "_id": 1121,
-        "N": "「전등대」",
-        "S": "지식 탐구",
+        "N": "Electric Lamps",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_Tourou_01",
-                "D": "이나즈마에는 이와 같은 오래된 석재 촛대가 존재합니다. 번개 씨앗과 함께하면 촛대를 밝힐 수 있을 듯합니다"
+                "D": "Inazuma is home to these ancient stone lampstands. They will light up upon making contact with Electrograna."
             },
             {
                 "I": "UI_InazumaTutorial_Tourou_02",
-                "D": "이나즈마에는 이와 같은 오래된 석재 촛대가 존재합니다. 번개 씨앗과 함께하면 촛대를 밝힐 수 있을 듯합니다"
+                "D": "Inazuma is home to these ancient stone lampstands. They will light up upon making contact with Electrograna."
             }
         ],
         "Y": 2,
@@ -2798,16 +2798,16 @@ var _tut_2 = [
     },
     {
         "_id": 1120,
-        "N": "신비한 초석 기둥…",
-        "S": "지식 탐구",
+        "N": "Mysterious Pillars...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_WataEffigy_01",
-                "D": "와타츠미섬에서는 종종 오래된 돌기둥 조각상을 발견할 수 있습니다"
+                "D": "You can sometimes find ancient stone statues on Watatsumi Island."
             },
             {
                 "I": "UI_InazumaTutorial_WataEffigy_02",
-                "D": "경건한 마음을 담아 상호작용을 하면 주변의 물건과 기관의 상태를 바꿀 수 있을지도 모릅니다…"
+                "D": "If you interact with them piously, they can change the state of surrounding objects and mechanisms..."
             }
         ],
         "Y": 2,
@@ -2815,12 +2815,12 @@ var _tut_2 = [
     },
     {
         "_id": 1117,
-        "N": "「벼락 나무」",
-        "S": "지식 탐구",
+        "N": "Lightning-Struck Tree",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecEmitTree",
-                "D": "「벼락 나무」는 「번개 재앙」을 조종하는 나무입니다<br>괴상한 신목 옆에 있으면 「번개 재앙」을 피할 수 있습니다"
+                "D": "The Thunderwood is a plant that counteracts Balethunder.<br>Stand near this mystical tree to avoid being harmed by Balethunder."
             }
         ],
         "Y": 2,
@@ -2828,16 +2828,16 @@ var _tut_2 = [
     },
     {
         "_id": 1116,
-        "N": "전기 전도?",
-        "S": "지식 탐구",
+        "N": "Electric Conduction?",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecPowerCollector_01",
-                "D": "어떤 곳에는 신비한 장치 조합이 있다: 「방전석」과 「집전석」. 전자는 @번개 원소 부착# 상태의 캐릭터나 마물에게 무해한 전류를 방출하며 후자는 「방전석」이 방출한 전력을 흡수합니다 가끔은 「계전석」도 있습니다 해당 장치는 방전석이 방출한 전력을 전도합니다"
+                "D": "In some places, you will find this mysterious combo of mechanisms: the Discharge Stone and the Cumulation Stone. The former shoots a harmless electric current at characters and monsters @affected by Electro# while the latter absorbs the electrical energy from the Discharge Stone. Sometimes you will also find Relay Stones, which conduct the current released by Discharge Stones."
             },
             {
                 "I": "UI_InazumaTutorial_ElecPowerCollector_02",
-                "D": "「집전석」의 미묘한 차이로 필요한 전류 수량도 차이가 있을 수 있습니다"
+                "D": "Subtle differences between Cumulation Stones may affect the quantity of current they require."
             }
         ],
         "Y": 2,
@@ -2845,12 +2845,12 @@ var _tut_2 = [
     },
     {
         "_id": 1115,
-        "N": "뇌정 탐침",
-        "S": "지식 탐구",
+        "N": "Lightning Strike Probe",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecMagnetGear",
-                "D": "해당 유적 장치는 「번개 원소」를 탐지할 수 있습니다 근처에 @번개 원소 부착# 상태의 캐릭터나 마물이 있으면 바늘이 해당 캐릭터나 마물의 방향을 가리킵니다<br>바늘이 받침대에 표시된 「정확한 방향」을 가리키면 좋은 일이 생길지도 모릅니다"
+                "D": "This ruin device can detect Electro. When it detects characters or monsters @affected by Electro# nearby, the needle will turn to point in their direction.<br>When the needle points in the right direction, as indicated on the base, something good might happen."
             }
         ],
         "Y": 2,
@@ -2858,20 +2858,20 @@ var _tut_2 = [
     },
     {
         "_id": 1114,
-        "N": "쿠지라이네 테마리 놀이",
-        "S": "지식 탐구",
+        "N": "Kujirai's Temaria Game",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_TemariGame_01",
-                "D": "쿠지라이 곁에 있는 「테마리」와 상호작용을 하면 특별한 규칙의 테마리 놀이를 할 수 있습니다.<br>해당 방식의 테마리에서는 「테마리 수호자」와 「테마리 도둑 」으로 나뉩니다"
+                "D": "Interact with the Temari next to Kid Kujirai to play a unique Temari-based game.<br>Players will be split between the roles of Keeper and Thief."
             },
             {
                 "I": "UI_InazumaTutorial_TemariGame_02",
-                "D": "게임 진도의 주인은 「테마리 수호자」로서 제한 시간 안에 테마리를 안전한 곳에 배치합니다"
+                "D": "As Keeper, the host will need to find a safe place to put the Temari within the time limit."
             },
             {
                 "I": "UI_InazumaTutorial_TemariGame_03",
-                "D": "다른 월드에서 온 여행자는 「테마리 도둑」을 담당하게 되며 같은 제한 시간 내에 테마리를 찾아야 합니다"
+                "D": "Travelers visiting from other worlds take the role of Thieves, who need to find a way of locating the Temari within the same time limit."
             }
         ],
         "Y": 2,
@@ -2879,20 +2879,20 @@ var _tut_2 = [
     },
     {
         "_id": 1113,
-        "N": "번개 씨앗…",
-        "S": "지식 탐구",
+        "N": "Electrograna...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ThunderSeed_01",
-                "D": "「번개의 벚나무 가지」에 붙어 나타난 신기한 정령은 번개의 가호를 상징하는 「번개 씨앗」입니다"
+                "D": "These miraculous spirits are called Electrograna. They spawn from Thunder Sakura Boughs and grant the protection of Electro."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeed_02",
-                "D": "번개 씨앗에는 다양한 힘이 있습니다. 번개 씨앗과 동행하면 @「뇌극」을 이용한 빠른 이동# 및 @「번개의 결계」# 진입이 가능하고, 심지어 @「번개 재앙」#도 막을 수 있습니다"
+                "D": "Electrograna have various powers. Carry them with you to @travel rapidly using Thunder Spheres#, traverse @Thunder Barriers#, and even withstand @Balethunder#."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeed_03",
-                "D": "나루카미 다이샤의 신성한 벚나무에 번개 씨앗을 공양하면 힘을 강화할 수 있습니다.<br>강력한 번개 씨앗은 그들이 인정한 여행자를 도와 적에 대항할 수 있습니다…"
+                "D": "You can offer Electro Sigils to the Sacred Sakura at the Grand Narukami Shrine to enhance Electrogranum strength.<br>Strengthened Electrograna will even aid Travelers they connect with in fighting against their foes."
             }
         ],
         "Y": 2,
@@ -2900,20 +2900,20 @@ var _tut_2 = [
     },
     {
         "_id": 1112,
-        "N": "뜬금없는 결계…",
-        "S": "지식 탐구",
+        "N": "Inexplicable Barrier...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ThunderSeedBarrier_01",
-                "D": "이나즈마는 사람의 진입을 막는 배리어를 「번개의 결계」라고 합니다<br>모종의 신비한 이유로 번개 씨앗의 인정을 받아 @번개 씨앗#과 동행하면, 일부 배리어를 통과해 내부에 들어갈 수 있습니다…"
+                "D": "A kind of impenetrable shield known in Inazuma as a Thunder Barrier.<br>For some mysterious reason, receiving the acknowledgment of @Electrograna# and carrying them with you allows you to pass through some such barriers unimpeded."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeedBarrier_02",
-                "D": "…하지만 더욱 강력한 번개 씨앗이 필요한 강력한 결계도 존재합니다. 나루카미 다이샤의 신성한 벚나무를 통해 @번개 씨앗#을 공양하면, 언젠가는 「번개의 결계」로 봉쇄된 모든 구역을 통과할 수 있습니다"
+                "D": "However, some strong barriers can only be traversed with much stronger Electrograna. Perhaps offering @Electro Sigils# to the Sacred Sakura at the Grand Narukami Shrine will one day allow you to pass through all areas shut off by Thunder Barriers."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeedBarrier_03",
-                "D": "「번개의 결계」에 가끔 「번개석」이 봉인되어 있습니다. 해당 번개석은 자유롭고 난폭한 힘을 품고 있으며, 번개 씨앗으로 일시적으로 제압할 수 있습니다<br>「번개석」이 제압당하는 동안 외곽의 결계가 사라집니다"
+                "D": "Some Thunder Barriers seal Thunderstones within them. These fragments of raw, unbridled energy can be temporarily suppressed with Electrograna.<br>While a Thunderstone is suppressed, the Thunder Barrier around it is removed."
             }
         ],
         "Y": 2,
@@ -2921,20 +2921,20 @@ var _tut_2 = [
     },
     {
         "_id": 1111,
-        "N": "기묘한 장치…",
-        "S": "지식 탐구",
+        "N": "Marvelous Installation...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ActiveRayAmp_01",
-                "D": "야시오리섬에 존재하는 「재앙신」을 진압하는 힘을 가진 장치. 「인도의 반좌」와 「뇌전의 거울」 두 가지로 나뉩니다"
+                "D": "On Yashiori Island, there are two kinds of mechanical devices that suppress Tatarigami power. They are the Sacred Stone Mound and the Thunderbearer Mirror."
             },
             {
                 "I": "UI_InazumaTutorial_ActiveRayAmp_02",
-                "D": "「인도의 반좌」가 공격을 받을 때 지정 방향으로 전류를 방출할 수 있습니다. 해당 전류는 야시오리섬 재앙신의 의지로 형성된 결계를 소멸시킬 수 있습니다"
+                "D": "When a Sacred Stone Mound is attacked, it can fire an electrical current in a specified direction. This current can remove the barriers formed by the Tatarigami's will."
             },
             {
                 "I": "UI_InazumaTutorial_ActiveRayAmp_03",
-                "D": "「뇌전의 거울」은 「인도의 반좌」에서 전해져 온 전류를 받아 다른 방향으로 전도합니다"
+                "D": "A Thunderbearer Mirror can receive the current fired by a Sacred Stone Mound and fire it back out in a different direction."
             }
         ],
         "Y": 2,
@@ -2942,12 +2942,12 @@ var _tut_2 = [
     },
     {
         "_id": 1110,
-        "N": "「카무이섬 붕괴포」·Ⅱ",
-        "S": "지식 탐구",
+        "N": "Kamuijima Cannon (II)",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecCannonManual",
-                "D": "이 대포는 보이는 대로 맞추는 조준 수단이 없습니다. 각도와 방향을 조정해 공격 대상을 향해 발사 방향을 조준해야 합니다"
+                "D": "This kind of cannon does not have a point-and-shoot aiming facility. You must adjust the elevation and orientation in order to fire on target."
             }
         ],
         "Y": 2,
@@ -2955,16 +2955,16 @@ var _tut_2 = [
     },
     {
         "_id": 1109,
-        "N": "「카무이섬 붕괴포」·I",
-        "S": "지식 탐구",
+        "N": "Kamuijima Cannon (I)",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecCannonCharge_01",
-                "D": "강력한 위력을 가진 대포. 보통 특수한 탄약이 있어야만 격발이 가능하지만, 번개 원소로도 충전이 가능합니다…"
+                "D": "A giant and powerful cannon. Normally, it requires a special kind of ammunition to fire, but you can also charge it using Electro energy..."
             },
             {
                 "I": "UI_InazumaTutorial_ElecCannonCharge_02",
-                "D": "근처에 있는 캐릭터가 @번개 씨앗을 보유#하거나, @번개 원소 부착# 상태에서 「카무이섬 붕괴포」를 충전할 수 있습니다"
+                "D": "Characters carrying an @Electrogranum# or @affected by Electro# in proximity to the Kamuijima Cannon can charge it."
             }
         ],
         "Y": 2,
@@ -2972,12 +2972,12 @@ var _tut_2 = [
     },
     {
         "_id": 1108,
-        "N": "「뇌극」",
-        "S": "지식 탐구",
+        "N": "Thunder Sphere",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ThunderCore",
-                "D": "기이한 「뇌극」은 이나즈마에서 흔히 볼 수 있습니다. 번개 원소의 힘을 보유하거나 이나즈마의 가호를 받은 사람은 뇌극으로 번개처럼 빠르게 이동할 수 있습니다<br>뇌극 근처 일정 범위 안에 있는 캐릭터가 @번개 씨앗을 보유#하거나, @번개 원소 부착# 상태에서 「뇌극」으로 빠르게 이동할 수 있습니다"
+                "D": "This strange entity is known as a Thunder Sphere. It is a common sight in Inazuma. Characters who wield Electro power or who are looked after by Inazuma can use it to move around at lightning speed.<br>Characters carrying an @Electrogranum# or @affected by Electro# in proximity to a Thunder Sphere can move towards it at great speed."
             }
         ],
         "Y": 2,
@@ -2985,12 +2985,12 @@ var _tut_2 = [
     },
     {
         "_id": 1107,
-        "N": "넘치는 「번개 원소」…",
-        "S": "지식 탐구",
+        "N": "Excessive Electro...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecRegionManual",
-                "D": "이나즈마 일부 구역은 「번개 원소 농도」가 지나치게 높아 그 구역에 있으면 HP를 점차 잃게 됩니다. 이런 현상은 「번개 재앙」으로 불립니다<br>@번개 씨앗#의 보호를 이용하면 「번개 재앙」의 피해를 막을 수 있습니다"
+                "D": "Some regions in Inazuma are affected by high Electro concentration. While in these regions, you will gradually lose HP. This phenomenon is known as Balethunder.<br>Use @Electrograna# to protect yourself against the harmful effects of Balethunder."
             }
         ],
         "Y": 2,
@@ -2998,12 +2998,12 @@ var _tut_2 = [
     },
     {
         "_id": 1106,
-        "N": "신비한 「기억의 렌즈」",
-        "S": "지식 탐구",
+        "N": "Mysterious Memento Lens",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_InazumaTutorial_FoxMirror",
-                "D": "특별한 @간편 아이템# 「기억의 렌즈」를 사용해 주변 세계를 관찰할 수 있습니다.<br>이 렌즈로 @특수한 「지호(地狐)」 조각상#을 관찰하면 기묘한 일이 일어날지도 모릅니다…"
+                "D": "The unique @gadget# known as the Memento Lens can be used to observe the surrounding world.<br>Observe this @Earth Kitsune Statue# through it and something miraculous might happen."
             }
         ],
         "Y": 2,
@@ -3011,20 +3011,20 @@ var _tut_2 = [
     },
     {
         "_id": 6029,
-        "N": "신비한 「파도 배」…",
-        "S": "튜토리얼",
+        "N": "The Mystical Waverider...",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Summertime_Ship_01",
-                "D": "「파도 배」는 신비한 수상 탈 것으로 「파도 배 워프 포인트」를 통해 배의 주인 곁으로 소환할 수 있습니다. 파도 배에 가까이 다가가면 탑승하여 조종할 수 있습니다.<br>수시로 파도 배 워프 포인트를 통해 소환할 수 있지만, 사람마다 파도 배를 1척만 보유할 수 있습니다"
+                "D": "The Waverider is a very mysterious waterborne vehicle that can be summoned to its skipper's side using a Waverider Waypoint. Get close to the Waverider to board and set sail.<br>You can summon it from a Waverider Waypoint at any time, but one person can only own one Waverider."
             },
             {
                 "I": "UI_Activity_Summertime_Ship_02",
-                "D": "파도 배는 「가속」을 통해 항해 속도를 높일 수 있습니다.<br>파도 배에는 「신속포」와 「중포」 2가지의 마법 무장이 탑재되어 있습니다. 중포의 위력은 비교적 강하고 발사 후 일정 재사용 대기시간이 있습니다"
+                "D": "Waveriders can Accelerate to increase their speed.<br>Waveriders are also armed with two different weapons: the Swiftstrike and Heavy Cannons. The Heavy Cannon has more firepower, but goes on cooldown after being fired."
             },
             {
                 "I": "UI_Activity_Summertime_Ship_03",
-                "D": "점프 버튼을 길게 눌러 조종을 멈추고 파도 배에서 내릴 수 있습니다.<br>파도 배에서 내린 후 파도 배에 접근하면 다시 조종할 수 있고 파도 배 워프 포인트를 통해 자신의 곁으로 다시 소환할 수 있습니다"
+                "D": "Hold the Jump button to stop sailing and leave the Waverider.<br>After leaving your Waverider, you can get close to it again to start sailing or use a Waverider Waypoint to summon it to your side once more."
             }
         ],
         "Y": 2,
@@ -3032,16 +3032,16 @@ var _tut_2 = [
     },
     {
         "_id": 1036,
-        "N": "원소 부여",
-        "S": "전투 지식",
+        "N": "Elemental Infusion",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_74a",
-                "D": "전투 중 일부 스킬과 효과는 한손검, 양손검, 장병기를 사용하는 캐릭터에게 @원소를 부여#합니다: 일반 공격, 강공격과 낙하 공격 시, 해당 원소 피해를 가하게 되며, 원소 부여 효과는 동시에 1가지만 존재할 수 있습니다"
+                "D": "Certain skills and effects can grant characters wielding Swords, Claymores, and Polearms with an @Elemental Infusion#: Normal, Charged, and Plunging Attacks will deal Elemental DMG of the corresponding element. The effects of multiple Infusions do not stack."
             },
             {
                 "I": "UI_Tutorial_74b",
-                "D": "또한, 일부 스킬은 캐릭터의 공격을 원소 피해로 전환합니다. 원소 부여 효과와 비슷하지만, @원소 부여 효과로 대체 될 수 없습니다#"
+                "D": "Additionally, some skills can convert characters' attacks, making them deal Elemental DMG. Even though this effect is similar to Infusion, it @cannot be overridden by any Elemental Infusion#."
             }
         ],
         "Y": 2,
@@ -3049,20 +3049,20 @@ var _tut_2 = [
     },
     {
         "_id": 1104,
-        "N": "혹한 환경…",
-        "S": "지식 탐구",
+        "N": "Subzero Climate...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_ColdClimate_01",
-                "D": "혹한의 환경에서「혹한 게이지」는 지속해서 쌓입니다. 혹한 게이지가 한계를 초과하면 캐릭터는 @빠른 속도로 HP를 잃습니다#. 또한, 일부 아이템은 드래곤 스파인의 독특한 지맥 환경과 날씨의 영향을 받아 @정상적으로 사용할 수 없습니다#"
+                "D": "In Subzero Climate, you will continuously accumulate Sheer Cold. When Sheer Cold reaches its limit, your character will @start rapidly losing HP#. Apart from that, due to Dragonspine's unique Ley Line structure and climate, you may be @unable to use# some gadgets."
             },
             {
                 "I": "UI_DragonspineTutorial_ColdClimate_02",
-                "D": "모닥불 같은 지속해서 열량을 발산하는 물체는 @혹한 게이지를 감소#시킬 수 있습니다. 또한, 이외에도 혹한 게이지 누적을 늦출 수 있는 사물도 존재하는 듯합니다"
+                "D": "Bonfires and other sources of heat will @diminish Sheer Cold#. There might be also special items that lessen the effects of Sheer Cold."
             },
             {
                 "I": "UI_DragonspineTutorial_ColdClimate_03",
-                "D": "특수한 환경과 행동은 혹한 게이지를 더 빨리 누적시킵니다. 예: 눈보라, 수영 등. 앞으로 나아가는 길을 잘 계획해야 혹한의 환경에서 오랫동안 생존할 수 있습니다"
+                "D": "Certain conditions like Snowstorms and actions like swimming will accelerate Sheer Cold's accumulation. Carefully plan your route ahead of time to make sure you'll survive a trip through Subzero Climate."
             }
         ],
         "Y": 2,
@@ -3070,12 +3070,12 @@ var _tut_2 = [
     },
     {
         "_id": 1103,
-        "N": "눈보라",
-        "S": "지식 탐구",
+        "N": "Snowstorms",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_IceStorm",
-                "D": "혹한의 눈보라 속에서 @혹한 게이지가 쌓이는 속도가 대폭 상승#합니다. 만약 제때 방한 조처를 하지 않으면 불행한 운명을 마주하게 될지도 모릅니다…"
+                "D": "Snowstorms @greatly accelerate Sheer Cold's accumulation#. If you cannot get to safety in time and are unprepared for such weather, you may face an unfortunate fate..."
             }
         ],
         "Y": 2,
@@ -3083,20 +3083,20 @@ var _tut_2 = [
     },
     {
         "_id": 1102,
-        "N": "고대의 얼음",
-        "S": "지식 탐구",
+        "N": "Ancient Rime",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_SpecialIce_01",
-                "D": "이런 기이한 문양의 특수한 얼음덩이는 @불 원소 공격으로도 녹일 수 없습니다#"
+                "D": "These special ice blocks covered in peculiar patterns @cannot be melted with Pyro attacks#."
             },
             {
                 "I": "UI_DragonspineTutorial_SpecialIce_02",
-                "D": "이런 기이한 문양의 특수한 얼음덩이는 @불 원소 공격으로도 녹일 수 없습니다#"
+                "D": "These special ice blocks covered in peculiar patterns @cannot be melted with Pyro attacks#."
             },
             {
                 "I": "UI_DragonspineTutorial_SpecialIce_03",
-                "D": "@적색의 돌의 영향을 받은 공격#만이 얼음덩이 속의 신비한 힘을 중화시킬 수 있습니다…"
+                "D": "Only with an @attack affected by a Scarlet Quartz# can you neutralize the mysterious energy within this kind of solid ice..."
             }
         ],
         "Y": 2,
@@ -3104,16 +3104,16 @@ var _tut_2 = [
     },
     {
         "_id": 1101,
-        "N": "적색의 돌",
-        "S": "지식 탐구",
+        "N": "Scarlet Quartz",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_BloodCrystal_01",
-                "D": "「적색의 돌」의 돌로 불리는 기이한 결정으로 내부에는 알 수 없는 따뜻한 힘이 들어있습니다. @파괴하고 주우면# 캐릭터의 주위를 맴돕니다"
+                "D": "The odd gems called Scarlet Quartzes contain a certain kind of warming energy. @Break them and collect their fragments# to engulf your character in that energy."
             },
             {
                 "I": "UI_DragonspineTutorial_BloodCrystal_02",
-                "D": "지속 기간에 @혹한 게이지가 쌓이지 않는# 특성을 이용해 몸을 따뜻하게 할 수 있습니다. 만약 이때 적의 공격을 받으면 에너지가 전부 방출됩니다.<br>하지만 어떠한 원인으로 인해 이곳의 워프 포인트와 일곱신상은 @적색의 돌을 제거하는 힘#을 가지고 있는 것 같습니다…"
+                "D": "Under its influence, @you will stop accumulating Sheer Cold#. You can use this effect to keep warm for an extended period. Attack an opponent before its duration ends to release all the accumulated energy at once.<br>For some reason, however, warping from here to a Teleport Waypoint or a Statue of The Seven will cause @the power of these Scarlet Quartzes to dissipate#..."
             }
         ],
         "Y": 2,
@@ -3121,12 +3121,12 @@ var _tut_2 = [
     },
     {
         "_id": 1100,
-        "N": "따뜻한 선령",
-        "S": "지식 탐구",
+        "N": "Warming Seelie",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_FireSeelie",
-                "D": "드래곤 스파인에는 돌연변이한 「따뜻한 선령」이 존재합니다. 따뜻한 선령은 @지속해서 열량을 발산해 혹한 게이지를 감소시킵니다#"
+                "D": "Dragonspine is home to mutated creatures called Warming Seelie. They @continuously emit heat that diminishes Sheer Cold#."
             }
         ],
         "Y": 2,
@@ -3134,12 +3134,12 @@ var _tut_2 = [
     },
     {
         "_id": 7011,
-        "N": "「특수 분석용 줌 렌즈」",
-        "S": "간편 아이템",
+        "N": "\"Special Analysis Zoom Lens\"",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_CharlotteZoomLens_01",
-                "D": "배낭 또는 간편 아이템 퀵슬롯으로 「특수 분석용 줌 렌즈」를 장착하고 사진기를 사용하면 특수한 줌 촬영 기능을 사용할 수 있습니다.<br>@샤를로트가 해당 아이템을 장착하고 원소전투 스킬 「프레이밍·빙점 구도법」을 홀드하면 기존 효과#가 특수한 방식의 촬영으로 대체됩니다…"
+                "D": "After activating the Special Analysis Zoom Lens through the Inventory or the Gadget Shortcut bar, you can use your Kamera to use a special photo-taking function.<br>@After Charlotte activates this Gadget, the original effects of Framing: Freezing Point Composition's Hold Mode cannot take effect#, but you can use special methods to take photos..."
             }
         ],
         "Y": 2,
@@ -3147,12 +3147,12 @@ var _tut_2 = [
     },
     {
         "_id": 7010,
-        "N": "수정 나비 포획 장치",
-        "S": "간편 아이템",
+        "N": "Crystalfly Trap",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_WispCage_01",
-                "D": "「수정 나비 포획 장치」를 배치하고 특정 재료를 넣으면, 해당 장치가 수정 나비를 장치 속으로 유인합니다.<br>일정 시간 후, 장치 속에서 수정 코어를 회수할 수 있습니다"
+                "D": "After you place the Crystalfly Trap and put specific materials inside, it will begin operation and bait Crystalflies into itself.<br>After a certain period of time, you will be able to retrieve Crystal Cores from within."
             }
         ],
         "Y": 2,
@@ -3160,16 +3160,16 @@ var _tut_2 = [
     },
     {
         "_id": 7009,
-        "N": "낚싯줄 안정 장치",
-        "S": "간편 아이템",
+        "N": "Fishing Line Stabilizer",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_Accelerate_01",
-                "D": "각지의 낚시 협회에서 교환을 통해 「낚싯줄 안정 장치」를 획득한 후, 해당 아이템을 이용해 낚시에 도움을 받을 수 있습니다.<br>「낚싯줄 안정 장치」는 기본적으로 활성화되어 있습니다. 여행자가 스스로 「낚싯줄 안정 장치」의 보조 기능을 활성화하거나 비활성화할 수 있습니다"
+                "D": "When you obtain the Fishing Line Stabilizer from the various Fishing Associations around the world, you can use it to assist in fishing.<br>The Fishing Line Stabilizer will be activated by default. You can actively choose to activate or deactivate the assistance of the Stabilizer."
             },
             {
                 "I": "UI_Tutorial_Fishing_Accelerate_02",
-                "D": "여행자가 어떤 종류의 물고기를 낚을 때, 해당 어종의 과거 어획량에 따라 「낚싯줄 안정 장치」는 각기 다른 등급의 보조 효과를 제공합니다. 예를 들어 낚싯줄이 최적 장력 구간에 존재하는 경우, 낚시 진도 증가 속도가 조금 증가합니다.<br>「낚싯줄 안정 장치」가 최상의 상태인 경우, 낚싯줄이 최적 장력 구간 밖에 있어도 낚시 진도가 증가합니다.<br>「도감·생물지」에서 낚시를 통해 획득한 어류의 수량을 확인할 수 있습니다"
+                "D": "While you are capturing certain fish, you will obtain certain buffs based on the number of fish of this species that you have caught in the past. For example, when you are within the Ideal Tension Zone, your fishing will progress faster.<br>A Stabilizer at full power can even allow fishing to progress when you are not within the Ideal Tension Zone.<br>If you would like to check the fish species that you have caught, you may visit Archive > Living Beings."
             }
         ],
         "Y": 2,
@@ -3177,20 +3177,20 @@ var _tut_2 = [
     },
     {
         "_id": 7008,
-        "N": "유명석 촉매",
-        "S": "간편 아이템",
+        "N": "Lumenstone Adjuvant",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_Lumen_1a",
-                "D": "유명석 촉매 장착 시 에너지가 저장되어 있다면 주위를 밝힐 수 있습니다. 하지만 지맥 환경이 특별하기 때문인지, 유명석 촉매는 층암거연·지하 광구에서만 적용됩니다"
+                "D": "When you have the Lumenstone Adjuvant equipped, it will provide illumination if it contains energy. Perhaps the stone relies on a unique ley line environment, however, and as such, only works within The Underground Mines of The Chasm."
             },
             {
                 "I": "UI_Tutorial_Lumen_1b",
-                "D": "일부 특정 장치, 생물, 명석등, 행운의 빛 벌레 등은 촉매의 에너지를 보충할 수 있습니다"
+                "D": "Certain special devices and creatures such as Lumenlamps and Lucklight Flies can be used to replenish the Lumenstone Adjuvant's energies."
             },
             {
                 "I": "UI_Tutorial_Lumen_1c",
-                "D": "어쩌면 탐사 팀 중 누군가는 유명석 촉매의 힘을 강화시킬 수 있을지도 모릅니다…"
+                "D": "Perhaps someone in the exploration team can strengthen the power of the Lumenstone Adjuvant..."
             }
         ],
         "Y": 2,
@@ -3198,16 +3198,16 @@ var _tut_2 = [
     },
     {
         "_id": 7007,
-        "N": "「폭죽통」",
-        "S": "간편 아이템",
+        "N": "Launch Tube",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_124a",
-                "D": "「폭죽통」을 설치하고, 「발포 준비」 화면에서 폭죽의 종류, 순서 등 수요에 따라 폭죽을 설정할 수 있습니다.<br>폭죽 발포가 끝나거나, 전투 상태 진입 혹은 폭죽과의 거리가 너무 멀어지면 「폭죽통」은 자동으로 회수됩니다"
+                "D": "After you have placed your Launch Tube, you can select firework parameters, such as type and sequence, through the Ignition Prep menu to fire them off as you see fit.<br>When you have finished setting off the fireworks, enter combat, or go too far from the fireworks, the Launch Tube will be automatically retrieved."
             },
             {
                 "I": "UI_Tutorial_124b",
-                "D": "「폭죽통」의 「개조」 기능을 이용하면, 불꽃의 원래 모양을 개조하여, 여행자가 원하는 불꽃 효과를 만들 수 있습니다!"
+                "D": "You can use the Modification option of your Launch Tube to modify the original style of the fireworks to your liking. Create your own ideal pyrotechnic effects!"
             }
         ],
         "Y": 2,
@@ -3215,16 +3215,16 @@ var _tut_2 = [
     },
     {
         "_id": 7006,
-        "N": "사방팔방의 그물",
-        "S": "간편 아이템",
+        "N": "Omni-Ubiquity Net",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_120a",
-                "D": "「사방팔방의 그물」을 사용하면 월드 내 동물의 외형을 포획해 가둘 수 있고, 「사방팔방의 그물」을 매개체로 삼아 동물의 형체를 만들어 낼 수 있습니다.<br>「사방팔방의 그물」을 통해 형체가 만들어진 동물은 「속세의 주전자」 안에 배치할 수 있습니다"
+                "D": "Use the Omni-Ubiquity Net to capture and detain the essence of small animals in the open world. Afterward, you may use the Net as a medium to re-create their forms.<br>Animals so re-created may be placed inside your Serenitea Pot."
             },
             {
                 "I": "UI_Tutorial_120b",
-                "D": "하지만 와카무라사키의 「사방팔방의 그물」의 개조는 아직 완벽하지 않아서 「사방팔방의 그물」로 외형을 포획할 수 없는 동물도 있습니다.<br>「사방팔방의 그물」로 포획할 수 있는 동물은 도감의 그물 표식으로 확인할 수 있습니다"
+                "D": "Unfortunately, Wakamurasaki's modifications to the Omni-Ubiquity Net still have some room for improvement, and there are some little critters who cannot be re-created using the Net.<br>Animals that can be captured using the Net will be marked out with a net symbol in the Archive."
             }
         ],
         "Y": 2,
@@ -3232,12 +3232,12 @@ var _tut_2 = [
     },
     {
         "_id": 1037,
-        "N": "「잃어버린 바람 신의 눈동자」",
-        "S": "지식 탐구",
+        "N": "Anemoculi",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_102",
-                "D": "몬드 곳곳에는 「잃어버린 바람 신의 눈동자」가 흩어져 있습니다. 바람 신의 눈동자를 모아, 몬드의 일곱신상에 공양하면 바람의 일곱신상 레벨을 올려, 다양한 보상을 획득할 수 있습니다"
+                "D": "Anemoculi are scattered throughout Mondstadt. Collect these Oculi and offer them up to the Mondstadt Statues of The Seven to obtain various rewards."
             }
         ],
         "Y": 2,
@@ -3245,12 +3245,12 @@ var _tut_2 = [
     },
     {
         "_id": 7004,
-        "N": "매개 변수 변환기·II",
-        "S": "간편 아이템",
+        "N": "Parametric Transformer (II)",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_73c",
-                "D": "변환 시 @원소 공격#으로 에너지를 변환에 필요한 임계값에 도달시켜야 변환이 완료됩니다. 완료 후 바로 변환된 물질을 획득할 수 있습니다"
+                "D": "During the transmutation process, you need to use @Elemental Attacks# to generate enough energy for the transmutation to take place. Once the process has been completed, you can immediately collect the transformed items."
             }
         ],
         "Y": 2,
@@ -3258,16 +3258,16 @@ var _tut_2 = [
     },
     {
         "_id": 7005,
-        "N": "매개 변수 변환기·I",
-        "S": "간편 아이템",
+        "N": "Parametric Transformer (I)",
+        "S": "Gadget",
         "T": [
             {
                 "I": "UI_Tutorial_73a",
-                "D": "매개 변수 변환기는 안에 있는 물질에 「질적 변화」를 일으켜 다른 물질로 변환시킵니다. 이러한 특성을 이용하면 필요 없는 소재나 도구도 유용하게 쓸 수 있습니다. 생성된 물질의 종류는 변환 전 물질에 따라 달라진다고 합니다…"
+                "D": "Parametric Transformer can transmute materials placed within and convert them into some other material. You can utilize its properties to dispose of unwanted inventory. The type of items obtained in the process seems to depend on the materials used..."
             },
             {
                 "I": "UI_Tutorial_73b",
-                "D": "매개 변수 변환기를 설치해 물질을 충분히 넣으면 변환을 시작할 수 있습니다"
+                "D": "Place the Parametric Transformer and fill it with materials of sufficient quality to begin the transmutation process."
             }
         ],
         "Y": 2,
@@ -3275,16 +3275,16 @@ var _tut_2 = [
     },
     {
         "_id": 7003,
-        "N": "바람 잡는 병",
-        "S": "간편 아이템",
+        "N": "Wind Catcher",
+        "S": "Gadgets",
         "T": [
             {
                 "I": "UI_Tutorial_61a",
-                "D": "바람 잡는 병은 「바람 씨앗」을 담아 그 힘을 이용해 윈드 필드를 생성시킬 수 있는 실용적인 아이템입니다. 장비 후 바람 씨앗에 가까이 다가가면 바람 원소의 힘을 흡수하여 사용 가능 횟수를 획득합니다"
+                "D": "The Wind Catcher is a device that can store Anemograna, and can use their power to create wind currents. Once equipped, you can store the power of Anemo while close to Anemograna and obtain more charges for the Wind Catcher."
             },
             {
                 "I": "UI_Tutorial_61b",
-                "D": "바람 잡는 병의 사용 가능 횟수를 소모해 윈드 필드를 생성할 수 있습니다. 모험 및 여행 시 매우 편리한 아이템입니다…"
+                "D": "Using the Wind Catcher will consume a charge to generate a wind current. This is very convenient for adventuring purposes..."
             }
         ],
         "Y": 2,
@@ -3292,16 +3292,16 @@ var _tut_2 = [
     },
     {
         "_id": 7002,
-        "N": "포켓 워프 포인트",
-        "S": "간편 아이템",
+        "N": "Portable Waypoint",
+        "S": "Gadgets",
         "T": [
             {
                 "I": "UI_Tutorial_60a",
-                "D": "포켓 워프 포인트는 워프 포인트를 모방한 아이템으로 지맥과 연결하여 워프 기능을 활성화할 수 있습니다. 사용 시 현재 위치에 포켓 워프 포인트를 설치하고, 워프 포인트와 마찬가지로 지도에서 눌러 바로 워프할 수 있습니다"
+                "D": "A Portable Waypoint is a man-made replica of a Teleport Waypoint. It can link to the world's ley lines to some degree, through which it can perform teleportation. When used, it sets a Teleport Waypoint at your current location. You can use this Pocket Waypoint through the map in the same manner as a normal Teleport Waypoint."
             },
             {
                 "I": "UI_Tutorial_60b",
-                "D": "포켓 워프 포인트는 설치 후 7일이 지나면 자동으로 사라지고, 한 개만 설치할 수 있습니다. 월드에 새로운 포켓 워프 포인트 설치 시, 기존의 포켓 워프 포인트는 소멸합니다"
+                "D": "The Portable Waypoint does have some limitations, however: it will vanish from its position after seven days, and only one can be placed at any one time. Placing a Portable Waypoint in a world that already has one will destroy the pre-existing Portable Waypoint."
             }
         ],
         "Y": 2,
@@ -3309,16 +3309,16 @@ var _tut_2 = [
     },
     {
         "_id": 7001,
-        "N": "삼공식·영양키트",
-        "S": "간편 아이템",
+        "N": "NRE (Menu 30)",
+        "S": "Gadgets",
         "T": [
             {
                 "I": "UI_Tutorial_59a",
-                "D": "삼공식·영양키트는 어느 연금술사가 디자인한 특별한 도구로 완성된 요리를 넣으면 언제 어디서든 바로 먹을 수 있습니다. 음식을 선택해 영양키트에 넣어주세요"
+                "D": "The NRE (Menu 30), or \"Nutrition, Ready-to-Eat\" to use the full term, is a special item created by a certain alchemist. Completed dishes can be put inside this meal-in-a-pouch, to be ingested quickly under various circumstances. {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Click}{LAYOUT_PS#Press} to begin placing food inside."
             },
             {
                 "I": "UI_Tutorial_59b",
-                "D": "HP 회복 요리와 부활 요리를 각각 하나씩 넣을 수 있고, 장비 후 바로 섭취할 수 있습니다. 부활 요리는 파티 내 전투 불능 캐릭터에게 우선적으로 사용됩니다"
+                "D": "You may store one type of Restorative and Revival Dish each within the pouch. Once equipped, you may swiftly ingest these foods. Use of the Revival Dish will take priority should there be a party member who is currently down."
             }
         ],
         "Y": 2,
@@ -3326,12 +3326,12 @@ var _tut_2 = [
     },
     {
         "_id": 1033,
-        "N": "신비한 선령",
-        "S": "지식 탐구",
+        "N": "Mysterious Seelie",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_40",
-                "D": "티바트 대륙에는 「선령」이라 불리는 신기한 생물체가 사방에 흩어져 있습니다. @선령을 따라서 특정 장소에 도달하면# 특별한 일이 생길지도…"
+                "D": "Mysterious beings called Seelie can be found scattered all across Teyvat. If you @follow them and help them get to their final destination#, perhaps something special may happen..."
             }
         ],
         "Y": 2,
@@ -3339,12 +3339,12 @@ var _tut_2 = [
     },
     {
         "_id": 1032,
-        "N": "신기한 바람 씨앗·2",
-        "S": "지식 탐구",
+        "N": "Miraculous Anemograna (II)",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_39c",
-                "D": "여러 개의 씨앗이 모이면 숨겨진 힘이 활성화됩니다. 3개의 씨앗을 모으면 바람 원소 스킬이 없어도 @윈드 필드가 생성#됩니다"
+                "D": "When several Anemograna are put together, their power is released. Even those without Anemo abilities can combine three Anemograna to @produce a Wind Current#."
             }
         ],
         "Y": 2,
@@ -3352,12 +3352,12 @@ var _tut_2 = [
     },
     {
         "_id": 1031,
-        "N": "신기한 바람 씨앗·1",
-        "S": "지식 탐구",
+        "N": "Miraculous Anemograna (I)",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_39b",
-                "D": "모험할 때 월드 곳곳에 흩어져 있는 바람 씨앗에 주의를 기울여보세요. 바람 씨앗의 특성을 이용하면 도달하기 힘든 높은 곳도 갈 수 있습니다"
+                "D": "Keep an eye out for Anemograna when out and about on adventures. With skill, you can use them to reach high-up places that are impossible to access by other means."
             }
         ],
         "Y": 2,
@@ -3365,12 +3365,12 @@ var _tut_2 = [
     },
     {
         "_id": 1030,
-        "N": "바람 씨앗…",
-        "S": "지식 탐구",
+        "N": "Anemogranum...",
+        "S": "Exploration Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_39",
-                "D": "캐릭터를 따라 배회하는 요정 「바람 씨앗」은 바람의 마력을 담고 있습니다. 바람 씨앗과 동행 시 @스태미나 소모량이 감소#합니다. 이때 @바람 원소 스킬#을 사용하면, @윈드 필드를 생성#할 수도 있습니다"
+                "D": "Anemograna are curious spirits bursting with wind magic that follow you around. They @reduce Stamina consumption#. Use @Anemo skills# on them to create a @wind current#."
             }
         ],
         "Y": 2,
@@ -3378,12 +3378,12 @@ var _tut_2 = [
     },
     {
         "_id": 1035,
-        "N": "낙하 공격",
-        "S": "전투 지식",
+        "N": "Plunging Attacks",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_56",
-                "D": "일정 높이의 공중에서 @일반 공격# 사용 시 @낙하 공격#이 발동되어 땅에 착지합니다. 이때 받는 추락 피해가 감소합니다"
+                "D": "Unleashing a @Normal Attack# from a certain distance off the ground will unleash a @Plunging Attack# instead. Fall damage is decreased when using this form of attack."
             }
         ],
         "Y": 2,
@@ -3391,12 +3391,12 @@ var _tut_2 = [
     },
     {
         "_id": 4004,
-        "N": "지체의 물",
-        "S": "전투 지식",
+        "N": "Slowing Water",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_44",
-                "D": "「지체의 물」 상태에서 @재사용 대기시간이 연장#됩니다. @원소 반응#으로 캐릭터에 부착된 물 원소를 없애면 해당 상태에서 벗어날 수 있습니다"
+                "D": "\"Slowing Water\" will increase @your character's skill CD durations#. If you can remove the Hydro attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
             }
         ],
         "Y": 2,
@@ -3404,12 +3404,12 @@ var _tut_2 = [
     },
     {
         "_id": 4003,
-        "N": "흡능의 번개",
-        "S": "전투 지식",
+        "N": "Engulfing Storm",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_43",
-                "D": "「흡능의 번개」 상태에서 @캐릭터는 원소 에너지가 계속 소실#됩니다. @원소 반응#으로 캐릭터에 부착된 번개 원소를 없애면 해당 상태에서 벗어날 수 있습니다"
+                "D": "\"Engulfing Storm\" will continuously drain @your character's Energy#. If you can remove the Electro attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
             }
         ],
         "Y": 2,
@@ -3417,12 +3417,12 @@ var _tut_2 = [
     },
     {
         "_id": 4002,
-        "N": "응결의 얼음",
-        "S": "전투 지식",
+        "N": "Condensed Ice",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_37",
-                "D": "「응결의 얼음」 상태의 캐릭터는 @소모하는 스태미나가 증가#합니다. @원소 반응#으로 캐릭터에 부착된 얼음 원소를 없애면 해당 상태에서 벗어날 수 있습니다"
+                "D": "When afflicted with \"Condensed Ice,\" your character's @Stamina consumption will be increased#. If you can remove the Cryo attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
             }
         ],
         "Y": 2,
@@ -3430,12 +3430,12 @@ var _tut_2 = [
     },
     {
         "_id": 4001,
-        "N": "무형의 불",
-        "S": "전투 지식",
+        "N": "Smoldering Flames",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_38",
-                "D": "「무형의 불」 상태의 캐릭터는 @지속적인 불 원소 피해#를 받습니다. @원소 반응#으로 캐릭터에 부착된 불 원소를 없애면 해당 상태에서 벗어날 수 있습니다"
+                "D": "When afflicted with \"Smoldering Flames,\" your character will take @Pyro DoT#. If you can remove the Pyro attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
             }
         ],
         "Y": 2,
@@ -3443,12 +3443,12 @@ var _tut_2 = [
     },
     {
         "_id": 1027,
-        "N": "HP 위험 수준",
-        "S": "전투 지식",
+        "N": "HP Too Low",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_20",
-                "D": "HP는 아주 중요합니다! 정성을 들여 제작한 요리와 「일곱신상」은 캐릭터의 활력을 회복시킬 수 있는 훌륭한 수단입니다"
+                "D": "HP is really quite important! Chowing down on some lovingly made Dishes and visiting Statues of The Seven are surefire ways of restoring characters' HP."
             }
         ],
         "Y": 2,
@@ -3456,12 +3456,12 @@ var _tut_2 = [
     },
     {
         "_id": 1026,
-        "N": "윈드 필드",
-        "S": "전투 지식",
+        "N": "Wind Currents",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_33",
-                "D": "윈드 필드의 상승 기류를 이용하면 빠르게 위로 상승할 수 있습니다! 윈드 필드에서 점프 후 「바람의 날개」를 펼친다면…"
+                "D": "Upcurrents can send you soaring up high in an instant! Just jump in, open your wind glider, and enjoy the ride..."
             }
         ],
         "Y": 2,
@@ -3469,12 +3469,12 @@ var _tut_2 = [
     },
     {
         "_id": 1025,
-        "N": "원소전투 스킬을 이렇게 쓸 수도 있는 거야?",
-        "S": "전투 지식",
+        "N": "Placing Elemental Skills",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_32",
-                "D": "일부 「원소전투 스킬」은 @짧게 누를# 때와 @길게 누를# 때의 효과가 다릅니다…"
+                "D": "Some Elemental Skills produce different effects depending on whether you @{LAYOUT_MOBILE#tap}{LAYOUT_PC#press}{LAYOUT_PS#press}# or @hold# them."
             }
         ],
         "Y": 2,
@@ -3482,12 +3482,12 @@ var _tut_2 = [
     },
     {
         "_id": 1023,
-        "N": "약점 공격·2",
-        "S": "전투 지식",
+        "N": "Attacking Weak Spots (II)",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_30",
-                "D": "적의 약점을 명중 시 적은 잠깐 움직임을 멈추거나 평행 감각을 잃습니다! 적의 약점을 많이 알고 있을수록 적을 상대하기 쉬워집니다"
+                "D": "Hitting an opponent's weak spot can temporarily paralyze or destabilize them. Try to learn the weak spots of each opponent and use them to your advantage!"
             }
         ],
         "Y": 2,
@@ -3495,12 +3495,12 @@ var _tut_2 = [
     },
     {
         "_id": 1022,
-        "N": "약점 공격·1",
-        "S": "전투 지식",
+        "N": "Attacking Weak Spots (I)",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_29",
-                "D": "조준 사격 시 더 정확하게 적의 약점을 공격할 수 있습니다! 대부분 인간 형태를 하고 있는 적의 약점은 머리입니다"
+                "D": "Aimed Shots are great for making precision attacks on opponents' weak spots. Tip: For most humanoids, aim for the head..."
             }
         ],
         "Y": 2,
@@ -3508,12 +3508,12 @@ var _tut_2 = [
     },
     {
         "_id": 1021,
-        "N": "보호막…",
-        "S": "전투 지식",
+        "N": "Shields",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_28",
-                "D": "보호막은 캐릭터를 대신해 피해를 막아줍니다! 만약 받은 피해가 많으면 보호막도 효력을 잃습니다"
+                "D": "Elemental shields absorb damage for a character. But sustain too much damage and the shield will fail."
             }
         ],
         "Y": 2,
@@ -3521,12 +3521,12 @@ var _tut_2 = [
     },
     {
         "_id": 1020,
-        "N": "다 부순다!",
-        "S": "전투 지식",
+        "N": "An Unstoppable Force!",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_27",
-                "D": "강력한 양손검 사용, 폭발과 같은 일부 공격 방식은 더 쉽게 단단한 물체를 파괴할 수 있습니다!"
+                "D": "Some attacks are better than others at breaking sturdy objects. Claymores and Overloaded explosions are both good examples."
             }
         ],
         "Y": 2,
@@ -3534,12 +3534,12 @@ var _tut_2 = [
     },
     {
         "_id": 1019,
-        "N": "원소 에너지 획득…",
-        "S": "전투 지식",
+        "N": "Obtaining Energy",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_26",
-                "D": "@「원소 구슬」# 혹은 @「원소 입자」#를 흡수하면 원소 에너지를 보충할 수 있습니다. @원소 피해를 주고 적을 처치하거나 적을 쓰러트리면# 원소 구슬과 원소 입자가 생성됩니다"
+                "D": "Absorb @Elemental Orbs# and @Elemental Particles# to replenish energy. @Dealing Elemental DMG, defeating opponents, #or performing other actions might also generate Elemental Orbs."
             }
         ],
         "Y": 2,
@@ -3547,16 +3547,16 @@ var _tut_2 = [
     },
     {
         "_id": 1018,
-        "N": "원소폭발",
-        "S": "전투 지식",
+        "N": "Elemental Burst",
+        "S": "Combat Knowledge",
         "T": [
             {
                 "I": "UI_Tutorial_25a",
-                "D": "「원소폭발」을 사용하세요! 원소폭발 사용 시 캐릭터의 모든 원소 에너지를 소모합니다"
+                "D": "Use an Elemental Burst! Note: Using an Elemental Burst consumes all of that character's Energy."
             },
             {
                 "I": "UI_Tutorial_25b",
-                "D": "「원소폭발」을 사용하세요! 원소폭발 사용 시 캐릭터의 모든 원소 에너지를 소모합니다"
+                "D": "Use an Elemental Burst! Note: Using an Elemental Burst consumes all of that character's Energy."
             }
         ],
         "Y": 2,
@@ -3564,28 +3564,28 @@ var _tut_2 = [
     },
     {
         "_id": 12084,
-        "N": "일곱 성인의 소환·시스템 튜토리얼",
-        "S": "튜토리얼",
+        "N": "Genius Invokation TCG: System Tutorial",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_OutSide_08",
-                "D": "플레이어 레벨을 올리기 위해선 @월드에 있는 플레이어#를 찾거나, 플레이어 Lv.2를 달성한 후 술집으로 가서 @매주 방문하는# 손님들과의 일곱 성인의 소환 대결을 통해 플레이어 경험치를 얻어야 합니다. 플레이어 레벨이 오르면 더 많은 기능과 다양한 대전이 해금됩니다. 일정 플레이어 레벨을 달성하면 「왕자님」과의 대전을 통해 돌파 도전을 클리어하고 최대 레벨을 올릴 수 있습니다"
+                "D": "Find @challengers in the open world# or enter the tavern after reaching Player Level 2 to play matches against @weekly visiting# challengers and earn Player EXP, which will increase your Player Level. As your Player Level increases, you will unlock new functions and matches. Upon reaching a certain Player Level, you can also challenge Prince in Ascension Challenges to further elevate your maximum level capacity."
             },
             {
                 "I": "UI_Gcg_OutSide_12",
-                "D": "일곱 성인의 소환은 상당한 인기를 끌고 있는 카드 게임으로 @대륙 각지에 수많은 플레이어가 존재#합니다. 그들과 대전을 펼쳐서 승리하면 @플레이어 경험치와 럭키 코인#을 획득할 수 있으며, 대전을 펼치고 나면 카드를 선물해 주는 플레이어도 있습니다. 플레이어 레벨이 오르면, 대전을 펼칠 수 있는 플레이어와 도전할 수 있는 대전 횟수가 점점 늘어납니다…"
+                "D": "Genius Invokation is a popular card game with @players coming from all corners of the world#. Face them in matches and overcome them to get @Player EXP and Lucky Coins#. Should you be fortunate, some rivals might even gift you certain cards as a parting gift after the culmination of your duel. As your Player Level increases, the number of challengers you can face and the matches you can partake in will also increase..."
             },
             {
                 "I": "UI_Gcg_OutSide_10",
-                "D": "@초대 게시판#을 사용하면 플레이어 명단에 있는 플레이어에게 대전 초대장을 보낼 수 있습니다. 이때 대결에서 승리하면 조건에 해당하는 @캐릭터 카드와 특성 카드#를 획득할 수 있습니다"
+                "D": "You can use the @invitation board# to send invitations to registered challengers and partake in matches. Should you prevail in these matches, you can also earn corresponding @Character and Talent Cards#."
             },
             {
                 "I": "UI_Gcg_OutSide_11",
-                "D": "초대 게시판을 사용하면 다인 모드 상태인 친구를 대전에 초대할 수 있습니다. 플레이어 레벨이 오르면 먼 곳에 있는 낯선 플레이어와도 대전을 펼칠 수 있습니다"
+                "D": "You can use the invitation board and connect with your friends via Co-Op to engage in matchmaking. As your Player Level grows, you can also challenge faraway strangers to duels of skill."
             },
             {
                 "I": "UI_Gcg_OutSide_09",
-                "D": "일곱 성인의 소환 대전을 통해 얻을 수 있는 「럭키 코인」은 캣테일 술집의 카드 상점에서 @카드, 환영 커버# 등으로 교환할 수 있습니다"
+                "D": "Spend the Lucky Coins you earn from Genius Invokation TCG matches to purchase @cards and dynamic skins#, amongst other items from the Card Shop at The Cat's Tail."
             }
         ],
         "Y": 4,
@@ -3593,28 +3593,28 @@ var _tut_2 = [
     },
     {
         "_id": 13151,
-        "N": "층별 맵에 대해",
-        "S": "중요 정보",
+        "N": "About the Multi-Layered Map",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_MultiLayerMap_01",
-                "D": "맵을 열면 모서리에 표식이 있는 워프 포인트와 비경 입구 등의 맵 핀을 발견할 수 있습니다.<br>이 표식은 그 위치에 층별 맵이 존재한다는 것을 의미합니다. 상응하는 층의 맵을 해금한 후, 이 표식을 누르면 해당 맵이 나타납니다"
+                "D": "You will sometimes encounter Teleport Waypoint and Domain Entrance Map Pins bearing such sub-icons.<br>These symbols indicate that the destination is located in a multi-layered area. After you unlock the corresponding map layer, you can interact with said pins to open the corresponding sub-map."
             },
             {
                 "I": "UI_MultiLayerMap_02",
-                "D": "맵 우측의 층별 표식을 통해 여러 층이 존재하는 맵에서 층을 전환할 수 있으며, 상단의 큰 아이콘을 누르면 최상층 맵으로 돌아갈 수 있습니다"
+                "D": "Use the layer markers on the right of the Map interface to switch between layers within the same group or select the big icon to return to the top-level map."
             },
             {
                 "I": "UI_MultiLayerMap_03",
-                "D": "층별 맵을 열람할 때는 해당 층의 맵 핀 모서리에 하늘색 표식이 추가됩니다"
+                "D": "When browsing map layers, the sub-icon of the Map Pin(s) for the current layer will appear in bright blue."
             },
             {
                 "I": "UI_MultiLayerMap_04",
-                "D": "맵 구역 표식(임무 목표 구역, 이벤트 목표 구역 등)이 현재 맵 층에 존재하지 않을 경우 점선으로 표시됩니다"
+                "D": "Dotted lines will be used for indicators (Quest targets, Event targets, etc.) that are not located in the current map layer."
             },
             {
                 "I": "UI_MultiLayerMap_05",
-                "D": "또한 현재 맵의 중앙 구역에 여러 층의 맵이 존재하고 해당 지역에 진입한 적이 있는 경우, 우측의 층별 표식을 눌러 해당 맵으로 전환할 수 있습니다"
+                "D": "Additionally, when an area in the center of the map contains different layers that you have previously entered, you can use the layer-switching marker to swap over to the corresponding map."
             }
         ],
         "Y": 4,
@@ -3622,16 +3622,16 @@ var _tut_2 = [
     },
     {
         "_id": 3105,
-        "N": "어획의 용도",
-        "S": "중요 정보",
+        "N": "Capacities of the Catch",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_Exchange_01",
-                "D": "낚은 물고기는 각지의 낚시 협회에서 여러 아이템으로 교환할 수 있습니다"
+                "D": "You can exchange caught fish at Fishing Associations in various regions for various materials."
             },
             {
                 "I": "UI_Tutorial_Fishing_Exchange_02",
-                "D": "낚은 물고기는 식자재인 생선 살코기로 가공할 수도 있습니다"
+                "D": "You can also use them as meat in cooking."
             }
         ],
         "Y": 4,
@@ -3639,16 +3639,16 @@ var _tut_2 = [
     },
     {
         "_id": 3104,
-        "N": "관상어",
-        "S": "중요 정보",
+        "N": "Ornamental Fish",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_Homeworld_01",
-                "D": "물고기 중 힘이 넘치는 개체는, 더 높은 가치를 지닌 「관상어」로 분류됩니다. 「관상어」가 서식하는 낚시 포인트에선 더욱 선명하게 출렁이는 물결을 볼 수 있습니다"
+                "D": "There are certain lively and more valuable specimens of each fish species known as Ornamental Fish, and Fishing Points with such fish at them will have more obvious ripples effects."
             },
             {
                 "I": "UI_Tutorial_Fishing_Homeworld_02",
-                "D": "「관상어」는 「속세의 주전자」의 「신비한 구름 연못」에서 키울 수 있으며, 「신비한 구름 연못」의 제작도면은 리월 지역의 낚시 협회에서 교환할 수 있습니다"
+                "D": "Ornamental Fish can be raised in a Pool of Sapphire Grace within your Serenitea Pot. You can obtain the blueprint for building the Pool at the Fishing Association in Liyue."
             }
         ],
         "Y": 4,
@@ -3656,32 +3656,32 @@ var _tut_2 = [
     },
     {
         "_id": 3103,
-        "N": "낚시",
-        "S": "중요 정보",
+        "N": "Fishing",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_01",
-                "D": "수역의 수면에 물결이 인다면, 그곳은 물고기 떼가 서식하는 낚시 포인트라는 걸 의미합니다. 낚시 포인트와 상호작용해서 낚시를 시작할 수 있습니다. <br>물고기의 지각은 매우 민감하여 물고기에게 가까이 다가가거나 공격을 하게 되면 물고기는 놀라 도망가게 됩니다. 일정 시간이 지나면 물고기는 안정을 되찾고 근처 수역으로 돌아옵니다"
+                "D": "If you should see ripples in a nearby water body, this means that it is a Fishing Point. Get close to this Fishing Point and interact with it to start fishing.<br>Fish are quite sensitive to their surroundings. If you stand too close or perform combat actions, the fish will be frightened and will scatter, and they will take a while to calm down and come closer to the water body again."
             },
             {
                 "I": "UI_Tutorial_Fishing_02",
-                "D": "수역마다 서식하는 물고기가 다릅니다. 낚시 준비를 통해 해당 수역 물고기의 종류를 확인할 수 있고, 그에 맞는 낚싯대와 미끼를 고를 수 있습니다.<br>미끼 제작 도면은 각 지역의 낚시 협회에서 획득할 수 있으며, 학습 후 각지의 합성대에서 미끼를 제작할 수 있습니다.<br>물고기에 따라 선호하는 미끼가 다릅니다"
+                "D": "Different water bodies contain different species of fish. While preparing to fish, you can view the species that can be found here and select the appropriate rod and bait.<br>You can obtain blueprints for making bait from various Fishing Associations. Learning them will allow you to make bait at any Crafting Bench.<br>Note that different fish are attracted to different kinds of bait~"
             },
             {
                 "I": "UI_Tutorial_Fishing_03",
-                "D": "「던지기」 버튼을 눌러 조준 상태에 진입합니다. 「던지기」 버튼에서 손을 떼면 미끼가 달린 낚싯바늘을 던집니다.<br>낚싯바늘 낙하점과 물고기의 거리가 너무 멀 경우 고기를 유인하는 힘이 대폭 감소하고, 너무 가까울 경우 물고기들은 놀라 도망칠 수 있습니다"
+                "D": "Hold the Cast Rod button to enter aiming mode: let go of said button to flick your bait and hook out.<br>If your hook lands too far from the fish, its ability to attract them will greatly decrease.<br>If it lands too close by, the fish will be startled and will flee the scene."
             },
             {
                 "I": "UI_Tutorial_Fishing_04",
-                "D": "물고기가 미끼를 무는 즉시 「리프트」 버튼을 눌러주세요. 그렇지 않으면 물고기는 미끼를 먹고 달아납니다.<br>리프트에 성공하면 물고기는 저항 상태에 진입합니다"
+                "D": "When the fish are on the hook, {LAYOUT_MOBILE#tap}{LAYOUT_PC#click}{LAYOUT_PS#press} the Raise Hook button, or the fish might finish eating the bait and flee.<br>Once you've successfully raised your hook, the fish will start to struggle."
             },
             {
                 "I": "UI_Tutorial_Fishing_05",
-                "D": "미끼를 문 물고기가 저항 상태 진입 시, 여행자는 「낚시」 버튼을 반복적으로 눌러 낚싯줄의 장력을 최적 구간인 노란색 장력 구간에 맞춰야 합니다. 최적 장력 구간을 유지해야만 낚시 게이지가 올라가고 그 외의 경우엔 하락합니다.<br>낚시 게이지가 가득 차면 낚시에 성공합니다"
+                "D": "When the fish enters a struggling state, you can hold and release the Fish button to adjust your fishing line tension and keep it in the yellow Ideal Tension Zone. Fishing progress will only increase if you stay in the Ideal Tension Zone. Otherwise, progress will drop.<br>Once progress is full, you will have successfully caught this fish."
             },
             {
                 "I": "UI_Tutorial_Fishing_06",
-                "D": "미끼를 문 물고기는 가끔 맹렬하게 저항할 수 있습니다. 이때 장력의 변화 속도가 영향을 받게 되며, 장력 구간이 주황색으로 변하고 흔들리기 시작합니다.<br>낚시 진도가 최저치가 되면 물고기는 달아나고, 장력 구간은 빨간색으로 변하며 흔들립니다"
+                "D": "Fish on the hook will sometimes enter periods of intense struggle. At this time, the speed at which line tension may change will be affected, and the Ideal Tension Zone will turn orange and start to fluctuate slightly.<br>If your fishing progress hits rock bottom, the fish will try to escape. The Tension Zone will then turn red and start to fluctuate."
             }
         ],
         "Y": 4,
@@ -3689,92 +3689,92 @@ var _tut_2 = [
     },
     {
         "_id": 3102,
-        "N": "「목재」 획득",
-        "S": "중요 정보",
+        "N": "Collecting Wood",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_Homeworld_T03",
-                "D": "@「자작나무」#<br>극한의 땅에 서식하는 키 큰 나무. 티바트 대륙에 널리 분포되어 있으며 여러 종류로 파생되어 각국의 중요한 목재 공급원이 됐습니다.<br>「자작나무」는 @「창풍 고지대」# 일대에서 볼 수 있으며, 「자작나무」를 벌목하면 @「자작나무 원목」#을 얻을 수 있습니다"
+                "D": "@Birch#<br>A tall tree that originates in the far north but which has since spread all over Teyvat. It produces a great many branches and is a key wood resource throughout the various nations.<br>Birches are a common sight in the @Windwail Highland# and other places.<br>Cut a Birch down to obtain @Birch Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T04",
-                "D": "@「췌화나무」#<br>과일이 가득 자란 나무. 그중 일부는 나무의 심재가 과일과 유사하고 노을 색을 띠며 초목의 정화가 응축되어 「췌화의 나무」라고도 불립니다.<br>「췌화나무」는 @「별이 떨어지는 산골짜기」#와 @「벽수원」# 일대에서 흔히 볼 수 있으며, 「췌화나무」를 벌목하면 @「췌화나무 원목」#을 얻을 수 있습니다"
+                "D": "@Cuihua Tree#<br>A tree from which fruit hangs heavy. They say that some lush trees had fruits and cores which both had the color of sunset, hence earning them the moniker of \"Cuihua Tree.\"<br>Cuihua Trees are oft found around the @Starfell Valley# and @Bishui Plain#.<br>Cut a Cuihua Tree down to obtain @Cuihua Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T07",
-                "D": "@「소나무」#<br>최대 천 년까지 살 수 있는 침엽 나무. 대륙 전역에서 그 강건한 모습을 찾아볼 수 있으며 무더운 곳에서도, 극한의 추위에도 끄떡없는 특징으로 「한송」이라고 불립니다.<br>@「드래곤 스파인」# 일대에서 흔히 볼 수 있으며, 「소나무」를 벌목하면 @「소나무 원목」#을 얻을 수 있습니다"
+                "D": "@Pine#<br>A majestic tree with needle-like leaves which can live for up to a thousand years. Their sturdy forms can be found all over the continent, their winter-withstanding bones still standing strong in warmer lands. This has earned them the nickname of \"winter pines.\"<br>These trees are endemic to the @Dragonspine# region and other areas.<br>Cut a Pine down to obtain @Pine Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T06",
-                "D": "@「각사나무」#<br>나무줄기가 유달리 튼튼한 나무. 땅속 깊이 박힌 뿌리는 가뭄과 혹독한 기후에도 끄떡없는 강인한 생명력을 자랑합니다. 사막 지대에서도 능히 살아남으며 가물고 염분이 많은 토양을 재생시킬 수도 있다고 알려져 「각사나무」로 칭송받습니다.<br>「각사나무」는 @「민림」#과 @「리사교」# 일대에서 흔히 볼 수 있으며, 「각사나무」를 벌목하면 @「각사나무 원목」#을 얻을 수 있습니다"
+                "D": "@Sandbearer Tree#<br>A tree with especially thick branches. This tree is exceedingly hardy, for its roots reach deep and it fears neither dry seasons nor evil weather. It is said that such trees can survive in the desert and even beat back the effects of salinization and drought, which is why it is honored as the Sandbearer Tree.<br>Such trees are commonly found in the area around @Minlin#, @Lisha#, and other locations.<br>Cut a Sandbearer Tree down to obtain @Sandbearer Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T05",
-                "D": "@「경책죽」#<br>경책산에 서식하는 초록색 대나무, 검처럼 곧고 우뚝 솟아 있습니다. 종종 고귀함과 인내력을 가진 「군자」로 은유됩니다.<br>「경책죽」은 @「벽수원」# 일대에서 흔히 볼 수 있으며, 「경책죽」을 벌목하면 @「죽절」#을 얻을 수 있습니다"
+                "D": "@Qingce Bamboo#<br>An emerald bamboo from Mt. Qingce that stands proudly, straight as any sword. It is often used as a symbol for a pure, righteous, all-enduring gentleman.<br>One may find many a Qingce Bamboo in the vicinity of @Bishui Plain# and other places.<br>Cut Qingce Bamboo down to obtain @Bamboo Segments#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T02",
-                "D": "@「측백나무」#<br>사시장철 푸르른 키 큰 나무. 잎과 가지가 울창하며 무척 곧습니다.<br>「측백나무」는 @「별이 떨어지는 산골짜기」# 일대에서 흔히 볼 수 있으며, 「측백나무」를 벌목하면 @「수향나무 원목」#을 얻을 수 있습니다"
+                "D": "@Cedar#<br>A tall, lush and dignified tree that is evergreen throughout the seasons. Even the chilling wind and snow cannot mar its emerald greenery.<br>Cedars are common in the area around @Starfell Valley# and elsewhere.<br>Cut a Cedar down to obtain @Fragrant Cedar Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T01",
-                "D": "@「상록나무」#<br>흔히 볼 수 있는 나무로 물과 토양에 적응하면 빠른 속도로 성장합니다.<br>「상록나무」는 @「울부짖는 언덕」#과 @「별이 떨어지는 산골짜기」# 일대에서 흔히 볼 수 있으며, 「상록나무」를 벌목하면 @「삼나무」#를 얻을 수 있습니다"
+                "D": "@Faber's Fir#<br>A tree that can be commonly found. Once it has adapted to its surroundings, it will grow swiftly into worthy timber.<br>Faber's Firs can often be found in the area around @Galesong Hill#, @Starfell Valley#, and others.<br>Cut a Faber's Fir down to obtain @Fir Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T08",
-                "D": "@「벚나무」#<br>곧고 수려한 나무. 대륙 동부 일대에 분포되어 있습니다. 가지의 꽃이 만개할 때면 앵두색 구름을 닮았다 하여 이나즈마에서 가장 아름다운 경관으로 불리고 있습니다.<br>「벚나무」는 @「나루카미섬」# 일대에 매우 적게 분포되어 있으며, 「벚나무」를 벌목하면 @「꿈의 나무 원목」#을 획득할 수 있습니다"
+                "D": "@Sakura Tree#<br>An elegant tree that is pleasing to the eye, sporadically found across the eastern side of the nation. When the tree blossoms, it takes the appearance of a drifting pink cloud, and is often regarded as one of the most beautiful features of Inazuma.<br>Sakura Trees can be found dotting the landscape of @Narukami Island# and other places. Cut a Sakura Tree down to obtain @Yumemiru Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T09",
-                "D": "@「부채 단풍나무」#<br>구불구불한 자태가 특징인 나무. 잎은 타오르는 불처럼 붉은색이며, 모양은 깃털 부채와 흡사합니다. 밝고 선명한 잎의 색상은 산을 붉게 물들여 시에서 늦가을의 상징으로 자주 등장합니다.<br>「부채 단풍나무」는 @「나루카미섬」# 일대에 매우 적게 분포되어 있으며, 「부채 단풍나무」를 벌목하면 @「단풍나무 원목」#을 획득할 수 있습니다"
+                "D": "@Amur Maple#<br>A slender tree that sways with fan-shaped leaves red as fire. It's vibrant color paints the mountainside in red and is often quoted in poem and song as the symbol of late autumn.<br>Amur Maples can be found dotting the landscape of @Narukami Island# and other places. Cut an Amur Maple down to obtain @Maple Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T10",
-                "D": "@「삼나무」#<br>곧고 튼튼한 나무. 잎과 수관의 특징이 독특하여 식별하기 쉽습니다.<br>「삼나무」는 @「나루카미섬」# 일대에 분포되어 있으며, 「삼나무」를 벌목하면 @「공작나무 원목」#을 획득할 수 있습니다"
+                "D": "@Inazuman Cedar#<br>A straight and sturdy tree with uniquely-shaped leaves and form that make it easy to identify.<br>Inazuman Cedars can be found across @Narukami Island# and in other places. Cut an Inazuman Cedar down to obtain @Aralia Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T11",
-                "D": "@「오토기나무」#<br>흔하디 흔한 나무. 이나즈마 전역에 분포되어 있습니다. 일부 동요에서는 「자연의 속삭임」으로 묘사되어 「오토기나무」라고 불리기도 합니다.<br>「오토기나무」는 @「이나즈마」# 전역에 분포되어 있으며, 「오토기나무」를 벌목하면 @「오토기나무 원목」#을 획득할 수 있습니다"
+                "D": "@Otogi Tree#<br>A plain and ordinary-looking tree found throughout Inazuma. Some nursery rhymes portray the tree as the \"whisper of nature,\" which has coined its name, \"Otogi Tree,\" meaning the tree that keeps one company.<br>Otogi Trees can be found all across @Inazuma#. Cut an Otogi Tree down to obtain @Otogi Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T12",
-                "D": "@「빛나는 나무」#<br>기이한 형태의 식물로 수명이 매우 깁니다. 대다수의 교목과 구조가 달라 다양한 형태를 하고 있으며, 강력한 생명력을 자랑합니다. 우림과 사막에서도 오랫동안 생존할 수 있습니다.<br>「빛나는 나무」를 벌목하면 @「빛나는 나무 원목」#을 획득할 수 있습니다"
+                "D": "@Brightwood Tree#<br>Uniquely-shaped plants that are very long-lived indeed. Its structure is quite unlike that of other arbors, presenting a rather free-spirited and changeable appearance. It is also hardy indeed, which allows it to survive in both the rainforest and the desert.<br>Cut Brightwood Trees down to obtain @Brightwood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T13",
-                "D": "@「카르마팔라 나무」#<br>외관이 독특하며 고온의 환경을 선호하고, 목재의 질이 좋습니다. 서식지의 토양과 물의 특성에 따라 수관이 다양한 색을 띱니다.<br>「카르마팔라 나무」를 벌목하면 @「카르마팔라 나무 원목」#을 획득할 수 있습니다"
+                "D": "@Karmaphala Tree#<br>A tree with a most unique look that loves high-temperature environments. Its wood is of the highest quality. It is said that its habitat can cause it to produce different-colored canopies.<br>Cut Karmaphala Trees down to obtain @Karmaphala Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T14",
-                "D": "@「아디가마 나무」#<br>수메르에서 쉽게 볼 수 있는 나무, 주로 수메르 동부 우림 지대에 분포해 있으며, 학자와 숲의 순찰자와 함께 오랜 세월을 함께하며 수많은 「깨달음」의 순간을 목도했습니다.<br>「아디가마 나무」를 벌목하면 @「아디가마 나무 원목」#을 획득할 수 있습니다"
+                "D": "@Adhigama Tree#<br>This tree can be commonly found in Sumeru. Most of them are spread throughout the nation's eastern rainforest, and has spent much time in companionship with its researchers and Forest Rangers. As such, it has witnessed many moments of dawning \"comprehension.\"<br>Cut Adhigama Trees down to obtain @Adhigama Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T15",
-                "D": "@「산대추야자」#<br>눈에 띄는 특징을 가진 나무로 나무의 줄기는 넓고 굵으며 껍질은 매우 단단하여 열약한 사막 환경 속에서도 살아남을 수 있습니다.<br>「산대추야자」를 벌목하면 @「산대추야자 원목」#을 획득할 수 있습니다"
+                "D": "@Mountain Date Tree#<br>This tree has a vivid, unique look. Its stem is wide and thick, and its bark is exceedingly hardy, allowing it to survive in the searing desert.<br>Cut Mountain Date Trees down to obtain @Mountain Date Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T16",
-                "D": "@「에셀나무」#<br>열악한 환경에서 볼 수 있는 나무로 기이한 색깔 및 형태의 잎을 지니고 있으며 땅속 깊이 거대한 뿌리를 내리고 있습니다. 이런 종류의 나무는 독특한 생존 방식을 갖추고 있는데 필요시 최소한의 에너지만 소모하는 상태에 진입합니다.<br>「에셀나무」를 벌목하면 @「에셀나무 원목」#을 획득할 수 있습니다"
+                "D": "@Athel Tree#<br>A tree that can be found in hostile environments. It has vibrant and uniquely-shaped leaves and its root system is quite vast. These trees can, when necessary, enter a state in which they use the minimum amount of energy, which is a survival method unique to it.<br>Cut Athel Trees down to obtain @Athel Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T17",
-                "D": "@「버즘나무」#<br>거대하고 곧은 나무로 특별한 질감을 가진 나무껍질을 갖고 있어 습한 환경에서도 해충의 피해를 받지 않습니다. 수명이 길진 않지만, 쉽게 대량으로 재배할 수 있습니다.<br>「버즘나무」를 벌목하면 @「버즘나무 원목」#을 획득할 수 있습니다"
+                "D": "@Mallow Tree#<br>This towering tree has a unique bark texture that protects it from pests in extremely wet environments. Despite its short lifespan, it's extremely easy to plant and cultivate in large numbers.<br>Cut down Mallow Trees to get @Mallow Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T18",
-                "D": "@「피나무」#<br>무성한 가지와 풍성한 잎사귀를 가진, 거대한 수관을 쓴 나무로 햇살을 막아주는 이상적인 가로수입니다. 이러한 나무 중 일부가 하트 모양 잎사귀를 피워냈다는 이야기가 있습니다.<br>「피나무」를 벌목하면 @「피나무 원목」#을 획득할 수 있습니다"
+                "D": "@Linden Tree#<br>This tree, with its massive amount of leaves and a sprawling crown, is an ideal choice for roadside shade. As some of their leaves are said to be heart-shaped, such trees are also called \"Heartleaf Lindens.\"<br>Cut down Linden Trees to get @Linden Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T19",
-                "D": "@「물푸레나무」#<br>겉보기엔 약해 보여도 생명력이 매우 강한 나무로, 습한 산속이나 고지에서 빠르게 성장합니다. 이파리의 색은 비교적 연한 편입니다.<br>「물푸레나무」를 벌목하면 @「물푸레나무 원목」#을 획득할 수 있습니다"
+                "D": "@Ash Tree#<br>Seemingly weak and thin, this tree is actually so resilient as to grow rapidly in humid mountains and highlands. Its leaves sport light colors.<br>Cut down Ash Trees to get @Ash Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T20",
-                "D": "@「사이프러스나무」#<br>눈에 띄는 거대한 나무로 그중 장수한 개체는 두껍고 튼튼한 가지를 지녔다고 합니다. 큰 비가 오고 난 후엔 나무에서 맑은 향기가 납니다.<br>「사이프러스나무」를 벌목하면 @「사이프러스나무 원목」#을 획득할 수 있습니다"
+                "D": "@Cypress Tree#<br>This tall tree is very easy to recognize. According to legends, long-lived specimens of this species have trunks of extraordinary girth. After heavy rains, these trees give off a refreshing scent...<br>Cut down Cypress Trees to get @Cypress Wood#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T21",
-                "D": "@「횃불나무」#<br>독특한 모습을 한 식물로 시선을 사로잡는 붉은 잎사귀 때문에 「횃불」이라는 이름이 붙었습니다. 이러한 나무의 개체 수가 많지 않아 경제적인 가치가 낮고, 학계에서도 심층 연구를 진행하지 않으려 합니다.<br>「횃불나무」를 벌목하면 @「횃불나무 원목」#을 획득할 수 있습니다"
+                "D": "@Torch Tree#<br>This plant species has a unique appearance, and is named after its eye-catching red leaves. Due to their relatively small numbers and low economic value, there has not been much in-depth academic research into these trees...<br>Cut down Torch Trees to get @Torch Wood#."
             }
         ],
         "Y": 4,
@@ -3782,44 +3782,44 @@ var _tut_2 = [
     },
     {
         "_id": 3101,
-        "N": "속세의 주전자",
-        "S": "중요 정보",
+        "N": "Serenitea Pot",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_Homeworld_01",
-                "D": "여행자가 「속세의 주전자」를 사용 및 소환하면, 「속세의 주전자」와의 상호 작용을 통해 주전자 안으로 들어갈 수 있습니다.<br>여행자는 「속세의 주전자」 안에서도 「속세의 주전자」를 사용 및 소환할 수 있으며, 상호 작용한 후 「속세의 주전자」를 나갈 수 있습니다.<br>맵 화면을 클릭하여 워프 포인트를 통해 바로 주전자를 나갈 수도 있습니다"
+                "D": "After using and summoning the Serenitea Pot, Travelers can interact with it and enter the abode within.<br>Travelers can also use and summon the pot while they are within its confines. Interacting with the Serenitea Pot in this state will allow Travelers to leave it.<br>Travelers can also directly open the map interface and fast travel to any of the Teleport Waypoints to immediately leave the Serenitea Pot."
             },
             {
                 "I": "UI_Tutorial_Homeworld_02",
-                "D": "@「속세의 주전자」# 안에서는 @주전자 정령#에게서 @「속세의 주전자」#와 관련된 모든 사항을 배우고 조작할 수 있습니다"
+                "D": "Talk to the @teapot spirit# inside the @Serenitea Pot# to learn about and manage all manner of teapot-related affairs."
             },
             {
                 "I": "UI_Tutorial_Homeworld_03",
-                "D": "제작 화면에서 다양한 아이템을 제작할 수 있습니다"
+                "D": "You can create all kinds of items from the Creation Screen."
             },
             {
                 "I": "UI_Tutorial_Homeworld_04",
-                "D": "월드 곳곳에서 아이템 제작에 필요한 재료를 수집할 수 있습니다"
+                "D": "Materials used to create items can be gathered all over the world."
             },
             {
                 "I": "UI_Tutorial_Homeworld_05",
-                "D": "장식을 획득한 후 배치 기능을 통해 원하는 곳에 놓을 수 있습니다"
+                "D": "After obtaining a furnishing, use the Place function to put it in position."
             },
             {
                 "I": "UI_Tutorial_Homeworld_06",
-                "D": "장식 배치 시 속세의 주전자의 선계 선력 등급이 증가합니다. @선력 등급#이 높아지면 선계 화폐 수집 속도도 빨라집니다"
+                "D": "Place furnishings to increase the @Adeptal Energy Rank# of your Serenitea Pot. As your Adeptal Energy Rank increases, Realm Currency will accumulate at a faster rate."
             },
             {
                 "I": "UI_Tutorial_Homeworld_07",
-                "D": "@선계 화폐#는 @선계 보물#에서 각종 아이템으로 교환할 수 있습니다"
+                "D": "Spend @Realm Currency# in the @Realm Depot# to purchase various items."
             },
             {
                 "I": "UI_Tutorial_Homeworld_08",
-                "D": "일정 기간마다 방문하는 여행하는 주전자 정령은 희귀한 보물을 가지고 왔을 수도 있습니다"
+                "D": "Once in a while, a Teapot Traveling Salesman will visit your abode. There is a chance that he will bring some rare treasures with him."
             },
             {
                 "I": "UI_Tutorial_Homeworld_09",
-                "D": "장식 세트 도면을 획득하면 장식 여러 개를 한꺼번에 배치할 수 있습니다. 배치 시 장식을 개별적으로 조정하는 것도 가능합니다"
+                "D": "If you acquire the blueprint for a Furnishing Set, you can place furnishings by batch. You can still make adjustments to individual furnishings when batch-placing them."
             }
         ],
         "Y": 4,
@@ -3827,12 +3827,12 @@ var _tut_2 = [
     },
     {
         "_id": 3012,
-        "N": "월드 레벨 조정",
-        "S": "중요 정보",
+        "N": "World Level Adjustment",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_81",
-                "D": "월드 레벨 조정 기능이 오픈되었습니다. 월드 레벨 상세에서 @월드 레벨을 최대 1레벨# 낮추거나, 하향 후 원래의 월드 레벨로 복구할 수 있습니다"
+                "D": "The Change World Level function is now unlocked. When you view World Level details, you can now @decrease the World Level by 1# or restore your World Level."
             }
         ],
         "Y": 4,
@@ -3840,12 +3840,12 @@ var _tut_2 = [
     },
     {
         "_id": 3011,
-        "N": "모험 등급",
-        "S": "중요 정보",
+        "N": "Adventure Rank",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_80",
-                "D": "모험 등급이 최대치에 도달했습니다. 최대치에 도달하면, 모험 경력이 모라로 전환됩니다"
+                "D": "Your Adventure Rank has reached the maximum. From now on, all Adventure EXP received will be converted to Mora."
             }
         ],
         "Y": 4,
@@ -3853,12 +3853,12 @@ var _tut_2 = [
     },
     {
         "_id": 5002,
-        "N": "지맥의 꽃",
-        "S": "중요 정보",
+        "N": "Ley Line Blossom",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_46",
-                "D": "누군가의 「의지」에 반응해 생긴 지맥 입구. @모든 적을 물리치면# 「지맥의 꽃」이 피어나고 「퓨어 레진」을 사용해 풍부한 보물을 획득할 수 있습니다"
+                "D": "Ley Line openings that are generated in response to someone's will. @Touch the opening and defeat all opponents# to reveal a Ley Line Blossom. You may spend Original Resin to receive extravagant treasures."
             }
         ],
         "Y": 4,
@@ -3866,16 +3866,16 @@ var _tut_2 = [
     },
     {
         "_id": 5001,
-        "N": "퓨어 레진",
-        "S": "중요 정보",
+        "N": "Original Resin",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_45a",
-                "D": "@퓨어 레진#은 비경 깊은 곳의 석화 고목을 깨울 수 있으며 다양한 지맥의 꽃과 그 속의 보물을 획득할 수 있습니다"
+                "D": "@Original Resin# can be used to vitalize Petrified Trees found deep in Domains, as well as various Ley Line Blossoms found across Teyvat. Doing so will grant you valuable treasure."
             },
             {
                 "I": "UI_Tutorial_45b",
-                "D": "소모된 퓨어 레진은 시간 경과에 따라 천천히 회복되며 원석을 사용하여 보충할 수도 있습니다"
+                "D": "Consumed Original Resin will gradually regenerate back to its limit over time, or can be immediately replenished by spending Primogems."
             }
         ],
         "Y": 4,
@@ -3883,12 +3883,12 @@ var _tut_2 = [
     },
     {
         "_id": 3003,
-        "N": "마우스 호출",
-        "S": "중요 정보",
+        "N": "Show Cursor",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_PC_MouseTutorial01",
-                "D": "Alt 키를 눌러 마우스 커서를 나타내 인터페이스의 아이콘을 클릭할 수 있습니다"
+                "D": "Hold Left-Alt to show the cursor and click the on-screen buttons."
             }
         ],
         "Y": 4,
@@ -3896,16 +3896,16 @@ var _tut_2 = [
     },
     {
         "_id": 3002,
-        "N": "비경 개방",
-        "S": "중요 정보",
+        "N": "Unlocking Domains",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_DungeonOpen01",
-                "D": "새로운 비경이 개방되었습니다. 비경에는 각종 희귀한 아이템이 숨겨져 있습니다. 세계 각지에 흩어져 있는 비경을 탐색하다 보면 보물을 찾게 될지도…"
+                "D": "A new domain has been unlocked. Domains hide precious treasures. Be sure to explore the domains scattered all over the world to find the treasures hidden within."
             },
             {
                 "I": "UI_DungeonOpen02",
-                "D": "새로운 비경이 개방되었습니다. 비경에는 각종 희귀한 아이템이 숨겨져 있습니다. 세계 각지에 흩어져 있는 비경을 탐색하다 보면 보물을 찾게 될지도…"
+                "D": "A new domain has been unlocked. Domains hide precious treasures. Be sure to explore the domains scattered all over the world to find the treasures hidden within."
             }
         ],
         "Y": 4,
@@ -3913,12 +3913,12 @@ var _tut_2 = [
     },
     {
         "_id": 3010,
-        "N": "월드 레벨 상승·Ⅱ",
-        "S": "중요 정보",
+        "N": "World Level Increase (II)",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_41",
-                "D": "@월드 레벨#이 상승하면 더욱더 풍부한 보물을 획득할 수 있습니다. 물론 세상을 배회하는 적들도 강해집니다"
+                "D": "When your @World Level# increases, you will gain more bountiful treasures. But the opponents roaming the world will also grow stronger..."
             }
         ],
         "Y": 4,
@@ -3926,16 +3926,16 @@ var _tut_2 = [
     },
     {
         "_id": 3001,
-        "N": "월드 레벨 상승·Ⅰ",
-        "S": "중요 정보",
+        "N": "World Level Increase (I)",
+        "S": "Important Message",
         "T": [
             {
                 "I": "UI_Tutorial_35",
-                "D": "모험 등급이 오를수록 @월드 레벨#도 상승하며 더욱더 풍부한 보물을 획득할 수 있습니다. 물론 세상을 배회하는 적들도 강해집니다"
+                "D": "The @World Level will increase# along with your Adventure Rank, giving more bountiful treasures. But naturally, the opponents you encounter will also grow stronger..."
             },
             {
                 "I": "UI_Tutorial_36",
-                "D": "경우에 따라서 상응하는 @모험 등급 돌파 임무#를 완료해야만 월드 레벨을 올릴 수 있습니다. 자세한 사항은 모험가 길드에서 확인하세요"
+                "D": "Sometimes you need to complete @Adventure Rank Ascension Quests# to increase the World Level. Learn more at the Adventurers' Guild."
             }
         ],
         "Y": 4,
@@ -3943,12 +3943,12 @@ var _tut_2 = [
     },
     {
         "_id": 2138,
-        "N": "용암철갑 제왕",
-        "S": "신규 마물",
+        "N": "Emperor of Fire and Iron",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_197",
-                "D": "무수히 긴 세월 동안 성장한 끝에 거의 모든 원류바다 이종을 초월한 중갑 게들의 왕. 몸통 위 높은 곳에 위치한 @용암 뿔#은 @불 원소# 신체 기관으로 더 맹렬한 원소 공격을 펼칠 수 있으며 더 강력한 방어 능력도 겸비했습니다. 일부 공격에서는 용암 뿔이 @지면과 더 가까워지는데#, 이 순간이 @원소 반응#을 이용해 용암 뿔의 불 원소를 제거할 좋은 기회입니다"
+                "D": "An Armored Crablord that has survived for countless eons and surpassed almost all other Fontemer Aberrants. The @twin molten horns# located high up on its body are @Pyro-aligned# organs that can unleash more vicious elemental attacks and grant it even stronger defensive capabilities. When the Armored Crablord unleashes certain attacks, its twin molten horns are @closer to the ground#. This provides for a great opportunity to use @Elemental Reactions# to remove the Pyro element within."
             }
         ],
         "Y": 1,
@@ -3956,12 +3956,12 @@ var _tut_2 = [
     },
     {
         "_id": 2137,
-        "N": "큰 천사 군소",
-        "S": "신규 마물",
+        "N": "Cherubic Sea Hare",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_196",
-                "D": "폰타인의 환경에 영향을 받아 독특한 진화의 길을 걷게 된 수생 동물. @얼음 원소#의 가호를 받아 더 맹렬한 원소 공격을 펼칠 수 있으며 더 강력한 방어 능력도 겸비했습니다. @원소 반응#을 이용해 큰 천사 군소의 원소 보호막을 제거하면 손쉽게 대처할 수 있을지도 모릅니다"
+                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Cryo#, it can unleash fiercer elemental attacks and possesses stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
             }
         ],
         "Y": 1,
@@ -3969,12 +3969,12 @@ var _tut_2 = [
     },
     {
         "_id": 2136,
-        "N": "수컷 방울 해마",
-        "S": "신규 마물",
+        "N": "Bubbler Seahorse",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_195",
-                "D": "폰타인의 환경에 영향을 받아 독특한 진화의 길을 걷게 된 수생 동물. @번개 원소#의 가호를 받아 더 맹렬한 원소 공격을 펼칠 수 있으며 더 강력한 방어 능력도 겸비했습니다. @원소 반응#을 이용해 수컷 방울 해마의 원소 보호막을 제거하면 손쉽게 대처할 수 있을지도 모릅니다"
+                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Electro#, it can unleash fiercer elemental attacks and possesses even stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
             }
         ],
         "Y": 1,
@@ -3982,12 +3982,12 @@ var _tut_2 = [
     },
     {
         "_id": 2135,
-        "N": "방패 중갑 게",
-        "S": "신규 마물",
+        "N": "Sternshield Crab",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_194",
-                "D": "폰타인의 환경에 영향을 받아 독특한 진화의 길을 걷게 된 수생 동물. @불 원소#의 가호를 받아 더 맹렬한 원소 공격을 펼칠 수 있으며 더 강력한 방어 능력도 겸비했습니다. @원소 반응#을 이용해 방패 중갑 게의 원소 보호막을 제거하면 손쉽게 대처할 수 있을지도 모릅니다"
+                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Pyro#, it can unleash fiercer elemental attacks and possesses even stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
             }
         ],
         "Y": 1,
@@ -3995,12 +3995,12 @@ var _tut_2 = [
     },
     {
         "_id": 2134,
-        "N": "건설 특화 타입 장치",
-        "S": "신규 마물",
+        "N": "Construction Specialist Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_192",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4008,12 +4008,12 @@ var _tut_2 = [
     },
     {
         "_id": 2132,
-        "N": "섬멸 특화 타입 장치",
-        "S": "신규 마물",
+        "N": "Annihilation Specialist Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_190",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4021,12 +4021,12 @@ var _tut_2 = [
     },
     {
         "_id": 2131,
-        "N": "제압 특화 타입 장치",
-        "S": "신규 마물",
+        "N": "Suppression Specialist Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_189",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4034,12 +4034,12 @@ var _tut_2 = [
     },
     {
         "_id": 2130,
-        "N": "돌격 특화 타입 장치",
-        "S": "신규 마물",
+        "N": "Assault Specialist Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_188",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4047,12 +4047,12 @@ var _tut_2 = [
     },
     {
         "_id": 2133,
-        "N": "장치·구역 경비 타입",
-        "S": "신규 마물",
+        "N": "Area Alert Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_191",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 전투 능력을 상실합니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
             }
         ],
         "Y": 1,
@@ -4060,12 +4060,12 @@ var _tut_2 = [
     },
     {
         "_id": 2129,
-        "N": "장치·채집 타입",
-        "S": "신규 마물",
+        "N": "Nimble Harvester Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_187",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4073,12 +4073,12 @@ var _tut_2 = [
     },
     {
         "_id": 2128,
-        "N": "장치·수중 순찰 타입",
-        "S": "신규 마물",
+        "N": "Underwater Patrol Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_186",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 전투 능력을 상실합니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
             }
         ],
         "Y": 1,
@@ -4086,12 +4086,12 @@ var _tut_2 = [
     },
     {
         "_id": 2127,
-        "N": "장치·지질 조사 타입",
-        "S": "신규 마물",
+        "N": "Geological Survey Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_185",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4099,12 +4099,12 @@ var _tut_2 = [
     },
     {
         "_id": 2126,
-        "N": "장치·수중 탐측 타입",
-        "S": "신규 마물",
+        "N": "Underwater Survey Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_184",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 전투 능력을 상실합니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
             }
         ],
         "Y": 1,
@@ -4112,12 +4112,12 @@ var _tut_2 = [
     },
     {
         "_id": 2125,
-        "N": "장치·연산 증폭기",
-        "S": "신규 마물",
+        "N": "Arithmetic Enhancer Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_183",
-                "D": "태엽 장치의 에너지 결함을 보완하고 업무 효율을 높이기 위해 제작된 기계.<br>드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 각기 다른 강화 효과를 제공하고 주기적으로 에너지를 생성해 주변의 같은 특징을 가진 태엽 장치 중 과부하에 빠져 전투 능력을 상실한 태엽 장치의 @에너지를 회복#합니다. @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 일정 시간 후 자가 수복을 통해 다시 에너지 특징을 생성해 냅니다"
+                "D": "A machine created to complement the energy defects and increase the operational efficiency of clockwork meka. The @ousia or pneuma# energies have different enhancive effects, and this machine can also periodically generate energy, allowing it to @replenish the power# of nearby disabled clockwork meka that shares a similar energy source. After their energy is annihilated by @an attack charged with the opposite signature#, it will induce an Overloaded state and cause the machine to lose energy, requiring the machine to spend time on Self-Repairs before it can restore its energy generation functions."
             }
         ],
         "Y": 1,
@@ -4125,12 +4125,12 @@ var _tut_2 = [
     },
     {
         "_id": 2124,
-        "N": "장치·정찰 기록 타입",
-        "S": "신규 마물",
+        "N": "Recon Log Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_182",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 그 후 비상 에너지로 최소한의 전투 행동을 펼칩니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
             }
         ],
         "Y": 1,
@@ -4138,12 +4138,12 @@ var _tut_2 = [
     },
     {
         "_id": 2123,
-        "N": "균열계 덩굴 원형체",
-        "S": "신규 마물",
+        "N": "Overgrown Breacher Primus",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_181b",
-                "D": "지상의 어떠한 생물과도 공통점이 없는 이형 생명체. 전투 중에 스트레스 상태에 진입합니다. @풀 원소# 보호막의 보호 아래, 연속으로 맹렬한 덩굴탄 공격을 가합니다. 해당 기간 동안 보호막이 파괴되면 잠시 그로기 상태에 빠집니다. 일반적인 @원소 반응#뿐만 아니라 @우시아 또는 프뉴마 성질# 공격도 효과적으로 균열계 원형체의 방어를 무너뜨릴 수 있습니다"
+                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Lushmissile while under the protection of a @Dendro# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
             }
         ],
         "Y": 1,
@@ -4151,12 +4151,12 @@ var _tut_2 = [
     },
     {
         "_id": 2122,
-        "N": "대형 균열계 덩굴 원형체",
-        "S": "신규 마물",
+        "N": "Large Overgrown Breacher Primus",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_181a",
-                "D": "지상의 어떠한 생물과도 공통점이 없는 이형 생명체. 전투 중에 스트레스 상태에 진입합니다. @풀 원소# 보호막의 보호 아래, 연속으로 맹렬한 덩굴탄 공격을 가합니다. 해당 기간 동안 보호막이 파괴되면 잠시 그로기 상태에 빠집니다. 일반적인 @원소 반응#뿐만 아니라 @우시아 또는 프뉴마 성질# 공격도 효과적으로 균열계 원형체의 방어를 무너뜨릴 수 있습니다"
+                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Lushmissile while under the protection of a @Dendro# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
             }
         ],
         "Y": 1,
@@ -4164,12 +4164,12 @@ var _tut_2 = [
     },
     {
         "_id": 2121,
-        "N": "균열계 자갈 원형체",
-        "S": "신규 마물",
+        "N": "Shatterstone Breacher Primus",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_180b",
-                "D": "지상의 어떠한 생물과도 공통점이 없는 이형 생명체. 전투 중에 스트레스 상태에 진입합니다. @바위 원소# 보호막의 보호 아래, 연속으로 맹렬한 바위 제압 공격을 가합니다. 해당 기간 동안 보호막이 파괴되면 잠시 그로기 상태에 빠집니다. 일반적인 @원소 반응#뿐만 아니라 @우시아 또는 프뉴마 성질# 공격도 효과적으로 균열계 원형체의 방어를 무너뜨릴 수 있습니다"
+                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Stonefall attack while under the protection of a @Geo# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
             }
         ],
         "Y": 1,
@@ -4177,12 +4177,12 @@ var _tut_2 = [
     },
     {
         "_id": 2120,
-        "N": "대형 균열계 자갈 원형체",
-        "S": "신규 마물",
+        "N": "Large Shatterstone Breacher Primus",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_180a",
-                "D": "지상의 어떠한 생물과도 공통점이 없는 이형 생명체. 전투 중에 스트레스 상태에 진입합니다. @바위 원소# 보호막의 보호 아래, 연속으로 맹렬한 바위 제압 공격을 가합니다. 해당 기간 동안 보호막이 파괴되면 잠시 그로기 상태에 빠집니다. 일반적인 @원소 반응#뿐만 아니라 @우시아 또는 프뉴마 성질# 공격도 효과적으로 균열계 원형체의 방어를 무너뜨릴 수 있습니다"
+                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Stonefall attack while under the protection of a @Geo# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
             }
         ],
         "Y": 1,
@@ -4190,20 +4190,20 @@ var _tut_2 = [
     },
     {
         "_id": 2119,
-        "N": "얼음 바람 모음곡",
-        "S": "신규 마물",
+        "N": "Icewind Suite",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_Nutcracker_Drop",
-                "D": "폰타인 과학원의 마이아르데가 태엽 장치 「코펠리아」와 「코펠리우스」를 통해 화려한 공연을 선사합니다. 먼저 @마이아르데와의 대화#를 통해 도전할 공연을 선택해야 합니다. 도전 성공 후 등장하는 @지맥의 꽃#의 보상 물자는 어떤 공연에 도전했는지에 따라 달라집니다"
+                "D": "Next up are fantastical performances to be delivered by clockwork meka Coppelia and Coppelius, brought to you by Maillardet of the Fontaine Research Institute. Before you begin the challenge, you must @speak with Maillardet# and select the play you are challenging. The eventual resources claimed from the @Ley Line Blossom# after completing the challenge will also differ based on your selection."
             },
             {
                 "I": "UI_Tutorial_193a",
-                "D": "「코펠리아의 장송」: 이 공연의 주인공은 태엽 장치 여인 「코펠리아」입니다. 공연이 절정 단계에 달하면 코펠리아는 무대 중앙에서 @우시아 성질#의 오토마톤 태엽을 드러내고 출력을 올려 죽음을 부르는 무수한 폭풍을 일으킵니다"
+                "D": "Dirge of Coppelia: The protagonist is Coppelia, a lady of the clockwork meka. At the climax of the performance, Coppelia will halt at the center of the dance floor and expose her artificed clockwork component charged with @ousia#, thereby drastically increasing the efficiency of her exertions and summoning countless whirlwinds of dirge."
             },
             {
                 "I": "UI_Tutorial_193b",
-                "D": "「코펠리우스의 겁벌」: 이 공연의 주인공은 태엽 장치 귀족 「코펠리우스」입니다. 공연이 절정 단계에 달하면 코펠리우스는 무대 중앙에서 @프뉴마 성질#의 오토마톤 태엽을 드러내고 출력을 올려 자신에게 보호막을 부여하는 동시에 겁벌의 서리 마음 3개를 생성합니다"
+                "D": "Nemesis of Coppelius: The protagonist is Coppelius, a noble of the clockwork meka. At the climax of the performance, Coppelius will halt at the center of the dance floor and expose his artificed clockwork component charged with @pneuma#, thereby drastically increasing the efficiency of his exertions, granting him a shield, and generating three retributive Frosthearts."
             }
         ],
         "Y": 1,
@@ -4211,12 +4211,12 @@ var _tut_2 = [
     },
     {
         "_id": 2118,
-        "N": "얼음 바람 모음곡·코펠리우스의 겁벌",
-        "S": "신규 마물",
+        "N": "Icewind Suite: Nemesis of Coppelius",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_193b",
-                "D": "폰타인에서 온 정교한 태엽 장치의 화려한 공연. 이 공연의 주인공은 태엽 장치 귀족 「코펠리우스」입니다. 공연이 절정 단계에 다다르면 코펠리우스는 무대 중앙에서 @프뉴마 성질#의 오토마톤 태엽을 드러내고 출력을 올려 자신에게 보호막을 부여하는 동시에 겁벌의 서리 마음 3개를 생성합니다. 이 단계에서 @우시아 성질의 공격#으로 코펠리우스의 공격 기능을 저하시키고 최종적으로 에너지 공급 과중부하를 일으키면 공연의 진행을 앞당길 수 있습니다"
+                "D": "Next up is a fantastical performance to be delivered by the clockwork meka Coppelius. At the climax of the performance, Coppelius will halt at the center of the dance floor and expose his artificed clockwork component charged with @pneuma#, thereby drastically increasing the efficiency of his exertions, granting him a shield, and generating three retributive Frosthearts. During this phase, using @ousia-imbued attacks# will effectively break his shield and overload him, thus progressing the performance."
             }
         ],
         "Y": 1,
@@ -4224,12 +4224,12 @@ var _tut_2 = [
     },
     {
         "_id": 2117,
-        "N": "얼음 바람 모음곡·코펠리아의 장송",
-        "S": "신규 마물",
+        "N": "Icewind Suite: Dirge of Coppelia",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_193a",
-                "D": "폰타인에서 온 정교한 태엽 장치의 화려한 공연. 이 공연의 주인공은 태엽 장치 여인 「코펠리아」입니다. 공연이 절정 단계에 다다르면 코펠리아는 무대 중앙에서 @우시아 성질#의 오토마톤 태엽을 드러내고 출력을 올려 죽음을 부르는 무수한 폭풍을 일으킵니다. 이 단계에서 @프뉴마 성질의 공격#으로 코펠리아의 공격 기능을 저하시키고 최종적으로 에너지 공급 과중부하를 일으키면 공연의 진행을 앞당길 수 있습니다"
+                "D": "Next up is a fantastical performance to be delivered by the clockwork meka Coppelia. At the climax of the performance, Coppelia will halt at the center of the dance floor and expose her artificed clockwork component charged with @ousia#, thereby drastically increasing the efficiency of her exertions and summoning countless whirlwinds of dirge. During this phase, using @pneuma-imbued attacks# will reduce her offensive capabilities and overload her, thus progressing the performance."
             }
         ],
         "Y": 1,
@@ -4237,12 +4237,12 @@ var _tut_2 = [
     },
     {
         "_id": 2107,
-        "N": "바람 침식 모래 벌레",
-        "S": "신규 마물",
+        "N": "Setekh Wenut",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_169",
-                "D": "사막 최상위 포식자. 바람 원소를 어느 정도 다룰 수 있어 강적을 만나면 지면에서 떨어진 부유 상태에 진입합니다. 해당 상태에서 「바람 침식탄」을 배출하는데 제때 파괴하지 못하면 바람 침식탄은 밀집한 바람 침식 탄막으로 전환됩니다. @바람 원소와 반응할 수 있는 원소 타입 공격#은 바람 침식탄을 파괴할 수 있으며, 파괴 시 일정 시간 동안 바람 침식 모래 벌레와 상응하는 원소 내성을 감소시킵니다. 연속으로 바람 침식탄 2발을 파괴하면 부유 중인 바람 침식 모래 벌레가 격추됩니다"
+                "D": "An apex predator deep in the desert that can use the power of Anemo to a certain extent, which allows it to leave the ground when in combat and enter a floating state. While floating, it can fire Windbite Bullets. If these bullets are not destroyed in time, they will be converted into a high-density curtain of such bullets. @Attacks from elements that may react with Anemo# can destroy Windbite Bullets, which will temporarily decrease the corresponding Elemental RES of the Setekh Wenut. After 2 Windbite Bullets are destroyed in succession, the Setekh Wenut will be brought down from its floating state."
             }
         ],
         "Y": 1,
@@ -4250,12 +4250,12 @@ var _tut_2 = [
     },
     {
         "_id": 2113,
-        "N": "성해 검치호",
-        "S": "신규 마물",
+        "N": "Consecrated Fanged Beast",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_176",
-                "D": "위대한 존재를 삼켜 기이하게 뒤틀린 포식자. 전투 중에 성해 섭취 상태로 진입하고, 일부 공격은 성해 섭취 에너지 덩어리를 배출합니다. @상응하는 원소 공격으로 에너지 덩어리를 파괴#하면 강력한 힘을 흡수할 수 있습니다. 이때 성해 검치호를 공격할 경우 해당 에너지를 발동해서 강력한 피해를 주고 잠시 그로기 상태에 빠트리게 됩니다"
+                "D": "A predator that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Fanged Beast, dealing significant DMG and paralyzing the creature temporarily."
             }
         ],
         "Y": 1,
@@ -4263,12 +4263,12 @@ var _tut_2 = [
     },
     {
         "_id": 2112,
-        "N": "성해 뿔 악어",
-        "S": "신규 마물",
+        "N": "Consecrated Horned Crocodile",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_175",
-                "D": "위대한 존재를 삼켜 기이하게 뒤틀린 파충류. 전투 중에 성해 섭취 상태로 진입하고, 일부 공격은 성해 섭취 에너지 덩어리를 배출합니다. @상응하는 원소 공격으로 에너지 덩어리를 파괴#하면 강력한 힘을 흡수할 수 있습니다. 이때 성해 뿔 악어를 공격할 경우 해당 에너지를 발동해서 강력한 피해를 주고 잠시 그로기 상태에 빠트리게 됩니다"
+                "D": "A reptile that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Horned Crocodile, dealing significant DMG and paralyzing the creature temporarily."
             }
         ],
         "Y": 1,
@@ -4276,12 +4276,12 @@ var _tut_2 = [
     },
     {
         "_id": 2106,
-        "N": "성해 날뱀",
-        "S": "신규 마물",
+        "N": "Consecrated Flying Serpent",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_168",
-                "D": "위대한 존재를 삼켜 기이하게 뒤틀린 파충류. 전투 중에 성해 섭취 상태로 진입하고, 일부 공격은 성해 섭취 에너지 덩어리를 배출합니다. @상응하는 원소 공격으로 에너지 덩어리를 파괴#해 강력한 힘을 흡수할 수 있으며, 성해 날뱀을 공격할 때 해당 에너지를 발동해서 강력한 피해를 주고 잠시 그로기 상태에 빠트립니다"
+                "D": "A reptile that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Flying Serpent, dealing significant DMG and paralyzing the creature temporarily."
             }
         ],
         "Y": 1,
@@ -4289,12 +4289,12 @@ var _tut_2 = [
     },
     {
         "_id": 2105,
-        "N": "성해 독전갈",
-        "S": "신규 마물",
+        "N": "Consecrated Scorpion",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_167",
-                "D": "위대한 존재를 삼켜 기이하게 뒤틀린 절지동물. 전투 중에 성해 섭취 상태로 진입하고, 일부 공격은 성해 섭취 에너지 덩어리를 배출합니다. @상응하는 원소 공격으로 에너지 덩어리를 파괴#해 강력한 힘을 흡수할 수 있으며, 성해 독전갈을 공격할 때 해당 에너지를 발동해서 강력한 피해를 주고 잠시 그로기 상태에 빠트립니다"
+                "D": "An arthropod that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Scorpion, dealing significant DMG and paralyzing the creature temporarily."
             }
         ],
         "Y": 1,
@@ -4302,12 +4302,12 @@ var _tut_2 = [
     },
     {
         "_id": 2104,
-        "N": "성해 붉은 독수리",
-        "S": "신규 마물",
+        "N": "Consecrated Red Vulture",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_166",
-                "D": "위대한 존재를 삼켜 기이하게 뒤틀린 청소 동물. 전투 중에 성해 섭취 상태로 진입하고, 일부 공격은 성해 섭취 에너지 덩어리를 배출합니다. @상응하는 원소 공격으로 에너지 덩어리를 파괴#해 강력한 힘을 흡수할 수 있으며, 성해 붉은 독수리를 공격할 때 해당 에너지를 발동해서 강력한 피해를 주고 잠시 그로기 상태에 빠트립니다"
+                "D": "A scavenger bird that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Red Vulture, dealing significant DMG and paralyzing the creature temporarily."
             }
         ],
         "Y": 1,
@@ -4315,12 +4315,12 @@ var _tut_2 = [
     },
     {
         "_id": 2109,
-        "N": "도금 여단·풀고리 무용수",
-        "S": "신규 마물",
+        "N": "Eremite Floral Ring-Dancer",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_170",
-                "D": "사막에서 온 느슨한 용병 단체의 여성 무용수. 일정량의 피해를 받으면 무기에 봉인된 영혼의 풀뱀 악령을 해방해 함께 적을 상대하고 @마성화 상태#에 진입합니다. @영혼의 풀뱀 악령#을 처치하면 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "This dancer may be found in one of the many scattered mercenary groups that hail from the desert. She will unleash the Spirit of Omen: Dendro Spirit-Serpent contained within her weapon to fight alongside her after taking a certain amount of damage. This will cause her to @enter an Infused Form#. If @the Spirit-Serpent is defeated#, she will enter a weakened state for a fixed amount of time thereafter."
             }
         ],
         "Y": 1,
@@ -4328,12 +4328,12 @@ var _tut_2 = [
     },
     {
         "_id": 2108,
-        "N": "도금 여단·모래의 이야기꾼",
-        "S": "신규 마물",
+        "N": "Eremite Scorching Loremaster",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_171",
-                "D": "사막에서 온 느슨한 용병 단체의 여예언자. 일정량의 피해를 받으면 몸에 봉인된 마의 화염 전갈 악령을 해방해 함께 적을 상대하고 @마성화 상태#에 진입합니다. @마의 화염 전갈 악령#을 처치하면 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "This oracle may be found in one of the many scattered mercenary groups that hail from the desert. She will unleash the Spirit of Omen: Pyro Scorpion contained within her body after taking a certain amount of damage. This will cause her to @enter an Infused Form#. If @the Scorpion is defeated#, she will enter a weakened state for a fixed amount of time thereafter."
             }
         ],
         "Y": 1,
@@ -4341,12 +4341,12 @@ var _tut_2 = [
     },
     {
         "_id": 2101,
-        "N": "도금 여단·마암역사",
-        "S": "신규 마물",
+        "N": "Eremite Stone Enchanter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_146",
-                "D": "사막에서 온 느슨한 용병 단체의 전사. 일정량의 피해를 받으면 몸에 봉인된 마의 바위 도마뱀 악령을 해방해 함께 적을 상대하고 @마성화 상태#에 진입합니다. @마의 도마뱀 악령#을 처치하면 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "This warrior may be found in one of the many scattered mercenary groups that hail from the desert. He will unleash the Spirit of Omen: Stone Drake contained within his body to fight alongside him after taking a certain amount of damage. This will cause him to @enter an Infused Form#. If the @drake's spirit is defeated#, he will enter a weakened state for a fixed amount of time thereafter."
             }
         ],
         "Y": 1,
@@ -4354,12 +4354,12 @@ var _tut_2 = [
     },
     {
         "_id": 2102,
-        "N": "도금 여단·바람 사냥꾼",
-        "S": "신규 마물",
+        "N": "Eremite Galehunter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_147",
-                "D": "사막에서 온 느슨한 용병 단체의 여성 사냥꾼. 일정량의 피해를 받으면 몸에 봉인된 마의 바람 솔개 악령을 해방해 함께 적을 상대하고 @마성화 상태#에 진입합니다. @마의 바람 솔개 악령#을 처치하면 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "This huntress may be found in one of the many scattered mercenary groups that hail from the desert. She will unleash the Spirit of Omen: Wind Glede contained within her body to fight alongside her after taking a certain amount of damage. This will cause her to @enter an Infused Form#. If @the Glede is defeated#, she will enter a weakened state for a fixed amount of time thereafter."
             }
         ],
         "Y": 1,
@@ -4367,12 +4367,12 @@ var _tut_2 = [
     },
     {
         "_id": 2096,
-        "N": "도금 여단·낮을 밝히는 번개",
-        "S": "신규 마물",
+        "N": "Eremite Daythunder",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_141",
-                "D": "사막에서 온 느슨한 용병 단체의 중견 단원. 일정량의 피해를 받으면 무기에 봉인된 악령을 해방해 @마성화 상태#에 진입해서 전투 능력이 대폭 향상됩니다. 마성화 상태 종료 시 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "These warriors form the backbone of the many scattered mercenary groups that hail from the desert. They will unleash the ominous spirit sealed in their weapons after taking a certain amount of damage to @enter an Infused Form# that greatly boosts their combat capabilities. Once this Infused Form ends, they will enter a weakened state for a time."
             }
         ],
         "Y": 1,
@@ -4380,12 +4380,12 @@ var _tut_2 = [
     },
     {
         "_id": 2095,
-        "N": "도금 여단·태양의 서리",
-        "S": "신규 마물",
+        "N": "Eremite Sunfrost",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_140",
-                "D": "사막에서 온 느슨한 용병 단체의 민첩한 전사. 일정량의 피해를 받으면 무기에 봉인된 악령을 해방해 @마성화 상태#에 진입해서 전투 능력이 대폭 향상됩니다. 마성화 상태 종료 시 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "These agile warriors may be found in the many scattered mercenary groups that hail from the desert. They will unleash the ominous spirit sealed in their weapons after taking a certain amount of damage to @enter an Infused Form# that greatly boosts their combat capabilities. Once this Infused Form ends, they will enter a weakened state for a time."
             }
         ],
         "Y": 1,
@@ -4393,12 +4393,12 @@ var _tut_2 = [
     },
     {
         "_id": 2094,
-        "N": "도금 여단·사막의 물",
-        "S": "신규 마물",
+        "N": "Eremite Desert Clearwater",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_139",
-                "D": "사막에서 온 느슨한 용병 단체의 검무자. 일정량의 피해를 받으면 무기에 봉인된 악령을 해방해 @마성화 상태#에 진입해서 전투 능력이 대폭 향상됩니다. 마성화 상태 종료 시 일정 시간 동안 허약 상태에 빠집니다"
+                "D": "These sword-dancers may be found in the many scattered mercenary groups that hail from the desert. They will unleash the ominous spirit sealed in their weapons after taking a certain amount of damage to @enter an Infused Form# that greatly boosts their combat capabilities. Once this Infused Form ends, they will enter a weakened state for a time."
             }
         ],
         "Y": 1,
@@ -4406,12 +4406,12 @@ var _tut_2 = [
     },
     {
         "_id": 2091,
-        "N": "공포의 취령 버섯",
-        "S": "신규 마물",
+        "N": "Jadeplume Terrorshroom",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Activity_GravenBOSS_03",
-                "D": "버섯몬의 진화 형태. @번개 원소 공격#을 받아 격화 반응이 일어날 시 「활력도」가 누적 됩니다. 불 원소 공격을 받으면 「활력도」가 감소합니다. 「활력도」가 최대치까지 누적되면 @활력 상태#가 됩니다. 활력 상태의 공포의 취령 버섯은 힘이 다할 때까지 맹렬한 공격을 퍼붓습니다. 활력 상태가 아닌 공포의 취령 버섯이 @불 원소# 공격을 받아 연소 상태에 빠지면 건조 상태로 변하고, 사방에 포자를 흩뿌려 버섯몬을 소환하여 해당 상태에서 벗어나려 합니다"
+                "D": "An evolved Fungus. When it is hit by @Electro attacks# and Catalyze reactions, it will accumulate Activation. When it is hit by @Pyro attacks#, it will lose Activation progress. When it accumulates sufficient Activation, it will enter an @Activated state#. An activated Jadeplume Terrorshroom will unleash more fearsome attacks until it becomes exhausted. When it is not Activated, the Jadeplume Terrorshroom can be put into a Burning state via the use of @Pyro#, which will cause it to become Scorched. It will then spread spores around to create Fungi in an attempt to escape this status."
             }
         ],
         "Y": 1,
@@ -4419,12 +4419,12 @@ var _tut_2 = [
     },
     {
         "_id": 2090,
-        "N": "버섯몬",
-        "S": "신규 마물",
+        "N": "Fungus",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_136",
-                "D": "포자가 진화해 기본적인 지능을 갖춘 마물. 처음 @번개 원소 또는 불 원소 공격#을 받으면 원소 타입에 따라 활력 또는 건조 상태가 됩니다. 버섯몬의 상태에 따라 획득할 수 있는 전리품이 다른 것 같습니다…"
+                "D": "A monster with basic intelligence that evolved from spores. When first hit by @Electro or Pyro attacks#, it will enter either an Activated or a Scorched state based on the elemental attack type used. Defeat this transformed fungus to obtain different types of rewards..."
             }
         ],
         "Y": 1,
@@ -4432,12 +4432,12 @@ var _tut_2 = [
     },
     {
         "_id": 2110,
-        "N": "흑 뱀 기사·바위를 부수는 도끼",
-        "S": "신규 마물",
+        "N": "Black Serpent Knight: Rockbreaker Ax",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_172",
-                "D": "과거 어떤 곳에서 높은 지위를 지녔던 근위병. 바위의 힘을 다스릴 수 있습니다. 근위병의 공격이 @보호막의 보호를 받는 캐릭터에게 명중# 시, HP를 대가로 더욱 강해지고 흉포해집니다"
+                "D": "This seems to have once been a trusted guard of high standing in some land who wielded the power of Geo. Its attacks become stronger and fiercer when they @hit shielded characters#, at the cost of its own health."
             }
         ],
         "Y": 1,
@@ -4445,12 +4445,12 @@ var _tut_2 = [
     },
     {
         "_id": 2088,
-        "N": "흑 뱀 기사·바람을 가르는 검",
-        "S": "신규 마물",
+        "N": "Black Serpent Knight: Windcutter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_133",
-                "D": "어디선가 다소 높은 지위를 가진 근위병. 바람의 힘을 다스릴 수 있습니다. 공격이 @보호막의 보호를 받는 캐릭터에게 명중# 시 HP를 대가로 더욱 강해지고 민첩해집니다"
+                "D": "This seems to have once been a trusted guard of high standing in some land who wielded the power of the winds. Its attacks become faster and stronger when they @hit shielded characters#, at the cost of its own health."
             }
         ],
         "Y": 1,
@@ -4458,12 +4458,12 @@ var _tut_2 = [
     },
     {
         "_id": 2086,
-        "N": "암흑의 빈 갑주·근위",
-        "S": "신규 마물",
+        "N": "Shadowy Husk: Defender",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_132",
-                "D": "수수께끼 칠흑 궁수. 공격이 @보호막의 보호를 받는 캐릭터에게 명중# 시 일정 시간 동안 무기 형태를 변환해 피해를 흡수하는 방패를 사용하고, 그 시간 동안 자신의 HP를 대가로 공격력이 증가합니다. 해당 방식을 통한 암흑의 빈 갑주·근위의 공격력 증가는 중첩이 가능합니다"
+                "D": "An enigmatic, pitch-black archer. It will switch weapons for a certain amount of time, deploying a shield that blocks DMG if its attacks @hit characters defended by shields#. It will gain an ATK increase during this period at the cost of its HP. The ATK increase that Shadowy Husk: Defender gains in this way can be stacked multiple times."
             }
         ],
         "Y": 1,
@@ -4471,12 +4471,12 @@ var _tut_2 = [
     },
     {
         "_id": 2085,
-        "N": "암흑의 빈 갑주·파진",
-        "S": "신규 마물",
+        "N": "Shadowy Husk: Line Breaker",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_131",
-                "D": "수수께끼 칠흑 창병. 공격이 @보호막의 보호를 받는 캐릭터에게 명중# 시 자신의 HP를 대가로 치유의 물결을 생성해 자신과 주변의 「암흑의 빈 갑주」 그리고 「흑 뱀 기사」의 HP를 지속적으로 회복합니다. HP 회복 효과는 중첩이 가능합니다"
+                "D": "An enigmatic, pitch-black lancer. Its attacks will release healing waves that will continuously heal HP for itself, nearby Shadowy Husks, and Black Serpent Knights at the cost of its HP if they @hit characters defended by shields#. This HP recovery effect can be stacked multiple times."
             }
         ],
         "Y": 1,
@@ -4484,12 +4484,12 @@ var _tut_2 = [
     },
     {
         "_id": 2084,
-        "N": "암흑의 빈 갑주·기수",
-        "S": "신규 마물",
+        "N": "Shadowy Husk: Standard Bearer",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_130",
-                "D": "수수께끼 칠흑 기수. 공격이 @보호막의 보호를 받는 캐릭터에게 명중# 시 자신의 HP를 대가로 자신과 주변의 「암흑의 빈 갑주」 그리고 「흑 뱀 기사」에게 보호막을 생성합니다"
+                "D": "An enigmatic, pitch-black standard-bearer. Its attacks will create shields for itself, nearby Shadowy Husks, and Black Serpent Knights at the cost of its HP after they @hit characters defended by shields#."
             }
         ],
         "Y": 1,
@@ -4497,12 +4497,12 @@ var _tut_2 = [
     },
     {
         "_id": 2082,
-        "N": "번개를 삼키는 심해 용 도마뱀",
-        "S": "신규 마물",
+        "N": "Bolteater Bathysmal Vishap",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_122b",
-                "D": "칠흑 같은 깊은 물속에 잠복한 포식자. 심해에서 알 수 없는 힘에 의해 물 원소 이외의 변종으로 진화했을지도 모른다… 강적을 상대할 때 강력한 「조마의 숨결」을 발동한다. 캐릭터가 명중되면 @일정량의 원소 에너지를 잃습니다#. 캐릭터의 원소 에너지가 부족하면 @HP를 잃습니다#."
+                "D": "A predator that lies in wait within the pitch-dark watery depths. It appears to have adapted to some unknown power out in the deep seas, such that it can use elements other than Hydro... When it faces strong foes, it will use its powerful Cleansing Shower. Characters hit by this attack will @lose a certain amount of Elemental Energy#. If they do not have sufficient Elemental Energy, they will @lose HP#."
             }
         ],
         "Y": 1,
@@ -4510,12 +4510,12 @@ var _tut_2 = [
     },
     {
         "_id": 2081,
-        "N": "얼음을 짓씹는 심해 용 도마뱀",
-        "S": "신규 마물",
+        "N": "Rimebiter Bathysmal Vishap",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_122a",
-                "D": "칠흑 같은 깊은 물속에 잠복한 포식자. 심해에서 알 수 없는 힘에 의해 물 원소 이외의 변종으로 진화했을지도 모른다… 강적을 상대할 때 강력한 「조마의 숨결」을 발동한다. 캐릭터가 명중되면 @일정량의 원소 에너지를 잃습니다#. 캐릭터의 원소 에너지가 부족하면 @HP를 잃습니다#."
+                "D": "A predator that lies in wait within the pitch-dark watery depths. It appears to have adapted to some unknown power out in the deep seas, such that it can use elements other than Hydro... When it faces strong foes, it will use its powerful Cleansing Shower. Characters hit by this attack will @lose a certain amount of Elemental Energy#. If they do not have sufficient Elemental Energy, they will @lose HP#."
             }
         ],
         "Y": 1,
@@ -4523,12 +4523,12 @@ var _tut_2 = [
     },
     {
         "_id": 2080,
-        "N": "심해 용 도마뱀·원종",
-        "S": "신규 마물",
+        "N": "Primordial Bathysmal Vishap",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_122c",
-                "D": "칠흑 같은 깊은 물속에 잠복한 포식자. 심해에서 알 수 없는 힘에 의해 물 원소 이외의 변종으로 진화했을지도 모른다… 강적을 상대할 때 강력한 「조마의 숨결」을 발동한다. 캐릭터가 명중되면 @일정량의 원소 에너지를 잃습니다#. 캐릭터의 원소 에너지가 부족하면 @HP를 잃습니다#."
+                "D": "A predator that lies in wait within the pitch-dark watery depths. It appears to have adapted to some unknown power out in the deep seas, such that it can use elements other than Hydro... When it faces strong foes, it will use its powerful Cleansing Shower. Characters hit by this attack will @lose a certain amount of Elemental Energy#. If they do not have sufficient Elemental Energy, they will @lose HP#."
             }
         ],
         "Y": 1,
@@ -4536,12 +4536,12 @@ var _tut_2 = [
     },
     {
         "_id": 2060,
-        "N": "고대 바위 용 도마뱀",
-        "S": "신규 마물",
+        "N": "Primo Geovishap",
+        "S": "New Monster",
         "T": [
             {
                 "I": "UI_Tutorial_75b",
-                "D": "긴 잠에서 깨어난 고대 바위 용 도마뱀. 각종 원소의 힘을 흡수해 물, 불, 얼음, 번개 4가지 원소의 「원암 분사」 공격을 가할 수 있습니다. 이러한 공격이 @보호막#이 있는 캐릭터를 명중하면, 고대 바위 용 도마뱀은 피해를 되돌려 받습니다. @보호막의 원소 속성과 원암 분사의 원소 속성이 같거나 보호막이 바위 원소 속성#이라면, 더 큰 피해를 되돌려 받습니다…"
+                "D": "A Primo Geovishap awoken from a centuries-long slumber that can absorb different kinds of elemental power to unleash a Primordial Shower infused with Hydro, Pyro, Cryo, or Electro. If this attack hits a character protected by a @shield#, the Primo Geovishap will take some DMG in return. If @the shield's elemental type is Geo# or it @matches that of the Primordial Shower#, the amount of reflected DMG will be increased..."
             }
         ],
         "Y": 1,
@@ -4549,12 +4549,12 @@ var _tut_2 = [
     },
     {
         "_id": 2059,
-        "N": "바위 용 도마뱀",
-        "S": "신규 마물",
+        "N": "Geovishap",
+        "S": "New Monster",
         "T": [
             {
                 "I": "UI_Tutorial_75a",
-                "D": "덩치가 큰 성체 바위 용 도마뱀. @보호막#이 있는 캐릭터를 공격했을 때 보호막이 파괴되지 않으면, 반작용으로 인해 움직임이 잠시 멈춥니다…"
+                "D": "A bulky, adult Geovishap. In one of its modes of attack, if it hits a character with a @shield# and fails to break the shield, it will be stunned for a moment by the recoil..."
             }
         ],
         "Y": 1,
@@ -4562,12 +4562,12 @@ var _tut_2 = [
     },
     {
         "_id": 2055,
-        "N": "새끼 바위 용 도마뱀",
-        "S": "신규 마물",
+        "N": "Geovishap Hatchling",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_54",
-                "D": "크기는 크지 않으나 행동이 매우 민첩한 새끼 용 도마뱀. @보호막#이 있는 캐릭터를 공격할 경우 반작용으로 인해 움직임이 잠시 멈추는 것 같다…"
+                "D": "A small and very nimble lizard hatchling. When its attacks are deflected by a character with a @shield#, it seems to be paralyzed for a moment by the recoil..."
             }
         ],
         "Y": 1,
@@ -4575,12 +4575,12 @@ var _tut_2 = [
     },
     {
         "_id": 2097,
-        "N": "번개 나무",
-        "S": "신규 마물",
+        "N": "Electro Regisvine",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_142",
-                "D": "얼음 나무, 폭염 나무와 비슷한 포식성 식물. 뿌리 혹은 화관에 @번개 원소 코어#와 유사한 기관이 있습니다. 해당 기관이 변화할 때마다 상태도 변화해, 「충만의 꽃술」 또는 「공허의 꽃술」을 맺습니다. 두 가지 꽃술이 동시에 존재할 경우 @서로를 끌어당기다 부딪혀 강력한 전하 폭발을 일으킵니다#. 만약 꽃술을 순조롭게 제거한다면, 전투가 한층 쉬워질지도 모릅니다"
+                "D": "A predatory plant in the same vein as the Cryo and Pyro Regisvines, this creature can create an organ that resembles @Electro Cores# at its roots or corolla. When this type of organ starts to shift, its state will change, condensing into either a Waxing Stamen or a Waning Stamen. When the two types of stamens are present at the same time, they will @attract one another and then unleash a powerful electrical explosion when they make contact#. Destroying these stamens quickly is key to an easier battle experience."
             }
         ],
         "Y": 1,
@@ -4588,12 +4588,12 @@ var _tut_2 = [
     },
     {
         "_id": 2053,
-        "N": "얼음 나무",
-        "S": "신규 마물",
+        "N": "Cryo Regisvine",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_52",
-                "D": "활짝 핀 꽃잎의 모습으로 사냥감을 속여 사냥하는 식물. 덩굴처럼 생긴 줄기가 아주 단단합니다. 뿌리에 @얼음 원소 코어#인 기관이 있는 것 같습니다. 어쩌면 주요 약점일지도…"
+                "D": "Carnivorous plants that use the alluring appearance of their flowers to deceive their prey. Their vine-like stalks are surprisingly tough to cut through. Perhaps the organ shaped like a @Cryo core# growing near their roots could be the key to defeating them..."
             }
         ],
         "Y": 1,
@@ -4601,12 +4601,12 @@ var _tut_2 = [
     },
     {
         "_id": 2054,
-        "N": "폭염 나무",
-        "S": "신규 마물",
+        "N": "Pyro Regisvine",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_53",
-                "D": "지하에 잠복해서 활짝 핀 꽃잎의 모습으로 사냥감을 유혹하는 거대한 원소 식물. 접근하는 이들을 난폭하게 공격합니다. 뿌리에 @불 원소 코어# 열매가 있는 것 같습니다. 어쩌면 효과적으로 피해를 줄 수 있는 곳일지도…"
+                "D": "Massive elemental plants that grow deep underground. They use their brightly colored flowers to lure in their prey, attacking anyone that treads too closely. Perhaps the fruit that appears like a @Pyro core# growing near their roots could be an effective means of dealing damage..."
             }
         ],
         "Y": 1,
@@ -4614,12 +4614,12 @@ var _tut_2 = [
     },
     {
         "_id": 2100,
-        "N": "반영구 제어 매트릭스",
-        "S": "신규 마물",
+        "N": "Algorithm of Semi-Intransient Matrix of Overseer Network",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_145",
-                "D": "사막에서 온 고대 기계 집합체로 현재 문명이 파악할 수 없는 특성을 지니고 있습니다. 전투 중에 반영구 제어 매트릭스가 자신의 부품을 발사하면 코어는 「투명」 상태에 진입해 몸을 숨기고 피해 저항 능력이 상승합니다. @격화 반응을 통해 코어를 공격하거나, 부품을 파괴한 후 회복되는 동안 번개 원소로 공격하면# 반영구 제어 매트릭스의 투명 상태를 해제할 수 있으며, 반영구 제어 매트릭스가 초빈도 과부하 상태가 되어 그로기에 빠집니다. 만약 장시간 동안 코어의 투명 상태를 해제하지 못하면 반영구 제어 매트리스가 강력한 초빈도 충격파 공격을 발동합니다…"
+                "D": "This ancient aggregation of machinery hails from the desert and has quirks that modern-day civilizations cannot comprehend. In battle, the Algorithm of Semi-Intransient Matrix of Overseer Network will fire its components out while its core enters an \"invisible\" state that hides it and increases its RES. @Use Catalyze reactions to strike this core, or use Electro attacks on it during such times as the fired components have been destroyed and need to recover# to cancel this invisibility and cause the core to be immobilized due to overclocking. If you fail to cancel the core's invisibility for too long, the Algorithm of Semi-Intransient Matrix of Overseer Network will begin to display its power by using a mighty overclocked attack..."
             }
         ],
         "Y": 1,
@@ -4627,12 +4627,12 @@ var _tut_2 = [
     },
     {
         "_id": 2099,
-        "N": "태고의 구조체",
-        "S": "신규 마물",
+        "N": "Primal Construct",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_144",
-                "D": "사막에서 온 고대 기계로 유적 장치와는 확연히 다릅니다. 전투 중에 태고의 구조체가 자신의 부품을 발사하면 코어는 「투명」 상태에 진입해 몸을 숨기고 피해 저항 능력이 증가합니다. @격화 반응을 통해 코어를 공격하거나, 부품을 파괴한 후 회복되는 동안 번개 원소로 공격하면# 태고의 구조체의 투명 상태를 해제할 수 있으며, 구조체가 초빈도 과부하 상태가 되어 그로기에 빠집니다"
+                "D": "These ancient machines, which come from the desert, are quite distinct from the Ruin Machines. In combat, these Primal Constructs will fire their components out while their cores enter an \"invisible\" state that hides them and increases their RES. @Use Catalyze reactions to strike these cores or use Electro attacks on them during such times as the fired components have been destroyed and need to recover# to cancel this invisibility and cause the cores to be immobilized due to excessive overclocking."
             }
         ],
         "Y": 1,
@@ -4640,12 +4640,12 @@ var _tut_2 = [
     },
     {
         "_id": 2098,
-        "N": "영겁의 드레이크",
-        "S": "신규 마물",
+        "N": "Aeonblight Drake",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_143",
-                "D": "에너지 흡수, 공격 반격 기능이 있는 유적 장치. 유적 드레이크보다 강한 성능을 갖추고 있으며 지면과 공중에서 공격할 수 있습니다. 영겁의 드레이크는 전투 중 주기적으로 강력한 에너지 격류를 발사하며, 지금까지 받은 피해의 주요 원소 타입에 따라 해당 원소 내성이 상승합니다. 일부 상태에서 몸 여러 부위의 @코어#가 노출되는데 이때 코어를 공격하면 유적 장치를 그로기 상태에 빠트리고 이미 @상승한 원소 내성을 제거#할 수 있을지도 모릅니다. 그로기 상태에서 회복하면 공중 또는 지면 상태로 전환됩니다"
+                "D": "A ruin machine that can absorb energy and hurl it back as an attack. This machine has even greater abilities than the Ruin Drake, being able to attack from the air and on the ground. The Aeonblight Drake can periodically release a dangerous torrent of energy and increase its own Elemental RES against the previous main type of Elemental DMG it has suffered. Under various circumstances, the @cores# all over its body will be exposed. Take such opportunities to attack those cores, and you may be able to immobilize this creature and @remove its Elemental RES boost#. Whenever this creature recovers from paralysis, it will switch between aerial and ground-attack forms."
             }
         ],
         "Y": 1,
@@ -4653,12 +4653,12 @@ var _tut_2 = [
     },
     {
         "_id": 2093,
-        "N": "유적 드레이크·천공의 수호자",
-        "S": "신규 마물",
+        "N": "Ruin Drake: Skywatch",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_138",
-                "D": "에너지 흡수, 공격 반격 기능이 있는 유적 장치. 유적 드레이크·천공의 수호자는 전투 중 주기적으로 강력한 에너지 격류를 발사하며, 지금까지 받은 피해의 주요 원소 타입에 따라 해당 원소 내성이 상승합니다. 일부 상태에서 몸 여러 부위의 @코어#가 노출되는데 이때 코어를 공격하면 유적 장치를 그로기 상태에 빠트리고 원소 내성 증가를 막을 수 있을지도 모릅니다…"
+                "D": "A ruin machine that can absorb energy and hurl it back as an attack. The Ruin Drake: Skywatch can periodically release a dangerous torrent of energy and increase its own Elemental RES against the previous main type of Elemental DMG it suffered. Under various circumstances, the @cores# all over its body will be exposed. Take this opportunity to attack those cores, and you may be able to immobilize this creature and undo its Elemental RES boost..."
             }
         ],
         "Y": 1,
@@ -4666,12 +4666,12 @@ var _tut_2 = [
     },
     {
         "_id": 2092,
-        "N": "유적 드레이크·대지의 수호자",
-        "S": "신규 마물",
+        "N": "Ruin Drake: Earthguard",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_137",
-                "D": "에너지 흡수, 공격 반격 기능이 있는 유적 장치. 유적 드레이크·대지의 수호자는 전투 중 주기적으로 강력한 에너지 격류를 발사하며, 지금까지 받은 피해의 주요 원소 타입에 따라 해당 원소 내성이 상승합니다. 힘을 비축하며 에너지 격류를 준비하거나 특정 대시 공격을 준비할 때 머리 부분의 @코어#가 노출됩니다. 이때 코어를 공격하면 유적 장치를 그로기 상태에 빠트리고 원소 내성 증가를 막을 수 있을지도 모릅니다…"
+                "D": "A ruin machine that can absorb energy and hurl it back as an attack. The Ruin Drake: Earthguard can periodically release a dangerous torrent of energy and increase its own Elemental RES against the previous main type of Elemental DMG it suffered. When it is preparing to unleash this energy torrent or when it is preparing for a special sprint attack, the @core# on its head will be exposed... Take this opportunity to attack the core, and you may be able to immobilize this creature and undo its Elemental RES boost..."
             }
         ],
         "Y": 1,
@@ -4679,16 +4679,16 @@ var _tut_2 = [
     },
     {
         "_id": 2087,
-        "N": "유적의 뱀",
-        "S": "신규 마물",
+        "N": "Ruin Serpent",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_134",
-                "D": "이형의 유적 기계. 전투 중 「진흙 분출구」를 만들고 일정 상태에서 에너지를 흡수해 파괴력이 강한 공격을 합니다"
+                "D": "A bizarrely-shaped Ruin Machine. It will create Oozing Concretions in battle and will attempt to draw power from them under certain circumstances, which will allow it to unleash devastating attacks."
             },
             {
                 "I": "UI_Tutorial_134",
-                "D": "「유명석 촉매」의 순광 방사를 이용해서 @진흙 분출구#를 파괴하면 이런 상태를 멈출 수 있고 몸통에 분포되어 있는 에너지 코어가 기능을 잃습니다. 4개의 코어 모두 기능을 잃으면 유적의 뱀은 허약 상태에 진입합니다"
+                "D": "Use the Blooming Light from your Lumenstone Adjuvant to @destroy the Oozing Concretions feeding power to the Ruin Serpent# to knock it out of this state and cause the energy cores on its body to cease functioning. Once 4 such cores malfunction, the Ruin Serpent will enter a weakened state."
             }
         ],
         "Y": 1,
@@ -4696,12 +4696,12 @@ var _tut_2 = [
     },
     {
         "_id": 2066,
-        "N": "영구 장치 진영",
-        "S": "신규 마물",
+        "N": "Perpetual Mechanical Array",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_94",
-                "D": "다양한 형태로 조합이 가능한 미스터리 유적 기관. 영구 장치 진영은 전투 시 절대 방어 상태에 빠져 분열하고 다양한 형태의 유적 기계 병사를 소환합니다. @강화를 획득한 유적 기계 병사를 처치하면# 절대 방어 상태가 해제되고, 허약 상태에 빠집니다"
+                "D": "A mysterious ruin machine that can reconfigure itself into various forms. In battle, the Perpetual Mechanical Array will enter the Absolute Defense state, in which it splits and summons several different kinds of Ruin Sentinels. After @defeating the enhanced Ruin Sentinels#, Absolute Defense state will be removed and it will enter a weakened state."
             }
         ],
         "Y": 1,
@@ -4709,12 +4709,12 @@ var _tut_2 = [
     },
     {
         "_id": 2058,
-        "N": "파멸의 유적 가디언",
-        "S": "신규 마물",
+        "N": "Ruin Grader",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_Monster_02",
-                "D": "일부 공격은 파멸의 유적 가디언의 머리와 두 발에 있는 @코어#를 노출시킵니다. 이때 코어를 공격하면 가디언을 쉽게 처치할 수 있습니다…"
+                "D": "While performing certain attacks, the Ruin Grader will expose the @cores# on its head and feet. If you can take advantage of that and promptly attack its cores, defeating it should be much easier."
             }
         ],
         "Y": 1,
@@ -4722,12 +4722,12 @@ var _tut_2 = [
     },
     {
         "_id": 2039,
-        "N": "유적 헌터",
-        "S": "신규 마물",
+        "N": "Ruin Hunter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Formathr_None_Tutorial01",
-                "D": "상대하기 힘든 유적 로봇으로 공중에 떠있을 땐 특히 더 위험합니다. 만약 공중에서 한 공격이 @머리 코어#에 명중한다면…"
+                "D": "A formidable mechanical being found in the ruins. When suspended in mid-air, it is highly dangerous — but also exposes the @core on its head#."
             }
         ],
         "Y": 1,
@@ -4735,12 +4735,12 @@ var _tut_2 = [
     },
     {
         "_id": 2035,
-        "N": "유적 가디언",
-        "S": "신규 마물",
+        "N": "Ruin Guard",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Defender_None_01_Tutorial01",
-                "D": "머리와 등에 노출된 @코어#가 최대의 약점입니다. 만약 명중하면…"
+                "D": "The key weak spots are where the @core# is exposed on the head and the back. Try to hit one of them."
             }
         ],
         "Y": 1,
@@ -4748,12 +4748,12 @@ var _tut_2 = [
     },
     {
         "_id": 2064,
-        "N": "우인단·거울의 여인",
-        "S": "신규 마물",
+        "N": "Mirror Maiden",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_92",
-                "D": "물의 거울을 사용해 전투하는 우인단 미녀. 일부 스킬이 캐릭터를 명중하면 @캐릭터에게 「깨진 물빛 거울」 표식을 남긴다#. 근처에 「깨진 물빛 거울」 상태의 캐릭터가 있으면 그녀는 편광 상태에 빠지고 강화를 획득한다"
+                "D": "A Fatui Maiden who wields a water mirror in combat. Some attacks @apply the Refraction status to character#. When nearby characters are affected by Refraction, she enters the Polarization state, in which she is stronger."
             }
         ],
         "Y": 1,
@@ -4761,12 +4761,12 @@ var _tut_2 = [
     },
     {
         "_id": 2050,
-        "N": "우인단 선발대·바위 유격대",
-        "S": "신규 마물",
+        "N": "Fatui Skirmisher - Geochanter Bracer",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_50",
-                "D": "바위를 제어하는 지팡이를 가지고 바위 보호막을 만들 수 있는 우인단 병사. @원소 증폭# 상태에 진입할 수 있다. 그의 증폭 상태와 보호막을 파괴하려면 @바위 원소를 상대하는 방법#으로 공략해야 할지도…"
+                "D": "Fatui Skirmishers that wield staffs to manipulate Geo energy and summon crystallized shields. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Geo# could make quick work of their buff..."
             }
         ],
         "Y": 1,
@@ -4774,12 +4774,12 @@ var _tut_2 = [
     },
     {
         "_id": 2047,
-        "N": "우인단 선발대·얼음총 중보병",
-        "S": "신규 마물",
+        "N": "Fatui Skirmisher - Cryogunner Legionnaire",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_47",
-                "D": "얼음 원소가 발사되는 총으로 무장한 우인단 병사. @원소 증폭# 상태에 진입할 수 있다. 어쩌면 @얼음 원소와 반응하는 원소#가 최대 약점일지도…"
+                "D": "Fatui Skirmishers that shoot Cryo projectiles in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Cryo# could make quick work of their buff..."
             }
         ],
         "Y": 1,
@@ -4787,12 +4787,12 @@ var _tut_2 = [
     },
     {
         "_id": 2049,
-        "N": "우인단 선발대·번개 해머 돌격대",
-        "S": "신규 마물",
+        "N": "Fatui Skirmisher - Electrohammer Vanguard",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_49",
-                "D": "전기가 흐르는 해머를 휘두르는 우인단 병사. @원소 증폭# 상태에 진입할 수 있다. 어쩌면 @번개 원소와 반응하는 원소#가 최대 약점일지도…"
+                "D": "Fatui Skirmishers that wield a hammer flowing with Electro energy in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Electro# could make quick work of their buff..."
             }
         ],
         "Y": 1,
@@ -4800,12 +4800,12 @@ var _tut_2 = [
     },
     {
         "_id": 2051,
-        "N": "우인단 선발대·풍권 돌격대",
-        "S": "신규 마물",
+        "N": "Fatui Skirmisher - Anemoboxer Vanguard",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_55",
-                "D": "바람 원소를 조종하며 아군을 보조하는 우인단 병사. 다른 선발대들의 @원소 증폭# 상태가 파해되어 허약 상태에 빠지게 될 경우 재생의 바람의 힘을 발동해 아군을 회복시킨다"
+                "D": "Fatui Skirmishers that manipulate Anemo energy to support fellow Fatui in battle. They use restorative Anemo powers on weakened allied skirmishers who've lost their @elemental buffs#, allowing them to quickly jump back into the fray."
             }
         ],
         "Y": 1,
@@ -4813,12 +4813,12 @@ var _tut_2 = [
     },
     {
         "_id": 2048,
-        "N": "우인단 선발대·물총 중보병",
-        "S": "신규 마물",
+        "N": "Fatui Skirmisher - Hydrogunner Legionnaire",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_48",
-                "D": "물 원소가 발사되는 총으로 무장한 우인단 병사. @원소 증폭# 상태에 진입할 수 있다. 어쩌면 @물 원소와 반응하는 원소#가 최대 약점일지도…"
+                "D": "Fatui Skirmishers that shoot Hydro projectiles in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Hydro# could make quick work of their buff..."
             }
         ],
         "Y": 1,
@@ -4826,12 +4826,12 @@ var _tut_2 = [
     },
     {
         "_id": 2052,
-        "N": "우인단 선발대·화승총 유격대",
-        "S": "신규 마물",
+        "N": "Fatui Skirmisher - Pyroslinger Bracer",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_51",
-                "D": "불 원소가 발사되는 총으로 무장한 우인단 병사. @원소 증폭# 상태에 진입할 수 있다. 어쩌면 @불 원소와 반응하는 원소#가 최대 약점일지도…"
+                "D": "Fatui Skirmishers that shoot Pyro projectiles in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Pyro# could make quick work of their buff..."
             }
         ],
         "Y": 1,
@@ -4839,12 +4839,12 @@ var _tut_2 = [
     },
     {
         "_id": 2076,
-        "N": "황금 늑대왕",
-        "S": "신규 마물",
+        "N": "Golden Wolflord",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_119",
-                "D": "수계 늑대 무리의 왕. 황금 늑대왕의 공격은 스택이 중첩되는 「침식」 상태를 부여해 파티 내 모든 캐릭터의 HP를 지속적으로 감소시킵니다. 전투 중 황금 늑대왕은 「수계(獸界) 늑대 머리」를 소환해 자신에게 보호막을 부여한 후, 「마력의 갈증」 상태에 진입합니다, 그의 바위 원소 내성이 감소하는 동시에 공격력이 증가합니다. @바위 원소 공격#으로 황금 늑대왕의 보호막을 신속하게 파괴할 수 있습니다"
+                "D": "The king of the Riftwolves. The Golden Wolflord's attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to continuously lose HP. In combat, the Wolflord will summon Rifthound Skulls to provide it with a shield. It can also enter the Elemental Devourer state, which will decrease its Geo RES and increase its offensive capabilities. Attack the Rifthound Skulls with @Geo DMG# to destroy the Golden Wolflord's shields swiftly."
             }
         ],
         "Y": 1,
@@ -4852,12 +4852,12 @@ var _tut_2 = [
     },
     {
         "_id": 2075,
-        "N": "기뢰·수계(獸界) 사냥개",
-        "S": "신규 마물",
+        "N": "Thundercraven Rifthound",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_110b",
-                "D": "수계(獸界) 유견의 성체… 로 보이지만, 이 마물에게 자연 성장의 법칙이 적용되는지는 여전히 미스터리입니다. 수계(獸界) 사냥개의 공격은 중첩 가능한 「침식」 상태를 부여해 파티 내 모든 캐릭터가 @지속해서 HP를 잃습니다#. 또한 상응하는 원소 공격을 받으면 수계(獸界) 사냥개가 「마력의 갈증」 상태에 진입해 @해당 원소 내성이 감소하는 대신 극도로 흉포해집니다#"
+                "D": "This is the mature form of a Rifthound Whelp... or so it would seem. However, these monsters do not have natural life cycles, and their growth remains a mystery. The Rifthound attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthounds will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
             }
         ],
         "Y": 1,
@@ -4865,12 +4865,12 @@ var _tut_2 = [
     },
     {
         "_id": 2074,
-        "N": "기암·수계(獸界) 사냥개",
-        "S": "신규 마물",
+        "N": "Rockfond Rifthound",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_109b",
-                "D": "수계(獸界) 유견의 성체… 로 보이지만, 이 마물에게 자연 성장의 법칙이 적용되는지는 여전히 미스터리입니다. 수계(獸界) 사냥개의 공격은 중첩 가능한 「침식」 상태를 부여해 파티 내 모든 캐릭터가 @지속해서 HP를 잃습니다#. 또한 상응하는 원소 공격을 받으면 수계(獸界) 사냥개가 「마력의 갈증」 상태에 진입해 @해당 원소 내성이 감소하는 대신 극도로 흉포해집니다#"
+                "D": "This is the mature form of a Rifthound Whelp... or so it would seem. However, these monsters do not have natural life cycles, and their growth remains a mystery. The Rifthound attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthounds will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
             }
         ],
         "Y": 1,
@@ -4878,12 +4878,12 @@ var _tut_2 = [
     },
     {
         "_id": 2073,
-        "N": "기뢰·수계(獸界) 유견",
-        "S": "신규 마물",
+        "N": "Thundercraven Rifthound Whelp",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_110a",
-                "D": "사물을 침식하는 능력을 보유한 이세계에서 온 마물. 수계(獸界) 유견의 공격은 중첩 가능한 「침식」 상태를 부여해 파티 내 모든 캐릭터가 @HP를 지속해서 잃습니다#. 또한 상응하는 원소 공격을 받으면 수계(獸界) 유견이 「마력의 갈증」 상태에 진입해 @해당 원소 내성이 감소하는 대신 극도로 흉포해집니다#"
+                "D": "A monster from another world that has the power to corrode material. The Rifthound Whelp's attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthound Whelps will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
             }
         ],
         "Y": 1,
@@ -4891,12 +4891,12 @@ var _tut_2 = [
     },
     {
         "_id": 2072,
-        "N": "기암·수계(獸界) 유견",
-        "S": "신규 마물",
+        "N": "Rockfond Rifthound Whelp",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_109a",
-                "D": "사물을 침식하는 능력을 보유한 이세계에서 온 마물. 수계(獸界) 유견의 공격은 중첩 가능한 「침식」 상태를 부여해 파티 내 모든 캐릭터가 @HP를 지속해서 잃습니다#. 또한 상응하는 원소 공격을 받으면 수계(獸界) 유견이 「마력의 갈증」 상태에 진입해 @해당 원소 내성이 감소하는 대신 극도로 흉포해집니다#"
+                "D": "A monster from another world that has the power to corrode material. The Rifthound Whelp's attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthound Whelps will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
             }
         ],
         "Y": 1,
@@ -4904,12 +4904,12 @@ var _tut_2 = [
     },
     {
         "_id": 2116,
-        "N": "죄 깊은 침례자",
-        "S": "신규 마물",
+        "N": "Iniquitous Baptist",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_179",
-                "D": "「심연 교단」의 마물. 다양한 원소를 부릴 수 있으며 상응하는 원소 보호막으로 피해를 감소시킵니다. 전투 중에는 원소 고리를 생성해 강력한 공격을 위한 영창을 시작합니다. 원소 반응을 통해 모든 원소 고리를 파괴하면 다가올 재앙을 저지할 수 있을지도 모릅니다"
+                "D": "A creature of the Abyss Order that can manipulate multiple elements at once and use shields of the corresponding elements to defend against damage. In battle, it will create Elemental Rings, through which it will channel a powerful attack. Use Reactions to destroy all the Rings to prevent the oncoming catastrophe."
             }
         ],
         "Y": 1,
@@ -4917,12 +4917,12 @@ var _tut_2 = [
     },
     {
         "_id": 2111,
-        "N": "심연 사도·서리 내림",
-        "S": "신규 마물",
+        "N": "Abyss Herald: Frost Fall",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_173",
-                "D": "「심연 교단」의 마물은 칠흑의 힘으로 서리를 조종해 전투를 벌입니다. 그의 일부 공격이 캐릭터에게 피해를 줄 경우 @캐릭터의 스태미나를 감소#시킵니다"
+                "D": "An Abyss Order monster that uses a dark power to command ice and frost in battle. Some of its attacks @decrease the Stamina of characters# while dealing DMG against them."
             }
         ],
         "Y": 1,
@@ -4930,12 +4930,12 @@ var _tut_2 = [
     },
     {
         "_id": 2062,
-        "N": "심연 봉독자·자색 뇌전",
-        "S": "신규 마물",
+        "N": "Abyss Lector: Violet Lightning",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_85b",
-                "D": "「심연 교단」의 마물. 번개를 다루며 칠흑 같은 심연을 칭송합니다. 원소를 없앨 수 있는 능력도 어느정도 갖추고 있으며 일부 공격으로 캐릭터에 피해를 가할 시, @캐릭터는 원소 에너지를 잃습니다#"
+                "D": "A creature of the Abyss Order that calls upon thunder and lightning in praise of the darkness. It possesses some ability to disrupt elemental powers, and some of its attacks will @drain characters' Elemental Energy# when dealing DMG to them."
             }
         ],
         "Y": 1,
@@ -4943,12 +4943,12 @@ var _tut_2 = [
     },
     {
         "_id": 2083,
-        "N": "심연 봉독자·심연의 불꽃",
-        "S": "신규 마물",
+        "N": "Abyss Lector: Fathomless Flames",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_123a",
-                "D": "「심연 교단」의 마물, 칠흑의 뜨거운 화염의 온기를 나지막이 읊조립니다.<br>일부 공격이 캐릭터에 피해를 주면, 심연의 불의 낙인을 부여하고 잠시 후 폭발하며, 파티의 모든 캐릭터가 @대량의 HP를 잃습니다#. 보호막으로 낙인 부착을 막을 수 있을지도 모릅니다. 필드 위 캐릭터의 낙인 폭발로 인한 HP 감소로 전투 불능 상태가 될 수 있습니다.<br>심연 봉독자·심연의 불꽃이 심연의 불꽃 가호 상태에 진입하면 @어둠의 불꽃 노심을 파괴하여 보다 빠르게 심연의 불꽃 가호를 없앨 수 있습니다#"
+                "D": "A monster of the Abyss Order who sings of the warmth of the dark flames.<br>Some of its attacks will apply the brand of the abyssal flame when they deal DMG to characters. These brands will explode after a short while, causing the whole party to @lose large amounts of HP#. You may be able to use Shields to prevent the brand from being applied. Your active character can succumb to HP loss resulting from the brands' explosions.<br>When the Abyss Lector: Fathomless Flames enters a state where it is defended by a shield of abyssal fire, @destroy its Darkfire Furnace to deplete its shield more easily#."
             }
         ],
         "Y": 1,
@@ -4956,12 +4956,12 @@ var _tut_2 = [
     },
     {
         "_id": 2061,
-        "N": "심연 사도·격류",
-        "S": "신규 마물",
+        "N": "Abyss Herald: Wicked Torrents",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_85a",
-                "D": "「심연 교단」의 마물은 칠흑의 힘으로 뒤틀린 격류를 조종해 전투를 벌입니다. 그의 일부 공격이 캐릭터에게 피해를 줄 경우, @쿨타임 상태인 스킬의 재사용 대기시간을 연장#시킵니다"
+                "D": "An Abyss Order monster that uses a dark power to command warped torrents in battle. Some of its attacks @increase the CD of characters' skills if they are currently in cooldown#."
             }
         ],
         "Y": 1,
@@ -4969,12 +4969,12 @@ var _tut_2 = [
     },
     {
         "_id": 2033,
-        "N": "얼음의 심연 메이지",
-        "S": "신규 마물",
+        "N": "Cryo Abyss Mage",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Abyss_Ice_01_Tutorial01",
-                "D": "@얼음 원소 보호막#을 이용해 자신을 보호합니다. 불 원소 등 @얼음 원소와 반응하는 원소로 공격#하면 방어를 뚫을 수 있습니다"
+                "D": "Uses a @Cryo shield# to protect itself. Perhaps you can break down its defenses with Pyro or other @Elemental Attacks that react with Cryo#."
             }
         ],
         "Y": 1,
@@ -4982,12 +4982,12 @@ var _tut_2 = [
     },
     {
         "_id": 2034,
-        "N": "물의 심연 메이지",
-        "S": "신규 마물",
+        "N": "Hydro Abyss Mage",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Abyss_Water_01_Tutorial01",
-                "D": "@물 원소 보호막#을 이용해 자신을 보호합니다. 얼음 원소 등 @물 원소와 반응하는 원소로 공격#하면 방어를 뚫을 수 있습니다"
+                "D": "Uses a @Hydro shield# to protect itself. Perhaps you can break down its defenses with Cryo or other @Elemental Attacks that react with Hydro#."
             }
         ],
         "Y": 1,
@@ -4995,12 +4995,12 @@ var _tut_2 = [
     },
     {
         "_id": 2032,
-        "N": "화염의 심연 메이지",
-        "S": "신규 마물",
+        "N": "Pyro Abyss Mage",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Abyss_Fire_01_Tutorial01",
-                "D": "@불 원소 보호막#을 이용해 자신을 보호합니다. 번개 원소 등 @불 원소와 반응하는 원소로 공격#하면 방어를 뚫을 수 있습니다"
+                "D": "Uses a @Pyro shield# to protect itself. Perhaps you can break down its defenses with Electro or other @Elemental Attacks that react with Pyro#."
             }
         ],
         "Y": 1,
@@ -5008,12 +5008,12 @@ var _tut_2 = [
     },
     {
         "_id": 2115,
-        "N": "츄츄 물걸음 순찰자",
-        "S": "신규 마물",
+        "N": "Hydro Hilichurl Rogue",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_178",
-                "D": "수수께끼의 츄츄족 전사. 물의 힘을 어느 정도 부릴 수 있으며 전투 중 물 슬라임을 통해 물방울을 발사합니다. 이때 물 슬라임을 터뜨리면 피해를 되돌려 줄 수 있을 듯합니다"
+                "D": "A mysterious hilichurl warrior that can manipulate Hydro to a certain degree. Such hilichurls will use Hydro Slimes in battle to launch Mist Bubbles. Burst these Hydro Slimes to cause their effects to rebound on the Rogues."
             }
         ],
         "Y": 1,
@@ -5021,12 +5021,12 @@ var _tut_2 = [
     },
     {
         "_id": 2114,
-        "N": "츄츄 바람걸음 순찰자",
-        "S": "신규 마물",
+        "N": "Anemo Hilichurl Rogue",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_177",
-                "D": "수수께끼의 츄츄족 전사. 바람의 힘을 어느 정도 부릴 수 있으며 전투 중 바람 슬라임을 통해 체공 상태에 진입합니다. 팽창한 바람 슬라임을 공격하면 추락시킬 수 있을 듯합니다"
+                "D": "A mysterious hilichurl warrior that can manipulate Anemo to a certain degree. In battle, such hilichurls will enter a hovering state with the aid of Anemo Slimes. Attack these Anemo Slimes to shoot the Rogues down."
             }
         ],
         "Y": 1,
@@ -5034,12 +5034,12 @@ var _tut_2 = [
     },
     {
         "_id": 2046,
-        "N": "바위 츄츄 샤먼",
-        "S": "신규 마물",
+        "N": "Geo Samachurl",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Shaman_Rock_01_Tutorial01",
-                "D": "바위 원소로 이루어진 단단한 돌기둥을 이용해 자신과 다른 마물을 위험으로부터 벗어나게 합니다. 강력한 @바위 원소 공격#, @양손검# 혹은 극렬한 @폭발#로 돌기둥을 효과적으로 파괴할 수 있습니다. 빠르게 파괴하면 돌기둥은 갖고 있던 마력을 잃게 됩니다"
+                "D": "Uses Geo attributes to form a solid stone pillar to separate itself from harm. The stone pillar can be destroyed with heavy @Geo attacks#, @Claymore attacks#, or strong @explosions#. If you can defeat it swiftly, its magical power will also vanish."
             }
         ],
         "Y": 1,
@@ -5047,12 +5047,12 @@ var _tut_2 = [
     },
     {
         "_id": 2057,
-        "N": "얼음방패 츄츄 폭도",
-        "S": "신규 마물",
+        "N": "Ice Shieldwall Mitachurl",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_Monster_01",
-                "D": "얼음 원소 방패로 자신을 보호하는 츄츄 폭도. @얼음 방패는 혹한의 환경에서# 재생성됩니다. 불 원소 등 @얼음 방패와 반응#하는 원소로 공격하면 방패를 쉽게 부술 수 있습니다!"
+                "D": "A mitachurl that uses a Cryo shield to protect itself. @Its shield will regenerate in Subzero Climate#. Attack with Pyro or other @elements that can react with Cryo# to crush its defenses."
             }
         ],
         "Y": 1,
@@ -5060,12 +5060,12 @@ var _tut_2 = [
     },
     {
         "_id": 2043,
-        "N": "돌방패 츄츄 폭도",
-        "S": "신규 마물",
+        "N": "Rock Shieldwall Mitachurl",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Brute_None_RockShield_Tutorial01",
-                "D": "나무방패 츄츄 폭도와 달리 단단한 바위 원소 방패를 이용해 자신을 보호합니다. 강력한 @바위 원소 공격#, @양손검# 혹은 극렬한 @폭발#로 방패를 효과적으로 파괴할 수 있습니다"
+                "D": "Protects itself using a shield with Geo attributes (unlike the shields wielded by Wooden Shieldwall Mitachurls). Use heavy attacks such as @Geo Elemental Attacks#, @Claymores#, and @Overloaded# to break the shield."
             }
         ],
         "Y": 1,
@@ -5073,12 +5073,12 @@ var _tut_2 = [
     },
     {
         "_id": 2027,
-        "N": "나무방패 츄츄 폭도",
-        "S": "신규 마물",
+        "N": "Wooden Shieldwall Mitachurl",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Brute_None_Shield_Tutorial01",
-                "D": "@풀 원소#로 거대 나무 방패를 만들어 공격하거나 방어할 수 있습니다. 어떤 방식으로든 방패를 @태울# 수만 있다면…"
+                "D": "Wards off attacks using a large wooden shield, which is comprised of @Dendro#. Maybe there's a way to @set it on fire#."
             }
         ],
         "Y": 1,
@@ -5086,12 +5086,12 @@ var _tut_2 = [
     },
     {
         "_id": 2042,
-        "N": "돌방패 츄츄",
-        "S": "신규 마물",
+        "N": "Rock Shield Hilichurl Guard",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Hili_None_01_RockShield_Tutorial01",
-                "D": "나무 방패 츄츄족과 달리 단단한 바위 원소 방패를 이용해 자신을 보호합니다. 강력한 @바위 원소 공격#, @양손검# 혹은 극렬한 @폭발#로 방패를 효과적으로 파괴할 수 있습니다"
+                "D": "Protects itself using a shield with Geo attributes (unlike the shields wielded by Wooden Shield Hilichurl Guards). Use heavy attacks such as @Geo Elemental Attacks#, @Claymores#, and @Overloaded# to break the shield."
             }
         ],
         "Y": 1,
@@ -5099,12 +5099,12 @@ var _tut_2 = [
     },
     {
         "_id": 2019,
-        "N": "나무방패 츄츄",
-        "S": "신규 마물",
+        "N": "Wooden Shield Hilichurl Guard",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Hili_None_01_Shield_Tutorial01",
-                "D": "@풀 원소#로 나무 방패를 만들어 공격을 막을 수 있습니다. 어떤 방식으로든 방패를 @태울# 수만 있다면…"
+                "D": "Wards off attacks using a wooden shield, which is comprised of @Dendro#. Maybe there's a way to @set it on fire#."
             }
         ],
         "Y": 1,
@@ -5112,12 +5112,12 @@ var _tut_2 = [
     },
     {
         "_id": 2070,
-        "N": "떠도는 바위의 정령",
-        "S": "신규 마물",
+        "N": "Geo Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_105a",
-                "D": "고농도 원소가 낳은 마물, 공중에 떠 있는 힘을 가지고 있습니다. @심각한 단일 피해를 받았을 경우, 「분노의 기운」이 축적#됩니다. 분노의 기운이 가득 차면, 떠도는 정령이 「팽창」하여 더 강해지며, 처치당할 때 강력하게 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5125,12 +5125,12 @@ var _tut_2 = [
     },
     {
         "_id": 2077,
-        "N": "떠도는 얼음의 정령",
-        "S": "신규 마물",
+        "N": "Cryo Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_121b",
-                "D": "고농도 원소가 낳은 마물, 공중에 떠있을 수 있다. @심각한 단일 피해를 받았을 경우, 「분노」 게이지가 축적됩니다#. 분노가 가득 차면, 떠도는 정령이 「팽창」하여 더 강력해지며, 처치당하면 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5138,12 +5138,12 @@ var _tut_2 = [
     },
     {
         "_id": 2089,
-        "N": "떠도는 풀의 정령",
-        "S": "신규 마물",
+        "N": "Dendro Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_135",
-                "D": "고농도 원소가 낳은 마물로 공중에 떠 있는 힘을 가지고 있습니다. @심각한 단일 피해를 받았을 경우 「분노의 기운」이 축적#됩니다. 분노의 기운이 가득 차면 떠도는 정령이 「팽창」하여 더 강해지며 처치당할 때 강력하게 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5151,12 +5151,12 @@ var _tut_2 = [
     },
     {
         "_id": 2078,
-        "N": "떠도는 번개의 정령",
-        "S": "신규 마물",
+        "N": "Electro Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_121a",
-                "D": "고농도 원소가 낳은 마물, 공중에 떠있을 수 있다. @심각한 단일 피해를 받았을 경우, 「분노」 게이지가 축적됩니다#. 분노가 가득 차면, 떠도는 정령이 「팽창」하여 더 강력해지며, 처치당하면 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5164,12 +5164,12 @@ var _tut_2 = [
     },
     {
         "_id": 2071,
-        "N": "떠도는 바람의 정령",
-        "S": "신규 마물",
+        "N": "Anemo Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_105c",
-                "D": "고농도 원소가 낳은 마물, 공중에 떠 있는 힘을 가지고 있습니다. @심각한 단일 피해를 받았을 경우, 「분노의 기운」이 축적#됩니다. 분노의 기운이 가득 차면, 떠도는 정령이 「팽창」하여 더 강해지며, 처치당할 때 강력하게 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5177,12 +5177,12 @@ var _tut_2 = [
     },
     {
         "_id": 2069,
-        "N": "떠도는 물의 정령",
-        "S": "신규 마물",
+        "N": "Hydro Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_105b",
-                "D": "고농도 원소가 낳은 마물, 공중에 떠 있는 힘을 가지고 있습니다. @심각한 단일 피해를 받았을 경우, 「분노의 기운」이 축적#됩니다. 분노의 기운이 가득 차면, 떠도는 정령이 「팽창」하여 더 강해지며, 처치당할 때 강력하게 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5190,12 +5190,12 @@ var _tut_2 = [
     },
     {
         "_id": 2079,
-        "N": "떠도는 불의 정령",
-        "S": "신규 마물",
+        "N": "Pyro Specter",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_121c",
-                "D": "고농도 원소가 낳은 마물, 공중에 떠있을 수 있다. @심각한 단일 피해를 받았을 경우, 「분노」 게이지가 축적됩니다#. 분노가 가득 차면, 떠도는 정령이 「팽창」하여 더 강력해지며, 처치당하면 폭발합니다"
+                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
             }
         ],
         "Y": 1,
@@ -5203,12 +5203,12 @@ var _tut_2 = [
     },
     {
         "_id": 2068,
-        "N": "뇌음의 권현",
-        "S": "신규 마물",
+        "N": "Thunder Manifestation",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_104",
-                "D": "원한의 천둥소리와 함께 만들어진 원소 생명체. 뇌명의 공격과 탐침을 이용해 @적을 고정#합니다. 고정된 대상이 존재할 경우 뇌음의 권현은 분노 상태에 진입하며 고정된 타깃을 우선으로 몰살합니다"
+                "D": "An elemental life form created as the avatar of thunderous indignation. It uses lightning attacks and its Strike Probes to @lock on to its foes#. If a locked-on target is present, the Thunder Manifestation will enter an enraged state and prioritize the annihilation of that target."
             }
         ],
         "Y": 1,
@@ -5216,12 +5216,12 @@ var _tut_2 = [
     },
     {
         "_id": 2056,
-        "N": "물의 정령",
-        "S": "신규 마물",
+        "N": "Oceanids",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_58",
-                "D": "맑은 물로 이루어진 고귀한 원소 생명체. 전투 시 자신의 생명력으로 물 원소 환형 생물을 만들어 적을 공격합니다. 같은 물 원소일지라도 @물 원소 반응을 일으키는 다른 원소#가 다른 환형 생물에게 더 효과적입니다. 물의 환형을 재빨리 물리친다면 물의 정령을 손쉽게 처치할 수 있습니다"
+                "D": "A noble elemental lifeform that dwells within bodies of pure water. In combat, it will expend and condense its life force into Hydro Mimics that attack its enemies. Although they are all aligned with Hydro, @different elements that react with Hydro# are effective against different Hydro Mimics. Defeat these Mimics rapidly to overcome the Oceanid with ease."
             }
         ],
         "Y": 1,
@@ -5229,12 +5229,12 @@ var _tut_2 = [
     },
     {
         "_id": 2103,
-        "N": "무상의 풀",
-        "S": "신규 마물",
+        "N": "Dendro Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_149",
-                "D": "타성의 껍질로 자신을 보호하는 무상의 원소. 어떤 침식의 영향을 받아 이상 상태에 빠진 듯합니다. 원소 코어가 노출됐을 때를 노려야만 효과적으로 공격할 수 있습니다. 무상의 풀은 위기에 빠지면 삼상 생물의 성질을 지닌 치유의 풀핵을 발산합니다. @풀 원소#를 사용해 치유의 풀핵을 활성화시켜 일반 상태로 만들면 계속해서 무상의 풀을 정화하도록 전환시킬 수 있으며, @번개 원소#를 통해 활성화된 치유의 풀핵을 활력 상태로 만들면 정화의 효율을 높일 수 있습니다. 무상의 풀의 코어에 풀 원소 공격을 가해도 정화를 진행할 수 있습니다. @정화를 완료#하면 도전이 즉시 종료됩니다"
+                "D": "A hypostasis that uses an inert shell to defend itself. It now displays abnormalities due to having been corrupted by some unknown influence. You must seize moments where its elemental core is exposed to attack effectively. When it is in danger, it will release Restorative Piths that have the properties of Tri-Lakshana Creatures. Use @Dendro# to revive these Piths and induce a Normal State in them to continuously cleanse the Dendro Hypostasis, and use @Electro# to trigger their Activated state and speed up the cleansing process. Using Dendro attacks on the Dendro Hypostasis' core can also help to cleanse the creature. @Complete the cleansing process# to complete the challenge."
             }
         ],
         "Y": 1,
@@ -5242,12 +5242,12 @@ var _tut_2 = [
     },
     {
         "_id": 2045,
-        "N": "무상의 바위",
-        "S": "신규 마물",
+        "N": "Geo Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Effigy_Rock_01_Tutorial01",
-                "D": "타성의 껍질로 자신을 보호하고 전투하는 강력한 원소 마물. @원소 코어#가 노출됐을 때를 노려야만 효과적으로 공격할 수 있습니다. 만들어낸 @바위 원소 아이템#을 이용하여 전투 시 위급한 상황에서 HP를 회복할 수 있습니다. 창조물을 효율적으로 파괴하지 못한다면 처치할 방법이 없습니다"
+                "D": "Elemental creatures who protect themselves from incoming attack with their durable shell. Find an opportune moment to land a blow to their @elemental core#. They are able to create @Geo constructs# in fights and restore their health when they feel threatened. You must be able to efficiently destroy these constructs if you want to defeat these creatures."
             }
         ],
         "Y": 1,
@@ -5255,12 +5255,12 @@ var _tut_2 = [
     },
     {
         "_id": 2063,
-        "N": "무상의 얼음",
-        "S": "신규 마물",
+        "N": "Cryo Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_90",
-                "D": "타성의 껍질로 자신을 보호하고 전투하는 강력한 원소 마물. @원소 코어#가 노출됐을 때를 노려야만 효과적으로 공격할 수 있습니다. 위기 상황에선 보호막 기능이 있는 @재생 상태#로 진입해 HP를 회복하고 「서리의 열매」를 발사하여 적을 공격합니다. @강공격으로 서리의 열매를 무상의 얼음에게로 날리면#, 재생 상태를 더 빨리 파괴할 수 있을지도…"
+                "D": "Elemental creatures who protect themselves from incoming attack with their durable shell. Find an opportune moment to land a blow to their @elemental core#. At critical moments, they will enter a shielded @regenerative state#, firing Frostfruits to attack its foes while restoring its own HP. @Use Charged Attacks to redirect the Frostfruits back at the Cryo Hypostasis# to knock it out of its regenerative state swiftly."
             }
         ],
         "Y": 1,
@@ -5268,12 +5268,12 @@ var _tut_2 = [
     },
     {
         "_id": 2036,
-        "N": "무상의 뇌전",
-        "S": "신규 마물",
+        "N": "Electro Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Effigy_Electric_01_Tutorial01",
-                "D": "타성의 껍질로 자신을 보호합니다. @원소 코어#가 노출됐을 때를 노려야만 효과적으로 공격할 수 있습니다. 생명력이 다 하면 3개의 결정으로 분열됩니다. 이것을 모두 파괴하지 못한다면…"
+                "D": "Protects itself with a cubical shell that is elementally inert. Attacks are only effective when its @elemental core# is exposed. When HP is low, it splits into three crystalline prisms that can absorb elemental energy. Make sure to destroy them all."
             }
         ],
         "Y": 1,
@@ -5281,12 +5281,12 @@ var _tut_2 = [
     },
     {
         "_id": 2044,
-        "N": "무상의 바람",
-        "S": "신규 마물",
+        "N": "Anemo Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Effigy_Wind_01_Tutorial01",
-                "D": "타성의 껍질로 자신을 보호하고 전투하는 강력한 원소 마물. @원소 코어#가 노출됐을 때를 노려야만 효과적으로 공격할 수 있습니다. 특별한 @원소 구슬#을 이용하여 전투 시 위급한 상황에서 HP를 회복할 수 있습니다. 상승 기류를 이용해 원소 구슬을 흡수하지 못한다면 전투가 불리한 상황으로 흘러갈 수 있습니다"
+                "D": "Elemental creatures who protect themselves from incoming attack with their durable shell. Find an opportune moment to land a blow to their @elemental core#. They are able to control their @elemental orb# in fights and restore their health when they feel threatened. If you fail to utilize the upcurrents to absorb these orbs, the battle will be significantly harder."
             }
         ],
         "Y": 1,
@@ -5294,12 +5294,12 @@ var _tut_2 = [
     },
     {
         "_id": 2067,
-        "N": "무상의 물",
-        "S": "신규 마물",
+        "N": "Hydro Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_103",
-                "D": "타성의 껍질로 자신을 보호합니다. @원소 코어#가 노출됐을 때를 노려야만 효과적으로 공격할 수 있습니다. 생명력이 다 하면, 코어로 이동하는 세 개의 「물방울」로 분열됩니다. @이 물방울들을 즉시 처치하고#, 무상의 물의 재생을 막으세요"
+                "D": "Protects itself with a cubical shell that is elementally inert. Attacks are only effective when its @elemental core# is exposed. When HP is low, it splits into three crystalline \"water droplets\" that will move towards its core.@ Destroy these water droplets# in time to prevent the revival of the Hydro Hypostasis."
             }
         ],
         "Y": 1,
@@ -5307,12 +5307,12 @@ var _tut_2 = [
     },
     {
         "_id": 2065,
-        "N": "무상의 불",
-        "S": "신규 마물",
+        "N": "Pyro Hypostasis",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_93",
-                "D": "타성의 껍질로 자신을 보호하고 전투하는 강력한 원소 마물. 「연소」와 「소멸」 두 가지 상태가 있다. 연소 상태 시, 무상의 불 원소 코어는 노출되지 않고, 지속적으로 HP를 회복합니다. @적절한 원소 반응으로 소멸#한 후, 돌파 기회를 획득합니다. 소멸 상태 시, 무상의 불은 「불씨」를 만들어 불을 되살립니다…"
+                "D": "Protects itself with a cubical shell that is elementally inert. Has two states: Ignited and Extinguished. In the Ignited state, the Pyro Hypostasis's core is not exposed and it continuously regenerates HP. Only after @Extinguishing it with the right elemental reactions# will you have an opportunity to strike. In the Extinguished state, the Pyro Hypostasis will generate Fire Seeds in an attempt to re-ignite."
             }
         ],
         "Y": 1,
@@ -5320,12 +5320,12 @@ var _tut_2 = [
     },
     {
         "_id": 2016,
-        "N": "광풍의 핵",
-        "S": "신규 마물",
+        "N": "Eye of the Storm",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Elemental_Wind_01_Tutorial01",
-                "D": "폭풍의 영역을 소환해 범위 피해를 지속적으로 입히는 위험한 적입니다. 끊임없이 생성되는 @윈드 필드#를 찾아 지면을 벗어난다면…"
+                "D": "A dangerous opponent that can summon a Hurricane Sphere to deal sustained DMG. Try using the @Wind Current# generated in the center to swiftly leave the ground."
             }
         ],
         "Y": 1,
@@ -5333,12 +5333,12 @@ var _tut_2 = [
     },
     {
         "_id": 2015,
-        "N": "거대 바위 슬라임",
-        "S": "신규 마물",
+        "N": "Large Geo Slime",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Slime_Rock_03_Tutorial01",
-                "D": "단단한 @바위 원소 보호막#을 이용해 자신의 슬라임을 보호합니다. 무거운 @바위 원소 공격#, @양손검# 혹은 극렬한 @폭발#로 보호막을 효과적으로 파괴할 수 있습니다"
+                "D": "A slime that uses a sturdy @Geo shield# to protect itself. If you use @heavy Geo attacks#, a @claymore#, or strong @explosions#, you should be able to break through its defenses..."
             }
         ],
         "Y": 1,
@@ -5346,12 +5346,12 @@ var _tut_2 = [
     },
     {
         "_id": 2009,
-        "N": "거대 얼음 슬라임",
-        "S": "신규 마물",
+        "N": "Large Cryo Slime",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Slime_Ice_03_Tutorial01",
-                "D": "얼어붙은 @얼음 원소 보호막#을 통해 자신의 슬라임을 보호합니다. 불 원소 등 @얼음 원소와 반응하는 원소로 공격#하면 방어를 뚫을 수 있습니다"
+                "D": "A slime that uses a frozen @Cryo shield# to protect itself. If you use Pyro or other @reactive elemental attacks#, perhaps you can break through its defenses..."
             }
         ],
         "Y": 1,

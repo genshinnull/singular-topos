@@ -4,468 +4,468 @@ var _AvatarFetterConfig_ = {
     "89": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "勢い盛んな「エピクレシス歌劇場」に足を踏み入れなければ、この地の神がなぜ「大スター」の名を冠しているのか、異国の旅人には理解できないかもしれない。<br>演劇だろうが審判だろうが、彼女はいつも時間どおりに観客たちの上にある専用席に現れては、笑ったり怒ったり、大きな声を上げて興奮したりして、人々にステージで繰り広げられる演目よりも深い印象を残している。<br>人々は新鮮で満ち足りた体験を得ようとチケットを買い求めるため、その点においてフリーナは絶対公正のヌヴィレットよりも好感が持てる。<br>尊敬の仕方とは、対象を仰ぎ見るだけではない。フォンテーヌの民がフリーナに抱く尊敬の念には独特なスタイルがあると言えるし、もしくは「好き」という一言で表したほうが正確とも言える。<br>彼女は完璧でもないし、強いわけでもないかもしれないが、ステージ上では最も信頼のおける存在だ。なぜなら、一度も人々を失望させたことがないのだから。<br>フォンテーヌの文学界で流行っている一つのたとえに、「フリーナは、無数の人々の心の中で決して色褪せない青春の思い出のよう」というものがある。青春が常にあることを望まない人はいないだろう。<br>——青春が過ぎ去っても、彼女は永遠にそこにいて、ステージのスポットライトを追えば見ることができる。",
+                "Title": "Character Details",
+                "Content": "It is unlikely that travelers from other nations will understand why the god of this land is regarded as a \"superstar\" unless they set foot in the Opera Epiclese.<br>Whether at performances or trials, she will always be in the seat reserved for her above the audience, laughing, scolding, falling into hysterics, to the point where more often than not she makes a stronger impression than the action onstage.<br>People buy tickets to indulge in new sensory experiences, and in this regard, Furina is by far more popular than the absolute justice that Neuvillette represents.<br>The forms respect can take are not limited to just lifting one's eyes up to a being above, and the unique form of respect Fontainians have for Furina is perhaps described better as \"affection and fondness.\"<br>She is not perfect, and may not even be very powerful, but while onstage, she is the personage the people trust the most, for she never disappoints.<br>Among Fontainian literary circles, there is a popular saying that Furina is a memory of spring never-fading, present in the hearts of all. And who does not wish for an eternal spring?<br>Spring is transient, but she is ever there — follow the stage lights, and you shall see her.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "「エピクレシス歌劇場」の象徴的シンボルとして、フリーナは審判のすべての過程において自由な発言権を有する。<br>彼女の質問は好奇心によるものが多く、よく事件と論理的な関係がほとんどない質問をしては観衆たちをどっと笑わせることがある。<br>しかし観客たちは、彼女には事件の全貌を理解する能力などなく、ただ自分の存在をアピールするために冗談めいたことを言っているだけじゃないのか？と疑問を抱く。だが、そのたびフリーナは非常に的を射た意見を投げかけるのだ。<br>もちろん、口に合わないスイーツを食べたとか、パレードを見逃したとかの理由で事件にまったく興味が湧かないこともあるが、負け惜しみばかりを口にする神もまた面白いので、その場に居合わせた観衆たちは全員満足するという。<br>しかし、そんなフリーナが好き放題に振る舞うのをやめる時がある。それは、彼女が歌劇の役者としてステージに上がる時だ。<br>フォンテーヌには昔から現在に至るまで数多くの著名な歌劇作品が伝わっており、不定期に「エピクレシス歌劇場」で上演される。重要な役柄はいつもその時に最も人気のある役者が演じることになる。<br>公演の前には抽選のような一幕が存在する——劇団がフリーナに招待状を送り、その日機嫌が良ければ彼女が招待に応じ、人と神が共演する舞台を作り上げるのである。<br>ひとたび招待に成功すると公演当日はフォンテーヌの祝日となる。「エピクレシス歌劇場」の立ち見席チケットが完売しても、まだ観衆の熱意を満たすには程遠い。<br>音楽が始まり神がステージに登ると、人々の目に映るのはもう先ほどまでの好き放題に振る舞う可愛らしい神様ではなく、脚本に書かれた人物そのものとなる。<br>威風堂々、勇猛果敢、あるいは陰険狡猾で貪欲で謎を秘めたフリーナの一挙手一投足は、程よく、そして完全無欠であり、まるでこのステージのために生まれてきたかのようだ。<br>こうした素晴らしい演技を何度も見せてくれる彼女こそ、フォンテーヌの人たちから「大スター」と呼ばれるにふさわしいと言えるだろう。<br>苦労して劇場内に入り込んだスチームバード新聞の有名な記者はそれを見るなり心を奪われ、しばらくしてようやく記事にインタビューを盛り込むことを思い出した。<br>「あなたが練習しているところを見たことがないのですが、神であるあなたはなぜそんなに演技がお上手なのでしょうか？」<br>するとフリーナからは、ことのほかシンプルで傲慢な答えが返ってきた——「だって僕は神だからね。はい、次の質問！」",
+                "Title": "Character Story 1",
+                "Content": "As the icon of the Opera Epiclese, Furina has the right to speak freely during all stages of a trial.<br>Most of her questions are born from her curiosity and often have tenuous logical connections with the case at best, which at times can provoke raucous bursts of laughter from the audience.<br>But just as one might begin to suspect that Furina is just there for laughs and gags, and lacks even the capability to grasp the case in its entirety, she throws out opinions worth their weight in gold.<br>Of course, there are also times when she will express little interest in the whole process due to having earlier eaten snacks ill to her liking or missed some parade, but it is said that audience members lucky enough to be there are still pleased with this, as a god who speaks in anger is equally enchanting.<br>There is but one circumstance in which she will not appear to act quite so willfully, and that is when she takes the stage as an actress in a musical.<br>Fontaine has a great many musical theater classics passed down from antiquity that are, from time to time, performed at the Opera Epiclese, with key roles being played by the most popular actors of the day.<br>Before such productions are put on, there is a phase during preparations that resembles nothing so much as a lucky draw, where the troupe will send Furina an invitation. Should the mood strike her, she will agree to appear, resulting in a stage shared by a god and humans.<br>Once Furina has agreed to participate, the performance date for that show becomes a Fontainian festival in its own right, so popular that the Opera Epiclese couldn't possibly meet the fervent demand even if they sold nothing but standing tickets and were filled to capacity.<br>And when the music sounds and a god takes the stage, the audience will see not their lovable deity, who does as she pleases, but the character in the script.<br>Whether majestic or valiant, conniving or covetous, Furina is a dab hand at playing them all, perfect down to the last gesture, as if she were born to act.<br>And it is because of her record of wondrous performances that she very much deserves to be called \"superstar\" by her people.<br>Even a famous reporter from The Steambird who had barely squeaked their way backstage was completely awestruck, such that it was a long while before they remembered the interview questions in their notebook.<br>\"Lady Furina, might I ask how you were able to attain such great mastery acting as an Archon, though no one has ever seen you practice?\"<br>Furina's reply was proud, albeit uncharacteristically simple. \"Why, because I am a god. Next question!\"",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "フリーナの時間は大半が事件や公演に費やされているが、これら二つがたとえ無くとも、彼女は色々な外交や政務の応対の場に姿を見せる。<br>もちろん彼女の仕事は通常、表に立って応対するのみに限られており、裏での実際の職務、応対場面での重要な発言に関してはすべて他の人が受け持っている。<br>これらの仕事を代わってくれる人に対し、フリーナは深く感謝している——なぜなら、他国の神は常に大小様々なことで悩みが尽きないと聞いており、現在の生活がとても得難いものであることを理解しているからだ。<br>また、彼女は神として模範を示すべきだと考え、手が空いているときにはパレ · メルモニアの実際の業務に加わろうとしたことがある。<br>…だが結果は、毎回必ず人間やメリュジーヌに遠回しに断られた。その理由は「今は神に任せられる重要な仕事がない」というものだった。<br>それを聞いて最初は嬉しがっていたが、回数を重ねるうちに彼女もパレ · メルモニアの仕事で退屈しのぎをするのは叶わないことだと気づいた。<br>また、フリーナには小動物と戯れるという、大半の人が知らない趣味があった。<br>フォンテーヌの透き通った広大な水域、美しい風景、可愛らしい精霊も数多くいる。いつも人間を相手にしていた彼女にとって、気分転換にちょうどよかった。<br>ただ、動物たちの習性はみな異なるため、フリーナの気ままな性格が動物たちの逆鱗に触れてしまうこともあった。たとえばボウシクラゲが噴き出す泡を顔面から浴びたり、狩猟刀エイに追いかけ回されたり…<br>ある意味、水中の世界は陸上よりも原始的で野蛮である。何と言ってもここの住人たちは相手が神だからといって気を使うことはないのだ。<br>しかし月日が経って、フリーナは最も親しく触れ合える動物を見つけた——それは砂浜に寝そべって日光浴をするプクプク獣である。<br>顔をつついてもお腹を撫でても、さらにはごろごろと転がしてみても何の反応も示さず、せいぜいこちらを向いて無言の抗議をするくらい。<br>「どうだい？こういうのが好きなのか？フフッ、僕もだ！」<br>——ちょっとしたミスコミュニケーションもあるが、今では仲良しである。",
+                "Title": "Character Story 2",
+                "Content": "Cases and performances take up a great deal of Furina's time, and even without these two things, she still shows up for all kinds of social activities and dinner parties related to government business and diplomacy.<br>Of course, social engagement is usually the limit of her remit, while the real behind-the-scenes work, and sometimes even certain important speeches made during these interactions, are handled by others.<br>Furina is quite thankful for these proxies, for she has heard that her life of leisure is a rare privilege in a world where most other gods have an endless parade of duties large and small to attend to.<br>She once considered that it might be right to set a... godly example, so to speak, and so she attempted to take part in the Palais Mermonia's day-to-day work when she had an excessive amount of free time on her hands...<br>However, her offers were respectfully yet consistently declined by both humans and Melusines, who insisted that \"there are no great duties at present that need to be handed over to our god.\"<br>Though these words did make her glad, of course, after a few attempts she quickly realized how impractical it would be to use the work of the Palais Mermonia to escape her boredom.<br>Furina actually has another hobby, known to very few, and that is playing with little animals.<br>Fontaine's waterscapes are vast and beautiful, as well as blessed with innumerable adorable creatures. For one who always finds herself interacting with humans like Furina, this serves as an excellent change of pace.<br>However, animal habits are inconsistent and unpredictable, and Furina's carefree attitude always seems to rub them the wrong way. As in the \"if she's not being blasted in the face by Hat Jellyfish, then she's being pursued to the ends of the ocean by Hunter's Rays\" kind of wrong way.<br>It can be argued that the underwater world is more primitive and wild than the surface world, considering how little respect the animals here give a god on account of her status alone.<br>Nonetheless, Furina did eventually discover the animal for her ministrations — the sunbathing, beach-loving, horizontal alignment-enjoying Blubberbeasts.<br>Cheek squeezes, belly rubs, and even flipping them over, then over again, gets at most a turn of the head and noiseless protest.<br>\"Hmm? You like it? Hehe, so do I!\"<br>A few mild miscommunications aside, they have since become the best of friends.",
                 "Tips": [
-                    "好感度Lv.3後に解放"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "キャラクターストーリー3",
-                "Content": "フリーナはよく、いつも思いつきばかりでルールを守らないという印象を他人に与えがちだが、公演の前後などの特殊な状況では厳格な基準を持っている。<br>例えば、道具の作りや配色、照明のオンオフのタイミング、音楽の開始タイミングやリズムなど、すべて彼女が納得いくまで調整する。<br>そのため、神との共演は容易いものではなく、かなりの心血を注ぐ必要があり、人々もこのフォンテーヌの「大スター」に仕えるのに苦労している。大物気取りをするのが好きだという噂まであるほどだった。<br>かつて著名な劇団がフリーナと共演する機会を得たが、彼女の要求を満たすことが難しかったため彼らは承諾したふりをしておき、実際の稽古や公演準備では当初の慣れた方法で対応しようとしていた。<br>劇団長はこれに対してあらかじめ勝算があり、フリーナの性格を考慮して既成事実を作って上手い話でもしておけば、彼女の要求水準を下げることができ、多くの厄介事を省けると考えていた。<br>だがその結果、劇団メンバーが公演用の道具を「エピクレシス歌劇場」まで苦労して運んでいるときに、ステージ上のフリーナがまったく別の劇団に設営作業を指揮しているのを目撃した。<br>「ああ、だってキミたちが僕の意見にちっとも耳を貸さないから、別の劇団と公演をやることにしたんだ。」<br>劇団長は少しあっけにとられた。彼の計画によれば、フリーナは設営が完了して初めて「問題点」に気づくことになっていたのだ。<br>しかし、すでに準備が完了している箇所から判断すると、彼女の指示に厳格に従った劇団の舞台効果は確かに優れていた。一般の観客には見分けがつかないが、プロの視点から見れば公演内容の優劣は細かい点において一目瞭然であった。<br>だが劇団長もここで引き下がるのを良しとせず、フリーナが契約の精神に欠けており、代替案があったのに事前に彼らに伝えなかったことを非難した。<br>当然フリーナは、この悪人が先に訴えることで流れを掴もうとする行為を容認できず、信じられないというような表情をして大きな声で言い返した。<br>「まさか、僕が簡単に騙される馬鹿だとでも思ったのかい？誰か、彼らをここからつまみ出してくれ！」",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "長い公演とは輪廻のようなもので、カーテンコールの日は遥か遠く、予言の危機が続いている限りこの神の物語も続いていく。<br>フォンテーヌの人々は長い間フリーナの正体を疑わなかったが、ほんの小さな亀裂から信頼は崩壊する。一度それが始まれば、取り返しがつかないことを彼女は知っていた。<br>暴かれることで負う代償は彼女にとって受け入れられないものである。長年積み重ねてきた努力が無駄になり、フォンテーヌという国も存在しなくなってしまう。<br>そこで彼女は喜ぶべき時は思い切り笑い、悲しむべき時は激しく泣き、自慢すべき時は神の地位をはっきり誇張しようと努力して、一瞬たりとも気を緩めなかった。<br>フリーナはこれが一種のパフォーマンスであり、危機が去るその時まで貫き通せば、仮面を脱ぎ捨てて感情を表現する自由を得られるのだと理解していた。<br>しかし彼女はだんだんと、自分が演じてきた神としての立ち振る舞いが、彼女自身を蝕み始めていることに気づいた。<br>フリーナの心の中に恐ろしい困惑が生じた。もし喜ぶべき時に笑わなかったら、どんな反応をすればいいのだろう？<br>もしかしたら、彼女はもともと笑うのがあまり好きではなく、ちょっとした挫折で自暴自棄になってしまう女の子なのかもしれない。しかし、そんな感情は次第に薄れていった。<br>舞台芸術家はいつも、ある人物を完璧に演じたいなら、まずはその人物になる方法を考えろと言う。<br>その観点からするとフリーナが演じる水神は非の打ち所がなく、彼女が歯を食いしばって切望の末に得た結果であった。<br>だが人々にとってステージはほんの一瞬の出来事に過ぎないため、公演が終わった後のことについては誰も触れたことがない。<br>フリーナはあまりにも長いこと演じすぎて、元に戻る道さえも砂埃の中に埋もれてはっきりと見えなくなってしまった。",
-                "Tips": [
-                    "好感度Lv.5後に解放",
-                    "シナリオ「罪人の円舞曲」をクリア"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "原罪の危機はついに終息し、フォンテーヌに新たな秩序が形成された。影響を受けた地域も徐々に復興が進み、人々には未来に対する前向きな期待が生まれた。<br>だが唯一、フリーナだけが新たな世界のどこにも含まれていない。彼女はすぐにパレ · メルモニアを去り、「エピクレシス歌劇場」に姿を現すこともなくなった。<br>彼女はただ一刻も早く辛い記憶から離れたかっただけであり、その後人々が彼女について論争を繰り広げることなど気にしたくもなかった——水神の物語はここで幕を閉じるべきなのだ。<br>しかし、責務を完全に果たした役者がどの方向に進むべきかなど、誰も答えを示すことはできず、「自由」はその時点でも漠然とした概念に過ぎなかった。<br>フリーナの荷物は新しく借りた部屋の隅に積まれたままで、片付ける気力も起きない。ただベッドに横たわり、がらんとした天井を見つめていた。<br>彼女の知る人々は、新たなルールの下ですぐに身の置き所を見つけた——力や責任、友情などから彼らの重要性は替えがきかないものであった。<br>しかし、そんな状況の中で「自由」を手に入れた人は、言い換えれば誰にも必要とされていないということではないだろうか？<br>そう思い至った頃、彼女の部屋に初めての訪問者であり思いがけない相手——決闘代理人のクロリンデがやってきた。<br>クロリンデはフリーナの今の居住環境に驚きつつ、すぐに彼女のために費用を負担してもっといい部屋を用意したいと申し出た。フリーナはあの手この手でようやく彼女の申し出を諦めさせたが、彼女も絶対に引き下がらないつもりのようで、仕方なく部屋と荷物を片付けることにした。<br>その後、クロリンデはここに来た理由を明かした。普段、彼女は他人と社交的な集まりに参加することはほとんどない。だが、その夜は珍しく何人かの旧友に会うことになっていた。その友人がたまたまフリーナと知り合いであり、しばらくフリーナに会っていなかったため誘いに来たのだという。<br>以前なら、フリーナは間違いなくそのような誘いを断っただろう。彼女が自分の正体を隠し通すには、誰とも親密に関わるべきではなかったからだ。<br>フリーナが少しびくびくしながら顔を上げると、クロリンデは少し微笑む。フリーナがかつてどう思っていたのか、とっくに理解していたかのように彼女の心の内をずばり言い当てた。<br>「どうでしょう、もう今は断る理由もなくなったのではありませんか？」<br>「僕は…そういうのは得意じゃないんだ。つまり…キミらを興ざめさせてしまうんじゃないか？」<br>その夜、フリーナは初めて友人と酒を酌み交わすとはどういう感じなのかを体験した。最初は少しぎこちなかったが、酒が二杯進むと彼女の正体が露わになった。クロリンデがすぐに彼女を止めていなかったら、フリーナはテーブルに飛び乗っていただろう。<br>——あまりおしゃべりが好きでないクロリンデにとって、化けの皮がはがれたフリーナにここまでの破壊力があるとは思いもしなかった。<br>その時のフリーナには、まだ今後の方向性など何も分からなかったかもしれない。だが少なくとも「自由」とは、もう孤独ではないということを知っている。",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「罪人の円舞曲」をクリア"
-                ]
-            },
-            {
-                "Title": "サロン · ソリティア",
-                "Content": "フリーナはかつて、フォンテーヌの図書館で人気のない本を読んだ。物語の主人公は、荘厳で華麗な邸宅で働く侍従。<br>天真爛漫な少女クラバレッタは新聞紙面に載っていた広告を見て、深い山奥にある邸宅での仕事に応募した。少し鈍い一面もあったが、彼女はそこのメイドとして雇われた。<br>邸宅の主人はめったに姿を見せず、口数の多い夫人と礼儀作法を重んじる勲功爵が代わって管理を行っており、少女はここでの日々を厳しい束縛もなく自由に過ごしていた。<br>ここで働く人々は長いこと街に下りていないらしく、メイドは彼らに最新の歌劇を歌って聴かせたり、最近流行のボードゲームの遊び方を教えたりして、すぐに親しくなって打ち解けた。<br>ただ、その邸宅にはある絶対のルールがあった——地下三階に続く重い木の扉の向こうは主人だけが知る秘密が封印されているため、誰も近づいてはならないというものだ。<br>メイドはその秘密を知りたいとも思ったが、ここでの素晴らしい生活のほうが大事だった。そうしてゆっくりと時は流れた。ある日のこと、勲功爵からもうすぐ主人が訪れると聞き、侍従たちは慌ただしく準備を始めた。<br>祭りのように賑やかなパーティーが行われ、楽しそうな笑い声が邸宅を包みこんだ翌日、主人が一向に現れないのでメイドが見にいくと、なんとそこには冷たくなった主人の死体があった。<br>警察隊は、容疑者が侍従たちの中にいると目星をつける。ひどく気を揉んだメイドは主人の死が邸宅の秘密と関係があると考え、ついに禁じられた扉を開くことを決心した。<br>ところが扉は邸宅のホールに面しており、中央階段の前に立っているのは彼女のよく見知った夫人。すると、夫人は奇異な質問を投げかけてきた。<br>「あなたが今日応募してきたクラバレッタかしら？」<br>フリーナに衝撃が走った。この場面が、彼女の記憶の中にある似たような経験と共鳴したかのようだった。<br>フリーナはメイドや侍従たちの幸せな日常生活が羨ましく、また彼女がその暮らしを守るために秘密に立ち向かった勇気に感心した。<br>その後、フリーナの夢の中に同じ邸宅が出てきた。自分はクラバレッタであった。息を切らしながら秘密の扉に駆け寄り、深呼吸してから扉を押す。<br>扉の向こうからは激しい海水が流れ込み、邸宅は一瞬のうちに水没して警察隊だけでなく夫人や勲功爵、そして自分自身も跡形もなく溶けてしまった。<br>フリーナはそこで目が覚め、周りを見回してから心を落ち着かせた。彼女は、この本の後のストーリーを思い出さずにはいられなかった——<br>クラバレッタが扉を開いたことで引き起こされたタイムループ、それにより主人の死の謎、そして邸宅の秘密を解き明かし、ここにいるすべての住人のために古の呪いを解いたのだ。<br>「ありがとう、クラバレッタ。」<br>——彼女は、この物語に良い結末をもたらした勇猛果敢な少女に心から感謝した。<br>そして、物語の中で生き生きと描かれたいくつかの人物のイメージは、最終的に可愛らしい姿で想像されて誕生し、フリーナのそばに寄り添っている。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "？？？",
-                "Content": "",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「水の娘」をクリア"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "「人として生きるというのは、秘密を隠し、苦痛を味わい、孤独とともに歩むこと。それでも君は、それを望むの？」<br>偶然の巡り合わせによって、頓挫していたミュージカル「水の娘」がついにエピクレシス歌劇場で披露される機会を得て、公演は大成功を収めた。<br>フリーナが代わって演じたヒロインのコリオは、人間が生きるために必要な淡水を取り戻すために自らを犠牲にすることを決め、その意志によって水を元の流れに導き戻した。<br>台本の筋書きによれば、彼女は消失する直前に空から降ってくる神の目を手に入れるはずだったが、それに手を伸ばさず神の目の意に任せて孤独に海底に落ちていく。<br>しかし公演の本番中、なんとフリーナに本物の神の目が出現した。<br>神の目とは人間たちの最も強い願いに応える形で現れるものだが、この神の目は彼女の過去に対する称賛のようなものであった。<br>フリーナは神の目を手にした。そこから発せられる輝きはまるで、今回の公演によって再び満たされた自分の心のようであった。<br>演劇という行為は彼女に多くの苦痛をもたらし、もう再び舞台に上がりたくないとさえ思わせたが、このステージの輝きと素晴らしさを最も理解しているのは間違いなく彼女であり、舞台上で夢を追う人々を導いて応援できるのも自分だと思った。<br>これから自分は何をすべきか…ずっと悩んできたこの問題に決着がついた彼女は、明確な答えを見つけ出した。<br>——観客の視点からこの世界を見つめ直し、最高の演劇を作り出すことである。<br>彼女の視線は歌劇だけに留まらず、演劇と関係のあることならすべて興味を持って裏方としてそこに加わった。<br>中でも注目に値するのは、「水の娘」の公演が終わったあと、神の目を手にしたフリーナはとても落ち着いており、美辞をよく口にしていたこと。劇団を去ってからすぐに、彼女はかつて逆鱗に触れてしまった「地方伝説」を探し出し、雪辱を果たそうと目論んだ。だがその結果、かなりの苦労をすることになった。<br>失敗に終わっても諦めず、夜自分の部屋で神の目を研究していると、今度は建物全体を水浸しにしてしまうという問題を起こした。<br>サロンメンバーと一緒に何とか被害に遭った建物を片付けたとき、彼女は物件の管理人から最後通牒を受け取った——<br>「たとえそれが勲功爵や夫人であっても、当物件ではペットの飼育を固く禁じます。」",
-                "Tips": [
-                    "好感度Lv.6後に解放",
-                    "シナリオ「水の娘」をクリア"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "何をボーっと突っ立っているんだい？嬉しさのあまり、言葉も出なくなったのかな？そう、この僕こそが、フォンテーヌで知らぬ者はいない大スター、フリーナだ。スケジュールがびっしり埋まっている僕に会えるなんて、キミは本当に運がいいよ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · お茶会",
-                "Content": "お茶会は淑女の必修科目さ。お茶会における礼儀作法を学びたいなら、僕が教えてあげよう。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 面白いこと",
-                "Content": "はぁ、つまんないの。何か面白いことはないかい？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 人気",
-                "Content": "あ～あ、人気すぎるのも悩ましいものだね。まっ、こんなに好かれているんだから、仕方ないか。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日…",
-                "Content": "なんて雨だ！ま、待った…これで水が溢れたり…しないだろうね？",
-                "Tips": []
-            },
-            {
-                "Title": "雪の日…",
-                "Content": "へえ、ここは撮影にぴったりの場所だね。",
-                "Tips": []
-            },
-            {
-                "Title": "晴れの日…",
-                "Content": "この焼けつくような日差しの熱さ…普段使っている照明くらい熱いよ。まったく、太陽が一つだけで本当によかった。",
-                "Tips": []
-            },
-            {
-                "Title": "暴風の日…",
-                "Content": "「耳を澄ましてごらん。風から不穏な囁きが聞こえる。それは、忘れ去られた海獣が悪夢を見ているときの寝言さ」——どうして悪夢だと分かるのかって？…だって、恐怖は外に伝わるものじゃないか？",
-                "Tips": []
-            },
-            {
-                "Title": "砂漠にいる時…",
-                "Content": "なんとも荒れ果てた大地だ。この僕が、水の恵みを与えてやろう！",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "おはよう…ふわぁあ～…こんなに早く起きる必要あるのかい？もう少し寝てても…いいと思うけど…",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "やあ！僕のケーキはどこだい？えっ、朝に食べたばっかりだって…？もぉ——僕からすると、それってずいぶん経ってるんだけど？",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "こんばんは…はぁ、最近クラバレッタさんが、ダイエットをするから付き合ってほしいって言うんだ。ふんっ、僕は先月よりもウエストが一回り以上細くなってるし、体型のコントロールだってもう十分気を配ってるのに——ほら見て、キミも分かるでしょ？",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "ふわぁ…僕も眠たくなってきたから、また明日。時間通りに起こしておくれよ…",
-                "Tips": []
-            },
-            {
-                "Title": "フリーナ自身について · 応援団",
-                "Content": "お茶会に参加した子たちのことが知りたい？あの子たちは僕の忠実な従者さ。コホンッ、特別に紹介してあげよう！まずはクラバレッタさん。時々僕の服を間違えて切っちゃうのが玉に瑕だけど、一番かわいいメイドだ。そして次はシュヴァルマラン婦人。頼りになるマネージャーで、僕の生活面を隅々までサポートしてくれている。最後に説教の好きなジェントルマン · アッシャー。礼儀作法に関するすべてを担当している。フフッ、僕のお茶会に参加することを許したとはいえ、彼らに認められるにはキミもまだまだ努力が必要だよ！",
-                "Tips": []
-            },
-            {
-                "Title": "フリーナ自身について · 歌唱",
-                "Content": "歌唱力にはかなり自信があるけど、僕が歌うに相応しい歌詞はそう多くない。劇団の創作者たちにはもっと頑張ってほしいね。あまり、僕を待たせないでおくれよ。",
+                "Title": "Character Story 3",
+                "Content": "Although Furina does tend to give people the impression of one prone to wandering thoughts and only tangential concern for the rules, she does have strict standards — in certain circumstances, anyway, especially before or after performances.<br>Everything must be to her satisfaction, be it the make or color of the props, the timing of the brightening and dimming of the lighting, or the pace and rhythm of the music.<br>As such, sharing the stage with a god is not some shortcut to glory, but one paved with blood, sweat, and tears, to the point where even the stories of a hard-to-please superstar prima donna fond of shows and with theatrical swagger to spare has reached even the lowliest street stalls.<br>Indeed, there was once a famous troupe that won the chance to perform with her, and pretended to agree to her exacting demands, only to default to methods they were more accustomed to during real rehearsals and performance prep.<br>The troupe director was confident in this method, believing that given Furina's personality, she would be most willing to back down on said demands if she were appropriately flattered and saw that everything was already complete and thus too late to change — a most excellent way to save effort and trouble.<br>But when the director began moving their props to the Opera Epiclese, he found Furina there, directing another troupe as they set up the stage rigging.<br>\"Why, hello. You didn't seem interested in my opinions, so I arranged to perform with a different troupe.\"<br>The director was stunned. He had planned for Furina to discover the \"flaws\" in her view only after setup was complete.<br>But he could already tell that the stage sections that had been constructed precisely in accordance with her directions were significantly superior. Ordinary audience members couldn't necessarily tell, of course, but to professionals, the difference was always in the details, and these were obvious at a glance.<br>Still, this director was unwilling to simply turn back, criticizing Furina for not adhering to the spirit of contractual obligation by not informing them beforehand of her contingency arrangements.<br>Furina would not let this villain cast the first stone, instead scrunching her face into an expression of disbelief.<br>\"You don't really think I'm that much of a gullible fool, do you? Guards! Send them on their way.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "関係について…",
-                "Content": "コホンッ、僕たちの仲なんだ。あまりかしこまる必要はないよ。もっと肩の力を抜くといい。なんだいその顔は？まさか、端から「敬意」なんてなかったと言うわけじゃないだろうね？",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Round and round the interminable performance went, the day of the curtain call ever beyond reach, but so long as the prophecy loomed, the tale of this god must go on.<br>Though Fontainians found no real reason to doubt Furina over the years, she knew that the collapse of trust could begin with a single crack. No matter how small, once it appeared, it would be irreversible.<br>And the consequences of being exposed would be to reduce all her long years of work to dust, to allow Fontaine to fall — that was unconscionable!<br>So she did her best to laugh loudly when she should be glad, and weep bitterly when she should grieve, and display the divine bearing of an Archon when it was time to show off, all without fail, all without rest.<br>She knew that this was a performance. If she could endure until the danger had passed, she could finally take off her mask and regain the freedom to express her feelings.<br>Yet, she slowly began to realize that the godly role she was playing was eating into her.<br>A horrifying doubt began to creep up on her — how should she react when glad, if not to laugh loudly?<br>Perhaps she was once a girl who did not much enjoy laughter. Perhaps she had once been the sort to give up on herself at the first sign of difficulty, but such emotions had already slipped away, bit by bit.<br>Those in the performance arts often say that one must become a character to play them.<br>From that perspective, Furina's performance as the Hydro Archon has been flawless. Her painstaking perseverance produced the perfect product.<br>But no one has ever spoken of what might transpire once the last light had dimmed, for to them, the stage is fleeting.<br>For one such as Furina, who has acted for far too long, even the path back offstage has faded into dust, buried by the sands of time.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5",
+                    "Complete \"Masquerade of the Guilty\""
+                ]
             },
             {
-                "Title": "同行について…",
-                "Content": "「僕」の物語は幕を閉じた。これから上演されるのは「僕たち」の物語だ…ということは、ギャラも二倍になるってことかな？やったぁ！",
+                "Title": "Character Story 5",
+                "Content": "The crisis of original sin was resolved, and Fontaine came under a new order. The affected areas were gradually rebuilt, and the people held high hopes for the future.<br>Furina was the only one with no place in this new world. She was quick to pack her bags and leave the Palais Mermonia, nor did she return to the Opera Epiclese.<br>She simply wanted to leave the memories that brought her so much pain as far behind as possible, and she was uninterested in the debates surrounding her — the Hydro Archon's tale was over, as it should be.<br>But where should an actress who had finished her part and fulfilled her duty go? None could say, and the concept of \"freedom\" rang hollow.<br>Furina's luggage remained piled up in her new rental apartment, and she lacked all will even to tidy up or get moved in. All she could do was lie in bed and stare at the bare ceiling.<br>Those she knew had very quickly found their place in the new order. Whether due to their strength, duties, or friendships, their importance made them irreplaceable.<br>In circumstances such as these, didn't \"free\" simply mean being someone who no one needed?<br>Just as she had reached this conclusion, her new residence received its first guest — Clorinde the Champion Duelist.<br>The duelist was shocked at Furina's living conditions, quickly expressing her willingness to pay for better accommodations, a notion Furina expended no small amount of effort disabusing her of. Despite this, she was dragged, however reluctantly, into at least properly unpacking and tidying up the room.<br>Clorinde then explained that she was here to invite Furina to a gathering. The duelist rarely took part in social events, but this gathering was one of old friends, who, as it happened, also knew Furina, and whom Clorinde had not seen in a while, anyway, so she thought she'd extend an invitation.<br>In days past, Furina would certainly have refused, for the greater the intimacy of her association with others, the more difficult it would be to conceal her true identity.<br>The duelist smiled as Furina guiltily lifted her eyes, having seemingly already guessed the latter's feelings as well as her old reasons for snubbing such events.<br>\"I don't suppose you have any reason to refuse now, do you?\"<br>\"Well... I'm not very good at this sort of thing, so, um... Don't you think I'd, you know, be a bit of a wet blanket?\"<br>That night, Furina finally got to experience what it was like to revel and drink with friends. In truth, she was cautious at first but was restored to her normal self within two cups — indeed, so much so that at one point Clorinde had to restrain her from leaping onto the table.<br>For someone as reticent as the duelist, the real Furina's explosiveness was quite the surprise.<br>As for Furina, she still knew not where to go, but if nothing else, she now knew that \"freedom\" did not mean solitude.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"Masquerade of the Guilty\""
+                ]
+            },
+            {
+                "Title": "Salon Solitaire",
+                "Content": "Furina once found a relatively unknown book in a library of Fontaine, and the story's main character was a servant working in an opulent mansion.<br>The idealistic young Mademoiselle Crabaletta, following a newspaper advertisement, came to a remote manor in the mountains to apply for employment, and despite her clumsiness, became a maid there all the same.<br>The Master of said mansion did not appear often, and though his loquacious surintendante and etiquette-minded gentilhomme managed it in his absence, she led a carefree life there.<br>None of the manor's attendants had been to the city in quite a long while, and so the maid taught them to sing the latest songs, play the latest tabletop games, and thus the servants grew closer and enjoyed one another's company.<br>There was but one ironclad rule, which was that none should approach the heavy wooden door that led three floors underground, behind which was locked a secret that only the Master of the mansion was privy to.<br>Though the maid was curious, she treasured her vibrant life there too much to pry. Time passed quietly, and one day, they were told by the gentilhomme that the Master was about to visit, and so the servants hurriedly began to prepare.<br>The banquet was akin to a festival, and laughter and cheer filled every corner of the mansion — at least, until the Master was late the second day, and upon investigating, the maid was to discover his already-cold corpse.<br>The Gardes narrowed the suspects down to the servants, but the maid, convinced that the Master's death had something to do with the mansion's secret, at last decided to open that forbidden gate.<br>To her surprise, what awaited her on the other side was the mansion's main hall, upon the central stairs of which stood the all-too-familiar surintendante of the house. The words she spoke, too, were bizarrely known to the maid.<br>\"Ah, you must be our newest applicant. Crabaletta, I believe?\"<br>Furina was quite dumbfounded when she read that, for the story here recalled similar events in her memories.<br>She admired the happy lives of the maid and the other servants, and the maid's courage in facing down the ancient secret to defend that life.<br>Later, Furina dreamt of that same mansion. In her dream, she was Crabaletta, huffing and puffing as she ran to that door of secrets, and, with one deep breath, pushed it open.<br>Behind it was a torrent of seawater that drowned the mansion in an instant, dissolving all in its wake — the Gardes, the surintendante of the house, the gentilhomme, and even herself.<br>Furina woke with a start, looking around her to gather her wits, and the rest of the story sprang to her mind, unbidden...<br>Crabaletta made use of the time loop triggered by opening the door to solve the mystery of the Master's death and discover the mansion's secret, freeing all its inhabitants from an ancient curse.<br>\"Thank you, Crabaletta.\"<br>She thanked the brave, stalwart girl for giving that tale a happy ending.<br>And as for several vivid figures from the story, they would eventually be given lovely forms, that they might be by Furina's side.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "???",
+                "Content": "",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Little Oceanid\""
                 ]
             },
             {
-                "Title": "「神の目」について…",
-                "Content": "あのいにしえの予言が終わりを迎え、すべてが幕を閉じた後、僕はひどく落ち込んだよ。舞台に立つ者は観客からもてはやされ、数多の視線と期待を寄せられる。けれど、彼らが期待していたのは僕じゃない…僕が演じていたあの「神」だってことを、誰よりも僕は知っていた…あの日々の中で、僕が本当に得たのは孤独だけだったよ。だからこそ、一度は演技に関するすべてに嫌気が差したし、部屋に閉じ込もりもした。でも、観客の前に再び姿を見せ、舞台にまた上がったとき、胸の不安がいつの間にか消えていたことに初めて気付いたんだ。今の僕は、彼らの眼差しを素直に受け止めることができる。これも…僕がやっと自分を「演じる」ことができるようになったからかもね。",
+                "Title": "Vision",
+                "Content": "\"If you become human, you can reveal your secret to no-one. You will face suffering and loneliness... Is this still what you want?\"<br>By a twist of fate, the musical \"The Little Oceanid\" which nearly died before it could live, got the chance to be performed, and proved a resounding success at the Opera Epiclese.<br>Furina, standing in for the real actress, played the heroine Clio, who sacrificed herself to guide the freshwater upon which human survival depended back to them.<br>According to the script, she was not to take up the Vision that would appear before her as she disappeared, but instead allow it to fall into the ocean depths alone.<br>But during the actual performance, a real Vision appeared, and it belonged to Furina.<br>Visions are usually objects that appear in response to humankind's most fervent wishes, but this one, in particular, seemed more like a reward for her past deeds.<br>As Furina grasped it, its reflected radiance seemed to contain her heart, filled once again by this performance.<br>Performing had, in the past, brought her much pain, to the point where she had turned her back on the stage, but she indubitably understood the glory and brilliance of the stage best of all, and could give those who chase their dreams on the stage her matchless guidance and support.<br>As to the question of what to do next, which had plagued her for so long, she now had a clear answer:<br>To see this world from the perspective of the audience, and create the greatest performances without stepping onstage.<br>No longer would her attention be focused only on musicals — as long as it's related to performance, Furina is interested in taking part from behind the curtain.<br>Also, it is worth mentioning that though she seemed quite calm upon receiving that Vision, so much so that she even managed a few fine words, upon leaving the theater troupe, Furina immediately set off afterward to avenge herself on the \"Local Legend\" she had once angered by accident... which ended quite poorly for her.<br>She returned home, dejected but not defeated. She spent all night studying her Vision, which ended up causing the entire building to flood.<br>And once she had finally cleaned things up together with the Salon Members, she received a final missive from the apartment manager.<br>\"No pets allowed in these apartments — not even if they are a Gentilhomme or Surintendante.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"The Little Oceanid\""
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Why are you just standing there with your mouth gaping? Ah, you must be stunned and at a loss for words... Understandable, it is I after all... Fontaine's most beloved star, Furina. I'm on a very tight schedule, so you're lucky to even get an appointment with me.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Tea Party",
+                "Content": "Tea parties are a must for the well-mannered. If you'd like to learn the proper etiquette, I'd be happy to teach you.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Fun",
+                "Content": "Boring... Isn't there anything else more interesting to do?",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Popularity",
+                "Content": "*sigh* Being too popular can be such a hassle. Who knew the people would adore me so much?",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "It's pouring out here! Wait, the water levels aren't rising, are they?",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "Wow, this would be the perfect location for shooting a film.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "The sun feels almost as hot as those studio lights I'm in front of all the time... Good thing there can only be one sun.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "\"Listen, there is a disturbing growling in the wind. That's the sound of a long-forgotten sea monster having a nightmare.\" Huh? Why is it having a nightmare? Uh... I dunno, because fear has to manifest itself somehow?",
+                "Tips": []
+            },
+            {
+                "Title": "In the Desert",
+                "Content": "What a wild and desolate sight... Allow me to grant you the blessing of water!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning... Must I really get up this early? Just let me sleep a little longer...",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Good afternoon! Where's my cake? What? I just had cake for breakfast? Well, I think it's been long enough!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Good evening. *sigh* Mademoiselle Crabaletta has been muttering about getting in shape lately and even said that she wanted to drag me along with her. Hmph, I'm already eating much healthier than last month. I work very hard to maintain my figure. Hey, you can tell, can't you!?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Whew, I'm getting sleepy myself. See you tomorrow. Remember to wake me up on time...",
+                "Tips": []
+            },
+            {
+                "Title": "About Furina: Besties",
+                "Content": "Hmm? Who are these people at the tea party? Why, they are my loyal followers of course! *sigh* Alright, I suppose I'll introduce them to you. This is Mademoiselle Crabaletta, my most adorable maid... although she accidentally cuts my outfits from time to time... This is Surintendante Chevalmarin, my reliable housekeeper who keeps my busy life in order. And finally, the one keeping everybody in line is Gentilhomme Usher, my loyal conferencier. Hehe, I may have allowed you to participate in my tea party, but you'll still need to work hard to gain their approval!",
+                "Tips": []
+            },
+            {
+                "Title": "About Furina: Singing",
+                "Content": "I'm very confident in my singing skills, but there aren't many pieces of music that are worthy of my vocal prowess. I hope the creatives in the theater troupe get their act together and don't keep me waiting in vain...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Us: Relationships",
+                "Content": "*sigh* Given that we know each other, you may relax a little and needn't act so respectfully in my presence. Wait, what's that expression on your face? Don't tell me that you've never respected me from the very beginning!?",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Our Story Together",
+                "Content": "My story has already come to an end, and so the next act shall be about OUR story... In which case, we should probably start charging double for public appearances... Oh, I'm so happy!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6",
+                    "Complete \"The Little Oceanid\""
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Once the ancient prophecy came to an end and everything was over, I fell into low spirits for a very long time. People who stand on the stage basking in the adulation of their audience must also bear the pressures of being in the public eye and living up to everyone's expectations. But I knew very well my person wouldn't be enough, and that putting on the act of a god would be able the only way to satisfy their adoration... And at the end of the day, all I ever experienced was loneliness. So there came a point when I loathed the very thought of acting and locked myself in my room. It wasn't until the moment I stood on stage and faced the audience again that I realized the anxiety in my heart had dissipated. The reason I can now stand before the crowd's watchful gaze is perhaps because... I have finally started to act as myself.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Little Oceanid\""
                 ]
             },
             {
-                "Title": "シェアしたいこと · 歌劇",
-                "Content": "フォンテーヌの歌劇は数回にわたって革新を経てきたんだけど、そのたびに反対の声が多く上がった。歌劇場に集まって騒ぎを起こす人も大勢いてね、耳が痛いのなんの。だから、彼らを脅してやったのさ——「こんなくだらないことのために争うのは禁止だ」ってね。それに合わせるようにヌヴィレットが杖で地面を叩いたら、一瞬で歌劇場は静まり返ったよ。僕って、つい威厳に満ちた一面を見せちゃうところがあるんだよね。皆、理解してくれてるといいんだけど。",
+                "Title": "Something to Share: Opera",
+                "Content": "Fontaine's opera house has seen several reforms, and with each reform, opposition was to be expected. As I remember, crowds would often gather in the opera house making a ruckus... That one time, it became so loud my ears were ringing. I frightened them by stating, \"I forbid anyone from discussing such pointless matters!\", I clearly remember Neuvillette tapping his cane on the ground at that precise moment while the whole place immediately fell silent. Sometimes I can't help but inadvertently show my intimidating side... I hope my people understands.",
                 "Tips": []
             },
             {
-                "Title": "興味のあること · ルエトワール",
-                "Content": "僕はルエトワールが大好きなんだ。この生物は誰も見ていない場所でも光を放ってる。僕に言わせれば、ルエトワールこそ一番の「スター」さ。はぁ、ルエトワールが主役の劇があったらいいのになぁ。そしたら僕も、群れから離れたかわいいヒトデを心から演じられるのに。",
+                "Title": "Interesting Things: Lumitoile",
+                "Content": "I really like the Lumitoile. Those creatures can glow and shine even in places where no one sees them... That's what I call a true \"star.\" Ah, if only there were an opera about the Lumitoile, then I could literally play the role of a lovely rogue starfish on stage.",
                 "Tips": []
             },
             {
-                "Title": "リネとリネットについて…",
-                "Content": "リネとリネットのことはもちろん知っているよ。前々から彼らの公演にはよく行っていたからね。確かに二人の人気は目を見張るものがあるけど、それでも僕とは比べものにならない。だって、すべての席を埋め尽くせる公演は僕が舞台に立ったときだけだからね。もちろん、立ち見席も売り切れになるほどさ。まあ今は…その…も、もう引退したんだから、人気が落ちるのは当然のことだろ！",
+                "Title": "About Lyney and Lynette",
+                "Content": "Of course I know Lyney and Lynette. I used to frequently attend their magic shows. Though they're very popular, they're still much less popular than me. Only my performances would draw a completely sold-out crowd... even standing tickets would be out. But now... Uh... I've already decided to hang up my acting career, so it's perfectly normal for my popularity to decline!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "ヌヴィレットについて…",
-                "Content": "ヌヴィレットがこの数百年、フォンテーヌのために貢献してきたことはとても感謝しているよ。僕が民を欺いてきた罪を追及する気もないようだしね。それに、今の僕はもう彼と仕事のやり取りをしなくていいから、ずいぶん長いことパレ · メルモニアには行っていない。これは双方にとっていいことなんじゃないかな？",
+                "Title": "About Neuvillette",
+                "Content": "I'm very grateful to Neuvillette for all the hard work he's done for Fontaine in the past few centuries. It seems he doesn't intend to investigate my crimes of deceiving the people. Anyway, we're no longer working in tandem, and it's been a long time since I've been to the Palais Mermonia. I imagine that this is good for both of us, right?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "ナヴィアについて · スイーツ",
-                "Content": "ナヴィアが焼いたマカロンを食べたことはあるかい？彼女のスイーツに対する造詣は、僕にも劣らないものだと認めざるを得ないね。食感と甘さもさることながら、あのマカロンに描かれた模様…なんっっってかわいいんだ！まるで芸術作品だよ！一体どうやったのかな。まさか、本当に才能だけで？くぅ～、この僕が敗北感を味わうなんて…今度、絶対に聞き出さないと！",
+                "Title": "About Navia: Desserts",
+                "Content": "Have you tried Navia's macarons? I have to admit that her skills in dessert-making are comparable to mine. The design she paints on the macarons is so cute, don't you think? Not to mention the texture and sweetness... They truly are a work of art! How does she do it? Does it really all boil down to talent? Ugh, I can't believe I'm feeling a little jealous... I'll have to ask her for some tips next time!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "ナヴィアについて · 心",
-                "Content": "彼女はとても強いよ。ああいった人は、何が起ころうとも立ち直り、何ともないフリをする。そうすることで、周りの人は余計なプレッシャーを背負わずに済むんだ。かつてカーレスとクロリンデの決闘を見届けた僕には分かる。ナヴィアは…そういうところが、どんどん父親に似てきているよ。",
+                "Title": "About Navia: Inner Thoughts",
+                "Content": "She's a very strong person. Strong people will always manage to keep themselves together no matter what happens, acting like everything is fine. Doing so prevents other people around them from needlessly bearing additional pressure. I saw the duel between Callas and Clorinde... and I can say that in this respect, Navia is becoming more and more like her father.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "「召使」について…",
-                "Content": "「召使」？だ、誰のことだい？も、もう忘れちゃったなぁ。そんな恐ろしいやつを頭の中に残したままにしてたら、悪夢を見ちゃうだろ？",
+                "Title": "About The Knave",
+                "Content": "The Knave? Wh—Who's that? Oh... Uh, I'd already forgotten about her... Keeping such a terrible figure like her in your mind will only give you nightmares.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening\""
                 ]
             },
             {
-                "Title": "シャルロットについて…",
-                "Content": "最近、シャルロットが忙しくしている姿をよく見かけるよ。僕に独占インタビューしたいようだけど、いくら断っても諦めてくれなくてね。だから、ちょっとうんざりしてたんだ。ただ、彼女は揺るぎない目でこう言ってきたよ——「人々に本当のあなたをもっと知ってもらいたい。きっとみんなも、あなたの苦しんだ心のうちを理解してくれるはずですから」ってね。正直、その好意にどう応えたらいいのか僕には分からない。もしかしたら、彼女の言うことはもっともなのかもしれないけど…まだ心の準備ができていないんだ…",
+                "Title": "About Charlotte",
+                "Content": "I've often seen Charlotte busily running back and forth lately. She still seems to be hoping to arrange an exclusive interview with me. No matter how many times I refuse, she still hasn't given up. To be honest, her persistence made me angry at first... but then she told me with a resolute look in her eyes that she wanted to let people understand the real Furina, and that she believed people would understand my troubles. I don't know how to respond to her kind intentions... I suppose she might be right, but I'm just not ready yet...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "リオセスリについて…",
-                "Content": "彼とはあまり交流がないけど、ヌヴィレットが信頼できると言っていたから、たぶんいい人なんだろう！そうだ、この前、彼からお茶が届いたんだ。悪くない味だったよ。",
+                "Title": "About Wriothesley",
+                "Content": "I haven't communicated with him much, but Neuvillette claims he's trustworthy, so I suppose he must be a good person. Oh, come to think of it, I've received some tea from Wriothesley before and it was exquisite!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "クロリンデについて…",
-                "Content": "僕の印象だと、クロリンデはあまり話すのが好きじゃない。でも彼女は何度も僕のそばに立ち、危険から守ってくれた。だから、彼女のことはとても信頼しているよ。うん…ちょっとだけさびしい気持ちもあるけど、今はもう会う理由が…あっ、そうだ！今度、お茶会に招待すればいいんじゃないか！",
+                "Title": "About Clorinde",
+                "Content": "As I remember, Clorinde isn't very talkative, but she has stood by me and protected me on several occasions, so I trust her very much. Hmm... I do miss her ever so slightly, but I don't have any real reason to see her now. Oh, right! I should invite her to my next tea party!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "フリーナを知る · 1",
-                "Content": "僕について興味があるって？ふーん、まあそれも仕方ないね。なんたって僕は、かつてフォンテーヌで一番人気の大スターだったし！毎日数え切れないほどのパパラッチが、僕のプライベートを探ろうと躍起になっていたよ。まっ、その辺に関しては慣れていたから、あしらうのなんてお手の物だったけど。もちろん、その経験をキミに活かすつもりはない。キミならそうだね…美味しいデザートと交換に、僕の秘密を教えてあげてもいいよ。",
+                "Title": "More About Furina: I",
+                "Content": "You're interested in hearing about me? *sigh* I suppose there's no helping that... After all, I was once the biggest celebrity of all Fontaine! Every day, countless journalists would come flocking around me, trying to get the inside scoop on my personal life, so I have loads of experience rejecting them. Of course, I don't intend to use this experience on you. With the right delicacies, I might be willing to exchange some of my secrets.",
                 "Tips": []
             },
             {
-                "Title": "フリーナを知る · 2",
-                "Content": "最近、「サーフィン」っていうスポーツを勧められて、試しにやってみたんだ。荒波の中でバランスを保つのは簡単じゃなかったけど、すぐにコツを掴めてね。もしかしたら、そういう才能があったりするのかな？とにかく、一面に広がる海の上で、風と波を間近に感じられるのは悪くなかったよ。キミも試してみるといい。",
+                "Title": "More About Furina: II",
+                "Content": "Someone recently recommended me to try surfing, so I went and gave it a shot. Keeping balance on the rolling waves was a little tricky at first, but I managed to get the hang of it pretty quickly. Maybe I'm just a natural surfer... Anyway, feeling the wind and waves up close and riding along the horizon was rather amazing. You should give it a try!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "フリーナを知る · 3",
-                "Content": "時間があったら、旅で見聞きしてきたことをもっと教えてくれないかい？僕はキミの話すキテレツなストーリーが結構好きなんだ。まあ、実を言うと…色んな物事に興味を持ちやすい反面、飽き性なんだけどね。う～ん、「情熱」っていうのは、簡単に生まれたものほど失いやすいのかも。でもキミといるときは、楽しい気持ちがずっと続くような感じがするんだ。とても不思議だと思わないかい？",
+                "Title": "More About Furina: III",
+                "Content": "If you have time, could you tell me more about your journey? I would love to hear all your fantastic stories. How should I put it... I easily feel interested in all kinds of things, but it isn't long before I feel bored again. Perhaps the more easily enthusiasm sparks, the more quickly it fades. But, when I'm with you, I seem to constantly feel happy... Such an amazing feeling!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "フリーナを知る · 4",
-                "Content": "これまでの僕は、少し自分を蔑ろにしてたんじゃないかって、近頃そう考えるようになったんだ。神としての威厳を保つために、生活を楽しむなんてことまったくしてこなかったからね。だから先日ショッピングに出かけて、見たこともないものをたくさん買ってみたんだ。七色に光るティーバッグ、全自動伸縮式のナイフとフォーク、それからタツノコ専用の鞍とかね…まあ結局、どれもほとんど使い道がなくって、劇団の小道具用に預けちゃったけど。変だなぁ、モラを払うまではどれも役に立つ気がしてたのに…",
+                "Title": "More About Furina: IV",
+                "Content": "Recently, I've been wondering if I've been a little too hard on myself in the past. In my efforts to maintain the reserved manner of a deity, I never got the chance to enjoy my life, which is why I've become obsessed with shopping lately. I've bought many new precious things... like dazzling rainbow-colored tea bags, fully-automated extendable cutlery, and a saddle specially made for riding Seahorses... But in the end, I realized that most of the stuff I bought was useless, so I sent them all to the troupe to be used as props in performances. Strange... before I bought those things, I was certain they would all be of good use to me...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"The Little Oceanid\""
                 ]
             },
             {
-                "Title": "フリーナを知る · 5",
-                "Content": "人々は往々にして、過去を語り、失われた美を惜しむ。そして未来を語っては、不明瞭な明日のためにすべてを犠牲にしてもいいと思っているんだ。僕はそれに賛同できないけど、とても羨ましく感じるよ。だって僕は、過去も未来もない世界で生きていたんだから。恐怖を振り払うために、より強く、より神に近い自分を作り上げ、それを演じた。何百年という時が過ぎて、僕が演じてきた「姿」も、やがて本当の僕と混ざり合ったんだ。今となっては、僕にもその見分けがつかない…いや、もう見分ける必要がないのかもしれない。かつて歩んできた道が今の僕を紡いだのなら、あの完璧とは言えなかった演劇も、僕の一番大切な一部なんだろう。",
+                "Title": "More About Furina: V",
+                "Content": "People love talking about the past and often regret the beautiful things that have now faded into history. They also love to talk about the future, as if they're willing to sacrifice everything for an uncertain tomorrow. I don't agree with their way of thinking, yet I also feel very envious... I once lived in a world without a past or a future. To cope with that anxiety, I tried to create and act out a stronger, more god-like version of myself. Over the centuries, the stronger role I tried to play gradually merged with my real self. Even I can't separate the two now... but perhaps there's no need to distinguish them. Experiences of the past have formed who I am now, and that flawed performance has also become the most important part of me.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "フリーナの趣味…",
-                "Content": "『女王の栄冠』だけど、まだ続編は出ないのかい？残念…こういう正義が悪を成敗する王道作品は、いくら見ても飽きないよ。",
+                "Title": "Furina's Hobbies",
+                "Content": "The Queen's Crown still doesn't have a sequel yet? Pity, a classic like that where justice overcomes evil never gets old.",
                 "Tips": []
             },
             {
-                "Title": "フリーナの悩み…",
-                "Content": "今晩のパスタは、どのソースにしようか…",
+                "Title": "Furina's Troubles",
+                "Content": "Hmm, what sauce should I pick for my macaroni tonight?",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "精巧に作られたデザートを前に嫌な顔をする人なんていないさ。でも、僕に「好き」って言わせるには、もっと努力しないとダメだね。いいかい、スイーツは歌劇と同じで、「配役」から「舞台セット」まで、細かく考える必要があるんだ。そうして初めて、最後の「公演」で輝くことができるのさ！",
+                "Title": "Favorite Food",
+                "Content": "No one complains about exquisite confectioneries, but it'll take a lot of effort to make some that I like. Listen carefully, desserts are like operas... Everything from choosing the characters to imagining the setting requires a lot of effort in order to make the final performance a hit!",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "ずばり言わせてもらうけど、僕は「創作料理」のほとんどが好きじゃない。今までヘンテコな料理をたくさん食べてきたけど、得られたのはトラウマだけだったよ。",
+                "Title": "Least Favorite Food",
+                "Content": "Simply put, I detest most of those \"creative\" dishes. I have tasted many wonderful dishes throughout the years which did nothing but leave me with some moments that I never want to look back on.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "へえ？芳醇な香りに、繊細な食感…まさかキミが料理に精通していたとはね。悪くないセンスだよ。",
+                "Title": "Receiving a Gift: I",
+                "Content": "Oh? What a rich aroma and delicate texture... I didn't expect you to be such an accomplished cook... with refined taste, as well!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "「普通」すぎる！ふんっ、なんの特徴もない料理を認めることはできないよ！",
+                "Title": "Receiving a Gift: II",
+                "Content": "Too ordinary! Hmph, such an uninspired dish will never have my approval!",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "普段、こういうのを食べているのかい？はぁ、僕のパスタをキミに分けてあげよう。",
+                "Title": "Receiving a Gift: III",
+                "Content": "Ugh. Is this what you usually eat? *sigh* Seems I'll have to share some of my macaroni with you.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "誕生日おめでとう！ほら、プレゼントにこのチケットをあげよう。『ハッピーデー』の特等席を取ってあるから、ぜひ観に来てくれ。うん？『ハッピーデー』が何か知りたいだって？うーん、サプライズにとっておきたかったんだけど…まあいいや、これは僕自ら練習している歌劇なんだ。内容は…たくさんの人が集まり、とある大切な人を祝うというものさ。もう分かっただろ？だからさ、絶対に来ておくれよ！",
+                "Title": "Birthday",
+                "Content": "Happy Birthday! Here, please take this ticket as your gift. It's a VIP seat to see Happy Day, just don't forget to show up to the performance! Hmm? What's \"Happy Day\"? *sigh* Well, I wanted to keep it a surprise... But it's an opera that I've rehearsed personally. It's about a big group of people that gather together to celebrate a certain very important person. You understand now, right? Just don't forget to come!",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "神の目って本当に使い慣れないなぁ…ねえ、使い方を教えてよ？あっ…忘れてた…キミも神の目を使ったことがないんだったね。",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "I'm really not accustomed to using a Vision. Why don't you teach me? Ah, I nearly forgot... you've never used a Vision either.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "自分で鍛えて得た力はやっぱり違うね。フフン、ありがとう。",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "The strength gained through my own hard work is truly fulfilling. Hehe, thanks for your support.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "良い調子だ！どんな状況でも輝く一面を見せられるなんて、さすがは僕だね。",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "That's more like it! As expected, my dazzling side comes through in any situation.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "まさか、僕にこんなによくしてくれるなんて。これって、キミが僕の「力」を必要としてるって受け取っていいんだよね？ただ…今の僕には…キミに十分な見返りをあげられないかも…えっ？大事なのは僕「自身」？そっか…なら、これからは一緒に、僕たちの未来を演じよう。",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "I didn't know you cared so much about me. Does that mean that you still need my power? But given the way I am now... there's a chance I won't be able to give you everything you need. Hmm? All you really care about is... me? In that case, then let us act out our future journey together!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "僕を讃えよ！",
+                "Title": "Elemental Skill: I",
+                "Content": "Shower me with praise!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "お披露目だ！",
+                "Title": "Elemental Skill: II",
+                "Content": "Strike a pose!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "ジャジャ～ン！",
+                "Title": "Elemental Skill: III",
+                "Content": "Yoo-hoo~!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 4",
-                "Content": "開幕だ。",
+                "Title": "Elemental Skill: IV",
+                "Content": "The show begins.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 5",
-                "Content": "光よ。",
+                "Title": "Elemental Skill: V",
+                "Content": "How brilliant.",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 6",
-                "Content": "キミに捧げよう。",
+                "Title": "Elemental Skill: VI",
+                "Content": "May I present...!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "世界を熱狂の渦に。",
+                "Title": "Elemental Burst: I",
+                "Content": "Let the world come alive, hehe!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "光り輝くがいい！",
+                "Title": "Elemental Burst: II",
+                "Content": "Time to shine!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "歌え、僕の名の下に！",
+                "Title": "Elemental Burst: III",
+                "Content": "Let my name echo in song!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "ケーキに乗った王冠のように、予想外のサプライズだね。",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "What a pleasant surprise, truly an extra slice of joy.",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "受け取るといい。コホンッ…僕が許そう！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Take it... *sigh* Go on, you have my approval!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "面白いものは多ければ多いほどいい。",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Splendid! More interesting trinkets for me.",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "ひ、ひとまず休戦を…",
+                "Title": "Low HP: I",
+                "Content": "Let's call a ceasefire...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "まずいまずい！",
+                "Title": "Low HP: II",
+                "Content": "This is trouble!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "助けて——",
+                "Title": "Low HP: III",
+                "Content": "Ah! Someone help me!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "僕の実力をとくと見るといい！",
+                "Title": "Ally at Low HP: I",
+                "Content": "Witness my power!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "僕の出番だね！",
+                "Title": "Ally at Low HP: II",
+                "Content": "My turn to take the spotlight!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "これも…ある種の解放、なのかな？",
+                "Title": "Fallen: I",
+                "Content": "Am I... free?",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "結局、成し遂げられなかった…",
+                "Title": "Fallen: II",
+                "Content": "I still... couldn't do it...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "見るな…僕の惨めな姿を…",
+                "Title": "Fallen: III",
+                "Content": "Don't look at me... like this...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "何をするんだい！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "How dare you!?",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "やめてくれ！",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Stop that!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "やっぱり僕から離れられないんだね。",
+                "Title": "Joining Party: I",
+                "Content": "I knew you'd miss me.",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "楽しい旅になるといいね。",
+                "Title": "Joining Party: II",
+                "Content": "I have high hopes for this journey!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "よ～く見ておくといい。",
+                "Title": "Joining Party: III",
+                "Content": "Witness my magnificence!",
                 "Tips": []
             }
         ]
@@ -477,8 +477,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "伶優の戴冠式",
-                "Desc": "フリーナの衣装。幕が上がれば、舞台に立つスターは煌々と光り輝くだろう。宝石で飾り立てた華美なドレスでさえ、彼女を引き立てる役でしかない。",
+                "Name": "Coronated Prima Donna",
+                "Desc": "Furina's outfit. When the curtain rises, the star of the show is meant to shine bright on the stage, and even gorgeous costumes adorned with diamonds pale in comparison to her own dazzling brilliance.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -486,9 +486,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108611,
             "JD": 108607,
-            "Name": "<b>「プル·ラ·ジャスティス」</b>",
-            "Eff": "チーム全員のHP上限+30%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
-            "Desc": "フリーナのオリジナル料理。フォンテーヌで「プル·ラ·ジャスティス」とは「正義のために」を意味する。彼女はかつて大きな舞台の上で、最も崇高な正義が誕生する瞬間を目の当たりにした。この重層的な風味、起伏に富んだ波乱万丈…最終的に重荷から解放される安堵感。彼女自身の経験から着想を得たんだろうか？",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' Max HP by 30% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Furina's specialty. \"Pour la Justice\" means \"veneration of justice\" in Fontaine, and she who once performed on the greatest of stages bore witness to the birth of sublime justice. Its layered flavors seem to swell and fade like the waves of the sea, before finally relaxing as though laying down a heavy burden. Perhaps it reflects something she personally experienced?",
             "Recipe": {
                 "100062": 4,
                 "110001": 3,
@@ -497,8 +497,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>フリーナ·歓宴</b>",
-            "Desc": "名刺の飾り紋。<br>ひとりでケーキを全部食べられるかな。それとも、毎日一個ずつ食べたら、一週間で食べ終わるかな。でも、ケーキってそんなに長持ちしないよね。まあ…心配しないで。これからは、たくさんの友達と分け合うことができるよ。",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Can one person eat every cake? If they eat one per day, they should be able to enjoy cake for a week or so, right? But will the cakes stay fresh that long? Hmm... Well, don't worry, because there will be friends coming to eat the cakes together.",
             "Pic": "UI_NameCardPic_Furina_P"
         }
     }

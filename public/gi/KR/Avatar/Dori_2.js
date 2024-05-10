@@ -4,467 +4,467 @@ var _AvatarFetterConfig_ = {
     "68": {
         "StoryList": [
             {
-                "Title": "캐릭터 상세정보",
-                "Content": "「도리 · 산게마 바이, 알 카자르자레궁의 주인이자 없는 물건이 없는 대상인!」<br>도리의 명함을 받으면 가장 먼저 보이는 건 이 패기 넘치는 선언이다.<br>수메르의 수많은 상인 중에서 도리는 가장 특별한 상인이다.<br>그녀는 이미 많은 부를 쌓았지만, 여전히 모라를 버는 일에 지대한 열정을 보이고 있다.<br>그녀의 휘하에는 여러 유명한 캐러밴이 있지만, 그래도 여전히 수메르 각지를 돌아다니며 직접 자신의 보물을 홍보하곤 한다.<br>도리가 판매하는 물건은 늘 사람들의 시선을 사로잡는다. 특제 여행 패키지, 야외 건조기, 자동 눈뭉치 발사 장치… 모라만 지불한다면 도리에게서 못 사는 물건이 없는 듯하다",
+                "Title": "Character Details",
+                "Content": "\"Dori Sangemah Bay, owner of the Palace of Alcazarzaray, super-duper merchant who sells everything you need!\"<br>When one holds Dori's name card, this impressive title instantly comes into view.<br>Dori is, however, indeed the most special Sumeru merchant of all.<br>She already possesses vast wealth, but is still fervently passionate about earning Mora;<br>She already owns multiple well-renowned merchant caravans, yet she always travels across Sumeru to sell her marvelous items in person.<br>Speaking of which, her wares are just as curious as her style: special travel kit, outdoor dryer machines, automatic snowball launchers... You can probably buy anything you can think of from Dori. The only question is: Do you have enough Mora to do so?",
                 "Tips": []
             },
             {
-                "Title": "캐릭터 스토리1",
-                "Content": "「이런 이런, 손님. 사막에 가려고? 나한테 좋은 물건이 있는데.」<br>「우림은 습기가 심한 데다 독사나 맹수들도 많아서 준비를 단단히 하고 가야 해. 자, 이거 챙겨. 지금 20% 할인 중이거든!」<br>「손님, 잠깐 기다려! 여길 지나가려는 건 아니지? 앞엔 마물이 가득하다고, 나한테서 호신용 무기 하나 사서 가는 게 좋을 것 같은데?」<br>「아흐타몬 유적? 아주 제대로 찾아왔어. 일단 완전한 물 긷는 도구를 챙겨야 해. 마침 내가 팔고 있어.」<br>수메르의 여행가들 사이에서는 이런 이야기가 전해지고 있다.<br>여행가가 곧 위험한 곳에 발을 들일 때면, 당신을 기다린 듯한 작은 그림자를 만나게 된다.<br>험준한 산맥이든, 황량한 사막이든, 어두운 우림이든, 심지어는 마물이 도사리고 있는 인적 뜸한 곳에서도 그녀의 웃는 얼굴을 볼 수 있을 것이다.<br>소문에 따르면, 그녀는 여행가가 눈앞의 위기를 헤쳐 나갈 수 있게 돕는 각양각색의 신기한 보물을 지니고 있다고 한다.<br>——물론, 그 가격 또한 만만치 않다.<br>「절망 속에서 도움을 받는 것」과 「한꺼번에 많은 모라를 잃는 것」, 완전히 다른 두 가지 기분이 얽히고설켜 애증을 느끼게 한다.<br>물론 도리는 갈등하는 여행자의 표정을 무시한 채, 모라를 두툼한 지갑에 넣고 미소를 띤 채 떠난다.<br>「구매해 줘서 고마워, 헤헤」",
+                "Title": "Character Story 1",
+                "Content": "\"Oh wow, are you headed for the desert? I have some good stuff you'll need there.\"<br>\"The rainforest is terribly infested with poisonous snakes, ferocious monsters, and a terminal case of humidity — it's no place for the less-than-thoroughly prepared, no sir! Now then, why don't you try bringing this for your trip? Buy it now and enjoy a 20 percent discount!\"<br>\"Hold your horses, hotshot. You're not taking that route, are you? There's a huge pack of monsters lying in wait ahead that-a-ways. But see, I have some weapons here that you won't regret purchasing — you know, for self defense!\"<br>\"Going to the Akhtamun Ruins? You've got the right person. First things first, you'll need a complete set of water-drawing tools... Which, as it happens, I happen to have for sale!\"<br>There is a tale among adventurers in Sumeru.<br>It says that if you are about to embark on a journey into a dangerous place, you'll see a diminutive figure, seemingly having been waiting for you.<br>Be it in the treacherous mountains, arid deserts, grim rainforests, or desolate areas inhabited by monsters, you'll always see her smiling face.<br>Word has it that Dori carries all manner of marvelous items on her person all the time. Her items can help adventurers get through their pressing troubles.<br>—At a \"reasonable\" price, of course.<br>Adventurers who \"have just received Dori's help in their time of need\" at the cost of \"paying a large sum of Mora at once\" often develop conflicted feelings toward her — somewhere in between gratitude and a grudge.<br>For Dori's part, she considerately ignores the conflicted look on their faces, putting the fresh Mora in her almost-bursting purse and bidding them adieu with a contented smile.<br>\"Thank you for your generous purchase. Hehe.\"",
                 "Tips": [
-                    "호감도 Lv.2 달성 후 개방"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "캐릭터 스토리2",
-                "Content": "도리의 장사는 늘 잘되고 있는 것처럼 보이겠지만, 도리가 얼마나 많은 난관에 부딪혔는지는 도리 본인만이 알고 있을 것이다.<br>한때, 수메르 각지의 주문이 도리에게 끊임없이 들어왔지만, 그녀는 기한 내에 그렇게 많은 물건을 납품할 수 없었다.<br>주변 상로의 화물 운송량은 제한되어 있어서 이렇게 많은 규모의 상품 운송을 감당할 수 없었기 때문이다.<br>캐러밴의 사람들은 현재의 상로로도 안정적인 수익을 유지하여 한 지역의 갑부가 될 수 있으니, 일부 주문을 거절하자고 도리를 설득했다.<br>하지만 도리는 아주 무모한 조치를 취했다. 그녀는 한쪽으로는 주문을 받으면서, 다른 한쪽으로는 묘론파와 협력해 모두가 공인하는 위험 지역에 새로운 상로를 개척한 것이다.<br>그녀는 주변의 캐러밴에게 새로운 상로를 개방했고, 이를 계기로 상회를 설립하고 자원을 통합해 난관을 돌파했다.<br>현재, 수메르 곳곳에서 도리가 새로 건설한 상로를 찾아볼 수 있으며 「산게마 바이 어르신」의 명성도 더 널리 퍼지게 되었다.<br>도리가 그날 캐러밴 사람들에게 했던 말도 함께 전해지고 있다.<br>「난 그 어떤 주문도 포기하지 않아. 그건 멍청한 버섯이나 하는 짓이지.」<br>「난 벌 수 있는 모든 모라를 벌어들일 거야. 이유가 뭐냐고 묻는다면, 모라가 그곳에 있으니까」",
+                "Title": "Character Story 2",
+                "Content": "From the perspective of others, Dori's business has always been on the up and up. However, only Dori herself knows how many unimaginable bottlenecks she's struggled through.<br>There was a time when orders from all over Sumeru just kept flooding in and Dori couldn't deliver such a giant number of orders in a timely fashion.<br>Unfortunately, the capacity of the usual merchant routes was too limited for the delivery of commodities in such a gigantic quantity.<br>Many members of Dori's merchant caravans suggested rejecting certain orders to dial down the scale of delivery and maintain a decent, stable profit — one that already seemed set to make them immensely wealthy, given time.<br>But Dori took a very bold step: She accepted all the orders while starting cooperation with the Kshahrewar to establish new trade routes in areas that were known to be dangerous.<br>She opened the new routes up to nearby merchant caravans, took the opportunity to found a commerce guild and put the relevant resources to good use, and finally eliminated the bottleneck that her business was stuck in.<br>Today, Dori's new, built-from-scratch merchant routes are seen all across Sumeru, and the good reputation of \"Lord Sangemah Bay\" has spread far and wide.<br>The words Dori said to her caravan members have also become common knowledge:<br>\"I'm not some stupid toadstool. I don't cancel or reject any orders.\"<br>\"Every Mora that can be earned, will be earned by me. Why? Well, because it's there, of course.\"",
                 "Tips": [
-                    "호감도 Lv.3 달성 후 개방"
+                    "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "캐릭터 스토리3",
-                "Content": "도리는 한때 심각한 불면증에 시달렸다. 밤이면 알 수 없는 이유로 잠을 잘 수가 없어서, 이튿날이면 짙은 다크서클을 한 채 상회에 가야 했다.<br>가장 훌륭한 의사도 불면증의 원인을 진단할 수가 없었다. 심신을 안정시키는 향을 수없이 피웠지만, 잠이 오기는커녕 자극적인 향에 기침만 나왔다.<br>바로 그때, 지나가던 의사가 도리에게 이렇게 말했다.<br>「침대맡에 모래시계를 놓고, 모래가 떨어지는 소리를 들으면 잠이 잘 온다더군요.」<br>도리는 그 방법을 며칠 동안 시도했지만 결국 수포로 돌아갔다. 하지만 기발한 아이디어가 떠오른 도리는 특대형 모래시계를 주문 제작했다.<br>특대형 모래시계에 담은 건 모래가 아니라 반짝이는 모라였다.<br>그날 밤, 도리는 모라가 부딪히는 소리를 들으며 달콤한 잠에 빠졌다.<br>그 후 도리는 「불면증」에 대처할 방법을 깨달았다.<br>「잘 자는 비결은 마음을 편안하게 하는 거야」",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리4",
-                "Content": "무언가를 사랑하면 그에 대한 모든 것에 관심이 생긴다는 말이 있듯, 도리는 「모라를 가져다줄 수 있는 녀석」한테도 지대한 관심을 보인다.<br>이를테면 그녀의 캐러밴은 주로 동물 짐꾼으로 화물을 운송하기 때문에, 도리는 동물 짐꾼을 위한 「낙원」을 지어 그들이 휴식할 때 낙원에서 자유롭게 뛰어놀게 했다.<br>또한 균형 잡힌 영양 만점 사료를 세심히 골라 동물 짐꾼들이 건강하고 근사하게 자라도록 했다.<br>물론 노련한 상인으로서 도리는 그 어떤 사업 아이템도 놓치지 않는다.<br>다양한 품종의 동물 짐꾼이 뛰어노는 낙원은 좋은 구경거리다. 도리는 여행객을 끌어모았고 티켓과 음식, 기념품 등을 판매하는 방법으로 신속히 본전을 되찾았다.<br>동물 짐꾼에 대한 사랑도 진심이고 이를 통해 돈을 벌어들인 것도 사실이다.<br>그 점을 가장 잘 이해하는 이는 도리의 램프 안에 있는 지니일 것이다. 지니는 도리에게 속아 램프로 들어왔지만 지금까지도 램프를 떠나지 않고 있다.<br>도리는 전투할 때마다 지니를 불러내지만 전투가 끝나면 지니의 소원을 들어주곤 한다.<br>지니는 가끔 전설이 반대로 쓰인 건 아닌지 생각한다——<br>사실 램프 안에 들어 있는 건 힘센 싸움꾼이고 램프를 들고 있는 이가 소원을 이뤄주는 요정이 아닐까?",
-                "Tips": [
-                    "호감도 Lv.5 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "캐릭터 스토리5",
-                "Content": "도리와 앨리스가 어떻게 알게 됐는지 구체적인 과정을 아는 이는 없지만, 둘은 확실히 모두가 부러워할 만한 사업 파트너다.<br>앨리스는 수메르에만 머물지 않고 세계 각지를 여행하지만, 일정 시간이 지나면 다른 사람을 통해 자신의 새로운 발명품을 도리에게 보낸다.<br>도리도 발명품을 판매해서 번 모라를 어떻게든 앨리스에게 보낸다.<br>앨리스는 가끔 편지를 동봉하기도 하는데, 최근 위험한 곳에 있으니 모라는 일단 도리에게 맡겨둔다는 내용이다.<br>하지만 도리는 집요하게도 앨리스와 가장 가까운 안전 지역에 사람을 보내서, 앨리스가 필요시 신속하게 모라를 받을 수 있도록 했다.<br>인건비, 운송 비용, 보험료… 각종 비용을 더하면 적잖은 액수지만, 도리는 아낌없이 선불로 결제한다.<br>「난 절대 비용을 체불하지 않는 성실한 사람이지.」<br>「게다가 앨리스 씨는 지출도 많으니까, 언제든지 모라를 쓸 수 있게 해야 해.」<br>도리는 종종 이렇게 중얼거리면서 모라가 제대로 전달 됐는지 계속 확인한다.<br>비록 앨리스는 더 이상 도리의 유일한 공급자가 아니지만, 도리는 여전히 앨리스를 가장 중요시한다.<br>어쩌면 도리는 아직도 앨리스와 했던 약속을 기억하고 있는지도 모른다.<br>「셀 수 없이 많은 모라를 갖고 싶다고? 좋아. 너한테 각양각색의 신기한 도구들을 제공할게. 얼마나 팔 수 있을지는 너에게 달렸어.」<br>「걱정 마. 아주 비싼 가격으로 팔아서 가장 빨리 모라를 챙겨줄 테니까… 난 앨리스 씨의 최고의 사업 파트너가 될 거거든」",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "모라 오르골",
-                "Content": "모라가 내는 아름다운 소리를 더욱 잘 감상하기 위해 도리는 「모라 오르골」을 주문 제작했다.<br>오르골의 위쪽에는 작은 틈이 있는데 그 틈은 딱 모라가 통과할 수 있는 크기였다.<br>오르골에 모라를 넣으면 내부의 복잡한 궤도에 따라 굴러 내려가며 경쾌하고 아름다운 충격음을 낸다.<br>충격음은 끊임없이 울려 퍼지면서 우아한 선율을 만들어내고 도리는 넓은 알 카자르자레궁에서 빙글빙글 돌며 춤을 춘다.<br>「모라, 모라, 반짝이는 모라.」<br>「모라, 모라, 많은 모라.」<br>「아름다운 모라는 나의 모라.」<br>「다른 사람의 모라야, 얼른 우리 집으로 오렴.」<br>너무나도 익숙한 노래지만 언제 들어도 질리지 않는다.<br>모라의 연주가 끝날 때쯤 도리는 존재하지 않는 관중을 향해 허리를 숙여 인사한다.<br>바로 그 순간, 모라가 오르골의 바닥에 떨어지며 산더미처럼 쌓여있는 다른 모라와 부딪힌다——<br>경쾌한 「짤랑」 소리와 함께 완벽한 막이 내린다.<br>못내 아쉬운 도리는 늘 오르골에 모라를 하나 더 넣곤 한다",
-                "Tips": [
-                    "호감도 Lv.4 달성 후 개방"
-                ]
-            },
-            {
-                "Title": "신의 눈",
-                "Content": "비슷한 나이대의 두 소녀는 손을 꼭 맞잡고 살짝 음정이 맞지 않는 노래를 흥얼거리면서 함께 천진난만한 시절을 보냈다.<br>두 소녀는 봄이면 들꽃을 꺾어 서로의 귓가에 꽂아주었고 맨발로 여름의 개울을 건넜다.<br>가을이면 함께 금빛의 모래 언덕에서 미끄럼을 탔으며 겨울의 햇살 아래에서 서로에게 기대 같은 책을 읽었다.<br>시간은 마치 영원히 끝나지 않을 것처럼 길었다.<br>그러던 어느 날 나이가 조금 더 많은 언니가 갑자기 각혈하기 시작했고, 집에는 낯선 어른들이 모여들었다.<br>그들은 난해한 병을 진지하게 설명했고 찢어지게 가난한 집을 보며 한숨을 내쉬었다.<br>무슨 일이 일어났는지 이해할 수 없는 여동생은 매일 병문안을 갔고 그때마다 언니는 밝은 미소를 지었다.<br>「괜찮아, 조금 쉬면 나아질 거야.」<br>언니의 미소 짓는 얼굴을 보며 순수한 여동생은 기대에 부푼 눈빛으로 다음번 외출을 상상했다.<br>그러던 어느 날, 이야기를 하던 언니가 갑자기 가슴을 움켜쥐었다.<br>그녀의 야윈 몸이 침대 위에 쓰러졌고, 그녀를 안은 여동생은 그제야 언니의 몸이 지나치게 가볍다는 사실을 발견했다.<br>…마치, 깃털이 아무도 닿을 수 없는 곳을 향해 천천히 날아가려는 듯했다.<br>나중에 여동생은 언니의 베개 밑에서 잔뜩 구겨진 쪽지를 발견한다.<br>그 쪽지는 의사가 내린 처방으로 오직 개인 수집가들만 소장하고 있는 더 이상 찾기 어려운 약재들이 나열되어 있었다.<br>약재를 구매하려면 가난한 가정에서는 상상조차 할 수 없는 가격인 몇천만 모라가 필요했다.<br>미소 짓는 얼굴로 늘 그 제안을 거절했던 언니는 어쩌면 깊은 밤마다 그 처방을 바라보며 너무나도 멀리 있어 닿을 수 없는 「삶」의 희망을 그렸을지도 모른다.<br>「모라를 많이 벌어야 해.」<br>「그래야만 더 이상 가까운 사람들이 슬픈 미소를 짓는 걸 보지 않아도 돼. 그래야만 더 이상 모라가 없어서 무언가를 잃지 않아도 돼…」<br>어쩌면 그때 신의 시선이 그녀에게 닿았을지도 모른다.<br>하지만 「야망」을 가득 품은 도리에게 있어서 신의 눈을 획득한 건 시작에 불과했다.<br>그날 이후 도리는 매일 다짐하며 자신을 격려했다.<br>「집념만으로는 부족해. 난 원하는 걸 위해 끊임없이 노력할 거야. 마지막 힘을 소진할 때까지.」<br>「산게마 바이 어르신은 못 해내는 일이 없으니까」",
-                "Tips": [
-                    "호감도 Lv.6 달성 후 개방"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "첫 만남…",
-                "Content": "이런 이런? 이게 누구야, 그 유명한 여행자잖아? 난 여행 상인 도리 · 산게마 바이라고 해. 첫 만남을 기념해서 모든 상품을 10% 할인해 줄 테니 어서 골라봐! 내가 잘 포장해 줄게~",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 모라",
-                "Content": "난 모라를 사랑하고 모라도 날 사랑하지, 랄라라",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 윈윈",
-                "Content": "일단 상품 가격을 30% 올리고 20% 할인해서 팔면 돈은 돈대로 벌고 고객은 싸다고 느끼지. 이게 바로 윈윈이라는 거야",
-                "Tips": []
-            },
-            {
-                "Title": "잡담 · 돈벌레",
-                "Content": "모라만 충분하다면 아카데미아와 맞서 싸우는 것도 문제없어",
-                "Tips": []
-            },
-            {
-                "Title": "비가 올 때…",
-                "Content": "우산 안 필요해? 나한테 특제 우산이 있는데 빗물을 수집할 뿐 아니라 정화하는 기능도 있거든. 빗물을 식수로 만들어서 물통에 보관할 수 있다니, 그야말로 여행 필수품이지! 단돈 50만 모라에 가져갈 수 있다고",
-                "Tips": []
-            },
-            {
-                "Title": "번개가 칠 때…",
-                "Content": "이런 날씨에는 캐러밴도 움직이기 힘들어. 이렇게 잃은 모라가 또 얼마야…",
-                "Tips": []
-            },
-            {
-                "Title": "눈이 올 때…",
-                "Content": "자동으로 눈덩이를 만들어 주는 기계야! 갖고 싶지? 5% 할인된 가격에 대여할 수 있어!",
-                "Tips": []
-            },
-            {
-                "Title": "햇살이 좋을 때…",
-                "Content": "모라가 햇빛 아래에서 반짝반짝 빛나고 있어. 진짜 예쁘다! 헤헤",
-                "Tips": []
-            },
-            {
-                "Title": "강풍이 불 때…",
-                "Content": "설마, 강풍이 불 때 사막을 지나가려는 사람은 없겠지? 나한테 그런 바보를 구할 방법이 있긴 한데, 비용은… 최소 세 배 이상 들 거야!",
-                "Tips": []
-            },
-            {
-                "Title": "아침 인사…",
-                "Content": "좋은 아침, 어젯밤에 둥글둥글하고 귀여운 모라에 파묻히는 꿈을 꿨어. 오늘은 분명 엄청난 모라를 벌 수 있을 거야",
-                "Tips": []
-            },
-            {
-                "Title": "점심 인사…",
-                "Content": "낮잠 자려고? 내가 부드럽고 푹신하고 네 등의 곡선에 딱 맞는 쿠션을 준비해 줄 수 있어. 물론 얼마나 편할지는 모라를 얼마나 내는지에 달렸지",
-                "Tips": []
-            },
-            {
-                "Title": "저녁 인사…",
-                "Content": "야밤에 길을 떠나는 건 정말 도전적인 일이지. 하지만 항상 밖에서 떠돌아다니는 여행 상인한테는 아무것도 아니야!",
-                "Tips": []
-            },
-            {
-                "Title": "굿나잇…",
-                "Content": "자려고? 후후, 그럼 내가 특별히 모라 최면송을 들려주지! 1만 모라가 주머니에 쏙, 2만 모라가 주머니에 쏙, 3만 모라가 주머니에 쏙, 4, 4만… 헤헤, 모라, 헤헤…",
-                "Tips": []
-            },
-            {
-                "Title": "도리 자신에 대해 · 호통",
-                "Content": "도리의 만능 상점, 없는 게 없고 상도덕을 지키며 장사하고 있어. 모라만 있으면 상상 못 한 물건은 있어도 못 구하는 물건은 없다고. 원하는 물건이 있거나 도움이 필요하면 언제든지 날 찾아와!",
-                "Tips": []
-            },
-            {
-                "Title": "도리 자신에 대해 · 묘론파",
-                "Content": "난 보통 아카데미아 사람들을 피해 다녀. 그들은 온갖 방법을 동원해서 내 장사를 막으려 들거든. 근데 너한테는 알려줘도 상관없을 것 같네. 묘론파의 몇몇 똑똑한 녀석들은 나와 몰래 계약을 맺었어. 난 모라가 있고 그들은 기술과 손재주가 있어서 내 장사를 더 원활하게 만들어주거든. 후후, 대상인 도리는 말이야, 손해 보는 장사는 안 한다고",
+                "Title": "Character Story 3",
+                "Content": "Dori used to suffer terribly from insomnia. Back then, she would often lose sleep for no reason. After such sleepless nights, she would show up to trade meetings with a pair of raccoon eyes.<br>Even the best doctors couldn't diagnose her properly. She burned one frankincense stick after another, and yet they did not lull her into sleep but into coughing fits instead.<br>It was at that moment that a doctor passed by and told Dori this:<br>\"I've heard that some people place an hourglass by their bedside. The sound of the falling sand helps them sleep.\"<br>Dori tried it for a few days and it didn't work. However, she was inspired by the failed attempt, ordering a large custom-made hourglass.<br>That which was in this hourglass was not sand, but shiny Mora.<br>That night, embraced by the music of jingling Mora, Dori slept soundly at last.<br>After that, Dori learned the trick to dealing with insomnia:<br>\"To sleep well, you must first secure peace of mind.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "우리에 대해 · 홍보",
-                "Content": "수메르에서 여행하게? 수메르의 사막은 엄청 위험해. 착한 도리가 도와주지! 짜잔, 사막 여행 패키지, 500만 모라만 받을게! 지금 사면 무료로 우림 여행 패키지도 주고 있어! 날이면 날마다 오는 기회가 아니야",
-                "Tips": []
+                "Title": "Character Story 4",
+                "Content": "Maybe it's because of her deep love for Mora, Dori also takes interest in \"whoever or whatever might bring Mora in.\"<br>For example, her merchant caravans use Sumpter Beasts to carry cargo, so Dori had an \"amusement park\" built for the Sumpter Beasts such that they might enjoy their downtime.<br>She also handpicks Sumpter Beast food of the best quality to make sure that they have balanced nutrition and that they stay in good health.<br>Also, as a shrewd merchant, she never misses a single business opportunity.<br>Sumpter Beasts playing together in the amusement park make for a fun scene, so Dori took the chance to open the amusement park to tourists and sold tickets, food, and souvenirs to them. The cost of raising the Sumpter Beasts was covered by the amusement park's revenue in no time.<br>Dori's love for Sumpter Beasts is genuine, and so is her intention to make Mora out of that love.<br>Perhaps the Jinni in Dori's lamp knows this better than everyone else. The spirit was tricked into entering Dori's lamp, but it has never left since.<br>Dori will summon it into combat, but she will also grant its wishes afterwards.<br>Sometimes the Jinni even thinks that the fairy tale might actually have gotten things reversed —<br>For the one who dwells in the lamp is a powerful fighter, while the one holding the lamp is the one who grants wishes.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
             },
             {
-                "Title": "우리에 대해 · 모라 분배",
-                "Content": "내 모라는 내 거고, 네 모라도 내 거야. 헤헤",
-                "Tips": []
-            },
-            {
-                "Title": "우리에 대해 · 정가",
-                "Content": "알았어, 알았어. 너한테는 사실대로 알려줄게. 사막과 우림 여행 패키지는 따로 팔아도 각각 250만 모라야. 근데 하나를 무료로 준다고 하면 더 저렴해 보이잖아, 안 그래?",
+                "Title": "Character Story 5",
+                "Content": "No one knows how exactly Dori met Alice, but they are truly a pair of business partners that could make all merchants jealous.<br>Alice travels the world, so she does not stay for long every time she visits Sumeru. However, every once in a while, Alice will ask someone to send her new invention to Dori.<br>Dori, for her part, will sell it and find a way to send the Mora to Alice.<br>Sometimes, Alice sends the invention with an attached letter that tells Dori to keep the Mora for the time being because Alice is currently in a dangerous area.<br>However, Dori insists on getting someone to send the Mora to safe zones closest to Alice's position, making sure that Alice will receive the Mora at her earliest convenience.<br>The labor, shipment, insurance... The various costs tend to amount to a fairly large expenditure, but Dori is never stingy in this regard. She even pays in advance.<br>\"I, Dori, never default on payment.\"<br>\"Also, Ms. Alice has expenses, too. I must make sure that she has Mora at hand whenever she needs it.\"<br>Dori often repeats these words and, despite the trouble, repeatedly makes sure that Alice's payment is delivered.<br>Though Alice is no longer Dori's only supplier, Alice's payment is still a top priority for Dori.<br>Perhaps it's because Dori keeps a certain promise embedded in her heart — the promise she made to Alice the day they met.<br>\"You want limitless Mora? Sure. I can supply you with marvelous items of all kinds. But how much Mora you're going to make will depend on how good you are at sales.\"<br>\"Don't worry. I'll sell them for a good price, earn a large sum of Mora, and deliver your share as quickly as possible... I'll be your greatest business partner.\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "「신의 눈」에 대해…",
-                "Content": "어라라? 내 신의 눈, 반짝반짝하는 게 정말 예쁘지? 이렇게 예쁜 물건을 보여줬는데 모라를 지불해야겠다는 생각은 들지 않나 봐?",
+                "Title": "Mora Music Box",
+                "Content": "To better enjoy the fascinating clinking of Mora, Dori ordered a custom-made \"Mora Music Box.\"<br>On top of the music box is a slot precisely the size of a single Mora.<br>Insert a Mora through the slot into the box, and it will roll along the intricate tracks inside and make pleasant clinking sounds.<br>These sounds compose beautiful music to which Dori twirls in the grand Palace of Alcazarzaray.<br>\"Mora, Mora, shining brightly.\"<br>\"Mora, Mora, toward infinity.\"<br>\"Beautiful Mora, Dori's Mora.\"<br>\"Everyone's Mora, come to Dori.\"<br>Dori's sung this song countless times, yet she's never tired of it.<br>At the end of her dance, Dori takes a deep bow to her imaginary audience.<br>It is also the moment when the Mora falls to the bottom of the music box, making the final clink —<br>With this finishing touch, an imaginary curtain descends upon Dori's delightful dance.<br>However, Dori is never quite finished — she always has another Mora to slot into her music box.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "하고 싶은 이야기…",
-                "Content": "옛날에도 멍청한 녀석들이 돈을 안 갚으려고 한 적 있었어. 흐흥, 감히 누굴 상대로…. 그들이 어떻게 됐는지 맞혀볼래?",
+                "Title": "Vision",
+                "Content": "Two girls of similar ages hummed a melody that was slightly out of tune. They spent their innocent childhood hand-in-hand as constant companions.<br>They each picked flowers to decorate the other's hair in spring and walked across creeks barefoot in summer.<br>They slid down the golden sand dunes in autumn and shared a book in the warmth of the winter sunlight.<br>It seemed that such happy times would never come to an end.<br>That is, until the elder sister started coughing blood for no reason. At this time, their home came to be ringed by a great many strange adults.<br>The strangers explained the elder sister's situation in serious tones and with unfathomable jargon before sighing at the dingy little room.<br>The younger sister had no idea what was happening, but she visited her sister every day, and her sister would always say this to her with a bright smile:<br>\"It's alright. I just need some rest.\"<br>Seeing that smile, the innocent younger sister's eyes filled with expectation. She even began looking forward to playing together like they used to.<br>But one day, she saw her sister gripping her chest while telling a story.<br>Then, when her frail form collapsed onto the bed, the younger sister reached out to catch her, only to find that her body was so very light.<br>...It was almost as if her sister were a feather, a feather that might drift away to some place far, far away.<br>Later on, the younger sister found a crumpled note.<br>It was a doctor's prescription, with a list of herbs that were desperately scarce — the collectors who had such herbs were few and far between.<br>To purchase those herbs would cost more than tens of millions of Mora, an impossible price for a family that was already struggling to make the ends meet.<br>The elder sister always shook her head with a smile to dismiss her family's insistence on following the prescription. Perhaps she herself could only find the courage to glance at that note in the deep hours of the night — and dare to dream that she might \"live.\"<br>Upon finding out about the note, the younger sister put it into her pocket silently and resolved to save her sister.<br>\"I must make a lot of Mora.\"<br>\"With enough Mora, my family will never have to smile at me while swallowing their pain, and I will never have to lose anything due to lacking Mora...\"<br>Perhaps it was at that moment that the gods looked upon her with mercy.<br>But to an \"ambitious\" person like her, getting a Vision was just the start.<br>In the countless days and nights that have followed, she has constantly kept herself calm and clear-headed, telling herself:<br>\"Conviction alone is not enough. I will work hard for what I desire until the end of my days.\"<br>\"There's nothing that Lord Sangemah Bay cannot achieve.\"",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Oh! Well if it isn't the renowned Traveler! I'm Dori Sangemah Bay, a traveling merchant. As an introductory gift, you can enjoy a 10% discount on all my wares and merchandise. Feel free to have a look. I'll even help package up your purchase, free of charge.",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일 · 공통 언어",
-                "Content": "만약 보물 사냥 족제비가 말을 할 수 있으면 나랑 말이 참 잘 통할 텐데. 안목이 워낙 탁월하잖아! 티바트에서 가장 사랑스러운 건 당연히 반짝이는 모라지",
+                "Title": "Chat: Mora",
+                "Content": "♪ I love Mora, and Mora loves me! I make Mora, and it makes me happy! Lalala... ♪",
                 "Tips": []
             },
             {
-                "Title": "흥미있는 일 · 동물 짐꾼 낙원",
-                "Content": "동물 짐꾼을 보고 싶다고? 문제없어! 네가 원하는 만큼 보여줄게! 다만 입장권의 가격은, 헤헤…",
+                "Title": "Chat: Win-Win",
+                "Content": "First, I mark up the price by 30% and then I offer a 20% discount. More Mora for me, and the customers still feel like they're getting a bargain. Now that's what I call a win-win.",
                 "Tips": []
             },
             {
-                "Title": "사이노에 대해…",
-                "Content": "사적으로 친분이 좀 있는 셈이지. 그에게 「일곱 성인의 소환」 굿즈를 전부 구해줄 수 있는 사람은 수메르 전체를 뒤져봐도 나밖에 없거든. 대단하지? 아카데미아에 그렇게 마이웨이인 사람이 있다니, 안목도 뛰어나고 흥정도 안 하더군",
+                "Title": "Chat: Money-Mad",
+                "Content": "With enough Mora, you can afford to do anything — even take on the Akademiya.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Need to stay dry? I have just the thing! This specialty umbrella collects and purifies rain water, turning it into drinking water that is conveniently stored in this compact container — a real must-have for a traveler like yourself! And all that for only 500,000 Mora!",
+                "Tips": []
+            },
+            {
+                "Title": "When Thunder Strikes",
+                "Content": "I bet even the caravans can't move under these conditions. I'm losing Mora here...",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "Oh oh oh! Check out my fully-automatic snowball maker! It's one of a kind! Wanna give it a try? I'll even throw in a 5% discount on the rental!",
+                "Tips": []
+            },
+            {
+                "Title": "When the Sun Is Out",
+                "Content": "There's nothing more beautiful than shiny Mora, glittering in the sun! Hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "You've gotta be kidding! Who would be crossing the desert on such a windy day? Silly toadstools... What's that? Oh, I can get them out of there of course... But I'll have to triple my usual price, hehehe.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Good morning! Last night I had a dream filled with lovely, round, shiny Mora. Seems like today I'm gonna make a fortune!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "You wanna take a nap? I can offer you a soft, fluffy cushion that will perfectly conform to the contour of your back. Of course, the level of comfort also depends on how much Mora you're willing to pay.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Traveling at night can be a real challenge, but for a seasoned merchant like me, it's a walk in the park!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Trying to sleep? Hehe, alright. I'll be generous and let you try my Mora Hypnosis! Don't say I never gave you anything! It goes like this: 10,000 Mora in my coin purse, 20,000 Mora in my coin purse, 30,000 Mora in my coin purse, 40... 40,000 Mora hehe... Mora hehe... Zzz...",
+                "Tips": []
+            },
+            {
+                "Title": "About Dori: Peddling",
+                "Content": "Welcome to Dori's Divine Bazaar! Everything you need with service you can rely on! You name it, we've got it! Questions or troubles? I'm here to personally assist you!",
+                "Tips": []
+            },
+            {
+                "Title": "About Dori: Kshahrewar",
+                "Content": "I tend to avoid people from the Akademiya, all those rules and regulations of theirs make it nearly impossible to do good business. Although, those from the Kshahrewar tend to be a little more sensible... Ahem, between the two of us, they signed a private contract with me. I have the Mora, they have the technology and crafting techniques. This collaboration will practically roll in opportunities for my business. Hehe, a Dori deal is always a lucrative deal!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "타이나리에 대해…",
-                "Content": "그는 내가 모라를 사랑하는 만큼 학문을 사랑해. 듣자 하니 신기한 물건을 자주 만드는 모양이야. 아쉽게도 일이 바쁘다는 핑계로 같이 물건을 대량 생산하자는 내 제안은 거절당했어. 아니면… 엄청난 모라를 벌 수 있을 텐데 말이야!",
+                "Title": "About Us: Promotion",
+                "Content": "Planning to travel in Sumeru? The desert can be pretty dangerous, you know — but don't worry, Dori's always got your back! Ta-daaa! This is the Desert Survival Kit. Available to you for only 5 million Mora! Buy it now and I'll throw in an additional Rainforest Survival Kit, free of charge! This deal is available for a limited time only, so don't miss your chance!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Mora Distribution",
+                "Content": "My Mora is mine, and your Mora is mine too! Hehehe.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Actual Price",
+                "Content": "Fine fine, I'll be honest with you... The desert and rainforest survival kits are worth two and a half million Mora each. But buy one get one free sure sounds like a good bargain, doesn't it?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Wow, just look at it... My Vision is so shiny and beautiful, isn't it? Don't you think you should pay me a fee for the privilege of seeing such an exquisite beauty?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "알하이탐에 대해…",
-                "Content": "그가 옛날에 내 부하를 떠본 적이 있어. 그래서 아카데미아 녀석들이 고지식하고 솔직하지 못하다는 거야. 내가 그런 모험할 필요는 없잖아, 알아듣지, 조수?",
+                "Title": "Something to Share",
+                "Content": "Once, some stupid toadstools thought they could get away with not paying what they owed. Hmph, little did they know who they were messing with! ...Can you guess what happened to them?",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things: Common Language",
+                "Content": "If Weasel Thieves could talk, I bet we'd have a lot in common. What they love most in all of Teyvat is, of course, shiny Mora! Sounds like they've got good heads on their shoulders if you ask me.",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things: Sumpter Beast Park",
+                "Content": "You'd like to see a Sumpter Beast? No problem! I've got more than you could ever dream of! I'd be happy to let you see them, for a fee... hehe.",
+                "Tips": []
+            },
+            {
+                "Title": "About Cyno",
+                "Content": "You could say I know him. After all, I was the only merchant in all Sumeru who could acquire the full range of Genius Invokation TCG merch for him! Not bad, huh? I've gotta admit, it's pretty rare to see anyone from the Akademiya like him... independent and with a good head on his shoulders. Plus, he's never been one to haggle over prices.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "카베에 대해…",
-                "Content": "내 묘론파 파트너 중 한 명이야. 아카데미아의 일부 고지식한 녀석들과는 달리 이상을 위해 싸울 줄 아는 사람이지. 마음에 들어. 그에게 몰래 엄청난 모라를 빌려주고 나의 알 카자르자레궁을 만들어달라고 한 적이 있어. 이 착한 도리 님의 도움이 없었다면 지금의 카베는 없었을 거야",
+                "Title": "About Tighnari",
+                "Content": "He loves learning as much as I love Mora. I heard he makes a lot of little interesting gadgets, but he refuses to partner with me to mass produce them. He always says he's too busy with work, but really it's just an excuse. *sigh* A shame, really... We could make an absolute fortune!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "데히야에 대해…",
-                "Content": "가끔 캐러밴을 지키기 위해 그 사람을 고용하곤 해. 실력이 믿을 만한데다 값도 저렴한 편이라 가성비 하나는 최고라고 볼 수 있어",
+                "Title": "About Alhaitham",
+                "Content": "He once came nosing around, asking my minions some questions to see what he could find out. Like I said, those Akademiya people are just pig-headed and dishonest. Why should I take the risk of others prying into my business? Right, my young apprentice?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "암왕제군에 대해…",
-                "Content": "암왕제군이 떠나기 전에 내가 매일 일어나서 첫 번째로 하던 일은 묵념이야. 재물신한테 장사가 잘되게 해달라고 기도했지. 지금은 신에게 빌 바에 나 자신에게 빌고 있어. 도리가 사업을 번창하게 하리!",
+                "Title": "About Kaveh",
+                "Content": "Ah yeah, he's one of the Kshahrewar people that I work with. Unlike the more closed-minded people at the Akademiya, he actually has his own dreams that he's fighting for. I, for one, really respect that. I secretly lent him some Mora — and I mean a LOT of Mora — to build my Palace of Alcazarzaray. One thing's for sure — without Dori the benevolent benefactor, Kaveh would not be where he is today, hehe.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Dehya",
+                "Content": "I hire her to help escort my caravans from time to time. After all, she's got the muscle, and her price is reasonable. When it comes to cost-performance ratio, she's always the best pick.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Rex Lapis",
+                "Content": "Before Rex Lapis parted from this world, I'd say a little prayer every morning: \"O great God of Wealth up above, please bless my day with more Mora to love.\" But uh, now, I guess I just pray to myself... \"O divine Dori right here and now, please bless my day with more Mora to count!\" Hehe.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "작은 쿠사나리 화신에 대해…",
-                "Content": "수메르에는 작은 쿠사나리 화신의 신도가 아주 적어. 나는 어떻냐고? 나에게 모라를 준다고 하면 그녀의 영원한 신도가 될 수 있어",
+                "Title": "About Lesser Lord Kusanali",
+                "Content": "In Sumeru, Lesser Lord Kusanali has very few believers. Hmm? Am I one? Heh, if she's willing to pay me, I'd be her loyal believer for all eternity.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "닐루에 대해…",
-                "Content": "닐루는 춤을 정말 잘 추지만 수메르에만 있으면 자신의 가치를 완전히 뽐낼 수 없을 거야…. 그러니까, 재능이 아깝다는 거지. 있잖아, 닐루를 데리고 티바트 순회공연을 하면 모라를 얼마나 벌 수 있을까?",
+                "Title": "About Nilou",
+                "Content": "She's a good dancer, but definitely not making the most of her time by staying in Sumeru... I mean, it's a complete waste of her talent. If I took her on tour across all Teyvat, do you have any idea how much Mora I'd rake in?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "앨리스에 대해…",
-                "Content": "앨리스 씨한테서는 신기한 물건이 끊임없이 나와. 내 최고의 공급책이지. 후후, 이런 기밀까지 알려줬는데 성의 표시 좀 해야 하지 않겠어?",
+                "Title": "About Alice",
+                "Content": "Alice's range of eccentric novelties knows no end! Which makes her by far my best supplier, hehe. Ahem, now that I've told you my trade secret, I think you should catch up on your tuition fees, hmm? C'mon, pay up!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "키라라에 대해…",
-                "Content": "타국에서 물건을 사들이는 과정에서 여러 번 물건을 배달해 줬지. 서비스도 좋고 비용도 저렴하더라? 아, 예쁜 장식을 좋아하던데, 나한테 마침 정교한 수메르 수공예품이 몇 개 있거든. 그 친구에게 선물하는 건 어때? 싸게 줄게",
+                "Title": "About Kirara",
+                "Content": "She delivered several orders to me when I was stocking up on goods from outside of Sumeru. Her service is great, and her prices are low. Oh, I think she's into pretty accessories, and I happen to have some handmade Sumeru specialties on sale! Wanna buy some as a gift for her? I can give you a discount!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "도리에 대해 알기 · 첫 번째",
-                "Content": "이야기를 듣고 싶다고? 그럼… 100만 모라만 줘. 음… 우리 친분을 봐서 1% 할인해서 99만 모라에 해줄게. 어때? 저렴하지!",
+                "Title": "More About Dori: I",
+                "Content": "You wanna hear some stories? Alright, it'll cost you a million Mora. Well... Okay, out of respect for our friendship, I guess I can give you a 1% discount. So that'll be 990,000 Mora. Pretty good deal if you ask me.",
                 "Tips": []
             },
             {
-                "Title": "도리에 대해 알기 · 두 번째",
-                "Content": "헤헤, 보는 눈 있구나. 그럼 이야기를 시작할게!<br>이건 한 상인의 이야기야. 아주 오래전 상인은 행상을 다니던 중에 길을 잃었어. 그러다 안개 마귀와 맞닥뜨렸지. 괴물이 그녀를 잡아먹으려 하자 그녀는 괴물에게 재미있는 이야기를 해줄 테니 재미있으면 잡아먹지 말아 달라고 했어…",
+                "Title": "More About Dori: II",
+                "Content": "Hehe, you've got a good head on your shoulders. I'll tell you a story about a merchant.<br>A long, long time ago, a merchant lost her way while she was out on the road. It wasn't long before she encountered a Fog Div. Just as the Fog Div was about to eat her alive, she said in a panic, \"Wait, Mr. Fog Div! Don't eat me! I've got a story to tell you. Please, have a listen, and if you like what you hear, then perhaps you would spare me...\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "도리에 대해 알기 · 세 번째",
-                "Content": "안개 마귀는 그 부탁을 받아들였고, 상인은 이야기를 시작했지. 당시 상인은 장사가 지금처럼 잘되지 않아서 한창 골머리를 앓고 있었는데, 마침 창고에서 출처를 알 수 없는 요술 램프를 찾게 됐어. 램프를 깨끗이 닦자 그 안에서 붉은 안개가 퍼져 나왔고, 자신을 「착하고 아름다운 대마왕」이라고 칭하는 자는 상인을 보더니 자신의 귀여운 딸이 생각난다며 소원 하나를 들어주겠다고 했지",
+                "Title": "More About Dori: III",
+                "Content": "...The Fog Div agreed to listen, and the merchant began to tell her story. It was about herself, from a time when business was not doing so well. Just as she was beginning to feel helpless, she happened to find a magic lamp in her warehouse. She began to polish the lamp, when all of a sudden, a puff of red smoke came out. The smoke spoke to her and claimed to be The Genie of Beauty and Kindness. The merchant somehow reminded the genie of her own lovely daughter, so she kindly offered to grant the merchant a wish.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "도리에 대해 알기 · 네 번째",
-                "Content": "상인에게 모라보다 매력적인 게 어디 있겠어. 그래서 상인은 셀 수 없을 정도로 많은 모라를 벌고 싶다고 했지. 「착하고 아름다운 대마왕」은 알겠다며 그녀의 상품 공급책이 되어 신비한 물건들을 계속 공급해 주었고, 상인은 그로 인해 엄청난 거금을 끌어모았어…",
+                "Title": "More About Dori: IV",
+                "Content": "What could a merchant ever desire more than the prospect of more Mora? So the merchant wished that she could earn more Mora in the future than she could ever hope to count. The Genie of Beauty and Kindness agreed, and became the merchant's supplier, providing her with magical and fantastic goods. The merchant soon went on to make a fortune...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "도리에 대해 알기 · 다섯 번째",
-                "Content": "그 이야기를 들은 안개 마귀는 무척 신기해했어. 자신도 붉은 안개 대마왕과 같은 부류인데 그런 물건들을 만들어낼 수 없었거든. 상인은 안개 마귀에게 타고난 재능이 있어 보이니, 같은 요술 램프에 들어가 있으면 대마왕 같은 능력을 가질 수 있을 거라고 말했어. 그렇게 안개 마귀는 기쁜 마음으로 상인의 요술 램프에 들어갔지…<br>흠흠, 이 이야기가 진짜냐고? 그 답을 알고 싶으면 추가 비용이 있는데, 99만 모라만 내면 알려줄게!",
+                "Title": "More About Dori: V",
+                "Content": "Hearing the merchant's story, the Fog Div became very puzzled. The div and the genie were obviously of the same species, so how come the div couldn't perform any magic? The merchant praised the Fog Div's potential, saying that it, too, would surely gain the genie's great power if only it were to stay in the same magic lamp. The Fog Div agreed and entered the merchant's magic lamp... Huh? Is this a real story? Backstory details cost extra! Give me another 990,000 Mora and I'll tell you!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "도리의 취미…",
-                "Content": "내 취미가 얼마나 많은데. 첫 번째는 모라를 버는 거고, 두 번째는 모라를 세는 거고, 세 번째는 모라를 보는 거야. 세상에 모라보다 즐거운 일은 없을걸!",
+                "Title": "Dori's Hobbies",
+                "Content": "Hobbies? Sure, I've got tons of hobbies. First there's earning Mora, then there's counting Mora... Oh, and then I like to look at Mora. Ah Mora, nothing in the world makes me happier!",
                 "Tips": []
             },
             {
-                "Title": "도리의 고민…",
-                "Content": "겨우 30% 마진 장사로 날 귀찮게 하는 사람들이 있는데, 후우, 나도 바쁜 몸이라고. 100% 이윤이 없으면 듣고 싶은 마음도 없어",
+                "Title": "Dori's Troubles",
+                "Content": "I always have people coming to me with business proposals that could yield only 30% profit. I'm a busy lady, you know. Please, anything under 100% profit, I don't even want to hear about it.",
                 "Tips": []
             },
             {
-                "Title": "좋아하는 음식…",
-                "Content": "리월에 모라육이라는 음식이 있다고 들었어. 이름에 모라가 들어간 걸 보면 분명 맛있을 거야. 뭐, 뭐라고… 너도 만들 줄 안다고? 흠흠, 너 말이야 한동안 내 조수로 지내면서 나한테 많은 걸 배웠잖아! 그 답례로 모라육을 만들어줘!",
+                "Title": "Favorite Food",
+                "Content": "I hear there's a dish in Liyue called Mora Meat. With a name like that, I know it's gotta be delicious! Wh—What? You know how to make it!? Well ahem, you have been my apprentice for some time now, and you must've learned a lot from me. So uh, in exchange for all that you've learned, why don't you cook some Mora Meat for me? Well, what are you waiting for!?",
                 "Tips": []
             },
             {
-                "Title": "싫어하는 음식…",
-                "Content": "대추야자 숯탄 전병 같은 음식은 내 입맛에 안 맞아. 절대 안 먹을 거야! 나한테 모라를 주고 먹으라고 한다면… 음, 그, 그러면 다시 생각해 볼게!",
+                "Title": "Least Favorite Food",
+                "Content": "I can't stand anything that's dark and burnt looking... you know, like Charcoal-Baked Ajilenakh Cakes. Ugh, I will never even touch them! Even if you paid me a million Mora, I... Uh, well if that were the case, maybe I'd consider it.",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 첫 번째",
-                "Content": "맛있어, 나를 따라다니면서 내 개인 요리사를 하는 건 어때?",
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm, yummy! What do you say we partner up, hmm? You could also be my personal chef!",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 두 번째",
-                "Content": "이야, 내 조수의 요리 솜씨가 나쁘지 않네. 더 주문해도 되지?",
+                "Title": "Receiving a Gift: II",
+                "Content": "Oh, so my apprentice knows their way around the kitchen, huh? Alright, lemme order something...",
                 "Tips": []
             },
             {
-                "Title": "선물 획득 · 세 번째",
-                "Content": "나한테 이런 음식을 먹으라고 하다니, 흥, 정신적 손해배상을 청구하겠어!",
+                "Title": "Receiving a Gift: III",
+                "Content": "You expect me to eat this? Hmph, you'd better compensate me for the mental trauma!",
                 "Tips": []
             },
             {
-                "Title": "생일…",
-                "Content": "오늘은 내가 네 소원 하나 들어줄게! 난 전지전능한 도리니까 말해봐, 뭘 원하는데? 미리 말하지만 「평생 다 못 쓸 만큼의 모라」를 원한다는 소원은 못 들어줘",
+                "Title": "Birthday",
+                "Content": "Today I can grant you one wish! After all, I am the great and almighty Dori! Go on, tell me, what do you wish for? But lemme just tell you now that a lifetime supply of Mora is off the table.",
                 "Tips": []
             },
             {
-                "Title": "돌파의 느낌 · 기",
-                "Content": "나한테 투자하는 거야? 정말 보는 눈 있구나",
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Does this mean you're investing in me? Hehe, I always knew you had a good head on your shoulders.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 승",
-                "Content": "다다익선이야, 다다익선",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "The Mora, the merrier.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 전",
-                "Content": "와! 신기한 돈주머니에서 힘을 계속 꺼낼 수 있는 느낌이야",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Wow! This is like having a bottomless coin pouch filled with endless power!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "돌파의 느낌 · 결",
-                "Content": "신통방통한 산게마 바이 어르신의 V.I.P가 된 걸 축하해! 앞으로 모든 물건을 20% 할인해 줄게. 이런 혜택을 받는 사람은 네가 처음이라고! 마음껏 누려!",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "Congratulations! You are now a VIP customer of the illustrious Lord Sangemah Bay! This entitles you to enjoy a 20% discount on all future purchases. You're also the first VIP customer ever, so make good use of it!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "원소전투 스킬 · 첫 번째",
-                "Content": "잘 봐!",
+                "Title": "Elemental Skill: I",
+                "Content": "Watch this!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 두 번째",
-                "Content": "모라를 넘겨라!",
+                "Title": "Elemental Skill: II",
+                "Content": "Your Mora is mine!",
                 "Tips": []
             },
             {
-                "Title": "원소전투 스킬 · 세 번째",
-                "Content": "헤이요!",
+                "Title": "Elemental Skill: III",
+                "Content": "Sha~zam!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 첫 번째",
-                "Content": "나타나라, 요술 램프!",
+                "Title": "Elemental Burst: I",
+                "Content": "Magic lamp!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 두 번째",
-                "Content": "내 실력을 보여줄 때가 됐군!",
+                "Title": "Elemental Burst: II",
+                "Content": "Here's the goods!",
                 "Tips": []
             },
             {
-                "Title": "원소폭발 · 세 번째",
-                "Content": "물건을 사려면 돈을 내야지",
+                "Title": "Elemental Burst: III",
+                "Content": "Let's sweeten the deal!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 첫 번째",
-                "Content": "와, 나한테 반만 줘!",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "We'll split it, fifty-fifty.",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 두 번째",
-                "Content": "내가 먼저 확인해 볼게",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Show me the goods!",
                 "Tips": []
             },
             {
-                "Title": "보물상자 오픈 · 세 번째",
-                "Content": "내가 할래, 내가 내가!",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "I'll take it all!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 첫 번째",
-                "Content": "1모라도 가져갈 생각 마!",
+                "Title": "Low HP: I",
+                "Content": "Hands off my Mora!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 두 번째",
-                "Content": "강도다, 사람 살려!",
+                "Title": "Low HP: II",
+                "Content": "Help! I'm being robbed!",
                 "Tips": []
             },
             {
-                "Title": "HP 부족 · 세 번째",
-                "Content": "모라는 반드시 지키겠어!",
+                "Title": "Low HP: III",
+                "Content": "Protect the Mora.",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 첫 번째",
-                "Content": "네 목숨을 구해줬으니 돈으로 갚아!",
+                "Title": "Ally at Low HP: I",
+                "Content": "I'll help for a price!",
                 "Tips": []
             },
             {
-                "Title": "동료 HP 감소 · 두 번째",
-                "Content": "멍충아, 모라와 목숨은 똑같이 중요해",
+                "Title": "Ally at Low HP: II",
+                "Content": "You can't spend Mora dead, numbskull!",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 첫 번째",
-                "Content": "모라가… 아직 부족해…",
+                "Title": "Fallen: I",
+                "Content": "Must earn... more Mora...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 두 번째",
-                "Content": "또… 이런 식이군…",
+                "Title": "Fallen: II",
+                "Content": "Not... again...",
                 "Tips": []
             },
             {
-                "Title": "전투 불능 · 세 번째",
-                "Content": "모라도 소용이 없는 건가…?",
+                "Title": "Fallen: III",
+                "Content": "Guess there's some things... Mora can't buy...",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 첫 번째",
-                "Content": "이 정도야 뭐",
+                "Title": "Light Hit Taken: I",
+                "Content": "Mind the merchandise!",
                 "Tips": []
             },
             {
-                "Title": "일반 피격 · 두 번째",
-                "Content": "살짝 부딪혔을 뿐이야",
+                "Title": "Light Hit Taken: II",
+                "Content": "No can do!",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 첫 번째",
-                "Content": "너무하잖아!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "You big bully!",
                 "Tips": []
             },
             {
-                "Title": "강공격 피격 · 두 번째",
-                "Content": "너 블랙리스트에 추가한다!",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "That's a deal-breaker!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 첫 번째",
-                "Content": "어서 크게 한 건 하러 가자고!",
+                "Title": "Joining Party: I",
+                "Content": "C'mon let's go! There's a fortune to be made!",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 두 번째",
-                "Content": "모라는 우릴 기다리지 않아, 빨리 따라와",
+                "Title": "Joining Party: II",
+                "Content": "Hurry up! Mora waits for no one.",
                 "Tips": []
             },
             {
-                "Title": "파티 가입 · 세 번째",
-                "Content": "얼마나 큰 장사인지 볼까?",
+                "Title": "Joining Party: III",
+                "Content": "So, what's the deal?",
                 "Tips": []
             }
         ]
@@ -476,8 +476,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "모라 좋아",
-                "Desc": "도리의 코스튬. 의상에 잔뜩 달려있는 보석과 귀금속은 옷의 주인이 재물에 얼마나 큰 욕망을 가지고 있는지 말해준다. 게다가 이건 상인 도리의 평상복이다. 설마 이것보다 더 비싼 옷이 있는 건 아니겠지?",
+                "Name": "I Love Mora",
+                "Desc": "Dori's outfit. This outfit almost begs to be further adorned with gems and precious metals, loudly announcing its wearer's love of wealth to the world. And they say that this is the merchant Dori's casual wear... So does this mean that she has clothes even more expensive than this one!?",
                 "Icon": "",
                 "Quality": 0
             }
@@ -485,9 +485,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108438,
             "JD": 108393,
-            "Name": "<b>쇼미더모라</b>",
-            "Eff": "파티 내 모든 캐릭터의 공격력이 274pt 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
-            "Desc": "도리의 특제 요리. 엄청난 비용을 지급한 뒤에야 산게마 바이 어르신의 수제 요리를 맛볼 수 있었다. 비단처럼 부드러운 소스가 탄탄한 닭고기를 감싸고 있다…. 벗어날 수 없는 황홀한 맛을 느끼고 나니 모라를 탈탈 털어서라도 한 그릇 더 주문하고 싶은 기묘한 충동마저 느껴진다!",
+            "Name": "<b></b>",
+            "Eff": "Increases all party members' ATK by 274 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
+            "Desc": "Dori's specialty. After paying a large sum of Mora, you finally got a chance to taste the dish cooked by Lord Sangemah Bay herself. Firm chicken is covered in the silky sauce with a smooth texture. With the mind-controlling charm of its great flavor, this dish is spurring an impulse in you to spend another fortune just to get another bite!",
             "Recipe": {
                 "100064": 3,
                 "100079": 3,
@@ -496,8 +496,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>도리·요술 램프</b>",
-            "Desc": "명함 스킨.<br>요술 램프와 내게 줄 모라를 닦아주면 모든 소원이 이루어질 거야… 아마도?",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>If you wipe the lamp she gave you and then scrub the Mora you gave her, no wish is unattainable... right?",
             "Pic": "UI_NameCardPic_Dori_P"
         }
     }

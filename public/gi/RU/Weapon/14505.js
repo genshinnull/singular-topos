@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Когда экипированный персонаж активирует взрыв стихии или создаёт щит, он на 3 сек. получает эффект Камня воли: каждые 2,5 сек. восстанавливается <color style='color:#99FFFFFF'>4,5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5,5</color> / <color style='color:#99FFFFFF'>6</color> / <color style='color:#99FFFFFF'>6,5</color>  ед. энергии, а бонус урона соответствующего элемента повышается на <color style='color:#99FFFFFF'>0,3%</color> / <color style='color:#99FFFFFF'>0,5%</color> / <color style='color:#99FFFFFF'>0,7%</color> / <color style='color:#99FFFFFF'>0,9%</color> / <color style='color:#99FFFFFF'>1,1%</color>  за каждую 1000 ед. макс. HP персонажа, максимум <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>44%</color> . Эффект Камня воли активируется, даже если экипированный персонаж не на поле боя."
+                    " "
                 ]
             }
         }

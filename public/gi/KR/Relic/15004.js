@@ -3,35 +3,35 @@
 var relic_story_cache_ = {
     "15004": [
         {
-            "Desc": "침묵에 빠진 얼음꽃. 꺾어질 때의 모습 그대로 얼어붙었다. 기사가 항상 달고 다니는 기념품이다",
+            "Desc": "A flower that has been frozen in time from the moment it was picked. The knight kept it as a memento forever after.",
             "Story": [
                 "<br>"
             ],
             "StoryCount": 1
         },
         {
-            "Desc": "북풍과 동행하던 기사가 눈밭에서 주운 깃털. 아직까지도 녹을 날을 조용히 기다리고 있다",
+            "Desc": "A bird feather that was picked up by the knight who walked with the North Wind in the snow. It still awaits the day when it will thaw.",
             "Story": [
                 "<br>"
             ],
             "StoryCount": 1
         },
         {
-            "Desc": "북풍과 동행하던 기사가 사용했던 시계. 안쪽에는 영원히 사라지지 않는 눈모래와 서릿바람이 들어있다",
+            "Desc": "A timepiece once used by the knight who walked with the North Wind. A never-ending snowstorm rages within.",
             "Story": [
                 ""
             ],
             "StoryCount": 1
         },
         {
-            "Desc": "북풍과 동행했던 기사가 남긴 공간의 성배. 엄동의 서리의 기운이 잔을 가득 채우고 있다",
+            "Desc": "A goblet of eonothem left behind by the knight who walked with the North Wind. The chill of the bitter winter frost still lingers within.",
             "Story": [
                 ""
             ],
             "StoryCount": 1
         },
         {
-            "Desc": "북풍과 동행하던 기사가 착용한 모자. 차가운 얼음과 은으로 만들어졌다",
+            "Desc": "The crown worn by the knight who walked with the North Wind. It was forged using winter ice and silver.",
             "Story": [
                 ""
             ],

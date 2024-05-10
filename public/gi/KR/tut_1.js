@@ -3,12 +3,12 @@
 var _tut_1 = [
     {
         "_id": 13373,
-        "N": "현실 속 환상극·연기 포상",
-        "S": "튜토리얼",
+        "N": "Imaginarium Theater: Thespian Trove",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RoleCombat_PoseShop",
-                "D": "「연극 보상」에 있는 「공연 비결」은 「현실 속 환상극」의 시즌 초기화에 따라 갱신됩니다.<br>교환한 「공연 비결」은 상응하는 캐릭터의 촬영 화면에서 사용할 수 있습니다"
+                "D": "The Thespian Tricks available from the Thespian Trove will be reset along with each new season of the Imaginarium Theater.<br>After exchanging for Thespian Tricks, you can use them on the corresponding character's photo page."
             }
         ],
         "Y": 4,
@@ -16,12 +16,12 @@ var _tut_1 = [
     },
     {
         "_id": 13378,
-        "N": "",
-        "S": "",
+        "N": "Imaginarium Theater: Challenge Rewards",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RoleCombat_BasicRule04",
-                "D": "「현실 속 환상극」 공연 도전 완료를 완료하면 다양한 보상을 획득할 수 있습니다. 공연 도전 @3#막을 완료하면 울피의 「연극 보상」이 해금되고 「장난감 메달」로 「공연 비결」을 교환할 수 있습니다"
+                "D": "After completing Performance Challenges in the \"Imaginarium Theater,\" you can earn various goods from both \"Debut Performance Gifts\" and \"Performance Tour Rewards.\" Clearing the Performance Challenge in at least @3# Acts will unlock Wolfy's \"Thespian Trove.\" There, you can exchange Toy Medals for Thespian Tricks."
             }
         ],
         "Y": 4,
@@ -29,16 +29,16 @@ var _tut_1 = [
     },
     {
         "_id": 13345,
-        "N": "현실 속 환상극·파티 설정",
-        "S": "튜토리얼",
+        "N": "Imaginarium Theater: Party Setup",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RoleCombat_BattleRule01",
-                "D": "도전 중에 재도전을 통해 파티 라인업을 변경하고 다시 도전할 수 있습니다. 출전 캐릭터 라인업을 적절히 배치하는 것이 바로 공연 도전 완료의 중요한 열쇠입니다"
+                "D": "As the challenge proceeds, you can use \"Retry Challenge\" to change your party setup and try the challenge again. The composition of your party setup is key to completing your performance."
             },
             {
                 "I": "UI_RoleCombat_BattleRule02",
-                "D": "공연에 참여한 모든 캐릭터는 시작부터 내구력을 각각 2pt 보유합니다. 전투 사건을 완료할 때마다 내구력이 1pt 소모되고, 대기 라인업에서 랜덤으로 1명의 캐릭터를 선택해 파티에 가입시킵니다"
+                "D": "Each character who takes part in the performance will start with @2# Vigor. Each time they complete a Combat Event, they will lose @1# Vigor, and @1#random character from your Standby Characters will be selected to join the Deployable Team."
             }
         ],
         "Y": 4,
@@ -46,20 +46,20 @@ var _tut_1 = [
     },
     {
         "_id": 13344,
-        "N": "현실 속 환상극·공연 사건",
-        "S": "튜토리얼",
+        "N": "Imaginarium Theater: Performance Events",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RoleCombat_EventRule01",
-                "D": "「현실 속 환상극」 도전 중에 다양한 사건이 벌어집니다. 그중 동료 사건에서는 캐릭터를 대기 파티로 초대할 수 있습니다. 기묘한 버프는 파티에 버프 효과를 제공합니다. 신비한 수확은 일정 보조 효과를 제공하지만, 가끔 리스크가 동반됩니다"
-            },
-            {
-                "I": "UI_RoleCombat_EventRule03",
-                "D": "동료 사건, 기묘한 버프 또는 신비한 수확을 선택하면 남은 남은 전투 사건을 제외한 모든 대기 사건의 대기열이 초기화됩니다.<br>예비 파티와 대기 파티에 가입하지 못한 캐릭터는 관객으로서 일정 확률로 동료 사건과 기묘한 버프에 관중의 응원을 보내, 추가 버프를 제공합니다"
+                "D": "All sorts of events can happen during an Imaginarium Theater challenge. Of these, Companion Events allow you to invite character(s) into your Deployable Team. Wondrous Boons can grant your party combat buffs. Mystery Caches can grant specific buffs but also carry a certain amount of risk."
             },
             {
                 "I": "UI_RoleCombat_EventRule02",
-                "D": "전투 사건을 선택하면 무대에 진입하고 현재 공연 도전을 시작할 수 있습니다"
+                "D": "After selecting a Combat Event, step on stage and begin the Performance Challenge."
+            },
+            {
+                "I": "UI_RoleCombat_EventRule03",
+                "D": "After selecting Companion Events, Wondrous Boons, or Mystery Caches, the lineup of selectable events will be reset. Only the remaining Combat Events will be retained.<br>Characters who have yet to be added to the Standby Characters or Deployable Team have a chance to provide External Audience Support for Companion Events and Wondrous Boons, bringing additional benefits."
             }
         ],
         "Y": 4,
@@ -67,20 +67,20 @@ var _tut_1 = [
     },
     {
         "_id": 13343,
-        "N": "현실 속 환상극·도전 시작",
-        "S": "튜토리얼",
+        "N": "Imaginarium Theater: Begin Challenge",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_RoleCombat_BasicRule01",
-                "D": "연극 준비실에 있는 「환상극의 책」을 통해 「현실 속 환상극」 도전을 시작할 수 있습니다"
+                "D": "You can use the Tome of Reveries in the theater prep room to start the \"Imaginarium Theater\" challenge."
             },
             {
                 "I": "UI_RoleCombat_BasicRule02",
-                "D": "일정 시간마다 「현실 속 환상극」의 연극 주제가 변경됩니다. 참여 조건과 초청 캐릭터도 변경됩니다.<br>시즌 개막 캐릭터는 환상 축복을 획득해 공연 도전과 티바트 모험 중에 특수한 버프를 받습니다"
+                "D": "The theme of the \"Imaginarium Theater\" will change every so often, with the participation conditions and special guest characters changing along with it.<br>The Opening Characters of each season will gain Fantastical Blessings, which will grant them special buffs in Performance Challenges and in your adventures across Teyvat."
             },
             {
                 "I": "UI_RoleCombat_BasicRule03",
-                "D": "참여 조건의 제한에 따라 파티를 구성해 도전을 진행하세요. 캐릭터마다 시작부터 「내구력」을 @2#pt 보유합니다. 공연 도전을 클리어할 때마다 내구력이 @1#pt 감소합니다"
+                "D": "You must select companions to form your party for the challenges according to the restrictions set by performance requirements. Each character starts with @2# Vigor. Each time they complete an Act's Performance Challenge, they will lose @1# Vigor."
             }
         ],
         "Y": 4,
@@ -88,24 +88,24 @@ var _tut_1 = [
     },
     {
         "_id": 13352,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "교전 유닛을 선택하면 아군 진지의 배치 가능 구역에 배치할 수 있습니다.<br>교전 유닛이 배치되면 자동으로 적 진지의 깊숙한 곳을 향해 이동하며 전투합니다"
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
-                "D": "대장 전투 스킬은 3회 사용할 수 있습니다.<br>짧게 누르면 바로 전투 스킬을 발동할 수 있습니다. 홀드하면 조준을 진행할 수 있고, 조준 기간 동안 대시와 점프를 통해 발동을 취소할 수 있습니다"
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
             },
             {
                 "I": "UI_Activity_MvM_03",
-                "D": "각 교전 유닛 사이에는 상성 규칙이 있습니다: 근접 유닛은 원거리 유닛에게 유리합니다. 원거리 유닛은 공중 유닛에게 유리합니다.<br>또한 범위 피해를 주는 유닛은 소대 유닛에게 유리합니다"
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
             },
             {
                 "I": "UI_Activity_MvM_04",
-                "D": "튼튼한 전방 유닛은 더 많은 피해를 감당해 다른 유닛을 어느 정도 보호합니다"
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
             }
         ],
         "Y": 3,
@@ -113,32 +113,36 @@ var _tut_1 = [
     },
     {
         "_id": 13354,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "교전 유닛을 선택하면 아군 진지의 배치 가능 구역에 배치할 수 있습니다.<br>교전 유닛이 배치되면 자동으로 적 진지의 깊숙한 곳을 향해 이동하며 전투합니다"
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
-                "D": "대장 전투 스킬은 3회 사용할 수 있습니다.<br>짧게 누르면 바로 전투 스킬을 발동할 수 있습니다. 홀드하면 조준을 진행할 수 있고, 조준 기간 동안 대시와 점프를 통해 발동을 취소할 수 있습니다"
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
             },
             {
                 "I": "UI_Activity_MvM_03",
-                "D": "각 교전 유닛 사이에는 상성 규칙이 있습니다: 근접 유닛은 원거리 유닛에게 유리합니다. 원거리 유닛은 공중 유닛에게 유리합니다.<br>또한 범위 피해를 주는 유닛은 소대 유닛에게 유리합니다"
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
             },
             {
                 "I": "UI_Activity_MvM_04",
-                "D": "튼튼한 전방 유닛은 더 많은 피해를 감당해 다른 유닛을 어느 정도 보호합니다"
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+            },
+            {
+                "I": "UI_Activity_MvM_14",
+                "D": "During Assault Scenarios, your goal is to use combat units to destroy the opposing base."
             },
             {
                 "I": "UI_Activity_MvM_11",
-                "D": "거점 장치가 파괴된 후, 일정 시간 내에 상대의 거점 장치로 초기화됩니다.<br>아군 거점 장치 주변에 유닛을 배치할 수 있습니다"
+                "D": "Stronghold Mechanisms will be reset as an enemy Stronghold Mechanism a short time after they are destroyed.<br>Units can be deployed near your own Stronghold Mechanisms."
             },
             {
                 "I": "UI_Activity_MvM_13",
-                "D": "주변에 한 진영의 유닛만 존재할 경우, 거점 깃발은 일정 시간 후 해당 진영이 점령합니다.<br>깃발을 장악한 진영의 유닛 배치 속도가 25% 증가합니다, 또한 아군은 장악한 깃발 주변에 유닛을 배치할 수 있습니다"
+                "D": "When there are only units from a single faction nearby, the Stronghold Flag will be captured by the faction after a certain period.<br>The faction controlling the Flag gains deployable units 25% faster. When you control the Flag, you can deploy units nearby."
             }
         ],
         "Y": 3,
@@ -146,36 +150,40 @@ var _tut_1 = [
     },
     {
         "_id": 13355,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "교전 유닛을 선택하면 아군 진지의 배치 가능 구역에 배치할 수 있습니다.<br>교전 유닛이 배치되면 자동으로 적 진지의 깊숙한 곳을 향해 이동하며 전투합니다"
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             },
             {
                 "I": "UI_Activity_MvM_02",
-                "D": "대장 전투 스킬은 3회 사용할 수 있습니다.<br>짧게 누르면 바로 전투 스킬을 발동할 수 있습니다. 홀드하면 조준을 진행할 수 있고, 조준 기간 동안 대시와 점프를 통해 발동을 취소할 수 있습니다"
+                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
             },
             {
                 "I": "UI_Activity_MvM_03",
-                "D": "각 교전 유닛 사이에는 상성 규칙이 있습니다: 근접 유닛은 원거리 유닛에게 유리합니다. 원거리 유닛은 공중 유닛에게 유리합니다.<br>또한 범위 피해를 주는 유닛은 소대 유닛에게 유리합니다"
+                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
             },
             {
                 "I": "UI_Activity_MvM_04",
-                "D": "튼튼한 전방 유닛은 더 많은 피해를 감당해 다른 유닛을 어느 정도 보호합니다"
+                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
             },
             {
                 "I": "UI_Activity_MvM_21",
-                "D": "방어 계획 도전은 3라운드로 구성되어 있으며, 라운드마다 적이 다른 방향에서 습격해 옵니다. 전투에서 아군의 거점을 보호해 피해를 최소화하세요"
+                "D": "Defense Scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
             },
             {
                 "I": "UI_Activity_MvM_22",
-                "D": "적 유닛이 처치되면 지원 비콘을 드랍합니다.<br>지원 비콘은 아군 교전 유닛과 장치 배치에 사용할 수 있습니다"
+                "D": "After combat units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and frontline buildings."
+            },
+            {
+                "I": "UI_Activity_MvM_24",
+                "D": "During Defense Scenarios, when deploying combat units, their defensive zones will be visible. Once an opponent enters this zone, the unit will lock onto and initiate combat against them."
             },
             {
                 "I": "UI_Activity_MvM_23",
-                "D": "방어 계획에서 아군의 전투 유닛이 전투를 이탈하면, 최초에 배치되었던 위치로 돌아갑니다. 배치 시 위치를 고려해 주세요"
+                "D": "During Defense Scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
             }
         ],
         "Y": 3,
@@ -183,12 +191,16 @@ var _tut_1 = [
     },
     {
         "_id": 13356,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
+                "I": "UI_Activity_MvM_14",
+                "D": "During Assault Scenarios, your goal is to use combat units to destroy the opposing base."
+            },
+            {
                 "I": "UI_Activity_MvM_11",
-                "D": "거점 장치가 파괴된 후, 일정 시간 내에 상대의 거점 장치로 초기화됩니다.<br>아군 거점 장치 주변에 유닛을 배치할 수 있습니다"
+                "D": "Stronghold Mechanisms will be reset as an enemy Stronghold Mechanism a short time after they are destroyed.<br>Units can be deployed near your own Stronghold Mechanisms."
             }
         ],
         "Y": 3,
@@ -196,12 +208,12 @@ var _tut_1 = [
     },
     {
         "_id": 13357,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_MvM_13",
-                "D": "주변에 한 진영의 유닛만 존재할 경우, 거점 깃발은 일정 시간 후 해당 진영이 점령합니다.<br>깃발을 장악한 진영의 유닛 배치 속도가 25% 증가합니다, 또한 아군은 장악한 깃발 주변에 유닛을 배치할 수 있습니다"
+                "D": "When there are only units from a single faction nearby, the Stronghold Flag will be captured by the faction after a certain period.<br>The faction controlling the Flag gains deployable units 25% faster. When you control the Flag, you can deploy units nearby."
             }
         ],
         "Y": 3,
@@ -209,20 +221,24 @@ var _tut_1 = [
     },
     {
         "_id": 13358,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_MvM_21",
-                "D": "방어 계획 도전은 3라운드로 구성되어 있으며, 라운드마다 적이 다른 방향에서 습격해 옵니다. 전투에서 아군의 거점을 보호해 피해를 최소화하세요"
+                "D": "Defense Scenarios consist of 3 rounds. In each round, enemies will attack from different directions. You must protect your own Stronghold through the battle, taking as little damage as possible."
             },
             {
                 "I": "UI_Activity_MvM_22",
-                "D": "적 유닛이 처치되면 지원 비콘을 드랍합니다.<br>지원 비콘은 아군 교전 유닛과 장치 배치에 사용할 수 있습니다"
+                "D": "After combat units are defeated, they will drop Support Beacons.<br>Support Beacons can be used to deploy allied combat units and frontline buildings."
+            },
+            {
+                "I": "UI_Activity_MvM_24",
+                "D": "During Defense Scenarios, when deploying combat units, their defensive zones will be visible. Once an opponent enters this zone, the unit will lock onto and initiate combat against them."
             },
             {
                 "I": "UI_Activity_MvM_23",
-                "D": "방어 계획에서 아군의 전투 유닛이 전투를 이탈하면, 최초에 배치되었던 위치로 돌아갑니다. 배치 시 위치를 고려해 주세요"
+                "D": "During Defense Scenarios, after your combat units are no longer engaged in battle, they will return to the position they were originally deployed to. When deploying, take care to choose appropriately."
             }
         ],
         "Y": 3,
@@ -230,12 +246,12 @@ var _tut_1 = [
     },
     {
         "_id": 13359,
-        "N": "연합 군사 모의전",
-        "S": "튜토리얼",
+        "N": "Mutual Security Enhancing Simulation",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "교전 유닛을 선택하면 아군 진지의 배치 가능 구역에 배치할 수 있습니다.<br>교전 유닛이 배치되면 자동으로 적 진지의 깊숙한 곳을 향해 이동하며 전투합니다"
+                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
             }
         ],
         "Y": 3,
@@ -243,16 +259,16 @@ var _tut_1 = [
     },
     {
         "_id": 13360,
-        "N": "「변화무쌍한 전장」",
-        "S": "튜토리얼",
+        "N": "\"Endless Forms Most Martial\"",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_AcrobaticsBattle_01",
-                "D": "「변화무쌍한 전장」에서 @지정된 방식으로 적을 처치#하면, 도전 목표 진도를 누적할 수 있습니다. 다른 방식으로 적을 처치하면 도전 목표 진도가 누적되지 않습니다"
+                "D": "In \"Endless Forms Most Martial,\" you need to @defeat opponents in the specified manner# to accumulate progress towards the challenge goals. Defeating them in other ways will not grant progress toward challenge goals."
             },
             {
                 "I": "UI_Activity_AcrobaticsBattle_02",
-                "D": "적을 처치하면 상변 값을 누적할 수 있습니다. 상변 값을 충분히 누적하면 일정 시간 동안 지속되는 @「상변화」# 상태에 진입하고 @강력한 보너스 효과#를 획득해, 도전 목표를 더 빠르게 완수할 수 있습니다. 지정된 방식대로 적을 처치하면 상변 값이 더 빠르게 누적됩니다"
+                "D": "Defeat opponents to gain Phase Variance. Once you have enough Phase Variance, you will enter @Phase Shift# for a certain duration, gaining @powerful buff(s)# that can help you complete the challenge goals quickly. Defeat opponents in the specified manner to gain Phase Variance more quickly."
             }
         ],
         "Y": 3,
@@ -260,20 +276,20 @@ var _tut_1 = [
     },
     {
         "_id": 13361,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "엔지니어 브레스트가 샤티용의 도면을 개선해 만든 물대포 장난감. 안전한 오락용 물 원소 포탄을 발사할 수 있습니다.<br>물대포 발사 시, 예비 에너지를 소모합니다. 예비 에너지는 시간에 따라 천천히 회복되고, 충전 풍선을 격파하는 방식으로도 회복할 수 있습니다.<br>@이벤트 화면 하단의 「설정」에서 물대포의 조작감을 설정할 수 있습니다#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "이벤트에는 일반 풍선, 고급 풍선, 말썽 풍선, 연쇄 풍선, 충전 풍선과 같은 다양한 과녁 풍선이 있습니다.<br>스테이지 상세에서 각 과녁 풍선의 특수 효과를 확인할 수 있습니다"
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
-                "D": "일정 시간 내 연속으로 과녁 풍선을 명중하면 콤보가 누적됩니다. 높은 콤보를 유지하면 높은 점수를 획득할 수 있습니다…"
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
             }
         ],
         "Y": 3,
@@ -281,36 +297,36 @@ var _tut_1 = [
     },
     {
         "_id": 13362,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "엔지니어 브레스트가 샤티용의 도면을 개선해 만든 물대포 장난감. 안전한 오락용 물 원소 포탄을 발사할 수 있습니다.<br>물대포 발사 시, 예비 에너지를 소모합니다. 예비 에너지는 시간에 따라 천천히 회복되고, 충전 풍선을 격파하는 방식으로도 회복할 수 있습니다.<br>@이벤트 화면 하단의 「설정」에서 물대포의 조작감을 설정할 수 있습니다#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "이벤트에는 일반 풍선, 고급 풍선, 말썽 풍선, 연쇄 풍선, 충전 풍선과 같은 다양한 과녁 풍선이 있습니다.<br>스테이지 상세에서 각 과녁 풍선의 특수 효과를 확인할 수 있습니다"
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
-                "D": "일정 시간 내 연속으로 과녁 풍선을 명중하면 콤보가 누적됩니다. 높은 콤보를 유지하면 높은 점수를 획득할 수 있습니다…"
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "모든 프로젝트에서 「개량판 악어 대포」은 @사용 가능한 발사 모드 2가지#를 탑재했습니다. 이 2가지 발사 모드로 다양한 과녁 풍선 분포 상황에 대처할 수 있습니다.<br>기본 모드로 발사하는 포탄은 에너지 소모가 적습니다. 슈퍼 모드로 발사하는 포탄은 에너지 소모가 많고, 과녁 풍선에 명중 시 폭발합니다"
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "「일반 풍선」과 「고급 풍선」을 파괴하면 점수를 획득할 수 있습니다.<br>「연쇄 풍선」을 파괴하면 폭발이 발생해 주변에 있는 다른 과녁 풍선에 피해를 줍니다"
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "「충전 풍선」 격파 후 예비 에너지 일정량을 회복합니다. 회복하는 에너지는 「개량판 악어 대포」의 에너지 상한을 초과할 수 없습니다"
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "@자폭 명령#을 받은 과녁 풍선은 일정 시간 후 자폭하고 점수를 획득할 수 없습니다"
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             }
         ],
         "Y": 3,
@@ -318,44 +334,44 @@ var _tut_1 = [
     },
     {
         "_id": 13363,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "엔지니어 브레스트가 샤티용의 도면을 개선해 만든 물대포 장난감. 안전한 오락용 물 원소 포탄을 발사할 수 있습니다.<br>물대포 발사 시, 예비 에너지를 소모합니다. 예비 에너지는 시간에 따라 천천히 회복되고, 충전 풍선을 격파하는 방식으로도 회복할 수 있습니다.<br>@이벤트 화면 하단의 「설정」에서 물대포의 조작감을 설정할 수 있습니다#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "이벤트에는 일반 풍선, 고급 풍선, 말썽 풍선, 연쇄 풍선, 충전 풍선과 같은 다양한 과녁 풍선이 있습니다.<br>스테이지 상세에서 각 과녁 풍선의 특수 효과를 확인할 수 있습니다"
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
-                "D": "일정 시간 내 연속으로 과녁 풍선을 명중하면 콤보가 누적됩니다. 높은 콤보를 유지하면 높은 점수를 획득할 수 있습니다…"
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "모든 프로젝트에서 「개량판 악어 대포」은 @사용 가능한 발사 모드 2가지#를 탑재했습니다. 이 2가지 발사 모드로 다양한 과녁 풍선 분포 상황에 대처할 수 있습니다.<br>기본 모드로 발사하는 포탄은 에너지 소모가 적습니다. 슈퍼 모드로 발사하는 포탄은 에너지 소모가 많고, 과녁 풍선에 명중 시 폭발합니다"
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "「일반 풍선」과 「고급 풍선」을 파괴하면 점수를 획득할 수 있습니다.<br>「연쇄 풍선」을 파괴하면 폭발이 발생해 주변에 있는 다른 과녁 풍선에 피해를 줍니다"
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "「충전 풍선」 격파 후 예비 에너지 일정량을 회복합니다. 회복하는 에너지는 「개량판 악어 대포」의 에너지 상한을 초과할 수 없습니다"
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "@자폭 명령#을 받은 과녁 풍선은 일정 시간 후 자폭하고 점수를 획득할 수 없습니다"
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             },
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "가로 모드에서 발사한 포탄은 한 번에 가로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다. 세로 모드에서 발사한 포탄은 한 번에 세로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다"
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
-                "D": "「말썽 풍선」을 파괴하면 일정 점수를 잃고 @현재 콤보 수가 초기화됩니다#"
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
             }
         ],
         "Y": 3,
@@ -363,56 +379,56 @@ var _tut_1 = [
     },
     {
         "_id": 13364,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "엔지니어 브레스트가 샤티용의 도면을 개선해 만든 물대포 장난감. 안전한 오락용 물 원소 포탄을 발사할 수 있습니다.<br>물대포 발사 시, 예비 에너지를 소모합니다. 예비 에너지는 시간에 따라 천천히 회복되고, 충전 풍선을 격파하는 방식으로도 회복할 수 있습니다.<br>@이벤트 화면 하단의 「설정」에서 물대포의 조작감을 설정할 수 있습니다#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "이벤트에는 일반 풍선, 고급 풍선, 말썽 풍선, 연쇄 풍선, 충전 풍선과 같은 다양한 과녁 풍선이 있습니다.<br>스테이지 상세에서 각 과녁 풍선의 특수 효과를 확인할 수 있습니다"
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
-                "D": "일정 시간 내 연속으로 과녁 풍선을 명중하면 콤보가 누적됩니다. 높은 콤보를 유지하면 높은 점수를 획득할 수 있습니다…"
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "모든 프로젝트에서 「개량판 악어 대포」은 @사용 가능한 발사 모드 2가지#를 탑재했습니다. 이 2가지 발사 모드로 다양한 과녁 풍선 분포 상황에 대처할 수 있습니다.<br>기본 모드로 발사하는 포탄은 에너지 소모가 적습니다. 슈퍼 모드로 발사하는 포탄은 에너지 소모가 많고, 과녁 풍선에 명중 시 폭발합니다"
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "「일반 풍선」과 「고급 풍선」을 파괴하면 점수를 획득할 수 있습니다.<br>「연쇄 풍선」을 파괴하면 폭발이 발생해 주변에 있는 다른 과녁 풍선에 피해를 줍니다"
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "「충전 풍선」 격파 후 예비 에너지 일정량을 회복합니다. 회복하는 에너지는 「개량판 악어 대포」의 에너지 상한을 초과할 수 없습니다"
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "@자폭 명령#을 받은 과녁 풍선은 일정 시간 후 자폭하고 점수를 획득할 수 없습니다"
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             },
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "가로 모드에서 발사한 포탄은 한 번에 가로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다. 세로 모드에서 발사한 포탄은 한 번에 세로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다"
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
-                "D": "「말썽 풍선」을 파괴하면 일정 점수를 잃고 @현재 콤보 수가 초기화됩니다#"
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
             },
             {
                 "I": "UI_Activity_Watergun_10",
-                "D": "탱탱 풍선은 거대한 과녁 풍선입니다. 아주 튼튼해서 여러 번 명중해야만 파괴할 수 있습니다.<br>해당 풍선을 파괴하면 대량의 점수를 획득할 수 있으며, @파괴 속도가 빠를수록 더 높은 점수를 획득합니다#"
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and have very high durability, requiring multiple hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
             },
             {
                 "I": "UI_Activity_Watergun_11",
-                "D": "탱탱 풍선은 짧은 시간 동안 약점을 노출합니다. 약점 노출 시간이 끝나기 전에 @일정 수량의 약점을 파괴#하면 탱탱 풍선이 일정 시간 동안 그로기 상태에 빠집니다.<br>@그로기 상태의 탱탱 풍선을 맞히면 탱탱 풍선에게 더 큰 피해를 줄 수 있습니다#"
+                "D": "Tenacious Blubberballs will briefly expose their weak points. Only by @destroying a certain number of weak points# can you cause them to enter a stunned state."
             },
             {
                 "I": "UI_Activity_Watergun_12",
-                "D": "탱탱 풍선은 물고기를 소환해 물고기가 자신을 중심으로 빙글빙글 돌게 합니다. 물고기가 존재하는 동안 일정 시간마다 탱탱 풍선의 내구도가 회복됩니다.@모든 물고기가 격파된 후#, 탱탱 풍선은 기절 상태에 빠지고 「개량판 악어 대포」의 예비 에너지가 회복됩니다"
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, the Tenacious Blubberball will enter the \"Fortitude\" state, in which it will take no damage and its durability will be periodically restored. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -420,60 +436,60 @@ var _tut_1 = [
     },
     {
         "_id": 13365,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_01",
-                "D": "엔지니어 브레스트가 샤티용의 도면을 개선해 만든 물대포 장난감. 안전한 오락용 물 원소 포탄을 발사할 수 있습니다.<br>물대포 발사 시, 예비 에너지를 소모합니다. 예비 에너지는 시간에 따라 천천히 회복되고, 충전 풍선을 격파하는 방식으로도 회복할 수 있습니다.<br>@이벤트 화면 하단의 「설정」에서 물대포의 조작감을 설정할 수 있습니다#"
+                "D": "Working off of the blueprints left behind by Chatillon, the engineer Brest made improvements to this iteration of the toy watercannon, allowing it to safely use Hydro-elemental ammo for entertainment purposes.<br>When the watercannon fires, it will consume its Energy Reserve. The Energy Reserve is slowly replenished over time, but it can also be restored by hitting EZ-Charge Balls.<br>@You can adjust the watercannon controls under the \"Settings\" in the Event UI.#"
             },
             {
                 "I": "UI_Activity_Watergun_02",
-                "D": "이벤트에는 일반 풍선, 고급 풍선, 말썽 풍선, 연쇄 풍선, 충전 풍선과 같은 다양한 과녁 풍선이 있습니다.<br>스테이지 상세에서 각 과녁 풍선의 특수 효과를 확인할 수 있습니다"
+                "D": "There are many kinds of Target Balls: Ordinormie Balls, Tinyvantage Balls, Dual-Charged Balls, EZ-Charge Balls, and Brouhaha Balls.<br>You can view the various unique effects of these Target Balls under stage specifics."
             },
             {
                 "I": "UI_Activity_Watergun_03",
-                "D": "일정 시간 내 연속으로 과녁 풍선을 명중하면 콤보가 누적됩니다. 높은 콤보를 유지하면 높은 점수를 획득할 수 있습니다…"
+                "D": "Hitting Target Balls successively within a fixed amount of time will build your Combo. Maintaining a high Combo is key to getting a high score..."
             },
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "모든 프로젝트에서 「개량판 악어 대포」은 @사용 가능한 발사 모드 2가지#를 탑재했습니다. 이 2가지 발사 모드로 다양한 과녁 풍선 분포 상황에 대처할 수 있습니다.<br>기본 모드로 발사하는 포탄은 에너지 소모가 적습니다. 슈퍼 모드로 발사하는 포탄은 에너지 소모가 많고, 과녁 풍선에 명중 시 폭발합니다"
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "「일반 풍선」과 「고급 풍선」을 파괴하면 점수를 획득할 수 있습니다.<br>「연쇄 풍선」을 파괴하면 폭발이 발생해 주변에 있는 다른 과녁 풍선에 피해를 줍니다"
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "「충전 풍선」 격파 후 예비 에너지 일정량을 회복합니다. 회복하는 에너지는 「개량판 악어 대포」의 에너지 상한을 초과할 수 없습니다"
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "@자폭 명령#을 받은 과녁 풍선은 일정 시간 후 자폭하고 점수를 획득할 수 없습니다"
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             },
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "가로 모드에서 발사한 포탄은 한 번에 가로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다. 세로 모드에서 발사한 포탄은 한 번에 세로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다"
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
-                "D": "「말썽 풍선」을 파괴하면 일정 점수를 잃고 @현재 콤보 수가 초기화됩니다#"
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
             },
             {
                 "I": "UI_Activity_Watergun_10",
-                "D": "탱탱 풍선은 거대한 과녁 풍선입니다. 아주 튼튼해서 여러 번 명중해야만 파괴할 수 있습니다.<br>해당 풍선을 파괴하면 대량의 점수를 획득할 수 있으며, @파괴 속도가 빠를수록 더 높은 점수를 획득합니다#"
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and have very high durability, requiring multiple hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
             },
             {
                 "I": "UI_Activity_Watergun_11",
-                "D": "탱탱 풍선은 짧은 시간 동안 약점을 노출합니다. 약점 노출 시간이 끝나기 전에 @일정 수량의 약점을 파괴#하면 탱탱 풍선이 일정 시간 동안 그로기 상태에 빠집니다.<br>@그로기 상태의 탱탱 풍선을 맞히면 탱탱 풍선에게 더 큰 피해를 줄 수 있습니다#"
+                "D": "Tenacious Blubberballs will briefly expose their weak points. Only by @destroying a certain number of weak points# can you cause them to enter a stunned state."
             },
             {
                 "I": "UI_Activity_Watergun_12",
-                "D": "탱탱 풍선은 물고기를 소환해 물고기가 자신을 중심으로 빙글빙글 돌게 합니다. 물고기가 존재하는 동안 일정 시간마다 탱탱 풍선의 내구도가 회복됩니다.@모든 물고기가 격파된 후#, 탱탱 풍선은 기절 상태에 빠지고 「개량판 악어 대포」의 예비 에너지가 회복됩니다"
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, the Tenacious Blubberball will enter the \"Fortitude\" state, in which it will take no damage and its durability will be periodically restored. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_13",
-                "D": "탱탱 풍선은 물고기를 소환해 필드에서 자유롭게 움직이게 합니다. 물고기가 존재하는 동안 탱탱 풍선은 은신 및 무적 상태에 진입합니다.@모든 물고기가 격파된 후#, 탱탱 풍선은 기절 상태에 빠지고 은신 상태가 해제되며, 「개량판 악어 대포」의 예비 에너지가 회복됩니다"
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and will not take any damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned and it will lose its concealment.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -481,24 +497,24 @@ var _tut_1 = [
     },
     {
         "_id": 13366,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_07",
-                "D": "모든 프로젝트에서 「개량판 악어 대포」은 @사용 가능한 발사 모드 2가지#를 탑재했습니다. 이 2가지 발사 모드로 다양한 과녁 풍선 분포 상황에 대처할 수 있습니다.<br>기본 모드로 발사하는 포탄은 에너지 소모가 적습니다. 슈퍼 모드로 발사하는 포탄은 에너지 소모가 많고, 과녁 풍선에 명중 시 폭발합니다"
+                "D": "In each attraction, the \"Improved Crococannon\" is equipped with @two different firing modes,# and these modes can be used to handle different kinds of Target Ball setups.<br>Standard Mode consumes less energy, while Overdrive consumes more energy, and causes an explosion when Target Balls are hit."
             },
             {
                 "I": "UI_Activity_Watergun_04",
-                "D": "「일반 풍선」과 「고급 풍선」을 파괴하면 점수를 획득할 수 있습니다.<br>「연쇄 풍선」을 파괴하면 폭발이 발생해 주변에 있는 다른 과녁 풍선에 피해를 줍니다"
+                "D": "Destroying Ordinormie Balls and Tinyvantage Balls will grant you points.<br>Destroying a Dual-Charged Ball will cause an explosion that deals DMG to nearby Target Balls and scores points."
             },
             {
                 "I": "UI_Activity_Watergun_05",
-                "D": "「충전 풍선」 격파 후 예비 에너지 일정량을 회복합니다. 회복하는 에너지는 「개량판 악어 대포」의 에너지 상한을 초과할 수 없습니다"
+                "D": "After breaking an EZ-Charge Ball, you will score points and replenish your Energy Reserve slightly. The amount restored cannot exceed the maximum energy of the Improved Crococannon."
             },
             {
                 "I": "UI_Activity_Watergun_09",
-                "D": "@자폭 명령#을 받은 과녁 풍선은 일정 시간 후 자폭하고 점수를 획득할 수 없습니다"
+                "D": "Target Balls affected by the @Self-Destruct Protocol# will self-destruct after a period of time. Target Balls that self-destruct will not count toward your score."
             }
         ],
         "Y": 3,
@@ -506,16 +522,16 @@ var _tut_1 = [
     },
     {
         "_id": 13367,
-        "N": "물대포 이중주",
-        "S": "튜토리얼",
+        "N": "Spino Doubleblaster",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_08",
-                "D": "가로 모드에서 발사한 포탄은 한 번에 가로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다. 세로 모드에서 발사한 포탄은 한 번에 세로로 밀집된 3개의 과녁 풍선을 맞힐 수 있습니다"
+                "D": "Firing a Horizontal Salvo can hit and pierce through three targets that are lined up horizontally at once. Firing a Vertical Salvo can hit and pierce through a vertical line of three at once."
             },
             {
                 "I": "UI_Activity_Watergun_06",
-                "D": "「말썽 풍선」을 파괴하면 일정 점수를 잃고 @현재 콤보 수가 초기화됩니다#"
+                "D": "Destroying Brouhaha Balls will deduct points from your score and @end your current Combo#."
             }
         ],
         "Y": 3,
@@ -523,20 +539,20 @@ var _tut_1 = [
     },
     {
         "_id": 13368,
-        "N": "탱탱 풍선",
-        "S": "튜토리얼",
+        "N": "Tenacious Blubberballs",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_10",
-                "D": "탱탱 풍선은 거대한 과녁 풍선입니다. 아주 튼튼해서 여러 번 명중해야만 파괴할 수 있습니다.<br>해당 풍선을 파괴하면 대량의 점수를 획득할 수 있으며, @파괴 속도가 빠를수록 더 높은 점수를 획득합니다#"
+                "D": "Tenacious Blubberballs are exceptionally large Target Balls, and have very high durability, requiring multiple hits to be destroyed.<br>Destroying them will net you a ton of points, and @the faster you break them, the more points you get#."
             },
             {
                 "I": "UI_Activity_Watergun_11",
-                "D": "탱탱 풍선은 짧은 시간 동안 약점을 노출합니다. 약점 노출 시간이 끝나기 전에 @일정 수량의 약점을 파괴#하면 탱탱 풍선이 일정 시간 동안 그로기 상태에 빠집니다.<br>@그로기 상태의 탱탱 풍선을 맞히면 탱탱 풍선에게 더 큰 피해를 줄 수 있습니다#"
+                "D": "Tenacious Blubberballs will briefly expose their weak points. Only by @destroying a certain number of weak points# can you cause them to enter a stunned state."
             },
             {
                 "I": "UI_Activity_Watergun_12",
-                "D": "탱탱 풍선은 물고기를 소환해 물고기가 자신을 중심으로 빙글빙글 돌게 합니다. 물고기가 존재하는 동안 일정 시간마다 탱탱 풍선의 내구도가 회복됩니다.@모든 물고기가 격파된 후#, 탱탱 풍선은 기절 상태에 빠지고 「개량판 악어 대포」의 예비 에너지가 회복됩니다"
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them school around itself. While Ichthyfish are present, the Tenacious Blubberball will enter the \"Fortitude\" state, in which it will take no damage and its durability will be periodically restored. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -544,12 +560,12 @@ var _tut_1 = [
     },
     {
         "_id": 13369,
-        "N": "탱탱 풍선",
-        "S": "튜토리얼",
+        "N": "Tenacious Blubberballs",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_Watergun_13",
-                "D": "탱탱 풍선은 물고기를 소환해 필드에서 자유롭게 움직이게 합니다. 물고기가 존재하는 동안 탱탱 풍선은 은신 및 무적 상태에 진입합니다.@모든 물고기가 격파된 후#, 탱탱 풍선은 기절 상태에 빠지고 은신 상태가 해제되며, 「개량판 악어 대포」의 예비 에너지가 회복됩니다"
+                "D": "Tenacious Blubberballs will summon Ichthyfish, and have them move around the field. While Ichthyfish are present, the Tenacious Blubberball will conceal itself and will not take any damage. @After all Ichthyfish are destroyed# the Tenacious Blubberball will be stunned and it will lose its concealment.<br>Each Ichthyfish destroyed will replenish the Energy Reserve of the Improved Crococannon."
             }
         ],
         "Y": 3,
@@ -557,24 +573,24 @@ var _tut_1 = [
     },
     {
         "_id": 13372,
-        "N": "힘찬 구상 모음집",
-        "S": "튜토리얼",
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_BulletHell01",
-                "D": "도전은 <color style='color:#ffcc33'>수집 단계#와 <color style='color:#ffcc33'>회피 단계#로 나뉘어져 있습니다. 단계는 서로 교대 진행됩니다. 제한 시간 내에 탄막 장치를 회피하고 미궁 코인을 수집해야 합니다. 미궁 코인을 수집하면 점수, 모험 기세, 기세 레벨을 획득합니다. <color style='color:#ffcc33'>기세 레벨이 높을수록 탄막 난이도가 높아지며, 미궁 코인의 품질도 높아집니다#"
+                "D": "The challenge is split into <color style='color:#ffcc33'>Collection# and <color style='color:#ffcc33'>Evasion# phases, with the two progressively alternating. You must evade the barrage from mechanisms while collecting Labyrinth Coins before time is up. Collect Labyrinth Coins to gain points, Adventure Risk, and Risk Level. <color style='color:#ffcc33'>The higher the Risk Level, the greater the volume of incoming fire, and the higher the quality of Labyrinth Coins#."
             },
             {
                 "I": "UI_Activity_BulletHell02",
-                "D": "탄막 장치는 일반탄, 추적탄, 광선망으로 구성되어 있습니다. 일반탄, 추적탄, 광선망에 명중 시 HP 포인트가 감소하고 소량의 모험 기세가 감소합니다.<color style='color:#ffcc33'>HP 포인트가 모두 소진되면 HP 포인트와 모험 기세 레벨이 초기화#되고 <color style='color:#ffcc33'>짧은 무적 상태#를 획득합니다. 캐릭터의 원소 보호막은 일반탄, 추적탄, 광선망을 막을 수 없습니다"
+                "D": "The mechanisms fire several types of ammo: Normal Bullets, Homing Rounds, and Laser Webs. You will lose HP after getting hit by Normal Bullets, Homing Rounds, or Laser Webs, and will also lose some Adventure Risk. <color style='color:#ffcc33'>If your HP gets zeroed out, it will be reset along with your Adventure Risk#, and you will gain <color style='color:#ffcc33'>temporary invincibility#. Elemental shields cannot block Normal Bullets, Homing Rounds, or Laser Webs."
             },
             {
                 "I": "UI_Activity_BulletHell04",
-                "D": "나쁜 마법사를 처치하면 미궁 코인을 획득합니다. 덩치가 큰 나쁜 마법사는 더 높은 HP를 보유하고 있습니다. <color style='color:#ffcc33'>원소전투 스킬#을 활용하면 더 효율적으로 나쁜 마법사를 처치할 수 있습니다"
+                "D": "Defeat Wicked Warlocks to earn Labyrinth Coins. larger Wicked Warlocks have higher HP. Use your <color style='color:#ffcc33'>Elemental Skill# to quickly defeat them."
             },
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "모험 특기를 적절히 활용해 탄막의 위험을 낮추고 득점 효율을 높이세요. <color style='color:#ffcc33'>한 번의 도전에서 최대 3회 사용할 수 있습니다#.<br>모험 특기 발동 후 <color style='color:#ffcc33'>동시에 아래 효과를 모두 획득#합니다:<br>1. <color style='color:#ffcc33'>필드 위의 탄막 장치가 미궁 코인으로 전환#됩니다.<br>2. <color style='color:#ffcc33'>캐릭터의 이동 속도가 증가하고, 캐릭터 행동 시 더 이상 스태미나를 소모하지 않으며, 무적 상태에 진입#합니다. 지속 시간: 7초.<br>3. 캐릭터가 <color style='color:#ffcc33'>자동 공격 영역#을 획득하고, 2초마다 범위 내 모든 목표를 1회 공격합니다. 지속 시간: 7초"
+                "D": "Use your Adventure Techniques well to decrease the threat of the bullet barrages and accrue score faster. <color style='color:#ffcc33'>Can be used up to 3 time(s) in a single challenge#.<br>After using your Adventure Technique, <color style='color:#ffcc33'>gain all the following effects at the same time#: 1. <br><color style='color:#ffcc33'>Turn all the incoming fire on the field from the mechanisms into Labyrinth Coins#.<br>2. <color style='color:#ffcc33'>Your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 7s.<br>3. Your character gains an <color style='color:#ffcc33'>Auto-Attack Aura#, which will automatically attack all Wicked Warlocks within range once every 2s for 7s."
             }
         ],
         "Y": 3,
@@ -582,12 +598,12 @@ var _tut_1 = [
     },
     {
         "_id": 13374,
-        "N": "힘찬 구상 모음집",
-        "S": "튜토리얼",
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "이번 스테이지의 모험 특기 발동 후, <color style='color:#ffcc33'>필드 위의 탄막이 미궁 코인으로 전환됩니다#. 한 번의 도전에서 최대 3회 사용할 수 있습니다"
+                "D": "After using this stage's Adventure Technique, <color style='color:#ffcc33'>all the incoming fire on the field will be turned into Labyrinth Coins#. Can be used up to 3 times per challenge."
             }
         ],
         "Y": 3,
@@ -595,12 +611,12 @@ var _tut_1 = [
     },
     {
         "_id": 13375,
-        "N": "힘찬 구상 모음집",
-        "S": "튜토리얼",
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "이번 스테이지의 모험 특기 발동 후, <color style='color:#ffcc33'>캐릭터의 이동 속도가 증가하고 캐릭터 행동 시 스태미나를 소모하지 않으며 무적 상태에 진입합니다#. 지속 시간: 10초. 한 번의 도전에서 최대 3회 사용할 수 있습니다"
+                "D": "After using this stage's Aventure Technique, <color style='color:#ffcc33'>your character's Movement SPD will be increased, their movement will not consume Stamina, and they will become invincible# for 10s. Can be used up to 3 times per challenge."
             }
         ],
         "Y": 3,
@@ -608,12 +624,12 @@ var _tut_1 = [
     },
     {
         "_id": 13376,
-        "N": "힘찬 구상 모음집",
-        "S": "튜토리얼",
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "이번 스테이지의 모험 특기 발동 후 캐릭터가 <color style='color:#ffcc33'>자동 공격 영역#을 획득하고, 2초마다 범위 내 모든 목표에게 1회 공격 합니다. 한 번의 도전에서 최대 3회 사용할 수 있습니다"
+                "D": "After using this stage's Adventure Technique, your character gains an <color style='color:#ffcc33'>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s. Can be used up to 3 times per challenge."
             }
         ],
         "Y": 3,
@@ -621,12 +637,12 @@ var _tut_1 = [
     },
     {
         "_id": 13377,
-        "N": "힘찬 구상 모음집",
-        "S": "튜토리얼",
+        "N": "Record of Reflective Writing",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Activity_BulletHell03",
-                "D": "이번 스테이지의 모험 특기 발동 후 <color style='color:#ffcc33'>아래 효과를 모두 획득합니다#:<br>1. <color style='color:#ffcc33'>필드 위의 탄막 장치가 미궁 코인으로 전환된다#.<br>2. <color style='color:#ffcc33'>캐릭터의 이동 속도가 증가하고, 캐릭터 행동 시 스태미나를 소모하지 않으며, 무적 상태에 진입한다#, 지속 시간: 10초.<br>3. 캐릭터가 <color style='color:#ffcc33'>자동 공격 영역#을 획득하고, 2초마다 범위 내 모든 목표를 1회 공격한다. 지속 시간: 10초"
+                "D": "After using this stage's Adventure Technique, <color style='color:#ffcc33'>gain all the following effects at the same time#: <br>1. <color style='color:#ffcc33'>Turn all the incoming fire on the field from the mechanisms into Labyrinth COins#.<br>2. <color style='color:#ffcc33'>Your character's movement speed will be increased, their movement will not consume Stamina, and they will become invincible# for 10s.<br>3. Your character gains an <color style='color:#ffcc33'>Auto-Attack Aura#, which will automatically attack all targets within range once every 2s for 10s."
             }
         ],
         "Y": 3,
@@ -634,16 +650,16 @@ var _tut_1 = [
     },
     {
         "_id": 13330,
-        "N": "용 후예의 친왕·스킬라",
-        "S": "튜토리얼",
+        "N": "Prince of Dragonborn: Scylla",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusJapalura01",
-                "D": "스킬라는 머나먼 과거에 용의 후예를 통솔하던 친왕으로, 육신은 잃어버렸지만 여전히 물살을 조종할 수 있는 힘이 있습니다.<br>스킬라 주변의 일정 범위 내에서는 고속 물살을 소환해 그에게 다가갈 수 있습니다. 상호작용 시 그는 격류를 소환해 캐릭터를 목표 지점으로 보내줍니다.<br>어디로 갈지 고민 중이라면 특정 오브젝트를 조준해보세요. 그가 뭔가를 얘기해 줄지도 모릅니다…"
+                "D": "Scylla was prince over the Dragonborn in the distant past. And though he has lost his bodily form, he can still command the currents.<br>When you get within a certain distance of him, you can summon high-speed currents to move to his side. Interact with him and ask him to summon intense currents to send you to a target location.<br>If you aim at specific targets when choosing where to go, he might have other things to say as well..."
             },
             {
                 "I": "UI_DITutorial_RemusJapalura02",
-                "D": "스킬라는 심해를 떠돕니다.<br>지난날의 바다를 탐사할 때 스킬라는 @캐릭터가 위치한 해역#으로 이동합니다"
+                "D": "Scylla will roam the ocean depths.<br>When you are exploring the Sea of Bygone Eras, he will move @according to the body of water you are in#."
             }
         ],
         "Y": 2,
@@ -651,20 +667,20 @@ var _tut_1 = [
     },
     {
         "_id": 13329,
-        "N": "고대 「악장」의 힘",
-        "S": "튜토리얼",
+        "N": "The Might of the Ancient \"Symphony\"",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusMagic01",
-                "D": "이미 멸망한 고대 문명의 신비하고 예측불가한 「악장」.<br>「악장」의 힘을 사용하면 @2가지 음파#를 방출할 수 있습니다"
+                "D": "The enigmatic \"symphony\" seems to be from a now-destroyed civilization.<br>You can use its power to unleash @two types of soundwaves#."
             },
             {
                 "I": "UI_DITutorial_RemusMagic02",
-                "D": "「악장」의 힘을 사용하면 음악 에너지로 구동되는 사물과 공명할 수 있습니다.<br>@{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#하면 주변에 있는 특정 사물을 멈추게 할 수 있습니다. @홀드해 울림 음파를 방출#하면 주변에 있는 특정 사물을 움직이거나, @정지 음파#의 영향을 받은 사물을 다시 활성화할 수 있습니다"
+                "D": "Use the power of the \"Symphony\" to resonate with entities that react to the power of music.<br>@Press to activate a Pause Soundwave# and cause specific objects in the area to stop moving. Continuously @Hold to activate a Play Soundwave#, which will cause specific objects in the area to start moving or reactivate entities affected by a @Pause Soundwave#."
             },
             {
                 "I": "UI_DITutorial_RemusMagic03",
-                "D": "「악장」의 힘에 영향을 받은 사물은 그 위에 @특수한 음표#가 표시됩니다. 특정 음파와 공명하면 위에 표시된 음표도 따라 변합니다.<br>음악으로 움직이는 사물이 모든 음파와 공명할 수 있는 것은 아닙니다. 대부분의 사물은 특정 음파의 영향만 받습니다"
+                "D": "@Special musical notes# float above objects that can be influenced by the power of the \"symphony.\" When they resonate with specific soundwaves, the notes above them will also change.<br>Not all objects that can be influenced by music can resonate with different soundwaves. Most of them can only interact with a specific soundwave."
             }
         ],
         "Y": 2,
@@ -672,24 +688,24 @@ var _tut_1 = [
     },
     {
         "_id": 13342,
-        "N": "예측 불허의 무대!",
-        "S": "튜토리얼",
+        "N": "An Unpredictable Stage!",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusMural01",
-                "D": "「빈 악보」를 장착하면 연주 장치를 가동해 화려한 무대 연주를 시작할 수 있습니다"
+                "D": "After you load a Blank Score, you can activate the performance device to begin a glorious on-stage performance!"
             },
             {
                 "I": "UI_DITutorial_RemusMural02",
-                "D": "연주 중에 무대 위에서는 선율에 따라 형태가 각기 다른 음표 방울들이 끊임없이 발사됩니다.<br>해당 기간 동안 일정 수량의 음표 방울을 수집하면 연주를 정상적으로 진행할 수 있습니다"
+                "D": "As you are performing, the stage will fire off Note Bubbles of different types.<br>If you can collect a certain number of Note Bubbles during this time, the performance will proceed normally."
             },
             {
                 "I": "UI_DITutorial_RemusMural03",
-                "D": "@{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#하면 「악장」의 힘으로 음표 방울을 멈추어 수집이 수월해집니다.<br>연주 과정 중에는 각종 예측불허의 상황이 발생할 수 있습니다. 어려움을 극복하고 연주를 완성하세요.<br>벽화에 있는 거함 포르투나호가 종점에 도착하면 연주는 완벽한 성공으로 끝나게 됩니다!"
+                "D": "Use the power of the \"symphony\" by @Pressing to unleash a Pause Soundwave# and cause the Note Bubbles to stop moving, all the better for you to collect them.<br>While you are performing, you might encounter all sorts of unexpected situations. Find a way to conquer these challenges and complete your performance.<br>Once the giant ship Fortuna in the mural reaches its destination, your performance will have reached its perfect conclusion!"
             },
             {
                 "I": "UI_DITutorial_RemusMural04",
-                "D": "벽화에 있는 배는 항해 도중 폭풍우를 만날 수 있습니다. @음표 방울을 수집#하면 보호막을 펼쳐 번개를 막을 수 있습니다. 만약 배가 제때 보호막을 펼치지 못해 침몰한다면 연주는 실패합니다.<br>폭풍우 기간 동안 무대에는 예측 불가한 낙뢰가 연주를 방해합니다. 낙뢰를 피하고 연주를 완성하세요!"
+                "D": "As the ship in the mural sails along, it will encounter storms, during which you must @collect Note Bubbles# to deploy a shield and weather the lightning. If the ship is sunk before it can deploy said shield, the performance will fail as well.<br>During a storm, the stage will also be subject to unpredictable thunderstrikes. Find a way to avoid them and complete the performance!"
             }
         ],
         "Y": 2,
@@ -697,16 +713,16 @@ var _tut_1 = [
     },
     {
         "_id": 13341,
-        "N": "마도서로 가득 찬 신비한 책장?",
-        "S": "튜토리얼",
+        "N": "A Mysterious Bookshelf Full of Grimoires?",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusMagicBookshelf01",
-                "D": "성에서 가끔 볼 수 있는 마도서 소장용 특수 책장.<br>성에서 찾은 마도서를 다시 책장에 돌려 놓으면, 그 안에 있는 음악의 에너지를 활성화할 수 있습니다"
+                "D": "You will sometimes find special bookshelves used to store grimoires within the castle.<br>Place the grimoires you find within the castle back onto the shelves to activate the musical power within."
             },
             {
                 "I": "UI_DITutorial_RemusMagicBookshelf02",
-                "D": "「악장」의 힘으로 활성된 책장과 공명할 수 있습니다. @홀드로 울림 음파를 방출#하면 마도서가 책장에서 날아가게 할 수 있습니다. 이때 @{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#하면 마도서를 공중에서 멈추게 할 수 있습니다.<br>날고있는 마도서를 적절한 위치에서 멈추게 하면 책장 뒤에 숨은 통로를 열 수 있을지도 모릅니다…"
+                "D": "Use the power of the \"symphony\" to resonate with activated bookshelves. @Hold to unleash a Play Soundwave# that will cause the grimoires to fly off the shelves, and @Press to unleash a Pause Soundwave# that will stop them in mid-air.<br>If you can stop the grimoires in just the right positions, perhaps you can open the routes hidden behind the bookshelves..."
             }
         ],
         "Y": 2,
@@ -714,16 +730,16 @@ var _tut_1 = [
     },
     {
         "_id": 13340,
-        "N": "신출귀몰한 마도서",
-        "S": "튜토리얼",
+        "N": "Mysterious Grimoires",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusMagicBook01",
-                "D": "질서 잃은 선율의 영향을 피해 책장을 떠나 성 안을 누비는 마도서.<br>올바른 타이밍에 @{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#하면 「악장」의 힘으로 공중에 멈추게 할 수 있습니다"
+                "D": "Grimoires that have left their bookshelf and appear out of nowhere in the castle due to the discordant melody's influence.<br>Seize the opportunity and use the power of the \"symphony\" by @Pressing to unleash a Pause Soundwave# and stop them in mid-air."
             },
             {
                 "I": "UI_DITutorial_RemusMagicBook02",
-                "D": "이런 마도서를 습득해 다시 @특수한 책장#에 돌려 놓으면, 그 안에 있는 힘을 활성화할 수 있을지도 모릅니다"
+                "D": "Pick the grimoires up and return them to the @special bookshelf# to perhaps activate some power within..."
             }
         ],
         "Y": 2,
@@ -731,12 +747,12 @@ var _tut_1 = [
     },
     {
         "_id": 13339,
-        "N": "소라 문어",
-        "S": "튜토리얼",
+        "N": "Washer Octopus",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusOctopus_01",
-                "D": "지난날의 문명이 남긴 소라와 기묘한 공생관계를 맺게 된 해저 생물. 오래된 멜로디를 끊임없이 부릅니다.<br>색이 다른 품종이 있는 것 같습니다. 그중 주황색 소라 문어는 @{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#해 공명할 수 있습니다. 파란색 소라 문어는 「악장」의 힘에 영향을 받지 않아서 다른 방식으로 상호작용해야 합니다"
+                "D": "These underwater creatures have achieved a marvelous symbiosis with the conches left behind by an ancient civilization, and they constantly play ancient melodies.<br>They seem to come in various colors. You can resonate with the orange Washer Octopi by @Pressing to unleash a Pause Soundwave#. You cannot do so with blue ones, who must be interacted with by other means."
             }
         ],
         "Y": 2,
@@ -744,16 +760,16 @@ var _tut_1 = [
     },
     {
         "_id": 13338,
-        "N": "묘음꽃과 찬란한 말미잘",
-        "S": "튜토리얼",
+        "N": "Wonderchime Flowers and Allochromatic Anemones",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusFansPlant_01",
-                "D": "심해에서 음악 에너지를 먹고사는 신비한 생물. 옆에 있는 찬란한 말미잘은 녀석이 음악을 수집하는 기관입니다.<br>@홀드로 울림 음파를 방출#하면 찬란한 말미잘의 방향을 바꿀 수 있습니다"
+                "D": "A mysterious life form in the deep seas that consumes musical energies. The Allochromatic Anemones next to it are actually the organ by which it receives music.<br>@Hold to unleash a Play Soundwave# and change the direction the Allochromatic Anemones are facing."
             },
             {
                 "I": "UI_DITutorial_RemusFansPlant_02",
-                "D": "찬란한 말미잘은 소라 문어가 부른 음악을 수집할 수 있습니다. 찬란한 말미잘이 음악을 수집하면 묘음꽃이 선율에 따라 흔들립니다.<br>수집한 음악에 따라 묘음꽃이 흔들리는 리듬도 변합니다"
+                "D": "Allochromatic Anemones can receive music played by Washer Octopi. When Allochromatic Anemones receive music, Wonderchime Flowers will start to sway according to the rhythm.<br>The beat to which these flowers sway will change based on the music received."
             }
         ],
         "Y": 2,
@@ -761,12 +777,12 @@ var _tut_1 = [
     },
     {
         "_id": 13337,
-        "N": "황금 초롱아귀!",
-        "S": "튜토리얼",
+        "N": "The Auric Anglerfish!",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusLanternFish01",
-                "D": "이미 멸망한 고대 문명이 모종의 특수한 목적을 가지고 육성한 의태 장치. 거대한 입에 뭔가 대단한 것이 숨겨져 있는 것 같습니다.<br>머리에 걸린 탐측 장치가 이상을 발견하면 거대한 입을 다뭅니다. 입에 있는 물건을 얻고 싶다면 녀석이 방심한 틈을 타 @꼬리 위치에서{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#해, 녀석의 움직임을 멈춘 다음 가져가세요…"
+                "D": "The long-destroyed ancient civilization raised these memetic devices for some unknown purpose. Their mouths contain some unknown, valuable treasure.<br>When the sensors on their heads discover something amiss, their mouths will close tightly. If you wish to obtain the treasure, you could sneak up on them and @Press to unleash a Pause Soundwave at their tails# to force them to stop moving before grabbing your due reward..."
             }
         ],
         "Y": 2,
@@ -774,12 +790,12 @@ var _tut_1 = [
     },
     {
         "_id": 13336,
-        "N": "산호초 속의 살랑 뱀장어",
-        "S": "튜토리얼",
+        "N": "Swaying Eels in the Coral Reefs",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusEelCoralReefs01",
-                "D": "이런 뱀장어는 심해의 산호초에 숨어 있습니다. 음악의 율동에 매우 민감하기 때문에 자극을 받으면 고개를 내밉니다.<br>녀석들이 @고개를 내밀 때# @{LAYOUT_PC#짧게 눌러}{LAYOUT_PS#짧게 눌러}{LAYOUT_MOBILE#짧은 터치로} 정지 음파를 방출#하면 뱀장어들은 산호초에 숨지 못하고 선율에 따라 흔들리기만 합니다…"
+                "D": "This sort of eel hides in the deep sea coral formations and is especially sensitive to musical melodies. When agitated by such, they will poke their heads out.<br>When @all their heads are sticking out#, @Press to unleash a Pause Soundwave# and cause them to be unable to duck back into the coral, leaving them bopping to the melody constantly..."
             }
         ],
         "Y": 2,
@@ -787,12 +803,12 @@ var _tut_1 = [
     },
     {
         "_id": 13335,
-        "N": "「자동 파이프」",
-        "S": "튜토리얼",
+        "N": "Autoharmonic Reed Pipes",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusTuner01",
-                "D": "음악에 심취한 고대 문명이 만든 자동 장치. 「악장」의 힘으로 음조를 정확히 조율해야 합니다.<br>@홀드로 울림 음파 방출하는 기간 동안# 조율판이 계속 움직입니다. @손을 떼# 특정 음표를 가리키게 하면 음조를 바꿀 수 있습니다.<br>한 세트의 「자동 파이프」 음조가 모두 정확하게 조율되면, 위에 표시된 음표가 변합니다. 정확한 음표에 대한 힌트는 주변에서 찾을 수 있을지도 모릅니다…"
+                "D": "An autoharmonic device built by an ancient civilization obsessed with music. It must be tuned to the correct mode using the power of the \"symphony.\"<br>@As you Hold and unleash Play Soundwaves#, the soundboard will keep sliding. @Release# to cause it to point at the specific note. This will allow you to change the tuning.<br>Once a set of Autoharmonic Reed Pipes have been appropriately tuned, the note floating above them will change. As to what the correct note is, you might be able to find clues nearby..."
             }
         ],
         "Y": 2,
@@ -800,12 +816,12 @@ var _tut_1 = [
     },
     {
         "_id": 13333,
-        "N": "용의 후예를 속박한 사슬",
-        "S": "튜토리얼",
+        "N": "Dragonborn-Suppressing Shackles",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_DITutorial_RemusChainPillar01",
-                "D": "스킬라를 속박하는 3개의 사슬은 각각 3개의 돌기둥에 얽혀있습니다. 「악장」의 힘을 이용해 @홀드로 울림 음파를 방출#하면 사슬을 해제할 수 있습니다.<br>오랜 시간이 지났기 때문에 간혹 돌기둥이 넝쿨에 얽혀 「악장」과 공명하지 못할 수 있습니다. 이때는 먼저 넝쿨을 제거해야만 사슬을 해제할 수 있습니다"
+                "D": "The three chains that bind Scylla are wrapped around three stone pillars. Use the power of the \"symphony\" and @Hold to unleash a Play Soundwave# that will remove them.<br>Due to the lengthy passage of time, the stone pillars will sometimes become overgrown with vines, making them unable to resonate with the \"symphony.\" Remove the vines first, and then remove the chains."
             }
         ],
         "Y": 2,
@@ -813,12 +829,12 @@ var _tut_1 = [
     },
     {
         "_id": 2149,
-        "N": "골렘 근위대",
-        "S": "신규 마물",
+        "N": "Praetorian Golem",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_207",
-                "D": "의지가 깃든 고대 골렘. 대리석으로 구성된 단단한 몸을 활용해 전투를 벌입니다. @바위 원소를 상대하는 방법#으로 맞서면 효과적으로 골렘의 방어를 무너뜨릴 수 있습니다"
+                "D": "An ancient golem infused with will that uses its resilient marble body in battle. Use @methods suited to dealing with Geo# to effectively defeat its defenses."
             }
         ],
         "Y": 1,
@@ -826,12 +842,12 @@ var _tut_1 = [
     },
     {
         "_id": 2148,
-        "N": "골렘 군단장",
-        "S": "신규 마물",
+        "N": "Legatus Golem",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_208",
-                "D": "대리석으로 구성된 단단한 몸으로 공격을 막고 음률과 화염으로 적을 섬멸하는 고대 골렘 군단장. @바위 원소를 상대하는 방법#으로 맞서면 효과적으로 골렘의 방어를 무너뜨릴 수 있습니다. 골렘은 전투 중에 자신을 돕는 공명기를 설치하는데, @공명기를 파괴#해도 효과적으로 골렘의 보호막을 약화시킬 수 있습니다"
+                "D": "This ancient Legatus Golem uses its sturdy marble body to defend against attack while using music and searing flames to obliterate its foes. Use @methods suited to dealing with Geo# to break through its defenses. Apart from this, it will also set up resonators in combat that will assist its attacks. @Destroy these resonators# to deplete its shielding effectively."
             }
         ],
         "Y": 1,
@@ -839,12 +855,12 @@ var _tut_1 = [
     },
     {
         "_id": 2147,
-        "N": "현문 야수",
-        "S": "신규 마물",
+        "N": "Xuanwen Beast",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_205",
-                "D": "침옥 협곡 산속 깊은 곳에 서식하는 사나운 야수. 원소 반응으로 빙결시키고, @쇄빙 또는 융해 등의 원소 반응#으로 얼음을 부수면 현문 야수는 잠시 행동 불가 상태에 빠집니다"
+                "D": "An illuminated beast that dwells deep within the mountains. Use Elemental Reactions to freeze this creature and use @Shatter, Melt, and other Elemental Reactions# to break the ice and render it immobile temporarily."
             }
         ],
         "Y": 1,
@@ -852,12 +868,12 @@ var _tut_1 = [
     },
     {
         "_id": 2146,
-        "N": "은둔 산예",
-        "S": "신규 마물",
+        "N": "Solitary Suanni",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_206",
-                "D": "산속 깊은 곳에 서식하는 신수. @물 원소#와 @바람 원소#를 동시에 사용해서 전투를 펼칩니다. 신수가 @물 원소#의 선력을 모을 때 빙결시키고, @쇄빙 또는 융해 등의 원소 반응#으로 얼음을 부수면 신수는 잠시 행동 불가 상태에 빠집니다. 신수가 @바람 원소#의 선력을 모을 때 소환된 영풍 구슬을 @바람 원소와 반응하는 원소 타입의 공격#으로 파괴해도 행동 불가 상태에 빠뜨릴 수 있습니다"
+                "D": "An illuminated beast that dwells deep within the mountains that can use @Hydro# and @Anemo# simultaneously in battle. Render it Frozen while it is gathering @Hydro#-aligned adeptal energy, before using @Shatter, Melt, or other Elemental Reactions# to break the ice and cause it to enter an immobile state. When it is gathering @Anemo#-aligned adeptal energy, use @attacks from Elements that can react with Anemo# to destroy the Spiritwind Pearls summoned during the process to achieve the same advantage."
             }
         ],
         "Y": 1,
@@ -865,16 +881,16 @@ var _tut_1 = [
     },
     {
         "_id": 12091,
-        "N": "「일곱 성인의 소환」 규칙 보기",
-        "S": "튜토리얼",
+        "N": "View Genius Invokation TCG Rules",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_InSide_09",
-                "D": "「일곱 성인의 소환」의 일부 카드와 스킬 설명에는 밑줄이 그어진 「규칙 용어」가 존재합니다. 「규칙 용어」를 누르면 상세 설명을 확인할 수 있습니다"
+                "D": "Some Genius Invokation TCG cards' descriptions will contain certain Rule Terms that will be underlined. {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Click}{LAYOUT_PS#Press} these terms to view their detailed descriptions."
             },
             {
                 "I": "UI_Gcg_InSide_10",
-                "D": "「일곱 성인의 소환」 대전 중 화면 우측 상단의 「톱니바퀴」 아이콘을 누르면 @설명서를 확인#할 수 있습니다.<br>설명서에서 「일곱 성인의 소환」의 규칙을 상세히 알아보세요"
+                "D": "During Genius Invokation TCG duels, you may {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Click}{LAYOUT_PS#Press} on the \"gear\" button to the top right of the interface to @read the rulebook#.<br>There, you can view Genius Invokation TCG rules in more detail."
             }
         ],
         "Y": 4,
@@ -882,40 +898,40 @@ var _tut_1 = [
     },
     {
         "_id": 12090,
-        "N": "「일곱 성인의 소환」 규칙 설명",
-        "S": "튜토리얼",
+        "N": "Genius Invokation TCG Rules",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_InSide_01",
-                "D": "「일곱 성인의 소환」은 빠른 템포로 격렬한 대결을 펼치는 카드 배틀 게임입니다.<br>「캐릭터 카드」와 「행동 카드」로 덱을 구성해 다양한 상대와 대전을 펼쳐보세요!"
+                "D": "Genius Invokation TCG is a tightly-paced, heart-stopping tabletop card dueling game.<br>Utilize your decks by constructing them around Character and Action Cards, and go toe-to-toe with various opponents at the table!"
             },
             {
                 "I": "UI_Gcg_InSide_02",
-                "D": "주사위 단계<br>턴이 시작될 때마다 「원소 주사위」 8개를 굴리게 됩니다.<br>주사위를 굴린 후에는 1회에 한해 원하는 개수만큼 원소 주사위를 「다시 굴릴」 수 있습니다"
+                "D": "Roll Phase<br>You will roll 8 Elemental Dice at the start of each Round.<br>After throwing these dice, you will have 1 chance to choose any number of Elemental Dice and reroll them."
             },
             {
                 "I": "UI_Gcg_InSide_03",
-                "D": "원소 주사위<br>「원소 주사위」는 8면으로 이루어진 주사위로, 각각 얼음, 물, 불, 번개, 바람, 바위, 풀의 총 7개의 원소와 원하는 원소로 사용할 수 있는 「만능 원소」로 이뤄져 있습니다.<br>모든 행동은 「원소 주사위」를 비용으로 지불해야 합니다"
+                "D": "Elemental Dice<br>Each Elemental Die is 8-sided and can roll any one of the following 8 elemental attributes: Cryo, Hydro, Pyro, Electro, Anemo, Geo, and Dendro, as well as the Omni Element, which can be regarded and used as any basic Element.<br>Various types of actions require Elemental Dice as payment."
             },
             {
                 "I": "UI_Gcg_InSide_04",
-                "D": "행동: 스킬 사용<br>행동 단계에서는 「원소 주사위」를 지불해 아군 @「출전 캐릭터」#의 스킬을 사용하여<br>상대 플레이어의 「출전 캐릭터」를 공격할 수 있습니다.<br>상대방의 캐릭터를 전부 쓰러뜨리면 대전에서 승리하게 됩니다!"
+                "D": "Action: Use Skill<br>During your Action Phase, you may spend Elemental Dice to use the Skill(s) of your @Active Character#,<br>which is a way of attacking your opponent's Active Character.<br>Defeat all of your opponent's characters to win the duel!"
             },
             {
                 "I": "UI_Gcg_InSide_05",
-                "D": "행동: 캐릭터 변경<br>행동 단계에서는 원하는 「원소 주사위」 1개를 지불해서 @「출전 캐릭터」를 변경#할 수 있습니다"
+                "D": "Action: Switch Character<br>During your Action Phase, you can spend 1 Elemental Die of any type to @switch your Active Character#."
             },
             {
                 "I": "UI_Gcg_InSide_06",
-                "D": "행동: 카드 사용<br>행동 단계에서는 「원소 주사위」를 지불해서 @「행동 카드」를 사용할 수 있습니다#.<br>그 중 「장비 카드」는 특정 캐릭터를 강화시킬 수 있고, 「서포트 카드」는 지속적인 버프 효과를 부여할 수 있으며, 「이벤트 카드」는 사용하는 즉시 일회성 효과를 발동할 수 있습니다"
+                "D": "Action: Play Card<br>During your Action Phase, you can spend Elemental Dice to @play Action Card(s)#.<br>Of these, Equipment Cards can be used to strengthen specific character(s), while Support Cards can be used to continuously provide buffs. Event Cards will immediately take a one-time effect when played."
             },
             {
                 "I": "UI_Gcg_InSide_07",
-                "D": "행동: 원소 조정<br>행동 단계에서 카드를 버려서 @「원소 주사위」의 타입을 변경#할 수 있습니다.<br>카드 1장을 버릴 때마다 「원소 주사위」 1개가 현재 아군 「출전 캐릭터」의 원소 타입으로 변경됩니다"
+                "D": "Action: Elemental Tuning<br>During your Action Phase, you can discard card(s) to @change the Elemental Type of your Elemental Dice#.<br>Each card discarded will allow you to change the Elemental Type of 1 Elemental Die to that of your current Active Character."
             },
             {
                 "I": "UI_Gcg_InSide_08",
-                "D": "행동: 턴 종료 선언<br>이번 턴에서의 행동을 종료하고 나면 @「턴 종료를 선언」#할 수 있습니다.<br>먼저 「턴 종료를 선언」한 플레이어는 「선제 플레이어」가 됩니다.<br>양쪽 모두 「턴 종료를 선언」하면 해당 턴이 종료되고 양측 모두 카드 2장을 뽑으며 새로운 턴이 시작됩니다"
+                "D": "Action: Declare Round End<br>Once you have completed your actions in this Round, you can @declare the Round's end#.<br>The player who declares this first will play first next Round.<br>Once both sides have made this declaration, this Round is over. Both players will draw 2 cards and begin a new Round."
             }
         ],
         "Y": 4,
@@ -923,20 +939,20 @@ var _tut_1 = [
     },
     {
         "_id": 11068,
-        "N": "「비전 상자」",
-        "S": "튜토리얼",
+        "N": "Casket of Tomes",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_OutSide_01",
-                "D": "비전 상자를 사용하면 @카드 덱을 편집#할 수 있습니다. 또한 누가 비전 상자를 들고 있는지를 식별해서 @대전을 펼칠 수 있는 플레이어#를 찾을 수도 있습니다"
+                "D": "You can @edit your decks# using the Casket of Tomes and also search for characters nearby who also possess a Casket of Tomes, thereby @identifying opponents you can challenge#."
             },
             {
                 "I": "UI_Gcg_OutSide_02",
-                "D": "비전 상자를 통해 카드 덱 화면을 열어 원하는 덱을 선택하면 @덱을 편집#할 수 있습니다"
+                "D": "Simply open the deck menu using the Casket of Tomes before selecting a deck to @edit it#."
             },
             {
                 "I": "UI_Gcg_OutSide_03",
-                "D": "플레이어 탐색 기능을 사용하면 지도 화면으로 이동하며, 지도에 비전 상자를 들고 있는 다른 플레이어의 위치가 표시되어 대전 상대를 쉽게 찾을 수 있습니다. 해당 기능은 아직 클리어하지 않은 가장 가까운 플레이어를 우선 선택합니다"
+                "D": "After searching for and locating a challenger, the map will appear, allowing you to mark rival card players who also possess a Casket of Tomes. You can use this method to tell who you can challenge to a game of cards with ease... When you use your Casket of Tomes to activate the ability to search for players, players closest to you whom you have yet to defeat will be prioritized."
             }
         ],
         "Y": 4,
@@ -944,12 +960,12 @@ var _tut_1 = [
     },
     {
         "_id": 12088,
-        "N": "일곱 성인의 소환·다인 모드 대전",
-        "S": "튜토리얼",
+        "N": "Genius Invokation TCG: Co-Op Matches",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_OutSide_16",
-                "D": "캣테일 술집 카운터 쪽의 초대 게시판에 도전장을 걸어두면 낯선 플레이어와 대전을 진행할 수 있습니다"
+                "D": "You can challenge any player to a duel in The Cat's Tail by interacting with the duel invitation board and sending out an invitation."
             }
         ],
         "Y": 4,
@@ -957,12 +973,12 @@ var _tut_1 = [
     },
     {
         "_id": 12087,
-        "N": "일곱 성인의 소환·술집 도전",
-        "S": "튜토리얼",
+        "N": "Genius Invokation TCG: Tavern Challenges",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_OutSide_14",
-                "D": "일정 플레이어 레벨에 도달하면 캣테일 술집에 있는 「왕자님」을 찾아가 술집의 고양이 플레이어들이 준비한 모험 도전에 참여할 수 있습니다. 모험 도전에서 승리하면 도전을 펼쳤던 상대의 캐릭터 카드와 특성 카드를 획득할 수 있습니다"
+                "D": "Once your skills reach a specific level, you can go seek out Prince at The Cat's Tail to partake in greater tests of mastery via Adventure Challenges. Should you prevail, you can earn Character and Talent Cards from your adversaries."
             }
         ],
         "Y": 4,
@@ -970,12 +986,12 @@ var _tut_1 = [
     },
     {
         "_id": 12089,
-        "N": "일곱 성인의 소환·손님 도전",
-        "S": "튜토리얼",
+        "N": "Genius Invokation TCG: Guest Challenges",
+        "S": "Gameplay Tutorial",
         "T": [
             {
                 "I": "UI_Gcg_OutSide_13",
-                "D": "일정 시간이 흐를 때마다 캣테일 술집에는 방문객과 술꾼이 찾아옵니다. 이들은 모두 대전 상대를 찾아온 사람들로, 하나같이 상당한 실력을 갖추고 있습니다. 이들과 대결을 펼쳐서 승리하면 @플레이어 경험치와 럭키 코인#을 획득할 수 있습니다"
+                "D": "Every now and then, new visitors of great skill will arrive at The Cat's Tail seeking worthy rivals in a game of cards. Face and overcome them in matches to earn @Player EXP and Lucky Coins#."
             }
         ],
         "Y": 4,
@@ -983,12 +999,12 @@ var _tut_1 = [
     },
     {
         "_id": 2145,
-        "N": "「지방 전설」",
-        "S": "신규 마물",
+        "N": "Local Legend",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_204",
-                "D": "이런 특수한 표식을 통해 「지방 전설」과 일반적인 적을 구분할 수 있습니다.<br>지방 전설의 전투 능력은 일반적인 적보다 훨씬 뛰어나니, 상대할 때 꼭 주의해야 합니다"
+                "D": "This special mark is the main point of distinction between Local Legends and ordinary enemies.<br>The combat power of Local Legends far surpasses that of ordinary enemies, so stay exceptionally vigilant when facing them."
             }
         ],
         "Y": 1,
@@ -996,12 +1012,12 @@ var _tut_1 = [
     },
     {
         "_id": 2144,
-        "N": "물의 환인간",
-        "S": "신규 마물",
+        "N": "Hydro Tulpa",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_203",
-                "D": "수많은 물방울이 하나로 합쳐진 거대한 생명체. 도전 중에 끊임없이 소형 「불완전한 환인간」이 등장해 적을 공격합니다. 물의 환인간은 전투 중에 불완전한 환인간을 흡수해서 힘을 얻고 더욱 강해집니다. 흡수 과정 중에 공격 또는 원소 반응으로 불완전한 환인간을 처치하면 흡수 진도를 중단할 수 있습니다"
+                "D": "The gigantic combined form of many water droplets. During the challenge, small Half-Tulpas will constantly appear and fight against their opponents. The Hydro Tulpa will absorb these Half-Tulpas into itself to grow stronger. You can use attacks or Elemental Reactions to disrupt this absorption process."
             }
         ],
         "Y": 1,
@@ -1009,12 +1025,12 @@ var _tut_1 = [
     },
     {
         "_id": 2143,
-        "N": "실험성 역장 발생 장치",
-        "S": "신규 마물",
+        "N": "Experimental Field Generator",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_202",
-                "D": "폭주한 대형 폰타인 운동 에너지 공학 연구원 장치. 전투 중에 우시아 성질의 에너지 특징을 띠며, 중력 감소 역장을 펼칩니다. 역장 속의 캐릭터는 더 높이 점프할 수 있습니다. 해당 상태에서 코어가 @프뉴마 성질 공격#을 받아 소멸되면 중력 감소 역장이 닫힙니다"
+                "D": "A large and out-of-control Fontaine Research Institute of Kinetic Energy Engineering device. During combat, it will channel ousia energy to unleash a Gravity Reduction Field. Characters within this field can jump significantly higher. When the device is in this state, its Gravity Reduction Field will shut down if its core is annihilated by @Pneuma attacks#."
             }
         ],
         "Y": 1,
@@ -1022,16 +1038,16 @@ var _tut_1 = [
     },
     {
         "_id": 2142,
-        "N": "천년 묵은 진주 기린",
-        "S": "신규 마물",
+        "N": "Millennial Pearl Seahorse",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_201a",
-                "D": "환수 형태로 진화해 거의 모든 원류바다 이종을 초월한 고고한 해마왕. 머리 아래에 위치한 @기이한 바다의 진주#는 @번개 원소#의 결정으로 더 맹렬한 원소 공격을 펼칠 수 있으며 더 강력한 방어 능력도 겸비했습니다. @원소 반응#을 이용해 기이한 바다의 진주를 파괴할 수 있습니다. 해마가 공중에서 「원류바다 고대 번개」를 인도할 때 소환하는 공명 진주를 파괴해도 기이한 바다의 진주에 피해를 줄 수 있습니다"
+                "D": "A lonesome lord of seahorses that has gained the form of a fantastical beast and has surpassed almost all other Fontemer Aberrants. The @Xenomare Pearl# beneath its head is a crystallization of @Electro# that will allow it to use more powerful elemental attacks and possess stronger defensive abilities. Other than using @Elemental Reactions# to destroy the Xenomare Pearl, you can also destroy the Resonant Coral Orbs it creates while guiding Fontemer Hoarthunder to deal effective DMG to said Pearl."
             },
             {
                 "I": "UI_Tutorial_201b",
-                "D": "환수 형태로 진화해 거의 모든 원류바다 이종을 초월한 고고한 해마왕. 머리 아래에 위치한 @기이한 바다의 진주#는 @번개 원소#의 결정으로 더 맹렬한 원소 공격을 펼칠 수 있으며 더 강력한 방어 능력도 겸비했습니다. @원소 반응#을 이용해 기이한 바다의 진주를 파괴할 수 있습니다. 해마가 공중에서 「원류바다 고대 번개」를 인도할 때 소환하는 공명 진주를 파괴해도 기이한 바다의 진주에 피해를 줄 수 있습니다"
+                "D": "A lonesome lord of seahorses that has gained the form of a fantastical beast and has surpassed almost all other Fontemer Aberrants. The @Xenomare Pearl# beneath its head is a crystallization of @Electro# that will allow it to use more powerful elemental attacks and possess stronger defensive abilities. Other than using @Elemental Reactions# to destroy the Xenomare Pearl, you can also destroy the Resonant Coral Orbs it creates while guiding Fontemer Hoarthunder to deal effective DMG to said Pearl."
             }
         ],
         "Y": 1,
@@ -1039,12 +1055,12 @@ var _tut_1 = [
     },
     {
         "_id": 2141,
-        "N": "우인단·바람 심부름꾼",
-        "S": "신규 마물",
+        "N": "Wind Operative",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_199",
-                "D": "우인단 소속 정예 공작원. 「바람 원소」로 전투를 펼칩니다. 전투 중에 「수렵」으로 명중한 캐릭터에게 생명의 계약을 부여하고, 생명의 계약이 존재하는 동안 지속 피해를 줍니다. 또한 수렵으로 해당 대상에게 주는 피해가 증가합니다"
+                "D": "An elite Fatui special agent who can manipulate Anemo in battle. In combat, they will use the Hunt Down skill to attach a Life Bond to characters they hit. While Life Bond is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
             }
         ],
         "Y": 1,
@@ -1052,12 +1068,12 @@ var _tut_1 = [
     },
     {
         "_id": 2140,
-        "N": "우인단·서리 심부름꾼",
-        "S": "신규 마물",
+        "N": "Frost Operative",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_200",
-                "D": "우인단 소속 정예 공작원. 「얼음 원소」로 전투를 펼칩니다. 전투 중에 「수렵」으로 명중한 캐릭터에게 생명의 계약을 부여하고, 생명의 계약이 존재하는 동안 지속 피해를 줍니다. 또한 수렵으로 해당 대상에게 주는 피해가 증가합니다"
+                "D": "An elite Fatui special agent who can manipulate Cryo in battle. In combat, they will use the Hunt Down skill to attach a Life Bond to characters they hit. While Life Bond is active, the character will take continuous DMG, and Hunt Down will deal more DMG to them."
             }
         ],
         "Y": 1,
@@ -1065,12 +1081,12 @@ var _tut_1 = [
     },
     {
         "_id": 2139,
-        "N": "장치·심해 공격 타입",
-        "S": "신규 마물",
+        "N": "Deepwater Assault Mek",
+        "S": "New Entry",
         "T": [
             {
                 "I": "UI_Tutorial_198",
-                "D": "폰타인 정밀 장치 기술과 특수한 에너지 기술로 만들어진 기계. 드러난 @우시아 또는 프뉴마 성질# 에너지 특징에 따라 전투 중에 각기 다른 행동을 합니다. 해당 에너지 특징이 @대립 성질의 공격#을 받아 소멸하면 에너지 공급 과중부하 상태에 빠져 에너지를 잃고, 전투 능력을 상실합니다"
+                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
             }
         ],
         "Y": 1,

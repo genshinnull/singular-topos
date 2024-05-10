@@ -4,350 +4,350 @@ var _AvatarFetterConfig_ = {
     "62": {
         "StoryList": [
             {
-                "Title": "О персонаже",
-                "Content": "Изгой, охотница на машины, искательница, помазанница, спасительница... У Элой было много личностей в её родном мире, и ей благодаря её генетике суждено было стать героиней, которая исцелит его.<br>Теперь она прибыла в новый мир, полный невиданных ранее вызовов, и снова с радостью приступает к охоте.",
+                "Title": "Character Details",
+                "Content": "Outcast, hunter of machines, Seeker, Anointed, Savior... Aloy had many identities in her original world, and she was destined on account of her genetics to be the heroine who would heal it.<br>Now, she has arrived in a new world, full of never-before-seen challenges, and once again, she throws herself gladly into the hunt.",
                 "Tips": []
             },
             {
-                "Title": "История 1",
-                "Content": "Элой родилась изгоем. Её племя глубоко отвергало и боялось её. Раст, опытный охотник, вырастил её в суровых горах неподалеку от их племени.<br>Он научил Элой охотиться: правильно двигаться и поражать цель. И всё же он не смог передать ей самое главное - правду о её рождении. Кто были её родители? Почему она была изгнана?<br>К сожалению, причины этого были известны только высшим матриархам племени, изгнавшим её.",
+                "Title": "Character Story 1",
+                "Content": "Aloy was born an outcast, deeply rejected and feared by her tribe. She was raised in the rugged mountains near their tribal dwellings by the experienced Hunter, Rost.<br>He taught her how to hunt: to have cat-like form and deadly accuracy. And yet, he could not pass the most important thing onto her — the truth of her birth. Who were her parents? Why had she been cast out?<br>Unfortunately, the reasons for this were known only to the very High Matriarchs of the tribe who had exiled her.",
                 "Tips": [
-                    "Уровень дружбы 2"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "История 2",
-                "Content": "Был только один способ узнать, кто родители Элой - победа на Инициации, ежегодном охотничьем состязании племени, в котором победитель мог просить награду.<br>Она всю жизнь упорно тренировалась, но когда настал момент испытания, ритуал закончился трагедией. <br>Таинственные убийцы напали на участников состязания, и только благодаря жертве Раста Элой удалось спастись.<br>Позднее Элой узнает, что истинной целью нападения была она, потому что у неё было почти такое же лицо, как у загадочной древней женщины.",
-                "Tips": [
-                    "Уровень дружбы 3"
-                ]
-            },
-            {
-                "Title": "История 3",
-                "Content": "Элой знала, что должна найти этих убийц, чтобы узнать о своём происхождении.<br>Поиски привели её в дикий и опасный мир, далеко превосходящий её воображение, в котором перед ней предстали странные и могущественные племена, таинственные древние руины и ужасающие враги - люди и машины.<br>В конце концов, перед ней появился истинный враг, АИД. Это был искусственный интеллект, полный злобы, стремящийся очистить мир от всего живого.<br>Есть только один способ победить АИДа: понять её связь с той древней женщиной, той Элой из прошлого... Могла ли она быть её матерью?",
-                "Tips": [
-                    "Уровень дружбы 4"
-                ]
-            },
-            {
-                "Title": "История 4",
-                "Content": "Идя по следу АИДа, Элой прошла через множество руин далёкого прошлого и в конце концов выяснила правду о своём происхождении: она не была рождена из человеческой плоти и крови, а стала результатом клонирования.<br>Генетический материал женщины, спасшей жизнь 1000 лет назад, стала основой для её создания.<br>Это не только дало ей способности, которыми она обладала с рождения, но и определило её судьбу, ведь этот генетический материал был ключом к предотвращению второго апокалипсиса.<br>Вооружённая этими знаниями и с помощью союзников из многих племен, Элой наконец-то смогла победить АИДа и его человеческих и механических приспешников в решающей битве в сияющем городе Меридиан.",
-                "Tips": [
-                    "Уровень дружбы 5"
-                ]
-            },
-            {
-                "Title": "История 5",
-                "Content": "После победы над АИДом, Элой отправилась в новое путешествие, в поисках древних технологий очищения земли, которую растоптал АИД.<br>В своём долгом путешествии она нашла все руины старого мира, которые только можно было найти в поисках потерянных секретов предков.<br>В одной древней полуразрушенной лаборатории она нашла то, чего никогда не видела раньше - сверкающий портал. Когда она приблизилась к нему, её окутали мощные энергии, и она увидела своё собственное изображение в портале, как в зеркале, чувствуя, что находится в двух местах одновременно.<br>Вспышкой света мир, который Элой знала, полностью исчез из её поля зрения, и теперь она оказалась в странном, прекрасном новом мире, который ждёт, чтобы его исследовали.",
-                "Tips": [
-                    "Уровень дружбы 6"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "Привет...",
-                "Content": "Я Элой. Хотя я ещё не очень хорошо знаю этот мир, мой лук и стрелы всегда к твоим услугам. Если твоему отряду нужна помощь, я сделаю всё возможное.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: В путь",
-                "Content": "Не стойте без дела, пора в путь.",
-                "Tips": []
-            },
-            {
-                "Title": "Поболтаем: Помощь",
-                "Content": "Сейчас нельзя останавливаться. Людям нужна наша помощь.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт дождь...",
-                "Content": "Дождь смывает грязь.",
-                "Tips": []
-            },
-            {
-                "Title": "После дождя...",
-                "Content": "Дождь прекратился, пора обсохнуть.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда идёт снег...",
-                "Content": "Когда идёт снег, весь мир будто успокаивается.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует ветер...",
-                "Content": "Ветер снова подул, так приятно дышать.",
-                "Tips": []
-            },
-            {
-                "Title": "Когда дует сильный ветер...",
-                "Content": "Ветер усилился и больно бьёт по лицу.",
-                "Tips": []
-            },
-            {
-                "Title": "Доброе утро...",
-                "Content": "Доброе утро! Мир снова полон энергии, и я тоже.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый день...",
-                "Content": "Прошло полдня, а у нас ещё много дел.",
-                "Tips": []
-            },
-            {
-                "Title": "Добрый вечер...",
-                "Content": "Солнце зашло, вот-вот появятся звёзды.",
-                "Tips": []
-            },
-            {
-                "Title": "Спокойной ночи...",
-                "Content": "Добрый вечер. Пришло время отдохнуть, если только ты не хочешь продолжить наше путешествие под светом звёзд.",
-                "Tips": []
-            },
-            {
-                "Title": "Об Элой...",
-                "Content": "С самого рождения ко мне относились как к изгою, у меня было очень тяжёлое детство. Здесь, хоть я и чужестранка, все относятся ко мне намного добрее, чем члены моего племени. Чувствую себя... хорошо.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Действия",
-                "Content": "Все мои действия направлены на спасение жизни, а не на смерть. Вот почему я сражаюсь бок о бок с тобой.",
-                "Tips": []
-            },
-            {
-                "Title": "О нас: Клятва",
-                "Content": "Обещание, каким бы оно ни было, слишком сильно подчинено условностям. Но если ты хочешь, чтобы я поклялась, то я сделаю это.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "О нас: Вперёд",
-                "Content": "Я всегда буду идти с тобой вперёд, до конца. Я не буду колебаться ни секунды и не подведу тебя.",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "Давай поделимся...",
-                "Content": "Если я должна чем-то поделиться, пусть это будут мой лук и стрелы. Я использую их только для того, чтобы служить другим.",
-                "Tips": []
-            },
-            {
-                "Title": "Интересные вещи...",
-                "Content": "Прошлое этого мира, как и моё, также полно загадок. Если будет достаточно времени, я раскрою все его тайны.",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше об Элой I",
-                "Content": "Я не умею говорить о себе, главное - помнить о миссии.",
-                "Tips": []
-            },
-            {
-                "Title": "Узнать больше об Элой II",
-                "Content": "У меня нет родителей, меня вырастил человек по имени Раст. Он немного строгий, но у него большое сердце, а ещё он очень щедрый. Он научил меня многому... Я скучаю по нему.",
+                "Title": "Character Story 2",
+                "Content": "There was only one way to discover the identity of Aloy's parents — victory at the Proving, the tribe's annual hunting contest, in which the victor would be free to ask for a reward.<br>She would train hard all her life for that event, but when the moment of trial came, the ritual would end in tragedy.<br>Mysterious assassins slew the participating Hunters, and it was only through Rost's sacrifice that Aloy was able to escape.<br>Later, Aloy would learn that she was the true target of the attack, for she had almost exactly the same face as an enigmatic, ancient woman.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "Узнать больше об Элой III",
-                "Content": "Я потратила много времени, пытаясь найти свою биологическую мать, но мне это не удалось. Вместо этого я нашла несколько сообщений, оставленных моей... матерью-клоном. Слушая её слова, я чувствовала, что она очень хорошо меня знает и с энтузиазмом поддерживает.",
+                "Title": "Character Story 3",
+                "Content": "Aloy knew that she had to find these killers to understand her origins.<br>Her pursuit brought her into a wild and dangerous world far beyond her imagination, bringing strange and powerful tribes, mysterious ancient ruins, and terrifying enemies — whether human or machine — before her.<br>In the end, the true enemy, HADES, appeared before her. It was an artificial intelligence filled with malice, bent on cleansing the world of all life.<br>There was only one way to defeat HADES: investigate her link with that ancient woman, that \"Aloy from the past\"... Or could she have been her mother?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Узнать больше об Элой IV",
-                "Content": "В детстве у меня не было друзей. Хотя позже на своем пути я встретила нескольких людей, но, когда я покидала тот мир, я не могла сказать, что мы были достаточно близки, чтобы узнать друг друга. Поэтому я очень рада, что провела с тобой так много времени, и что мы подружились.",
+                "Title": "Character Story 4",
+                "Content": "Hot on HADES' trail, Aloy traversed a great many ruins from the distant past, and ultimately discovered her origin: she was not born of human flesh and blood but was the result of cloning.<br>The genetics of the woman who had saved all life 1,000 years ago had been the basis for her creation.<br>This had not only granted her the abilities she had possessed since birth, but had also guided her destiny, for this genetic material was the key to preventing the second coming of the apocalypse.<br>Armed with this knowledge, and with the help of allies from many tribes, Aloy was finally able to defeat HADES and its human and machine minions in a decisive battle in the shining city of Meridian.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Узнать больше об Элой V",
-                "Content": "Мне нелегко доверять другим, но я могу гарантировать, что я надёжный человек. Ты - мой верный спутник. Странно, что я могу считать кого-то таким.",
+                "Title": "Character Story 5",
+                "Content": "After defeating HADES, Aloy embarked on a new journey, pursuing ancient technologies and cleansing the land that HADES had trampled underfoot.<br>In her long journey, she found every Old World Ruin that there was to be found in search of the Old Ones' lost secrets.<br>In one ancient, dilapidated laboratory, she found something she had never seen before — a gleaming portal. As she drew close, she was enveloped by powerful energies, and she saw her own image within the portal as one looking into a mirror, feeling as if she were in two places at once.<br>With a flash of light, the \"world\" that Aloy knew completely disappeared from her sight, and she now found herself in a strange, beautiful new world just waiting to be explored.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Aloy here. I don't know this world, but my arrows are sharp and my bow's ready. If your party needs help, I'll do what I can.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Moving Out",
+                "Content": "Come on. Enough standing around, let's keep moving.",
+                "Tips": []
+            },
+            {
+                "Title": "Chat: Help",
+                "Content": "Let's get going. There are people who need our help.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Rains",
+                "Content": "Rain. One way to wash off the grime.",
+                "Tips": []
+            },
+            {
+                "Title": "After the Rain",
+                "Content": "Sky's running out of rain for now. Time to dry off.",
+                "Tips": []
+            },
+            {
+                "Title": "When It Snows",
+                "Content": "The world always seems quieter when it snows.",
+                "Tips": []
+            },
+            {
+                "Title": "When It's Windy",
+                "Content": "Wind's kicking up again. Feels good to breathe it in.",
+                "Tips": []
+            },
+            {
+                "Title": "When the Wind Is Blowing",
+                "Content": "Wind is really whipping now. My face feels raw.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Morning",
+                "Content": "Morning. World's starting to stir again. Me too, I guess.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Day's half over, but we still have a lot to do.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "Sunset. We'll be under the stars soon.",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Night's here. Time to rest, unless we're going on by starlight.",
+                "Tips": []
+            },
+            {
+                "Title": "About Aloy",
+                "Content": "I grew up an outcast, and it wasn't much fun. Even though I'm a stranger here, people are friendlier than the tribe that was supposed to raise me. It's... nice.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Action",
+                "Content": "Everything I do is in the service of life, not death. That's why I'm here with you.",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Oath",
+                "Content": "An oath seems like a formality. But if you want mine, you've got it.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Хобби Элой...",
-                "Content": "Не сказала бы, что у меня есть хобби, если только не считать чтение о вещах из прошлого. Стало быть, моё хобби... история?",
+                "Title": "About Us: Moving Forward",
+                "Content": "I'll do whatever it takes to finish this with you. I won't hesitate. I won't falter.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "If I have to share something, it'll be my bow... in the service of people who need the help.",
                 "Tips": []
             },
             {
-                "Title": "Беспокойство Элой...",
-                "Content": "В дополнение к моему миру у меня теперь есть ещё один мир, который нужно спасти. Времени всегда не хватает.",
+                "Title": "Interesting Things",
+                "Content": "This land has a past full of secrets, just like my world. I'll uncover all of it, if I have enough time.",
                 "Tips": []
             },
             {
-                "Title": "Любимая еда...",
-                "Content": "Я не привередлива в еде. Если я проголодаюсь в дороге, то могу съесть что угодно.",
+                "Title": "More About Aloy: I",
+                "Content": "I'm not much for talking about myself. The mission is what's important.",
                 "Tips": []
             },
             {
-                "Title": "Нелюбимая еда...",
-                "Content": "Однажды я ела тушёное мясо Озерам. Оно было настолько жёстким, что могло бы сойти за подошву сапога.",
+                "Title": "More About Aloy: II",
+                "Content": "I never had parents. But a man named Rost raised me. He was stern, but kind and generous. And he trained me well. I miss him.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Aloy: III",
+                "Content": "I spent my whole life looking for my mother and never found her, not really. But I found ancient messages from the woman I was... cloned from. It felt like she knew me. And how to inspire me.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Aloy: IV",
+                "Content": "When I grew up, I didn't have any friends. Later in my travels, I made some. But I left that world before we could grow close. That's why I'm glad to have spent time with you.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Aloy: V",
+                "Content": "Trust doesn't come easy for me, but I know I can trust you. You're a true friend, and I don't say that often.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Aloy's Hobbies",
+                "Content": "Not sure if I have a hobby, unless you count reading things from the past. So, history... I guess?",
                 "Tips": []
             },
             {
-                "Title": "День рождения...",
-                "Content": "Я никогда не придавала большого значения своему дню рождения. В мире, в котором я родилась, все поклоняются своим матерям, никто не празднует свой собственный день рождения. Но это не имеет значения. С днём рождения!",
+                "Title": "Aloy's Troubles",
+                "Content": "One world needed saving. Now another. There's never time to rest.",
                 "Tips": []
             },
             {
-                "Title": "Чувство возвышения: Начало",
-                "Content": "Отлично, мы делаем успехи. Но нельзя на этом останавливаться.",
+                "Title": "Favorite Food",
+                "Content": "I'm not picky. Anything's better than traveling on an empty stomach.",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "Had an Oseram stew once that was so thick you could pave a road with it. Ugh.",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Never put much stock in birthdays. Where I come from, it's a time to celebrate your mother, not yourself. Even so, I wish you a, uh... happy day.",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "All right. Feels like we're making progress, but we can't stop now.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Нарастание",
-                "Content": "Расти, становиться сильнее... Это хорошо.",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Getting better. Getting stronger. Always a good thing.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Кульминация",
-                "Content": "Независимо от того, насколько ты {F#опытна}{M#опытен} в охоте, ты всегда можешь стать лучше. Не останавливайся в своём развитии, потому что ты {F#довольна}{M#доволен} собой. Никогда не прекращай учиться.",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "No matter how good a hunter you are, you can always get better. Never rest. Never stop learning.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Чувство возвышения: Окончание",
-                "Content": "Когда мы только стали попутчиками, ты был{F#а} для меня чужаком из мира, который я совсем не знала. Однако мы столько всего пережили вместе. Я могу обещать тебе, что ты всегда можешь рассчитывать на меня.",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "When we started out, you were just another stranger in a world I didn't understand. But after everything we've been through, I can say this for certain: My bow is yours, now and always.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Элементальный навык I",
-                "Content": "Эта штука взрывается.",
+                "Title": "Elemental Skill: I",
+                "Content": "This'll pack a punch!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык II",
-                "Content": "Игрушка для охоты.",
+                "Title": "Elemental Skill: II",
+                "Content": "Got something for you!",
                 "Tips": []
             },
             {
-                "Title": "Элементальный навык III",
-                "Content": "Вы видели?",
+                "Title": "Elemental Skill: III",
+                "Content": "Ever seen one of these?",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии I",
-                "Content": "Путы!",
+                "Title": "Elemental Burst: I",
+                "Content": "You're stuck now!",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии II",
-                "Content": "Новый трюк.",
+                "Title": "Elemental Burst: II",
+                "Content": "This is a new one.",
                 "Tips": []
             },
             {
-                "Title": "Взрыв стихии III",
-                "Content": "Это мои охотничьи угодья!",
+                "Title": "Elemental Burst: III",
+                "Content": "The hunt is on!",
                 "Tips": []
             },
             {
-                "Title": "Запуск планера I",
-                "Content": "Эта штука работает довольно хорошо.",
+                "Title": "Deploying Wind Glider: I",
+                "Content": "Ha! This thing is fun!",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука I",
-                "Content": "Кажется, это может пригодиться.",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "These things look like they could come in handy.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука II",
-                "Content": "Что-то съедобное... Это пригодится.",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "Let's see, that looks edible... and this looks useful.",
                 "Tips": []
             },
             {
-                "Title": "Открытие сундука III",
-                "Content": "Кто же оставил эти вещи здесь?",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "Who put all these things here?",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP I",
-                "Content": "Коварная добыча...",
+                "Title": "Low HP: I",
+                "Content": "This one's a fighter...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP II",
-                "Content": "Где же слабое место...",
+                "Title": "Low HP: II",
+                "Content": "Come on, gotta find that weak spot...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP III",
-                "Content": "Стоило только отвлечься...",
+                "Title": "Low HP: III",
+                "Content": "I'm out of my depth...",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона I",
-                "Content": "Осторожно!",
+                "Title": "Ally at Low HP: I",
+                "Content": "Watch out!",
                 "Tips": []
             },
             {
-                "Title": "Низкий уровень HP компаньона II",
-                "Content": "Не будьте беспечны!",
+                "Title": "Ally at Low HP: II",
+                "Content": "Don't get reckless!",
                 "Tips": []
             },
             {
-                "Title": "Без сознания I",
-                "Content": "Что же пошло не так?..",
+                "Title": "Fallen: I",
+                "Content": "I failed...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания II",
-                "Content": "Прости...",
+                "Title": "Fallen: II",
+                "Content": "I'm down... I'm sorry...",
                 "Tips": []
             },
             {
-                "Title": "Без сознания III",
-                "Content": "Не могу подняться... Всё кончено...",
+                "Title": "Fallen: III",
+                "Content": "Can't get up... It's over...",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар I",
-                "Content": "Ох!",
+                "Title": "Light Hit Taken: I",
+                "Content": "Ugh!",
                 "Tips": []
             },
             {
-                "Title": "Получен лёгкий удар II",
-                "Content": "Ничего страшного...",
+                "Title": "Light Hit Taken: II",
+                "Content": "I got this.",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар I",
-                "Content": "Ой!",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Argh!",
                 "Tips": []
             },
             {
-                "Title": "Получен тяжёлый удар II",
-                "Content": "А это нелегко...",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "Should've known this wouldn't be easy...",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе I",
-                "Content": "Куда на этот раз?",
+                "Title": "Joining Party: I",
+                "Content": "Where to this time?",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе II",
-                "Content": "Элой готова к охоте.",
+                "Title": "Joining Party: II",
+                "Content": "I'm Aloy. Ready for the hunt.",
                 "Tips": []
             },
             {
-                "Title": "Присоединяется к группе III",
-                "Content": "Нужна помощь?",
+                "Title": "Joining Party: III",
+                "Content": "Need help? I'm here.",
                 "Tips": []
             }
         ]
@@ -359,8 +359,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Охотница на машины",
-                "Desc": "Костюм Элой. Отлично подходит для охоты в лесах и полях.",
+                "Name": "Machine Hunter",
+                "Desc": "Aloy's outfit. A hunter's garb suited to life in the wilds.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -368,17 +368,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108339,
             "JD": 108227,
-            "Name": "<b>Сытный студень</b>",
-            "Eff": "Восстанавливает выбранному персонажу 16% HP + 1350 HP.",
-            "Desc": "Фирменное блюдо Элой. Идеальная техника нарезки, правильная форма и освежающая прохлада. Элой, похоже, беспокоилась, что вам не понравится этот необычный на вид десерт. Но когда она увидела, что вы съели его за один присест, она почувствовала облегчение...",
+            "Name": "<b></b>",
+            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
+            "Desc": "Aloy's specialty. The cross-section looks perfect, its shape is regular, and it gives off a cool air. At first, Aloy seemed a bit apprehensive as to whether you'd enjoy this rather unique dessert, but she was relieved when you wolfed it all down in one go...",
             "Recipe": {
                 "100016": 1,
                 "110006": 1
             }
         },
         "Namecard": {
-            "Name": "<b>Рассвет</b>",
-            "Desc": "Именная карта.<br>«Жаль, что Раст этого не видит».",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>\"Everything I do is in the service of life, not death.\"",
             "Pic": "UI_NameCardPic_Aloy_P"
         }
     }

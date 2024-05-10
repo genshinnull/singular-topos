@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 料理技法",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Dough-Fu",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to five consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "42.054%",
                                     "45.477%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "42.14%",
                                     "45.57%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "26.058%+26.058%",
                                     "28.179%+28.179%",
@@ -82,27 +82,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
-                                    "14.104%×4",
-                                    "15.252%×4",
-                                    "16.4%×4",
-                                    "18.04%×4",
-                                    "19.188%×4",
-                                    "20.5%×4",
-                                    "22.304%×4",
-                                    "24.108%×4",
-                                    "25.912%×4",
-                                    "27.88%×4",
-                                    "30.135%×4",
-                                    "32.787%×4",
-                                    "35.439%×4",
-                                    "38.091%×4",
-                                    "40.984%×4"
+                                    "14.104%*4",
+                                    "15.252%*4",
+                                    "16.4%*4",
+                                    "18.04%*4",
+                                    "19.188%*4",
+                                    "20.5%*4",
+                                    "22.304%*4",
+                                    "24.108%*4",
+                                    "25.912%*4",
+                                    "27.88%*4",
+                                    "30.135%*4",
+                                    "32.787%*4",
+                                    "35.439%*4",
+                                    "38.091%*4",
+                                    "40.984%*4"
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "71.036%",
                                     "76.818%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "グゥオパァー出撃",
-                        "Desc": "火を噴くグゥオパァーを召喚し、継続期間中に敵に火を噴き続け、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br><i>グゥオパァーは辛い食べ物が好き。でもこんなに辛いものはさすがに耐えられない。</i>",
+                        "Name": "Guoba Attack",
+                        "Desc": "Summons Guoba, who will continuously breathe fire at opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>Guoba loves to eat spicy food. Problem is, his stomach can't handle something this spicy.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Xiangling_01",
                         "ParamDesc": [
                             {
-                                "Desc": "噴火ダメージ",
+                                "Desc": "Flame DMG",
                                 "ParamLevelList": [
                                     "111.28%",
                                     "119.626%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "旋火輪",
-                        "Desc": "炎と槍をコントロールするコツで、自身を中心に素早く回転する旋火輪を投げ出す。<br>旋火輪はキャラクターと共に移動し、経路上の敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br><i>火力が足りない、全然足りないよ。</i>",
+                        "Name": "Pyronado",
+                        "Desc": "Displaying her mastery over both fire and polearms, Xiangling sends a Pyronado whirling around her.<br>The Pyronado will move with your character for the ability's duration, dealing <color style='color:#FF9999;'>Pyro DMG</color> to all opponents in its path.<br><br><i>There will never be enough heat. Never.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Xiangling_01",
                         "ParamDesc": [
                             {
-                                "Desc": "振り回しによる1段ダメージ",
+                                "Desc": "1-Hit Swing DMG",
                                 "ParamLevelList": [
                                     "72.0%",
                                     "77.4%",
@@ -280,7 +280,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "振り回しによる2段ダメージ",
+                                "Desc": "2-Hit Swing DMG",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "振り回しによる3段ダメージ",
+                                "Desc": "3-Hit Swing DMG",
                                 "ParamLevelList": [
                                     "109.6%",
                                     "117.82%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "旋火輪ダメージ",
+                                "Desc": "Pyronado DMG",
                                 "ParamLevelList": [
                                     "112.0%",
                                     "120.4%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒",
-                                    "10.0秒"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒",
-                                    "20.0秒"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "交差する炎",
-                        "Desc": "グゥオパァーの噴火距離+20%。",
+                        "Name": "Crossfire",
+                        "Desc": "Increases the flame range of Guoba by 20%.",
                         "Icon": "UI_Talent_S_Xiangling_05"
                     },
                     {
-                        "Name": "激辛唐辛子",
-                        "Desc": "<color style='color:#FFD780;'>グゥオパァー出撃</color>効果終了時、グゥオパァーは消えた位置に唐辛子を残す。唐辛子を拾うと、攻撃力+10%。継続時間10秒。",
+                        "Name": "Beware, It's Super Hot!",
+                        "Desc": "When <color style='color:#FFD780;'>Guoba Attack</color>'s effect ends, Guoba leaves a chili pepper on the spot where it disappeared. Picking up a chili pepper increases ATK by 10% for 10s.",
                         "Icon": "UI_Talent_S_Xiangling_06"
                     },
                     {
-                        "Name": "万民堂のシェフ",
-                        "Desc": "攻撃系料理を完璧調理した時、12%の確率で料理を2倍獲得する。",
+                        "Name": "Chef de Cuisine",
+                        "Desc": "When Xiangling cooks an ATK-boosting dish perfectly, she has a 12% chance to receive double the product.",
                         "Icon": "UI_Talent_Cook_Attack"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "外カリ中フワ",
-                        "Desc": "グゥオパァーに攻撃された敵の<color style='color:#FF9999;'>炎元素耐性</color>-15%、継続時間6秒。",
+                        "Name": "Crispy Outside, Tender Inside",
+                        "Desc": "Opponents hit by Guoba's attacks have their <color style='color:#FF9999;'>Pyro RES</color> reduced by 15% for 6s.",
                         "Icon": "UI_Talent_S_Xiangling_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "強火と油",
-                        "Desc": "通常攻撃の最後の1撃で敵に2秒継続する爆縮効果を与える。効果終了時に爆発し、敵に攻撃力75%分の<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。",
+                        "Name": "Oil Meets Fire",
+                        "Desc": "The last attack in a Normal Attack sequence applies the Implode status onto the opponent for 2s. An explosion will occur once this duration ends, dealing 75% of Xiangling's ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>.",
                         "Icon": "UI_Talent_S_Xiangling_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "武火調理",
-                        "Desc": "<color style='color:#FFD780;'>旋火輪</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Deepfry",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Pyronado</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xiangling_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "弱火でじっくり",
-                        "Desc": "<color style='color:#FFD780;'>旋火輪</color>の継続時間+40%。",
+                        "Name": "Slowbake",
+                        "Desc": "<color style='color:#FFD780;'>Pyronado</color>'s duration is increased by 40%.",
                         "Icon": "UI_Talent_S_Xiangling_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "凶猛なグゥオパァー",
-                        "Desc": "<color style='color:#FFD780;'>グゥオパァー出撃</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Guoba Mad",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guoba Attack</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xiangling_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "竜巻旋火輪",
-                        "Desc": "<color style='color:#FFD780;'>旋火輪</color>継続中、チーム全員の<color style='color:#FF9999;'>炎元素ダメージ</color>+15%。",
+                        "Name": "Condensed Pyronado",
+                        "Desc": "For the duration of <color style='color:#FFD780;'>Pyronado</color>, all party members receive a 15% <color style='color:#FF9999;'>Pyro DMG Bonus</color>.",
                         "Icon": "UI_Talent_S_Xiangling_04"
                     }
                 ]

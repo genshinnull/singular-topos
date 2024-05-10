@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Сверкающий дождь",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Запускает в цель самоцветы, которые наносят <color style='color:#FFE699;'>Гео урон</color>.<br>При попадании самоцветом даёт Нин Гуан один Звёздный нефрит.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выстреливает гигантским самоцветом, наносящим <color style='color:#FFE699;'>Гео урон</color>, на который тратится определённое количество выносливости.<br>Если Нин Гуан имеет Звёздный нефрит, то при выполнении заряженной атаки также выстреливает и им, нанося дополнительный урон.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию камня, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#FFE699;'>Гео урон по площади</color>.",
+                        "Name": "Normal Attack: Sparkling Scatter",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Shoots gems that deal <color style='color:#FFE699;'>Geo DMG</color>.<br>Upon hit, this grants Ningguang 1 Star Jade.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of stamina to fire off a giant gem that deals <color style='color:#FFE699;'>Geo DMG</color>.<br>If Ningguang has any Star Jades, unleashing a Charged Attack will cause the Star Jades to be fired at the enemy as well, dealing additional DMG.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Geo, Ningguang plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FFE699;'>AoE Geo DMG</color> upon impact with the ground.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон обычной атаки",
+                                "Desc": "Normal Attack DMG",
                                 "ParamLevelList": [
                                     "28.0%",
                                     "30.1%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "174.08%",
                                     "187.136%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон Звёздного нефрита",
+                                "Desc": "DMG per Star Jade",
                                 "ParamLevelList": [
                                     "49.6%",
                                     "53.32%",
@@ -82,27 +82,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед.",
-                                    "50.0 ед."
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0",
+                                    "50.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -144,14 +144,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Нефритовая ширма",
-                        "Desc": "Нин Гуан создаёт роскошную Нефритовую ширму из обсидиана и золота, нанося при этом <color style='color:#FFE699;'>Гео урон</color> по площади.<br><br><color style='color:#FFD780;'>Нефритовая ширма:</color><br> ·  Блокирует вражеские снаряды;<br> ·  Прочность зависит от макс. HP Нин Гуан;<br><br>Считается <color style='color:#FFE699;'>Гео конструкцией</color>. Ширмой можно воспользоваться для защиты от вражеских атак, но на неё нельзя взобраться. Одновременно может существовать не больше одной Нефритовой ширмы.<br><br><i>Хоть звёзды и светят ярко, но загадки ночного неба так и останутся неразгаданными.</i>",
+                        "Name": "Jade Screen",
+                        "Desc": "Ningguang creates a Jade Screen out of gold, obsidian, and her great opulence, dealing <color style='color:#FFE699;'>AoE Geo DMG</color>.<br><br><color style='color:#FFD780;'>Jade Screen</color><br> · Blocks opponents' projectiles.<br> · Endurance scales based on Ningguang's Max HP.<br><br>Jade Screen is considered a <color style='color:#FFE699;'>Geo Construct</color> and can be used to block certain attacks, but cannot be climbed. Only one Jade Screen may exist at any one time.<br><br><i>The canvas of stars is written upon this jade screen.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Ningguang_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP ширмы",
+                                "Desc": "Inherited HP",
                                 "ParamLevelList": [
                                     "50.1%",
                                     "53.1%",
@@ -171,7 +171,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон навыка",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "230.4%",
                                     "247.68%",
@@ -191,36 +191,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Осколки звёзд",
-                        "Desc": "Собрав большое количество самоцветов, Нин Гуан запускает их во врагов, нанося огромный <color style='color:#FFE699;'>Гео урон</color>. Самоцветы сами находят свою цель.<br>Если поблизости находится Нефритовая ширма, то она также запускает дополнительные самоцветы.<br><br><i>Звёзды гаснут. Наступает тишина.</i>",
+                        "Name": "Starshatter",
+                        "Desc": "Gathering a great number of gems, Ningguang scatters them all at once, sending homing projectiles at her opponents that deal massive <color style='color:#FFE699;'>Geo DMG</color>.<br>If Starshatter is cast when a Jade Screen is nearby, the Jade Screen will fire additional gem projectiles at the same time.<br><br><i>Stars shatter. Silence falls.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ningguang_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон самоцвета",
+                                "Desc": "DMG Per Gem",
                                 "ParamLevelList": [
                                     "86.96%",
                                     "93.482%",
@@ -240,27 +240,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек.",
-                                    "12.0 сек."
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -284,56 +284,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Запасной план",
-                        "Desc": "При наличии у Нин Гуан Звёздного нефрита, её заряженная атака не потребляет выносливость.",
+                        "Name": "Backup Plan",
+                        "Desc": "When Ningguang is in possession of Star Jades, her Charged Attack does not consume Stamina.",
                         "Icon": "UI_Talent_S_Ningguang_02"
                     },
                     {
-                        "Name": "Стратегические запасы",
-                        "Desc": "Даёт 12% <color style='color:#FFE699;'>бонус Гео урона</color> прошедшим сквозь <color style='color:#FFD780;'>Нефритовую ширму</color> персонажам на 10 сек.",
+                        "Name": "Strategic Reserve",
+                        "Desc": "A character that passes through the <color style='color:#FFD780;'>Jade Screen</color> will gain a 12% <color style='color:#FFE699;'>Geo DMG Bonus</color> for 10s.",
                         "Icon": "UI_Talent_S_Ningguang_06"
                     },
                     {
-                        "Name": "Рог изобилия",
-                        "Desc": "Отмечает на мини-карте ближайшую <color style='color:#FFD780;'>используемую для ковки руду</color>.",
+                        "Name": "Trove of Marvelous Treasures",
+                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>ore veins used in forging</color> on the mini-map.",
                         "Icon": "UI_Talent_Collect_Ore"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Пронзающие осколки",
-                        "Desc": "При попадании обычная атака наносит урон по площади.",
+                        "Name": "Piercing Fragments",
+                        "Desc": "When a Normal Attack hits, it deals AoE DMG.",
                         "Icon": "UI_Talent_S_Ningguang_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Шоковый эффект",
-                        "Desc": "Разрушение <color style='color:#FFD780;'>Нефритовой ширмы</color> сбрасывает время её отката.<br>Может возникнуть раз в 6 сек.",
+                        "Name": "Shock Effect",
+                        "Desc": "When <color style='color:#FFD780;'>Jade Screen</color> is shattered, its CD will reset.<br>Can occur once every 6s.",
                         "Icon": "UI_Talent_S_Ningguang_05"
                     },
                     {
                         "Level": 3,
-                        "Name": "Величественная россыпь звёзд",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Осколки звёзд</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Majesty Be the Array of Stars",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starshatter</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ningguang_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Изысканный блеск нефрита",
-                        "Desc": "Навык <color style='color:#FFD780;'>Нефритовая ширма</color> повышает элементальное сопротивление окружающих персонажей на 10%.",
+                        "Name": "Exquisite be the Jade, Outshining All Beneath",
+                        "Desc": "<color style='color:#FFD780;'>Jade Screen</color> increases nearby characters' Elemental RES by 10%.",
                         "Icon": "UI_Talent_S_Ningguang_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Бессмертная нефритовая ширма",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Нефритовая ширма</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Invincible Be the Jade Screen",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Jade Screen</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Ningguang_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Грандиозность Цисин",
-                        "Desc": "Активация навыка <color style='color:#FFD780;'>Осколки звёзд</color> даёт Нин Гуан 7 камней Звёздного нефрита.",
+                        "Name": "Grandeur Be the Seven Stars",
+                        "Desc": "When <color style='color:#FFD780;'>Starshatter</color> is used, Ningguang gains 7 Star Jades.",
                         "Icon": "UI_Talent_S_Ningguang_04"
                     }
                 ]

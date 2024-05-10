@@ -440,11 +440,6 @@ var _AvatarCostumeConfig_ = {
                 "110001": 2,
                 "110014": 1
             }
-        },
-        "Namecard": {
-            "Name": "<b>???</b>",
-            "Desc": "???",
-            "Pic": "UI_NameCardPic_Sethos_P"
         }
     }
 }

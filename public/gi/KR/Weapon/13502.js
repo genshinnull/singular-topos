@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "치명타 확률이 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> , 일반 공격 속도가 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>12%</color>  증가한다. 또한 일반 공격과 강공격이 적을 명중 시 <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>50%</color> 의 확률로 진공 칼날을 날려 작은 범위 내의 적에게 추가로 공격력 <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>55%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>85%</color> / <color style='color:#99FFFFFF'>100%</color> 의 피해를 준다. 해당 효과는 2초마다 1회 발동한다"
+                    " "
                 ]
             }
         }

@@ -38,7 +38,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    "После того как атака в падении экипированного персонажа поражает врага, урон атак в падении членов отряда поблизости повышается на <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>41%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>67%</color> / <color style='color:#99FFFFFF'>80%</color>  на 20 сек. Попадания атак в падении членов отряда поблизости восстанавливают <color style='color:#99FFFFFF'>2,5</color> / <color style='color:#99FFFFFF'>2,75</color> / <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3,25</color> / <color style='color:#99FFFFFF'>3,5</color>  ед. энергии экипированного персонажа. Восстанавливать энергию таким образом можно 1 раз в 0,7 сек. Эффект восстановления энергии срабатывает, даже если экипированный персонаж не на поле боя."
+                    " "
                 ]
             }
         }

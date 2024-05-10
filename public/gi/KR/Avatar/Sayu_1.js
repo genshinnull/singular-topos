@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 인도(忍刀) · 종말번대",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
+                        "Name": "Normal Attack: Shuumatsuban Ninja Blade",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "72.24%",
                                     "78.12%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "71.38%",
                                     "77.19%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "43.43%+43.43%",
                                     "46.965%+46.965%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "98.126%",
                                     "106.113%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 순환 피해",
+                                "Desc": "Charged Attack Spinning DMG",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 종결 피해",
+                                "Desc": "Charged Attack Final DMG",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt",
-                                    "초당 40.0pt"
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s",
+                                    "40.0/s"
                                 ]
                             },
                             {
-                                "Desc": "최대 지속 시간",
+                                "Desc": "Max Duration",
                                 "ParamLevelList": [
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초",
-                                    "5.0초"
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s",
+                                    "5.0s"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "유후류 · 풍은 돌진",
-                        "Desc": "인법 · 유후류만의 오의! 전광석화 같은 기세로 전장을 휩쓰는 묘기!<br>몸을 웅크려 빠르게 회전하는 풍풍륜이 되어 적에게 부딪힌 뒤 <color style='color:#80FFD7;'>바람 원소 피해</color>를 주고, 회전이 끝나면 풍풍륜 발차기로 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>풍풍륜 상태에 진입해 앞으로 일정 거리를 구른 뒤 풍풍륜 발차기를 한다.<br><br><color style='color:#FFD780;'>홀드</color><br>풍풍륜 상태로 일정 시간을 구르며, 해당 상태일 때 사유의 경직 저항력이 증가한다.<br>지속 시간 동안 사유가 구르는 방향을 조정할 수 있고, 다시 한번 스킬을 발동하면 풍풍륜 상태를 빨리 종료하여 짧은 터치보다 더 강한 풍풍륜 발차기를 날린다.<br>해당 스킬을 홀드하여 발동할 경우 원소 전환이 일어난다.<br><br>지속 시간은 최대 10초이며, 효과가 종료되면 재사용 대기시간에 진입한다. 풍풍륜 상태의 지속 시간이 길수록 스킬의 재사용 대기 시간도 길어진다. <br><br><color style='color:#FFD780;'>원소 전환</color><br>풍풍륜 상태에서 사유가 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>와 접촉하면, 상응하는 원소 속성을 획득해 풍풍륜과 풍풍륜 발차기에 추가로 해당 속성 피해를 준다.<br>이러한 원소 전환은 스킬이 지속되는 동안 단 1회만 발생한다.<br><br><i>사유가 눈을 감고도 아주 능숙하게 사용할 수 있는 술법. 원래는 도망치는 데 사용했지만, 신의 눈이 생긴 지금은 적을 골탕 먹일 때에도 사용할 수 있게 됐다</i>",
+                        "Name": "Yoohoo Art: Fuuin Dash",
+                        "Desc": "The special technique of the Yoohoo Ninja Arts!<br>Sayu curls up into a rolling Fuufuu Windwheel and smashes into opponents at high speed, dealing <color style='color:#80FFD7;'>Anemo DMG</color>. When the duration ends, she unleashes a Fuufuu Whirlwind Kick, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Press</color><br>Enters the Fuufuu Windwheel state, rolling forward a short distance before using the Fuufuu Whirlwind Kick.<br><br><color style='color:#FFD780;'>Hold</color><br>Rolls about continuously in the Fuufuu Windwheel state, increasing Sayu's resistance to interruption while within that state.<br>During this time, Sayu can control the direction of her roll, and can use the skill again to end her Windwheel state early and unleash a stronger version of the Fuufuu Whirlwind Kick.<br>The Hold version of this skill can trigger Elemental Absorption.<br><br>This skill has a maximum duration of 10s and enters CD once its effects end. The longer Sayu remains in her Windwheel state, the longer the CD.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If Sayu comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> while in her Windwheel state, she will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use of this skill.<br><br><i>Sayu can pull this skill off with her eyes closed. This technique was originally created for escaping, but now that she's got a Vision, might as well make her foes eat dirt while she's at it.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Sayu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "풍풍륜 피해",
+                                "Desc": "Fuufuu Windwheel DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풍풍륜 발차기 짧은 터치 피해",
+                                "Desc": "Fuufuu Whirlwind Kick Press DMG",
                                 "ParamLevelList": [
                                     "158.4%",
                                     "170.28%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풍풍륜 발차기 차지 피해",
+                                "Desc": "Fuufuu Whirlwind Kick Hold DMG",
                                 "ParamLevelList": [
                                     "217.6%",
                                     "233.92%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풍풍륜 부가 원소 피해",
+                                "Desc": "Fuufuu Windwheel Elemental DMG",
                                 "ParamLevelList": [
                                     "16.8%",
                                     "18.06%",
@@ -311,7 +311,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "풍풍륜 발차기 차지 부가 원소 피해",
+                                "Desc": "Fuufuu Whirlwind Kick Elemental DMG",
                                 "ParamLevelList": [
                                     "76.16%",
                                     "81.872%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "차지 최대 지속 시간",
+                                "Desc": "Max Duration (Hold)",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초",
-                                    "6.0~11.0초"
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s",
+                                    "6.0 to 11.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "유후류 · 너구리 분신술",
-                        "Desc": "인법 · 유후류의 또 다른 오의! 사유 대신 일할 조수를 만들어 낸다!<br>주변의 적에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 주고, 근처에 있는 파티 내 모든 캐릭터의 HP를 회복한다. 회복량은 사유의 공격력에 영향을 받으며, 「너구리 오뚝이」를 소환한다.<br><br><color style='color:#FFD780;'>너구리 오뚝이</color><br>주기적으로 주변 상황에 따라 행동한다:<br> · 근처 캐릭터의 HP가 70%를 초과하면, 너구리 오뚝이는 주변의 적 1기를 공격해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br> · 근처 필드 위 캐릭터의 HP가 70% 이하이면, 너구리 오뚝이는 근처 필드 위 HP 백분율이 가장 낮은 캐릭터의 HP를 회복하고, 회복량은 사유 공격력에 영향을 받는다. 주변에 적이 없다면, HP가 70%를 초과하는 캐릭터의 HP도 회복한다.<br><br><i>인술(忍術)을 잘 모르는 사람들은 사유의 이 인술을 보고 싶어 하고, 배우려는 사람도 있지만, 사유는 방해받지 않고 잠이나 자고 싶을 뿐이다</i>",
+                        "Name": "Yoohoo Art: Mujina Flurry",
+                        "Desc": "The other super special technique of the Yoohoo Ninja Arts! It summons a pair of helping hands for Sayu.<br>Deals <color style='color:#80FFD7;'>Anemo DMG</color> to nearby opponents and heals all nearby party members. The amount of HP restored is based on Sayu's ATK. This skill then summons a Muji-Muji Daruma.<br><br><color style='color:#FFD780;'>Muji-Muji Daruma</color><br>At specific intervals, the Daruma will take one of several actions based on the situation around it:<br> · If the HP of nearby characters is above 70%, it will attack a nearby opponent, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br> · If there are active characters with 70% or less HP nearby, it will heal the active character with the lowest percentage HP left. If there are no opponents nearby, it will heal active characters nearby even if they have 70% HP or more.<br><br><i>People who don't know the first thing about ninjutsu love to watch Sayu show off this skill, and some have tried to learn it from her. But Sayu just wants to sleep and not be disturbed.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sayu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 발동 피해",
+                                "Desc": "Skill Activation DMG",
                                 "ParamLevelList": [
                                     "116.8%",
                                     "125.56%",
@@ -400,27 +400,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "스킬 발동 치유량",
+                                "Desc": "Skill Activation Healing",
                                 "ParamLevelList": [
-                                    "공격력의 92.16%+577.33881",
-                                    "공격력의 99.072%+635.08069",
-                                    "공격력의 105.984%+697.63446",
-                                    "공격력의 115.2%+765.0",
-                                    "공격력의 122.112%+837.17737",
-                                    "공격력의 129.024%+914.16656",
-                                    "공격력의 138.24%+995.96765",
-                                    "공격력의 147.456%+1082.58044",
-                                    "공격력의 156.672%+1174.00513",
-                                    "공격력의 165.888%+1270.2417",
-                                    "공격력의 175.104%+1371.29004",
-                                    "공격력의 184.32%+1477.15015",
-                                    "공격력의 195.84%+1587.82214",
-                                    "공격력의 207.36%+1703.30591",
-                                    "공격력의 218.88%+1823.60156"
+                                    "92.16% ATK+577.33881",
+                                    "99.072% ATK+635.08069",
+                                    "105.984% ATK+697.63446",
+                                    "115.2% ATK+765.0",
+                                    "122.112% ATK+837.17737",
+                                    "129.024% ATK+914.16656",
+                                    "138.24% ATK+995.96765",
+                                    "147.456% ATK+1082.58044",
+                                    "156.672% ATK+1174.00513",
+                                    "165.888% ATK+1270.2417",
+                                    "175.104% ATK+1371.29004",
+                                    "184.32% ATK+1477.15015",
+                                    "195.84% ATK+1587.82214",
+                                    "207.36% ATK+1703.30591",
+                                    "218.88% ATK+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "너구리 오뚝이 피해",
+                                "Desc": "Muji-Muji Daruma DMG",
                                 "ParamLevelList": [
                                     "52.0%",
                                     "55.9%",
@@ -440,67 +440,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "너구리 오뚝이 치유량",
+                                "Desc": "Muji-Muji Daruma Healing",
                                 "ParamLevelList": [
-                                    "공격력의 79.872%+500.36029",
-                                    "공격력의 85.862%+550.40326",
-                                    "공격력의 91.853%+604.61652",
-                                    "공격력의 99.84%+663.0",
-                                    "공격력의 105.83%+725.55371",
-                                    "공격력의 111.821%+792.27771",
-                                    "공격력의 119.808%+863.17194",
-                                    "공격력의 127.795%+938.23639",
-                                    "공격력의 135.782%+1017.47113",
-                                    "공격력의 143.77%+1100.8761",
-                                    "공격력의 151.757%+1188.45129",
-                                    "공격력의 159.744%+1280.19678",
-                                    "공격력의 169.728%+1376.11255",
-                                    "공격력의 179.712%+1476.19849",
-                                    "공격력의 189.696%+1580.45471"
+                                    "79.872% ATK+500.36029",
+                                    "85.862% ATK+550.40326",
+                                    "91.853% ATK+604.61652",
+                                    "99.84% ATK+663.0",
+                                    "105.83% ATK+725.55371",
+                                    "111.821% ATK+792.27771",
+                                    "119.808% ATK+863.17194",
+                                    "127.795% ATK+938.23639",
+                                    "135.782% ATK+1017.47113",
+                                    "143.77% ATK+1100.8761",
+                                    "151.757% ATK+1188.45129",
+                                    "159.744% ATK+1280.19678",
+                                    "169.728% ATK+1376.11255",
+                                    "179.712% ATK+1476.19849",
+                                    "189.696% ATK+1580.45471"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초",
-                                    "12.0초"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초",
-                                    "20.0초"
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s",
+                                    "20.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "더 나은 후보",
-                        "Desc": "사유가 필드에서 확산 반응을 일으키면 파티 내 자신의 캐릭터 및 주변의 아군 캐릭터의 HP를 300pt 회복한다. 이밖에 사유의 원소 마스터리 1pt마다 추가로 HP를 1.2pt 회복한다.<br>해당 효과는 2초마다 1회만 발동한다",
+                        "Name": "Someone More Capable",
+                        "Desc": "When Sayu triggers a Swirl reaction while active, she heals all your characters and nearby allies for 300 HP. She will also heal an additional 1.2 HP for every point of Elemental Mastery she has.<br>This effect can be triggered once every 2s.",
                         "Icon": "UI_Talent_S_Sayu_05"
                     },
                     {
-                        "Name": "사유는 일할 필요 없어",
-                        "Desc": "<color style='color:#FFD780;'>유후류 · 너구리 분신술</color>의 너구리 오뚝이는 아래의 효과를 가진다:<br> · 캐릭터의 HP를 회복할 때 해당 캐릭터 주변에 있는 필드 위 캐릭터의 HP를 회복량의 20%만큼 회복한다.<br> · 적을 공격할 때 피해를 주는 범위가 증가한다",
+                        "Name": "No Work Today!",
+                        "Desc": "The Muji-Muji Daruma created by <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> gains the following effects:<br> · When healing a character, it will also heal characters near that healed character for 20% the amount of HP.<br> · Increases the AoE of its attack against opponents.",
                         "Icon": "UI_Talent_S_Sayu_06"
                     },
                     {
-                        "Name": "유후류 · 숨참기 비술",
-                        "Desc": "사유가 파티에 있을 시, 수정 나비 등 일부 생물은 파티 내 자신의 캐릭터가 접근해도 놀라지 않는다.<br>해당 효과의 유효 대상은 도감에 있는 「생물지 / 야생 생물」의 「기타」 분류에서 확인할 수 있다",
+                        "Name": "Yoohoo Art: Silencer's Secret",
+                        "Desc": "When Sayu is in the party, your characters will not startle Crystalflies and certain other animals when getting near them.<br>Check the \"Other\" sub-category of the \"Living Beings / Wildlife\" section in the Archive for creatures this skill works on.",
                         "Icon": "UI_Talent_S_Sayu_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "일타이피 술법",
-                        "Desc": "<color style='color:#FFD780;'>유후류 · 너구리 분신술</color>의 너구리 오뚝이는 HP 제한을 받지 않고 주변의 적을 공격하면서 캐릭터의 HP를 회복한다",
+                        "Name": "Multi-Task no Jutsu",
+                        "Desc": "The Muji-Muji Daruma created by <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> will ignore HP limits and can simultaneously attack nearby opponents and heal characters.",
                         "Icon": "UI_Talent_S_Sayu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "도주노선 확보",
-                        "Desc": "<color style='color:#FFD780;'>유후류 · 풍은 돌진</color>으로 아래의 효과를 획득한다:<br> · 짧은 터치 시 풍풍륜 발차기가 주는 피해가 3.3% 증가한다.<br> · 홀드하여 풍풍륜 상태에 진입하면 0.5초마다 해당 풍풍륜 발차기가 주는 피해가 3.3% 증가한다. 해당 방식으로 풍풍륜 발차기가 주는 피해는 최대 66% 증가한다",
+                        "Name": "Egress Prep",
+                        "Desc": "<color style='color:#FFD780;'>Yoohoo Art: Fuuin Dash</color> gains the following effects:<br> · DMG of Fuufuu Whirlwind Kick in Press Mode increased by 3.3%.<br> · Every 0.5s in the Fuufuu Windwheel state will increase the DMG of this Fuufuu Whirlwind Kick by 3.3%. The maximum DMG increase possible through this method is 66%.",
                         "Icon": "UI_Talent_S_Sayu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "분신에게 맡겨",
-                        "Desc": "<color style='color:#FFD780;'>유후류 · 너구리 분신술</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Eh, the Bunshin Can Handle It",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sayu_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "새로운 농땡이 방법",
-                        "Desc": "사유가 필드에서 확산 반응을 일으키면 원소 에너지를 1.2pt 회복한다.<br>해당 효과는 2초마다 1회만 발동한다",
+                        "Name": "Skiving: New and Improved",
+                        "Desc": "Sayu recovers 1.2 Energy when she triggers a Swirl reaction.<br>This effect occurs once every 2s.",
                         "Icon": "UI_Talent_S_Sayu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "속도가 생명",
-                        "Desc": "<color style='color:#FFD780;'>유후류 · 풍은 돌진</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Speed Comes First",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yoohoo Art: Fuuin Dash</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Sayu_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "쿨쿨 잘 시간",
-                        "Desc": "사유 자신의 <color style='color:#FFD780;'>유후류 · 너구리 분신술</color>을 통해 소환한 너구리 오뚝이의 공격력과 회복량은 사유의 원소 마스터리의 영향을 받는다. 사유의 원소 마스터리 1pt당 아래의 효과를 가진다:<br> · 너구리 오뚝이가 공격력 0.2%의 피해를 추가로 준다. 해당 방식으로 최대 공격력 400%의 피해를 추가로 줄 수 있다.<br> · 너구리 오뚝이의 회복량이 3pt 증가한다. 해당 방식으로 회복량은 최대 6000pt까지 증가할 수 있다",
+                        "Name": "Sleep O'Clock",
+                        "Desc": "The Muji-Muji Daruma created by Sayu's <color style='color:#FFD780;'>Yoohoo Art: Mujina Flurry</color> will now also benefit from her Elemental Mastery. Each point of Sayu's Elemental Mastery will produce the following effects:<br> · Increases the damage dealt by the Muji-Muji Daruma's attacks by 0.2% ATK. A maximum DMG increase of 400% ATK can be gained via this method.<br> · Increases the HP restored by the Muji-Muji Daruma by 3. A maximum of 6,000 additional HP can be restored in this manner.",
                         "Icon": "UI_Talent_S_Sayu_04"
                     }
                 ]

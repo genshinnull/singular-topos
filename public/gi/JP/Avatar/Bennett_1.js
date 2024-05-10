@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "通常攻撃 · 好運の剣",
-                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
+                        "Name": "Normal Attack: Strike of Fortune",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1段ダメージ",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.548%",
                                     "48.174%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段ダメージ",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "42.742%",
                                     "46.221%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3段ダメージ",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "54.61%",
                                     "59.055%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4段ダメージ",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "59.684%",
                                     "64.542%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5段ダメージ",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "71.896%",
                                     "77.748%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃ダメージ",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "55.9%+60.716%",
                                     "60.45%+65.658%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "重撃スタミナ消費",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "落下期間のダメージ",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "低空/高空落下攻撃ダメージ",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "溢れる情熱",
-                        "Desc": "炎元素と冒険への情熱を剣に込める。込めた情熱の強さによって、違う効果が現れることがある…<br><br><color style='color:#FFD780;'>一回押し</color><br>前方に素早く炎の一撃を仕掛け、<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>長押しでチャージし、チャージ段数により効果が変わる。<br> · 1段チャージ：二段攻撃を仕掛け、<color style='color:#FF9999;'>炎元素ダメージ</color>を与え、敵をノックバックする。<br> · 2段チャージ：三段攻撃を発動し、大量の<color style='color:#FF9999;'>炎元素ダメージ</color>を与え、最後の一撃に爆発が発生し、自身と敵を同時にノックバックする。ベネットがノックバックされた時に、ダメージを受けることはない。<br><br><i>ベネットの情熱と夢と炎を込めた一撃。しかし情熱があふれすぎて、炎元素が爆発することもある。</i>",
+                        "Name": "Passion Overload",
+                        "Desc": "Bennett puts all his fire and passion for adventuring into his sword. Results may vary based on how fired up he is...<br><br><color style='color:#FFD780;'>Press</color><br>A single, swift flame strike that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Hold (Short)</color><br>Charges up, resulting in different effects when unleashed based on the Charge Level.<br> · Level 1: Strikes twice, dealing <color style='color:#FF9999;'>Pyro DMG</color> and launching opponents.<br> · Level 2: Unleashes 3 consecutive attacks that deal impressive <color style='color:#FF9999;'>Pyro DMG</color>, but the last attack triggers an explosion that launches both Bennett and the enemy.<br>Bennett takes no damage from being launched.<br><br><i>An attack that combines Bennett's dreams and passion with Pyro. But passion is sometimes overblown, and Pyro sometimes blows over.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Bennett_01",
                         "ParamDesc": [
                             {
-                                "Desc": "一回押しダメージ",
+                                "Desc": "Press DMG",
                                 "ParamLevelList": [
                                     "137.6%",
                                     "147.92%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1段チャージダメージ",
+                                "Desc": "Charge Level 1 DMG",
                                 "ParamLevelList": [
                                     "84.0%+92.0%",
                                     "90.3%+98.9%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2段チャージダメージ",
+                                "Desc": "Charge Level 2 DMG",
                                 "ParamLevelList": [
                                     "88.0%+96.0%",
                                     "94.6%+103.2%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "爆発ダメージ",
+                                "Desc": "Explosion DMG",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒",
-                                    "5.0/7.5/10.0秒"
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s",
+                                    "5.0/7.5/10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "素晴らしい旅",
-                        "Desc": "ジャンプして地面を叩き、<color style='color:#FF9999;'>炎元素ダメージ</color>を与え、鼓舞エリアを生成する。<br><br><color style='color:#FFD780;'>鼓舞エリア</color><br> · エリア内のキャラクターのHPが70%以下の場合、HPが持続的に回復する。回復量はベネットのHP上限によって決まる。<br> · エリア内のキャラクターのHPが70%を超えている場合、ベネットの基礎攻撃力を基準に、一定割合の攻撃力がアップする。<br> · エリア内のキャラクターに<color style='color:#FF9999;'>炎元素付着</color>効果を付与する。<br><br><i>ベニー冒険団の探険の旅はいつも予想外の危険でいっぱいだ。しかし唯一のメンバーであるベネットはそれを「刺激的で素晴らしい旅」だと思っている。</i>",
+                        "Name": "Fantastic Voyage",
+                        "Desc": "Bennett performs a jumping attack that deals <color style='color:#FF9999;'>Pyro DMG</color>, creating an Inspiration Field.<br><br><color style='color:#FFD780;'>Inspiration Field</color><br> · If the health of a character within the AoE is equal to or falls below 70%, their health will continuously regenerate. The amount of HP restored scales off Bennett's Max HP.<br> · If the health of a character within the AoE is higher than 70%, they gain an ATK Bonus that is based on Bennett's Base ATK.<br> · Imbues characters within the AoE with <color style='color:#FF9999;'>Pyro</color>.<br><br><i>Benny's Adventure Team's adventures are always fraught with unexpected danger. However, Bennett is more inclined to call them \"journeys full of wonder, excitement, and beauty.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Bennett_01",
                         "ParamDesc": [
                             {
-                                "Desc": "スキルダメージ",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "232.8%",
                                     "250.26%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続回復",
+                                "Desc": "Continuous Regeneration Per Sec",
                                 "ParamLevelList": [
-                                    "毎秒6.0%HP上限+577.33881",
-                                    "毎秒6.45%HP上限+635.08069",
-                                    "毎秒6.9%HP上限+697.63446",
-                                    "毎秒7.5%HP上限+765.0",
-                                    "毎秒7.95%HP上限+837.17737",
-                                    "毎秒8.4%HP上限+914.16656",
-                                    "毎秒9.0%HP上限+995.96765",
-                                    "毎秒9.6%HP上限+1082.58044",
-                                    "毎秒10.2%HP上限+1174.00513",
-                                    "毎秒10.8%HP上限+1270.2417",
-                                    "毎秒11.4%HP上限+1371.29004",
-                                    "毎秒12.0%HP上限+1477.15015",
-                                    "毎秒12.75%HP上限+1587.82214",
-                                    "毎秒13.5%HP上限+1703.30591",
-                                    "毎秒14.25%HP上限+1823.60156"
+                                    "6.0% Max HP+577.33881",
+                                    "6.45% Max HP+635.08069",
+                                    "6.9% Max HP+697.63446",
+                                    "7.5% Max HP+765.0",
+                                    "7.95% Max HP+837.17737",
+                                    "8.4% Max HP+914.16656",
+                                    "9.0% Max HP+995.96765",
+                                    "9.6% Max HP+1082.58044",
+                                    "10.2% Max HP+1174.00513",
+                                    "10.8% Max HP+1270.2417",
+                                    "11.4% Max HP+1371.29004",
+                                    "12.0% Max HP+1477.15015",
+                                    "12.75% Max HP+1587.82214",
+                                    "13.5% Max HP+1703.30591",
+                                    "14.25% Max HP+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "攻撃力上昇率",
+                                "Desc": "ATK Bonus Ratio",
                                 "ParamLevelList": [
                                     "56.0%",
                                     "60.2%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "継続時間",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒",
-                                    "12.0秒"
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s",
+                                    "12.0s"
                                 ]
                             },
                             {
-                                "Desc": "クールタイム",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒",
-                                    "15.0秒"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "元素エネルギー",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "情熱復活",
-                        "Desc": "<color style='color:#FFD780;'>溢れる情熱</color>のクールタイム-20%。",
+                        "Name": "Rekindle",
+                        "Desc": "Decreases <color style='color:#FFD780;'>Passion Overload</color>'s CD by 20%.",
                         "Icon": "UI_Talent_S_Bennett_05"
                     },
                     {
-                        "Name": "恐れなき熱血",
-                        "Desc": "<color style='color:#FFD780;'>素晴らしい旅</color>エリア内にいると、<color style='color:#FFD780;'>溢れる情熱</color>が以下の効果を持つ。<br> · クールタイム-50%。<br> · 2段チャージによるベネット自身のノックバックが発生しない。",
+                        "Name": "Fearnaught",
+                        "Desc": "Within the area created by <color style='color:#FFD780;'>Fantastic Voyage</color>, <color style='color:#FFD780;'>Passion Overload</color> takes on the following effects:<br> · CD is reduced by 50%.<br> · Bennett will not be launched by the effects of Charge Level 2.",
                         "Icon": "UI_Talent_S_Bennett_06"
                     },
                     {
-                        "Name": "多分安全",
-                        "Desc": "モンドの探索任務の所要時間-25%。",
+                        "Name": "It Should Be Safe...",
+                        "Desc": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
                         "Icon": "UI_Talent_Expedition_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "冒険の憧れ",
-                        "Desc": "<color style='color:#FFD780;'>素晴らしい旅</color>の攻撃力アップ効果のHPによる制限がなくなり、更にベネットの基礎攻撃力の20%に当たる数値を追加する。",
+                        "Name": "Grand Expectation",
+                        "Desc": "<color style='color:#FFD780;'>Fantastic Voyage</color>'s ATK increase no longer has an HP restriction, and gains an additional 20% of Bennett's Base ATK.",
                         "Icon": "UI_Talent_S_Bennett_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "絶境踏破",
-                        "Desc": "ベネットのHPが70%以下になると、元素チャージ効率+30%。",
+                        "Name": "Impasse Conqueror",
+                        "Desc": "When Bennett's HP falls below 70%, his Energy Recharge is increased by 30%.",
                         "Icon": "UI_Talent_S_Bennett_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "炎のような情熱",
-                        "Desc": "<color style='color:#FFD780;'>溢れる情熱</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "Unstoppable Fervor",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Passion Overload</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Bennett_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "消えない情熱",
-                        "Desc": "1段チャージ<color style='color:#FFD780;'>溢れる情熱</color>を発動する時、二段目攻撃中に通常攻撃をすると追加攻撃を発動できる。<br>二段目攻撃の135%の追加ダメージを与える。",
+                        "Name": "Unexpected Odyssey",
+                        "Desc": "Using a Normal Attack as the second attack of <color style='color:#FFD780;'>Passion Overload</color>'s Charge Level 1 will perform a follow-up attack.<br>This additional attack does 135% of the second attack's DMG.",
                         "Icon": "UI_Talent_S_Bennett_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "開拓の心意気",
-                        "Desc": "<color style='color:#FFD780;'>素晴らしい旅</color>のスキルLv.+3。<br>最大Lv.15まで。",
+                        "Name": "True Explorer",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fantastic Voyage</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Bennett_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "烈火と勇気",
-                        "Desc": "<color style='color:#FFD780;'>素晴らしい旅</color>エリア内にいる片手剣、両手剣、長柄武器キャラクターの<color style='color:#FF9999;'>炎元素ダメージ</color>+15%、さらに<color style='color:#FF9999;'>炎元素付与</color>状態を獲得する。",
+                        "Name": "Fire Ventures With Me",
+                        "Desc": "Sword, Claymore, or Polearm-wielding characters inside <color style='color:#FFD780;'>Fantastic Voyage</color>'s radius gain a 15% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and their weapons are infused with <color style='color:#FF9999;'>Pyro</color>.",
                         "Icon": "UI_Talent_S_Bennett_04"
                     }
                 ]

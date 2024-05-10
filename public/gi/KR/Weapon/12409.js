@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "캐릭터가 필드에 있을 때 4초마다 주는 피해가 <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10%</color> , 받는 피해가 <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>2.7%</color> / <color style='color:#99FFFFFF'>2.4%</color> / <color style='color:#99FFFFFF'>2.2%</color> / <color style='color:#99FFFFFF'>2%</color>  증가한다. 최대 중첩수: 5회. 캐릭터를 대기 상태로 전환해도 효과는 초기화되지 않는다. 피해를 받으면 중첩수가 1개 사라진다"
+                    " "
                 ]
             }
         }

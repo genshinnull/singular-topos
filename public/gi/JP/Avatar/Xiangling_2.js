@@ -4,463 +4,463 @@ var _AvatarFetterConfig_ = {
     "23": {
         "StoryList": [
             {
-                "Title": "キャラクター詳細",
-                "Content": "「はいはい、豚肉の油炒め！それと、『モラミート』、それから特製大根の揚げ団子」<br>璃月には「チ虎岩」という場所があり、「チ虎岩」には「万民堂」という食堂がある。<br>この賑わう街で、目的地にたどり着くには神経を全集中して進まなければならない。<br>初めてここを訪れる旅人は、少しでも気を緩めるとすぐに料理の匂いに釣られてしまう。または騒音に気を取られ、思わず店の中をのぞいてしまう。<br>そして、香菱はこの「万民堂」のホールスタッフ兼シェフだ。彼女は今、客に出来たての食事を運んでいる。<br>「空いてる場所に座って！菜譜にないものでも作れるから、なんでも言って！」<br>「万民堂」で働くスタッフにとって、相手が「万民堂」の常連かどうかを判断する方法は、顔を見る他にもう一つある。それは、店に入った後の一言だ。<br>メニューを見ずに直接注文するのは、少なくとも数回は来ている客。そして、「香菱は今日いるのか？」と聞いてくる客は、常連客に間違いないのだ。",
+                "Title": "Character Details",
+                "Content": "\"Coming, coming! Here's your Stir-Fried Filet! And your Mora Meat. And Fried Radish Balls, as you ordered.\"<br>In Liyue, there's a place called Chihu Rock, and there stands a restaurant known as Wanmin Restaurant.<br>One must remain focused if they want to keep moving forward on the bustling streets of Liyue.<br>Unsuspecting newcomers to this place are often lured away by wonderful culinary aromas or lead to peek inside stores by curious sounds.<br>Xiangling, who is both chef and waitress at the restaurant, delivers steaming, delicious dishes to the tables.<br>\"Sit anywhere you'd like. I can make whatever you want, even if it's not on the menu!\"<br>The workers at Wanmin Restaurant can recognize a regular, if not by their face, then by the first sentence out of their mouths.<br>A customer that orders without needing a menu has been at least a few times before. However, if they ask \"Is Xiangling the chef today?\" then they're definitely a regular.",
                 "Tips": []
             },
             {
-                "Title": "キャラクターストーリー1",
-                "Content": "香菱がこれまでに壊した鍋は数えきれない。炎スライムの高温で溶けてしまったものもあれば、霧氷花の急速冷却に耐えきれず、ひび割れたものもある。爆発した後、変り果てた姿になったものも。<br>この凄惨さを目の当たりにしたことで、香菱の父親も娘に「キッチン出入り禁止令」を出すべきか考えに考えた。<br>「元々そそっかしい子だからな。それにあの子は溢れんばかりの想像力で、なにか『創作料理』を思いつくとすぐに作ろうとしてしまう。だがそれは決して悪いことではない」……父親はそう自分を慰めることにした。<br>こうして、「万民堂」の帳簿に鍋購入の項目が増えていくのだ。",
+                "Title": "Character Story 1",
+                "Content": "Xiangling has destroyed many a wok in her time. Either the insides would become irreversibly charred from the heat of a Pyro Slime, or cracks would appear due to flash-freezing from a Mist Flower — or, at some step in Xiangling's unconventional cooking process, a small-scale explosion would reduce it to scrap metal. After some heavy consideration on the part of Xiangling's father, he ultimately decided not to banish his daughter from the kitchen, despite the destruction she caused.<br>As reckless, imaginative, and uninhibited as she may be, it was exactly these traits that led her to create her most successful dishes. \"Maybe this isn't so bad...\" He tried to convince himself.<br>Suffice to say that payment for a new wok is a regular feature of the restaurant's monthly ledger.",
                 "Tips": [
-                    "好感度Lv.2後に解放"
+                    "Unlocks at Friendship Lv. 2"
                 ]
             },
             {
-                "Title": "キャラクターストーリー2",
-                "Content": "「料理にはたくさんのコツがあるが、一番大事なのは、料理を愛する心だ。」<br>香菱が料理を勉強すると決めた時、彼女の父親は自分が心血を注いだ「レシピノート」を彼女に渡した。ノートの扉ページには、その言葉がかかれていた。<br>見る人によれば、古臭いと文句を言うかもしれないが、香菱はその言葉を今でも大切にしている。<br>この信念があるからこそ、父親は「璃菜」と「月菜」の派閥の中で、今日までやり遂げてきたのだと香菱は考えていたのだ。<br>しかしある時、二つの菜系の闘争は白熱し、多くの食堂が圧力をかけられた。もちろん、「万民堂」も例外ではない。<br>「美食に身分の区別はないはずだよ！」<br>松茸やカニなどの貴重な食材が独占されるのを見て、香菱は怒りを感じた。そして、彼女が行き着いた怒りを表現する方法は「万民堂」のシェフになることだった。<br>父の下で自分がこの状況を変えるのだ。<br>「どんな食材でも、絶品料理を作ってみせるんだから！」",
-                "Tips": [
-                    "好感度Lv.3後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー3",
-                "Content": "香菱の活躍は、絶雲の間にいるヒルチャールにとっては災難かもしれない。例えば、目覚めると戦闘用の木棒がなくなっているなど。<br>もちろん、荻花洲の花や草にも同じ不幸が降りかかる。<br>彼らの協力のおかげで「丘々木の焼き魚」、「馬尾もち米肉」などのレシピが生まれた。<br>先人たちが残したレシピを使うだけでは、新しい料理は作り出せない。常識を破って、自分だけのレシピを見つけないと。<br>やがて、香菱はようやく色も香りも味も自信作といえる「特製鳥肉の和え物」を作り出したが、試食した父親を二日も寝込ませてしまった。<br>「ミントの葉っぱと清心花を一緒に食べると、腹を下す可能性がある…」<br>こうして、香菱のノートには貴重な情報が一つ増えた。<br>自分もたくさん食べたけど、なんで何ともなかったんだろう。香菱は少し申し訳ない気持ちになった。<br>それが香菱の生まれ持った体質なのか、それとも食べすぎて耐性がついたのか、誰も知らない。",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー4",
-                "Content": "いつも香菱のそばにいる「謎の生物」について、客人たちから尋ねられる度に、香菱はこの話を彼らに教える。<br>あの日は大雨が降っていた。突如として降り始めた雨の中、それでも「琉璃袋」を求めた香菱は歩き続けていた。だが、疲れと空腹のあまり、おぼろげな頭で洞窟に入った。<br>洞窟の中には祠があった。祠のそばに座った彼女は、カバンからピリ辛蒸し饅頭を二つ取り出した。<br>一つを勢いよく平らげた後、少し休もうと思った彼女は、もう一つの蒸し饅頭を祠の前に置いて、そのまま眠ってしまった。<br>目覚めた時、置いてあったピリ辛蒸し饅頭は消え、代わりに「謎の生物」がすぐそばで彼女を見つめていた。<br>「美味しかった？」<br>謎の生物は頷いた。<br>「まだいる？」香菱がカバンから干し肉を取り出した。<br>謎の生物は頷いた。<br>こうして、香菱に新しい友達ができた。香菱の料理を気に入ったのか、香菱がどこに行っても彼女の後ろについてくる。<br>香菱は自分の大好物——「グゥオパァー」でその子の名前をつけた。",
-                "Tips": [
-                    "好感度Lv.5後に解放"
-                ]
-            },
-            {
-                "Title": "キャラクターストーリー5",
-                "Content": "璃月の様々な食材を食べたことで、香菱の料理の技術は目覚ましい進歩を遂げた。彼女の作った「激辛料理」は、二十数年料理人として働いた父親も褒めずにはいられなかった。<br>唐辛子を思い切り使った上で、フルーツやハーブで香りを付け、独特な味を実現したのだ。油と香りに重きを置く璃菜と、新鮮な魚介を使う月菜の特徴を融合した「黒背スズキの唐辛子煮込み」はこうして「万民堂」の看板メニューになった。<br>香菱のレシピをこっそり真似ようとした人もいたが、その味を再現することはできなかった。<br>「新鮮な琉璃袋を蜜で一晩漬け、次の日に粉状にして料理に入れるとより香りが立つ。」<br>これは何回も腹を下し、何回も膝を岩にぶつけかすり傷を作り、そしていくつもの鍋を犠牲にして得られた——<br>香菱だけのレシピなのである。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            },
-            {
-                "Title": "香菱の地図",
-                "Content": "このテイワットの地図には、香菱が行った場所とこれから行く場所が書かれている。<br>「孤雲閣の浅海の貝類はすごくおいしい。怪獣が出没するという噂も？」<br>「怪獣のお肉は美味しい。今度は北斗姉さんを連れて行く。卵をかけて蒸し焼きにすると、もっと美味しくなるかな」<br>「モンドに龍がいる？よし！3日分の保存食が用意できたら出発だ。」<br>「ヴァルベリー甘い！ここにいっぱいあるね。今度かごを持ってくる。木を丸ごと持ち帰りにしようか」<br>「このモンドのレストランが出す松茸のバター焼きは贅沢すぎるよ！松茸だけを売ってくれたらいいな。松茸の絶雲の唐辛子炒め、絶対美味しいよね。いっそうのこと明日、厨房を貸し切って作ってみる」<br>「龍はどこだろう。場所は合ってるのかな？」<br>……",
-                "Tips": [
-                    "好感度Lv.4後に解放"
-                ]
-            },
-            {
-                "Title": "神の目",
-                "Content": "「どんな食材でも美味しい料理にする」<br>この信念を貫いた香菱は「神の目」に認可された。彼女は全身全霊でずっとこの理想を徹底している。たとえ作った料理が「恐怖」級と言われても、彼女は動揺せずに様々な組み合わせを何度も試す。<br>「ぐっ…この清心の花とトカゲの炒めはちょっとまずいかも…今度からトカゲは岩焼きにしよう」<br>「スライム炒飯は良くも悪くもない。今度はスライムとキノコ炒めにする」<br>「魔神大乱闘」のような味に耐えられなかった友達に、やめようと遠回しに言われても、香菱の頭は、どうすればこの「特殊食材」を美味しくする方法しか考えていない。<br>単純で執念深い香菱にとって、毒がない限り、「食材」は皆平等だから。<br>彼女の「神の目」が正にその証明——神でさえもそれを認めているのだ。",
-                "Tips": [
-                    "好感度Lv.6後に解放"
-                ]
-            }
-        ],
-        "VoiceList": [
-            {
-                "Title": "初めまして…",
-                "Content": "アタシは璃月から来たコックの香菱。最も得意なのは様々なろ…ろ、料理を作ることだよ。あんなにたくさん練習したのに、やっぱり緊張しちゃった、エヘヘ。",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · お菓子",
-                "Content": "お菓子でも食べて一息ついたら？一皿持ってきたんだよ！",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 炎スライム",
-                "Content": "炎スライムは、塩コショウで…うーん、やっぱりニンニク味がいいかな？",
-                "Tips": []
-            },
-            {
-                "Title": "世間話 · 食材探し",
-                "Content": "暇なら暇でもいいけど、一緒に食材を探しに行こうよ！",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日 · 態度",
-                "Content": "うーん、アタシ、雨ってあまり好きじゃないんだ。",
-                "Tips": []
-            },
-            {
-                "Title": "雨の日 · 油断",
-                "Content": "そういえば…今日洗濯物を干してたっけ…",
-                "Tips": []
-            },
-            {
-                "Title": "雨上がり…",
-                "Content": "松茸狩りに連れて行ってあげる！行こう、行こう！",
-                "Tips": []
-            },
-            {
-                "Title": "風の日…",
-                "Content": "風スライムはこういう天気の時に動くのが好きなんだよ。せっかくだからたくさん集めてね！スライムかき氷作ってあげるから！",
-                "Tips": []
-            },
-            {
-                "Title": "おはよう…",
-                "Content": "ちょうどいいところに来た～一緒に食材を補充しに行かない？",
-                "Tips": []
-            },
-            {
-                "Title": "こんにちは…",
-                "Content": "お昼ご飯を作ったよ。早く食べにおいでよ～早くしないとなくなっちゃうよ。",
-                "Tips": []
-            },
-            {
-                "Title": "こんばんは…",
-                "Content": "夜食食べる？ちょうど岩トカゲの串焼きを作ったんだ。そんな目で見ないで、食べてみてよ！",
-                "Tips": []
-            },
-            {
-                "Title": "おやすみ…",
-                "Content": "ねぇ…こっそり何かいいもの食べているんじゃないでしょうね？あっ、休んでいるだけだったの……おやすみ。",
-                "Tips": []
-            },
-            {
-                "Title": "香菱自身について…",
-                "Content": "モンドの龍を見たことあるの？どれくらいの大きさ？わぁ、すごい。その龍でステーキを作ったら、すごいことになるだろうね！",
-                "Tips": []
-            },
-            {
-                "Title": "長所について…",
-                "Content": "道案内より料理の方が得意なんだけどな…まぁ、いいや。外でアタシを呼べば間違いはないよ！",
-                "Tips": []
-            },
-            {
-                "Title": "新しい知識について…",
-                "Content": "あなたと知り合ってから、料理以外の知識をたくさん学んだような気がする。え？…何を学んだかって？うん…その…そんな急に聞かれたら、アタシも思い出せなくなっちゃった。いいじゃん、もう。アタシは最初からこういうの得意じゃないし、あなたに新しい料理を作って食べさせた方がいいや！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 6"
-                ]
-            },
-            {
-                "Title": "「神の目」について…",
-                "Content": "どんな時も、みんなが褒める料理を作りたい。きっと神様もそれが正しいって思ったから、大師匠でさえ持ってなかった「神の目」をアタシにくれたんだ…なんて言えばいいかな…そう、アタシを鼓舞するためにね！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "シェアしたいこと…",
-                "Content": "お腹を壊したら、霓裳花のお茶を飲むといいよ！え？アタシが食事療法のことを知っていてもおかしくないでしょ！",
-                "Tips": []
-            },
-            {
-                "Title": "興味のあること…",
-                "Content": "アタシ、玉ねぎが好きなの！…玉ねぎを切っても涙を流さない方法を十数種類も試したんだけど、どれも効かなかったよ。でも、それでもアタシの玉ねぎ愛は止められないけどね！",
-                "Tips": []
-            },
-            {
-                "Title": "白朮について…",
-                "Content": "霧虚ろの花の香りがする！！白先生、白先生が病気の様子を見に来たの？あなたどこか悪いの？頭痛？胃痛？喉？それとも力が入らない？えっ…病気じゃないの？ならよかった。病気だったら白先生が超苦い薬を飲ませてたよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "凝光について…",
-                "Content": "さっきのあの方は、「天権」様だよ……うん、ちょっと顔を寄せて、もっと寄せて。いい？彼女は本当にすごい人なの。港のことなら何でも知っているの。だから、あなたも気をつけてね。彼女に目をつけられないように…",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "胡桃について…",
-                "Content": "うーん、あなたも胡桃にイジメられたの？彼女、いつも気づかれないよう背後に忍び寄って、こうやって突然——背中を叩くの。上手くいくとヘラヘラ笑うのよ、フンッ。だけどアタシは大人だからね。いつも彼女が梅の花で作ったお菓子を持ってきてくれるのに免じて、仕返しはしないであげているの。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ディオナについて…",
-                "Content": "清泉町のディオナ！うんうん、彼女の作ったカクテルって、すごく美味しいって聞いたんだ！だから、そのレシピをうまく利用すれば、美味しい料理が生まれるかもって思って彼女のところを尋ねたんだよね。でも彼女にもらったレシピは、トカゲのしっぽをビールに入れるとか、蒲公英酒に魚の燻製を入れるとか…あまり美味しそうじゃなかったの。あ～あ、やっぱり自分で作るしかないのかな？",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "北斗について…",
-                "Content": "北斗姉さんはすっごく優しいの！一緒に海に出ると、いつも新鮮な食材をたくさん捕ってくれるんだよ！タコはスープ、ワカメには唐辛子がいいよね。北斗姉さんだけじゃなくて、「死兆星」の船員たちも私の料理を気に入ってくれてるの。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "鍾離について…",
-                "Content": "好き嫌いが激しいお客さんはたくさん見てきたけど、鍾離さんのように食材のことを理解している人は他にいなかったな！あの日、彼に「山椒豆腐」を出したら、一口食べて何の塩を使ったか聞いてきたの。それで答えたら、「孤雲閣の浅海で作った海塩を使うといい。その味わいは豆腐の鮮度を高められるだろう」って言われたんだ。言われた通り試したら、本当に味が全然違うの！ねえ、すごいでしょ！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "重雲について…",
-                "Content": "重雲ね、いつも行秋と一緒に「万民堂」に来るけど…あ、行秋に連れて来られてるって言ったほうが正しいかも？でも重雲は熱いものが食べれないのよね。熱々の料理が運ばれてきたら、行秋が礼儀正しく「失敬」と言って、箸を持ったまま料理のいいところを褒めるんだ。あまりにも褒めるから、こっちまでお腹が空いてきちゃうのよね。その時の重雲の目ときたら、はははっ。あの2人、本当に面白いんだから。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "甘雨について…",
-                "Content": "甘雨？うーん…あっ、思い出したよ！あの菜食主義のお客さんのことだよね！「万民堂」に来た回数はあまり多くないし、いつも隅っこで静かに食べてるから、なんか可哀想に思っていつも多めに入れてるんだけど、毎回完食してくれるんだ、人は見かけによらないよね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "ヨォーヨについて…",
-                "Content": "へへっ、あの子は自慢の妹弟子だよ！でも長いこと「万民堂」には来てないの。きっと師匠が彼女のこと心配してるからだと思う…もう、生の雲来タコって美味しいのに、ヨォーヨは私に食べさせないどころか、師匠を呼んできてアタシのこと説教したんだよ。むむ…どっちが姉弟子かたまに分からなくなる時があるよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "辛炎について…",
-                "Content": "辛炎はよく「万民堂」に来て夜食を食べてるよ！行秋、重雲たちが食べてくれない新メニューでも迷わず注文してくれるんだ…しかも8割方それを気に入ってくれるの！すごくいい人だよ。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "夜蘭について…",
-                "Content": "夜蘭姉さん？もちろん、その人のことなら覚えてるよ！初めて会った時、あっさりした料理のほうが好きかなぁって思ったんだけど、アタシが今まで会った人の中で、一番辛いものが好きなお客さんだったの！料理の辛さが足りないからって、絶雲の唐辛子をそのまま噛んで食べたんだよ！本当にすごいよね。",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "嘉明について…",
-                "Content": "嘉明が来るときは、事前にお湯をいっぱい用意しといてあげるんだ。辛いものを、しゃぶしゃぶできるようにね。辛くない料理も作ろうかって言ったんだけど、本来の味じゃないと嫌だって聞かなくて。間違いない、あれはお世辞なんかとは違う…本物の食通の目だったよ。えへへっ、そこまで言われちゃったら、アタシもがっかりさせるわけにはいかないよね！",
-                "Tips": [
-                    "Unlocks at Friendship Lv. 4"
-                ]
-            },
-            {
-                "Title": "香菱を知る · 1",
-                "Content": "ハトの肉の串焼き、いる？はい、どうぞ～。アタシの秘伝の味付けをしてあるの。他のお店とは絶対に一味違うからね！",
-                "Tips": []
-            },
-            {
-                "Title": "香菱を知る · 2",
-                "Content": "師匠から教わった技ってすごいでしょう？あなたも教わりたかったら、教えてあげてもいいよ！だけど、それよりも…あなたがアタシから料理を習いたくなる方がいいな！アタシのこの腕とレシピは遥か遠くの地まで伝えて然るべきなんだから。",
+                "Title": "Character Story 2",
+                "Content": "\"There are many secrets to cooking; the most important of which is passion.\"<br>When Xiangling decided to learn to be a chef, her father handed her his own handwritten cooking journal, his life's work. That line was written on the title page.<br>If she was any other person, she would likely have regarded it as some cheesy inspirational quote. However, Xiangling regarded it as a priceless treasure.<br>To her, her father only secured his footing in the forever-ongoing war between the Li and Yue cuisines by upholding that principle.<br>However, at that time, the conflict between the two styles was white-hot, with many restaurants feeling the pressure that arose from it. Wanmin Restaurant was no exception.<br>\"Good food is good food, period!\"<br>The monopoly on luxurious ingredients such as matsutake and crabs infuriated Xiangling, her angry response to which was to take over in the kitchen.<br>It was time for her to build upon the foundation her father gave her and make some changes.<br>\"I'm gonna make super-delicious dishes out of any ingredient!\"",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "香菱を知る · 3",
-                "Content": "アタシの願い事？それはもちろん完全に新しい料理を作ることだよ！璃の料理も月の料理も限界があるからね。あ、きっと辛味が鍵になるはずだよ！今のうちからアタシが作ったお焦げ唐辛子炒めを食べてみなよ！",
+                "Title": "Character Story 3",
+                "Content": "Xiangling's liveliness is disastrous for the hilichurls of Jueyun Karst. They one day awoke to find their fighting clubs gone.<br>Of course, the flora in Dihua Marsh did not fare any better.<br>After all the work she put in, she finally created some new recipes, such as Hilichurl Club BBQ Fish and Horsetail Sticky Rice and Meat...<br>She'd never create anything new if she just stuck to the recipes of her predecessors.<br>One must break with common conception if they are to carve their own path.<br>When Xiangling finally created her crowning achievement, the Chef's Special Cold-Dressed Fowl, her father paid the price, needing to resort to simple white congee for two days following.<br>\"Mint and Qingxin Flower seem to induce diarrhea...\"<br>She learned a valuable experience to add to her journal.<br>Strange. She ate her own dishes, but nothing ever happened to her. Xiangling did feel guilty though.<br>Maybe it was because she was young and healthy, or had somehow built up a resistance to certain toxins... One may never know.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "香菱を知る · 4",
-                "Content": "あなた、アタシの料理の腕に心を奪われたみたいね～そろそろアタシが苦労して開発した新メニュー——七彩琉璃パンケーキを食べさせてあげてもいい頃ね。ほらほら、この薄い卵の皮の中に包んであるのは、赤いリスのソーセージ、オレンジ色のニンジン、黄色の太陽ガエルの肉、緑のドドリアン、青い蝶々の羽……えっ？食べたくない？本当に？",
+                "Title": "Character Story 4",
+                "Content": "Whenever a customer asks what exactly was the perplexing creature that follows Xiangling around is, she tells them the story:<br>There was a sudden downpour one day when Xiangling was on her way to fetch some Violetgrass. Halfway there, she was already tired and hungry. She stumbled into a cave, and came across a strange shrine.<br>So she sat down by the shrine, and took out two pieces of spicy cornbread.<br>She gobbled down one, but left the other one on the shrine, intending to eat a little later, but then promptly fell asleep.<br>When she woke up, the other spicy cornbread was gone and a mysterious creature was sitting in front of her, staring.<br>\"Was it good?\"<br>It nodded.<br>\"More?\" She took out some jerky from her backpack.<br>The mysterious creature nodded once again.<br>This was how Xiangling made a new friend. It seemed to be drawn to Xiangling's cooking, as the creature started following Xiangling around wherever she went.<br>Xiangling named it \"Guoba,\" after her favorite childhood snack.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "香菱を知る · 5",
-                "Content": "はぁ…何だかおかしいの。昔は寝て起きたらレシピを思いついてたのに、こんなんじゃアタシらしくないよ。ああ、ダメ！やっぱりあなたが考えてよ！う～ん…あなたに新しい料理を食べてもらいたいってずっと思ってたのに、いつの間にかあなたがお腹を壊したらアタシまで嫌な気持ちになるようになってたの。アタシ、どうすればいいの？",
+                "Title": "Character Story 5",
+                "Content": "After sampling every dish there was in Liyue, Xiangling's culinary skills drastically improved. Her specialty spicy dishes earned the praise of even her father, a veteran chef with over two decades of experience.<br>She created her unique and complex flavor profile through a generous helping of chili peppers mixed with fruits and herbs for increased aroma. She also created what became the signature dish of Wanmin Restaurant: Black-Back Perch Stew, which combines the richness, color and strong flavors of Li cuisine with the fresh aromas and nutritional content of Yue cuisine.<br>Some have tried to copy her recipes, but try as they might they can never quite reproduce the way her cooking tastes.<br>\"Braise fresh Violetgrass overnight. Dry, then grind to a fine powder. Sprinkle into any dish for an aromatic boost.\"<br>This is one of Xiangling's secret recipes, arrived at through a painstaking process of trial and error.<br>In Xiangling's case, that means countless bouts of diarrhea, countless bruised knees bashed on rocky cliffs, and countless wasted potfuls of food that didn't quite turn out as expected.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "香菱の趣味…",
-                "Content": "見ててよ！こうやって鍋に油を入れて、それから羽をとった晶蝶をこうやって鍋に入れて炒める…ああ、逃げないでよ。すごくいい香りなんだから！",
+                "Title": "Xiangling's Map",
+                "Content": "This map of Teyvat is lined with dense notations in various colors, and if you read closely, you can find the places where Xiangling has been, and where she intends to go in future.<br>\"The shellfish of the shallows around Guyun Stone Forest are unmatched in their freshness. They say that 'here be sea monsters'?\"<br>\"Sea monster meat tastes great. Should look for Beidou to go fight another one. Will steaming them with eggs make them taste better?\"<br>\"There's a dragon in Mondstadt? Great! I just need three days of provisions to get there.\"<br>\"Valberries are sweet. Lots here. I'll bring a basket. Take some back. See if they'll grow.\"<br>\"This Mondstadt restaurant's Sautéed Matsutake is way too luxurious! They should just sell the matsutake. Ooh, what if I fry some with Jueyun Chili? Sounds good already. Might as well borrow a kitchen tomorrow and give it a go.\"<br>\"Haven't found the dragon yet. Am I in the right place?\"<br>...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Vision",
+                "Content": "\"You can make something super delicious out of any kind of ingredient.\"<br>Xiangling earned the approval of a Vision by shouldering this ideal in a wholehearted and unreserved manner. Even when she would make dishes that could be called \"horrifying,\" her desire to keep trying to match ingredients would never waver.<br>\"Ugh... Qingxin Fried Lizard is actually kinda bad. I think lizards should just be stone-grilled in future.\"<br>\"Slime fried rice is also rather ordinary. Maybe we'll try putting mushrooms in a slime jus next time.\"<br>Though her friends fell around her during the epic battles with the taste of her dishes and advised her to turn back, Xiangling never stopped thinking about how to turn these \"special\" ingredients into delicious food.<br>In Xiangling's innocent and persistent heart, as long as they were not poisonous, there were no good or bad ingredients.<br>Her Vision, after all, proves that even the gods approve of such thinking.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            }
+        ],
+        "VoiceList": [
+            {
+                "Title": "Hello",
+                "Content": "Hello, nice to meet you! My name is Xiangling, I'm a chef from Liyue! My favorite place is the chicken... I mean, the kitchen! Ugh, I practiced so hard, but I still get nervous when introducing myself... Heh.",
                 "Tips": []
             },
             {
-                "Title": "香菱の悩み…",
-                "Content": "うぅ、キノコとスライム炒めが1つも売れないよぅ。見た目が良くないのかな？味はすごく美味しいのにな……",
+                "Title": "Chat: Snacks",
+                "Content": "Is there time for a quick snack? I'll whip one up in no time!",
                 "Tips": []
             },
             {
-                "Title": "好きな食べ物…",
-                "Content": "好きな食べ物か、それはもちろんまだ知らない味の新料理だよ！あれ、こういう答えってズルい？うぅ、本当のことなのに。",
+                "Title": "Chat: Pyro Slime",
+                "Content": "I can't decide whether Pyro slimes taste better with salt and pepper or garlic and herbs...",
                 "Tips": []
             },
             {
-                "Title": "嫌いな食べ物…",
-                "Content": "アタシは食べ物に対して何の偏見もないよ！オリジナルな調理法はあるけれど、食べられない物なんてないんだから！",
+                "Title": "Chat: Looking for Food",
+                "Content": "If there's nothing better to do, we could go foraging for ingredients...",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 1",
-                "Content": "わぁ、これこそ…「ピキーン」って味だね！",
+                "Title": "When It Rains: Attitude",
+                "Content": "Oh... I don't like the rain.",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 2",
-                "Content": "へぇ、旅人は料理が上手なんだね。今度、アタシも作ってあげるよ！",
+                "Title": "When It Rains: Negligence",
+                "Content": "Wait... did I leave my apron outside to dry?",
                 "Tips": []
             },
             {
-                "Title": "贈り物を受け取る · 3",
-                "Content": "作り方に問題あるのかな？なんだか、微妙な味だけど…",
+                "Title": "After the Rain",
+                "Content": "The rain has stopped! Come with me, let's pick some matsutake.",
                 "Tips": []
             },
             {
-                "Title": "誕生日…",
-                "Content": "あっ、みつけた！早く来て。あなたのためにたくさん料理を作ったの～エへへ、無理に褒めなくていいよ。まず味わってからにしてよ！",
+                "Title": "When It's Windy",
+                "Content": "Anemo Slimes always come out in this weather. If you catch some, I'll make you a Slime Slushie!",
                 "Tips": []
             },
             {
-                "Title": "突破した感想 · 起",
-                "Content": "うわ～！気持ちいい！力がみなぎる！",
+                "Title": "Good Morning",
+                "Content": "Perfect timing! Wanna get a few cooking supplies?",
+                "Tips": []
+            },
+            {
+                "Title": "Good Afternoon",
+                "Content": "Lunch is ready! Come and get it while it lasts! *munching*",
+                "Tips": []
+            },
+            {
+                "Title": "Good Evening",
+                "Content": "You're just in time for a midnight snack! I made some barbecued lizard skewers. Well, don't just stand there — dig in!",
+                "Tips": []
+            },
+            {
+                "Title": "Good Night",
+                "Content": "Hey! You're not sneaking off to get a midnight snack without me, are you? ...Bedtime? Oh. Well, good night then!",
+                "Tips": []
+            },
+            {
+                "Title": "About Xiangling",
+                "Content": "You've seen the dragon in Mondstadt? How big was it? What!? No way! Imagine how big a steak a dragon that huge would make!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: Strengths",
+                "Content": "I'm much better at cooking than navigating... but if you do go out, definitely take me with you!",
+                "Tips": []
+            },
+            {
+                "Title": "About Us: New Knowledge",
+                "Content": "Meeting you has really opened my eyes to things other than cooking. Like what? Well, such as... um... for example... I can't think when you put me on the spot! Forget it, I'll stick to cooking from now on. I have a new recipe for you to try, actually...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "About the Vision",
+                "Content": "Any time, night or day, I am always willing to make dishes everyone loves. I think the Archons agree with my passion, or else they wouldn't have given me this Vision, something even my master doesn't have... I know they want me to keep going!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "Something to Share",
+                "Content": "If you get a stomach ache, a cup of herbal tea with Silk Flowers will clear it up in no time! Huh? Of course you can trust my herbal remedies! We chefs are expected to know a thing or two about medicine as well, you know!",
+                "Tips": []
+            },
+            {
+                "Title": "Interesting Things",
+                "Content": "I love onions! I've tried cutting them dozens of ways, and they still make me cry... No matter, I still love them!",
+                "Tips": []
+            },
+            {
+                "Title": "About Baizhu",
+                "Content": "I can smell Mist Grass! It must be Dr. Baizhu! What is he doing here? *Shocked* Are you OK? Do you feel faint? Is your stomach sore? Or is it a sore throat? I've got it, you're fatigued from all that adventuring! No?... You're fine? Phew! Otherwise, he would've made you drink some traditional herbal medicine — it's so bitter!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Ningguang",
+                "Content": "That was the Tianquan! Did you see? She just walked past. Come here... closer... Let me tell you, she knows everything that happens in Liyue, so... keep a low profile, don't attract her attention!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Hu Tao",
+                "Content": "Is Hu Tao picking on you too? Ugh, that prankster always waits till I least expect it, creeps up on me from behind and then... Boo! ...then laughs herself silly. Hmph. But I can handle it, and she does bring me fermented plum blossoms once in a while so I can make flower cakes... so I don't hold a grudge.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Diona",
+                "Content": "Diona, from Springvale! Ah, I heard she mixes a great drink, so I came specifically to see her! I thought perhaps I could use her secrets in my cooking, and bring out more flavors. But the tips that she gave me — like soaking lizard tails in beer, or putting bits of smoked fish in dandelion wine — all came out really awful. *sigh* Guess it's up to me to work it out myself, then.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Beidou",
+                "Content": "Oh, Beidou is the greatest! Every time I go out sailing with her, she always manages to fish up lots of fresh ingredients! Octopus tentacles go great in soup, and seaweed fries up great with some chilis. Not just Beidou, but everyone on board The Crux loves my cooking.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Zhongli",
+                "Content": "I've come across a lot of fussy eaters, but Mr. Zhongli is very particular and has no problem getting straight to what he has to say. The first time I served him salt and pepper tofu, he took just one bite, and then proceeded to say: \"It would be better to try sea salt extracted from the shallow seas of Guyun Stone Forest, because it would bring a fresh sense of depth to the tofu.\" I tried it and the taste was just so different! He's just amazing, don't you think!?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Chongyun",
+                "Content": "Chongyun? I always see him on his way to eat at Wanmin Restaurant with Xingqiu... Ah... or perhaps I should say I see him being dragged there by Xingqiu? Chongyun doesn't eat hot food. Every time the hot food arrives, Xingqiu politely apologizes and proceeds to try every dish. I just wanna dig in with him! The look on Chongyun's face is priceless. They're quite interesting, those two.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Ganyu",
+                "Content": "Ganyu? Oh... Oh yeah! I remember her — vegetarian, right? She doesn't come to the Wanmin Restaurant very often — but when she does, she sits alone in the corner and eats her meal in total silence. Poor girl, she seems kinda lonely... I always give her an extra-large portion because I feel sorry for her. Funniest thing is, she eats every last bite, every time! I wouldn't have guessed she had such an appetite just by looking at her.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yaoyao",
+                "Content": "Hee-hee, I'm proud to call her my junior! She hasn't swung by the Wanmin Restaurant in ages, though. Maybe master is trying to protect her from me or something... Last time we hung out, I was about to dig into some fresh raw octopus from the Sea of Clouds, but not only did she stop me from eating it, she sent master to tell me off too! Ugh... Honestly, sometimes it feels like I'm the one who gets treated like the junior...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Xinyan",
+                "Content": "Xinyan always comes to the Wanmin Restaurant for a late-night snack! She gobbles up all the new dishes that the likes of Xingqiu and Chongyun don't go near... and nine times out of ten, she enjoys them too! She's great.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Yelan",
+                "Content": "Yelan? Of course, I remember her! When I first met her, I was certain she'd be the kind of gal who'd prefer lighter dishes... turned out that she can handle the most spice out of all my customers! Apparently, my dishes weren't spicy enough for her, because she started taking bites of raw Jueyun Chilis! Truly amazing.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "About Gaming",
+                "Content": "Oh boy, once I know Gaming is coming, I make sure to prepare a huge pot of tea in advance. You know, so he can wash some of the spicy food down. I've offered to tone down the spice a bit for him, but he absolutely insists that he prefers the authentic flavor... And he's not even just saying that to be polite. Believe me, I know a true foodie when I see one! Anyway, if that's what he prefers, then who am I to disappoint, hehe!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Xiangling: I",
+                "Content": "Roasted pigeon skewers, anyone? C'mon, it's my secret recipe, you'll love it!",
+                "Tips": []
+            },
+            {
+                "Title": "More About Xiangling: II",
+                "Content": "My master did a good job teaching me spear fighting, don't you think? If you want, I could teach you too. Although... I'd much rather teach you my cooking, if you're interested! I want my recipes to spread all around Teyvat!",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 3"
+                ]
+            },
+            {
+                "Title": "More About Xiangling: III",
+                "Content": "My heart's desire? To start my very own cooking tradition, of course! Li-style and Yue-style cooking are good, but they have a limited palate. The missing ingredient? Chili pepper! Come, let me fry up one of Guoba's chili peppers for you...",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 4"
+                ]
+            },
+            {
+                "Title": "More About Xiangling: IV",
+                "Content": "I think I've won you over with my cooking now, right? It's time to introduce you to my latest masterpiece — I call it the \"most marvelous multi-colored super pancake\"! Bright red squirrel ham, orange carrot, yellow sunfrog meat, green calla lily and blue butterfly wings, beautifully wrapped in a thin egg pancake— What? I thought you said you were starving! *sigh* Okay.",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 5"
+                ]
+            },
+            {
+                "Title": "More About Xiangling: V",
+                "Content": "I'm in a dilemma and I don't know how to solve it... It isn't like me to get so worked up over nothing... Ah! Well, here's the thing. I always love getting you to try my latest recipes, but... I'm worried that my food might not agree with your stomach and... I can't bear the thought of that happening. What should I do?",
+                "Tips": [
+                    "Unlocks at Friendship Lv. 6"
+                ]
+            },
+            {
+                "Title": "Xiangling's Hobbies",
+                "Content": "Watch carefully! Heat the oil in a pan, then take a handful of crystalflies — wings removed — pop them in, and voila! Delicious deep-fried crystal— Hey! Where are you going?",
+                "Tips": []
+            },
+            {
+                "Title": "Xiangling's Troubles",
+                "Content": "It's been a month and I still haven't sold a single bowl of Mushroom Slime Stew. Gee, is it just because it looks sticky and gooey? It's their loss if they don't have a spoonful...",
+                "Tips": []
+            },
+            {
+                "Title": "Favorite Food",
+                "Content": "My favorite thing to eat is... whatever exotic ingredient I haven't tried yet! No, I'm not dodging the question, that's my honest answer!",
+                "Tips": []
+            },
+            {
+                "Title": "Least Favorite Food",
+                "Content": "I'll eat absolutely anything! There are no bad ingredients, only bad cooking!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: I",
+                "Content": "Mmm... wow! I know this taste, it's... boom shaka-laka!",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: II",
+                "Content": "I gotta admit, you're really good at cooking. Next time, it's my turn to show you a thing or two.",
+                "Tips": []
+            },
+            {
+                "Title": "Receiving a Gift: III",
+                "Content": "Are you sure you followed the recipe? Something is definitely off here...",
+                "Tips": []
+            },
+            {
+                "Title": "Birthday",
+                "Content": "Ah, there you are! Come with me, I've prepared a birthday feast all for you! ... No really, I insist! Which dish is your favorite? It's okay, take your time, try them all first, then let me know!",
+                "Tips": []
+            },
+            {
+                "Title": "Feelings About Ascension: Intro",
+                "Content": "Oh wow! This feels great! My whole body is bursting with energy!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "突破した感想 · 承",
-                "Content": "ハァッ！よしっ！パンチひとつで仕留めた…新鮮な食材ゲット！",
+                "Title": "Feelings About Ascension: Building Up",
+                "Content": "Hey! Ha! Hua! I can slay a beast with one punch, locking in that freshness!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "突破した感想 · 転",
-                "Content": "この力なら…きっと…えへへへっ…いけない、よだれが垂れちゃう！",
+                "Title": "Feelings About Ascension: Climax",
+                "Content": "Finally... with this power, I can cook... *giggle* ...Oh no, I've started salivating!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "突破した感想 · 結",
-                "Content": "お父さんが昔、「十分な料理を作るには、十二分な情熱を注がないと」って言ってたけど、今なら分かる、分かるよ！ここまで来れたのも、きっとあなたが十二分に情熱を注いで練習に付き合ってくれたからだよね。うん、アタシも倍…更に倍の情熱で応えるからね！",
+                "Title": "Feelings About Ascension: Conclusion",
+                "Content": "As my father always says: \"To make a five-star dish, you need ten-star passion!\" I know, I know! To be able to come this far is definitely thanks to your ten-star passion when it comes to practicing with me, so I'll be sure to pay you back with two— no, three times the passion!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "元素スキル · 1",
-                "Content": "グゥオパァー、火を噴け！",
+                "Title": "Elemental Skill: I",
+                "Content": "Guoba, get them!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 2",
-                "Content": "アツアツでしょ。",
+                "Title": "Elemental Skill: II",
+                "Content": "Nice and spicy!",
                 "Tips": []
             },
             {
-                "Title": "元素スキル · 3",
-                "Content": "料理の時間だよ！",
+                "Title": "Elemental Skill: III",
+                "Content": "Out of the frying pan, into the fire!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 1",
-                "Content": "アハ……ハァ！",
+                "Title": "Elemental Burst: I",
+                "Content": "Hey... Yah!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 2",
-                "Content": "話が通じないなら、叩くまででしょ～",
+                "Title": "Elemental Burst: II",
+                "Content": "You're toast!",
                 "Tips": []
             },
             {
-                "Title": "元素爆発 · 3",
-                "Content": "師匠の技を食らいなさい！",
+                "Title": "Elemental Burst: III",
+                "Content": "Eat this!",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ開始 · 1",
-                "Content": "駆けっこしましょ～！",
+                "Title": "Sprint Start: I",
+                "Content": "Race you!",
                 "Tips": []
             },
             {
-                "Title": "ダッシュ終了 · 1",
-                "Content": "お腹が痛い…",
+                "Title": "Sprint End: I",
+                "Content": "Now I've got stomach cramps...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 1",
-                "Content": "新しい食材だ！",
+                "Title": "Opening Treasure Chest: I",
+                "Content": "Open sesame! Oh, now I'm hungry...",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 2",
-                "Content": "うん～大量大量！",
+                "Title": "Opening Treasure Chest: II",
+                "Content": "What a bountiful harvest!",
                 "Tips": []
             },
             {
-                "Title": "宝箱を開ける · 3",
-                "Content": "大事に使うね！",
+                "Title": "Opening Treasure Chest: III",
+                "Content": "None of this will go to waste!",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 1",
-                "Content": "うっ、今日の食材は凶悪ね。",
+                "Title": "Low HP: I",
+                "Content": "No ingredients for me today...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 2",
-                "Content": "アチャー、イタタタ…",
+                "Title": "Low HP: II",
+                "Content": "Ow! Oh...",
                 "Tips": []
             },
             {
-                "Title": "HP低下 · 3",
-                "Content": "アタシってとんでもないヤツを怒らせちゃった！？",
+                "Title": "Low HP: III",
+                "Content": "Now I'm really in a pickle!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 1",
-                "Content": "焦らないで、少し休んでからまた戦えば？",
+                "Title": "Ally at Low HP: I",
+                "Content": "Take a snack break!",
                 "Tips": []
             },
             {
-                "Title": "仲間HP低下 · 2",
-                "Content": "早く戻ってきて！",
+                "Title": "Ally at Low HP: II",
+                "Content": "Scramble!",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 1",
-                "Content": "やっちゃった…",
+                "Title": "Fallen: I",
+                "Content": "Dinner's gonna burn...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 2",
-                "Content": "急に…のどが渇いた…",
+                "Title": "Fallen: II",
+                "Content": "Water...",
                 "Tips": []
             },
             {
-                "Title": "戦闘不能 · 3",
-                "Content": "もしかして…迷惑かけちゃったかな…",
+                "Title": "Fallen: III",
+                "Content": "No... Did I ruin everything?",
                 "Tips": []
             },
             {
-                "Title": "ダメージを受ける · 1",
-                "Content": "アタシを攻撃しないで…",
+                "Title": "Light Hit Taken: I",
+                "Content": "Don't hit me...",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 1",
-                "Content": "助けて！食材が襲ってくるの！",
+                "Title": "Heavy Hit Taken: I",
+                "Content": "Help! My dinner is attacking me!",
                 "Tips": []
             },
             {
-                "Title": "重ダメージを受ける · 2",
-                "Content": "痛いよ…",
+                "Title": "Heavy Hit Taken: II",
+                "Content": "That really hurt!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 1",
-                "Content": "食材は全部持ったよ！",
+                "Title": "Joining Party: I",
+                "Content": "I'll bring my seasonings!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 2",
-                "Content": "槍に磨きをかけるよ！",
+                "Title": "Joining Party: II",
+                "Content": "Just sharpened my spear!",
                 "Tips": []
             },
             {
-                "Title": "チーム加入 · 3",
-                "Content": "もう待ちきれない！",
+                "Title": "Joining Party: III",
+                "Content": "I can't wait any longer!",
                 "Tips": []
             }
         ]
@@ -472,8 +472,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "赤唐辛子と黄生姜",
-                "Desc": "香菱の衣装。燃えるような情熱に満ちた軽やかな服装。",
+                "Name": "Red Pepper and Turmeric",
+                "Desc": "Xiangling's outfit. Light and comfortable clothing brimming with fiery passion.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -481,9 +481,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108135,
             "JD": 108076,
-            "Name": "<b>万民堂水煮魚</b>",
-            "Eff": "選択したキャラのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。",
-            "Desc": "香菱のオリジナル料理。万民堂とっておきの一品。香菱の料理に対する情熱が込められている。食べた人はその爽快な味の中で、美食に対する純粋な感動を覚える。",
+            "Name": "<b></b>",
+            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
+            "Desc": "Xiangling's specialty. This is the signature dish of the Wanmin Restaurant, combining Xiangling's heartfelt passion for cuisine. Anyone who tastes it will gain a pure appreciation for gourmet food amid the hearty and addictive blend of flavors.",
             "Recipe": {
                 "100084": 3,
                 "100027": 1,
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b>香菱·出来上がり</b>",
-            "Desc": "名刺の飾り紋。<br>早口で以下の言葉を正確に読んでください：「出来上がりグゥオパァー！」、「グゥオパァー出来上がり！」、「グゥオパァー出撃！」、「出撃グゥオパァー！」",
+            "Name": "<b></b>",
+            "Desc": "Namecard style.<br>Try saying this three times fast: \"Guoba sears sea snails by Liyue's sea shore.\"",
             "Pic": "UI_NameCardPic_Xiangling_P"
         }
     }

@@ -66,14 +66,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Фехтовальный стиль Гарю",
-                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади. Если атака в падении произошла благодаря навыку Тихаяфуру, то вместо неё выполняется атака в падении: Мидарэ рандзан.<br><br><color style='color:#FFD780;'>Атака в падении: Мидарэ рандзан</color><br>Урон атаки в падении, выполненной благодаря элементальному навыку Тихаяфуру, конвертируется в <color style='color:#80FFD7;'>Анемо урон</color>. Также с помощью тайной техники эта атака создаёт небольшой воздушный тоннель, который втягивает в себя ближайшие объекты и врагов.",
+                        "Name": "Normal Attack: Garyuu Bladework",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact. If this Plunging Attack is triggered by Chihayaburu, it will be converted to Plunging Attack: Midare Ranzan.<br><br><color style='color:#FFD780;'>Plunging Attack: Midare Ranzan</color><br>When a Plunging Attack is performed using the effects of the Elemental Skill Chihayaburu, Plunging Attack DMG is converted to <color style='color:#80FFD7;'>Anemo DMG</color> and will create a small wind tunnel via a secret blade technique that pulls in nearby objects and opponents.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон атаки 1",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "44.978%",
                                     "48.639%",
@@ -93,7 +93,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 2",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "45.236%",
                                     "48.918%",
@@ -113,7 +113,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 3",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "25.8%+30.96%",
                                     "27.9%+33.48%",
@@ -133,7 +133,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 4",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "60.716%",
                                     "65.658%",
@@ -153,27 +153,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон атаки 5",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
-                                    "25.37%*3",
-                                    "27.435%*3",
-                                    "29.5%*3",
-                                    "32.45%*3",
-                                    "34.515%*3",
-                                    "36.875%*3",
-                                    "40.12%*3",
-                                    "43.365%*3",
-                                    "46.61%*3",
-                                    "50.15%*3",
-                                    "54.206%*3",
-                                    "58.976%*3",
-                                    "63.746%*3",
-                                    "68.517%*3",
-                                    "73.721%*3"
+                                    "25.37%×3",
+                                    "27.435%×3",
+                                    "29.5%×3",
+                                    "32.45%×3",
+                                    "34.515%×3",
+                                    "36.875%×3",
+                                    "40.12%×3",
+                                    "43.365%×3",
+                                    "46.61%×3",
+                                    "50.15%×3",
+                                    "54.206%×3",
+                                    "58.976%×3",
+                                    "63.746%×3",
+                                    "68.517%×3",
+                                    "73.721%×3"
                                 ]
                             },
                             {
-                                "Desc": "Урон заряженной атаки",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "43.0%+74.648%",
                                     "46.5%+80.724%",
@@ -193,27 +193,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Потребление выносливости",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед.",
-                                    "20.0 ед."
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0",
+                                    "20.0"
                                 ]
                             },
                             {
-                                "Desc": "Урон в падении",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -233,7 +233,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Урон низкого/высокого удара",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -255,14 +255,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Тихаяфуру",
-                        "Desc": "Использование тайной техники, столь же свирепой, сколь стремительный ветер, притягивает объекты и врагов к текущей позиции Кадзухи и в небольшом радиусе подкидывает их в воздух, нанося <color style='color:#80FFD7;'>Анемо урон</color>. Также ветряные потоки поднимают в воздух и самого Кадзуху.<br>В течение 10 сек. после поднятия Кадзухи в воздух навыком Тихаяфуру и при соблюдении состояния в воздухе он может выполнить более сильную атаку в падении: Мидарэ рандзан.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Можно совершить в воздухе.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Некоторое время заряжается, а затем наносит увеличенный <color style='color:#80FFD7;'>Анемо урон</color> по большей площади, чем быстрое нажатие.<br><br><color style='color:#FFD780;'>Атака в падении: Мидарэ рандзан</color><br>Урон атаки в падении, выполненной благодаря элементальному навыку Тихаяфуру, конвертируется в <color style='color:#80FFD7;'>Анемо урон</color>. Также с помощью тайной техники эта атака создаёт небольшой воздушный тоннель, который втягивает в себя ближайшие объекты и врагов.<br>Урон Мидарэ рандзан считается уроном атаки в падении.<br><br><i>«Ветра среди листьев клёна плачут,<br>Не осталось ни людей, ни богов.<br>Они ушли, словно рыжие осенние горы».</i>",
+                        "Name": "Chihayaburu",
+                        "Desc": "Unleashes a secret technique as fierce as the rushing wind that pulls objects and opponents towards Kazuha's current position before launching opponents within the AoE, dealing <color style='color:#80FFD7;'>Anemo DMG</color> and lifting Kazuha into the air on a rushing gust of wind.<br>Within 10s of remaining airborne after casting Chihayaburu, Kazuha can unleash a powerful Plunging Attack known as Midare Ranzan.<br><br><color style='color:#FFD780;'>Press</color><br>Can be used in mid-air.<br><br><color style='color:#FFD780;'>Hold</color><br>Charges up before unleashing greater <color style='color:#80FFD7;'>Anemo DMG</color> over a larger AoE than Press Mode.<br><br><color style='color:#FFD780;'>Plunging Attack: Midare Ranzan</color><br>When a Plunging Attack is performed using the effects of the Elemental Skill Chihayaburu, Plunging Attack DMG is converted to <color style='color:#80FFD7;'>Anemo DMG</color>. On landing, Kazuha creates a small wind tunnel via a secret blade technique that pulls in nearby objects and opponents.<br>Midare Ranzan's DMG is considered Plunging Attack DMG.<br><br><i>\"Wind in branches grieves<br>Bygone ages, gods of old<br>Withered autumn leaves\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Kazuha_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Урон быстрого нажатия",
+                                "Desc": "Press Skill DMG",
                                 "ParamLevelList": [
                                     "192.0%",
                                     "206.4%",
@@ -282,27 +282,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Откат быстрого нажатия",
+                                "Desc": "Press CD",
                                 "ParamLevelList": [
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек.",
-                                    "6.0 сек."
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s",
+                                    "6.0s"
                                 ]
                             },
                             {
-                                "Desc": "Урон долгого нажатия",
+                                "Desc": "Hold Skill DMG",
                                 "ParamLevelList": [
                                     "260.8%",
                                     "280.36%",
@@ -322,36 +322,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Откат долгого нажатия",
+                                "Desc": "Hold CD",
                                 "ParamLevelList": [
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек.",
-                                    "9.0 сек."
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s",
+                                    "9.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Удар Кадзухи",
-                        "Desc": "Особая техника Гарю - единственный взмах, словно надвигающийся шторм, наносит <color style='color:#80FFD7;'>Анемо урон</color> по площади.<br>След от меча оставляет за собой поле Осеннего вихря, которое наносит периодический <color style='color:#80FFD7;'>Анемо урон</color> по площади врагам, находящимся в нём.<br><br><color style='color:#FFD780;'>Поглощение стихии:</color><br>При контакте с элементами <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> или <color style='color:#FFACFF;'>Электро</color> Осенний вихрь наносит дополнительный урон этим элементом.<br>За каждое использование навык может поглотить только один элемент.<br><br><i>«Лист, познавший осень, даёт мне видения о пронёсшейся вечности. Поэтому я вмиг разрублю этот клён, чтобы узнать его секрет...»</i>",
+                        "Name": "Kazuha Slash",
+                        "Desc": "The signature technique of Kazuha's self-styled bladework — a single slash that strikes with the force of the first winds of autumn, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>The blade's passage will leave behind a field named \"Autumn Whirlwind\" that periodically deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> to opponents within its range.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If Autumn Whirlwind comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>\"I see eternity go by in an instant, the autumns of many years from a single leaf. Thus I shall slice this maple in a flash, and ask a question of the ages.\"</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kazuha_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Рубящий урон",
+                                "Desc": "Slashing DMG",
                                 "ParamLevelList": [
                                     "262.4%",
                                     "282.08%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Периодический урон",
+                                "Desc": "DoT",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -391,7 +391,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Доп. элементальный урон",
+                                "Desc": "Additional Elemental DMG",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -411,47 +411,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Длительность",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек.",
-                                    "8.0 сек."
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s",
+                                    "8.0s"
                                 ]
                             },
                             {
-                                "Desc": "Время отката",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек.",
-                                    "15.0 сек."
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "Потребление энергии",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -475,56 +475,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Летучий клинок",
-                        "Desc": "При контакте с элементами <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> и <color style='color:#FFACFF;'>Электро</color> атака в падении: Мидарэ рандзан навыка <color style='color:#FFD780;'>Тихаяфуру</color> наносит дополнительный урон соответствующим элементом, равный 200% от силы атаки. Этот урон считается уроном атаки в падении. За раз навык <color style='color:#FFD780;'>Тихаяфуру</color> может поглотить только один элемент.",
+                        "Name": "Soumon Swordsmanship",
+                        "Desc": "If <color style='color:#FFD780;'>Chihayaburu</color> comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> when cast, this <color style='color:#FFD780;'>Chihayaburu</color> will absorb that element and if Plunging Attack: Midare Ranzan is used before the effect expires, it will deal an additional 200% ATK of the absorbed elemental type as DMG. This will be considered Plunging Attack DMG.<br>Elemental Absorption may only occur once per use of <color style='color:#FFD780;'>Chihayaburu</color>.",
                         "Icon": "UI_Talent_S_Kazuha_05"
                     },
                     {
-                        "Name": "Поэзия песен ветра",
-                        "Desc": "Вызывая реакцию Рассеивания, Кадзуха даёт остальным членам отряда 0,04% бонус элементального урона соответствующего элемента за каждую единицу собственного мастерства стихий в течение 8 сек. Полученные этим способом бонусы разных элементов могут совмещаться.",
+                        "Name": "Poetics of Fuubutsu",
+                        "Desc": "Upon triggering a Swirl reaction, Kaedehara Kazuha will grant all party members a 0.04% Elemental DMG Bonus to the element absorbed by Swirl for every point of Elemental Mastery he has for 8s. Bonuses for different elements obtained through this method can co-exist.",
                         "Icon": "UI_Talent_S_Kazuha_06"
                     },
                     {
-                        "Name": "Шелест ветра",
-                        "Desc": "Уменьшает потребление выносливости активного персонажа во время спринта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
+                        "Name": "Cloud Strider",
+                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Алые холмы",
-                        "Desc": "Уменьшает время отката навыка <color style='color:#FFD780;'>Тихаяфуру</color> на 10%, также использование навыка <color style='color:#FFD780;'>Удар Кадзухи</color> полностью сбрасывает его время отката.",
+                        "Name": "Scarlet Hills",
+                        "Desc": "Decreases <color style='color:#FFD780;'>Chihayaburu</color>'s CD by 10%.<br>Using <color style='color:#FFD780;'>Kazuha Slash</color> resets the CD of <color style='color:#FFD780;'>Chihayaburu</color>.",
                         "Icon": "UI_Talent_S_Kazuha_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Ветер ямаараси",
-                        "Desc": "Поле Осеннего вихря, созданное навыком <color style='color:#FFD780;'>Удар Кадзухи</color>, имеет следующие свойства:<br> ·  Увеличивает мастерство стихий Кадзухи на 200 ед.<br> ·  Увеличивает мастерство стихий персонажей внутри поля на 200 ед.<br><br>Эффекты увеличения мастерства стихий этого созвездия не складываются.",
+                        "Name": "Yamaarashi Tailwind",
+                        "Desc": "The Autumn Whirlwind field created by <color style='color:#FFD780;'>Kazuha Slash</color> has the following effects:<br> ·  Increases Kaedehara Kazuha's own Elemental Mastery by 200 for its duration.<br> ·  Increases the Elemental Mastery of characters within the field by 200.<br><br>The Elemental Mastery-increasing effects of this Constellation do not stack.",
                         "Icon": "UI_Talent_S_Kazuha_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Кленовая легенда",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Тихаяфуру</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Maple Monogatari",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Chihayaburu</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kazuha_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Одзора гэмпо",
-                        "Desc": "Когда энергия Кадзухи падает ниже 45 ед., он получает следующие эффекты:<br> ·  Быстрое и долгое нажатие навыка <color style='color:#FFD780;'>Тихаяфуру</color> восстанавливает 3 и 4 ед. энергии Кадзухи соответственно.<br> ·  Полёт на планере восстанавливает 2 ед. энергии Кадзухи в сек.",
+                        "Name": "Oozora Genpou",
+                        "Desc": "When Kaedehara Kazuha's Energy is lower than 45, he obtains the following effects:<br> · Pressing or Holding <color style='color:#FFD780;'>Chihayaburu</color> regenerates 3 or 4 Energy for Kaedehara Kazuha, respectively.<br> · When gliding, Kaedehara Kazuha regenerates 2 Energy per second.",
                         "Icon": "UI_Talent_S_Kazuha_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Мудрость веков",
-                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Удар Кадзухи</color> на 3.<br>Макс. уровень: 15",
+                        "Name": "Wisdom of Bansei",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kazuha Slash</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Kazuha_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Багровые листья",
-                        "Desc": "Использование навыков <color style='color:#FFD780;'>Тихаяфуру</color> и <color style='color:#FFD780;'>Удар Кадзухи</color> наделяет оружие Кадзухи <color style='color:#80FFD7;'>инфузией Анемо</color> на 5 сек. А также каждая единица мастерства стихий Кадзухи увеличивает на 0,2% урон, наносимый его обычной атакой, заряженной атакой и атакой в падении.",
+                        "Name": "Crimson Momiji",
+                        "Desc": "After using <color style='color:#FFD780;'>Chihayaburu</color> or <color style='color:#FFD780;'>Kazuha Slash</color>, Kaedehara Kazuha gains an <color style='color:#80FFD7;'>Anemo Infusion</color> for 5s. Additionally, each point of Elemental Mastery will increase the DMG dealt by Kaedehara Kazuha's Normal, Charged, and Plunging Attacks by 0.2%.",
                         "Icon": "UI_Talent_S_Kazuha_04"
                     }
                 ]

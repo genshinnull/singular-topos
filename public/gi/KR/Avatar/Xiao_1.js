@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "일반 공격 · 권적미진",
-                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 올려치기 공격을 한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다.<br>소는 낙하 공격 시 추락 피해를 입지 않는다",
+                        "Name": "Normal Attack: Whirlwind Thrust",
+                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform an upward thrust.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.<br>Xiao does not take DMG from performing Plunging Attacks.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1단 공격 피해",
+                                "Desc": "1-Hit DMG",
                                 "ParamLevelList": [
                                     "27.544%+27.544%",
                                     "29.422%+29.422%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2단 공격 피해",
+                                "Desc": "2-Hit DMG",
                                 "ParamLevelList": [
                                     "56.936%",
                                     "60.818%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3단 공격 피해",
+                                "Desc": "3-Hit DMG",
                                 "ParamLevelList": [
                                     "68.552%",
                                     "73.226%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4단 공격 피해",
+                                "Desc": "4-Hit DMG",
                                 "ParamLevelList": [
                                     "37.664%+37.664%",
                                     "40.232%+40.232%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5단 공격 피해",
+                                "Desc": "5-Hit DMG",
                                 "ParamLevelList": [
                                     "71.544%",
                                     "76.422%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6단 공격 피해",
+                                "Desc": "6-Hit DMG",
                                 "ParamLevelList": [
                                     "95.832%",
                                     "102.366%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 피해",
+                                "Desc": "Charged Attack DMG",
                                 "ParamLevelList": [
                                     "121.088%",
                                     "129.344%",
@@ -162,27 +162,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "강공격 스태미나 소모",
+                                "Desc": "Charged Attack Stamina Cost",
                                 "ParamLevelList": [
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt",
-                                    "25.0pt"
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0",
+                                    "25.0"
                                 ]
                             },
                             {
-                                "Desc": "낙하 기간 피해",
+                                "Desc": "Plunge DMG",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "저공/고공 추락 충격 피해",
+                                "Desc": "Low/High Plunge DMG",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "풍륜양립",
-                        "Desc": "아주 빠르게 돌진하여 경로상의 적에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br>공중에서 발동 가능.<br>초기 사용 가능 횟수: 2회<br><br><i>타국에선 세계가 두 개의 거대한 풍륜에 의해 파괴될 것이라는 전설이 있다. 소(魈)의 창술은 절정에 이르러 마치 두 개의 풍륜이 동시에 적을 찢어 버리는 것처럼 보인다</i>",
+                        "Name": "Lemniscatic Wind Cycling",
+                        "Desc": "Xiao lunges forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color> to opponents in his path.<br>Can be used in mid-air.<br>Starts with 2 charges.<br><br><i>According to the legends of another land, the world will someday be crushed by two great wind wheels. Xiao's mastery over polearms is transcendent, ripping his foes apart like those legendary wind wheels.</i>",
                         "Num": 2,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Xiao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "스킬 피해",
+                                "Desc": "Skill DMG",
                                 "ParamLevelList": [
                                     "252.8%",
                                     "271.76%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초",
-                                    "10.0초"
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s",
+                                    "10.0s"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "나자의 춤",
-                        "Desc": "수천 년 전 악마와 요괴들을 두려움에 떨게 했던 야차의 가면을 착용한다.<br><br><color style='color:#FFD780;'>야차의 가면</color><br> · 소의 점프력이 대폭 증가한다.<br> · 공격 범위와 주는 피해가 증가한다.<br> · 공격은 <color style='color:#80FFD7;'>바람 원소 피해</color>로 전환되며, 해당 원소 전환은 다른 원소 부여 효과로 대체될 수 없다.<br><br>해당 상태일 때 소는 HP를 지속해서 잃는다.<br>해당 효과는 소가 퇴장할 때 사라진다.<br><br><i>항마의 가면을 쓰면 요마를 소멸시키는 잔인한 「호법야차」가 나타난다. 강한 힘을 얻었으나, 큰 고통도 함께 따라올지니 그 이름은 「나자의 춤」이다</i>",
+                        "Name": "Bane of All Evil",
+                        "Desc": "Xiao dons the Yaksha Mask that set gods and demons trembling millennia ago.<br><br><color style='color:#FFD780;'>Yaksha's Mask</color><br> · Greatly increases Xiao's jumping ability.<br> · Increases his attack AoE and attack DMG.<br> · Converts attack DMG into <color style='color:#80FFD7;'>Anemo DMG</color>, which cannot be overridden by any other elemental infusion.<br><br>In this state, Xiao will continuously lose HP.<br>The effects of this skill end when Xiao leaves the field.<br><br><i>Donning the Mask of the Yaksha, Xiao takes the terrifying, demon-conquering form of the Vigilant Yaksha. But this great power has also brought him great suffering. Some call him \"The Bane of All Evil.\"</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Xiao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "일반 공격/강공격/낙하 공격 피해 증가",
+                                "Desc": "Normal/Charged/Plunging Attack DMG Bonus",
                                 "ParamLevelList": [
                                     "58.45%",
                                     "61.95%",
@@ -300,67 +300,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP 유실",
+                                "Desc": "Life Drain",
                                 "ParamLevelList": [
-                                    "초당 현재 HP의 3.0%",
-                                    "초당 현재 HP의 3.0%",
-                                    "초당 현재 HP의 3.0%",
-                                    "초당 현재 HP의 2.5%",
-                                    "초당 현재 HP의 2.5%",
-                                    "초당 현재 HP의 2.5%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%",
-                                    "초당 현재 HP의 2.0%"
+                                    "3.0% Current HP Per Second",
+                                    "3.0% Current HP Per Second",
+                                    "3.0% Current HP Per Second",
+                                    "2.5% Current HP Per Second",
+                                    "2.5% Current HP Per Second",
+                                    "2.5% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second",
+                                    "2.0% Current HP Per Second"
                                 ]
                             },
                             {
-                                "Desc": "지속 시간",
+                                "Desc": "Duration",
                                 "ParamLevelList": [
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초",
-                                    "15.0초"
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s",
+                                    "15.0s"
                                 ]
                             },
                             {
-                                "Desc": "재사용 대기시간",
+                                "Desc": "CD",
                                 "ParamLevelList": [
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초",
-                                    "18.0초"
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s",
+                                    "18.0s"
                                 ]
                             },
                             {
-                                "Desc": "원소 에너지",
+                                "Desc": "Energy Cost",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "항마 · 평요대성",
-                        "Desc": "<color style='color:#FFD780;'>나자의 춤</color> 상태에서 소(魈)가 주는 모든 피해가 5% 증가하고 이후 스킬 지속 시간 동안 3초가 지날 때마다 주는 피해가 추가로 5% 증가한다.<br>피해 보너스는 최대 25%까지 획득한다",
+                        "Name": "Conqueror of Evil: Tamer of Demons",
+                        "Desc": "While under the effects of <color style='color:#FFD780;'>Bane of All Evil</color>, all DMG dealt by Xiao increases by 5%. DMG increases by a further 5% for every 3s the ability persists.<br>The maximum DMG Bonus is 25%.",
                         "Icon": "UI_Talent_S_Xiao_05"
                     },
                     {
-                        "Name": "괴겁 · 국토연진",
-                        "Desc": "<color style='color:#FFD780;'>풍륜양립</color> 발동 후 7초 동안 풍륜양립으로 주는 피해가 15% 증가한다.<br>지속 시간: 7초. 중첩 시 지속 시간이 갱신된다. 최대 중첩수: 3회",
+                        "Name": "Dissolution Eon: Heaven Fall",
+                        "Desc": "Using <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color> increases the DMG of subsequent uses of Lemniscatic Wind Cycling by 15%.<br>This effect lasts for 7s, and has a maximum of 3 stacks. Gaining a new stack refreshes the effect's duration.",
                         "Icon": "UI_Talent_S_Xiao_06"
                     },
                     {
-                        "Name": "신통 · 공중 유희",
-                        "Desc": "파티 내 자신의 캐릭터의 등반 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
+                        "Name": "Transcension: Gravity Defier",
+                        "Desc": "Decreases climbing Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
                         "Icon": "UI_Talent_Explosion_Climb"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "괴겁 · 삼계 파멸",
-                        "Desc": "<color style='color:#FFD780;'>풍륜양립</color>의 사용 가능 횟수가 1회 증가한다",
+                        "Name": "Dissolution Eon: Destroyer of Worlds",
+                        "Desc": "Increases <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color>'s charges by 1.",
                         "Icon": "UI_Talent_S_Xiao_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "공겁 · 피어난 공허의 꽃",
-                        "Desc": "대기 상태일 때 소 자신의 원소 충전 효율이 25% 증가한다",
+                        "Name": "Annihilation Eon: Blossom of Kaleidos",
+                        "Desc": "When in the party and not on the field, Xiao's Energy Recharge is increased by 25%.",
                         "Icon": "UI_Talent_S_Xiao_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "항마 · 분노의 형상",
-                        "Desc": "<color style='color:#FFD780;'>풍륜양립</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Conqueror of Evil: Wrath Deity",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xiao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "신통 · 사라진 고통",
-                        "Desc": "소의 HP가 50% 미만일 때 방어력이 100% 증가한다",
+                        "Name": "Transcension: Extinction of Suffering",
+                        "Desc": "When Xiao's HP falls below 50%, he gains a 100% DEF Bonus.",
                         "Icon": "UI_Talent_S_Xiao_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "성겁 · 늘어나는 번뇌",
-                        "Desc": "<color style='color:#FFD780;'>나자의 춤</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
+                        "Name": "Evolution Eon: Origin of Ignorance",
+                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Bane of All Evil</color> by 3.<br>Maximum upgrade level is 15.",
                         "Icon": "UI_Talent_U_Xiao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "항마 · 호법야차",
-                        "Desc": "<color style='color:#FFD780;'>나자의 춤</color> 상태에서 낙하 공격이 최소 2명의 적에게 명중 시, 즉시 <color style='color:#FFD780;'>풍륜양립</color> 사용 가능 횟수를 1회 획득하며, 1초 동안 재사용 대기시간에 상관없이 풍륜양립을 발동할 수 있다",
+                        "Name": "Conqueror of Evil: Guardian Yaksha",
+                        "Desc": "While under the effects of <color style='color:#FFD780;'>Bane of All Evil</color>, hitting at least 2 opponents with Xiao's Plunging Attack will immediately grant him 1 charge of <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color>, and for the next 1s, he may use Lemniscatic Wind Cycling while ignoring its CD.",
                         "Icon": "UI_Talent_S_Xiao_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    "Попадания обычной и заряженной атакой увеличивают силу атаки на <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color>  и скорость атаки на <color style='color:#99FFFFFF'>1,2%</color> / <color style='color:#99FFFFFF'>1,5%</color> / <color style='color:#99FFFFFF'>1,8%</color> / <color style='color:#99FFFFFF'>2,1%</color> / <color style='color:#99FFFFFF'>2,4%</color>  в течение 6 сек. Эффект может складываться до 4 раз. Может возникнуть раз в 0,3 сек."
+                    " "
                 ]
             }
         }
